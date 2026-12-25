@@ -1,0 +1,291 @@
+@capitulo 16 | Parma p. 436–441
+@lingua pt-BR
+@original latim/mc16.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 5, 2026-12-25); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/mc16.json
+
+@secao 1 | Vulgata Mc 16,1-8 | atual Mc 16,1-8 | Parma p. 436 (Evangelho), p. 437–439 (comentário)
+@evangelho
+E, passado o sábado, Maria Madalena e Maria de Tiago e Salomé compraram aromas, para, vindo, ungirem Jesus. E muito cedo, no primeiro dos sábados, vêm ao monumento, já nascido o sol, e diziam umas às outras: Quem nos revolverá a pedra da porta do monumento? E, olhando, viram revolvida a pedra. Era, com efeito, muito grande. E, entrando no monumento, viram um jovem sentado à direita, coberto com uma estola branca, e ficaram espantadas; o qual lhes diz: Não vos assusteis: buscais Jesus Nazareno crucificado; ressuscitou, não está aqui. Eis o lugar onde o puseram. Mas ide, dizei aos seus discípulos e a Pedro, que vos precederá à Galileia. Ali o vereis, como vos disse. Elas, porém, saindo, fugiram do monumento: tinha-as, com efeito, invadido o tremor e o pavor: e a ninguém disseram nada, pois temiam.
+
+@trecho Jerônimo | perto do início do Comentário ao cap. 16
+Depois da tristeza do sábado irradia o dia feliz que tem o primado entre os dias, luzindo nele a primeira luz, e ressurgindo nele o Senhor com triunfo: por isso se diz: E, passado o sábado, Maria Madalena e Maria de Tiago e Salomé compraram aromas, para, vindo, ungirem Jesus.
+
+@trecho Glosa
+As mulheres religiosas, com efeito, sepultado o Senhor, quando foi lícito trabalhar, isto é, até o pôr do sol, prepararam unguentos, como Lucas diz. E porque pela estreiteza do tempo não podiam cumprir, logo, passado o sábado, isto é, ao pôr do sol, quando volta a licença de trabalhar, apressaram-se a comprar aromas, como Marcos diz aqui, para, vindo de manhã, ungirem o corpo de Jesus; e não puderam, à tarde do sábado, já se antecipando o momento da noite, ir ao monumento: por isso se segue: E muito cedo, no primeiro dos sábados, vêm ao monumento, já nascido o sol.
+
+@trecho Severiano
+As mulheres, neste lugar, correm de um lado a outro com devoção feminina; as quais levam ao sepulcro não fé, como a um vivo, mas unguentos, como a um morto; e como a um sepultado preparam as homenagens do pesar, não preparam, como a quem ressuscita, as alegrias dos divinos triunfos.
+
+@trecho Teofilato | Mc, último, no início do Comentário
+Não sabem, com efeito, a grandeza e a dignidade da divindade de Cristo. Vieram, porém, segundo o costume dos judeus, ungir o corpo de Cristo, para que, a saber, permanecesse odorífero, e não manasse pela umidade: pois os aromas têm poder dessecativo, absorvendo a umidade do corpo: por isso conservam incorrupto o corpo.
+
+@trecho Gregório | hom. 21 sobre os Evangelhos
+Nós, porém, que cremos naquele que morreu, se, cheios do odor das virtudes, com a fama das boas obras, buscamos o Senhor, vamos ao monumento dele com aromas.
+
+@ligacao
+Segue-se: E muito cedo, no primeiro dos sábados, vêm ao monumento, já nascido o sol.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 24
+O que Lucas diz “Muito de madrugada,” e João, “De manhã, quando ainda havia trevas,” entende-se que Marcos diz isto, Muito cedo, nascendo já o sol, isto é, quando o céu branqueava da parte do oriente, o que acontece certamente pela proximidade do sol nascente. Dele, com efeito, é aquele fulgor, que costuma ser chamado pelo nome de aurora; por isso não repugna ao que diz (Jo 20): “Quando ainda havia trevas.” Ao surgir o dia, com efeito, alguns restos de trevas são tanto menores quanto mais nasce a luz: nem se deve entender o que diz, Muito cedo, nascido já o sol, como se o próprio sol já se visse sobre a terra; mas do sol que está próximo de chegar a estas partes, isto é, que com o seu nascer já começa a iluminar o céu.
+
+@trecho Jerônimo | sobre: E muito cedo
+Muito cedo, pois, diz o que o outro evangelista diz de madrugada. A madrugada, porém, é entre as trevas da noite e a claridade do dia; na qual a salvação do gênero humano surgiu, por feliz vizinhança a ser declarada na Igreja, à maneira do sol, que, levantando-se com a luz próxima, envia à frente a rósea aurora, para que possa contemplar a graça do esplêndido fulgor com os olhos preparados quando o tempo da ressurreição do Senhor brilhou, para que então toda a Igreja cantasse os louvores de Cristo, segundo o exemplo das mulheres, quando animou o gênero humano pelo exemplo da sua ressurreição, quando concedeu a vida, e infundiu a luz da crença.
+
+@trecho Beda | no mesmo lugar
+Assim como, porém, o fato de as mulheres terem vindo muito cedo ao monumento mostra, segundo a história, grande fervor de caridade: assim, segundo o sentido místico, nos é dado exemplo, para que, iluminado o rosto e dissipadas as trevas dos vícios, nos esforcemos por oferecer ao Senhor o odor das boas obras e a suavidade das orações.
+
+@trecho Teofilato | Mc, último, pouco depois do início
+Diz, porém, No primeiro dos sábados, isto é, o primeiro dos dias da semana: sábados, com efeito, se chamam os dias da semana, e uma, na verdade, se diz primeira.
+
+@trecho Beda | no lugar citado
+Ou então, o primeiro dos sábados é o primeiro dia a partir do dia dos sábados, isto é, dos repousos, que se guardavam nos sábados.
+
+@ligacao
+Segue-se: E diziam umas às outras: Quem nos revolverá a pedra da porta do monumento?
+
+@trecho Severiano
+Escurecido estava o vosso peito; os olhos fechados; e por isso não víeis antes a glória do sepulcro aberto: segue-se, com efeito: E, olhando, viram revolvida a pedra.
+
+@trecho Beda | sobre: Quem nos revolverá?
+Como a pedra foi revolvida pelo anjo, Mateus expõe suficientemente. Este revolvimento da pedra insinua misticamente a abertura dos mistérios de Cristo, que eram retidos pelo véu da letra legal: a Lei, com efeito, foi escrita em pedra.
+
+@ligacao
+Segue-se: Era, com efeito, muito grande.
+
+@trecho Severiano
+E já maior pelo mérito que pela forma, a qual basta para fechar e cobrir o corpo do criador do mundo.
+
+@trecho Gregório | hom. 21, no início
+As mulheres, porém, que vieram com aromas, veem anjos: porque aquelas mentes que vêm com virtudes aos santos desejos contemplam os cidadãos supernos. E, entrando no monumento, viram um jovem sentado à direita, coberto com uma estola branca, e ficaram espantadas.
+
+@trecho Teofilato | um tanto depois do início do Comentário
+Se Mateus diz que o anjo estava sentado sobre a pedra, Marcos, porém, que as mulheres, entrando no monumento, viram sentado um jovem; não te admires: pois o que viram primeiro sentado sobre a pedra, esse mesmo viram também depois dentro, no monumento.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 24
+Ou entendamos que Mateus calou sobre aquele anjo que viram ao entrar, e Marcos, porém, sobre aquele que viram fora sentado sobre a pedra; de modo que viram dois, e de cada um dos dois ouviram separadamente o que os anjos disseram de Jesus: ou, certamente, devemos entender o entrar no monumento como entrar em algum recinto de muro, com o qual é crível que o lugar estivesse então cercado, em algum espaço diante da rocha; talhada a qual, se fizera o lugar da sepultura, de modo que o viram naquele mesmo espaço sentado à direita, aquele que Mateus diz sentado sobre a pedra.
+
+@trecho Teofilato | não longe do início
+Alguns, porém, dizem que as mulheres de que fala Mateus foram umas, as de Marcos outras; mas Maria Madalena seguia todas, tendo fervorosa pressa e ardente afeto.
+
+@trecho Severiano
+Entraram, pois, as mulheres ao sepulcro, para que, sepultadas juntamente com Cristo, juntamente com Cristo ressurgissem do sepulcro: veem um jovem, para que percebessem a idade da nossa ressurreição: porque a ressurreição não conhece a velhice; e onde o homem não sabe nascer nem morrer, ali a idade nem admite detrimentos nem precisa de incrementos: por isso viram um jovem, não um velho, não uma criança, mas uma idade agradável.
+
+@trecho Beda | sobre: Viram um jovem sentado
+Viram, porém, um jovem sentado à direita, isto é, para a parte meridional daquele lugar onde estava posto: o corpo, com efeito, que jazia de costas, tendo a cabeça para o ocidente, necessariamente tinha a direita para o sul.
+
+@trecho Gregório | hom. 21 sobre os Evangelhos
+Que se designa, porém, pela esquerda senão a vida presente; e que pela direita senão a vida perpétua? Porque, pois, nosso Redentor já tinha passado a corrupção da vida presente, com razão o anjo que viera anunciar a sua vida perene sentava-se à direita.
+
+@trecho Severiano
+Veem também um jovem sentado à direita, porque a ressurreição nada recebe de sinistro. Veem também coberto com estola branca. Esta estola não é de lã mortal, mas de poder vital, resplandecendo com luz celeste, não com cor terrena, dizendo o Profeta no Sl 103: “Vestido de luz como de veste:” e dos justos em Mt 13: “Então os justos resplandecerão como o sol.”
+
+@trecho Gregório | hom. 21, como acima
+Ou então, apareceu coberto com estola branca, porque anunciou as alegrias da nossa festividade: a brancura, com efeito, da veste declara o esplendor da nossa solenidade.
+
+@trecho Jerônimo | sobre: Era, com efeito, muito grande
+A veste branca também é a verdadeira alegria, expulso o inimigo e alcançado o reino, buscado e achado o rei da paz, e nunca largado. Este jovem, pois, mostra aos que temem a morte a forma da ressurreição. Quanto ao fato de terem ficado espantadas, isto é, “o que o olho não viu, nem o ouvido ouviu, nem subiu ao coração do homem, o que Deus preparou para os que o amam:” Is 64.
+
+@ligacao
+Segue-se: O qual lhes diz, Não vos assusteis.
+
+@trecho Gregório | hom. 21, como acima
+Como se dissesse: Assustem-se aqueles que não amam a vinda dos cidadãos supernos; temam muito os que, oprimidos por desejos carnais, desesperam de poder chegar à sociedade deles: vós, porém, por que temeis, vós que vedes os vossos concidadãos?
+
+@trecho Jerônimo | sobre: O qual lhes diz
+Não há, com efeito, temor na caridade. De que se assustariam as que acharam aquele a quem buscavam?
+
+@trecho Gregório | hom. 21, como acima
+Mas ouçamos já o que o anjo acrescenta: Buscais Jesus Nazareno. Jesus, em linguagem latina, interpreta-se salutar, isto é, salvador. Mas então muitos podiam ser ditos Jesus, não contudo substancialmente, mas por nome; por isso acrescenta-se o lugar, para que se manifeste de qual Jesus se disse, Nazareno; e logo acrescenta a causa, Crucificado.
+
+@trecho Teofilato | Mc, último, a partir do início
+Não se envergonha, com efeito, da cruz: pois nela está a salvação dos homens, e o princípio dos bem-aventurados.
+
+@trecho Jerônimo | no lugar citado
+A raiz amarga da cruz, porém, desvaneceu-se; a flor da vida irrompeu com os frutos, isto é, o que jazeu na morte ressuscitou na glória, por isso acrescenta: Ressuscitou, não está aqui.
+
+@trecho Gregório | hom. 21, como acima
+Não está aqui diz-se pela presença da carne, ele que contudo em parte alguma faltava pela presença da majestade.
+
+@trecho Teofilato | um tanto depois do início do Comentário
+E como se dissesse: Quereis certificar-vos da ressurreição dele? acrescenta: Eis o lugar onde o puseram: por isso, com efeito, tinha revolvido também a pedra, para mostrar o lugar.
+
+@trecho Jerônimo | no lugar citado
+Mostra-se, porém, a imortalidade aos mortais para a devida ação de graças, para que entendamos o que fomos, e saibamos o que seremos. Segue-se: Mas ide, dizei aos seus discípulos e a Pedro, que vos precederá à Galileia. Às mulheres se diz que anunciem aos apóstolos: porque por mulher foi anunciada a morte, por mulher a vida que ressurge. Diz, porém, especialmente, E a Pedro, porque se julgou indigno do discipulado, quando negou três vezes o mestre; mas os pecados passados não prejudicam, quando não agradam.
+
+@trecho Gregório | hom. 21, como acima
+Se, porém, o anjo não o exprimisse nominalmente, aquele que negara o Mestre não ousaria vir entre os discípulos. É chamado, pois, pelo nome, para que não desesperasse pela negação.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 25
+O que, porém, diz: Vos precederá à Galileia: ali o vereis, como vos disse: parece soar que Jesus não havia de mostrar-se aos discípulos depois da ressurreição senão na Galileia; manifestação que o próprio Marcos mencionou agora: pois o que disse: De manhã, no primeiro dos sábados, apareceu a Maria Madalena.... Depois disto, a dois que iam para a aldeia: aconteceu em Jerusalém no próprio dia da ressurreição: depois vem à última manifestação, que sabemos ter sido feita no monte das Oliveiras, não longe de Jerusalém. Nunca, pois, Marcos menciona cumprido o que testemunha ter sido predito pelo anjo. Mateus, porém, não menciona de todo nenhum outro lugar onde os discípulos, depois que ressuscitou, tenham visto o Senhor, senão na Galileia, segundo a predição do anjo. Mas, como não está expresso quando isto haveria de ser, se primeiro antes de ser visto por eles em outro lugar, e isto mesmo que Mateus diz que os discípulos foram à Galileia, ao monte, não exprime o dia nem a ordem da narração; Mateus não se opõe, de fato, às narrações dos outros; mas dá lugar a entendê-las e aceitá-las. Contudo, o fato de que o Senhor não havia de mostrar-se primeiro ali, mas mandou que o vissem na Galileia, onde depois foi visto, faz qualquer fiel atento a buscar em que mistério se entenda o que foi dito.
+
+@trecho Gregório | hom. 21 sobre os Evangelhos
+Galileia, com efeito, interpreta-se transmigração. Já nosso Redentor passara da paixão à ressurreição, da morte à vida: e nós veremos depois, alegres, a glória da sua ressurreição, se ao menos passamos dos vícios à elevação das virtudes. Aquele, pois, que no sepulcro é anunciado, na transmigração é mostrado: porque aquele que na mortificação da carne é conhecido, na transmigração da mente é visto.
+
+@trecho Jerônimo | sobre: Vos precederá à Galileia
+Breve é, pois, a sentença em sílabas, mas imensa em quantidade a promessa. Ali está a fonte da nossa alegria, e preparada a origem da salvação eterna. Ali se reúnem as dispersões, e são sanados os contritos de coração. Ali, diz, o vereis, mas não como vistes.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, último cap.
+Significa-se também que a graça de Cristo havia de transmigrar do povo de Israel para os gentios, pelos quais os apóstolos de modo nenhum seriam recebidos ao pregar, se o Senhor, precedendo nos corações deles, não lhes tivesse preparado o caminho; e isto é, Vos precederá à Galileia: ali o vereis; isto é, ali achareis os membros dele.
+
+@ligacao
+Segue-se: Elas, porém, saindo, fugiram do monumento: tinha-as, com efeito, invadido o tremor e o pavor.
+
+@trecho Teofilato | sobre: Tinha-as invadido
+Isto é, o estupor pela visão do anjo, e a admiração da ressurreição.
+
+@trecho Severiano
+O anjo, de fato, está sentado no monumento, do monumento fogem as mulheres: porque aquele confia na substância celeste, estas perturbam-se pela condição terrena. Quem não pode morrer não sabe temer o sepulcro; as mulheres, porém, tremem também do fato presente, e do sepulcro, como ainda mortais, mortalmente se assustam.
+
+@trecho Jerônimo | no lugar citado
+Isto também se diz da vida futura, na qual fugirão a dor e o gemido. Imitam, com efeito, as mulheres, antes da ressurreição, tudo o que fazem depois da ressurreição, fugindo da morte e do pavor.
+
+@ligacao
+Segue-se: E a ninguém disseram nada, pois temiam.
+
+@trecho Teofilato | sobre: Tinha-os o temor
+Retidas ou por causa dos judeus ou pelo temor da visão, calavam o que tinham ouvido.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 24
+Pode-se, porém, perguntar como Marcos diz isto, quando Mateus diz: “E saíram depressa do monumento com temor e grande alegria, correndo a anunciá-lo aos discípulos dele:” a não ser que entendamos que a nenhum dos próprios anjos ousaram dizer algo, isto é, responder ao que deles tinham ouvido; ou, certamente, aos guardas que viram jazendo: pois aquela alegria que Mateus menciona não repugna ao temor de que Marcos fala: devemos, com efeito, entender que uma e outra coisa se deu no ânimo delas, ainda que Mateus não falasse do temor. Quando, porém, ele mesmo diz: “Saíram depressa do monumento com temor e grande alegria,” não deixa restar nenhuma questão desta matéria.
+
+@trecho Severiano
+Diz-se também de modo expresso que a ninguém disseram nada: porque às mulheres foi dado ouvir, não falar; aprender, não ensinar.
+
+@secao 2 | Vulgata Mc 16,9-13 | atual Mc 16,9-13 | Parma p. 436 (Evangelho), p. 439–440 (comentário)
+@evangelho
+Ressurgindo, porém, Jesus de manhã no primeiro dos sábados, apareceu primeiro a Maria Madalena, da qual expulsara sete demônios. Ela, indo, anunciou aos que tinham estado com ele, lamentando e chorando. E eles, ouvindo que vivia, e que fora visto por ela, não creram. Depois disto, porém, a dois destes que caminhavam, mostrou-se em outra figura, aos que iam para a aldeia, e eles, indo, anunciaram aos demais: nem a estes creram.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 52
+Devemos considerar, já, de que modo o Senhor apareceu depois da ressurreição: diz, com efeito, Marcos: Ressurgindo, porém, de manhã no primeiro dos sábados, apareceu primeiro a Maria Madalena, da qual expulsara sete demônios.
+
+@trecho Beda | sobre: Apareceu primeiro a Madalena
+De que modo e onde foi feita esta aparição, João ensina plenissimamente. Ressuscitou, porém, o Senhor de manhã do monumento, no qual fora depositado já feito tarde, para que se cumprisse aquilo do Salmista, Sl 29: “Ao anoitecer demorará o pranto, e de manhã a alegria.”
+
+@trecho Teofilato | sobre: Tendo ressuscitado Jesus
+Ou de outro modo. O que diz, Ressurgindo Jesus, aí pontua: depois dize: De manhã no primeiro dos sábados apareceu primeiro a Maria Madalena.
+
+@trecho Gregório | hom. 21 sobre os Evangelhos
+Com efeito, assim como Sansão, à meia-noite, não só saiu de Gaza, mas levou também as portas; assim também nosso Redentor, ressurgindo antes da luz, não só saiu livre do inferno, mas destruiu até as próprias trancas do inferno. Aqui, porém, Marcos testemunha que de Maria foram expulsos sete demônios: e que significam sete demônios senão todos os vícios? Porque, com efeito, pelos sete dias se compreende todo o tempo, com razão pelo número setenário se figura a universalidade.
+
+@trecho Teofilato | sobre: Da qual tinham saído sete demônios
+Maria teve, pois, sete demônios, ela que foi cheia de todos os vícios. Ou chama sete demônios aos espíritos contrários às sete virtudes, como o espírito sem temor, sem sabedoria, sem entendimento, e quaisquer outros que se opõem aos dons do Espírito Santo.
+
+@trecho Jerônimo | sobre: Precederá à Galileia
+A ela, porém, da qual expulsara sete demônios, mostra-se primeiro: porque as meretrizes e os publicanos precederão a sinagoga no reino de Deus, como o ladrão precedeu os apóstolos.
+
+@trecho Beda | no lugar citado
+No princípio também a mulher foi para o homem a indutora da culpa; agora a que primeiro provou a morte, primeiro vê a ressurreição, para que não sustentasse junto aos homens o opróbrio de uma culpa perpétua: e a que transfundira ao homem a culpa, transfundiu também a graça: pois se segue: Ela, indo, anunciou aos que tinham estado com ele, lamentando e chorando.
+
+@trecho Jerônimo | no lugar citado
+Choram e lamentam os que ainda não viram; mas não muito depois serão consolados: “Bem-aventurados, com efeito, os que lamentam agora, porque eles serão consolados:” Mt 5.
+
+@trecho Beda | no lugar citado
+Com razão, porém, recorda-se que esta mulher, que primeiro anunciou a alegria da ressurreição do Senhor, foi curada de sete demônios, para que ninguém, dignamente penitente, desesperasse do perdão das faltas cometidas, e se mostrasse que, onde abundou o pecado, superabundou também a graça.
+
+@trecho Severiano
+Maria, porém, anuncia; mas já não levando uma mulher, e sim a Igreja: para que, como acima calava enquanto mulher, aqui na Igreja anuncie e fale.
+
+@ligacao
+Segue-se: E eles, ouvindo que vivia, e que fora visto por ela, não creram.
+
+@trecho Gregório | hom. 26 sobre os Evangelhos
+O fato de os discípulos terem tardado a crer na ressurreição do Senhor foi não tanto a fraqueza deles quanto a nossa, por assim dizer, futura firmeza. Com efeito, a própria ressurreição foi mostrada a eles, que duvidavam, por muitos argumentos: os quais, enquanto nós, lendo, reconhecemos, de que outra coisa somos fortalecidos senão da dúvida deles?
+
+@ligacao
+Segue-se: Depois disto, porém, a dois destes que caminhavam mostrou-se em outra figura, aos que iam para a aldeia.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, último cap.
+Destes dois, dos quais um era Cléofas, Lucas narra tudo, mas Marcos aqui toca brevemente. Aquele povoado, com efeito, de que Lucas fala, não absurdamente aceitamos que pôde chamar-se também aldeia: e nos códices gregos, de fato, achamos antes campo do que aldeia; pelo nome de campo, porém, costumam chamar-se não só os povoados, mas também os municípios e as colônias fora da cidade, a qual é como a cabeça e mãe das demais. O que Marcos diz, porém, que o Senhor lhes apareceu em outra figura, isto o diz Lucas, que “os olhos deles estavam retidos, para que não o reconhecessem.” Aos olhos deles, com efeito, acontecera algo, que se permitiu permanecer assim até a fração do pão.
+
+@trecho Severiano
+Ninguém, porém, julgue que Cristo, com a sua ressurreição, mudou a figura do seu rosto. Mas muda-se a figura enquanto se faz de mortal imortal; de modo que isto seja ter adquirido a glória do rosto, e não ter perdido a substância do rosto. A dois, porém, foi visto, porque a dois povos, isto é, aos gentios e aos judeus, mostra-se que a fé da ressurreição deve ser pregada. Segue-se: E eles, indo, anunciaram aos demais; nem a estes creram. O que Marcos diz, Anunciaram aos demais, nem a estes creram; ao passo que Lucas diz que já dali falavam que o Senhor ressuscitara verdadeiramente, e aparecera a Simão; que se deve entender, senão que alguns ali havia que não queriam crer?
+
+@trecho Teofilato | a partir do meio do Comentário ao cap. 16
+Com efeito, não diz isto dos onze apóstolos, mas de alguns outros, a quem chama os demais.
+
+@trecho Jerônimo | no lugar citado
+Entende-se misticamente que a fé aqui trabalha, levando a vida ativa; ali reina na contemplativa, com visão segura: aqui pelo espelho contemplamos a imagem, ali veremos face a face a verdade: por isso, aos que caminhavam, isto é, aos que trabalhavam, mostrou-se em outra figura: e aos que anunciavam não foi dado crédito, enquanto, como Moisés, viram o que não lhe bastava a ele, que diz Ex 33: “Mostra-me a ti mesmo:” esquecido, com efeito, da sua carne, pede nesta vida o que esperamos na futura.
+
+@secao 3 | Vulgata Mc 16,14-18 | atual Mc 16,14-18 | Parma p. 436 (Evangelho), p. 440–441 (comentário)
+@evangelho
+Por último, porém, apareceu aos onze, estando eles à mesa, e exprobrou a incredulidade deles e a dureza de coração, porque não creram nos que o tinham visto ressuscitado. E disse-lhes: Ide por todo o mundo, pregai o Evangelho a toda criatura. Quem crer e for batizado, será salvo; quem, porém, não crer, será condenado. Estes sinais, porém, seguirão os que crerem. Em meu nome expulsarão demônios, falarão línguas novas, tomarão serpentes; e se beberem algo mortífero, não lhes fará mal: imporão as mãos sobre os enfermos, e passarão bem.
+
+@trecho Glosa
+Marcos, prestes a completar a narração evangélica, menciona a última das aparições em que Cristo, depois da ressurreição, apareceu aos discípulos, dizendo: Por último, porém, apareceu aos onze, estando eles à mesa.
+
+@trecho Gregório | hom. 29 sobre os Evangelhos
+Deve-se notar, porém, o que Lucas refere nos Atos, cap. 1, dizendo: “Comendo com eles, mandou-lhes que não se afastassem de Jerusalém:” e depois de poucas coisas: “Vendo-o eles, foi elevado.” Com efeito, comeu e subiu, para que, a saber, pelo efeito da comida se patenteasse a verdade da carne: por isso também aqui se diz que por último apareceu a eles estando à mesa.
+
+@trecho Jerônimo | sobre: Por último, estando à mesa
+Apareceu, porém, aos onze juntamente reunidos, para que todos sejam testemunhas, e narrem a todos o que em comum viram e ouviram.
+
+@ligacao
+Segue-se: E exprobrou a incredulidade deles, e a dureza de coração: porque não creram nos que o tinham visto ressuscitado.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 25
+De que modo, porém, se fez isto por último? Último, com efeito, é aquilo em que os apóstolos viram o Senhor na terra, o que se fez no quadragésimo dia depois da sua ressurreição. Porventura iria então exprobrar que não tivessem acreditado nos que o tinham visto ressuscitado, quando já também eles mesmos depois da ressurreição o tinham visto tantas vezes? Resta, pois, que entendamos que Marcos quis agora mencionar brevemente, e já disse, Por último, porque no próprio dia isto foi o último, começando já o tempo noturno, depois que os discípulos voltaram do povoado a Jerusalém e acharam, como diz Lucas, os onze, e os que estavam com eles conversando sobre a ressurreição do Senhor. Mas ali estavam, certamente, os que não criam. Estando estes, pois, à mesa, como diz Marcos, e ainda conversando sobre isso, como diz Lucas, o Senhor pôs-se de pé no meio deles, e “disse-lhes, A paz esteja convosco,” como dizem Lucas e João. Às palavras do Senhor, portanto, que Lucas e João disseram que ele então falou aos discípulos, intercala-se também aquela exprobração de que Marcos aqui fala. Mas isto de novo causa dificuldade: de que modo diz Marcos que apareceu aos onze que estavam à mesa, se aquele tempo é o do dia do Senhor, já no início da noite; quando João diz abertamente que Tomé não estava com eles, o qual cremos ter saído dali antes que o Senhor entrasse onde eles estavam, depois que aqueles dois, voltando do povoado, conversaram com os próprios onze, como se acha em Lucas. Mas Lucas, na sua narração, dá lugar a que se possa entender que, enquanto falavam estas coisas, Tomé saíra primeiro dali, e depois o Senhor entrou. Marcos, porém, que diz, Por último apareceu aos onze que estavam à mesa, obriga a confessar que Tomé também estava ali: a não ser que, porventura, ainda que um estivesse ausente, quis contudo chamá-los onze, porque a mesma sociedade apostólica era então designada com este número, antes que Matias fosse sub-rogado no lugar de Judas. Ou, se isto se pode admitir, admitamos aquilo: que depois de muitas demonstrações dele, por último apareceu aos onze que estavam à mesa, isto é, no próprio quadragésimo dia. E porque já ia subir deles ao céu, quis exprobrar-lhes isto mais naquele dia, porque não tinham acreditado nos que tinham ouvido que ele ressuscitara, antes que eles mesmos o vissem; ao passo que, certamente, depois da sua ascensão, aos que pregam o Evangelho, também os gentios que não viram haviam de crer: depois daquela exprobração, com efeito, diz o mesmo Marcos: E disse-lhes: Ide por todo o mundo: e mais abaixo: Quem, porém, não crer, será condenado. Os que haviam de pregar isto, pois, não deveriam eles mesmos primeiro ser repreendidos, eles que, antes de terem visto o Senhor, não acreditaram naqueles a quem antes tinha aparecido?
+
+@trecho Gregório | hom. 29 sobre os Evangelhos
+Por isso também então o Senhor repreendeu os discípulos quando os deixou corporalmente, para que as palavras que, partindo, dissesse, ficassem mais estreitamente impressas no coração dos que ouviam.
+
+@trecho Jerônimo | no lugar citado
+Exprobra, porém, a incredulidade, para que lhe suceda a credulidade; exprobra a dureza do coração de pedra, para que lhe suceda o coração de carne cheio de caridade.
+
+@trecho Gregório | hom. 29 sobre os Evangelhos
+Repreendida, pois, a dureza deles, ouçamos o que diz admoestando: segue-se, com efeito: Ide por todo o mundo, pregai o Evangelho a toda criatura. Pelo nome de toda criatura significa-se o homem: pois de toda criatura tem algo o homem: tem, com efeito, o ser em comum com as pedras, o viver com as árvores, o sentir com os animais, o entender com os anjos. Prega-se, com efeito, o Evangelho a toda criatura, quando se prega só ao homem: porque é ensinado, a saber, aquele por causa de quem foram criadas na terra todas as coisas, e de quem todas, por certa semelhança, não são alheias. Pode também, pelo nome de toda criatura, designar-se toda nação dos gentios: pois antes se dissera, Mt 10, “Não vades pelo caminho dos gentios:” mas agora se diz: Pregai o Evangelho a toda criatura: para que, a saber, a pregação dos apóstolos, repelida primeiro pela Judeia, então se tornasse para nós em auxílio, quando ela, para testemunho da sua condenação, a tivesse repelido soberbamente.
+
+@trecho Teofilato | entre o meio e o fim do Comentário
+Ou então, a toda criatura, isto é, ao que crê e ao que não crê. Segue-se: Quem crer e for batizado, será salvo. Não basta, com efeito, crer: pois quem crê e ainda não foi batizado, mas catecúmeno, ainda não alcançou perfeitamente a salvação.
+
+@trecho Gregório | hom. 29 sobre os Evangelhos
+Porventura, porém, cada um diga consigo mesmo: Eu já cri, serei salvo. Diz a verdade, se mantiver a fé com as obras. Verdadeira, com efeito, é a fé que, naquilo que diz com palavras, não contradiz com as obras.
+
+@ligacao
+Segue-se: Quem, porém, não crer, será condenado.
+
+@trecho Beda
+Que diremos ainda aqui dos pequeninos, que pela idade ainda não podem crer? Pois dos maiores não há questão alguma. Na Igreja do Salvador, com efeito, os pequeninos creem por meio de outros, assim como dos outros contraíram os pecados que lhes são remitidos no batismo.
+
+@ligacao
+Segue-se: Estes sinais, porém, seguirão os que crerem. Em meu nome expulsarão demônios, falarão línguas novas, tomarão serpentes.
+
+@trecho Teofilato | pouco antes do fim do Comentário
+Isto é, dispersarão as intelectuais, assim como aquilo de Lc 10: “Pisareis sobre serpentes e escorpiões,” entende-se intelectualmente. Pode, porém, entender-se das serpentes sensíveis, como também Paulo não teve nenhum dano da víbora. Segue-se: E se beberem algo mortífero, não lhes fará mal. Lemos nas histórias que muitas coisas tais se fizeram: pois os venenos bebidos, munidos do selo de Cristo, não podiam prejudicar a muitos.
+
+@ligacao
+Segue-se: Imporão as mãos sobre os enfermos, e passarão bem.
+
+@trecho Gregório | hom. 29 sobre os Evangelhos
+Porventura, porém, porque não fazemos esses sinais, não cremos de modo algum? Mas estes foram necessários no exórdio da Igreja; pois, para que a fé dos que criam crescesse, devia ser nutrida com milagres: porque também nós, quando plantamos arbustos, derramamos sobre eles água tanto tempo até vermos que se firmaram na terra; mas, se uma vez fixarem a raiz, cessamos de regar. Temos, sobre estes sinais e poderes, coisas que ainda devemos considerar mais sutilmente. A santa Igreja, com efeito, faz cada dia espiritualmente o que então fazia corporalmente pelos apóstolos: pois os seus sacerdotes, quando pela graça do exorcismo impõem a mão aos que creem, e proíbem que habitem espíritos malignos nas mentes deles, que outra coisa fazem senão expulsar demônios? E os fiéis, de fato, que já deixam as palavras seculares, e fazem soar os santos mistérios, falam línguas novas; os quais, enquanto com as suas boas exortações tiram a malícia dos corações alheios, tomam serpentes; e enquanto ouvem persuasões pestíferas, mas contudo de modo algum são arrastados à operação perversa, é mortífero o que bebem, mas não lhes fará mal; os quais, sempre que veem os seus próximos enfermarem na boa obra, enquanto com o exemplo da sua operação robustecem a vida deles, impõem as mãos sobre os enfermos para que passem bem. Milagres que, sem dúvida, são tanto maiores quanto mais espirituais, e quanto por eles se ressuscitam não os corpos, mas as almas.
+
+@secao 4 | Vulgata Mc 16,19-20 | atual Mc 16,19-20 | Parma p. 436 (Evangelho), p. 441 (comentário)
+@evangelho
+E o Senhor Jesus, de fato, depois que lhes falou, foi assumido ao céu, e está sentado à direita de Deus. Eles, porém, partindo, pregaram por toda parte, cooperando o Senhor, e confirmando o discurso com os sinais que o seguiam.
+
+@trecho Jerônimo | sobre: Ide por todo o mundo
+O Senhor Jesus, que descera do céu para libertar a natureza da nossa fraqueza, ele mesmo também subiu acima dos céus: por isso se diz, E o Senhor Jesus, de fato, depois que lhes falou, foi assumido ao céu.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, último cap.
+Nisto parece mostrar suficientemente que teve com eles na terra, por último, o discurso mencionado antes, embora não pareça restringir-se totalmente a isso: não diz, com efeito, Depois que lhes disse estas coisas; donde admite, se a necessidade o obrigasse, que aquela não foi a última locução, mas que o que foi dito: Depois que lhes falou, foi assumido ao céu, pode referir-se a todas as coisas que falou com eles em todos aqueles dias. Mas porque as coisas que dissemos acima persuadem mais que foi o último dia; e por isso, depois da locução mencionada antes, que Marcos recordou, acrescentadas também aquelas palavras que se mencionam nos Atos dos Apóstolos, deve-se crer que o Senhor foi assumido ao céu.
+
+@trecho Gregório | hom. 29 sobre os Evangelhos
+No Antigo Testamento sabemos que Elias foi arrebatado ao céu. Mas uma coisa é o céu etéreo, outra o céu aéreo. O céu aéreo, com efeito, é próximo da terra. Ao céu aéreo, pois, Elias foi elevado, para que fosse conduzido de repente a certa região secreta da terra, onde já em grande quietude da carne e do espírito vivesse, até que volte no fim do mundo, e pague a dívida da morte. Deve-se notar também que se lê que Elias subiu num carro, para que, a saber, se lhes demonstrasse abertamente que o homem puro precisava de ajuda alheia. Nosso Redentor, porém, não se lê que foi elevado em carro, nem pelos anjos: porque quem fizera todas as coisas era levado acima de todas pelo seu poder. Devemos considerar, porém, o que Marcos acrescenta, E está sentado à direita de Deus; ao passo que Estêvão diz At 7: “Vejo os céus abertos, e o Filho do homem em pé à direita de Deus.” Mas sentar-se é próprio de quem julga, estar em pé, porém, de quem luta ou ajuda. Estêvão, pois, posto no combate do trabalho, viu em pé aquele que teve como auxiliador; mas Marcos o descreve sentado depois da assunção: porque depois da glória da sua assunção será visto como juiz no fim.
+
+@trecho Agostinho | O Símbolo
+Não tomemos, pois, esta sessão como se ele estivesse posto em membros humanos; como se o Pai estivesse sentado à esquerda, e o Filho sentado à direita; mas entendemos que a própria direita é o poder que aquele homem recebeu de Deus, para que viesse a julgar o que primeiro viera para ser julgado. Entende-se, com efeito, que sentar-se é habitar; como se diz de qualquer homem: Naquela pátria sentou-se por três anos: crede, pois, assim, que Cristo habita na direita de Deus Pai. Bem-aventurado, com efeito, é, e habita na bem-aventurança, que se chama a direita do Pai: ali, com efeito, tudo é direita, porque ali nenhuma miséria existe.
+
+@ligacao
+Segue-se: Eles, porém, partindo, pregaram por toda parte, cooperando o Senhor, e confirmando o discurso com os sinais que o seguiam.
+
+@trecho Beda | sobre o passo: Cooperando o Senhor
+Nota que o evangelista Marcos, quanto mais tarde começou o seu Evangelho, tanto mais estendeu ao escrever até tempos mais longínquos: começou, com efeito, desde o início da pregação evangélica, que foi feita por João, e chegou, narrando, até aquele tempo em que os apóstolos semearam por todo o orbe a mesma palavra do Evangelho.
+
+@trecho Gregório | hom. 29, como acima
+Que há, porém, nestas coisas a considerar senão que a obediência seguiu o preceito, e os sinais seguiram a obediência? Pois o Senhor tinha mandado: Ide por todo o mundo, pregai o Evangelho: e nos Atos cap. 1: “Sereis minhas testemunhas até o extremo da terra.”
+
+@trecho Agostinho | a Hesíquio (carta 80)
+De que modo, porém, foi completada pelos apóstolos esta pregação, quando até agora há nações entre as quais só agora começou, e entre as quais ainda não começou a cumprir-se? De modo nenhum foi isto mandado pelo Senhor aos apóstolos como se eles sós, aos quais então falava, tivessem de cumprir tão grande ofício; mas, como parece tê-lo dito só a eles, Mt, último: “Eis que eu estou convosco até a consumação do século:” quem não entenderá que ele o prometeu, contudo, à Igreja universal, que, morrendo uns, nascendo outros, estará aqui até a consumação do século?
+
+@trecho Teofilato | perto do fim do Comentário
+Deve-se saber, porém, também aqui, que o discurso se confirma pelas obras, assim como nos apóstolos então as operações confirmavam o discurso, com os sinais que o seguiam. Faça-se, porém, ó Cristo, que os nossos discursos, que dizemos sobre a virtude, se confirmem pelas obras e pelos atos; para que, por fim, sejamos perfeitos, cooperando tu em todas as palavras e obras: porque a ti convém a glória dos discursos e das obras. Amém.

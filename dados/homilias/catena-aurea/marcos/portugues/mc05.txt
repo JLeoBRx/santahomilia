@@ -1,0 +1,269 @@
+@capitulo 5 | Parma p. 363–368
+@lingua pt-BR
+@original latim/mc05.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 2, 2026-12-24); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/mc05.json
+
+@secao 1 | Vulgata Mc 5,1-20 | atual Mc 5,1-20 | Parma p. 363 (Evangelho), p. 363–365 (comentário)
+@evangelho
+E vieram além do estreito do mar, para a região dos gerasenos. E, ao sair ele da barca, logo lhe veio ao encontro, dos sepulcros, um homem com espírito imundo, que tinha morada nos sepulcros, e nem já com cadeias alguém podia atá-lo, porque muitas vezes, atado com grilhões e cadeias, rompera as cadeias e quebrara os grilhões; e ninguém podia dominá-lo. E sempre, dia e noite, nos sepulcros e nos montes, estava gritando e cortando-se com pedras. Vendo, porém, Jesus de longe, correu, e adorou-o, e, gritando em alta voz, disse: Que há entre mim e ti, Jesus Filho de Deus altíssimo? Conjuro-te por Deus que não me atormentes. Dizia-lhe, com efeito: Sai, espírito imundo, deste homem. E interrogava-o: Qual é o teu nome? E diz-lhe: Legião é o meu nome, porque somos muitos. E rogava-lhe muito que não o expulsasse para fora da região. Havia ali, porém, junto ao monte, uma grande manada de porcos pastando nos campos: e rogavam-lhe os espíritos, dizendo: Manda-nos aos porcos, para que entremos neles. E concedeu-lhes logo Jesus. E, saindo, os espíritos imundos entraram nos porcos, e com grande ímpeto a manada foi precipitada no mar, uns dois mil, e sufocaram-se no mar. Os que, porém, os apascentavam fugiram, e anunciaram na cidade e nos campos. E saíram para ver o que tinha acontecido; e vêm a Jesus, e veem aquele que era vexado pelo demônio, sentado, vestido e em são juízo; e temeram. E narraram-lhes os que tinham visto como tinha sucedido àquele que tivera o demônio, e o dos porcos. E começaram a rogar-lhe que se retirasse dos seus limites. E, ao subir ele à barca, aquele que fora vexado pelo demônio começou a rogar-lhe que estivesse com ele: e não o admitiu, mas disse-lhe: Vai para a tua casa, para os teus, e anuncia-lhes quanto o Senhor te fez, e teve misericórdia de ti. E foi-se, e começou a pregar na Decápole quanto lhe fizera Jesus; e todos se admiravam.
+
+@trecho Teofilato | no início do Comentário ao cap. 5
+Porque os que estavam na barquinha investigavam entre si, Quem pensas que é este? pelo testemunho dos inimigos é confirmado quem ele era: pois aproximou-se o endemoninhado confessando que ele era o Filho de Deus: passando a narrar isto, o evangelista diz: E vieram além do estreito do mar, para a região dos gerasenos.
+
+@trecho Beda | cap. 21 sobre Marcos, no início
+Gerasa é uma cidade insigne da Arábia, além do Jordão, junto ao monte Galaad, que ocupou a tribo de Manassés, não longe do lago de Tiberíades, no qual os porcos foram precipitados.
+
+@trecho Crisóstomo
+Mas contudo, a Escritura, bem examinada, não traz nem dos gadarenos nem dos gerasenos, mas dos gergesenos. Gadara, com efeito, é uma cidade da Judeia, junto à qual fica um lago, e de modo nenhum o mar; Gerasa, porém, é uma cidade da Arábia, não tendo nem mar nem lago próximo. E para que tão evidente mentira não pareçam ter dito os evangelistas, homens que sabiam tão diligentemente as coisas que havia em torno da Judeia; Gergesa, de fato, de que se dizem os gergesenos, foi uma cidade antiga, junto à que agora se chama Tiberíades, em torno da qual há um lago circundante notável.
+
+@ligacao
+Segue-se: E, ao sair ele da barca, logo lhe veio ao encontro, dos sepulcros, um homem.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 24
+Quando Mateus diz que foram dois, Marcos e Lucas mencionam um, para que entendas que um deles era alguma pessoa mais ilustre, que aquela região mais lamentava.
+
+@trecho Crisóstomo | hom. 29 sobre Mateus, antes do meio
+Ou então, parece que Marcos e Lucas narraram o que era mais miserável; e por isso expõem mais difusamente o que lhe acontecera: com efeito, segue-se: E nem já com cadeias alguém podia atá-lo. Disseram, pois, simplesmente endemoninhado, sem procurar o número; ou para mostrarem o maior poder de quem operava: pois quem curara um tal, não lhe era impossível curar muitos outros. Contudo, aqui não se demonstra dissonância: com efeito, não disseram que era um só; pois se o tivessem dito pareceriam contradizer Mateus. Habitavam, porém, nos sepulcros os demônios, querendo introduzir em muitos uma doutrina errônea, que as almas dos que falecem se convertiam em demônios.
+
+@trecho Gregório de Nissa
+Preparara-se, porém, o bando dos demônios para resistir ao poder divino. Quando, porém, se aproximava aquele que tem poder sobre tudo, exclamam o seu eminente poder; por isso se segue: Vendo, porém, Jesus de longe, correu, e adorou-o, e, gritando em alta voz, disse: Que há entre mim e ti, Jesus Filho de Deus altíssimo?
+
+@trecho Cirilo
+Vê o demônio dividido por uma dupla paixão, audácia e temor: resiste, e suplica: como que intentando alguma questão, quer saber o que há de comum entre ele e Jesus; como se dissesse: Por que causa me expulsas dos homens, sendo eles meus?
+
+@trecho Beda | cap. 21 sobre Marcos, sobre: Que há entre mim e ti, Jesus?
+Que impiedade é, porém, a dos judeus, dizer que expulsou os demônios pelo príncipe dos demônios aquele a quem os próprios demônios confessam nada ter em comum consigo?
+
+@trecho Cirilo
+Em seguida, suplicando, acrescenta: Conjuro-te por Deus, que não me atormentes: reputava, com efeito, a expulsão um tormento; ou também era atormentado invisivelmente.
+
+@trecho Crisóstomo | hom. 29 sobre Mateus, sobre: Vieste antes do tempo para perder
+Embora, com efeito, os demônios sejam maus, sabem contudo que, por causa dos pecados, os espera por fim alguma pena: porque, porém, ainda não lhes tinha chegado o tempo da pena última, conheciam-no firmissimamente; sobretudo quando lhes fora permitido misturar-se aos homens. Mas porque Cristo os surpreendera cometendo tão grandes males, pensavam que, por causa do excesso das ações, não esperariam de modo algum o último tempo do castigo; por isso suplicam que não sejam atormentados.
+
+@trecho Beda | cap. 21 sobre Marcos, sobre: Conjuro-te que não me atormentes
+É grande tormento, com efeito, para o demônio cessar de lesar o homem; e larga tanto mais gravemente quanto possui mais duramente: com efeito, segue-se: Dizia-lhe, com efeito: Sai, espírito imundo, deste homem.
+
+@trecho Cirilo
+Atenta para o poder inexpugnável de Cristo: abala satanás, para quem as palavras de Cristo são fogo e chama: segundo o que diz o Salmista em Sl 96: “Os montes derreteram-se diante da face de Deus,” isto é, os poderes sublimes e soberbos.
+
+@ligacao
+Segue-se: E interrogava-o: Qual é o teu nome?
+
+@trecho Teofilato | Mc 4, sobre: Qual é o teu nome?
+Interroga, de fato, o Senhor, não para que ele mesmo soubesse; mas para que os demais conheçam a multidão dos demônios que habitam.
+
+@trecho Crisóstomo
+Para que, se ele mesmo dissesse que são muitos, não se tornasse incrível. Quer, pois, que eles mesmos confessem que eram muitos: por isso se segue: E diz-lhe: Legião é o meu nome, porque somos muitos. Não diz um número determinado, mas a multidão: com efeito, não aproveita ao conhecimento a investigação do número.
+
+@trecho Beda | cap. 21 sobre Marcos, no mesmo lugar
+Confessada, porém, publicamente a peste que, furioso, suportava, o poder de quem cura aparece mais grato. Mas também os sacerdotes do nosso tempo, que pela graça do exorcismo sabem expulsar, costumam dizer que os pacientes não podem de outro modo ser curados, a não ser que, quanto puderem saber, tudo o que dos espíritos imundos, pela vista, pelo ouvido, pelo gosto, pelo tato, ou por qualquer outro sentido do corpo ou da alma, velando ou dormindo, tiverem suportado, o exponham abertamente confessando.
+
+@ligacao
+Segue-se: E rogava-lhe muito que não o expulsasse para fora da região.
+
+@trecho Crisóstomo
+Ou, como diz Lucas, para o abismo; abismo, com efeito, é a separação deste mundo: pois os demônios merecem ser mandados às trevas exteriores, preparadas para o diabo e para os seus anjos. Isto, porém, Cristo podia fazer; permitiu contudo que eles estivessem nesta terra, para que a ausência do tentador não privasse os homens da coroa da vitória.
+
+@trecho Teofilato | Mc 5, sobre: Manda-nos aos porcos
+E para que, combatendo conosco, nos façam mais peritos.
+
+@ligacao
+Segue-se: Havia ali, porém, junto ao monte, uma grande manada de porcos pastando.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 24
+O que aqui diz Marcos, que a manada estava em torno dos montes, e Lucas, porém, no monte, em nada repugna: pois a manada de porcos foi tão grande que parte dela estava no monte, e parte em torno do monte.
+
+@ligacao
+Segue-se: E rogavam-lhe os espíritos, dizendo: Manda-nos aos porcos, para que entremos neles.
+
+@trecho Remígio | sobre Mateus
+Por isso, porém, entraram nos porcos não espontaneamente, mas pediram que lhes fosse concedido, para que se demonstrasse que não podem prejudicar os homens senão por permissão divina. Por isso, porém, não pediram ser mandados aos homens, porque viam que aquele por cujo poder eram atormentados trazia a forma humana; nem pediram que fossem mandados ao gado, porque, como animais limpos, eram oferecidos no templo de Deus. Pediram ser mandados aos porcos, porque nenhum animal é mais imundo que o porco, e os demônios sempre se deleitam em imundícies.
+
+@ligacao
+Segue-se: E concedeu-lhes logo Jesus.
+
+@trecho Beda | cap. 21 sobre Marcos
+Permitiu-o, de fato, para que pela morte dos porcos fosse proporcionada aos homens a ocasião de salvação.
+
+@trecho Crisóstomo | hom. 29 sobre Mateus
+Querendo mostrar a todos a fúria que os demônios têm contra os homens, e que muito piores coisas quereriam infligir aos homens, se pudessem não impedidos pelo poder divino. E porque a sua piedade não suportava que esta demonstração se fizesse nos homens, permitiu que eles entrassem nos porcos, para que neles se veja o poder e o furor dos demônios.
+
+@ligacao
+Segue-se: E, saindo, os espíritos imundos entraram nos porcos.
+
+@trecho Tito
+Tomaram, porém, a fuga os pastores, para não perecerem com os porcos, e infligiram tal terror aos cidadãos: por isso se segue: Os que, porém, os apascentavam, etc. A necessidade do dano levou-os ao Salvador: com efeito, frequentemente, quando Deus condena os homens nos bens possuídos, confere benefício às almas: por isso se segue: E vêm a Jesus, e veem aquele que era vexado pelo demônio, sentado, a saber, junto aos pés de quem obtivera a salvação, a quem antes nem as cadeias podiam conter; vestido e em são juízo, que continuamente estava nu: e ficaram estupefatos: por isso se segue, E temeram. Este milagre, pois, conhecem em parte pela vista, em parte pelas palavras: por isso se segue: E narraram-lhes os que tinham visto.
+
+@trecho Teofilato | Mc 5, pouco antes do meio
+Estupefatos, porém, pelo milagre que tinham ouvido, temeram, e por isso lhe rogam que se afaste dos seus limites, e é isto que se acrescenta: E começaram a rogar-lhe que se retirasse dos seus limites: pois temiam que alguma vez sofressem algo semelhante. Entristecidos, com efeito, pela perda dos porcos, recusam a presença do Salvador.
+
+@trecho Beda | cap. 21, a partir do meio
+Ou então, conscientes da sua própria fragilidade, julgavam-se indignos da presença do Senhor.
+
+@ligacao
+Segue-se: E, ao subir ele à barca, começou a suplicar-lhe aquele que fora vexado pelo demônio, que estivesse com ele.
+
+@trecho Teofilato | Mc 5, perto do meio
+Temia, com efeito, que alguma vez os demônios, encontrando-o, entrassem de novo nele. O Senhor, porém, manda-o de volta à sua casa, insinuando-lhe que, embora ele mesmo não estivesse presente, contudo o seu poder o guardaria; e também para que, curado, fosse útil aos outros: por isso se segue: E não o admitiu, mas disse-lhe: Vai para a tua casa, para os teus, e anuncia-lhes quanto o Senhor te fez, e teve misericórdia de ti. Vê a humildade do Salvador: não disse, Declara tudo o que te fiz, mas tudo o que o Senhor te fez: assim também tu, quando tiveres feito algo de bom, não o atribuas a ti, mas a Deus.
+
+@trecho Crisóstomo
+Embora, porém, aos outros sarados tenha mandado não dizer a ninguém, convenientemente contudo mandou a este que anuncie: porque toda aquela região, detida pelos demônios, permanecia sem Deus.
+
+@trecho Teofilato
+Ele mesmo, pois, começou a pregar, e todos se admiram; e é isto que se segue: E começou a pregar.
+
+@trecho Beda | no lugar citado, cap. 21
+Misticamente, porém, Gerasa, ou Gergese, como alguns leem, interpreta-se o que expulsa o colono, ou forasteiro que se aproxima: porque o povo dos gentios repeliu do coração o inimigo, e o que estava longe tornou-se próximo.
+
+@trecho Jerônimo | no início do Comentário ao cap. 5 de Marcos
+Este endemoninhado, porém, é o povo desesperadíssimo dos gentios, não preso nem pela lei da natureza, nem pela de Deus, nem pelo temor humano.
+
+@trecho Beda | cap. 21, a partir do início
+Habitava nos sepulcros, porque se deleitava nas obras mortas, isto é, nos pecados: sempre de noite e de dia se enfurecia, porque nas prosperidades e nas adversidades não cessava de servir aos espíritos malignos; mas pela fealdade das obras como que jazia nos sepulcros, pelo fausto da soberba vagava nos montes, pelas palavras de duríssima infidelidade como que se cortava com pedras. Diz, porém, Legião é o meu nome, porque o povo dos gentios estava sujeito a diversos cultos de idolatria. O fato, porém, de os espíritos imundos, saindo do homem, entrarem nos porcos, que precipitam no mar significa que, libertado o povo dos gentios da condenação dos demônios, os que não quiseram crer em Cristo praticam em lugares ocultos ritos sacrílegos.
+
+@trecho Teofilato | Mc 5, sobre: Manda-nos aos porcos
+Ou então, por isto se significa que os demônios entram nos homens que vivem à maneira dos porcos e se revolvem no lodaçal dos prazeres; e os precipitam pelo precipício da perdição no mar desta vida, e são sufocados.
+
+@trecho Jerônimo | Mc 5, sobre: Cujo nome é Legião
+Ou então, são sufocados no inferno sem consideração de misericórdia, pelo ímpeto de uma morte prematura; dos quais fogem muitos, porque, açoitado o tolo, o sábio fica mais prudente.
+
+@trecho Beda | cap. 21, pouco antes do fim
+O fato, porém, de o Senhor não ter admitido quem queria estar com ele significa que cada um entenda que, depois da remissão dos pecados, lhe cabe entrar na consciência boa, e servir ao Evangelho em prol da salvação dos outros, para que depois repouse com Cristo.
+
+@trecho Gregório | Morais, liv. 7
+Quando, com efeito, percebemos algo do conhecimento divino, por pouco que seja, já não queremos voltar às coisas humanas, buscando a quietude da contemplação; mas o Senhor manda que a mente primeiro sue na obra, e depois deva ser refeita pela contemplação.
+
+@trecho Jerônimo | Mc 5, no lugar citado
+O homem curado, porém, pregava na Decápole, enquanto agora os judeus se convertem do reino romano, os que dependem apenas da letra do decálogo,
+
+@secao 2 | Vulgata Mc 5,21-34 | atual Mc 5,21-34 | Parma p. 363 (Evangelho), p. 365–366 (comentário)
+@evangelho
+E, ao subir Jesus de novo na barca para o outro lado do estreito, reuniu-se junto a ele uma grande multidão, e estava à beira do mar. E veio um dos chefes da sinagoga, de nome Jairo, e, vendo-o, prostrou-se aos seus pés, e rogava-lhe muito, dizendo: Que a minha filha está nas últimas, vem, impõe a tua mão sobre ela, para que seja salva, e viva. E foi com ele, e seguia-o uma grande multidão, e apertavam-no. E uma mulher que estava com fluxo de sangue havia doze anos, e tinha sofrido muito de muitos médicos, e gastara tudo o que era seu, e nada tinha aproveitado, mas antes estava pior, tendo ouvido falar de Jesus, veio por trás na multidão, e tocou a sua veste. Dizia, com efeito: Que se ao menos tocar a sua veste, serei salva. E logo secou-se a fonte do seu sangue, e sentiu no corpo que estava curada da chaga. E logo Jesus, conhecendo em si mesmo o poder que saíra dele, voltando-se para a multidão, dizia: Quem tocou as minhas vestes? E diziam-lhe os seus discípulos: Vês a multidão que te aperta, e dizes: Quem me tocou? E olhava em volta para ver aquela que o tinha feito. A mulher, porém, temendo e tremendo, sabendo o que se fizera nela, veio, e prostrou-se diante dele, e disse toda a verdade. Jesus, porém, disse-lhe: Filha, a tua fé te fez salva: vai em paz, e fica sã da tua chaga.
+
+@trecho Teofilato | Mc 5, depois do meio do Comentário
+Depois do milagre do endemoninhado, o Senhor opera outro milagre, ressuscitando, a saber, a filha do chefe da sinagoga; passando à narração desse milagre, o evangelista diz: E, ao subir Jesus na barca, de novo para o outro lado do estreito.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 28
+Deve-se entender, porém, que o que se acrescenta sobre a filha do chefe da sinagoga aconteceu quando Jesus subira de novo na barca para o outro lado do estreito; mas quanto depois, não aparece: com efeito, se não tivesse havido intervalo, não haveria quando acontecesse o que Mateus narra do banquete da sua casa; depois do qual fato nada mais se segue imediatamente senão aquilo da filha do chefe da sinagoga: assim, com efeito, ele mesmo encadeou, para que a própria passagem indique claramente que se narra em seguida o que em seguida aconteceu.
+
+@ligacao
+Segue-se: E veio um dos chefes da sinagoga, de nome Jairo.
+
+@trecho Crisóstomo
+Pôs o nome por causa dos judeus que então havia, para que o nome se tornasse demonstrativo do milagre. Segue-se: E, vendo-o, prostrou-se aos seus pés, e rogava-lhe muito, dizendo: Que a minha filha está nas últimas. E de fato, Mateus narra que o chefe da sinagoga anunciou que a menina morrera; Marcos, porém, que estava gravemente enferma, mas depois foi anunciado ao chefe da sinagoga, com quem o Senhor devia ir, que a menina estava morta. Mateus, pois, significa semelhantemente a mesma coisa, a saber, que ressuscitou uma morta, dizendo, por brevidade, que ela falecera, a qual consta ter sido ressuscitada morta.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 28
+Atende, com efeito, não às palavras do pai sobre a filha, mas, o que é o mais importante, à vontade: com efeito, desesperara de tal modo que antes queria que ela revivesse, não crendo que pudesse ser encontrada viva aquela que deixara moribunda.
+
+@trecho Teofilato | Mc 5, a partir do meio do Comentário
+Foi, porém, este homem em parte fiel, enquanto caiu aos pés de Jesus, enquanto, porém, suplica que venha, não mostra ter a fé que convinha ter. Convinha, com efeito, dizer: Dize uma palavra, e minha filha será curada.
+
+@ligacao
+Segue-se: E foi com ele, e seguia-o uma grande multidão, e apertava-o: e uma mulher que estava com fluxo de sangue havia doze anos... veio por trás na multidão.
+
+@trecho Crisóstomo
+Esta mulher, famosa e conhecida de todos, por isso não ousava aproximar-se do Salvador publicamente, nem vir diante dele, porque segundo a Lei era imunda; por isso tocou por trás, e não pela frente, porque nem isto ousava fazer, nem sequer tocou a veste, mas a orla das vestes. Não foi, porém, a orla, mas o pensamento dela que a fez salva.
+
+@ligacao
+Segue-se: Dizia, com efeito: Que se ao menos tocar as suas vestes, serei salva.
+
+@trecho Teofilato | Mc 5, a partir do meio
+Fidelíssima é, de fato, esta mulher, que esperou a cura das orlas, por isso consegue a saúde: por isso se segue: E logo, secou-se a fonte do seu sangue, e sentiu no corpo que estava curada da chaga.
+
+@trecho Crisóstomo
+Aos que tocam Cristo com fé, os poderes são dados com a sua vontade: por isso se segue: E logo Jesus, conhecendo em si mesmo o poder que saíra dele, voltando-se para a multidão, dizia: Quem tocou as minhas vestes? Os poderes do Salvador saem dele, de fato, não localmente nem corporalmente, deixando-o de algum modo: com efeito, sendo incorporais, saem para os outros, e são dados a outros, e contudo não estão fora dele de quem se diz saírem; como as ciências, que pelo doutor são dadas aos que aprendem. Diz, pois: Conhecendo em si mesmo o poder que saíra dele: para que entendesses que, ele sabendo, e não ignorando, a mulher recebeu a salvação. Interrogava, porém, Quem me tocou? embora soubesse quem tocava, para manifestar a mulher que vinha, e tornar pública a sua fé, e para que o poder da obra miraculosa não seja entregue ao esquecimento. Segue-se: E diziam-lhe os seus discípulos: Vês a multidão que te aperta, e dizes, Quem me tocou? Perguntara, porém, o Senhor, Quem me tocou? isto é, pelo pensamento e pela fé: com efeito, as multidões que apertam não me tocam, porque não se aproximam com o pensamento e a fé.
+
+@ligacao
+Segue-se: E olhava em volta para ver aquela que o tinha feito.
+
+@trecho Teofilato | Mc 5, a partir do meio do Comentário
+Queria, com efeito, o Senhor manifestar a mulher, primeiro para aprovar a fé da mulher; depois para provocar à confiança o chefe da sinagoga, porque assim a sua filha seria curada; e ao mesmo tempo para livrar a mulher do temor: pois a mulher temia, porque furtara a saúde: por isso se segue: A mulher, porém, temendo e tremendo, sabendo o que se fizera nela, veio, e prostrou-se diante dele, e disse-lhe toda a verdade.
+
+@trecho Beda | cap. 22 sobre Marcos, pouco antes do meio
+Eis aonde tendia a interrogação: para que, a saber, a mulher confesse a verdade da sua longa infidelidade, da súbita credulidade e da cura: e assim ela mesma é confirmada na fé, e dá aos outros exemplo. Segue-se: Ele, porém, disse-lhe: Filha, a tua fé te fez salva: vai em paz, e fica sã da tua chaga. Não disse, A tua fé te fará salva, mas te fez salva, como se dissesse: Pelo fato de teres crido, já foste feita salva.
+
+@trecho Crisóstomo
+Chama-a, porém, filha, salva em razão da fé: com efeito, a fé de Cristo dá a filiação de Deus.
+
+@trecho Teofilato | Mc 5, a partir do meio do Comentário
+Diz-lhe, porém: Vai em paz, isto é, em repouso; como se dissesse: Vai, repousa, porque até agora estiveste em angústias e perturbações.
+
+@trecho Crisóstomo
+Ou então, diz: Vai em paz, enviando-a ao fim dos bens: com efeito, em paz habita Deus; para que saiba que não só foi curada no corpo, mas também purificada das causas da paixão corporal, isto é, dos pecados.
+
+@trecho Jerônimo | Mc 5, perto do meio do Comentário
+Misticamente, porém, depois do que foi dito vem Jairo, chefe da sinagoga: porque “quando tiver entrado a plenitude dos gentios, então todo Israel será salvo:” Rm 11, Jairo interpreta-se que ilumina, ou iluminado; isto é, o povo judaico, deposta a sombra da letra, iluminado e esclarecido pelo espírito, prostrando-se aos pés do Verbo, isto é, humilhando-se diante da encarnação de Jesus, roga pela filha; porque quem vive para si faz viver os outros. Abraão também, e Moisés e Samuel rogam pelo povo morto; e Jesus segue as suas preces.
+
+@trecho Beda | cap. 22 sobre Marcos, entre o início e o meio
+Indo o Senhor à menina que devia ser curada, é apertado pela multidão: porque, dando à gente judaica avisos salutares, foi sobrecarregado pelo costume nocivo dos povos carnais. A mulher, porém, com fluxo de sangue, mas curada pelo Senhor, é a Igreja, congregada dos gentios: com efeito, o fluxo de sangue pode ser entendido com razão tanto da poluição da idolatria como do que se faz pelo deleite da carne e do sangue. Mas enquanto o Verbo de Deus decidia salvar a Judeia, o povo dos gentios, com esperança certa, tomou antecipadamente a salvação preparada e prometida a outros.
+
+@trecho Teofilato | Mc 5, a partir do meio do Comentário
+Ou então, pela mulher, que era hemorroíssa, entendas a natureza humana: pois fluía o pecado, que, matando a alma, derramou como que o sangue das nossas almas. Esta não pôde ser curada por muitos médicos, os sábios, digo, deste mundo, e da Lei e dos profetas: logo que tocou a orla de Cristo, isto é, a sua carne, foi curada: com efeito, quem crê que o Filho de Deus se encarnou, este é o que toca a orla das vestes.
+
+@trecho Beda | cap. 22 sobre Marcos, pouco antes do meio
+Por isso uma só mulher crente toca o Senhor, a multidão aperta: porque aquele que é sobrecarregado por diversas heresias ou por costumes perversos só pelo coração da Igreja católica é venerado fielmente. Veio, porém, a Igreja dos gentios por trás: porque, não vendo o Senhor presente na carne, cumpridos já os mistérios da sua encarnação, chegou à graça da sua fé; e assim, enquanto mereceu ser salva dos pecados pela participação dos sacramentos dele, como que pelo toque das suas vestes, secou a fonte do seu sangue. Olhava em volta, porém, o Senhor para ver aquela que o tinha feito: porque todos os que merecem ser salvos, julga-os dignos com o seu olhar e com a sua misericórdia.
+
+@secao 3 | Vulgata Mc 5,35-43 | atual Mc 5,35-43 | Parma p. 363 (Evangelho), p. 366–368 (comentário)
+@evangelho
+Ainda ele falando, vêm mensageiros ao chefe da sinagoga, dizendo: Que a tua filha morreu, por que ainda incomodas o Mestre? Jesus, porém, ouvida a palavra que diziam, disse ao chefe da sinagoga: Não temas, crê somente. E não admite que ninguém o siga, senão Pedro, e Tiago, e João, irmão de Tiago. E vêm à casa do chefe da sinagoga, e veem o tumulto, e os que choram, gemendo muito. E, entrando, disse-lhes: Por que vos perturbais e chorais? A menina não está morta, mas dorme. E zombavam dele. Ele, porém, expulsos todos, toma consigo o pai e a mãe da menina, e os que estavam com ele, e entram onde a menina estava deitada, e, tomando a mão da menina, diz-lhe, Thabitha cumi; que é interpretado, Menina, eu te digo, levanta-te. E logo se levantou a menina, e andava. Tinha, porém, doze anos. E ficaram estupefatos com grande estupor. E mandou-lhes veementemente que ninguém o soubesse. E mandou que lhe dessem de comer.
+
+@trecho Teofilato | Mc 5, não longe do fim
+Os que estavam em torno do chefe da sinagoga acreditavam que Cristo era um dos profetas, e por isso julgavam que devia ser rogado para que, vindo, orasse sobre a menina; mas porque a menina já expirara, julgavam que não devia ser rogado: e por isso se diz: Ainda ele falando, vêm ao chefe da sinagoga, dizendo: Que a tua filha morreu, por que ainda incomoda o Mestre? Mas o próprio Senhor induz o pai a confessar: pois se segue: Não temas: crê somente.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 28
+Não se lê que ele tenha consentido com os seus, que anunciavam e proibiam que o mestre já viesse; e por isso, pelo que o Senhor lhe disse, Não temas, crê, não repreendeu um desconfiado, mas confirmou mais robustamente um crente. Se, porém, o evangelista tivesse mencionado que o chefe da sinagoga disse o que os seus, vindos de casa, disseram, que Jesus já não fosse incomodado, repugnariam ao seu pensamento as palavras que Mateus pôs, que ele dissera, a saber, que a menina estava morta.
+
+@ligacao
+Segue-se: E não admite que ninguém o siga, senão Pedro, e Tiago, e João, irmão de Tiago.
+
+@trecho Teofilato | Mc 5, pouco antes do fim do Comentário
+Com efeito, o humilde Cristo não quis operar algo para ostentação.
+
+@ligacao
+Segue-se: E vêm à casa do chefe da sinagoga, e veem o tumulto e os que choram e gemem muito.
+
+@trecho Crisóstomo
+Ele, porém, manda não lamentar aos gritos, como se a menina não estivesse morta, mas dormindo: por isso se segue: E, entrando, disse: Por que vos perturbais e chorais? A menina não está morta, mas dorme.
+
+@trecho Jerônimo | Mc 5, perto do fim do Comentário
+Ao chefe da sinagoga diz-se: A tua filha morreu; Jesus, porém, disse: Não está morta, mas dorme. Ambas as coisas são verdadeiras; como se dissesse: Morta é para vós, para mim dorme.
+
+@trecho Beda | cap. 22 sobre Marcos, a partir do meio
+Para os homens, com efeito, estava morta, os quais não tinham podido ressuscitá-la; para Deus dormia, em cuja disposição tanto a alma vivia como repousava a carne que devia ser ressuscitada. Daí prevaleceu entre os cristãos o costume de que os mortos, dos quais não se duvida que hão de ressurgir, sejam chamados dormentes.
+
+@ligacao
+Segue-se: E zombavam dele.
+
+@trecho Teofilato | Mc 5, perto do fim do Comentário
+Zombam dele, porém, como se não pudesse fazer mais nada; mas ele mesmo disputa contra eles mesmos, que o atestam, como se verdadeiramente tivesse ressuscitado uma morta; e por isso será miraculoso, se a ressuscitar.
+
+@trecho Beda | cap. 22 sobre Marcos, a partir do meio
+Porque, pois, preferiam zombar da palavra de quem ressuscita a crer nela, são com razão excluídos para fora, como indignos de ver o poder de quem ressuscita e o mistério de quem ressurge: por isso se segue: Ele, porém, expulsos todos, toma consigo o pai e a mãe da menina, etc.
+
+@trecho Crisóstomo
+Ou então, para tirar a ostentação, por isso não permite que todos estejam com ele; para ter, porém, depois testemunhas do poder divino, escolheu os três principais dos discípulos, e o pai e a mãe da menina, como mais necessários que todos. Com a mão, porém, e com a palavra vivifica a menina: por isso se segue: E, tomando a mão da menina, disse-lhe; Thabitha cumi, que é interpretado, Menina, eu te digo, levanta-te. A mão de Jesus, com efeito, sendo vivificadora, vivifica o corpo morto, a voz, porém, desperta a que jaz: por isso se segue: E logo se levantou a menina e andou.
+
+@trecho Jerônimo | O melhor modo de traduzir, um tanto antes do meio
+Acuse alguém o evangelista de mentira, porque, ao expor, acrescentou, Eu te digo; quando em hebraico Thabitha cumi significa só Menina, levanta-te. Mas, para que o tornasse mais enfático, e exprimisse o sentido de quem chama e de quem manda, acrescenta: Eu te digo, levanta-te.
+
+@ligacao
+Segue-se: Tinha, porém, doze anos.
+
+@trecho Glosa
+O evangelista acrescenta isto para mostrar que a menina era de tal idade que podia andar. No seu andar mostra-se que foi não só ressuscitada, mas também perfeitamente curada.
+
+@ligacao
+Segue-se: E ficaram estupefatos com grande estupor: e mandou-lhes veementemente que ninguém o soubesse; e mandou que lhe dessem de comer.
+
+@trecho Crisóstomo
+Para demonstrar que a ressuscitou verdadeiramente e não segundo a fantasia.
+
+@trecho Beda | cap. 22 sobre Marcos, no meio
+Misticamente, porém, curada a mulher do fluxo de sangue, logo se anuncia morta a filha do chefe da sinagoga: porque, enquanto a Igreja dos gentios, purificada da mancha dos vícios, e, pelo mérito da fé, foi chamada filha, logo a sinagoga se desfez pelo zelo da perfídia e da inveja ao mesmo tempo: da perfídia, de fato, porque não quis crer em Cristo; da inveja, porém, porque se doeu de a Igreja crer. E o que diziam os mensageiros ao chefe da sinagoga, Por que ainda incomodas o mestre? hoje é dito por aqueles que veem o estado da sinagoga abandonado por Deus, de modo que não creem que possa ser restaurado: e por isso julgam que não se deve suplicar pela ressurreição dela. Mas se o chefe da sinagoga, isto é, a assembleia dos doutores da Lei, quiser crer, também a sinagoga a ele sujeita será salva. Porque, porém, a sinagoga perdeu a alegria da habitação do Senhor pelo mérito da infidelidade, jaz morta como que entre os que choram e gemem. Tomando, porém, a mão da menina, o Senhor a ressuscitou: porque, se antes não forem purificadas as mãos dos judeus, que estão cheias de sangue, a sinagoga morta não ressurgirá. Na cura, porém, da mulher hemorroíssa e na ressurreição da menina, mostra-se a salvação do gênero humano, que foi assim dispensada pelo Senhor: para que primeiro alguns de Israel viessem à fé, depois entrasse a plenitude dos gentios, e assim todo Israel fosse salvo. A menina era de doze anos, e a mulher padecera doze anos: porque os pecados dos que não creem apareceram no início da fé dos que creem: por isso se diz em Gn 15: “Abraão creu em Deus, e foi-lhe imputado como justiça.”
+
+@trecho Gregório | Morais, liv. 4, cap. 29 (sobre o passo: “Por que fui recebido nos joelhos, amamentado nos seios?” cap. 25 nos exemplares novos)
+Moralmente, porém, o nosso Redentor ressuscita a menina em casa, o jovem, porém, fora da porta, e a Lázaro no sepulcro; ainda, de fato, na casa jaz morto o que se oculta no pecado; já é conduzido para fora da porta aquele cuja iniquidade se revela até a demência da perpetração pública; é premido, porém, pelo montão da sepultura aquele que, pela perpetração da maldade, mesmo pelo uso do costume, é oprimido e agravado.
+
+@trecho Beda | cap. 22, um tanto antes do fim
+E deve-se notar que as faltas mais leves e cotidianas podem ser curadas pelo remédio de uma penitência mais leve: por isso o Senhor ressuscita com voz facílima a menina que jazia no aposento, dizendo, Menina, levanta-te; mas, para que o morto de quatro dias pudesse sair dos cárceres do sepulcro, fremiu no espírito, perturbou-se a si mesmo, derramou lágrimas. Quanto mais grave, pois, é a morte da alma, tanto mais é necessário que o fervor do penitente insista. Mas isto também se deve notar, que o pecado público precisa de remédio público: por isso Lázaro, chamado do monumento, tornou-se notório aos povos; os pecados leves, porém, podem ser apagados por penitência secreta: por isso a menina, jazendo na casa, levanta-se com poucas testemunhas, e a elas se manda que a ninguém o manifestem. A multidão também é expulsa para fora, para que a menina seja ressuscitada: porque, se antes não for expulsa dos recessos do coração a multidão dos cuidados seculares, a alma que jaz morta por dentro não ressurge. Bem, porém, se levantou e anda: porque a alma ressuscitada dos pecados não só deve levantar-se das imundícies dos crimes, mas também progredir “nas boas obras, e logo é necessário que se sacie com o pão celeste, feita partícipe, a saber, da palavra divina e do altar.

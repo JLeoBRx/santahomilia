@@ -1,0 +1,213 @@
+{
+ "_leia": "Correções da divisão em trechos do texto latino de trabalho, feitas depois do encerramento da Etapa 1 com a autorização do responsável («Corrigir os blocos agora», 24/12/2026; tarefa 1-05). colacao_marcos.py gerar aplica cada uma ao texto gerado (o «antes» tem de estar uma vez só no capítulo) antes de gravar latim/mcNN.txt. Nenhuma muda palavra do texto, salvo S01, S13 e S14, que repõem uma palavra que as edições trazem e a votação perdeu. As correções S16 a S22 vêm da tarefa 1-07 (24/12/2026, com a autorização do responsável, «Aprovar os três»): defeitos da divisão e duas palavras perdidas no fim de uma seção, achados pelo revisor na revisão do ciclo 2 da tradução e vistos na imagem de Parma; S16 e S22 repõem a palavra que a votação tinha e a divisão perdeu. As correções S23 a S25 vêm da revisão do ciclo 3 da tradução (24/12/2026), pela regra permanente D6 (o responsável, «Aprovar os três»): duas quebras de parágrafo no meio da frase em mc07, a palavra «est.» perdida no fim da seção 3 de mc10, vistos na imagem de Parma.",
+ "correcoes": [
+  {
+   "id": "S01",
+   "capitulo": 1,
+   "tipo": "juntar e palavra",
+   "antes": "ac elongationem\n\n@ligacao\nDeo, et quia",
+   "depois": "ac elongationem a Deo, et quia",
+   "evidencia": "A «ligação» é a continuação da frase de Crisóstomo («propter impietatem, ac elongationem a Deo, et quia omnibus immundis… se immiscet»), cortada pela ferramenta num recuo do meio da frase. A preposição «à» de Parma («eiongationem à Deo» no OCR novo, p. 343; «elongalionen» a Deo» no OCR do archive.org) caiu na votação; Vivès e Turim: «elongationem a Deo»."
+  },
+  {
+   "id": "S02",
+   "capitulo": 1,
+   "tipo": "dividir",
+   "antes": "credentium populorum, Theophylactus (parum a fine Com. in 1 cap. Marc.). Lep",
+   "depois": "credentium populorum,\n\n@trecho Theophylactus | (parum a fine Com. in 1 cap. Marc.).\nLep",
+   "evidencia": "Atribuição a Teofilato dentro do trecho de Beda; a ferramenta só abre trecho depois de fim de frase, e Parma tem vírgula (OCR novo: «populorum, Turoenvuacrus»; Vivès: «populorum, Theophylactus, parum a fine…»; Turim: «populorum. Theophylactus»). A vírgula fica como Parma a imprime."
+  },
+  {
+   "id": "S03",
+   "capitulo": 2,
+   "tipo": "dividir",
+   "antes": "coram omnibus, Chrysostomus. Prius autem",
+   "depois": "coram omnibus,\n\n@trecho Chrysostomus\nPrius autem",
+   "evidencia": "Atribuição a Crisóstomo dentro do trecho de Beda (OCR do archive.org: «coram omnibus, Chrysostomus. Prius autem»; Turim: «coram omnibus. Chrysostomus. Prius autem»). A vírgula fica como a votação a deu."
+  },
+  {
+   "id": "S04",
+   "capitulo": 2,
+   "tipo": "dividir",
+   "antes": "docebat eos, Theophylactus (Marc. 2, a medio). Vel post",
+   "depois": "docebat eos,\n\n@trecho Theophylactus | (Marc. 2, a medio).\nVel post",
+   "evidencia": "Atribuição a Teofilato dentro do trecho de Beda (Vivès: «docebat eos, Theophylactus»; Turim: «docebat eos, Theophylactus»; as duas leituras de Parma, sem sinal antes do nome)."
+  },
+  {
+   "id": "S05",
+   "capitulo": 6,
+   "tipo": "dividir",
+   "antes": "unus ex Prophetis, Chrysostomus. Mihi quidem",
+   "depois": "unus ex Prophetis,\n\n@trecho Chrysostomus\nMihi quidem",
+   "evidencia": "Atribuição a Crisóstomo dentro do trecho de Teofilato (Turim: «unus ex Prophetis. Chrysostomus. Mihi quidem videtur»)."
+  },
+  {
+   "id": "S06",
+   "capitulo": 9,
+   "tipo": "dividir",
+   "antes": "omnium minister, Hieronymus. Ubi notandum",
+   "depois": "omnium minister,\n\n@trecho Hieronymus\nUbi notandum",
+   "evidencia": "Atribuição a Jerônimo dentro do trecho de Beda (Turim: «omnium minister. Hieronymus. Ubi notandum»)."
+  },
+  {
+   "id": "S07",
+   "capitulo": 10,
+   "tipo": "dividir",
+   "antes": "in regnum Dei introibunt Theophylactus (super Difficile est divites intrare). Non hoc dicit",
+   "depois": "in regnum Dei introibunt\n\n@trecho Theophylactus | (super Difficile est divites intrare).\nNon hoc dicit",
+   "evidencia": "Atribuição a Teofilato no meio do parágrafo «Sequitur: …» (Turim: «introibunt ! Theophylactus (super Difficile est divites intrare)»; OCR novo de Parma: «introibunt/ 'Twgornvuacres»). O ponto de exclamação de Parma e de Turim, perdido na votação, não é reposto: a correção é só da divisão."
+  },
+  {
+   "id": "S08",
+   "capitulo": 10,
+   "tipo": "ligação",
+   "antes": "accendit.\n\nSequitur: Et circumspiciens",
+   "depois": "accendit.\n\n@ligacao\nSequitur: Et circumspiciens",
+   "evidencia": "Com S07, o parágrafo «Sequitur: Et circumspiciens…» fica sem autor: é do compilador (ligação), como os outros parágrafos que começam por «Sequitur», e não de Crisóstomo. Parma abre parágrafo ali (recuo no OCR novo, mantido pela divisão como linha vazia dentro do trecho)."
+  },
+  {
+   "id": "S09",
+   "capitulo": 15,
+   "tipo": "dividir",
+   "antes": "dicens, Eli, Eli Hieronymus (super Et hora nona). Nona hora",
+   "depois": "dicens, Eli, Eli\n\n@trecho Hieronymus | (super Et hora nona).\nNona hora",
+   "evidencia": "Atribuição a Jerônimo no meio da ligação (OCR do archive.org: «Eli, Eli (1) Hieronymus (super Et hora nona). Nona hora invenitur»; a chamada (1) é de uma nota dos editores, tirada na Etapa 1)."
+  },
+  {
+   "id": "S10",
+   "capitulo": 15,
+   "tipo": "dividir",
+   "antes": "caelum aperitur, Theophylactus. Scissum est",
+   "depois": "caelum aperitur,\n\n@trecho Theophylactus\nScissum est",
+   "evidencia": "Atribuição a Teofilato dentro do trecho de Jerônimo (Vivès: «coelum aperitur. Theophylactus. Scissum est etiam velum»; Turim: «caelum aperitur. Theophylactus. Scissum est»)."
+  },
+  {
+   "id": "S11",
+   "capitulo": 7,
+   "tipo": "juntar",
+   "antes": "a pio virtutis opere\n\n@ligacao\ncessare, quando",
+   "depois": "a pio virtutis opere cessare, quando",
+   "evidencia": "A «ligação» é a continuação da frase do trecho anterior («nec tamen a pio virtutis opere cessare, quando…»; Turim: «a pio virtutis opere cessare, quando hoc fieri vel»), cortada num recuo do meio da frase."
+  },
+  {
+   "id": "S12",
+   "capitulo": 12,
+   "tipo": "juntar",
+   "antes": "Psal. 4,\n\n@ligacao\nnon Caesaris.",
+   "depois": "Psal. 4, non Caesaris.",
+   "evidencia": "A «ligação» é o fim da frase do trecho anterior (Vivès: «Psal. iv, non Caesaris. Theophylactus»; Turim: «Psal. 4, non Cesaris, Theophylactus»)."
+  },
+  {
+   "id": "S13",
+   "capitulo": 7,
+   "tipo": "palavra",
+   "antes": "testam. (cap. 77).\nautem voluit",
+   "depois": "testam. (cap. 77).\nSi autem voluit",
+   "evidencia": "A primeira palavra do trecho de Agostinho caiu na divisão (Vivès: «cap. lxxxvii. Si autem voluit»; Turim: «cap. 77 Si autem voluit»). Não conferida nas leituras de Parma, que não trazem o lugar legível."
+  },
+  {
+   "id": "S14",
+   "capitulo": 14,
+   "tipo": "palavra",
+   "antes": "summi sacerdotes).\nprincipibus autem egressa",
+   "depois": "summi sacerdotes).\nA principibus autem egressa",
+   "evidencia": "A primeira palavra do trecho de Jerônimo caiu na votação: Parma imprime «À» (OCR novo: «À principibus»; OCR do archive.org: «A principibus»); Vivès e Turim: «A principibus»."
+  },
+  {
+   "id": "S15",
+   "capitulo": 7,
+   "tipo": "indicação",
+   "antes": "@trecho Hieronymus\nibidem). Pharisaeorum",
+   "depois": "@trecho Hieronymus | (ibidem).\nPharisaeorum",
+   "evidencia": "A indicação «(ibidem)» ficou no texto do trecho, sem o parêntese de abertura (OCR do archive.org: «Hieronymus ( ibidem ). Pharisaeorum»; Turim: «Hieronymus (ibidem). Phariseorum»)."
+  },
+  {
+   "id": "S16",
+   "capitulo": 3,
+   "tipo": "palavra",
+   "antes": "celebratur, ut\n\n@secao 4",
+   "depois": "celebratur, ut evitentur.\n\n@secao 4",
+   "evidencia": "Parma, p. 355 (imagem 371 do archive.org), vista na imagem: a seção 3 termina em «ideo in Ecclesia celebratur, ut evitentur.». A votação tem a palavra (as quatro leituras concordam), e a divisão a perdeu no fim da seção; Vivès e Turim «celebratur, ut evitentur.»."
+  },
+  {
+   "id": "S17",
+   "capitulo": 3,
+   "tipo": "indicação",
+   "antes": "@trecho Chrysostomus | ()\n(hom. 42 in Matth. a med.). Et quidem",
+   "depois": "@trecho Chrysostomus | (hom. 42 in Matth. a med.).\nEt quidem",
+   "evidencia": "Parma, p. 356 (imagem 372 do archive.org), vista na imagem: «Chrysostomus (6) (hom. 42 in Matth. a med.).». A chamada de nota «(6)» foi tirada e deixou «()» no lugar da indicação, que ficou no começo do texto do trecho."
+  },
+  {
+   "id": "S18",
+   "capitulo": 5,
+   "tipo": "indicação",
+   "antes": "@trecho Augustinus | de Concor.\nEvangel. (lib. 2, capit. 24). Quod hic",
+   "depois": "@trecho Augustinus | de Concor. Evangel. (lib. 2, capit. 24).\nQuod hic",
+   "evidencia": "Parma, p. 364 (imagem 380 do archive.org), vista na imagem: «Augustinus de Concor. Evangel. (lib. 2, capit. 24).», na mesma linha; a indicação ficou partida entre o cabeçalho e o texto do trecho."
+  },
+  {
+   "id": "S19",
+   "capitulo": 5,
+   "tipo": "juntar",
+   "antes": "in Decapoli, dum\n\na Romano nunc",
+   "depois": "in Decapoli, dum a Romano nunc",
+   "evidencia": "Parma, p. 365 (imagem 381 do archive.org), vista na imagem: «dum a Romano nunc regno Judaei convertuntur» segue na mesma frase, sem quebra de parágrafo; Turim também."
+  },
+  {
+   "id": "S20",
+   "capitulo": 6,
+   "tipo": "número da seção",
+   "antes": "hic a mortuis resurrexit. 4.",
+   "depois": "hic a mortuis resurrexit.",
+   "evidencia": "Parma, p. 368 (imagem 384 do archive.org), vista na imagem: o «4.» é o número da seção 4, que começa a seguir («4. Quod cum audisset Herodes…»); ficou no fim do Evangelho da seção 3. Vivès e Turim trazem o número no começo da seção seguinte."
+  },
+  {
+   "id": "S21",
+   "capitulo": 6,
+   "tipo": "dividir",
+   "antes": "ut suae fornicationi provideret, Remigius super Matth. Libidinosa",
+   "depois": "ut suae fornicationi provideret,\n\n@trecho Remigius | super Matth.\nLibidinosa",
+   "evidencia": "Parma, p. 371 (imagem 387 do archive.org), vista na imagem: «REMIGIUS super Matth.» em versalete, a atribuição de um trecho novo («Libidinosa enim voluntas…»); Vivès «Remigius, Super Matth.» e Turim «Remigius super Matth.» também a trazem."
+  },
+  {
+   "id": "S22",
+   "capitulo": 6,
+   "tipo": "palavra",
+   "antes": "reliquiae salvae\n\n@secao 7",
+   "depois": "reliquiae salvae fient.\n\n@secao 7",
+   "evidencia": "Parma, p. 374 (imagem 390 do archive.org), vista na imagem: a seção 6 termina em «quando ex Israel reliquiae salvae fient.». A votação tem a palavra, e a divisão a perdeu no fim da seção; o OCR do archive.org da mesma Parma e Turim «salvae fient.»."
+  },
+  {
+   "id": "S23",
+   "capitulo": 7,
+   "tipo": "juntar",
+   "antes": "gloriam quantum\n\npossent declinare",
+   "depois": "gloriam quantum possent declinare",
+   "evidencia": "Parma, p. 378 (imagem 394 do archive.org), vista na imagem: «gloriam quantum possent declinare» segue na mesma linha, sem quebra de parágrafo; a divisão partiu o trecho no meio da frase. Revisão do ciclo 3 da tradução (regra D6)."
+  },
+  {
+   "id": "S24",
+   "capitulo": 7,
+   "tipo": "juntar",
+   "antes": "immaculatorum mysteriorum\n\nDei. Si vero",
+   "depois": "immaculatorum mysteriorum Dei. Si vero",
+   "evidencia": "Parma, p. 379 (imagem 395 do archive.org), vista na imagem: «immaculatorum mysteriorum / Dei. Si vero» segue sem quebra de parágrafo; a divisão partiu o trecho no meio da frase. Revisão do ciclo 3 da tradução (regra D6)."
+  },
+  {
+   "id": "S25",
+   "capitulo": 10,
+   "tipo": "palavra",
+   "antes": "Hoc enim ridiculum\n\n@secao 4",
+   "depois": "Hoc enim ridiculum est.\n\n@secao 4",
+   "evidencia": "Parma, p. 399 (imagem 415 do archive.org), vista na imagem: a seção 3 termina em «Hoc enim ridiculum est.». A votação tem a palavra, e a divisão a perdeu no fim da seção; o OCR do archive.org da mesma Parma, Vivès e Turim «ridiculum est». Revisão do ciclo 3 da tradução (regra D6)."
+  },
+  {
+   "id": "S26",
+   "capitulo": 14,
+   "tipo": "número da seção",
+   "antes": "opportune traderet. 4",
+   "depois": "opportune traderet.",
+   "evidencia": "Parma, p. 419 (imagem 435 do archive.org), vista na imagem: o «4» é o número do lema seguinte («4. Et primo die azymorum»), que a divisão deixou no fim do Evangelho da seção 3. Revisão do ciclo 4 da tradução (regra D6)."
+  }
+ ]
+}

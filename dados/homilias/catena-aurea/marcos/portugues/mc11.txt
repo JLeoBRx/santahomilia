@@ -1,0 +1,271 @@
+@capitulo 11 | Parma p. 402–408
+@lingua pt-BR
+@original latim/mc11.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 4, 2026-12-24); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/mc11.json
+
+@secao 1 | Vulgata Mc 11,1-10 | atual Mc 11,1-10 | Parma p. 402–403 (Evangelho), p. 403–405 (comentário)
+@evangelho
+E, quando se aproximava de Jerusalém e de Betânia, junto ao monte das Oliveiras, envia dois dos seus discípulos, e diz-lhes: Ide ao povoado que está em frente de vós, e logo, entrando ali, achareis um jumentinho atado, sobre o qual ainda nenhum homem se sentou. Soltai-o e trazei-o. E se alguém vos disser, Que fazeis? dizei que é necessário ao Senhor; e sem demora o enviará para cá. E, indo, acharam o jumentinho atado diante da porta, fora, na encruzilhada, e soltam-no. E alguns dos que ali estavam diziam-lhes: Que fazeis, soltando o jumentinho? Eles disseram-lhes como Jesus lhes tinha ordenado; e lho deixaram, e levaram o jumentinho a Jesus, e põem-lhe as suas vestes, e sentou-se sobre ele. Muitos, porém, estenderam as suas vestes pelo caminho; outros, porém, cortavam ramos das árvores, e os estendiam pelo caminho. E os que iam adiante e os que seguiam clamavam dizendo: Hosana, bendito o que vem em nome do Senhor: bendito o reino do nosso pai Davi que vem: Hosana nas alturas.
+
+@trecho Crisóstomo | hom. 67 sobre Mateus
+Depois que o Senhor tinha dado prova suficiente do seu poder, e a cruz estava iminente às portas, já faz tudo com maior claridade, coisas que haviam de inflamar os adversários; e por isso, embora tenha subido muitas vezes antes a Jerusalém, nunca contudo com tanta excelência como agora.
+
+@trecho Teofilato | perto do início do Comentário ao cap. 11 de Marcos
+Para que, se quiserem, possam reconhecer a sua glória, e pelas profecias cumpridas a seu respeito soubessem que é verdadeiro Deus; se, porém, não quiserem, seria maior o seu julgamento, porque a tantos claros milagres não creram. O evangelista, descrevendo, pois, a claridade deste advento, diz: E, quando se aproximava de Jerusalém e de Betânia, junto ao monte das Oliveiras, envia dois dos seus discípulos.
+
+@trecho Beda | cap. 41 sobre Marcos
+Betânia é uma aldeiazinha, ou cidade, na encosta do monte das Oliveiras, onde Lázaro foi ressuscitado dos mortos. De que modo, porém, e para quê enviou os discípulos, mostra-o acrescentando: E diz-lhes: Ide ao povoado que está em frente de vós.
+
+@trecho Teofilato | pouco depois do início do Comentário
+Considera, porém, quantas coisas o Senhor predisse aos discípulos, a saber, que encontrariam o jumentinho: por isso se segue: E logo, entrando ali, achareis um jumentinho atado, sobre o qual ainda nenhum homem se sentou: soltai-o e trazei-o: e que seriam impedidos de o tomar: por isso se segue: E se alguém vos disser, Que fazeis? dizei que é necessário ao Senhor: e que, dito isto, lhes seria permitido tomá-lo: por isso se segue: E sem demora o enviará para cá. E, como o Senhor predissera, assim se cumpre: por isso se segue: E, indo, acharam o jumentinho atado diante da porta, fora, na encruzilhada, e soltam-no.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 66, antes do meio
+Mateus fala da jumenta e do jumentinho, os demais, porém, calam-se sobre a jumenta: onde, portanto, ambas as coisas podem entender-se feitas, não há nenhuma contradição, nem se um mencionasse uma, e outro outra; quanto menos se deve ficar perturbado, se um menciona uma e outro ambas?
+
+@ligacao
+Segue-se: E alguns dos que ali estavam diziam-lhes: Que fazeis, soltando o jumentinho? Eles disseram-lhes como Jesus lhes tinha ordenado, e lho deixaram, a saber, o jumentinho.
+
+@trecho Teofilato | no lugar citado
+Não o permitiriam, porém, se um poder divino não pesasse sobre eles, constrangendo-os; sobretudo porque, sendo camponeses e lavradores, permitiram que se levasse o jumentinho.
+
+@ligacao
+Segue-se: E levaram o jumentinho a Jesus, e põem-lhe as suas vestes; e sentou-se sobre ele.
+
+@trecho Crisóstomo | hom. 67 sobre Mateus
+Não, de fato, que fosse preciso ao Senhor ir do monte das Oliveiras até Jerusalém sobre o jumentinho, quando tinha percorrido a pé a Judeia e toda a Galileia; mas era sinal o que se fazia. Segue-se: Muitos, porém, estenderam as suas vestes pelo caminho. Pertence, porém, mais ao ornato e ao mistério do que à necessidade. Segue-se: E os que iam adiante e os que seguiam clamavam dizendo: Hosana, bendito o que vem em nome do Senhor. Com efeito, enquanto a multidão não se corrompeu, reconheceu o que era conveniente: por isso cada um honrou a Jesus segundo o seu próprio poder: donde, louvando-o, tomaram o hino levítico, dizendo, Hosana, que segundo alguns é o mesmo que salva-me; segundo outros, porém, o mesmo que hino. Julgo, porém, que o primeiro é mais verdadeiro: pois no Salmo 117 se lê: “Ó Senhor, salva-me:” o que em hebraico está escrito, “Hosana.”
+
+@trecho Beda | cap. 44 sobre Marcos
+Hosana é, porém, uma palavra hebraica composta de duas, uma corrompida e outra íntegra: salva, com efeito, ou salvífica diz-se entre eles hosy; anna, porém, é uma interjeição de quem suplica, como entre os latinos é heu, de quem se lamenta.
+
+@trecho Jerônimo | sobre: Outros, porém
+Hosana, pois, isto é, salva, dizem, para que os homens sejam salvos por aquele bendito, que vence e que vem em nome do Senhor, isto é, do seu Pai; porque o Filho recebeu o nome do Pai, e o Pai do Filho.
+
+@trecho Crisóstomo
+Assim, pois, dão glória a Deus, dizendo: Bendito o que vem em nome do Senhor. Bendizem também o reino de Cristo, dizendo: Bendito o reino do nosso pai Davi que vem.
+
+@trecho Teofilato | sobre: Em nome do Senhor
+Chamavam, porém, o reino de Davi reino de Cristo, e porque Cristo descendera da semente de Davi, e ao mesmo tempo porque Davi se interpreta mão forte: quem, com efeito, foi mão forte senão o Senhor, cuja mão operou tantos e tais milagres?
+
+@trecho Crisóstomo
+Donde também muitas vezes os profetas chamam Davi a Cristo, por causa da origem de Cristo a partir de Davi, segundo a carne.
+
+@trecho Beda | no lugar citado
+Lemos, porém, no Evangelho de João que, para que não o fizessem rei, fugiu para o monte. Agora, porém, quando ia padecer, veio a Jerusalém, não foge dos que o chamam rei, para ensinar abertamente que não era rei de um império temporal e terreno, mas eterno nos céus, e que chegaria ao reino pelo desprezo da morte. Deve-se notar, porém, quanta é a consonância da multidão com a voz de Gabriel, que diz em Lc 2: “O Senhor Deus lhe dará o trono de Davi seu pai:” a saber, para que a gente a quem Davi outrora ofereceu o governo de um reino temporal, essa ele mesmo a chamasse, com palavras e atos, ao reino celeste.
+
+@trecho Crisóstomo
+E além disso dão glória a Deus quando acrescentam: Hosana nas alturas; isto é, hino e glória seja ao Deus de todas as coisas, que está nas alturas.
+
+@trecho Jerônimo | sobre: Outros, porém, clamavam
+Ou então, hosana, isto é, salva, nas alturas e nas profundezas; isto é, para que os justos sejam edificados sobre a ruína dos anjos, e também os terrenos e subterrâneos sejam salvos. Misticamente, porém, o Senhor se aproxima de Jerusalém, que é visão de paz: na qual permanece fixa e imóvel a felicidade, que, segundo o Apóstolo, é de todos os crentes.
+
+@trecho Beda | cap. 41, perto do início
+Betânia, porém, diz-se casa da obediência: porque, ensinando a muitos antes da sua paixão, fez para si uma casa de obediência: e diz-se estar situada no monte das Oliveiras: porque conforta a Igreja com a unção dos carismas espirituais e a luz da ciência e da piedade. Enviou, porém, os discípulos ao povoado que estava em frente deles; isto é, destinou os doutores que, evangelizando, penetrassem os lugares incultos do orbe, como as muralhas de um povoado posto em frente.
+
+@trecho Jerônimo | sobre: Enviou dois
+Chamam-se dois a dois, e dois a dois são enviados os discípulos de Cristo: porque a caridade não subsiste com um só, como se diz em Ecl 4: “Ai do só.” Dois tiram os hebreus do Egito, dois carregam o cacho da terra santa, para que os superiores juntem sempre a obra e a ciência, e proclamem dois mandamentos das duas tábuas, e sejam lavados em duas fontes, e levem a arca do Senhor com dois varais, e conheçam a Deus entre dois Querubins, salmodiando com o espírito e com a mente.
+
+@trecho Teofilato | não longe do início do Comentário ao cap. 11 de Marcos
+Não lhe era, porém, necessário o jumentinho; mas procurou-o mostrando que devia transferir-se para o povo gentio.
+
+@trecho Beda | cap. 41, sobre o passo: Acharam o jumentinho atado
+O jumentinho da jumenta, petulante e livre, significa o povo das nações: sobre o qual ainda nenhum homem se sentou: porque nenhum dos doutores racionais tinha conferido, persuadindo coisas úteis, o freio da correção, pelo qual fosse constrangido ou a refrear a língua do mal ou a ir pelo caminho estreito da vida.
+
+@trecho Jerônimo | no lugar citado
+acharam, porém, o jumentinho atado diante da porta, fora, porque o povo gentio estava atado com os vínculos dos seus pecados diante da porta da fé, isto é, fora da Igreja.
+
+@trecho Ambrósio | sobre Lucas (liv. 9, não longe do início)
+Ou então, o acharam atado diante da porta: porque quem quer que está fora de Cristo está lá fora, no caminho; quem, porém, está em Cristo, não está lá fora. Na passagem, ou encruzilhada, acrescentou, onde não há posse certa de ninguém, nem manjedoura, nem alimentos, nem estábulo. Miserável servidão a de quem tem um direito incerto: tem, com efeito, mais senhores quem não tem um. Os estranhos atam para possuir, este solta para reter: sabe, com efeito, que os dons são mais fortes que os vínculos.
+
+@trecho Beda | cap. 41
+Ou então, com razão estava na encruzilhada, porque não tinha um caminho certo de vida e de fé, mas seguia, errante, as veredas, muitas e duvidosas, das seitas.
+
+@trecho Jerônimo | no lugar citado
+Ou então, na encruzilhada, isto é, na liberdade do arbítrio, duvidando entre a vida e a morte.
+
+@trecho Teofilato | no mesmo lugar
+Ou então, na encruzilhada, isto é, nesta vida. Foi, porém, solto pelos discípulos pelo batismo e pela fé.
+
+@trecho Jerônimo | no mesmo lugar
+Alguns, porém, diziam, Que fazeis? como se dissessem (Lc 7): “Quem pode perdoar os pecados?”
+
+@trecho Teofilato | no mesmo lugar
+Ou então, os que proibiam são os demônios, e os apóstolos foram mais fortes do que eles.
+
+@trecho Beda | cap. 41, sobre: Lho deixaram
+Ou então, os mestres dos erros, que resistiam aos doutores que vinham para a salvação dos gentios; mas depois que o poder da fé do Senhor apareceu aos que criam, livre das queixas dos adversários, o povo dos que criam era conduzido ao Senhor, a quem levaria no coração. As vestes, porém, dos apóstolos que lhe põem, podem entender-se ou como a doutrina das virtudes, ou como o discernimento das Escrituras, ou como as variedades das doutrinas eclesiásticas; com as quais cobrem os corações dos homens, antes nus e frios, a fim de que se tornem dignos de Cristo como cavaleiro.
+
+@trecho Jerônimo
+Ou então, põem as suas vestes; isto é, trazem a primeira estola da imortalidade pelos sacramentos do batismo. Sentou-se, porém, Jesus em cima, isto é, começou a reinar neles, para que não reine o pecado na carne petulante, mas a justiça, a paz e a alegria no Espírito Santo. Muitos, porém, estenderam as suas vestes pelo caminho, sob os pés do jumentinho da jumenta. Quem são os pés, senão os últimos, que levam, a quem o Apóstolo constituiu para julgar? Os quais também, embora não sejam o dorso em que se sentou o Senhor, contudo são instruídos por João juntamente com os soldados.
+
+@trecho Beda | cap. 41, sobre: Muitos estenderam
+Ou então, muitos estendem as suas vestes pelo caminho, porque os santos mártires, despojando-se do manto da própria carne, preparam com o seu sangue o caminho aos servos mais simples de Deus. Muitos também estendem as suas vestes pelo caminho, porque domam os seus corpos pela abstinência, para preparar o caminho de Deus até o monte, ou para dar bons exemplos aos que seguem. Cortam, porém, frondes ou ramos das árvores os que, na doutrina da verdade, recebem da eloquência deles as sementes dos pais, e as submetem, no caminho de Deus, com humilde pregação, ao ânimo do ouvinte que vem.
+
+@trecho Teofilato | Mc 11, sobre: Estendiam as suas vestes
+Estendamos também nós o caminho da nossa vida, cortando ramos das árvores, isto é, imitando os santos: com efeito, as árvores são os santos, das quais corta ramos aquele que imita a virtude deles.
+
+@trecho Jerônimo | no mesmo lugar
+Os justos, com efeito, florescerão como a palma, estreitos nas raízes, largos nas flores e nos frutos, porque são o bom odor de Cristo. Estendem o caminho dos mandamentos de Deus com a boa fama. Os que iam adiante são os profetas; e os que seguiam, os apóstolos.
+
+@trecho Beda | cap. 41, sobre: E os que iam adiante
+E porque todos os eleitos, quer os que podiam estar na Judeia, quer os que agora existem na Igreja, creram e creem no mediador de Deus e dos homens; os que vão adiante e os que seguem clamavam Hosana.
+
+@trecho Teofilato | sobre: E os que iam adiante
+Mas também os que vão adiante e os que seguem, das nossas ações, são para louvor de Deus: alguns, com efeito, na vida passada fizeram bom início; a seguinte, porém, não é como a primeira, nem está terminada em louvor de Deus.
+
+@secao 2 | Vulgata Mc 11,11-14 | atual Mc 11,11-14 | Parma p. 403 (Evangelho), p. 405 (comentário)
+@evangelho
+E entrou em Jerusalém, no templo, e, tendo observado tudo em redor, sendo já a hora da tarde, saiu para Betânia com os doze. E, no outro dia, quando saía de Betânia, teve fome: e, tendo visto de longe uma figueira que tinha folhas, foi ver se porventura acharia algo nela; e, tendo chegado a ela, nada achou além de folhas: pois não era tempo de figos. E, respondendo, disse-lhe: Já nunca mais, para sempre, coma alguém fruto de ti. E os seus discípulos ouviam.
+
+@trecho Beda | sobre: E entrou em Jerusalém
+Aproximando-se o tempo da paixão, quis o Senhor aproximar-se do lugar da paixão, para por isso dar a entender que se submetia à morte por sua própria vontade: por isso se diz: E entrou em Jerusalém, no templo. O fato, porém, de que, entrando na cidade, vai primeiro ao templo, mostra-nos de antemão a forma da religião que devemos seguir, para que, quando porventura entramos em qualquer lugar em que haja uma casa de oração, a ela primeiro nos dirijamos. Também se deve entender isto: que o Senhor foi de tão grande pobreza, e de tal modo não adulou a ninguém, que na maior cidade não encontrou nenhum hóspede, nenhuma morada; mas habitava num campozinho pequeno junto a Lázaro e suas irmãs: a aldeia deles, com efeito, é Betânia: por isso se segue: E, tendo observado tudo em redor, se alguém o recebesse em hospedagem, sendo já a hora da tarde, saiu para Betânia com os doze. Não faz isto uma só vez: mas durante todos os cinco dias desde que subira a Jerusalém até o tempo da paixão costumava fazer sempre isto mesmo: ensinar de dia no templo, e à noite, saindo, demorar-se no monte das Oliveiras.
+
+@ligacao
+Segue-se: E no outro dia, quando saía de Betânia, teve fome.
+
+@trecho Crisóstomo | hom. 60 sobre Mateus, um tanto depois do início
+Como, porém, tinha fome de manhã, como diz Mateus, senão porque por dispensação concedeu isto à sua carne? Segue-se: E, tendo visto de longe uma figueira que tinha folhas, foi ver se porventura acharia algo nela. É manifesto, porém, que isto se diz segundo a suspeita dos discípulos, que julgavam que Cristo se aproximou da figueira por isso; e que por isso a própria figueira foi amaldiçoada, porque nela não achou fruto: pois segue-se: E, tendo chegado a ela, nada achou além de folhas; pois não era tempo de figos. E, respondendo, disse-lhe: Já nunca mais, para sempre, coma alguém fruto de ti. Amaldiçoa, portanto, a figueira por causa dos discípulos, para que confiem. Porque, com efeito, em toda parte distribuía benefícios e a ninguém punia; era preciso, porém, dar uma demonstração do seu poder punitivo, para que aprendessem que podia também secar os judeus que o perseguiam; não quis mostrá-lo nos homens: por isso numa planta deu sinal do seu poder punitivo: por isso se mostra que principalmente por isto foi à figueira, não por causa da fome. Quem, com efeito, é tão ignorante que julgue que de manhã cedo fosse estimulado por tal fome? ou que havia que o impedisse de comer antes de sair de casa? Nem se pode dizer que a vista do fruto despertou na fome o apetite: pois não era tempo de figos. Mas, se tinha fome, por que não procurava comer de outra coisa, mas de uma figueira que não podia dar fruto antes do tempo? De que pena era também digno que a figueira não tivesse fruto antes do tempo? E assim, destas coisas pode-se concluir suficientemente, por silogismo, que queria mostrar o seu próprio poder, para que não se abatessem de ânimo na sua paixão.
+
+@trecho Teofilato
+Querendo mostrar aos discípulos que, se quisesse, poderia exterminar num instante os que haviam de crucificá-lo. Misticamente, porém, o Senhor entrou no templo, mas saiu de novo, mostrando que o deixaria deserto e à rapina.
+
+@trecho Beda
+Olha em redor, porém, todos os corações; e, como não acha entre os que contradizem a verdade onde reclinar a cabeça, retira-se para os fiéis, e naqueles que obedecem faz morada: Betânia, com efeito, diz-se casa da obediência.
+
+@trecho Jerônimo
+De manhã, porém, vem aos judeus, e a nós nos visita na tarde do mundo.
+
+@trecho Beda | sobre: Tendo visto de longe uma figueira
+Como, porém, fala em parábolas, assim também opera; por isso, com fome, procura fruto na figueira, cujo tempo sabe que ainda não é, e contudo a condenou a esterilidade perpétua, para mostrar que o povo dos judeus, por causa das folhas, isto é, palavras de justiça, que tinha sem fruto, isto é, sem boa obra, não pode ser salvo, mas cortado e lançado ao fogo. Tendo fome, pois, isto é, desejando a salvação do gênero humano, viu a figueira, isto é, o judeu, que tem folhas, isto é, as palavras da Lei e dos Profetas, e procurou nela o fruto da boa obra, ensinando, corrigindo, fazendo milagres; e não achou, e por isso a condenou. Tu também, se não queres ser condenado por Cristo no juízo, guarda-te de ser árvore estéril; antes oferece ao pobre Cristo o fruto de piedade de que necessita.
+
+@trecho Crisóstomo
+Pode-se dizer também de outro modo que o Senhor procurou fruto na figueira antes do tempo, e, não encontrando, amaldiçoou: porque todos os que cumprem os mandamentos da Lei, estes dizem-se frutificar no seu tempo; como é aquele mandamento, “Não adulterarás:” quem, porém, não só não adultera, mas permanece virgem, o que é mais, excede em virtudes. O Senhor, porém, dos perfeitos exige não só que observem as virtudes, mas que frutifiquem acima dos mandamentos.
+
+@secao 3 | Vulgata Mc 11,15-18 | atual Mc 11,15-18 | Parma p. 403 (Evangelho), p. 405–406 (comentário)
+@evangelho
+E vêm de novo a Jerusalém. E, tendo entrado no templo, começou a expulsar os que vendiam e os que compravam no templo, e derrubou as mesas dos numulários e as cadeiras dos que vendiam pombas: e não deixava que alguém levasse um vaso pelo templo. E ensinava-os, dizendo-lhes: Não está escrito que a minha casa será chamada casa de oração para todas as nações? Vós, porém, fizestes dela covil de ladrões. Ouvido isto, os príncipes dos sacerdotes e os escribas procuravam como o perderiam: pois o temiam, porque toda a multidão se admirava da sua doutrina.
+
+@trecho Beda | sobre: E vêm a Jerusalém
+O que o Senhor fez por figura amaldiçoando a figueira infrutuosa, isto mesmo logo mostra mais abertamente expulsando os ímprobos do templo. A figueira, com efeito, não pecou se não teve fruto antes do tempo; mas os sacerdotes: por isso se diz: E vêm a Jerusalém: e, tendo entrado no templo, começou a expulsar os que vendiam e os que compravam no templo. E, de fato, deve-se crer que ele só encontrou sendo vendidas ou compradas no templo as coisas que eram necessárias ao ministério do templo. Se, portanto, o Senhor não suporta que em sua casa se façam negócios temporais, coisas que noutro lugar se podiam fazer livremente: quanto mais as que nunca é lícito fazer merecem mais da ira celeste, se se fazem em edifícios consagrados a Deus?
+
+@ligacao
+Segue-se: E as mesas dos numulários.
+
+@trecho Teofilato | sobre: E as mesas dos colibistas
+Chama numulários aos cambistas de moedas: o nummus, com efeito, é uma espécie de bronze miúdo.
+
+@ligacao
+Segue-se: E derrubou as cadeiras dos que vendiam pombas.
+
+@trecho Beda | sobre: E as cadeiras dos que vendiam
+Porque o Espírito Santo apareceu em pomba sobre o Senhor, com razão são designados pelas pombas os carismas do Espírito Santo. A pomba é vendida, portanto, quando a imposição das mãos, pela qual se recebe o Espírito Santo, é oferecida por preço. Derrubou, porém, as cadeiras dos que vendiam pombas: porque os que vendem a graça espiritual são privados do sacerdócio, ou diante dos homens, ou diante dos olhos de Deus.
+
+@trecho Teofilato | a partir do meio do Comentário ao cap. 11
+Mas também se alguém tiver entregado ao demônio, pelo pecado, a graça e a pureza do batismo, vendeu a sua pomba; e por isso é expulso para fora do templo.
+
+@ligacao
+Segue-se: E não deixava que alguém levasse um vaso pelo templo.
+
+@trecho Beda | sobre: E não deixava que alguém levasse
+Fala daqueles vasos que se introduziam com o fim de comerciar. Aliás, longe esteja de que o Senhor expulsasse do templo os vasos dedicados a Deus, ou proibisse de os introduzir no templo: onde apresenta um exemplo do exame futuro: porque repele da Igreja os réprobos, e para que não entrem mais a perturbar a Igreja, contém-nos com açoite eterno. Mas também os pecados que estavam nos corações dos fiéis, a compunção divinamente infundida os tira: e para que não se repitam mais, a graça divina ajuda neles.
+
+@ligacao
+Segue-se: E ensinava-os, dizendo: Não está escrito que a minha casa será chamada casa de oração para todas as nações?
+
+@trecho Jerônimo | sobre: E entrou
+Segundo Isaías, cap. 56. Vós, porém, fizestes covil de ladrões, segundo Jeremias, cap. 7.
+
+@trecho Beda
+Para todas, diz, as nações, não para uma só gente, a judaica, nem num só lugar da cidade de Jerusalém, mas em todo o orbe das terras: e de modo nenhum de touros, de bodes e de carneiros, mas de oração.
+
+@trecho Teofilato | Mc 11, a partir do meio do Comentário
+Chama, porém, ao templo covil de ladrões por causa do lucro: o gênero dos ladrões, com efeito, reúne-se para o lucro. Porque, portanto, vendiam por causa do lucro aqueles animais que tinham sido oferecidos para o sacrifício, chamou-os ladrões. Para isto, com efeito, estavam no templo: ou para perseguir corporalmente os que não davam, ou para matar espiritualmente os que davam. Também o templo e a casa de Deus é a mente e a consciência dos fiéis, a qual, se na lesão do próximo produz pensamentos perversos, como num covil residem ladrões. Portanto, a mente dos fiéis torna-se covil de ladrão quando, abandonada a simplicidade da santidade, se esforça por fazer aquilo com que possa prejudicar os próximos.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 67
+João, porém, narra isto em ordem muito diversa: por isso é manifesto que isto foi feito pelo Senhor não uma só vez, mas duas; aquele primeiro foi mencionado por João, este último pelos outros três.
+
+@trecho Teofilato
+O que também é para maior repreensão dos judeus: porque, tendo o Senhor feito isto tantas vezes, eles não se corrigiram de modo algum.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 63
+também neste ponto Marcos não mantém a mesma ordem que Mateus; mas porque Mateus conecta assim no cap. 21: “E, deixando-os, saiu para fora da cidade, para Betânia:” donde menciona que, ao voltar de manhã à cidade, amaldiçoou a árvore; crê-se mais provável que ele tenha antes mantido a ordem do tempo acerca dos que vendiam e compravam, expulsos do templo. Omitiu, portanto, Marcos o que se fez no primeiro dia, quando entrou no templo; e, recordando-o, interpôs, depois de dizer que não achou nada na figueira além de folhas, o que se fez no segundo dia, como ambos testemunham.
+
+@trecho Glosa
+Que efeito, porém, a correção do Senhor teve nos ministros do templo, mostra-o o evangelista quando acrescenta: Ouvido isto, os príncipes dos sacerdotes e os escribas procuravam como o perderiam: segundo aquilo de Amós, cap. 5, “Odiaram o que os corrigia à porta e abominaram o que falava perfeitamente.” Deste, porém, tão iníquo propósito, por algum tempo só pelo temor eram retraídos: por isso se acrescenta: Pois o temiam, porque toda a multidão se admirava da sua doutrina. “Ensinava-os, com efeito, como quem tem poder, e não como os escribas deles e os fariseus;” como se diz noutro lugar, acima, em 1.
+
+@secao 4 | Vulgata Mc 11,19-26 | atual Mc 11,19-26 | Parma p. 403 (Evangelho), p. 406–407 (comentário)
+@evangelho
+E, quando se fez a tarde, saía da cidade. E, passando eles de manhã, viram a figueira seca desde as raízes. E, recordando-se, Pedro disse-lhe: Rabi, eis que a figueira que amaldiçoaste secou. E, respondendo, Jesus disse-lhes: Tende fé em Deus. Em verdade vos digo que quem quer que disser a este monte, Ergue-te e lança-te ao mar, e não duvidar no seu coração, mas crer que o que disser se faz, ser-lhe-á feito. Por isso vos digo: tudo quanto pedis orando, crede que o recebereis, e vos sucederá. E quando estiverdes de pé para orar, perdoai, se tendes algo contra alguém, para que também vosso Pai, que está nos céus, vos perdoe os vossos pecados. Mas se vós não perdoardes, nem vosso Pai, que está nos céus, vos perdoará os vossos pecados.
+
+@trecho Jerônimo | Mc 11, sobre o passo: E, quando era a tarde
+O Senhor, deixando atrás de si trevas nos corações dos judeus, como sol saía da cidade para outra, que é benévola e obediente: e isto é significado quando se diz: E, quando se fez a tarde, saía da cidade. Mas põe-se o sol, e nasce o sol: a luz, com efeito, tirada aos escribas, brilha nos apóstolos, e por isso volta à cidade: por isso se acrescenta: E, passando eles de manhã, a saber, indo para a cidade, viram a figueira seca desde as raízes.
+
+@trecho Teofilato | Mc 11, no meio do Comentário
+Este milagre parece grande por ter secado uma árvore tão úmida e verde. Embora, porém, Mateus diga que a figueira secou sem demora, e que os discípulos, vendo-o, se admiraram, não te admires se agora ouves de Marcos que os discípulos viram a figueira seca no dia seguinte: pois assim se deve entender o que é dito por Mateus, a saber, que não viram logo, mas no dia seguinte.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 67
+Entende-se, porém, que não secou quando viram, mas sem demora quando foi amaldiçoada: pois não a viram secando, mas completamente seca; e assim entenderam que secara sem demora, na palavra do Senhor.
+
+@trecho Jerônimo | no lugar citado, sobre: Viram a figueira seca
+A figueira, porém, seca desde as raízes, é a sinagoga, a partir de Caim e dos demais, dos quais se exige todo o sangue desde Abel até Zacarias.
+
+@trecho Beda
+A figueira, porém, secou desde as raízes, para que se mostrasse que a gente ímpia não devia ser corrigida por algum tempo ou em parte pelas incursões dos estrangeiros, e libertada pela penitência, como muitas vezes se fez; mas ferida com condenação eterna. Ou secou desde as raízes, para que se mostre que há de ficar totalmente destituída não só do favor humano, por fora, mas do favor divino, por dentro: pois perde a vida nos céus e a pátria na terra.
+
+@trecho Jerônimo | sobre: E disse Pedro
+Pedro, porém, reconhece a raiz seca e cortada, à qual sucede a oliveira frutífera, chamada bela pelo Senhor: por isso se segue: E, recordando-se, Pedro disse-lhe: Rabi, eis que a figueira que amaldiçoaste secou.
+
+@trecho Crisóstomo
+O fato de que Pedro e os outros discípulos se admiraram não era de fé perfeita: pois não era grande isto para Deus. Porque, portanto, não conheciam claramente o seu poder, a ignorância deles os fez prorromper em admiração: e por isso se acrescenta: E, respondendo, Jesus disse-lhes: Tende fé em Deus. Em verdade vos digo que quem disser a este monte etc.: como se dissesse: Podereis não só secar uma árvore, mas também transferir um monte com uma ordem e um preceito.
+
+@trecho Teofilato | Mc 11, a partir do meio
+Admira, porém, a divina misericórdia: de que modo, aproximando-nos nós dele pela fé, nos concede o poder dos milagres que ele possui por natureza, a tal ponto que possamos também transferir montes.
+
+@trecho Beda | sobre: Direis a este monte
+Costumam, porém, os gentios que escreveram maledicências contra a Igreja censurar os nossos, porque não tiveram plena fé em Deus, eles que nunca puderam transferir montes. Aos quais se deve responder que nem todas as coisas que se fizeram na Igreja foram escritas; como também a Escritura testemunha acerca dos fatos do próprio Cristo. Podia, porém, fazer-se, se a necessidade o tivesse exigido; como lemos que se fez pelas preces do bem-aventurado pai Gregório, bispo de Neocesareia do Ponto, varão eminente em méritos e virtudes, para que um monte cedesse de lugar na terra tanto quanto os habitantes da cidade tinham necessidade.
+
+@trecho Crisóstomo
+Ou de outro modo. Assim como não secou a figueira por causa dela, mas como sinal de Jerusalém, que havia de chegar à secura, e para demonstração do seu poder; assim se deve entender também a promessa que é acerca do monte; embora uma transmutação desta espécie não seja impossível segundo o poder de Deus.
+
+@trecho Jerônimo | sobre: Quem quer que disser a este monte
+Cristo, pois, que é o monte que cresce da pedra cortada sem mãos, é levantado e lançado ao mar, quando os apóstolos dizem dignamente, em At 13: “Transfiramo-nos a outros gentios, porque vos julgastes indignos de ouvir a palavra de Deus.”
+
+@trecho Beda | sobre as mesmas palavras
+Ou então, porque pelo nome de monte se significa o diabo, por causa da soberba, o monte, por ordem dos que são fortes na fé, é levantado da terra e lançado ao mar, quando, pregando os santos doutores a palavra de Deus, o espírito imundo é repelido do coração dos que estão preordenados para a vida, e lhe é permitido exercer a insânia da sua tirania nas mentes turbulentas e amargas dos infiéis: contra os quais tanto mais ferozmente se enfurece, quanto mais se dói de ter sido afastado da lesão dos primeiros.
+
+@ligacao
+Segue-se: Por isso vos digo: tudo o que, orando, pedis, crede que o recebereis, e vos sucederá.
+
+@trecho Teofilato | sobre: Tudo quanto, orando, pedis
+Quem, com efeito, crê com afeto, é manifesto que eleva o seu coração a Deus, e a ele se une, e o seu coração, aquecido, fica certificado, como quem já alcançou o seu pedido: o que de fato é inteligível para quem passou por isto. E a mim, de fato, parece que isto sofrem os que atendem à medida e ao modo: por isso diz o Senhor que recebereis tudo quanto tiverdes pedido com fé. Quem, com efeito, crê que está todo disposto por Deus, intercedendo com lágrimas e, como pensando segurar na oração os pés do Senhor, conseguirá o que pede com justiça. Queres, porém, também de outro modo receber o que pedes? Perdoa, se em algo pecou contra ti teu irmão: e é isto o que se acrescenta: E enquanto estiverdes de pé para orar, perdoai, se tendes algo contra alguém, para que também vosso Pai, que está nos céus, vos perdoe os vossos pecados.
+
+@trecho Jerônimo | sobre o passo: E quando estiverdes de pé para orar
+Marcos, a seu modo, compreende numa só oração os sete versos da oração do Senhor. Aquele, porém, a quem foram perdoadas todas as coisas, os pecados, que mais pedirá senão que persevere no que obteve?
+
+@trecho Beda | sobre as mesmas palavras
+Deve-se notar, porém, a distinção dos que suplicam. Quem tem fé perfeita, que opera pela dileção, esse, orando ou até mandando, pode transferir montes espirituais, como fez Paulo a respeito do mago Elimas; os que, porém, ainda não podem subir à pegada de tão grande perfeição, peçam que lhes sejam perdoados os pecados, e o obterão, se, porém, perdoarem eles primeiro aos outros que pecam contra eles. Se, porém, desprezam fazer isto, não só não podem, orando, fazer milagres, mas nem alcançar o perdão dos seus pecados: e é isto o que se acrescenta: Se, porém, vós não perdoardes, nem vosso Pai, que está nos céus, vos perdoará os vossos pecados.
+
+@secao 5 | Vulgata Mc 11,27-33 | atual Mc 11,27-33 | Parma p. 403 (Evangelho), p. 407–408 (comentário)
+@evangelho
+E vêm de novo a Jerusalém. E, passeando ele no templo, aproximam-se dele os sumos sacerdotes e os escribas e os anciãos, e dizem-lhe: Com que poder fazes estas coisas; e quem te deu este poder para que assim faças? Jesus, porém, respondendo, disse-lhes: Eu também vos interrogarei uma palavra, e respondei-me, e dir-vos-ei com que poder faço estas coisas. O batismo de João era do céu, ou dos homens? Respondei-me. Eles, porém, pensavam consigo, dizendo: Se dissermos, Do céu, dir-nos-á: Por que, então, não crestes nele? Se dissermos, Dos homens, tememos o povo. Todos, com efeito, tinham João como verdadeiro profeta. E, respondendo, dizem a Jesus: Não sabemos. E, respondendo, Jesus disse-lhes: Nem eu vos digo com que poder faço estas coisas.
+
+@trecho Teofilato | perto do fim do Comentário
+Porque o Senhor tinha expulsado do templo os que faziam do templo como uma taberna de coisas venais, tinham-se irado: por isso se aproximam para interrogar e tentar: por isso se diz: E vêm de novo a Jerusalém. E, passeando ele no templo, aproximam-se dele os sumos sacerdotes e os escribas e os anciãos, e dizem-lhe: Com que poder fazes estas coisas: e quem te deu este poder para que faças estas coisas? Como se dissessem: Quem és tu, que fazes tais coisas? Porventura te constituis doutor e te ordenas príncipe dos sacerdotes?
+
+@trecho Beda | no fim do Comentário ao cap. 11
+E, de fato, quando dizem, Com que poder fazes estas coisas? duvidam do poder de Deus e querem que se subentenda que o que faz é do diabo, acrescentando também, Quem te deu este poder? negam manifestíssimamente o Filho de Deus, que julgam fazer sinais não com forças suas, mas alheias.
+
+@trecho Teofilato | no fim do Comentário
+Diziam isto, porém, crendo reconduzi-lo a julgamento: de modo que, se dissesse, Com o meu poder, o prenderiam; se, porém, dissesse, Com o poder de outro: procurariam que se afastasse dele o povo, que o cria Deus. O Senhor, porém, interroga-os sobre João, não em vão nem sofisticamente, mas porque João dera testemunho dele: por isso se segue: Ele, porém, respondendo, disse-lhes: Também eu vos interrogarei.
+
+@trecho Beda | perto do fim do cap.
+O Senhor podia, de fato, com uma resposta aberta, refutar as calúnias dos que o tentavam; mas interroga prudentemente, para que sejam condenados ou pelo seu silêncio ou pela sua sentença: o que se vê pelo que se acrescenta: Eles, porém, pensavam consigo, dizendo: Se dissermos, Do céu, dir-nos-á: Por que, então, não credes nele? Como se dissesse: Aquele que confessais ter tido do céu a profecia, deu testemunho de mim, e dele ouvistes com que poder faço estas coisas. Segue-se: Se dissermos, Dos homens. Viram, pois, que, qualquer destas coisas que tivessem respondido, cairiam no laço, temendo a lapidação, mas temendo mais a confissão da verdade: por isso se segue: E, respondendo, dizem a Jesus, Não sabemos.
+
+@trecho Jerônimo | no fim do Comentário ao cap. 11 de Marcos
+Por causa da lâmpada os invejosos se obscurecem: por isso se diz no Sl 131: “Preparei uma lâmpada para o meu Cristo: aos seus inimigos vestirei de confusão.”
+
+@ligacao
+Segue-se: Respondendo Jesus, disse-lhes: Nem eu vos digo com que poder faço estas coisas.
+
+@trecho Beda | no fim do Comentário ao cap. 11 de Marcos
+Como se dissesse: Não vos digo o que sei, porque não quereis confessar o que sabeis. Deve-se notar, porém, que, por duas causas principalmente, o conhecimento da verdade deve ser ocultado aos que perguntam; a saber, quando quem pergunta, ou é menos capaz de entender o que pergunta; ou é indigno, por desprezo da verdade ou por algum outro motivo, de que se lhe deva abrir o que pergunta.

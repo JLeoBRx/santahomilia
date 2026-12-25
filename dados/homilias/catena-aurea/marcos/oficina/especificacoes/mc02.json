@@ -1,0 +1,695 @@
+{
+ "mudancas": [
+  {
+   "bloco": "secao 1 trecho 2",
+   "antes": "Ou Mateus omitiu o que foi feito",
+   "depois": "Ou então, Mateus omitiu o que foi feito",
+   "motivo": "«Vel» no início de trecho é «Ou então,» (glossário)."
+  },
+  {
+   "bloco": "secao 1 trecho 21",
+   "antes": "Ou, aberto o teto, o enfermo",
+   "depois": "Ou então, aberto o teto, o enfermo",
+   "motivo": "«Vel» no início → «Ou então,»."
+  },
+  {
+   "bloco": "secao 1 trecho 21",
+   "antes": "Ou o são, que estivera enfermo",
+   "depois": "Ou então, o são, que estivera enfermo",
+   "motivo": "«Vel» → «Ou então,»."
+  },
+  {
+   "bloco": "secao 4 trecho 10",
+   "antes": "Ou porque, quando têm descanso",
+   "depois": "Ou então, porque, quando têm descanso",
+   "motivo": "«Vel» → «Ou então,»."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "antes": "em casa interior, é nutrido",
+   "depois": "em casa interior é nutrido",
+   "motivo": "sem vírgula entre o sujeito oracional e o verbo (lição 7)."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "antes": "desprezado, e debilitado",
+   "depois": "desprezado e debilitado",
+   "motivo": "o ponto perdido do latim («despectum. et») não passa, e a vírgula que pus no lugar dele também não."
+  },
+  {
+   "bloco": "secao 1 ligacao 1",
+   "antes": "fala assim?. Blasfema",
+   "depois": "fala assim? Blasfema",
+   "motivo": "o ponto depois de «?» é perdido (Vivès, Turim, Tesseract e Arquivo trazem só «?»)."
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "antes": "sob Abiatar, príncipe",
+   "depois": "sob Abiatar príncipe",
+   "motivo": "o latim não põe vírgula; segue-se a pontuação de Parma."
+  },
+  {
+   "bloco": "secao 1 trecho 3",
+   "antes": "Não disse, com efeito, a fé do paralítico",
+   "depois": "Não disse, de fato, a fé do paralítico",
+   "motivo": "R-mc02-01 (revisor): «Non quidem dixit»: «quidem» é «de fato»; «com efeito» fica para «enim» (glossário)."
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "antes": "embora creiam que Cristo é também Deus, e pode perdoar o pecado",
+   "depois": "embora creiam que o Cristo é Deus, e pode perdoar o pecado",
+   "motivo": "R-mc02-02 (revisor): «Christum et Deum esse, et peccatum dimittere posse»: «et … et» é «tanto … como», não «também»; «Christum» é o Cristo esperado, como na oração seguinte («que Jesus seja o Cristo»)."
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "antes": "que, embora vencidos pelas palavras do Evangelho não ousem negar",
+   "depois": "que, embora, vencidos pelas palavras do Evangelho, não ousem negar",
+   "motivo": "R-mc02-03 (revisor): O particípio «Evangelii verbis devicti» fica entre vírgulas, para não se ler «do Evangelho não ousem» seguido."
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "antes": "e não teria refugiado no invisível",
+   "depois": "e não se teria refugiado no invisível",
+   "motivo": "R-mc02-04 (revisor): «ad invisibile refugisset»: em português o verbo é pronominal («refugiar-se»)."
+  },
+  {
+   "bloco": "secao 1 trecho 13",
+   "antes": "para que, quando os incrédulos tiverem duvidado, então traga a obra ao meio, para que a palavra seja confirmada pela obra, e pelo manifesto seja mostrado o oculto",
+   "depois": "para que, quando os incrédulos tivessem duvidado, então trouxesse a obra ao meio, para que a palavra fosse confirmada pela obra, e pelo manifesto fosse mostrado o oculto",
+   "motivo": "R-mc02-05 (revisor): O verbo principal é passado («Curou primeiro»): o português pede o imperfeito do subjuntivo nas finais e o mais-que-perfeito na temporal (lição de tempo e modo)."
+  },
+  {
+   "bloco": "secao 1 trecho 14",
+   "antes": "sobrevêm a muitos as debilidades dos corpos",
+   "depois": "sobrevêm muitas das debilidades dos corpos",
+   "motivo": "R-mc02-06 (revisor): «plerasque evenire corporum debilitates»: «plerasque» concorda com «debilitates»; não são «muitos» homens, são muitas das debilidades."
+  },
+  {
+   "bloco": "secao 1 trecho 18",
+   "antes": "e for levantado pelos quatro evangelistas, for levado a Cristo, e ouvir então, Filho, e me forem deixados os pecados",
+   "depois": "e for levantado pelos quatro evangelistas, serei levado a Cristo, e ouvirei então, Filho, e me serão deixados os pecados",
+   "motivo": "R-mc02-07 (revisor): «ad Christum adducar, audiamque tunc … et relinquentur mihi peccata»: «relinquentur» é futuro do indicativo, e com ele «adducar» e «audiam» formam a principal; a frase ficava sem principal."
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "antes": "estando ele à mesa em casa dele",
+   "depois": "estando à mesa em casa dele",
+   "motivo": "R-mc02-08 (revisor): «cum accumberet» não diz o sujeito; o Evangelho fica sem o acréscimo, e o trecho 8 o diz com «scilicet Jesus» («a saber, Jesus»)."
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "antes": "em latim se chama tributo",
+   "depois": "em latim se chama vectigal",
+   "motivo": "R-mc02-09 (revisor): «latine vectigal nominatur»: a frase fala da palavra latina; traduzida, ficava falsa («em latim se chama tributo»). O sentido de «vectigal» já está dito antes («dos tributos»)."
+  },
+  {
+   "bloco": "secao 2 trecho 6",
+   "antes": "quem costumava tomar o alheio",
+   "depois": "quem costumava arrebatar o alheio",
+   "motivo": "R-mc02-10 (revisor): «rapere solebat aliena»: «rapere» é arrebatar, não só tomar."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "antes": "Assim, Levi, que se interpreta",
+   "depois": "Assim, pois, Levi, que se interpreta",
+   "motivo": "R-mc02-11 (revisor): «Sic ergo Levi»: faltava o «ergo»."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "antes": "os lucros deste século, são chamados pelo mesmo nome",
+   "depois": "os lucros deste século são chamados pelo mesmo nome",
+   "motivo": "R-mc02-12 (revisor): Sem vírgula entre o sujeito e o verbo (lição do ciclo 1), embora o latim a tenha («sectantur, eodem vocabulo censentur»)."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "antes": "achou lugar de penitência",
+   "depois": "tinha achado lugar de penitência",
+   "motivo": "R-mc02-13 (revisor): «Viderant … locum invenisse poenitentiae»: o infinitivo perfeito depois do mais-que-perfeito é anterior a ele."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "antes": "E os publicanos que permanecem nos antigos vícios não vêm a Jesus",
+   "depois": "E os publicanos não vêm a Jesus permanecendo nos antigos vícios",
+   "motivo": "R-mc02-14 (revisor): «Neque … in pristinis vitiis permanentes publicani veniunt ad Jesum … sed poenitentiam agentes»: «permanentes» e «agentes» dizem como vêm os publicanos; não são dois grupos de publicanos."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "antes": "como o declara a palavra do evangelista que segue",
+   "depois": "como o indica o discurso do evangelista que segue",
+   "motivo": "R-mc02-15 (revisor): «ut sequens Evangelistae sermo designat»: «sermo» é «discurso» (glossário; «palavra» é «verbum»), e «designat» é «indica» («declarar» fica para «denuntiare»)."
+  },
+  {
+   "bloco": "secao 2 trecho 11",
+   "antes": "não, com efeito, para que permaneçam pecadores",
+   "depois": "não, de fato, para que permaneçam pecadores",
+   "motivo": "R-mc02-16 (revisor): «non quidem ut maneant»: «quidem» é «de fato» (glossário)."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "antes": "Ninguém põe remendo de pano cru em veste velha",
+   "depois": "Ninguém cose remendo de pano cru em veste velha",
+   "motivo": "R-mc02-17 (revisor): «assuit» é coser; o trecho 15 já diz «coser pano novo» («novum pannum assuere»). «Põe» fica para «mittit» (o vinho)."
+  },
+  {
+   "bloco": "secao 3 ligacao 2",
+   "antes": "Ninguém põe remendo de pano cru, isto é, novo",
+   "depois": "Ninguém cose remendo de pano cru, isto é, novo",
+   "motivo": "R-mc02-18 (revisor): O mesmo lema, como no Evangelho (R-mc02-17)."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "antes": "mostrando-se zelosos de ciúme contra Cristo",
+   "depois": "mostrando-se ciumentos contra Cristo",
+   "motivo": "R-mc02-19 (revisor): «zelotype se habentes» é uma ideia só; «zelosos de ciúme» a dizia duas vezes."
+  },
+  {
+   "bloco": "secao 3 trecho 12",
+   "antes": "Porque estes são novos pregadores do testamento",
+   "depois": "Porque estes são pregadores do novo testamento",
+   "motivo": "R-mc02-20 (revisor): «hi novi praedicatores testamenti»: «novi» lido com «testamenti» (genitivo), pela oposição que segue com as «leis velhas» e os «velhos costumes»; registrado em dúvida."
+  },
+  {
+   "bloco": "secao 3 trecho 15",
+   "antes": "porque, se isto se faz, também a doutrina se rasga",
+   "depois": "porque, se isto se faz, a doutrina se rasga",
+   "motivo": "R-mc02-21 (revisor): «et doctrina scinditur, et non convenit»: o primeiro «et» abre o par «et … et», não é «também»."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "antes": "Lemos também nos seguintes que",
+   "depois": "Lemos também no que se segue que",
+   "motivo": "R-mc02-22 (revisor): «in sequentibus»: «nos seguintes» ficava sem substantivo."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "antes": "nem sequer tinham espaço para comer",
+   "depois": "nem sequer tinham tempo para comer",
+   "motivo": "R-mc02-23 (revisor): «nec manducandi quidem spatium habebant» (Mc 6,31): «spatium» é aqui de tempo."
+  },
+  {
+   "bloco": "secao 4 trecho 4",
+   "antes": "que ninguém tivesse por ladrão em seus campos",
+   "depois": "que ninguém detivesse como ladrão em seus campos",
+   "motivo": "R-mc02-24 (revisor): «furem nullus teneret»: «tenere furem» é deter o ladrão, como mostra o que segue («liberum, impunitumque abire sineret»)."
+  },
+  {
+   "bloco": "secao 4 trecho 4",
+   "antes": "deixava-o partir livre e impune",
+   "depois": "deixasse-o partir livre e impune",
+   "motivo": "R-mc02-25 (revisor): «abire sineret»: subjuntivo, ainda dentro do preceito («praeceptum est ut»), não um fato narrado."
+  },
+  {
+   "bloco": "secao 4 trecho 4",
+   "antes": "por isso, aos discípulos do Senhor que colhiam espigas, os judeus caluniaram antes pelo sábado que pelo furto.",
+   "depois": "por isso também os judeus caluniaram os discípulos do Senhor que colhiam espigas antes pelo sábado que pelo furto.",
+   "motivo": "R-mc02-26 (revisor): «unde etiam»: faltava o «etiam»; e «caluniar» pede objeto direto (o dativo latino «vellentibus discipulis» não passa como «aos discípulos»)."
+  },
+  {
+   "bloco": "secao 4 trecho 7",
+   "antes": "Abimelec, a saber, príncipe dos sacerdotes, e Abiatar seu filho",
+   "depois": "a saber, Abimelec, príncipe dos sacerdotes, e Abiatar, seu filho",
+   "motivo": "R-mc02-27 (revisor): «Abimelech videlicet princeps sacerdotum, et Abiathar filius ejus»: «videlicet» explica «ambos», não «príncipe»; posto antes dos dois nomes."
+  },
+  {
+   "bloco": "secao 4 trecho 7",
+   "antes": "Maior é, com efeito, o cuidado com a saúde e a vida do homem do que a guarda do sábado que se deve prestar",
+   "depois": "Maior é, com efeito, o cuidado que se deve prestar à saúde e à vida do homem do que à guarda do sábado",
+   "motivo": "R-mc02-28 (revisor): «Major enim est cura sanitati, et vitae hominis quam custodia sabbati adhibendae»: o gerundivo é o cuidado a prestar à saúde e à vida, mais que à guarda do sábado; «que se deve prestar» ficava solto no fim."
+  },
+  {
+   "bloco": "secao 4 trecho 7",
+   "antes": "Portanto Senhor é o Filho do homem também do sábado",
+   "depois": "Portanto senhor é o Filho do homem também do sábado",
+   "motivo": "R-mc02-29 (revisor): O mesmo lema do Evangelho, que diz «senhor»: «dominus» com genitivo, como predicado («senhor do sábado»), fica em minúscula; «o Senhor» absoluto, em maiúscula (glossário)."
+  },
+  {
+   "bloco": "secao 4 trecho 7",
+   "antes": "verdadeiro rei e Sacerdote, e Senhor do sábado",
+   "depois": "verdadeiro rei e sacerdote, e senhor do sábado",
+   "motivo": "R-mc02-30 (revisor): Mesma regra de R-mc02-29; «sacerdote» em minúscula como «rei», ao lado dele."
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "antes": "Chama-se a si mesmo propriamente Senhor do sábado",
+   "depois": "Chama-se a si mesmo propriamente senhor do sábado",
+   "motivo": "R-mc02-31 (revisor): Mesma regra de R-mc02-29."
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "antes": "Ao legislador e senhor, porém, a Lei não domina",
+   "depois": "O legislador e senhor, porém, não é dominado pela Lei",
+   "motivo": "R-mc02-32 (revisor): «Legis autem latori, et domino lex non dominatur»: «dominar» é transitivo em português; o dativo latino não passa como «ao legislador»."
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "antes": "A Lei é dada, com efeito, aos fracos",
+   "depois": "A Lei é dada, de fato, aos fracos",
+   "motivo": "R-mc02-33 (revisor): «Infirmis quidem datur lex»: «quidem» é «de fato» (glossário)."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "antes": "purificado das sórdidas dos vícios",
+   "depois": "purificado das imundícies dos vícios",
+   "motivo": "R-mc02-34 (revisor): «a sordibus vitiorum»: «sordes» é substantivo (imundícies); «sórdidas» é adjetivo."
+  },
+  {
+   "bloco": "secao 4 trecho 11",
+   "antes": "Mas esta refeição das mentes desagrada aos insensatos, mas é aprovada pelo Senhor.",
+   "depois": "Esta refeição das mentes, porém, desagrada aos insensatos, mas é aprovada pelo Senhor.",
+   "motivo": "R-mc02-35 (revisor): «Verum … sed»: dois «mas» seguidos; o primeiro fica «porém»."
+  },
+  {
+   "bloco": "secao 2 trecho 11",
+   "antes": "não, de fato, para que permaneçam pecadores, para que se convertam",
+   "depois": "não, de fato, para que permaneçam pecadores, mas para que se convertam",
+   "motivo": "Tarefa 1-06 (revisor): o latim recebeu o «sed» que Parma imprime e a votação tinha perdido («peccatores, sed ut ad poenitentiam»; revisao/palavras-repostas.json, P02); a tradução o traduz. Responde a G-10."
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "antes": "Assim, Levi é o mesmo que Mateus:",
+   "depois": "Assim também Levi é o mesmo que Mateus:",
+   "motivo": "Tarefa 1-07 (revisor): a imagem de Parma (p. 349) mostra «Sic et idem est Levi»; o «et», que a votação deixara cair, foi reposto no latim, e a tradução o traduz («Sic et»: «Assim também»)."
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "secao 1 trecho 2",
+   "latim": "Et ecce offerebant ei paralyticum;» postquam",
+   "traducao": "E eis que lhe ofereciam um paralítico;” depois",
+   "nota": "O latim traz um «»» de fecho sem abertura; fica um «”» sem abertura (aspas desemparelhadas ficam assim). Citação de Mateus, cap. 9, como o latim a dá; versículo não conferido."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "despectum. et debilem",
+   "traducao": "desprezado e debilitado",
+   "nota": "O ponto antes de «et» (minúscula) é ponto perdido: Arquivo, Vivès e Turim trazem «despectum et debilem» sem ponto; a tradução liga as palavras sem ponto."
+  },
+  {
+   "bloco": "secao 1 ligacao 1",
+   "latim": "Quid hic sic loquitur?. Blasphemat.",
+   "traducao": "Por que este fala assim? Blasfema.",
+   "nota": "O ponto depois de «?» é ponto perdido (Vivès, Turim, Tesseract e Arquivo trazem «loquitur? Blasphemat.»); sai."
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "latim": "Et quia dicere, quam facere facilius est",
+   "traducao": "E porque dizer é mais fácil que fazer",
+   "nota": "O trecho contém «divnitas» (D5 → «divinitas»); lido «divinitas» → «divindade»; ver a linha seguinte."
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "latim": "nec divnitas impedivit Dei Verbum",
+   "traducao": "nem a divindade impediu que o Verbo de Deus se fizesse",
+   "nota": "«divnitas» → «divinitas» (D5, l364:2284:1615): «divindade»."
+  },
+  {
+   "bloco": "secao 1 trecho 14",
+   "latim": "ut Maria soror Moysi, et hic paralyticus",
+   "traducao": "como Maria irmã de Moisés, e este paralítico",
+   "nota": "«Moysi» → «Moisés» (forma do glossário)."
+  },
+  {
+   "bloco": "secao 1 trecho 14",
+   "latim": "sicut caecus natus, et Lazarus",
+   "traducao": "como o cego de nascença, e Lázaro",
+   "nota": "«caecus natus» → «o cego de nascença»; «Lazarus» → «Lázaro»."
+  },
+  {
+   "bloco": "secao 1 trecho 14",
+   "latim": "Miranda est autem divinae potentiae virtus",
+   "traducao": "Admirável é, porém, a virtude da potência divina",
+   "nota": "gerundivo «Miranda» → «Admirável» (lição 5); «virtus» → «virtude» (qualidade da potência; escolha, ver G)."
+  },
+  {
+   "bloco": "secao 1 trecho 15",
+   "latim": "Mystice autem est, et nunc Christus in Capharnaum",
+   "traducao": "Misticamente, porém, Cristo está também agora em Cafarnaum",
+   "nota": "«nune» é impressão errada de «nunc» (o Arquivo não traz a frase; Vivès, Turim e Tesseract não foram achados). Lido «nunc» → «agora». Não conferido na imagem. Revisor: Turim traz «et nune Christus», como a base; lido «nunc». Tarefa 1-07 (revisor): a imagem de Parma (p. 349) mostra «nunc»; o revisor corrigiu no latim a leitura errada da votação («et nune Christus»)."
+  },
+  {
+   "bloco": "secao 1 trecho 18",
+   "latim": "labeam ad bonum",
+   "traducao": "vacilar para o bem",
+   "nota": "«labeam» (de «labor», escorregar) → «vacilar»; Arquivo e Tesseract trazem «labeam»; Vivès e Turim não foram achados com esta frase."
+  },
+  {
+   "bloco": "secao 1 trecho 18",
+   "latim": "invirtuosus",
+   "traducao": "sem virtude",
+   "nota": "«invirtuosus» (palavra rara) → «sem virtude» (privativo de «virtus»); ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 20",
+   "latim": "Sed quomodo ferat ad Christum, nisi tectum aperiatur? Tectum enim est intellectus",
+   "traducao": "Mas como o levará a Cristo, se o teto não for aberto? O teto, com efeito, é o intelecto",
+   "nota": "O trecho contém «hahet» (D5 → «habet»); ver a linha seguinte."
+  },
+  {
+   "bloco": "secao 1 trecho 20",
+   "latim": "Hic multum hahet terrae quantum ad lateres fictiles",
+   "traducao": "Este tem muito de terra quanto a tijolos de barro",
+   "nota": "«hahet» → «habet» (D5, l365:528:2320): «tem»."
+  },
+  {
+   "bloco": "secao 1 trecho 20",
+   "latim": "non enim decet extolli de hoc quod intellectus est exoneratus",
+   "traducao": "pois não convém ensoberbecer-se por o intelecto ter sido aliviado",
+   "nota": "«de cet» → «decet» (impressão errada em Parma: «cet» separado); lido «decet» → «convém»; o Arquivo traz a mesma forma; outras testemunhas não foram achadas. Não conferido na imagem. Revisor: Turim traz «decet», junto. Tarefa 1-07 (revisor): a imagem de Parma (p. 349) mostra «decet»; o revisor corrigiu no latim a leitura errada da votação («de cet»)."
+  },
+  {
+   "bloco": "secao 1 trecho 20",
+   "latim": "sed si haec sublevetur virtus; intellectus in nobis exoneratur",
+   "traducao": "mas se esta virtude for erguida, o intelecto em nós é aliviado",
+   "nota": "«virtus» → «virtude» (a virtude, a força de erguer o intelecto; ver G). Revisor: a própria Parma, na nota (7) da p. 349, propõe outra leitura: «Habet forte melius. P. Nicolai sed si haec subleventur, virtus intellectus in nobis exoneratur» («se estas [coisas terrenas] forem erguidas, a força do intelecto em nós se alivia»). Registrada, não seguida (D4: o texto-base é o da página)."
+  },
+  {
+   "bloco": "secao 1 trecho 22",
+   "latim": "sicut nunc a paralysi curati",
+   "traducao": "como agora curados da paralisia",
+   "nota": "«nune» → «nunc» (impressão errada); o Arquivo traz «nunc», Turim e Tesseract «nune»; lido «nunc» → «agora». Revisor: na busca do revisor só Turim foi achada neste ponto, com «nune»; as outras leituras citadas não foram achadas. Tarefa 1-07 (revisor): a imagem de Parma (p. 349) mostra «nunc»; o revisor corrigiu no latim a leitura errada da votação («sicut nune»)."
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "latim": "Et egressus est rusus ad mare",
+   "traducao": "E saiu de novo para o mar",
+   "nota": "«rusus» → «rursus» (D5, l363:529:2501): «de novo»."
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "latim": "et ait illi Sequere me, et suergens secutus est eum",
+   "traducao": "e disse-lhe Segue-me, e, levantando-se, seguiu-o",
+   "nota": "«suergens» → «surgens» (D5, l363:89:2633): «levantando-se»; «Sequere me» → «Segue-me» (imperativo singular, como o latim)."
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "latim": "dixerunt discipulsi ejus",
+   "traducao": "disseram aos seus discípulos",
+   "nota": "«discipulsi» → «discipulis» (D5, l363:2406:1536): «aos seus discípulos»."
+  },
+  {
+   "bloco": "secao 2 trecho 1",
+   "latim": "eosque fluctivagos rerum labentium motus contemnere",
+   "traducao": "e ensiná-los a desprezar os movimentos flutuantes das coisas que passam",
+   "nota": "«fluctivagos» → «flutuantes» (que vagam como ondas); «labentium» → «que passam»."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "latim": "sicut socer Moysi quandoque Jetro, quandoque Raguel vocatur",
+   "traducao": "como o sogro de Moisés é chamado ora Jetro, ora Raguel",
+   "nota": "«quandoque … quandoque» → «ora … ora»; «Jetro» e «Raguel» sem precedente em portugues/."
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "latim": "Justus accusator est sui,», Matthaeum se",
+   "traducao": "O justo é acusador de si mesmo,”, a si se nomeia",
+   "nota": "O latim fecha aspas sem as ter aberto, depois de «sui,» e antes de outra vírgula; a tradução traz um «”» sem abertura entre vírgulas, igual ao latim."
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "latim": "juxta illud quod scriptum est Prov. 13",
+   "traducao": "segundo o que está escrito em Pr 13",
+   "nota": "«Prov. 13» → «Pr 13» (sigla de Provérbios); a referência é a do latim, não conferida na Bíblia."
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "latim": "τέλος, telos, enim graece latine vectigal nominatur",
+   "traducao": "pois τέλος, telos, em grego, em latim se chama vectigal",
+   "nota": "O grego copiado letra por letra (tau, épsilon, lambda, ômicron, sigma final); «graece latine» → «em grego, em latim»."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "aut verba vendens",
+   "traducao": "ou vendendo palavras",
+   "nota": "«verba vendens» → «vendendo palavras» (como o latim; o sentido de «venda de palavras» fica literal)."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "quibus in suis mansionibus telonearii utuntur",
+   "traducao": "coisas de que os coletores usam nos seus postos",
+   "nota": "«telonearii» → «coletores»; «mansionibus» → «postos»."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "latim": "(circa finem Commen. ad cap. 2 Marc.)",
+   "traducao": "perto do fim do Comentário ao cap. 2 de Marcos",
+   "nota": "«circa finem» → «perto do fim»; «Commen. ad cap. 2 Marc.» → «Comentário ao cap. 2 de Marcos» (forma própria; ver G)."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "latim": "«Qui non renuntiaverit omnibus quae possidet, non potest meus esse discipulus.»",
+   "traducao": "“Quem não renunciar a tudo o que possui, não pode ser meu discípulo.”",
+   "nota": "aspas «» → “”; citação de Lc 14 como o latim a dá (o número do versículo não vem); «potest» → «pode»."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "latim": "qui conductores sunt vectigalium fisci",
+   "traducao": "os que são arrendatários dos tributos do fisco",
+   "nota": "«conductores» → «arrendatários»; «fisci» → «do fisco»."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "latim": "qui enim domicilio Christum recipit interno, maximis delectationibus exuberantium pascitur voluptatum",
+   "traducao": "pois quem recebe a Cristo em casa interior é nutrido com as máximas delícias de prazeres exuberantes",
+   "nota": "«domicilio interno» → «em casa interior»; a vírgula do latim depois de «interno» separaria o sujeito oracional do verbo; sai (lição 7)."
+  },
+  {
+   "bloco": "secao 2 trecho 11",
+   "latim": "qui miro medicandi genere vulneratus est propter iniquitates nostras",
+   "traducao": "que por um modo admirável de curar foi ferido por causa das nossas iniquidades",
+   "nota": "«miro … genere» → «por um modo admirável»; o texto não indica a passagem bíblica, e ela não foi procurada."
+  },
+  {
+   "bloco": "secao 2 trecho 11",
+   "latim": "qui suam justitiam nolentes statuere, justitiae Dei sunt subjecti",
+   "traducao": "que, não querendo estabelecer a sua própria justiça, estão sujeitos à justiça de Deus",
+   "nota": "«nolentes» → «não querendo»; o texto não indica a passagem bíblica, e ela não foi procurada."
+  },
+  {
+   "bloco": "secao 2 trecho 11",
+   "latim": "non quidem ut maneant peccatores, sed ut ad poenitentiam convertantur",
+   "traducao": "não, de fato, para que permaneçam pecadores, mas para que se convertam à penitência",
+   "nota": "Falta uma palavra de ligação no latim entre «peccatores» e «ut»; a tradução não a acrescenta (vírgula como o latim); ver G. Revisor: as duas leituras de Parma (o OCR do Arquivo, «peccatores, sed ut», e o OCR novo, «peccatores,sed ut») e Turim trazem «sed»: a palavra se perdeu na geração do latim, colada à vírgula. Fica proposta ao responsável a correção do latim, como na tarefa 1-05; até lá a tradução segue o latim, sem «mas». Decidido pelo responsável em 24/12/2026 («Aprovar os três»): o «sed» foi reposto no latim na tarefa 1-06 (revisao/palavras-repostas.json, P02, visto na imagem de Parma, p. 350), e a tradução recebeu «mas»."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "latim": "Et erant discipuli Joannis et pharisacorum jejunantes",
+   "traducao": "E os discípulos de João e dos fariseus jejuavam",
+   "nota": "«pharisacorum» → «pharisaeorum» (D5, l363:2113:1761): «dos fariseus»; «erant … jejunantes» → «jejuavam» (perífrase de imperfeito)."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "latim": "Quare discipulis Joannis et pharisaeorum jejunant; tui autem discipuli non jejunant?",
+   "traducao": "Por que jejuam os discípulos de João e dos fariseus, e os teus discípulos não jejuam?",
+   "nota": "«Quare» → «Por que»; «tui autem» → «e os teus». O latim traz «discipulis» (dativo), mas «jejunant» pede sujeito: lido «discipuli» (nominativo), como na segunda parte da frase e no trecho de Beda («Quare discipuli Joannis»). O Tesseract traz «discipulis» também; as outras testemunhas não foram achadas com esta frase. Não conferido na imagem."
+  },
+  {
+   "bloco": "secao 3 trecho 3",
+   "latim": "ita ut quod ait, Veniunt, non de ipsis dixerit de quibus interposuerat",
+   "traducao": "de modo que o que diz, Vêm, não o disse dos mesmos de quem tinha interposto",
+   "nota": "«interposuerat» → «tinha interposto» (mais-que-perfeito); «ait» → «diz» (presente, como o latim)."
+  },
+  {
+   "bloco": "secao 3 trecho 3",
+   "latim": "«Et accesserunt ad eum discipuli Joannis dicentes:»",
+   "traducao": "“E aproximaram-se dele os discípulos de João, dizendo:”",
+   "nota": "As aspas abrem e fecham (cita Mateus, cap. 9, como o latim a dá); «» → “”, com «dicentes:» e o fecho depois dos dois pontos."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "latim": "zelotype se habentes",
+   "traducao": "mostrando-se ciumentos contra Cristo",
+   "nota": "«zelotype» (advérbio grego latinizado: «com ciúme») → «zelosos de ciúme»; «se habentes» → «mostrando-se»."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "latim": "quia illi abstinentia meritum auget cui potentia nulla inerat naturae",
+   "traducao": "porque àquele a abstinência aumenta o mérito, a quem nenhum poder da natureza havia",
+   "nota": "«potentia … naturae» → «poder da natureza»; «inerat» → «havia»."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "latim": "Dominus autem, cui naturaliter suppetebat delicta donare, cur eos declinaret quos abstinentibus poterat reddere puriores?",
+   "traducao": "O Senhor, porém, a quem por natureza cabia perdoar os delitos, por que haveria de evitar aqueles que podia tornar mais puros que os que se abstêm?",
+   "nota": "«declinaret» (deliberativa) → «haveria de evitar»; «suppetebat» → «cabia»; «abstinentibus» → «os que se abstêm»."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "latim": "recedente autem sponso, propter desideriun, jejunabunt",
+   "traducao": "ausente, porém, o esposo, por desejo, jejuarão",
+   "nota": "«desideriun» → «desiderium» (D5, l367:715:858): «desejo»."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "latim": "sicut illi qui sponsum humanae naturae, qui ubique praesidet verbis Dei",
+   "traducao": "como aqueles que tinham consigo presente o esposo da natureza humana, que preside em toda parte pelas palavras de Deus",
+   "nota": "«verbis Dei» → «pelas palavras de Deus» (verbum minúscula aqui)."
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "latim": "quomodo introvit in domum Dei sub Abiathar principe sacerdotum",
+   "traducao": "como entrou na casa de Deus sob Abiatar príncipe dos sacerdotes",
+   "nota": "«introvit» → «introivit» (D5, l363:2143:2536): «entrou»; «Abiathar» → «Abiatar»; o latim não traz vírgula antes de «principe»; a tradução também não (pontuação de Parma)."
+  },
+  {
+   "bloco": "secao 4 trecho 1",
+   "latim": "figurale sabbati festum non servant",
+   "traducao": "não guardam a festa figural do sábado",
+   "nota": "«figurale» → «figural»."
+  },
+  {
+   "bloco": "secao 4 trecho 4",
+   "latim": "de Operibus Monachorum (cap. 22, in med.)",
+   "traducao": "O trabalho dos monges, cap. 22, no meio",
+   "nota": "«de Operibus Monachorum» → «O trabalho dos monges» (título em português, prevista; ver G); «in med.» → «no meio» (tabela)."
+  },
+  {
+   "bloco": "secao 4 trecho 4",
+   "latim": "ut in agris suis furem nullus teneret, nisi qui secum aliquid vellet auferre",
+   "traducao": "que ninguém detivesse como ladrão em seus campos senão quem quisesse levar algo consigo",
+   "nota": "«teneret» → «tivesse por»; «furem» → «ladrão»; «auferre» → «levar»."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "latim": "Fugiens enim David a facie Saul ad principem sacerdotum devenit",
+   "traducao": "Davi, com efeito, fugindo da face de Saul, chegou ao príncipe dos sacerdotes",
+   "nota": "«Saul» → «Saul»; «a facie» → «da face de»."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "latim": "et gladium abstulit Goliae",
+   "traducao": "e tirou a espada de Golias",
+   "nota": "«Goliae» (dativo/genitivo) → «de Golias»."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "latim": "cum liber Regum hunc nominet Abimelech",
+   "traducao": "quando o livro dos Reis nomeia a este Abimelec",
+   "nota": "«Abimelech» → «Abimelec»; «liber Regum» → «o livro dos Reis»; referência não conferida."
+  },
+  {
+   "bloco": "secao 4 trecho 7",
+   "latim": "ideo dignus fuit cujus memoriam Dominus, etiam vivente patre, quasi summi sacerdotis faceret",
+   "traducao": "por isso foi digno de que o Senhor fizesse memória dele, ainda vivo o pai, como de sumo sacerdote",
+   "nota": "«faceret memoriam» → «fizesse memória» (lição 8: «fazer menção», aqui «fazer memória» por ser fórmula do latim); «vivente patre» → «ainda vivo o pai»."
+  },
+  {
+   "bloco": "secao 4 trecho 7",
+   "latim": "et Machabaei necessitate instante sabbato pugnabant",
+   "traducao": "e os Macabeus, instando a necessidade, combatiam no sábado",
+   "nota": "«Machabaei» → «Macabeus»."
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "latim": "plus enim licet regi quam legibus statuatur",
+   "traducao": "pois ao rei é lícito mais do que o que se estatui pelas leis",
+   "nota": "«legibus» → «leis» minúscula (normas); «statuatur» → «se estatui»."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "quasi e quibusdam folliculis, puritatem mentis exuere",
+   "traducao": "despojar a pureza da mente da concupiscência da carne, como de certos invólucros",
+   "nota": "«folliculis» → «invólucros»; «exuere» → «despojar»."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "emundatum quemque a sordibus vitiorum per ora praedicantium, Ecclesiae membris incorporari",
+   "traducao": "cada um que for purificado das imundícies dos vícios pela boca dos pregadores",
+   "nota": "«sordibus» → «sórdidas» (substantivo: as imundícies); «per ora» → «pela boca»."
+  },
+  {
+   "bloco": "secao 1 trecho 4",
+   "latim": "ubi tanti valuit ut totus homo",
+   "traducao": "onde tanto valeu que o homem todo",
+   "nota": "Revisor: Vivès traz como a base, sem sujeito expresso para «valuit»; Turim acrescenta «aliena» («ubi tanti valuit aliena ut»), isto é, a fé alheia, dos que carregavam. Segue-se a base (D4); o sujeito fica subentendido, como no latim."
+  },
+  {
+   "bloco": "secao 1 trecho 17",
+   "latim": "Paralysis autem typus est corporis",
+   "traducao": "A paralisia, porém, é tipo do corpo",
+   "nota": "Revisor: Vivès traz «corporis», como a base; Turim traz «torporis» («tipo do torpor»), que se liga melhor a «quo piger jacet in mollitie carnis». Segue-se a base (D4); registrado, não seguido."
+  },
+  {
+   "bloco": "secao 2 trecho 8",
+   "latim": "Et factus est cum accumberet",
+   "traducao": "E aconteceu que, estando à mesa",
+   "nota": "Revisor: «factus» por «factum» (o Evangelho da seção traz «Et factum est cum accumberet»); Vivès traz o mesmo «factus». Lido «factum» → «E aconteceu», como no Evangelho."
+  },
+  {
+   "bloco": "secao 3 trecho 12",
+   "latim": "Quia hi novi praedicatores testamenti existunt",
+   "traducao": "Porque estes são pregadores do novo testamento",
+   "nota": "Revisor: «novi» pode concordar com «praedicatores» (nominativo plural, «novos pregadores») ou com «testamenti» (genitivo singular, «do novo testamento»); lido com «testamenti», pela oposição que segue com as «leis velhas» e os «velhos costumes». O Arquivo e Vivès trazem a mesma ordem das palavras. Ver R-mc02-20."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l363:2113:1761",
+   "bloco": "secao 3 evangelho",
+   "parma": "pharisacorum",
+   "le": "pharisaeorum",
+   "traducao": "e dos fariseus jejuavam",
+   "nota": "«pharisacorum» → «pharisaeorum» (D5): «dos fariseus»."
+  },
+  {
+   "chave": "l363:2143:2536",
+   "bloco": "secao 4 evangelho",
+   "parma": "introvit",
+   "le": "introivit",
+   "traducao": "como entrou na casa de Deus",
+   "nota": "«introvit» → «introivit» (D5): «entrou»."
+  },
+  {
+   "chave": "l363:2406:1536",
+   "bloco": "secao 2 evangelho",
+   "parma": "discipulsi",
+   "le": "discipulis",
+   "traducao": "disseram aos seus discípulos",
+   "nota": "«discipulsi» → «discipulis» (D5): «aos seus discípulos»."
+  },
+  {
+   "chave": "l363:529:2501",
+   "bloco": "secao 2 evangelho",
+   "parma": "rusus",
+   "le": "rursus",
+   "traducao": "E saiu de novo para o mar",
+   "nota": "«rusus» → «rursus» (D5): «de novo»."
+  },
+  {
+   "chave": "l363:89:2633",
+   "bloco": "secao 2 evangelho",
+   "parma": "suergens",
+   "le": "surgens",
+   "traducao": "e, levantando-se, seguiu-o",
+   "nota": "«suergens» → «surgens» (D5): «levantando-se»."
+  },
+  {
+   "chave": "l364:2284:1615",
+   "bloco": "secao 1 trecho 10",
+   "parma": "divnitas",
+   "le": "divinitas",
+   "traducao": "nem a divindade impediu",
+   "nota": "«divnitas» → «divinitas» (D5): «divindade»."
+  },
+  {
+   "chave": "l365:528:2320",
+   "bloco": "secao 1 trecho 20",
+   "parma": "hahet",
+   "le": "habet",
+   "traducao": "Este tem muito de terra",
+   "nota": "«hahet» → «habet» (D5): «tem»."
+  },
+  {
+   "chave": "l367:715:858",
+   "bloco": "secao 3 trecho 9",
+   "parma": "desideriun",
+   "le": "desiderium",
+   "traducao": "por desejo, jejuarão",
+   "nota": "«desideriun» → «desiderium» (D5): «desejo»."
+  }
+ ],
+ "exames": {
+  "secao 2 trecho 7: fórmula": "«Sic ergo Levi … a telonio negotiorum saecularium solum sequitur Verbum quod dicit Luc. 14»: «sequitur» é verbo com objeto («Verbum»), não fórmula de lema; traduzido «segue somente o Verbo» (lição 9). Não há lema nem «Segue-se:» a perder.",
+  "secao 3 trecho 11: fórmula": "«et qui traditiones sequitur hominum»: «sequitur» é verbo com objeto («traditiones»), não fórmula de lema; traduzido «segue as tradições dos homens» (lição 9). Não há lema a introduzir.",
+  "secao 3 trecho 7: razao": "O latim tem 21 palavras e a tradução, 36 (razão 1,71, no limite de 1,70). O excesso vem de «Sponsum ergo seipsum vocat» → «Chama-se, pois, a si mesmo esposo» (pronome reflexivo e verbo com «se») e de «tamquam Ecclesiam desponsaturus» → «como quem havia de desposar a Igreja» (particípio futuro desdobrado). Nenhuma oração foi omitida nem acrescentada."
+ }
+}

@@ -1,0 +1,433 @@
+{
+ "mudancas": [
+  {
+   "bloco": "secao 1 trecho 1",
+   "antes": "o que tivessem condenado à morte, entregavam atado ao juiz",
+   "depois": "entregar atado ao juiz aquele que tivessem condenado à morte",
+   "motivo": "R-mc15-01 (revisor): a oração de «ut» explica o «costume»: «entregar … aquele que tivessem condenado»; a forma do rascunho deixava a frase sem regência."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "antes": "É pagão, de fato,",
+   "depois": "É gentio, de fato,",
+   "motivo": "R-mc15-02 (revisor): G-03: «gentilis» → «gentio», como em mc10 («a Pilatos gentio»); «pagão» não é usado na tradução."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "antes": "desfazendo o crime, não fosse dispensado pelo governador",
+   "depois": "desfazendo a acusação, não fosse solto pelo governador",
+   "motivo": "R-mc15-03 (revisor): «crimine diluto»: o que se desfaz é a acusação; «dimitteretur» é «fosse solto», como «dimittere» em toda a seção 2."
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "antes": "sendo doutor da lei e eloquente",
+   "depois": "sendo doutor da Lei e eloquente",
+   "motivo": "R-mc15-04 (revisor): G-04: o sujeito é Jesus, e a lei é a de Moisés: «Lei» com maiúscula, regra da tradução."
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "antes": "como sempre fazia por eles",
+   "depois": "como sempre lhes fazia",
+   "motivo": "R-mc15-05 (revisor): «sicut semper faciebat illis»: o dativo é «lhes», não «por eles»."
+  },
+  {
+   "bloco": "secao 2 ligacao 1",
+   "antes": "como sempre fazia por eles",
+   "depois": "como sempre lhes fazia",
+   "motivo": "R-mc15-06 (revisor): a mesma correção do Evangelho da seção."
+  },
+  {
+   "bloco": "secao 2 trecho 2",
+   "antes": "no que se mostra, tanto pela gravidade da culpa notável, que cometera homicídio; como",
+   "depois": "no que se mostra notável, tanto pela gravidade da culpa, porque cometera homicídio, como",
+   "motivo": "R-mc15-07 (revisor): «in quo notabilis ostenditur … tum … tum»: «notável» é predicativo do ladrão, e «quia homicidium fecerat» é causal."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "antes": "Não há dúvida de que Mateus cala",
+   "depois": "Não há dificuldade em que Mateus cale",
+   "motivo": "R-mc15-08 (revisor): G-07: «Nulla quaestio est quod»: não há questão, isto é, nenhuma dificuldade de harmonia, em que Mateus cale."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "antes": "se um cala outra coisa que outro menciona",
+   "depois": "se um cala alguma coisa que outro menciona",
+   "motivo": "R-mc15-09 (revisor): «si aliquid alius tacet quod alius commemorat»: «aliquid» é «alguma coisa»."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "antes": "porque chamavam reis aos cristos, e quem disse",
+   "depois": "porque chamavam cristos aos reis, também quem disse",
+   "motivo": "R-mc15-10 (revisor): «quia reges christos appellabant»: eram os reis que se chamavam ungidos; «et qui dixit» é «também quem disse»."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "antes": "isto é, Cristo; interessa, porém, ao sentido",
+   "depois": "isto é, Cristo. Nada importa, porém, ao sentido",
+   "motivo": "R-mc15-11 (revisor): G-06: o latim foi corrigido pela imagem de Parma («Christum. Nihil autem interest», P26): «Nada importa, porém»."
+  },
+  {
+   "bloco": "secao 2 trecho 6",
+   "antes": "Quis, pois, tomar daí ocasião",
+   "depois": "Queria, com efeito, tomar daí ocasião",
+   "motivo": "R-mc15-12 (revisor): «volebat enim»: imperfeito e conectivo explicativo."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "antes": "o que soa Barrabás, desenfreada é precipitada no tártaro",
+   "depois": "o que Barrabás significa, é precipitada, desenfreada, no tártaro",
+   "motivo": "R-mc15-13 (revisor): «quod sonat Barabbas»: o que o nome significa; «effrenata» é predicativo, entre vírgulas."
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "antes": "deixassem de ter sede da morte",
+   "depois": "deixassem de ter mais sede da morte dele",
+   "motivo": "R-mc15-14 (revisor): «mortem ejus sitire desisterent»: falta «dele» («ejus»); «mais» marca o «deixar de»."
+  },
+  {
+   "bloco": "secao 3 trecho 7",
+   "antes": "despido dela no fim, escandalizando-se ela, veste-se",
+   "depois": "despido dela no fim que escandaliza, veste-se",
+   "motivo": "R-mc15-15 (revisor): G-14: «in fine scandalizante»: o particípio concorda com «fine», dentro do «in»."
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "antes": "a escritura costuma",
+   "depois": "a escrita costuma",
+   "motivo": "R-mc15-16 (revisor): G-16: fala-se do ato de escrever com cana («scriptura … calamo fieri»), não da Escritura."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "antes": "de fato, houve uma e outra coisa: ele mesmo, com efeito, primeiro",
+   "depois": "houve, com efeito, uma e outra coisa: pois ele mesmo, de fato, primeiro",
+   "motivo": "R-mc15-17 (revisor): a ordem dos conectivos segue o latim («utrumque enim factum est: ipse enim primo»)."
+  },
+  {
+   "bloco": "secao 4 trecho 5",
+   "antes": "a eira dos condenados",
+   "depois": "a área dos condenados",
+   "motivo": "R-mc15-18 (revisor): «area damnatorum»: o terreno das execuções, não a eira de trigo."
+  },
+  {
+   "bloco": "secao 4 trecho 7",
+   "antes": "misturado com fel: mas, com efeito, pôs pela amargura",
+   "depois": "misturado com fel: o fel, com efeito, pôs pela amargura",
+   "motivo": "R-mc15-19 (revisor): D5: Parma imprime «sed quippe», erro por «fel quippe» (Turim «fel»; o próprio Agostinho), visto na imagem (p. 432); a tradução lê «fel»."
+  },
+  {
+   "bloco": "secao 4 trecho 12",
+   "antes": "o norte a direita tem; o austro assenta à esquerda",
+   "depois": "o norte ocupa a direita; o sul fica à esquerda",
+   "motivo": "R-mc15-20 (revisor): «dexteram tenet aquilo; auster sinistram»: português corrente; «austro» → «sul»."
+  },
+  {
+   "bloco": "secao 4 trecho 16",
+   "antes": "donde se pudesse tirar ou o erro desse gênero, ou refutar a mentira",
+   "depois": "donde se pudesse ou tirar um erro desse gênero, ou refutar a mentira",
+   "motivo": "R-mc15-21 (revisor): o «vel … vel» liga os dois infinitivos («vel auferri … vel refelli»)."
+  },
+  {
+   "bloco": "secao 4 trecho 16",
+   "antes": ", sem ainda terminada a qual se fizeram as coisas",
+   "depois": ", a qual ainda não terminara quando se fizeram as coisas",
+   "motivo": "R-mc15-22 (revisor): «qua nondum finita»: ablativo absoluto, com sentido temporal."
+  },
+  {
+   "bloco": "secao 4 trecho 16",
+   "antes": "em que lugar oportuno Marcos pôs",
+   "depois": "em quão oportuno lugar Marcos pôs",
+   "motivo": "R-mc15-23 (revisor): «quam opportuno loco»: exclamativo de grau."
+  },
+  {
+   "bloco": "secao 4 trecho 18",
+   "antes": "algum ponto",
+   "depois": "algum momento",
+   "motivo": "R-mc15-24 (revisor): «articulus» de tempo: momento."
+  },
+  {
+   "bloco": "secao 4 trecho 18",
+   "antes": "à casa do sogro Caifás",
+   "depois": "à casa do sogro de Caifás",
+   "motivo": "R-mc15-25 (revisor): «ad domum soceri Caiphae»: o sogro de Caifás é Anás (Jo 18,13)."
+  },
+  {
+   "bloco": "secao 5 trecho 1",
+   "antes": "Atado o potro da Judeia à vinha",
+   "depois": "Atado o jumentinho da Judeia à vinha",
+   "motivo": "R-mc15-26 (revisor): «pullus»: «jumentinho», como em mc11 (o «pullus» da entrada em Jerusalém)."
+  },
+  {
+   "bloco": "secao 5 trecho 4",
+   "antes": "por sinais muito mais fortes aquele que pedistes",
+   "depois": "por sinais muito mais fortes do que os que pedistes",
+   "motivo": "R-mc15-27 (revisor): D5: Parma imprime «quem», erro por «quam» (Turim «quam»), visto na imagem (p. 434); é o comparativo de «multo fortioribus»."
+  },
+  {
+   "bloco": "secao 6 evangelho",
+   "antes": "exclamou Jesus em voz alta",
+   "depois": "exclamou Jesus em alta voz",
+   "motivo": "R-mc15-28 (revisor): «voce magna»: «em alta voz», como em mc01 e mc05."
+  },
+  {
+   "bloco": "secao 6 evangelho",
+   "antes": "emitida uma grande voz, expirou\n",
+   "depois": "emitida uma grande voz, expirou.\n",
+   "motivo": "R-mc15-29 (revisor): Parma não põe ponto em «expiravit» (segue o número do parágrafo); a tradução fecha a frase."
+  },
+  {
+   "bloco": "secao 6 ligacao 1",
+   "antes": "exclamou Jesus em voz alta",
+   "depois": "exclamou Jesus em alta voz",
+   "motivo": "R-mc15-30 (revisor): a mesma correção do Evangelho da seção."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "antes": "Eles, porém, tendo enchido de vinagre uma esponja, a aplicaram à sua boca",
+   "depois": "Eles, porém, ofereceram à sua boca uma esponja cheia de vinagre",
+   "motivo": "R-mc15-31 (revisor): «Illi autem spongiam plenam aceto, obtulerunt ori ejus»: não há «encher» no latim; «obtulerunt» é «ofereceram»."
+  },
+  {
+   "bloco": "secao 7 evangelho",
+   "antes": "e serviam-no e outras muitas",
+   "depois": "e serviam-no; e outras muitas",
+   "motivo": "R-mc15-32 (revisor): Parma imprime «ministrabant ei. et aliae multae» (visto na imagem): a pausa forte fica."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "antes": "abre-se o céu,",
+   "depois": "abre-se o céu.",
+   "motivo": "R-mc15-33 (revisor): G-49: Parma imprime vírgula e segue o rótulo de Teofilato; não falta nada (visto na imagem). A tradução fecha a frase."
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "antes": "Isto também mostra o templo animado",
+   "depois": "Isto mostra-o também o templo animado",
+   "motivo": "R-mc15-34 (revisor): «Hoc et templum animatum ostendit»: «templum» é o sujeito."
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "antes": "que tão poderosamente e senhorilmente expirara",
+   "depois": "que assim expirara, com poder e senhorio",
+   "motivo": "R-mc15-35 (revisor): G-44: «quod sic potenter et dominative»: «sic» é «assim»; «com poder», como em secao 6 trecho 11."
+  },
+  {
+   "bloco": "secao 7 trecho 4",
+   "antes": "a causa manifesta do milagre do centurião",
+   "depois": "a causa manifesta da admiração do centurião",
+   "motivo": "R-mc15-36 (revisor): «miraculi centurionis»: o centurião admirou-se (o trecho anterior, «admiratus»); é a admiração dele."
+  },
+  {
+   "bloco": "secao 7 trecho 5",
+   "antes": "E isto admirou-se sobretudo, que",
+   "depois": "E disto se admirou sobretudo: que",
+   "motivo": "R-mc15-37 (revisor): «Et hoc maxime miratus est, quod»: «disto se admirou», com a explicação depois dos dois-pontos."
+  },
+  {
+   "bloco": "secao 7 trecho 9",
+   "antes": "e não se levava a culpa, por antigo uso da gente,",
+   "depois": "e, por antigo uso da nação, não se tinha por culpa,",
+   "motivo": "R-mc15-38 (revisor): «nec ducebatur in culpam, more antiquo gentis»: «não se tinha por culpa»; «gentis» é a nação judaica."
+  },
+  {
+   "bloco": "secao 7 trecho 10",
+   "antes": "do mistério da cruz a ciência e da ressurreição",
+   "depois": "do mistério da cruz e da ressurreição a ciência",
+   "motivo": "R-mc15-39 (revisor): «a mysterio crucis et resurrectionis scientia»: os dois genitivos vão juntos."
+  },
+  {
+   "bloco": "secao 8 trecho 2",
+   "antes": "pudesse obter a faculdade de o servir",
+   "depois": "pudesse obter a faculdade de o prestar",
+   "motivo": "R-mc15-40 (revisor): «obsequium praestandi»: o «o» retoma «ministério» e «obsequium»; «prestar» é o verbo do latim."
+  },
+  {
+   "bloco": "secao 8 trecho 7",
+   "antes": "em linho de terra",
+   "depois": "em linho terreno",
+   "motivo": "R-mc15-41 (revisor): «in lineo terreno»: adjetivo."
+  },
+  {
+   "bloco": "secao 8 trecho 11",
+   "antes": "e envolve com coração limpo e morto aos pecados, estabelecido com o amparo da fé e fecha com o opérculo",
+   "depois": "e, com coração limpo e morto aos pecados, envolve-o, estabelecido com o amparo da fé, e fecha-o com o opérculo",
+   "motivo": "R-mc15-42 (revisor): «et … involvit … stabilitum … et … claudit»: o objeto é o sacrifício, e «stabilitum» concorda com ele."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "antes": "\nOu então vinho com mirra, isto",
+   "depois": "\nOu então, vinho com mirra, isto",
+   "motivo": "H-mc15-01 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 4 trecho 25",
+   "antes": "o judaico, porém, a lei escrita",
+   "depois": "o judaico, porém, a Lei escrita",
+   "motivo": "H-mc15-02 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
+  },
+  {
+   "bloco": "secao 4 trecho 20",
+   "antes": "toda língua recordasse a perfídia",
+   "depois": "toda língua mencionasse a perfídia",
+   "motivo": "H-mc15-03 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "secao 1 ligacao 1",
+   "latim": "Tu es rex",
+   "traducao": "Tu és o rei",
+   "nota": "«Tv» lido «Tu»; nenhuma testemunha foi achada com esta forma; não conferi na imagem; ver G. Revisão (ciclo 5, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «Tv es rex» → «Tu es rex» (revisao/decisoes.tsv)."
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "latim": "Judaei mortem",
+   "traducao": "os judeus … deixassem de ter mais sede da morte dele",
+   "nota": "«Judoei» lido «Judaei»; só o Tesseract traz «Judoei»; não conferi na imagem; ver G. Revisão (ciclo 5, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «Judoei mortem» → «Judaei mortem» (revisao/decisoes.tsv)."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "latim": "Christum. Nihil autem interest sententiae",
+   "traducao": "isto é, Cristo. Nada importa, porém, ao sentido",
+   "nota": "o latim traz «Christum autem interest» sem «Nihil» e sem ponto; Vivès e Tesseract trazem «Christum. Nihil autem interest»; traduzi a forma de Parma ao pé da letra; ver G. Revisão (ciclo 5, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «Christum autem interest sententiae» → «Christum. Nihil autem interest sententiae» (revisao/palavras-repostas.json, P26)."
+  },
+  {
+   "bloco": "secao 2 ligacao 3",
+   "latim": "dimisit illi Barabbam",
+   "traducao": "soltou-lhe Barrabás",
+   "nota": "a ligação traz «illi» (singular, concorda com «populo»); o Evangelho traz «illis»; traduzi cada forma como está; ver G."
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "latim": "At illis magis clamabant",
+   "traducao": "Eles, porém, gritavam ainda mais",
+   "nota": "D5, certo: «illis» → «illi» (nominativo, os judeus); só o Tesseract foi achado com a frase, e traz «illis»; não conferi na imagem."
+  },
+  {
+   "bloco": "secao 3 trecho 3",
+   "latim": "et est rubra quaedam purpuram cocco simillima",
+   "traducao": "é uma certa púrpura vermelha muito semelhante ao escarlate",
+   "nota": "D5, certo: «purpuram» → «purpura» (concorda com «quaedam»); Arquivo e Tesseract trazem «purpuram»; não conferi na imagem."
+  },
+  {
+   "bloco": "secao 3 trecho 7",
+   "latim": "Item ea exutus in fine scandalizante",
+   "traducao": "Do mesmo modo, despido dela no fim que escandaliza, veste-se",
+   "nota": "construção obscura; ver G."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "latim": "et ibi decalvatur",
+   "traducao": "e ali é descalvado",
+   "nota": "o sujeito de «decalvatur» não está no latim de Parma; o Turim traz «decalvatur Christus»; ver G."
+  },
+  {
+   "bloco": "secao 6 trecho 5",
+   "latim": "eum formam servi scias",
+   "traducao": "quando sabes a forma de servo",
+   "nota": "«eum» lido «cum»; Arquivo e Vivès trazem «eum formam servi scias»; Turim e Tesseract: não achado; não conferi na imagem; ver G."
+  },
+  {
+   "bloco": "secao 6 trecho 1",
+   "latim": "unde dicitur. Et facta hora sexta",
+   "traducao": "por isso se diz: E, feita a hora sexta",
+   "nota": "o ponto antes do lema («Et facta») passa a dois-pontos; nenhuma testemunha foi achada com esta frase; ver G."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "latim": "Currens outem unus",
+   "traducao": "Correndo, porém, um",
+   "nota": "D5, provável: «outem» → «autem»; Tesseract traz «outem», Vivès traz «autem»; Arquivo e Turim: não achado; não conferi na imagem."
+  },
+  {
+   "bloco": "secao 7 evangelho",
+   "latim": "ministrabant ei. et aliae multae",
+   "traducao": "e serviam-no; e outras muitas",
+   "nota": "o ponto antes de «et aliae» (minúscula) sai (só o Tesseract foi achado com esta frase, e traz o ponto); ver G."
+  },
+  {
+   "bloco": "secao 7 trecho 9",
+   "latim": "ut meteret earum carnalia, cujus illae metebant spiritulia",
+   "traducao": "para que ceifasse as coisas carnais delas aquele de quem elas ceifavam as espirituais",
+   "nota": "«spiritulia» lido «spiritualia»; Vivès traz «spiritulia» e Turim traz «spiritua- lia»; Arquivo e Tesseract: não achado; não conferi na imagem; ver G."
+  },
+  {
+   "bloco": "secao 8 trecho 4",
+   "latim": "Pilatus autem mirabatur si jam obiisset",
+   "traducao": "Pilatos, porém, admirava-se de que já tivesse morrido",
+   "nota": "«sj» lido «si»; o Tesseract traz «sj» e o Vivès traz «si»; não conferi na imagem; ver G. Revisão (ciclo 5, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «mirabatur sj jam» → «mirabatur si jam» (revisao/decisoes.tsv)."
+  },
+  {
+   "bloco": "secao 8 trecho 11",
+   "latim": "involvit munimine fidei stabilitum. et operculo spei",
+   "traducao": "e, com coração limpo e morto aos pecados, envolve-o, estabelecido com o amparo da fé, e fecha-o com o opérculo da esperança",
+   "nota": "o ponto antes de «et operculo» (minúscula) sai; só o Tesseract foi achado com esta frase; construção obscura; ver G."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l450:2562:2841",
+   "bloco": "secao 6 trecho 7",
+   "parma": "outem",
+   "le": "autem",
+   "traducao": "Segue-se: Correndo, porém, um",
+   "nota": "«outem» → «autem» (D5, provável; Tesseract «outem», Vivès «autem»): «Segue-se: Correndo, porém, um, e enchendo uma esponja de vinagre etc.»."
+  },
+  {
+   "chave": "l445:425:3573",
+   "bloco": "secao 2 evangelho",
+   "parma": "illis",
+   "le": "illi",
+   "traducao": "gritavam ainda mais",
+   "nota": "«illis» → «illi» (D5, certo): «Eles, porém, gritavam ainda mais: Crucifica-o. Pilatos, porém, querendo satisfazer o povo»; só o Tesseract foi achado com a frase."
+  },
+  {
+   "chave": "l447:526:2807",
+   "bloco": "secao 3 trecho 3",
+   "parma": "purpuram",
+   "le": "purpura",
+   "traducao": "certa púrpura vermelha",
+   "nota": "«purpuram» → «purpura» (D5, certo): «é uma certa púrpura vermelha muito semelhante ao escarlate»; Arquivo e Tesseract trazem «purpuram»."
+  },
+  {
+   "chave": "l448:438:2215",
+   "bloco": "secao 4 trecho 6",
+   "parma": "loca",
+   "le": "loco",
+   "traducao": "neste lugar do monte",
+   "nota": "Revisão (ciclo 5, regra D6): Parma imprime «loca» (visto na imagem, p. 432); a tradução segue «loco» (tabela D5, certo)."
+  },
+  {
+   "chave": "l448:653:2557",
+   "bloco": "secao 4 trecho 7",
+   "parma": "sed",
+   "le": "fel",
+   "traducao": "misturado com fel: o fel, com efeito, pôs pela amargura",
+   "nota": "Revisão (ciclo 5, regra D6): Parma imprime «sed» (visto na imagem, p. 432); a tradução segue «fel» (tabela D5, certo)."
+  },
+  {
+   "chave": "l450:915:2510",
+   "bloco": "secao 5 trecho 4",
+   "parma": "quem",
+   "le": "quam",
+   "traducao": "por sinais muito mais fortes do que os que pedistes",
+   "nota": "Revisão (ciclo 5, regra D6): Parma imprime «quem» (visto na imagem, p. 434); a tradução segue «quam» (tabela D5, certo)."
+  },
+  {
+   "chave": "l450:2375:1088",
+   "bloco": "secao 6 trecho 5",
+   "parma": "eum",
+   "le": "cum",
+   "traducao": "quando sabes a forma de servo",
+   "nota": "Revisão (ciclo 5, regra D6): Parma imprime «eum» (visto na imagem, p. 434); a tradução segue «cum» (tabela D5, certo)."
+  },
+  {
+   "chave": "l451:2481:1523",
+   "bloco": "secao 7 trecho 9",
+   "parma": "spiritulia,",
+   "le": "spiritualia",
+   "traducao": "as espirituais",
+   "nota": "Revisão (ciclo 5, regra D6): Parma imprime «spiritulia,» (visto na imagem, p. 435); a tradução segue «spiritualia» (tabela D5, certo)."
+  }
+ ],
+ "exames": {}
+}

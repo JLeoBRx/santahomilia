@@ -1,0 +1,48 @@
+@capitulo 0 | Parma p. 335–337
+@lingua pt-BR
+@original latim/mc00.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-01, piloto, 2026-12-24); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/mc00.json
+
+@parte Carta dedicatória | Parma p. 335
+Ao reverendo Pai em Cristo, o senhor Anibaldo, venerável Cardeal Presbítero da Basílica dos Doze Apóstolos, Frei Tomás de Aquino, da Ordem dos Frades Pregadores, todo seu. Deus, artífice das coisas, trazendo tudo ao ser só em vista da sua bondade, infundiu em todas as criaturas o amor natural do bem, para que, enquanto cada coisa ama e deseja naturalmente o bem que lhe convém, se mostre que ela, por uma admirável conversão, retorna ao seu autor. Mas a natureza racional é preferida às demais nisto, que pode contemplar pela sabedoria a própria fonte universal da bondade, e saboreá-la suavemente pelo amor da caridade: donde vem que o bem da sabedoria, pelo qual nos achegamos à própria fonte da bondade, seja preferido a todos os bens humanos segundo o juízo da reta razão. Pois é ela a que não conhece o fastio: de tal modo que quem a come ainda tem fome, e quem a bebe não cessa de ter sede. É ela a que de tal modo se opõe ao pecado que os que agem segundo ela não pecam. É ela a que concede aos seus ministros um fruto que não falha, de modo que os que a explicam possuam a vida eterna. Excede, pois, os prazeres em doçura, os tronos e os reinos em segurança, e todas as riquezas em utilidade. Deleitado, pois, com dons desta espécie, empreguei o ministério da exposição na sabedoria evangélica, escondida desde os séculos no mistério, que a Sabedoria de Deus encarnada trouxe à luz, compilando as sentenças dos sagrados Doutores; ao que me induziu primeiro o mandado do Papa Urbano quarto, de feliz memória. Mas, porque, tirado desta vida aquele Sumo Pontífice, restavam por expor três Evangelhos, de Marcos, de Lucas e de João, para que a negligência não deixasse imperfeita a obra que a obediência começara, empreguei com muito trabalho um estudo diligente, a fim de completar a exposição dos quatro Evangelhos, guardada em todos a mesma forma ao pôr as autoridades dos santos e ao antepor os seus nomes. E, para que a dita exposição dos santos se tornasse mais íntegra e contínua, fiz traduzir para o latim algumas exposições dos Doutores gregos, das quais intercalei muitas coisas nas exposições dos Doutores latinos, anotados antes os nomes dos autores. Mas, porque convém que dos frutos dos trabalhos se ofereçam oblações aos sacerdotes, julguei que devia oferecer ao Presbítero dos Apóstolos a obra da Exposição evangélica, fruto do meu trabalho: na qual a vossa autoridade receba o que lhe é devido, de modo que a diligência de quem sabe exerça a censura do juízo; e a antiga dileção compreenda, no presente de quem oferece, o afeto do amor.
+
+@parte Prefácio | Parma p. 336–337
+@epigrafe
+O meu Deus tornou-se a minha fortaleza, e disse: É pouco que sejas meu servo para levantar as tribos de Jacó, e converter as borras de Israel. Dei-te para luz dos gentios, para que sejas a minha salvação até o extremo da terra. Is 49,6.
+
+@trecho Glosa | sobre o passo: Que me forma
+O profeta Isaías anuncia de antemão, com um oráculo manifesto, a vocação dos gentios e a causa da salvação deles, dizendo: O meu Deus tornou-se a minha fortaleza etc.
+
+@trecho Jerônimo | sobre Isaías, liv. 13
+Nestas palavras mostra-se que Cristo é chamado servo enquanto foi formado desde o ventre: pois antes destas palavras se antepõe: Isto diz o Senhor, que me forma desde o ventre como seu servo. Pois fora vontade do Pai que os péssimos vinhateiros recebessem o Filho enviado: por isso Cristo fala deles aos discípulos em Mt 10: “Não vades pelo caminho dos gentios; mas ide antes às ovelhas perdidas da casa de Israel.” Como, pois, Israel não foi reconduzido a Deus, por isso o Filho de Deus fala aos judeus que não creem, dizendo: O meu Deus tornou-se a minha fortaleza: o qual também me consolou a respeito da rejeição do meu povo, e disse: É pouco se me servires para levantar as tribos de Jacó, que caíram por culpa sua, e para converter as borras, ou os restos, de Israel: pois em lugar deles te dei para luz de todos os gentios, para que ilumines o mundo inteiro, e a minha salvação, pela qual os homens se salvam, faças chegar até os extremos da terra.
+
+@trecho Glosa
+Das palavras citadas podemos, pois, colher duas coisas: a primeira delas é o poder divino, que havia em Cristo, e pelo qual foi eficaz para a iluminação dos gentios; porque se diz: O meu Deus tornou-se a minha fortaleza. “Deus, pois, estava em Cristo reconciliando consigo o mundo;” como diz o Apóstolo em 1Cor 5: por isso também o Evangelho, pelo qual os que creem se salvam, “é poder de Deus para a salvação de todo o que crê;” como diz o mesmo Apóstolo em Rm 1. A segunda é a iluminação dos gentios e a salvação do mundo, cumprida por Cristo por disposição do Pai, porque se diz: Dei-te para luz dos gentios: por isso, depois da sua ressurreição, o Senhor, para cumprir a disposição do Pai, enviou os discípulos a pregar, dizendo em Mt, último capítulo: “Ensinai todas as nações:” dos quais uns receberam o ministério de pregar aos judeus, outros, o de pregar aos gentios. Como, porém, convinha que o Evangelho não só fosse pregado por causa dos presentes “mas também escrito por causa dos futuros, a mesma distinção se observou nos escritores do Evangelho: pois Mateus escreveu o Evangelho para os judeus em língua hebraica; Marcos, porém, foi o primeiro a escrever o Evangelho entre os gentios.
+
+@trecho Eusébio | História eclesiástica, liv. 2, cap. 15
+Pois, tendo surgido para a cidade de Roma a clara luz do Verbo de Deus, a palavra da verdade e da luz, que era pregada por Pedro, iluminou as mentes de todos com uma audição aprazível; de tal modo que os que o ouviam todos os dias nunca se saciavam: por isso nem só o ouvir lhes bastava; mas pedem com todas as súplicas a Marcos, discípulo dele, que pusesse por escrito as coisas que aquele pregava de palavra, para delas terem uma lembrança perpétua, a fim de que em casa e fora permanecessem nas meditações de tal palavra; e não cessam de suplicar antes de alcançarem o que tinham pedido: e esta foi a causa de se escrever o Evangelho segundo Marcos. Pedro, porém, quando soube pelo Espírito Santo que fora despojado por um furto piedoso, alegrou-se, considerando por isso a fé e a devoção deles; e confirmou o feito e entregou às Igrejas o escrito, para ser lido perpetuamente.
+
+@trecho Jerônimo | sobre Marcos, no prefácio
+Começa, porém, o princípio pela pregação de Cristo na idade mais perfeita, e não se afadiga com o nascimento do menino quem fala da perfeição do Filho de Deus.
+
+@trecho Crisóstomo
+Faz, porém, uma narração compendiosa e breve, no que imitou o mestre, isto é, Pedro, que se aplicava à brevidade.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 1, cap. 30
+Por isso Mateus, que tomara a seu cargo narrar a pessoa régia de Cristo, teve Marcos junto a si como companheiro e abreviador, que de certo modo seguisse os seus passos: pois é próprio dos reis não estarem sem o séquito de companheiros. Mas o sacerdote, porque entrava sozinho no santo dos santos, por isso Lucas, cuja intenção era acerca do sacerdócio de Cristo, não teve, como companheiro que o servisse, alguém que de certo modo abreviasse a sua narração.
+
+@trecho Beda | quase no início do Comentário a Marcos
+Deve-se notar também que os santos evangelistas estabeleceram, cada um, um começo diverso da sua narração, um término diverso. Pois Mateus, tomando o exórdio do nascimento do Senhor, conduziu a série da sua narração até o tempo da ressurreição do Senhor; Marcos, começando do início da pregação evangélica, chegou até o tempo da ascensão do Senhor e da pregação dos seus discípulos a todos os gentios pelo mundo; Lucas, porém, começando o Evangelho pelo nascimento do Precursor, terminou na ascensão do Senhor; João, tomando o princípio da eternidade do Verbo de Deus, chega, evangelizando, até o tempo da ressurreição do Senhor.
+
+@trecho Ambrósio | sobre Lucas, no prefácio
+Como, pois, Marcos começara pela expressão do poder divino, com razão é figurado sob a imagem do leão.
+
+@trecho Remígio | sobre Marcos
+Pelo leão também é significado Marcos: porque, assim como o leão solta no deserto uma voz terrível, assim Marcos começou pela voz no deserto, dizendo no cap. 1: Voz do que clama no deserto.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 1, cap. 6
+Embora também da figura se possa dizer de outro modo. Pois Marcos, que não quis narrar nem a estirpe régia, como Mateus, por isso significado pelo leão, nem a sacerdotal, como Lucas, significado pelo novilho, nem a parentela nem a consagração; e todavia se mostra versado nas coisas que Cristo homem operou, parece significado pela figura do homem naqueles quatro animais.
+
+@trecho Teofilato | sobre o Evangelho de Marcos
+Ou então, a águia indica o Evangelho segundo Marcos: pois começou pela profecia de João. A profecia, porém, contempla agudamente o que está longe, como a águia.

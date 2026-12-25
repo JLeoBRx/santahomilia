@@ -1,0 +1,479 @@
+/**
+ * Catena Aurea de Santo Tomás de Aquino, piloto de Marcos (Etapas 0 a 3).
+ * Confere o registro das decisões do responsável, a tabela das seções (cobertura de
+ * todos os versículos, na Vulgata e na numeração atual), o texto latino, a tradução e,
+ * na Etapa 3, o índice próprio do site e o que o site mostra (em prévia até a publicação).
+ */
+import { test, describe } from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+
+const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
+const C = path.join(RAIZ, 'dados', 'homilias', 'catena-aurea');
+const ler = (p) => JSON.parse(fs.readFileSync(path.join(C, p), 'utf8'));
+
+// Versículos por capítulo de Marcos na Vulgata Clementina (Mc 4 tem 40; Mc 8, 39; Mc 9, 49).
+const VULGATA = [45, 28, 35, 40, 43, 56, 37, 39, 49, 52, 33, 44, 37, 72, 47, 20];
+// Na numeração atual: Mc 4 tem 41; Mc 8, 38; Mc 9, 50.
+const ATUAL = [45, 28, 35, 41, 43, 56, 37, 38, 50, 52, 33, 44, 37, 72, 47, 20];
+
+describe('Catena Aurea, Marcos, Etapa 0', { skip: !fs.existsSync(C) }, () => {
+  const R = ler('registro-editorial.json');
+  const S = ler('marcos/secoes.json');
+
+  test('as quatro decisões do piloto estão registradas como aprovadas, com a resposta do responsável', () => {
+    assert.deepEqual(R.decisoes.map((d) => d.id), ['D1', 'D2', 'D3', 'D4', 'D5', 'D6', 'D7']);
+    for (const d of R.decisoes) {
+      assert.equal(d.estado, 'aprovada', d.id);
+      // D1 a D4 vieram da aprovação do piloto; D5 (os erros de impressão de Parma), da avaliação da Etapa 1;
+      // D6 (as falhas do latim vistas na imagem), da avaliação do ciclo 2 da tradução (tarefa 1-07);
+      // D7 (João depois de Marcos), da conversa depois da autorização do ciclo 5
+      const resposta = { D5: /«Podemos seguir A,/, D6: /«Aprovar os três», resposta do responsável, em 24\/12\/2026 \(UTC\), à pergunta «Aprova o ciclo 2/, D7: /«Certo, vamos manter o plano, .* E depois Joao em levantamento/ };
+      assert.match(d.aprovacao, resposta[d.id] || /«Aprovar piloto Marcos»/, d.id);
+    }
+    assert.match(R.etapas.etapa_1.estado, /em andamento|concluída/);
+    assert.match(R.etapas.etapa_1.aprovacao, /Autorizar Etapa 1/);
+  });
+
+  test('105 seções que cobrem, sem lacuna, todos os versículos de Marcos na Vulgata', () => {
+    assert.equal(S.total_de_secoes, 105);
+    assert.equal(S.capitulos.length, 16);
+    for (const cap of S.capitulos) {
+      assert.equal(cap.versiculos_vulgata, VULGATA[cap.capitulo - 1], `Mc ${cap.capitulo}`);
+      let fim = 0;
+      cap.secoes.forEach((s, i) => {
+        assert.equal(s.secao, i + 1);
+        const m = s.vulgata.match(/^Mc (\d+),(\d+)-(\d+)$/);
+        assert.ok(m, s.vulgata);
+        assert.equal(Number(m[1]), cap.capitulo);
+        const [a, b] = [Number(m[2]), Number(m[3])];
+        assert.ok(a <= b, s.vulgata);
+        // começa no versículo seguinte ao fim da seção anterior, ou no mesmo, se ele foi partido
+        assert.equal(a, s.versiculo_inicial_partido ? fim : fim + 1, `Mc ${cap.capitulo}, seção ${s.secao}`);
+        fim = b;
+      });
+      assert.equal(fim, cap.versiculos_vulgata, `Mc ${cap.capitulo}: a última seção chega ao fim do capítulo`);
+    }
+  });
+
+  test('a numeração atual segue as diferenças da Vulgata em Mc 4,40 e Mc 8,39–9,49', () => {
+    const ref = (c, n) => S.capitulos[c - 1].secoes[n - 1].referencia_atual;
+    assert.equal(ref(4, 5), 'Mc 4,35-41');
+    assert.equal(ref(8, 5), 'Mc 8,34-9,1');
+    assert.equal(ref(9, 1), 'Mc 9,2-8');
+    assert.equal(ref(9, 6), 'Mc 9,43-50');
+    assert.equal(ref(1, 7), 'Mc 1,16-20');
+    // os fins de capítulo na numeração atual
+    for (const cap of S.capitulos) {
+      const ult = cap.secoes.at(-1).referencia_atual.match(/(\d+),(\d+)$|-(\d+)$/);
+      const fimAtual = Number(ult[2] ?? ult[3]);
+      const capAtual = cap.capitulo === 8 ? 9 : cap.capitulo;
+      if (cap.capitulo !== 8) assert.equal(fimAtual, ATUAL[capAtual - 1], `Mc ${cap.capitulo}`);
+      else assert.equal(fimAtual, 1);
+    }
+  });
+
+  test('a Catena fica fora do índice das homilias: tem índice próprio (D2)', () => {
+    const indice = fs.readFileSync(path.join(RAIZ, 'dados', 'homilias', 'indice.json'), 'utf8');
+    assert.doesNotMatch(indice, /catena/i);
+    // só o módulo da Catena, a interface e o leitor de textos a conhecem
+    const conhecem = fs.readdirSync(path.join(RAIZ, 'js')).filter((f) => /catena/i.test(fs.readFileSync(path.join(RAIZ, 'js', f), 'utf8')));
+    assert.deepEqual(conhecem.sort(), ['app.js', 'catena.js']);
+  });
+});
+
+describe('Catena Aurea, Marcos, Etapa 1: fontes', { skip: !fs.existsSync(path.join(C, 'marcos/fontes/fontes.json')) }, () => {
+  const F = ler('marcos/fontes/fontes.json');
+  const sha = (arq) => crypto.createHash('sha256').update(fs.readFileSync(arq, 'utf8'), 'utf8').digest('hex');
+
+  test('os três OCRs do archive.org estão guardados sem mudança (sha256 conferido)', () => {
+    assert.deepEqual(Object.keys(F.archive).sort(), ['parma-archive', 'turim', 'vives']);
+    for (const [k, a] of Object.entries(F.archive)) {
+      assert.equal(sha(path.join(C, 'marcos', a.arquivo)), a.sha256_do_arquivo, k);
+      assert.match(a.origem, /^https:\/\/archive\.org\/stream\//, k);
+    }
+  });
+
+  test('o OCR novo de Parma cobre as imagens 351 a 460, com a página impressa n − 16', () => {
+    const ns = Object.keys(F.tesseract).map(Number).sort((a, b) => a - b);
+    assert.equal(ns.length, 110);
+    assert.equal(ns[0], 351);
+    assert.equal(ns.at(-1), 460);
+    for (const n of ns) {
+      assert.equal(F.tesseract[n].pagina_impressa, n - 16, String(n));
+      assert.equal(sha(path.join(C, 'marcos/fontes/parma-tesseract', `l${n}.txt`)), F.tesseract[n].sha256, String(n));
+    }
+  });
+});
+
+describe('Catena Aurea, Marcos, Etapa 1: texto latino', { skip: !fs.existsSync(path.join(C, 'marcos/latim')) }, () => {
+  const LAT = path.join(C, 'marcos/latim');
+  const caps = fs.readdirSync(LAT).filter((a) => /^mc\d\d\.txt$/.test(a)).map((a) => Number(a.slice(2, 4)));
+  const tabela = ler('marcos/secoes.json').capitulos;
+  const duvidas = ler('marcos/revisao/duvidas.json');
+  const colacao = ler('marcos/revisao/colacao.json');
+  const linhas = fs.readFileSync(path.join(C, 'marcos/revisao/decisoes.tsv'), 'utf8').split('\n')
+    .filter((l) => l && !l.startsWith('#') && !l.startsWith('chave\t'));
+
+  test('as decisões têm chave de palavra, leitura e base, sem chave repetida, e todas acharam a palavra', () => {
+    const chaves = new Set();
+    for (const l of linhas) {
+      const c = l.split('\t');
+      assert.equal(c.length, 4, l);
+      assert.match(c[0], /^l\d{3}:\d+:\d+$/, l);
+      assert.ok(c[1] && c[2], l);
+      assert.ok(!chaves.has(c[0]), `chave repetida: ${c[0]}`);
+      chaves.add(c[0]);
+    }
+    assert.equal(colacao.decisoes.registradas, linhas.length);
+    assert.deepEqual(colacao.decisoes.sem_lugar, []);
+  });
+
+  test('a divisão em seções confere: começo e fim do Evangelho pela Vulgata e números de Vivès e Turim', () => {
+    // a única exceção conhecida: a seção 4 do capítulo 3 não tem número em Vivès nem em Turim
+    for (const [c, d] of Object.entries(colacao.divisao)) {
+      assert.deepEqual(d.conferencia, c === '3' ? ['seção 4: sem número correspondente em Vivès ou Turim'] : [], `capítulo ${c}`);
+    }
+  });
+
+  test('os erros de impressão de Parma (D5): ficam no texto como Parma os imprime, cada um com a leitura que a tradução segue', () => {
+    const erros = fs.readFileSync(path.join(C, 'marcos/revisao/erros-de-parma.tsv'), 'utf8').split('\n').filter((l) => l);
+    assert.equal(erros[0], 'chave\tcapitulo\tpagina\tgrau\tparma\ta_traducao_le\tcontexto\tnota_da_decisao\tobservacao');
+    const linhasErro = erros.slice(1).map((l) => l.split('\t'));
+    assert.equal(linhasErro.length, 162);
+    assert.equal(linhasErro.filter((c) => c[3] === 'certo').length, 137);
+    assert.equal(linhasErro.filter((c) => c[3] === 'provável').length, 25);
+    // as mesmas palavras que as decisões anotam como erro de impressão de Parma, com a mesma nota
+    const notas = new Map(linhas.map((l) => l.split('\t')).filter((c) => /erro de impressão de Parma/.test(c[3])).map((c) => [c[0], c[3]]));
+    assert.deepEqual(linhasErro.map((c) => c[0]).sort(), [...notas.keys()].sort());
+    for (const c of linhasErro) {
+      assert.equal(c.length, 9, c[0]);
+      assert.equal(c[7], notas.get(c[0]), c[0]);
+      assert.ok(c[5], `${c[0]}: falta a leitura que a tradução segue`);
+      // a forma de Parma está no texto do capítulo
+      const txt = fs.readFileSync(path.join(LAT, `mc${c[1].padStart(2, '0')}.txt`), 'utf8');
+      assert.ok(txt.includes(c[4]), `${c[0]}: «${c[4]}» não está em mc${c[1]}`);
+    }
+  });
+
+  test('as correções da divisão em trechos (tarefa 1-05) estão todas no texto, e nenhuma atribuição ficou no meio de um bloco', () => {
+    const seg = ler('marcos/revisao/segmentacao.json');
+    assert.equal(seg.correcoes.length, 26);
+    assert.deepEqual(colacao.segmentacao.aplicadas, seg.correcoes.map((c) => c.id));
+    for (const c of seg.correcoes) {
+      const txt = fs.readFileSync(path.join(LAT, `mc${String(c.capitulo).padStart(2, '0')}.txt`), 'utf8');
+      assert.ok(txt.includes(c.depois), c.id);
+      assert.ok(!txt.includes(c.antes), c.id);
+      assert.ok(c.evidencia && /Vivès|Turim|archive|Parma/.test(c.evidencia), c.id);
+    }
+    const autores = 'Alcuinus|Ambrosius|Anselmus|Athanasius|Augustinus|Basilius|Beda|Chrysologus|Chrysostomus|Cyprianus|Cyrillus|Damascenus|Didymus|Dionysius|Eusebius|Gelasius|Glossa|Gregorius|Haymo|Hieronymus|Hilarius|Isidorus|Leo|Origenes|Rabanus|Remigius|Severianus|Theophylactus|Titus|Victor';
+    const meio = new RegExp(`[^.!?:»] (${autores})(?: \\(|\\. [A-Z])`);
+    for (const n of caps) {
+      const txt = fs.readFileSync(path.join(LAT, `mc${String(n).padStart(2, '0')}.txt`), 'utf8');
+      for (const b of txt.split(/\n(?=@)/)) {
+        const [cab, ...resto] = b.split('\n');
+        const corpo = resto.join(' ');
+        if (/^@(trecho|ligacao)/.test(cab)) {
+          assert.doesNotMatch(corpo, meio, `capítulo ${n}: atribuição no meio de «${cab}»: ${corpo.slice(0, 80)}`);
+          assert.doesNotMatch(corpo, /^\s*[a-z][^ ]* ?[^ ]*\)/, `capítulo ${n}: indicação no texto de «${cab}»`);
+        }
+        // ligação que começa por minúscula só com «sequitur»
+        if (/^@ligacao/.test(cab)) assert.match(corpo.trim(), /^(?:[A-Z«]|sequitur)/, `capítulo ${n}: ligação «${corpo.slice(0, 40)}»`);
+      }
+    }
+  });
+
+  test('as palavras repostas (tarefas 1-06 e 1-07 e revisões dos ciclos da tradução) estão todas no texto, cada uma vista na imagem de Parma', () => {
+    const rep = ler('marcos/revisao/palavras-repostas.json');
+    assert.equal(rep.correcoes.length, 27);
+    assert.deepEqual(colacao.palavras_repostas.aplicadas, rep.correcoes.map((c) => c.id));
+    for (const c of rep.correcoes) {
+      const txt = fs.readFileSync(path.join(LAT, `mc${String(c.capitulo).padStart(2, '0')}.txt`), 'utf8');
+      assert.equal(txt.split(c.depois).length - 1, 1, c.id);
+      assert.ok(!txt.includes(c.antes), c.id);
+      // só se acrescenta: o «antes» é o «depois» sem a palavra reposta
+      const a = c.antes.split(' '), d = c.depois.split(' ');
+      assert.ok(d.length > a.length && a.every((w) => d.includes(w) || d.some((x) => x.startsWith(w))), c.id);
+      assert.match(c.evidencia, /^Parma, p\. \d+ \(imagem \d+ do archive\.org\), vista na imagem/, c.id);
+      assert.match(c.evidencia, /Vivès|Turim/, c.id);
+    }
+  });
+
+  for (const n of caps) {
+    const txt = fs.readFileSync(path.join(LAT, `mc${String(n).padStart(2, '0')}.txt`), 'utf8');
+    test(`capítulo ${n}: estrutura, sem notas dos editores e sem dúvida pendente`, () => {
+      assert.match(txt, new RegExp(`^@capitulo ${n} \\| Parma p\\. \\d+`));
+      if (n === 0) {
+        assert.match(txt, /^@parte Epistola dedicatoria \| Parma p\. 335$/m);
+        assert.match(txt, /^@parte Praefatio \| Parma p\. 336–337$/m);
+        assert.match(txt, /^@epigrafe$/m);
+      } else {
+        const secoes = [...txt.matchAll(/^@secao (\d+) \| Vulgata (Mc [\d,-]+) \|/gm)];
+        const tab = tabela.find((c) => c.capitulo === n).secoes;
+        assert.deepEqual(secoes.map((m) => Number(m[1])), tab.map((s) => s.secao));
+        assert.deepEqual(secoes.map((m) => m[2]), tab.map((s) => s.vulgata));
+        assert.equal((txt.match(/^@evangelho$/gm) || []).length, tab.length);
+        // as páginas do Evangelho (no começo do capítulo) e as do comentário de cada seção
+        assert.equal((txt.match(/^@secao \d+ \| [^\n]* \| Parma p\. [\d–]+ \(Evangelho\), p\. [\d–]+ \(comentário\)$/gm) || []).length, tab.length);
+      }
+      assert.ok((txt.match(/^@trecho /gm) || []).length > 0);
+      // todo trecho tem texto, e «Petrus» sozinho não é autor (é o começo do texto de outro trecho)
+      assert.doesNotMatch(txt, /^@trecho [^\n]*\n(\s*\n)*@/m);
+      assert.doesNotMatch(txt, /^@trecho Petrus\s*$/m);
+      // nenhuma linha de texto começa por sinal (o ponto do nome do autor ou um resíduo que caiu no texto)
+      assert.doesNotMatch(txt, /^[.,;:)?!»]/m);
+      assert.doesNotMatch(txt, /Nicolai|\bAl\. |Ex edit|Opera omnia/);
+      assert.deepEqual(duvidas.filter((d) => d.capitulo === n).map((d) => d.chave), []);
+    });
+  }
+});
+
+describe('Catena Aurea, Marcos, Etapa 2 (tradução)', { skip: !fs.existsSync(path.join(C, 'marcos', 'portugues')) }, () => {
+  const M = path.join(C, 'marcos');
+  const R = ler('registro-editorial.json');
+  const sha = (t) => crypto.createHash('sha256').update(t, 'utf8').digest('hex');
+  // D3: o nome português de cada autor, sem mudar a atribuição (TRADUCAO.md)
+  const AUTORES = {
+    Ambrosius: 'Ambrósio', Augustinus: 'Agostinho', Beda: 'Beda', Chrysostomus: 'Crisóstomo', Cyrillus: 'Cirilo',
+    Eusebius: 'Eusébio', Glossa: 'Glosa', Gregorius: 'Gregório', 'Gregorius Nissenus': 'Gregório de Nissa',
+    Hieronymus: 'Jerônimo', Hilarius: 'Hilário', 'Leo Papa': 'Leão Papa', Origenes: 'Orígenes', Remigius: 'Remígio',
+    Severianus: 'Severiano', Theophylactus: 'Teofilato', Titus: 'Tito',
+  };
+  const blocos = (txt) => txt.split('\n').filter((l) => /^@(parte|epigrafe|secao|evangelho|trecho|ligacao)\b/.test(l));
+  const autor = (l) => (l.match(/^@trecho ([^|]+?)\s*(\||$)/) || [])[1];
+  const erros = fs.readFileSync(path.join(M, 'revisao', 'erros-de-parma.tsv'), 'utf8').trim().split('\n');
+  const cab = erros[0].split('\t');
+  const D5 = erros.slice(1).map((l) => Object.fromEntries(l.split('\t').map((v, i) => [cab[i], v])));
+  const caps = fs.readdirSync(path.join(M, 'portugues')).filter((f) => /^mc\d\d\.txt$/.test(f)).map((f) => f.slice(0, 4));
+
+  test('a Etapa 2 está registrada como autorizada pelo responsável, com o piloto aprovado e a oficina do tradutor montada', () => {
+    const e = R.etapas.etapa_2;
+    assert.equal(e.estado, 'concluída e aprovada pelo responsável');
+    assert.match(e.aprovacao, /«Autorizar Etapa 2», resposta do responsável/);
+    assert.equal(e.plano, 'marcos/TRADUCAO.md');
+    assert.deepEqual(e.tarefas.map((t) => t.id), ['2-01', '2-02', '2-03', '2-04']);
+    assert.match(e.tarefas[3].autorizacao, /«Autorizar fecho Etapa 2», resposta do responsável/);
+    assert.match(e.tarefas[3].aprovacao, /«Aprovar e autorizar», resposta do responsável/);
+    assert.match(e.avaliacao_do_fecho, /«Aprovar e autorizar», resposta do responsável/);
+    assert.equal(e.tarefas[0].estado, 'aprovada');
+    assert.match(e.tarefas[0].aprovacao, /«Aprovar piloto Catena», resposta do responsável/);
+    for (const f of ['INSTRUCOES-TRADUTOR.md', 'diario-do-tradutor.md', 'revisao.md']) assert.ok(fs.existsSync(path.join(M, 'oficina', f)), f);
+    assert.ok(fs.existsSync(path.join(M, 'TRADUCAO.md')) && fs.existsSync(path.join(M, 'DIARIO-DA-TRADUCAO.md')));
+  });
+
+  test('há tradução conferida, e só dos capítulos que têm conferência gravada', () => {
+    assert.ok(caps.includes('mc00'));
+    assert.deepEqual(caps, fs.readdirSync(path.join(M, 'revisao-traducao')).filter((f) => /^mc\d\d\.json$/.test(f)).map((f) => f.slice(0, 4)));
+  });
+
+  for (const c of caps) {
+    test(`${c}: a conferência está presa aos dois textos, e a tradução tem os mesmos blocos e os autores da tabela`, () => {
+      const la = fs.readFileSync(path.join(M, 'latim', `${c}.txt`), 'utf8');
+      const pt = fs.readFileSync(path.join(M, 'portugues', `${c}.txt`), 'utf8');
+      const RT = JSON.parse(fs.readFileSync(path.join(M, 'revisao-traducao', `${c}.json`), 'utf8'));
+      assert.equal(RT.capitulo, c);
+      assert.equal(RT.sha256_original, sha(la));
+      assert.equal(RT.sha256_traducao, sha(pt));
+      assert.match(pt, /^@capitulo \d+ \| Parma p\. [\d–]+\n@lingua pt-BR\n@original latim\/mc\d\d\.txt/);
+      assert.doesNotMatch(pt, /^@parcial/m);
+      assert.doesNotMatch(pt, /[«»]/);
+      const bl = blocos(la);
+      const bp = blocos(pt);
+      assert.equal(bp.length, bl.length);
+      bl.forEach((l, i) => {
+        const tipo = l.match(/^@(\w+)/)[1];
+        assert.equal(bp[i].match(/^@(\w+)/)[1], tipo, `${c} bloco ${i}`);
+        if (tipo === 'secao') assert.equal(bp[i], l);
+        if (tipo === 'trecho') assert.equal(autor(bp[i]), AUTORES[autor(l)], `${c} bloco ${i}: ${l}`);
+      });
+      // todos os blocos de texto foram conferidos, e cada erro de Parma (D5) do capítulo está registrado
+      assert.ok(RT.blocos_conferidos.length > 0);
+      assert.equal(RT.blocos_conferidos.length, RT.medidas.length);
+      const n = Number(c.slice(2));
+      const d5 = D5.filter((e) => Number(e.capitulo) === n).map((e) => e.chave).sort();
+      assert.deepEqual(RT.erros_de_parma.map((e) => e.chave).sort(), d5);
+    });
+  }
+
+  test('fecho da Etapa 2 (2-04): as fórmulas fixas valem nos 17 textos, e cada mudança do fecho está na conferência do capítulo', () => {
+    let mudancas = 0;
+    for (const c of caps) {
+      const txt = fs.readFileSync(path.join(M, 'portugues', `${c}.txt`), 'utf8');
+      // «por isso se segue» (unde sequitur) e «Ou então,» (Vel no começo do trecho), sem as formas antigas
+      assert.doesNotMatch(txt, /por isso segue-se/, c);
+      assert.doesNotMatch(txt, /^Ou então (?!,)/m, c);
+      const RT = JSON.parse(fs.readFileSync(path.join(M, 'revisao-traducao', `${c}.json`), 'utf8'));
+      if (!RT.fecho_da_etapa_2) continue;
+      assert.equal(RT.fecho_da_etapa_2.tarefa, '2-04', c);
+      const ids = RT.mudancas_na_segunda_leitura.filter((m) => /^H-mc\d\d-\d\d \(revisor\): Fecho da Etapa 2 \(2-04\)/.test(m.motivo)).map((m) => m.motivo.slice(0, 9));
+      assert.deepEqual(ids, RT.fecho_da_etapa_2.mudancas, c);
+      for (const m of RT.mudancas_na_segunda_leitura.filter((x) => x.motivo.startsWith('H-'))) assert.ok(txt.includes(m.depois.trim()), `${c}: ${m.motivo.slice(0, 9)}`);
+      mudancas += ids.length;
+    }
+    assert.equal(mudancas, 141);
+  });
+
+  test('cada rascunho da oficina tem especificação; completo, registra todos os erros de Parma do capítulo; o piloto de mc01 continua lá', () => {
+    const RD = path.join(M, 'oficina', 'rascunhos');
+    // sem rascunho pendente a pasta fica vazia, e o git não guarda pasta vazia: no clone ela não existe
+    const rascunhos = fs.existsSync(RD) ? fs.readdirSync(RD).filter((x) => /^mc\d\d\.txt$/.test(x)) : [];
+    for (const f of rascunhos) {
+      const c = f.slice(0, 4);
+      const r = fs.readFileSync(path.join(RD, f), 'utf8');
+      assert.ok(!fs.existsSync(path.join(M, 'portugues', f)), `${c}: está no rascunho e na tradução conferida`);
+      const E = JSON.parse(fs.readFileSync(path.join(M, 'oficina', 'especificacoes', `${c}.json`), 'utf8'));
+      const d5 = D5.filter((e) => Number(e.capitulo) === Number(c.slice(2)));
+      const reg = E.erros_de_parma.map((e) => e.chave);
+      for (const k of reg) assert.ok(d5.some((e) => e.chave === k), `${c}: ${k} não é erro de Parma do capítulo`);
+      if (!/^@parcial/m.test(r)) assert.deepEqual([...reg].sort(), d5.map((e) => e.chave).sort(), c);
+      for (const e of E.erros_de_parma) assert.equal(e.le, d5.find((x) => x.chave === e.chave).a_traducao_le, `${c}: ${e.chave}`);
+    }
+    // as seções 1 a 4 de mc01 (piloto da 2-01, aprovado pelo responsável) continuam como foram aprovadas,
+    // no rascunho ou, depois do fechamento, na tradução conferida
+    const p1 = [path.join(RD, 'mc01.txt'), path.join(M, 'portugues', 'mc01.txt')].find((x) => fs.existsSync(x));
+    const r1 = fs.readFileSync(p1, 'utf8');
+    const E1 = JSON.parse(fs.readFileSync(path.join(M, 'oficina', 'especificacoes', 'mc01.json'), 'utf8'));
+    assert.match(r1, /seções 1 a 4 na tarefa 2-01, piloto, 2026-12-24/);
+    assert.deepEqual(E1.erros_de_parma.slice(0, 2).map((e) => e.le), ['nuntiaret', 'melle']);
+    for (const d of E1.duvidas.filter((x) => /^secao [1-4] /.test(x.bloco))) {
+      for (const t of d.traducao.split(' … ')) assert.ok(r1.includes(t), t);
+    }
+  });
+});
+
+describe('Catena Aurea, Marcos, Etapa 3: o site (índice próprio, cartão no dia, páginas)', { skip: !fs.existsSync(path.join(C, 'indice.json')) }, async () => {
+  const { montar } = await import('../homilias/catena/indice_site.mjs');
+  const dados = await import('../../js/dados.js');
+  const { CalendarioLiturgico } = await import('../../js/liturgical-calendar.js');
+  const LD = await import('../../js/leituras.js');
+  const HM = await import('../../js/homilias.js');
+  const CT = await import('../../js/catena.js');
+  const I = ler('indice.json');
+  const R = ler('registro-editorial.json');
+  const M = montar();
+  dados.definirCarregador(async (c) => { try { return fs.readFileSync(path.join(RAIZ, c), 'utf8'); } catch { return null; } });
+  await LD.iniciar();
+  await CT.iniciar();
+  const cal = new CalendarioLiturgico(JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados', 'calendario', 'santoral.json'), 'utf8')));
+  const doDia = (iso, previa = true, op = null) => {
+    HM.definirPrevia(previa);
+    const r = CT.catenaDoDia(LD.resolver(cal.dia(iso), op)).map((e) => [e.ref, e.secoes.map((x) => [x.capitulo, x.n])]);
+    HM.definirPrevia(false);
+    return r;
+  };
+
+  test('a Etapa 3 está registrada como autorizada pelo responsável, e a publicação com autorização própria', () => {
+    const e = R.etapas.etapa_3;
+    assert.match(e.autorizacao, /^«Aprovar e autorizar», resposta do responsável, em 25\/12\/2026 \(UTC\)/);
+    assert.match(e.autorizacao, /A publicação \(merge em main\) pede autorização própria/);
+    assert.deepEqual(e.tarefas.map((t) => t.id), ['3-01', '3-02']);
+    assert.equal(e.tarefas[0].estado, 'concluída e aprovada pelo responsável');
+    assert.match(e.tarefas[0].aprovacao, /^«Aprovar e publicar», resposta do responsável, em 25\/12\/2026 \(UTC\)/);
+    assert.match(e.tarefas[1].autorizacao, /^«Aprovar e publicar», resposta do responsável/);
+    assert.equal(e.estado, 'Marcos publicado no site em 25/12/2026, com autorização expressa do responsável');
+  });
+
+  test('o índice está em dia com a tradução e o índice das leituras (indice_site.mjs)', () => {
+    assert.deepEqual(M.erros, []);
+    assert.equal(fs.readFileSync(path.join(C, 'indice.json'), 'utf8'), M.json, 'rode: node ferramentas/homilias/catena/indice_site.mjs gerar');
+  });
+
+  test('Marcos está publicado (autorização expressa do responsável): o site mostra a Catena sem ?previa', () => {
+    assert.equal(I.livros.marcos.estado, 'publicada');
+    assert.deepEqual(doDia('2027-01-24', false), [['Mc 1,14-20', [[1, 6], [1, 7]]]]);
+    HM.definirPrevia(false);
+    assert.deepEqual(CT.livros().map((l) => l.id), ['marcos']);
+    assert.equal(CT.temPrevia(), false);
+  });
+
+  test('as 105 seções, com os autores e os trechos contados da tradução', () => {
+    const caps = I.livros.marcos.capitulos;
+    assert.deepEqual(caps.map((c) => c.n), [...Array(17).keys()]);
+    assert.equal(caps.reduce((s, c) => s + c.secoes.length, 0), 105);
+    assert.deepEqual(caps[0].partes, ['Carta dedicatória', 'Prefácio']);
+    let trechos = 0;
+    for (const c of caps) {
+      const txt = fs.readFileSync(path.join(RAIZ, 'dados', `${c.arquivo}.txt`), 'utf8');
+      const t = CT.lerCapitulo(txt);
+      assert.deepEqual(t.secoes.map((s) => s.atual), c.secoes.map((s) => s.atual), `mc${c.n}`);
+      for (const s of c.secoes) {
+        const lido = t.secoes.find((x) => x.n === s.n);
+        assert.equal(lido.blocos.filter((b) => b.tipo === 'trecho').length, s.trechos, `mc${c.n} s${s.n}`);
+        assert.ok(lido.evangelho.length > 10, `mc${c.n} s${s.n}: Evangelho`);
+      }
+      // o leitor do site não perde nenhum trecho do arquivo
+      const lidos = [...t.partes, ...t.secoes].flatMap((s) => s.blocos).filter((b) => b.tipo === 'trecho');
+      assert.equal(lidos.length, (txt.match(/^@trecho /gm) || []).length, `mc${c.n}`);
+      trechos += lidos.length;
+    }
+    assert.equal(trechos, 1456);
+  });
+
+  test('cada Evangelho de Marcos do índice das leituras tem as suas seções (escritas à mão)', () => {
+    const leit = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados', 'leituras', 'indice.json'), 'utf8'));
+    const refs = new Set(Object.values(leit.conjuntos).flat(2).filter(([sec, ref]) => sec === 'Evangelho' && /^Mc /.test(ref || '')).map(([, ref]) => ref));
+    assert.equal(refs.size, 77);
+    assert.deepEqual(Object.keys(I.evangelhos).sort(), [...refs].sort());
+    const E = (r) => I.evangelhos[r].secoes;
+    assert.deepEqual(E('Mc 1,14-20'), [[1, 6], [1, 7]]);
+    assert.deepEqual(E('Mc 1,12-15'), [[1, 5], [1, 6]]);
+    // versículo partido: Mc 6,6b abre a seção 2, que não entra no Evangelho que acaba em 6,6
+    assert.deepEqual(E('Mc 6,1-6'), [[6, 1]]);
+    assert.deepEqual(E('Mc 6,7-13'), [[6, 2]]);
+    // numeração: a Vulgata põe Mc 9,1 no capítulo 8 e numera o capítulo 9 um a menos
+    assert.deepEqual(E('Mc 8,34-9,1'), [[8, 5]]);
+    assert.deepEqual(E('Mc 9,2-10'), [[9, 1], [9, 2]]);
+    assert.deepEqual(E('Mc 2,23-3,6'), [[2, 4], [3, 1], [3, 2]]);
+    assert.deepEqual(E('Mc 7,1-8.14-15.21-23'), [[7, 1], [7, 2]]);
+    assert.deepEqual(E('Mc 16,15-20'), [[16, 3], [16, 4]]);
+    assert.equal(I.evangelhos['Mc 1,14-20'].alem, false);
+    assert.equal(I.evangelhos['Mc 6,1-6'].alem, false);
+    assert.equal(I.evangelhos['Mc 9,2-10'].alem, true);
+    assert.deepEqual(I.evangelhos['Mc 1,14-20'].dias.sort(), ['3º Domingo do Tempo Comum, Ano B', 'Segunda-feira da 1ª semana do Tempo Comum, Ano I', 'Segunda-feira da 1ª semana do Tempo Comum, Ano II']);
+  });
+
+  test('o cartão aparece nos dias com Evangelho de Marcos, em prévia (dias escritos à mão)', () => {
+    assert.deepEqual(doDia('2027-01-24'), [['Mc 1,14-20', [[1, 6], [1, 7]]]]); // 3º domingo do Tempo Comum, Ano B
+    assert.deepEqual(doDia('2027-01-11'), [['Mc 1,14-20', [[1, 6], [1, 7]]]]); // segunda-feira da 1ª semana
+    assert.deepEqual(doDia('2027-02-14'), [['Mc 1,12-15', [[1, 5], [1, 6]]]]); // 1º domingo da Quaresma, Ano B
+    assert.deepEqual(doDia('2027-02-21'), [['Mc 9,2-10', [[9, 1], [9, 2]]]]); // 2º domingo da Quaresma, Ano B (a Transfiguração)
+    assert.deepEqual(doDia('2026-11-29'), [['Mc 13,33-37', [[13, 7]]]]); // 1º domingo do Advento, Ano B
+    assert.deepEqual(doDia('2027-02-10'), []); // Quarta-feira de Cinzas: Mateus
+    assert.deepEqual(doDia('2026-12-25'), []); // Natal: João e Lucas
+    assert.deepEqual(doDia('2028-04-25'), [['Mc 16,15-20', [[16, 3], [16, 4]]]]); // São Marcos (festa, numa terça-feira do Tempo Pascal)
+  });
+
+  test('num dia cujas leituras próprias faltam no acervo, a Catena não aparece (como as homilias)', () => {
+    HM.definirPrevia(true);
+    assert.deepEqual(CT.catenaDoDia({ chave: 'TC-3-domingo-B', alternativas: [], substitutas: true }), []);
+    assert.equal(CT.catenaDoDia({ chave: 'TC-3-domingo-B', alternativas: [], substitutas: false }).length, 1);
+    HM.definirPrevia(false);
+  });
+
+  test('a página: o texto de cada seção vem do arquivo sem mudança', async () => {
+    HM.definirPrevia(true);
+    const l = CT.livro('marcos');
+    const t = await CT.carregarCapitulo(l, 6);
+    HM.definirPrevia(false);
+    const txt = fs.readFileSync(path.join(C, 'marcos', 'portugues', 'mc06.txt'), 'utf8');
+    for (const s of t.secoes) {
+      assert.ok(txt.includes(`@evangelho\n${s.evangelho}\n`), `s${s.n}`);
+      for (const b of s.blocos) assert.ok(txt.includes(`\n${b.texto}\n`), `s${s.n}: ${b.texto.slice(0, 40)}`);
+    }
+    assert.deepEqual(t.secoes.map((s) => s.atual), ['Mc 6,1-6', 'Mc 6,6-13', 'Mc 6,14-16', 'Mc 6,17-29', 'Mc 6,30-34', 'Mc 6,35-44', 'Mc 6,45-52', 'Mc 6,53-56']);
+    assert.equal(t.secoes[0].blocos[0].autor, 'Teofilato');
+    assert.equal(t.secoes[0].blocos[0].indicacao, 'Mc 6, no início do Comentário');
+  });
+
+  test('a nota sobre o método e a autoria (D3) e o crédito da tradução', () => {
+    assert.match(I.obra.metodo, /redação de Santo Tomás/);
+    assert.match(I.obra.autoria, /como a Catena os dá/);
+    assert.match(I.obra.autoria, /não investigou a autoria trecho por trecho/);
+    assert.match(I.obra.evangelho, /Não é o texto do Lecionário/);
+    assert.match(I.obra.traducao.credito, /inteligência artificial/);
+    assert.match(I.obra.traducao.revisao_humana, /revisão humana independente/);
+  });
+});

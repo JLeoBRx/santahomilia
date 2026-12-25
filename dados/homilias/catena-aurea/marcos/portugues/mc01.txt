@@ -1,0 +1,513 @@
+@capitulo 1 | Parma p. 337–347
+@lingua pt-BR
+@original latim/mc01.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2: seções 1 a 4 na tarefa 2-01, piloto, 2026-12-24; seções 5 a 13 na tarefa 2-03, ciclo 1, 2026-12-24); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/mc01.json
+
+@secao 1 | Vulgata Mc 1,1-1 | atual Mc 1,1-1 | Parma p. 337 (Evangelho), p. 337–338 (comentário)
+@evangelho
+Início do Evangelho de Jesus Cristo, Filho de Deus.
+
+@trecho Jerônimo | no prólogo
+O evangelista Marcos, exercendo o sacerdócio em Israel, levita segundo a carne, convertido ao Senhor, escreveu o Evangelho na Itália, mostrando nele o que Cristo devia também à sua estirpe. Pois, pondo o início do Evangelho na voz da exclamação profética, mostra a ordem da eleição levítica, pregando João, filho de Zacarias, enviado na voz do anjo, dizendo: Início do Evangelho de Jesus Cristo, Filho de Deus.
+
+@trecho Jerônimo | no início do Comentário a Marcos
+ἐυαγγελιον, Evangelion, diz-se em grego, em latim chama-se boa-nova, o que pertence propriamente ao reino de Deus, e à remissão dos pecados: pois Evangelho é aquilo pelo qual vem a redenção dos fiéis, e a bem-aventurança dos santos. Os quatro Evangelhos, porém, são um, e o um é quatro. Em hebraico diz-se Jehosua, em grego σωτηρ Soter, em latim Salvador. Diz-se Masciach em hebraico, χριστος, Christos em grego, Ungido em latim, isto é, rei, e sacerdote.
+
+@trecho Beda | no início do Comentário a Marcos
+Deve-se, porém, comparar este princípio do Evangelho com o princípio de Mateus, em que diz: “Livro da geração de Jesus Cristo, filho de Davi, filho de Abraão:” aqui, porém, se diz, Filho de Deus: pois de um e de outro se há de entender o único Senhor Jesus Cristo, filho de Deus, e do homem. E com acerto o primeiro evangelista o nomeia Filho do homem, o segundo, Filho de Deus, para que o nosso entendimento se elevasse pouco a pouco das coisas menores às maiores, e, pela fé e pelos mistérios da humanidade assumida, subisse ao conhecimento da eternidade divina. Com acerto também aquele que havia de descrever a geração humana começou pelo filho do homem, isto é, de Davi, ou de Abraão: com acerto também aquele que começava o seu livro pelo início da pregação evangélica preferiu chamar a Jesus Cristo Filho de Deus, porque era da natureza humana receber da descendência dos patriarcas a verdade da carne, e foi do poder divino pregar o Evangelho ao mundo.
+
+@trecho Hilário | A Trindade, liv. 2, perto do meio
+Não só pelo nome, porém, declarou Cristo Filho de Deus, mas também pela propriedade. Nós (somos filhos de Deus; mas não é tal este Filho: pois este é Filho verdadeiro e próprio por origem, não por adoção; por verdade, não por denominação; por nascimento, não por criação.
+
+@secao 2 | Vulgata Mc 1,2-3 | atual Mc 1,2-3 | Parma p. 337 (Evangelho), p. 338–339 (comentário)
+@evangelho
+Como está escrito no profeta Isaías: Eis que envio o meu anjo diante da tua face, que preparará o teu caminho diante de ti. Voz do que clama no deserto: Preparai o caminho do Senhor, fazei retas as suas veredas.
+
+@trecho Beda | perto do início do Comentário
+Marcos, ao escrever o Evangelho, põe convenientemente em primeiro lugar os testemunhos dos profetas, para assim dar a entender a todos que deviam ser recebidas sem escrúpulo de dúvida as coisas que escrevia, por mostrar que elas tinham sido antes preditas pelos profetas. E ao mesmo tempo, com um só e mesmo princípio do seu Evangelho, instrui os judeus que tinham recebido a Lei, e os Profetas, a receber a graça do Evangelho, e os mistérios que os seus profetas tinham predito; e incita os gentios, que tinham vindo ao Senhor pelos anúncios do Evangelho, a receber, e a venerar, também a autoridade da Lei e dos Profetas: por isso diz: Como está escrito no profeta Isaías: Eis que eu envio o meu anjo diante da tua face.
+
+@trecho Jerônimo | O melhor modo de traduzir, cap. 3
+Isto, porém, não está escrito em Isaías; mas em Malaquias, o último dos doze profetas.
+
+@trecho Crisóstomo | sobre Marcos, hom. 1
+Pode-se, porém, dizer que é falha do escritor. Ou de outro modo se dirá que, reunindo numa só duas profecias ditas em lugares diversos por dois profetas, as pôs. Pois no profeta Isaías, depois da história de Ezequias, escreve-se, Voz do que clama no deserto; e em Malaquias, Eis que envio o meu anjo. O segundo evangelista, pois, pôs as duas profecias como ditas por Isaías, também referindo isto a uma só leitura, mas calando por quem se diz, Eis que envio o anjo.
+
+@trecho Agostinho | Questões do Novo e do Antigo Testamento, questão 58
+Sabendo, pois, que tudo se deve referir ao autor, reconduziu estas palavras a Isaías, que antes tinha dado a entender esse sentido. Enfim, logo depois das palavras de Malaquias acrescentou, dizendo: Voz do que clama no deserto: para juntar as palavras de um e de outro profeta, que pertenciam a um só sentido, sob a pessoa do profeta anterior.
+
+@trecho Beda | Mc 1, sobre: Eis que envio
+Ou de outro modo se deve entender: porque, embora estas palavras não se encontrem em Isaías, o sentido delas, contudo, encontra-se em muitos outros lugares; e mais manifestamente no que acrescentou: Voz do que clama no deserto. Pois o que Malaquias disse, que havia de ser enviado um anjo diante da face do Senhor, que lhe preparasse os caminhos, é o que Isaías disse, que se havia de ouvir a voz do que clama no deserto, a qual dissesse: Preparai o caminho do Senhor. Em ambas as sentenças, porém, se prega igualmente que se há de preparar o caminho do Senhor. Pode, porém, ter acontecido que ao espírito de Marcos, quando escrevia o Evangelho, ocorresse Isaías em lugar de Malaquias, como costuma acontecer; o que, contudo, sem dúvida nenhuma ele emendaria, ao menos avisado por outros, que puderam lê-lo estando ele ainda vivo na carne; se não pensasse que não em vão ocorrera à sua lembrança, que era regida pelo Espírito Santo, um nome de profeta por outro. Pois assim se insinua que tudo o que o Espírito Santo disse pelos profetas, cada coisa é de todos, e tudo é de cada um.
+
+@trecho Jerônimo | pouco depois do início do Comentário a Marcos
+A voz do πνευματος ἁγίου pneumatos agiu soa por Malaquias ao Pai a respeito do Filho, que é a face do Pai, donde foi conhecido.
+
+@trecho Beda | Mc 1, no lugar citado
+João, porém, é chamado anjo, não por comunhão de natureza, segundo a heresia de Orígenes, mas pela dignidade do ofício. Pois anjo, em grego, diz-se em latim mensageiro: com este nome pôde com razão ser chamado aquele homem que foi enviado por Deus para dar testemunho da luz, e anunciar ao mundo o Senhor que vinha na carne: pois consta que todos os que exercem o sacerdócio podem ser chamados anjos por causa do ofício de evangelizar, dizendo o profeta Malaquias, no cap. 2: “Os lábios do sacerdote guardam a ciência; e da sua boca buscam a lei, porque é anjo do Senhor dos exércitos.”
+
+@trecho Teofilato | por volta do início do Comentário a Marcos
+O Precursor de Cristo, pois, é chamado anjo por causa da vida angélica e da reverência excelsa. E o que se diz, Diante da tua face, significa isto, como se dissesse, junto de ti está o teu mensageiro: por isso se mostra a proximidade do Precursor a Cristo: pois junto dos reis andam os que lhes são mais próximos. Segue-se: Que preparará o teu caminho diante de ti: pois pelo batismo preparou as almas dos judeus, para que recebessem a Cristo.
+
+@trecho Jerônimo | no início do Comentário
+Ou então, o caminho do Senhor, pelo qual ele vem aos homens, é a penitência, pela qual Deus desce a nós, e nós subimos a ele: daí, porém, o início da pregação de João foi, Fazei penitência.
+
+@trecho Beda | sobre: Eis que eu envio
+Assim como, porém, João pôde ser chamado anjo porque, evangelizando, precedeu a face do Senhor; assim também pôde com razão ser chamado voz, porque, ressoando, ia adiante do Verbo de Deus: por isso se segue; Voz do que clama no deserto. Pois consta que o Filho unigênito se chama Verbo do Pai; e pela nossa própria fala conhecemos que primeiro soa a voz, para que depois se possa ouvir o verbo.
+
+@trecho Jerônimo | no mesmo lugar
+Diz-se, porém, voz do que clama, porque o clamor costuma fazer-se para os surdos, e para os que estão longe, ou com indignação; coisas que, é certo, aconteceram ao povo judeu, enquanto a salvação está longe dos pecadores: e taparam os seus ouvidos como as áspides surdas; e mereceram ouvir de Cristo a indignação, e a ira, e a tribulação.
+
+@trecho Crisóstomo
+Pelo que se diz, porém, No deserto, a profecia mostra manifestamente que as doutrinas divinas não se dão em Jerusalém, mas no deserto. O que se cumpria à letra quando João Batista pregava, no deserto do Jordão, a aparição salutar do Verbo de Deus. A palavra profética mostra também que, além do deserto que foi mostrado por Moisés, onde fazia veredas, há outro deserto, no qual pregava estar presente a salvação de Cristo.
+
+@trecho Jerônimo | no mesmo lugar
+Ou então, no deserto se faz a voz, e o clamor, porque estavam desertos do espírito de Deus, como casa vazia, e varrida; desertos também de profeta, de rei e de sacerdote.
+
+@trecho Beda
+O que ele clamava, porém, se mostra quando se acrescenta: Preparai o caminho do Senhor, fazei retas as suas veredas. Pois todo aquele que prega a fé reta, e as boas obras, que outra coisa faz senão preparar o caminho ao Senhor que vem aos corações dos que ouvem, para que, a saber, a força da graça penetre esses corações, e a luz da verdade os ilumine? E faz retas as veredas quando, pela palavra da pregação, forma na alma pensamentos puros.
+
+@trecho Jerônimo | no mesmo lugar
+Ou de outro modo. Preparai o caminho do Senhor; isto é, fazei penitência, e pregai: fazei retas as suas veredas, para que, andando pelo caminho real, amemos os nossos próximos como a nós, e a nós mesmos como aos próximos: pois quem ama a si mesmo, e não ama o próximo, desvia-se para a direita: porque muitos agem bem, mas não corrigem bem, como foi Heli: e quem, odiando a si mesmo, ama o próximo, desvia-se para a esquerda: pois muitos corrigem bem, mas não agem bem, como foram os escribas e os fariseus. As veredas, porém, vêm depois do caminho, porque os mandamentos morais se explicam depois da penitência.
+
+@trecho Teofilato | no mesmo lugar
+Ou então, o caminho é o novo testamento, e as veredas, o antigo, como que gasto: pois era necessário preparar-se para o caminho, isto é, para o novo testamento; e convinha que as veredas do antigo testamento se tornassem retas.
+
+@secao 3 | Vulgata Mc 1,4-8 | atual Mc 1,4-8 | Parma p. 337 (Evangelho), p. 339–340 (comentário)
+@evangelho
+Esteve João no deserto batizando, e pregando o batismo de penitência para remissão dos pecados. E saía até ele toda a região da Judeia, e todos os de Jerusalém, e eram batizados por ele no rio Jordão, confessando os seus pecados. E estava João vestido de pelos de camelo, e com um cinto de couro em volta dos seus rins, e comia gafanhotos, e mel silvestre, e pregava, dizendo: Virá depois de mim um mais forte do que eu, do qual não sou digno de, inclinando-me, desatar a correia do seu calçado. Eu vos batizo com água, ele, porém, vos batizará com o Espírito Santo.
+
+@trecho Jerônimo | sobre: Preparai o caminho do Senhor
+Segundo a profecia de Isaías acima posta, o caminho do Senhor é preparado por João pela fé, e pelo batismo, e pela penitência; as veredas se fazem retas pelos sinais austeros da veste de cilício, e do cinto de couro, e do alimento de gafanhotos, e do mel silvestre, e da voz humílima: por isso se diz: Esteve João no deserto. Pois João e Jesus buscam o que se perdeu no deserto; onde o diabo venceu, ali é vencido, onde o homem caiu, ali se levanta. João, porém, interpreta-se graça de Deus; e pela graça começa a narração; pois segue-se, Batizando: pois pelo batismo se dá a graça, pela qual os pecados se perdoam gratuitamente. E o que se consuma pelo esposo inicia-se pelo paraninfo: por isso os catecúmenos, isto é, os instruídos, começam pelo sacerdote, e são crismados pelo bispo; e para designar isto acrescenta-se: E pregando o batismo de penitência para remissão dos pecados.
+
+@trecho Beda | cap. 3, segundo a ordem de Beda
+É claro que João não só pregou o batismo de penitência, mas também o deu a alguns; mas não pôde dar o batismo para remissão dos pecados; pois a remissão dos pecados só nos é concedida no batismo de Cristo. Diz-se, pois: Pregando o batismo de penitência para remissão dos pecados: porque pregava o batismo que desatasse os pecados, já que não o podia dar: para que, assim como precedia o Verbo encarnado do Pai com o verbo da pregação, assim precedesse com o seu batismo, pelo qual os pecados não podem ser desatados, o batismo de penitência pelo qual os pecados se desatam.
+
+@trecho Teofilato | pouco depois do início do Comentário a Marcos
+O batismo de João não tinha a remissão dos pecados, mas trazia aos homens só a penitência: pregava, pois, o batismo de penitência, isto é, aquilo a que levaria o batismo de penitência, a saber, à remissão dos pecados, para que os que, fazendo penitência, recebessem a Cristo, recebessem a remissão dos pecados.
+
+@trecho Jerônimo | sobre: Esteve no deserto João
+Por João, porém, como pelo amigo do esposo, a esposa é conduzida a Cristo, como Rebeca a Isaac pelo servo: por isso se segue: E saía até ele toda a região da Judeia, e todos os de Jerusalém, e eram batizados por ele no rio Jordão: “pois a confissão, e a formosura na sua presença,” isto é, do esposo: Sl 95. Pois a esposa salta do camelo, quando a Igreja agora se humilha ao ver o varão Isaac, isto é, Jesus Cristo. O Jordão, porém, interpreta-se descida alheia, onde os pecados são lavados. Pois nós, outrora alienados de Deus pela soberba, humilhados pelo símbolo do batismo, somos erguidos às alturas.
+
+@trecho Beda | cap. 3
+Daqui, porém, se toma o exemplo de confessar os pecados, e de prometer vida melhor, para os que desejam o batismo, pelo que se acrescenta: Confessando os seus pecados.
+
+@trecho Crisóstomo | hom. 10 sobre Mateus
+Como, porém, João pregava a penitência, trazia os sinais da penitência na veste e no alimento: por isso se segue: E estava João vestido de pelos de camelo.
+
+@trecho Beda | cap. 3, sobre o cap. 1 de Marcos
+De pelos, diz, vestido, não de lã. Uma coisa é sinal de veste austera, outra é de luxo mais delicado. E o cinto de couro, com que estava cingido, como Elias, é sinal de mortificação. Ademais, o que se segue: E comia gafanhotos e mel silvestre, é conveniente a quem habita a solidão, para que satisfizesse não as delícias dos alimentos, mas a necessidade da carne humana.
+
+@trecho Jerônimo | sobre: E João vestido de pelos
+A veste de João, porém, e o alimento e a bebida significam toda a vida austera dos que pregam, e que os futuros gentios haviam de ser unidos à graça de Deus, que é João, por dentro, e por fora: pois com os pelos do camelo são significados os ricos dos gentios, e com o cinto de couro os pobres mortos para o mundo, e com os gafanhotos errantes os sábios deste mundo; os quais, deixando aos judeus as palhas secas, puxam em carros os trigos místicos, e no calor da fé dão saltos para o alto, e com o mel silvestre os fiéis inspirados são nutridos da selva inculta.
+
+@trecho Teofilato | Mc 1, sobre: Vestido de pelos de camelo
+Ou de outro modo. A veste de pelos de camelo era indicativa da dor, dando João a entender que o penitente deve doer-se. Pois o saco significa a dor, e o cinto de couro significa a mortificação do povo judeu; e o alimento de João não só denota a abstinência, mas é também sinal do alimento espiritual de que então o povo se nutria, sem entender nada de alto, mas saltando, contudo, para o alto, e de novo se abaixando: pois tal é o gafanhoto, que salta para o alto, e de novo cai. Assim, pois, o povo se nutria também de mel, que nascia das abelhas, isto é, dos profetas, não, porém, doméstico, mas silvestre, pois os hebreus tinham as Escrituras, como um mel; mas não as entendiam bem.
+
+@trecho Gregório | Morais, liv. 31, cap. 19, sobre o passo de Jó 39: “Porventura o levantarás como os gafanhotos?”, cap. 12 nos exemplares novos
+Ou então, pela própria espécie dos alimentos designou o Senhor, a quem precedia, o qual, porque tomou a doçura da gentilidade infrutuosa, come mel silvestre; e, porque converteu em parte, no seu corpo, a plebe dos judeus, recebeu por alimento gafanhotos, que, dando saltos de repente, logo caem por terra. Pois os judeus davam saltos quando prometiam cumprir os preceitos do Senhor; mas caíam por terra quando, pelas más obras, negavam tê-lo ouvido. Tinham, pois, o salto pela voz e a queda pela ação.
+
+@trecho Beda | Mc 1, cap. 3
+Pois o hábito, e o sustento de João podem exprimir a qualidade do seu viver interior: pois usava vestes mais austeras, porque não acalentou com afagos a vida dos que pecam, mas a repreendeu com o vigor de uma invectiva áspera: tinha um cinto de couro em volta dos rins, porque crucificou a sua carne com os vícios e as concupiscências; comia gafanhotos e mel silvestre, porque a sua pregação sabia a algo doce às multidões, pensando o povo que talvez fosse ele o Cristo; mas antes teve fim, entendendo os seus ouvintes que ele não era o Cristo, mas o Precursor, e o profeta de Cristo. Pois no mel está a doçura, nos gafanhotos o voo ligeiro: por isso se segue: E pregava, dizendo: Virá depois de mim um mais forte do que eu.
+
+@trecho Glosa
+Dizia isto para afastar a opinião da multidão, que cria que ele era o Cristo; e anuncia que o mais forte é Cristo, que havia de perdoar os pecados, o que ele mesmo não podia fazer.
+
+@trecho Jerônimo | sobre: E pregava, dizendo
+Quem é ainda mais forte que a graça pela qual se lavam os pecados, a qual João significa? Sem dúvida aquele que perdoa os pecados sete vezes e setenta vezes. A graça, na verdade, é anterior, mas perdoa os pecados uma só vez pelo batismo; a misericórdia, porém, chega de Adão até Cristo por setenta e sete gerações, e até cento e quarenta e quatro mil.
+
+@trecho Crisóstomo | hom. 11 sobre Mateus
+E, para que não se julgasse que dizia isto segundo a comparação de si com Cristo, acrescenta: Do qual não sou digno de, inclinando-me, desatar a correia do seu calçado. Não é, porém, o mesmo desatar a correia do seu calçado, o que aqui diz Marcos, e levar o calçado, o que diz Mateus. E, na verdade, os evangelistas, seguindo a ordem da narração, e sem se enganarem em nada, dizem que João disse uma e outra coisa segundo outro sentido; os que comentam, porém, expuseram a respeito disto cada coisa de modo diferente: pois chamam correia o laço do calçado. Diz isto, pois, para exaltar a excelência do poder de Cristo, e a grandeza da divindade; como se dissesse: Nem sou suficiente para ser contado na ordem de ministro. Pois é grande coisa, nas coisas que são do corpo de Cristo, como que inclinando-se, olhar para baixo, e ver em baixo a imagem das coisas do alto, e desatar cada uma das coisas inexplicáveis que estão em torno do mistério da encarnação.
+
+@trecho Jerônimo | Mc 1, sobre este lugar
+Pois o calçado está na extremidade do corpo: pois no fim o Salvador encarnou-se para a justiça: por isso pelo profeta se diz em Sl 9: “Até a Idumeia estenderei o meu calçado.”
+
+@trecho Gregório | hom. 7 sobre os Evangelhos, pouco depois do meio
+O calçado também se faz de animais mortos. O Senhor, pois, vindo encarnado, apareceu como que calçado, ele que na sua divindade assumiu as carnes mortas da nossa corrupção. Ou de outro modo. Era costume entre os antigos que, se alguém não quisesse tomar por esposa aquela que lhe competia, lhe desatasse o calçado aquele que viesse a ela como esposo por direito de parentesco: com razão, pois, declara ser indigno de desatar a correia do seu calçado; como se dissesse abertamente: Eu não posso descobrir os pés do Redentor, porque não usurpo para mim, sem merecimento, o nome de esposo.
+
+@trecho Teofilato | Mc 1, sobre: Do qual não sou digno
+Entende-se, porém, também assim. Todos os que vinham, e eram batizados por João, eram desatados pela penitência do laço dos pecados, crendo em Cristo. Assim, pois, João desatava a correia de todos os outros, isto é, o vínculo dos pecados: mas de Jesus não pôde desatar a correia, porque não achou nele pecado.
+
+@trecho Beda | Mc 1, cap. 3, segundo a ordem de Beda
+Assim, pois, João prega o Senhor ainda não manifestamente como Senhor, ou Filho de Deus, mas só como varão mais forte do que ele. Pois os ouvintes, ainda rudes, não compreendiam os arcanos de tão grande mistério, que o Filho de Deus eterno, tendo assumido o homem da Virgem, nascera de novo no mundo: mas tinham de ser introduzidos pouco a pouco, pelo conhecimento da humildade glorificada, na fé da eternidade divina: aos quais, porém, declarando veladamente que este é o verdadeiro Deus, acrescenta: Eu vos batizo na água; ele, porém, vos batizará no Espírito Santo. Pois a quem é duvidoso que nenhum outro senão Deus pode dar a graça do Espírito Santo?
+
+@trecho Jerônimo | sobre: Eu vos batizo
+Pois que diferença há entre a água e o Espírito Santo, que se movia sobre as águas? A água é ministério do homem, o espírito, porém, é mistério de Deus.
+
+@trecho Beda | Mc 1, cap. 3, segundo Beda
+Somos batizados, porém, pelo Senhor no Espírito Santo, não só quando, no dia do batismo, somos lavados na fonte da vida para remissão dos pecados, mas também cada dia, pela graça do mesmo Espírito, somos inflamados para fazer o que agrada a Deus.
+
+@secao 4 | Vulgata Mc 1,9-11 | atual Mc 1,9-11 | Parma p. 337 (Evangelho), p. 340–341 (comentário)
+@evangelho
+E aconteceu naqueles dias que veio Jesus de Nazaré da Galileia, e foi batizado por João no Jordão. E logo, subindo da água, viu os céus abertos, e o Espírito Santo descendo como pomba, e permanecendo nele: e fez-se uma voz dos céus: Tu és o meu Filho amado, em ti me comprazi.
+
+@trecho Jerônimo | sobre: Aconteceu naqueles dias
+O evangelista Marcos, como o cervo que deseja as fontes das águas, dá saltos nos lugares planos, e nos íngremes, e, como a abelha que faz mel, prova sumariamente as flores, por isso narrou Jesus vindo de Nazaré, dizendo: E aconteceu naqueles dias que veio Jesus de Nazaré da Galileia, e foi batizado por João no Jordão.
+
+@trecho Crisóstomo
+Pois, ordenando outro batismo, vem ao batismo de João; o qual, em relação ao seu batismo, era incompleto, mas alheio ao batismo judaico, estando como que no meio de ambos, para mostrar, pela natureza do batismo, que não é batizado para remissão do pecado, ou como quem precisa de receber o Espírito Santo: pois o batismo de João carecia destas duas coisas. Foi batizado, porém, para se tornar conhecido de todos, e para que cressem nele; e para cumprir toda a justiça, que é a observância dos mandamentos: pois era mandamento para os homens receber o batismo do profeta.
+
+@trecho Beda | Mc 4, cap., segundo Beda
+Foi batizado, e para que com o seu batismo fosse aprovado o batismo de João, e para que, santificando a água do Jordão, mostrasse, pela descida da pomba, a vinda do Espírito Santo no lavacro dos que creem: por isso se segue: E logo, subindo da água, viu os céus abertos, e o Espírito Santo descendo como pomba, e permanecendo nele. Abrem-se, porém, os céus não por se descerrarem os elementos, mas aos olhos espirituais, com os quais Ezequiel, no princípio do seu volume, menciona que eles foram abertos. Isto, porém, de ter visto os céus abertos depois do batismo, aconteceu certamente por causa de nós, a quem pelo lavacro da regeneração se abre a porta do reino celeste.
+
+@trecho Crisóstomo | hom. 12 sobre Mateus
+Ou então, para que dos céus se conceda aos homens a santificação, e as coisas terrenas se unam às celestes. E diz-se que o Espírito Santo desceu sobre ele, não como se então pela primeira vez se aproximasse dele (pois nunca tinha sido abandonado por ele) mas para mostrar Cristo, que era pregado por João, como apontado a todos por um como dedo da fé.
+
+@trecho Beda | no lugar citado
+Ter sido visto também o Espírito Santo descer no batismo era sinal da graça espiritual que nos havia de ser conferida no batismo.
+
+@trecho Jerônimo | Mc 1, sobre: Eu vos batizei com água
+Esta é a unção de Cristo segundo a carne, isto é, o Espírito Santo, da qual se diz em Sl 44, Ungiu-te Deus, o teu Deus, com o óleo da alegria, acima dos teus companheiros.”
+
+@trecho Beda | Mc 1, cap. 4, segundo a ordem de Beda
+Bem, porém, desceu o Espírito Santo em forma de pomba, que é animal muito simples, e alheio à malícia do fel, para nos insinuar em figura que busca os corações simples, e não se digna habitar nas mentes ímpias.
+
+@trecho Jerônimo | Mc 1, sobre: Do qual não sou digno etc.
+Também em forma de pomba desceu o Espírito Santo, porque no Cântico cap. 2, se canta da Igreja: “Esposa minha amiga minha, amada minha, pomba minha.” Esposa nos patriarcas, amiga nos profetas, próxima em José, e minha amada em João Batista, pomba em Cristo e nos apóstolos, aos quais se diz em Mt 10, “Sede prudentes como as serpentes, e simples como as pombas.”
+
+@trecho Beda | no lugar citado
+Pousou, porém, a pomba sobre a cabeça de Jesus, para que ninguém pensasse que a voz do Pai fora dirigida a João, e não ao Senhor. Bem acrescentou, porém, Permanecendo nele: pois é próprio de Cristo que o Espírito Santo, uma vez que o enche, nunca se retire. Pois aos seus fiéis a graça do Espírito ora é conferida, ora é tirada, para fazer sinais de poder, e milagres; mas a graça do Espírito nunca lhes falta para a prática da piedade e da justiça, para conservar o amor de Deus, e do próximo. E a voz do Pai ensinou que aquele mesmo que veio a João para ser batizado com os outros é o verdadeiro Filho de Deus, que quer batizar no Espírito Santo: por isso se segue: E fez-se uma voz dos céus: Tu és o meu Filho amado, em ti me comprazi. Por isto, porém, não é ensinado o próprio Filho no que ele não sabia; mas a nós se mostra o que devemos crer.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 14, perto do meio
+Por isso Mateus, no cap. 17, diz que se disse: “Meu Filho amado:” porque quis mostrar que isso valia o mesmo que o que se disse, “Este é o meu Filho,” para que antes se indicasse aos que ouviam que ele mesmo era o Filho de Deus. Se, porém, perguntas qual destas coisas soou naquela voz; aceita qualquer delas, contanto que entendas que os que não referiram a mesma locução referiram a mesma sentença. E que Deus se comprouve no Filho, somos advertidos pelo que se disse, Em ti me comprazi.
+
+@trecho Beda | Mc 1 e cap. 3, segundo Beda
+A nós também a mesma voz ensinou que pela água da ablução, e pelo Espírito da santificação, nos podemos tornar filhos de Deus: no batismo se mostra também o mistério da Trindade. O Filho é batizado, o Espírito desce em forma de pomba, ouve-se a voz do Pai que dá testemunho do Filho.
+
+@trecho Jerônimo | sobre: Aconteceu naqueles dias
+Em sentido moral, também nós, tirados da volubilidade do mundo, pelo odor das flores, e pela pureza, corremos com as donzelas atrás do esposo, e, pelo sacramento do batismo, somos lavados pela graça da remissão nas duas fontes da dileção de Deus e do próximo, e, subindo pela esperança, contemplamos com os olhos do coração puro os segredos celestes. Depois, com espírito contrito e humilhado, com coração simples, recebemos o Espírito Santo que desce sobre os mansos, e que permanece com a caridade que nunca cai. E a voz do Senhor dos céus é dirigida a nós, amados de Deus: “Bem-aventurados os pacíficos, porque serão chamados filhos de Deus:” Mt 5, então se compraz em nós o Pai com o Filho, e o Espírito Santo, quando nos tornamos um só espírito com Deus.
+
+@secao 5 | Vulgata Mc 1,12-13 | atual Mc 1,12-13 | Parma p. 337 (Evangelho), p. 341–342 (comentário)
+@evangelho
+E logo o Espírito o expulsou para o deserto. E estava no deserto quarenta dias e quarenta noites, e era tentado por Satanás; e estava com as feras, e os anjos o serviam.
+
+@trecho Crisóstomo | hom. 13 sobre Mateus
+Porque Cristo fazia e suportava tudo para a nossa doutrina, começou depois do batismo pela habitação do ermo, e combateu contra o diabo, para que cada um dos batizados suporte pacientemente as tentações maiores depois do batismo, e não se perturbe como se isso acontecesse contra a esperança, mas, suportando tudo, permaneça triunfador. Pois ainda que Deus permita que as tentações aconteçam de muitos outros modos, permite-o também por isto, para que reconheças que o homem tentado é posto em maior honra: pois o diabo não se aproxima senão onde vê alguém posto em maior honra: e por isso se diz: E logo o Espírito o expulsou para o deserto. Por isso, porém, não o mostra simplesmente indo para o deserto, mas expulso, para que entendas que isto se faz segundo a palavra da disposição divina: com o que também dá a entender que o homem não se lance a si mesmo na tentação, mas que, como que expulsos por outrem para a tentação, se mostrem vencedores.
+
+@trecho Beda | Mc 1, cap. 5, segundo a ordem de Beda
+Mas para que a ninguém viesse a dúvida por qual espírito o dizia expulso para o deserto, Lucas, avisadamente, pôs primeiro no cap. 4: “que Jesus, cheio do Espírito Santo, voltou do Jordão:” e depois acrescentou: “E era conduzido pelo Espírito ao deserto:” para que não se julgasse que o espírito imundo tivesse algum poder contra aquele que, cheio do Espírito Santo, retirando-se para onde queria, fazia o que queria.
+
+@trecho Crisóstomo | hom. 13 sobre Mateus, não longe do início
+Mas o Espírito o expulsou para o deserto: pois, como se propunha provocar o diabo a tentá-lo, deu-lhe ocasião não só pela fome, mas também pelo lugar: pois então o diabo mais se intromete, quando vê alguns permanecerem solitários.
+
+@trecho Beda | Mc 1, cap. 6, segundo a ordem de Beda
+Retira-se também para o deserto, para nos ensinar, deixadas as seduções do mundo e a sociedade dos perversos, a servir em tudo aos mandamentos divinos. É tentado sozinho pelo diabo, para nos insinuar que “todos os que querem viver piedosamente em Cristo, padecem perseguições:” 2Tm 3: por isso se segue: E estava no deserto quarenta dias e quarenta noites, e era tentado por Satanás. É tentado, porém, quarenta dias e quarenta noites, para indicar que, enquanto aqui vivendo servimos ao Senhor, quer as prosperidades lisonjeiem, o que pertence aos dias, quer as adversidades sobrevenham, o que condiz com a figura da noite, durante todo o tempo o adversário está presente, o qual não cessa de impedir, tentando, o nosso caminho: pois quarenta dias e noites insinuam todo o tempo deste século: porque o mundo é quadripartido, no qual servimos ao Senhor; dez são, porém, os preceitos por cuja observância combatemos contra o inimigo; dez, porém, multiplicados por quatro, fazem quarenta.
+
+@ligacao
+segue-se: E estava com as feras.
+
+@trecho Crisóstomo
+Mas diz isto para mostrar como era o deserto: pois era intransitável para os homens, e cheio de feras. Segue-se: E os anjos o serviam. Pois depois da tentação e da vitória contra o diabo, operou a salvação dos homens. E como diz o Apóstolo em Hb 1; “Os anjos são enviados para o serviço, por causa dos que recebem a herança da salvação.” E note-se que ao que vence a tentação assistem anjos que o servem.
+
+@trecho Beda | no lugar citado, a partir do meio
+Deve-se considerar também que Cristo permanece entre as feras como homem, mas usa do serviço angélico como Deus. E nós também, quando, no ermo do santo modo de vida, toleramos com mente imaculada os costumes bestiais dos homens, merecemos o serviço dos anjos; pelos quais, livres do corpo, seremos transferidos à bem-aventurança eterna.
+
+@trecho Jerônimo | sobre: Aconteceu naqueles dias
+Ou então, nesse momento as feras estão pacificadas conosco, como na arca os animais puros com os impuros, quando a carne não cobiça contra o espírito: depois disso, anjos servidores nos são enviados, para darem aos corações que velam respostas e consolações.
+
+@secao 6 | Vulgata Mc 1,14-15 | atual Mc 1,14-15 | Parma p. 337 (Evangelho), p. 342 (comentário)
+@evangelho
+Depois, porém, que João foi entregue, veio Jesus à Galileia pregando o Evangelho do reino de Deus, dizendo: Porque se cumpriu o tempo, e o reino de Deus se aproximará, fazei penitência, e crede no Evangelho.
+
+@trecho Crisóstomo
+O evangelista Marcos segue a Mateus na ordem; e por isso, depois de dizer que os anjos serviam, acrescenta: Depois, porém, que João foi entregue, veio Jesus à Galileia. Depois das tentações, e dos anjos que servem, retira-se para a Galileia, instruindo-nos a não resistir às violências dos maus.
+
+@trecho Teofilato | Mc 1, sobre: Retirou-se para a Galileia
+E para nos mostrar que nas perseguições convém retirar-se, e não esperar; mas quando tivermos incorrido nelas, convém suportar.
+
+@trecho Crisóstomo
+Retirou-se também para se conservar para a doutrina e para as curas antes de padecer; e, cumpridas todas estas coisas, tornar-se obediente até a morte.
+
+@trecho Beda | cap. 5, a partir do meio
+Entregue João, com acerto começa o Senhor a pregar: por isso se segue: Pregando o Evangelho do reino de Deus. Pois, cessando a Lei, nasce em consequência o Evangelho.
+
+@trecho Jerônimo | sobre: Depois que João foi entregue
+Cessando a sombra, a verdade está presente; João no cárcere, a Lei na Judeia, Jesus na Galileia, Paulo entre os gentios pregando o Evangelho do reino. Pois ao reino terreno sucede a pobreza, e à pobreza dos cristãos se dá o reino sempiterno. A honra terrena, porém, compara-se à espuma da água, ou à fumaça, ou ao sonho.
+
+@trecho Beda | cap. 5 sobre Mateus
+Ninguém, porém, pense que a entrega de João ao cárcere foi feita logo depois do jejum de quarenta dias do Senhor. Pois quem ler o Evangelho de João encontrará que o Senhor, antes da entrega de João, ensinou muitas coisas e fez muitos milagres: tens, com efeito, no Evangelho do mesmo, cap. 2: “Isto fez Jesus como início dos sinais:” e depois: “Pois ainda não fora João posto no cárcere.” Conta-se, porém, que, tendo João lido os volumes de Mateus, de Marcos e de Lucas, aprovou o texto da história, e confirmou que eles tinham dito coisas verdadeiras, mas que tinham tecido a história de um só ano, no qual também padeceu, depois do cárcere de João. Omitido, pois, o ano cujos atos tinham sido expostos pelos três, narrou os feitos do tempo anterior, antes que João fosse encerrado no cárcere. Tendo, pois, dito Marcos que Jesus veio à Galileia, pregando o Evangelho do reino, acrescenta, dizendo: Porque se cumpriu o tempo, e o reino de Deus se aproximará.
+
+@trecho Crisóstomo
+Pois, cumprido o tempo, isto é, quando veio a plenitude do tempo, e Deus enviou o seu Filho, foi conveniente que o gênero humano alcançasse a última dispensação de Deus: e por isso diz que o reino de Deus se aproximará. O reino de Deus, porém, é o mesmo, segundo a substância, que o reino dos céus, ainda que difira pela razão: pois por reino de Deus se entende aquele em que Deus reina; este, porém, está na região dos viventes, quando, vendo Deus face a face, estarão nos bens prometidos. Quer alguém queira tomar o amor como aquela região, quer como alguma outra confirmação dos que se revestem da imagem das coisas supernas, que pelos céus se entendem. Pois é bastante manifesto que o reino de Deus não se encerra nem em lugar nem em tempo.
+
+@trecho Teofilato | sobre: Porque se cumpriu
+Ou então, o Senhor diz que se completou o tempo da Lei; como se dissesse: Até o tempo presente operava a Lei; de agora em diante operará o reino de Deus, que é o modo de vida segundo o Evangelho, a qual convenientemente se assemelha ao reino dos céus. Pois quando vês alguém, revestido de carne, viver segundo o Evangelho, porventura não dirás que este tem o reino dos céus, que não é comida e bebida; mas justiça, e paz, e alegria no Espírito Santo.
+
+@ligacao
+Segue-se: Fazei penitência.
+
+@trecho Jerônimo | sobre: Fazei penitência, e crede no Evangelho
+Faz penitência, pois, quem quer aderir ao bem eterno, a saber, ao reino de Deus. Pois quem deseja o núcleo quebra a noz. A doçura do fruto compensa a amargura da raiz; a esperança do lucro torna deleitoso o perigo do mar; a esperança de salvação mitiga a dor do remédio. Podem, porém, narrar dignamente os louvores de Cristo aqueles que mereceram chegar à palma da indulgência: e por isso, depois de dizer, Fazei penitência, acrescentou, E crede no Evangelho: pois se não crerdes, não entendereis. Fazei penitência, pois, e crede; isto é, renunciai às obras mortas: pois que aproveita crer sem as boas obras? Contudo, não é o mérito das boas obras que conduz à fé; mas a fé começa, para que as boas obras se sigam.
+
+@secao 7 | Vulgata Mc 1,16-20 | atual Mc 1,16-20 | Parma p. 337 (Evangelho), p. 342–343 (comentário)
+@evangelho
+E passando junto ao mar da Galileia, viu Simão, e André, seu irmão, lançando as redes ao mar: pois eram pescadores. E disse-lhes Jesus: Vinde após mim, e farei que vos torneis pescadores de homens. E imediatamente, deixadas as redes, seguiram-no. E, tendo avançado um pouco dali, viu Tiago de Zebedeu, e João, seu irmão, também eles consertando as redes na barca, e logo os chamou. E, deixado seu pai Zebedeu na barca com os assalariados, seguiram-no.
+
+@trecho Glosa
+Posta a pregação de Cristo às multidões, trata o evangelista da vocação dos discípulos, que fez ministros da sua pregação: por isso se segue: E passando junto ao mar da Galileia, viu Simão, e André, seu irmão.
+
+@trecho Teofilato | sobre: Viu Simão, e André
+Como refere o evangelista João: Pedro e André eram discípulos do Precursor. Vendo, porém, que João dera testemunho de Jesus, uniram-se a ele; depois disso, entristecidos porque João fora entregue, voltaram à sua própria arte: por isso se segue: Lançando as redes ao mar: pois eram pescadores. Vê, porém, que eram alimentados dos seus próprios trabalhos, e não da iniquidade: pois tais eram dignos de se tornarem os primeiros discípulos de Cristo: por isso se acrescenta: E disse-lhes Jesus: Vinde após mim. Agora os chama pela segunda vez: pois esta é a segunda vocação, em relação àquela que se lê em João. Para que, porém, são chamados, mostra-se quando se acrescenta: Farei que vos torneis pescadores de homens.
+
+@trecho Remígio
+Porque pela rede da santa pregação trouxeram os peixes, isto é, os homens, do profundo do mar, isto é, da infidelidade, à luz da fé. É de admirar, porém, esta pesca. Os peixes, quando são capturados, logo morrem; os homens, quando capturados, pela palavra da pregação antes são vivificados.
+
+@trecho Beda | cap. 6, segundo a ordem de Beda
+Pescadores, porém, e iletrados são enviados a pregar, para que a fé dos que creem se julgasse estar no poder de Deus, não na eloquência nem na doutrina.
+
+@ligacao
+Segue-se: E imediatamente, deixadas as redes, seguiram-no.
+
+@trecho Teofilato
+Pois não convém fazer demora; mas seguir logo o Senhor. Depois destes, porém, pesca Tiago e João: porque também estes, sendo pobres, sustentavam contudo a velhice do pai: por isso se segue: E, tendo avançado um pouco dali, viu Tiago de Zebedeu. Deixaram, porém, o pai, porque ele os ia impedir no seguimento de Cristo. Assim também tu, quando és impedido pelos pais, deixa-os, e aproxima-te de Deus. Mostra-se, porém, que Zebedeu não creu; a mãe dos apóstolos, porém, creu, a qual seguiu a Cristo depois de morto Zebedeu.
+
+@trecho Beda | cap. 6, no início
+Pode-se perguntar, porém, como chamou dois a dois os pescadores das barquinhas, primeiro Pedro e André, depois, avançando um pouco, os outros dois filhos de Zebedeu: sendo que Lucas diz no cap. 5 que Tiago e João foram chamados para ajudar a Pedro e André, e que Cristo disse só a Pedro: “Não temas: de agora em diante estarás capturando homens:” mas que, postas as barcas em terra, eles o seguiram ao mesmo tempo. Donde se deve entender que primeiro se fez o que Lucas insinua, e depois voltaram, por costume, à captura de peixes, para que depois se fizesse o que Marcos narra aqui. Pois então seguiram o Senhor, não postas as barcas em terra, como por cuidado de voltar, mas como a quem os chamava e ordenava que o seguissem.
+
+@trecho Jerônimo
+Misticamente, porém, nesta quadriga de pescadores somos levados ao éter, como Elias; por estes quatro ângulos é construída a primeira Igreja; por estas quatro letras hebraicas, τετραγράμματον, tetragrammaton, o nome do Senhor é reconhecido por nós, aos quais, por semelhante exemplo, se manda que ouçamos a voz do Senhor que chama, e esqueçamos o povo dos vícios, e a casa do modo de vida paterno, que é loucura para Deus, e a teia de aranhas, na qual o ar vazio, que pende para o nada, nos mantinha, como mosquitos quase caídos, detestando a barca do antigo modo de vida. Pois Adão, que é o nosso genitor segundo a carne, é coberto de peles mortas; e agora, deposto o homem velho com os seus atos, seguindo o homem novo, somos cobertos com as peles de Salomão, pelas quais a esposa se gloria de se ter tornado formosa. Simão, porém, obediente, André, varonil, Tiago, o que suplanta, João, graça, assim soam em latim, nomes pelos quais somos unidos no exército do Senhor, para que pela obediência ouçamos, pela virilidade combatamos, pela suplantação perseveremos, pela graça nos conservemos: as quais quatro são ditas virtudes cardeais: pois pela prudência obedecemos, pela justiça agimos virilmente, pela temperança calcamos a serpente; pela fortaleza merecemos a graça de Deus.
+
+@trecho Teofilato | Mc 1, a partir do meio do Comentário
+Saibas igualmente que aqui é chamada primeiro a ação, depois a contemplação: Pedro, com efeito, é símbolo da vida ativa, pois era mais fervoroso que os outros, como o é a ativa; João, porém, significa a contemplação, pois João disserta mais sobre as coisas divinas.
+
+@secao 8 | Vulgata Mc 1,21-22 | atual Mc 1,21-22 | Parma p. 337 (Evangelho), p. 343 (comentário)
+@evangelho
+E entram em Cafarnaum, e logo, nos sábados, tendo entrado na sinagoga, ensinava-os. E ficavam atônitos com a sua doutrina: pois os ensinava como quem tem poder, e não como os escribas.
+
+@trecho Jerônimo | Mc 1, imediatamente antes do passo: E entram em Cafarnaum
+Marcos, dispondo os ditos do Evangelho em si mesmo, não em si mesmos, não seguindo a ordem da história, guarda a ordem dos mistérios; por isso narra o primeiro milagre nos sábados, dizendo: E entram em Cafarnaum.
+
+@trecho Teofilato | no mesmo lugar
+Retirando-se de Nazaré. No dia de sábado, quando os escribas se reuniam, então, ensinando, entrou na sinagoga: por isso se segue: E logo, nos sábados, tendo entrado na sinagoga, ensinava-os: pois a Lei mandava descansar nos sábados para isto, para que, aplicando-se à leitura, se reunissem. Ensinava, porém, Cristo repreendendo, não adulando, como os fariseus: por isso se segue: E ficavam atônitos com a sua doutrina: pois os ensinava como quem tem poder, e não como os escribas. Ensinava também com poder, transformando os homens para o bem, e ameaçava com a pena os que não criam.
+
+@trecho Beda | cap. 6, sobre Mc 1
+Os escribas também ensinavam aos povos o que está escrito em Moisés e nos Profetas; Jesus, porém, como Deus e Senhor do próprio Moisés, pela liberdade da sua vontade, ou acrescentava à Lei o que parecia faltar, ou, mudando-o, pregava aos povos, como lemos em Mateus cap. 5. “Foi dito aos antigos... eu, porém, vos digo.”
+
+@secao 9 | Vulgata Mc 1,23-28 | atual Mc 1,23-28 | Parma p. 337 (Evangelho), p. 343–344 (comentário)
+@evangelho
+E havia na sinagoga deles um homem com espírito imundo, e exclamou, dizendo: Que há entre nós e ti, Jesus Nazareno? Vieste antes do tempo perder-nos? Sei que és o Santo de Deus. E Jesus o ameaçou, dizendo: Cala-te, e sai do homem. E o espírito imundo, dilacerando-o e exclamando em alta voz, saiu dele. E todos se admiraram, de modo que perguntavam entre si, dizendo: Que é isto? Que nova doutrina é esta? Porque com poder manda também aos espíritos imundos, e lhe obedecem. E logo correu a sua fama por toda a região da Galileia: porque a morte entrou no mundo pela inveja do diabo, contra ele.
+
+@trecho Beda | cap. 7, segundo a ordem de Beda
+Porque a morte entrou no mundo pela inveja do diabo, por isso contra o próprio autor da morte devia operar primeiro o remédio da salvação; e por isso se diz: E havia na sinagoga deles um homem com espírito imundo.
+
+@trecho Crisóstomo
+Espírito, com efeito, chamam-se o anjo, e o ar, e a alma, e também o Espírito Santo. Para que, pois, por causa da comunhão do nome, não caiamos em erro, acrescenta, Imundo: imundo, porém, diz-se por causa da impiedade e do afastamento de Deus, e porque se imiscui em todas as operações imundas e perversas.
+
+@trecho Agostinho | A Cidade de Deus, liv. 9, cap. 20 e 21
+Contra a soberba dos demônios, porém, quão grande poder tenha a humildade de Deus, que apareceu em forma de servo, os próprios demônios o sabem, a ponto de exprimirem estas palavras ao mesmo Senhor revestido da fraqueza da carne: pois se segue: E exclamou, dizendo: Que há entre nós e ti, Jesus Nazareno? Vieste antes do tempo perder-nos. Claro está nestas palavras que neles havia ciência, e não havia caridade: pois temiam dele a sua pena, e não amavam nele a justiça.
+
+@trecho Beda | Mc 1, cap. 7, segundo a ordem de Beda
+Os demônios, com efeito, vendo o Senhor na terra, criam que seriam julgados sem demora.
+
+@trecho Crisóstomo
+Ou então, diz isto como se dissesse: Tirando a imundície, e impondo o conhecimento divino às almas dos homens, não nos dás lugar entre os homens.
+
+@trecho Teofilato
+O demônio julga, com efeito, que sair do homem é a sua perdição: pois os demônios são impiedosos, julgando que sofrem algum mal quando não molestam os homens.
+
+@ligacao
+Segue-se: Sei que és o Santo de Deus.
+
+@trecho Crisóstomo
+Como se dissesse: Considero a tua vinda: pois não tinha conhecimento firme e certo da vinda de Deus. Santo, porém, diz que ele é, não um entre muitos, porque também era santo cada um dos profetas; mas declara que ele é o único: pois pelo artigo que se põe no grego indica um só; pelo temor, porém, reconhece o Senhor de todos.
+
+@trecho Agostinho | A Cidade de Deus, liv. 9, cap. 21
+Tanto, com efeito, se lhes deu a conhecer quanto quis; quis, porém, tanto quanto convinha. Mas deu-se a conhecer não como aos anjos santos, que gozam da eternidade participada dele, segundo aquilo que é o Verbo de Deus; mas como devia dar-se a conhecer a eles, que haviam de ser aterrados, de cujo poder tirânico havia de libertar os predestinados. Deu-se a conhecer, pois, aos demônios, não por aquilo que é a vida eterna, mas por certos efeitos temporais do seu poder, que podem ser visíveis aos sentidos angélicos, mesmo dos espíritos malignos, mais do que à fraqueza dos homens.
+
+@trecho Crisóstomo
+A verdade, porém, não queria testemunhos de espíritos imundos: por isso se segue: E Jesus o ameaçou, dizendo: Cala-te, e sai do homem. Por isso nos é dada uma doutrina salutar, que não creiamos nos demônios, por mais que anunciem a verdade. Segue-se: E o espírito imundo, dilacerando-o e exclamando em alta voz, saiu dele. Pois, porque aquele homem falava como sábio, e proferia as palavras com discernimento, para que não se pensasse que ele compunha as palavras não a partir do demônio, mas a partir do coração, permitiu que o varão fosse dilacerado pelo demônio, para mostrar que era o demônio quem falava.
+
+@trecho Teofilato | sobre: E dilacerando-o
+Para que, vendo, percebessem de que mal era libertado o homem, e por causa do milagre cressem.
+
+@trecho Beda
+Pode, porém, parecer contraditório como, dilacerando-o, ou, como alguns códices têm, contorcendo-o, tenha saído, não lhe tendo feito mal, segundo Lucas. Mas o próprio Lucas diz no cap. 4: “E tendo-o o demônio lançado no meio, saiu dele, e não lhe fez mal.” Donde se entende que Marcos disse isto, Contorcendo-o, ou dilacerando, o que Lucas diz, “Tendo-o lançado no meio:” e o que acrescentou, “E não lhe fez mal,” entende-se que aquele agitar dos membros, e a vexação, não o debilitou, como costumam os demônios sair mesmo com alguns membros amputados ou arrancados. Vendo, porém, o poder do milagre, admiram a novidade da doutrina do Senhor, e são levados à investigação do que tinham ouvido, por aquilo que tinham visto: por isso se segue: E todos se admiraram, de modo que perguntavam: pois para isto se faziam os sinais, para que por isso se cresse mais certamente no Evangelho do reino de Deus, que se pregava, enquanto os que prometiam aos terrígenas as alegrias celestes mostravam na terra obras celestes e divinas. Antes, porém, segundo o testemunho do evangelista, ensinava-os como quem tem poder, e agora, atestando a multidão, com poder manda aos espíritos imundos, e lhe obedecem.
+
+@ligacao
+Segue-se: E logo correu a sua fama por toda a região da Galileia.
+
+@trecho Glosa
+Pois as coisas que os homens muito admiram, divulgam-nas prontamente: porque “da abundância do coração fala a boca:” Mt 12.
+
+@trecho Jerônimo | sobre: Entram em Cafarnaum
+Misticamente, porém, Cafarnaum interpreta-se aldeia da consolação, e o sábado, repouso. O homem com espírito imundo é sanado pelo repouso e pela consolação, para que o lugar e o tempo convenham à salvação. O homem com espírito imundo é o gênero humano, no qual a imundície reinou de Adão até Moisés: pois sem a Lei pecaram, e sem a Lei pereceram. O qual, sabendo o Santo de Deus, recebe ordem de calar-se, enquanto, conhecendo a Deus, não o glorificaram como a Deus, mas serviram antes à criatura que ao criador. O espírito, dilacerando o homem, saiu dele. Aproximando-se a salvação, aproximou-se a tentação: Faraó, estando para deixar partir Israel, persegue Israel; o diabo desprezado levanta-se em escândalos.
+
+@secao 10 | Vulgata Mc 1,29-31 | atual Mc 1,29-31 | Parma p. 337 (Evangelho), p. 344–345 (comentário)
+@evangelho
+E imediatamente, saindo da sinagoga, vieram à casa de Simão e André, com Tiago e João. Estava de cama, porém, a sogra de Simão, com febre: os quais logo lhe falam dela. E, aproximando-se, levantou-a, tomando-a pela mão: e sem demora a febre a deixou, e ela os servia.
+
+@trecho Beda | Mc 1, cap. 7, segundo a ordem de Beda
+Primeiro devia a língua serpentina, para que não espalhasse mais veneno, ser fechada; depois a mulher, que foi seduzida primeiro, ser sanada da febre da concupiscência carnal: por isso se diz: E imediatamente, saindo da sinagoga, vieram à casa de Simão e André, com Tiago e João.
+
+@trecho Teofilato | Mc 1, a partir do meio do Comentário
+Retirou-se, com efeito, como era costume no sábado, perto da tarde, para comer na casa dos discípulos. A que devia servir, porém, estava presa de febres; por isso se segue: Estava reclinada, porém, a sogra de Simão, com febre.
+
+@trecho Crisóstomo
+Os discípulos, porém, como que para receberem dali alguma utilidade, sem esperar a tarde, rogavam que a sogra de Pedro fosse sanada: por isso se segue: Os quais logo lhe falam dela.
+
+@trecho Beda | no lugar citado
+No Evangelho de Lucas, porém, cap. 4, está escrito que “rogaram-lhe por ela.” Ora o Salvador, rogado, ora, de moto próprio, cura os enfermos, mostrando que, também contra as paixões dos vícios, sempre atende às preces dos fiéis, e que, às vezes, aquilo que eles mesmos de modo algum entendem, ou o dá a entender, ou o perdoa aos que pedem piedosamente, ainda que não entendido, segundo o que o Salmista pede em Sl 18, “Os delitos, quem os entende? Dos meus ocultos purifica-me, Senhor.” Por isso também aqui, rogado, sana: pois se segue: E, aproximando-se, levantou-a, tomando-a pela mão.
+
+@trecho Teofilato | Mc 1, sobre: Sogra de Simão
+Por isto se significa que, se alguém adoecer, será curado por Deus, se tiver servido aos santos por amor de Cristo.
+
+@trecho Beda | sobre Lucas, cap. 4
+O fato de frequentar nos sábados, sobretudo, os dons da sua medicina e da sua doutrina, ensina que ele não está sob a Lei, mas acima da Lei, e que não escolhe o sábado judaico; e que o repouso é amado do Senhor, se, atentos à salvação das almas, nos abstivermos da obra servil, isto é, de tudo o que é ilícito. Segue-se: E sem demora a febre a deixou: e ela os servia. A saúde que é conferida por ordem do Senhor volta toda de uma vez, com tanto vigor que logo ela basta para servir aos que a ajudam. Se, porém, dissermos que o varão libertado do demônio significa, moralmente, a alma purificada do pensamento imundo, a mulher curada das febres por ordem do Senhor mostra convenientemente a carne refreada, pelos preceitos da continência, do fervor da sua concupiscência.
+
+@trecho Jerônimo | no lugar citado
+A febre, com efeito, significa a intemperança, da qual nós, filhos da sinagoga, somos sanados pela mão da disciplina, pela elevação do desejo, e servimos à vontade deste que nos sana.
+
+@trecho Teofilato | como acima
+Tem febre, porém, quem se irrita, de modo que, por ira, estende desenfreado a mão; mas se a razão lhe retiver a mão, levanta-se, e assim a razão serve.
+
+@secao 11 | Vulgata Mc 1,32-34 | atual Mc 1,32-34 | Parma p. 337 (Evangelho), p. 345 (comentário)
+@evangelho
+Chegada, porém, a tarde, tendo-se posto o sol, traziam-lhe todos os que estavam mal e os que tinham demônios; e toda a cidade estava reunida à porta. E curou a muitos que eram vexados por várias enfermidades, e expulsava muitos demônios, e não permitia que eles falassem, porque o conheciam.
+
+@trecho Teofilato | sobre: E quando o sol se pôs
+Porque as multidões consideravam que a ninguém era lícito curar em dia de sábado, esperavam por isso o ocaso do sol, para levarem a Jesus os que deviam ser curados; por isso se diz: Chegada, porém, a tarde, tendo-se posto o sol.
+
+@ligacao
+Segue-se: E curou a muitos que eram vexados por várias enfermidades.
+
+@trecho Crisóstomo
+Pelo que diz muitos, devem-se entender todos, segundo o costume da Escritura.
+
+@trecho Teofilato | no lugar citado
+Ou então, diz muitos: pois havia alguns infiéis, que de modo algum foram curados por causa da sua incredulidade. Curou, pois, muitos dos que lhe foram trazidos, isto é, aqueles que tinham fé.
+
+@ligacao
+Segue-se: E expulsava muitos demônios, e não permitia que eles falassem, porque o conheciam.
+
+@trecho Agostinho | Questões do Novo e do Antigo Testamento, cap. 64
+Os demônios sabiam, com efeito, que Cristo era aquele que fora prometido pela Lei: viam nele, com efeito, todos os sinais que os profetas tinham dito: ignoravam, porém, o mistério da sua divindade; como também os seus príncipes. “Se, com efeito, o tivessem conhecido, nunca teriam crucificado o Senhor da majestade.”
+
+@trecho Beda | cap. 9, segundo a ordem de Beda
+Aquele, com efeito, que o diabo tinha conhecido como homem fatigado pelo jejum de quarenta dias, e nem tentando pôde experimentar se era Filho de Deus, agora, pelo poder dos sinais, ou compreendeu, ou antes suspeitou que era Filho de Deus. Não persuadiu, portanto, os judeus a crucificá-lo por julgar que não era Filho de Deus, mas porque não previu que ele mesmo seria condenado pela morte daquele.
+
+@trecho Teofilato | Mc 1, sobre o passo: E não permitia
+Por isso, porém, não permitia que os demônios falassem, ensinando-nos a não crer neles, ainda que digam coisas verdadeiras: pois, se encontrarem alguns que lhes creiam, misturam mentiras às verdades;
+
+@trecho Crisóstomo
+Não é contrário, porém, ao que aqui se diz o que Lucas diz no cap. 4, que “saíam demônios de muitos, clamando e dizendo. Que tu és Cristo, Filho de Deus:” pois acrescentou: E, repreendendo-os, não permitia que falassem. Marcos, com efeito, passando por muitas coisas com brevidade, fala a respeito do fim das palavras antes ditas.
+
+@trecho Beda | cap. 8, segundo a ordem, perto do meio
+Misticamente, porém, o ocaso do sol significa a paixão e a morte daquele que disse em Jo 8: “Enquanto estou no mundo, sou a luz do mundo:” e, pondo-se o sol, mais endemoninhados e enfermos que antes são sanados, porque, vivendo temporalmente na carne, ensinou a poucos dos judeus, e a todos os gentios pelo orbe transmitiu os dons da fé e da salvação.
+
+@trecho Jerônimo | Mc 1, sobre: E toda a cidade estava
+A porta do reino, porém, é moralmente a penitência com a fé, que opera a salvação para as várias enfermidades: pois vários são os vícios de que adoece a cidade do mundo.
+
+@secao 12 | Vulgata Mc 1,35-39 | atual Mc 1,35-39 | Parma p. 337 (Evangelho), p. 345–346 (comentário)
+@evangelho
+E, levantando-se muito de madrugada, saiu para um lugar deserto, e ali orava. E foi atrás dele Simão, e os que estavam com ele. E, tendo vindo a ele, disseram-lhe: Que todos te procuram. E disse-lhes: Vamos às aldeias vizinhas e às cidades, para que também ali eu pregue: pois para isto vim. E ia pregando nas sinagogas deles em toda a Galileia, e expulsando demônios.
+
+@trecho Teofilato | Mc 1, sobre: E de manhã, de madrugada
+Depois que o Senhor curou os enfermos, retira-se à parte: por isso se diz: E, levantando-se muito de madrugada, saiu e foi para um lugar deserto: no que nos ensinou a não fazer algo para aparência, mas, ainda que operemos algo de bom, não o divulgar.
+
+@ligacao
+Segue-se, E ali orava.
+
+@trecho Crisóstomo
+Não porque precisasse de oração: pois era ele quem acolhia as orações dos homens; mas fazendo isto por dispensação, fez-se para nós forma da boa operação.
+
+@trecho Teofilato | sobre: Sai para um lugar deserto
+Mostra-nos, com efeito, que a Deus se deve atribuir, se fazemos algo de bom, e a ele devemos dizer: Porque toda dádiva ótima vem do alto, descendo de ti.
+
+@ligacao
+Segue-se: E foi atrás dele Simão, e os que estavam com ele.
+
+@trecho Crisóstomo
+Lucas, porém, diz que as multidões se aproximaram de Cristo, e disseram o que Marcos aqui diz que disseram os apóstolos, acrescentando: E, tendo vindo a ele, disseram-lhe: Que todos te procuram. Não se contradizem, porém, uns aos outros: pois Cristo aceitou que também depois dos apóstolos a multidão se juntasse, ansiosa, aos pés de Cristo. Acolhia-os com alegria; mas queria deixá-los partir, para que também os demais fossem participantes da sua doutrina, como quem não havia de demorar muito tempo no mundo: e por isso se segue: E disse: Vamos às aldeias vizinhas e às cidades, para que também ali eu pregue.
+
+@trecho Teofilato | sobre: Vamos às aldeias vizinhas
+Passa, com efeito, aos que mais necessitam: porque não convém encerrar a doutrina num só lugar, mas estender por toda parte os seus raios.
+
+@ligacao
+Segue-se: Pois para isto vim.
+
+@trecho Crisóstomo
+No que manifesta o mistério do esvaziamento, isto é, da encarnação, e o domínio da sua divindade, isto é, quando afirma que veio ao mundo espontaneamente. Lucas, porém, diz no cap. 4: “Para isto fui enviado,” declarando a dispensação, e a boa vontade de Deus Pai a respeito da encarnação do Filho.
+
+@ligacao
+Segue-se: E ia pregando nas sinagogas deles em toda a Galileia.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 19
+Nesta pregação, porém, que diz que ele teve em toda a Galileia, entende-se também o sermão do Senhor proferido no monte, de que Mateus faz menção; o qual Marcos não mencionou de todo, nem disse algo semelhante a ele, a não ser que repetiu algumas sentenças não seguidamente, mas esparsas, que o Senhor disse em outros lugares.
+
+@trecho Teofilato | sobre: Pregava nas sinagogas
+Misturou, porém, a operação à doutrina: pois, pregando, depois pôs em fuga os demônios: pois se segue, E expulsando demônios: pois, se Cristo não mostrasse milagres, não se creria no seu discurso: assim também tu, depois da doutrina, opera, para que não seja vazio em ti o teu discurso.
+
+@trecho Beda | Mc 1, cap. 8, segundo a ordem de Beda
+Misticamente, porém, se pelo ocaso do sol é expressa a morte do Salvador, por que não seria indicada a sua ressurreição pelo regresso da madrugada? Em cuja luz manifesta saiu para o deserto dos gentios, e ali orava nos seus fiéis, porque os corações deles, pela graça do Espírito Santo, excitava ao poder da oração.
+
+@secao 13 | Vulgata Mc 1,40-45 | atual Mc 1,40-45 | Parma p. 337 (Evangelho), p. 346–347 (comentário)
+@evangelho
+E veio a ele um leproso, rogando-lhe, e, de joelhos, disse: Se queres, podes limpar-me. Jesus, porém, compadecido dele, estendeu a sua mão, e tocando-o disse-lhe: Quero: sê limpo. E tendo ele dito isto, logo a lepra o deixou, e foi limpo. E ameaçou-o; e logo o lançou fora, e disse-lhe: Vê, não digas a ninguém; mas vai, mostra-te ao príncipe dos sacerdotes, e oferece pela tua purificação o que Moisés ordenou, em testemunho para eles. Mas ele, saindo, começou a pregar, e a divulgar o discurso, de modo que já não podia entrar abertamente na cidade, mas ficava fora, em lugares desertos. E vinham a ele de toda parte.
+
+@trecho Beda | no lugar citado
+Depois que a língua serpentina dos demônios foi fechada, e a mulher, que foi seduzida primeiro, curada da febre, em terceiro lugar o varão, que ouviu as palavras da esposa que lhe persuadia o mal, é limpo da lepra do seu erro, para que a ordem da restauração no Senhor fosse a mesma que fora a ordem da queda nos protoplastos: por isso se segue: E veio a ele um leproso, rogando-lhe.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 19
+Acerca deste leproso limpo, Marcos liga tais coisas que se entende ser ele mesmo aquele que Mateus menciona ter sido limpo então, quando o Senhor desceu do monte depois do sermão.
+
+@trecho Beda | Mc 1, cap. 9
+E porque o Senhor diz em Mt 5: “Não veio abolir a Lei, mas cumpri-la” aquele que era excluído pela Lei, presumindo-se purificado pelo poder do Senhor, indicou que a graça, que podia lavar a mancha do leproso, não vem da Lei, mas está acima da Lei. Mas, assim como no Senhor se declara a autoridade do poder, assim nele a constância da fé: pois se segue: E, de joelhos, disse: Senhor, se queres, podes limpar-me. Caiu de rosto, o que é próprio da humildade e do pudor, para que cada um se envergonhe das manchas da sua vida; mas a vergonha não reprimiu a confissão: mostrou a ferida, e pediu o remédio; e a própria confissão é cheia de religião e de fé: pois na vontade do Senhor pôs o poder.
+
+@trecho Teofilato | Mc 1, sobre: Senhor, se queres
+Não disse, com efeito, Se rogares a Deus, mas se queres, como quem o crê Deus.
+
+@trecho Beda
+Quanto à vontade do Senhor, porém, não duvidou como incrédulo da sua piedade, mas, como consciente da sua imundície, não presumiu. Segue-se: Jesus, porém, compadecido dele, estendeu a sua mão, e tocando-o disse-lhe: Quero: sê limpo. Não se deve, como pensam muitos dos latinos, ligar e ler: Quero limpar; mas separadamente, de modo que primeiro diga: Quero, depois ordene, Sê limpo.
+
+@trecho Crisóstomo | hom. 21 na obra incompleta sobre Mateus
+Por isso, porém, toca o leproso, e não conferiu a saúde só com a palavra, porque na Lei foi dito por Moisés em Lv 22: “Quem tocar um leproso, será imundo até a tarde.” Para mostrar, com efeito, que esta imundície é segundo a natureza, e que a Lei não fora posta por causa dele, mas por causa dos homens puros, e que ele próprio é propriamente o Senhor da Lei, e que não como servo, mas como Senhor, traz a saúde, tocou convenientemente o leproso, embora não houvesse necessidade do toque para a operação da cura.
+
+@trecho Beda | Mc 1, cap. 9, antes do meio
+Por isso também tocou, para provar que não podia ser contaminado aquele que libertava os outros. E ao mesmo tempo é admirável que curou do mesmo modo com que fora suplicado. Se queres, disse o leproso, podes limpar-me; Quero, disse; eis que tens a vontade: sê limpo, e já tens o efeito da piedade.
+
+@trecho Crisóstomo
+Por isso, porém, não só não destruiu a opinião do leproso, mas a confirmou antes: pois com a palavra afugenta a doença, e o que o leproso dissera com a palavra, cumpriu-o com a obra: por isso se segue: E tendo dito isto, logo a lepra o deixou, e foi limpo.
+
+@trecho Beda | no lugar citado
+Nada, com efeito, há de intermediário entre a obra de Deus e o preceito, porque no preceito está a obra: pois disse, e foram feitas:” Sl 148.
+
+@ligacao
+Segue-se: E ameaçou-o, e logo o lançou fora, e disse-lhe: Vê, não digas a ninguém.
+
+@trecho Crisóstomo
+Como se dissesse: Ainda não é tempo de serem pregadas as minhas obras: não preciso da tua pregação. Por isso, porém, nos ensina a não buscar dos homens, pelas nossas obras, honra como retribuição. Segue-se: Mas vai, mostra-te ao príncipe dos sacerdotes. Por isso, porém, o Salvador o manda ao sacerdote, para a prova da cura, e para que não ficasse fora do templo, mas fosse contado na oração com o povo. Manda também, cumprindo o que é da Lei, para tapar a língua maldizente dos judeus. A obra, com efeito, ele mesmo a completou, deixando-lhes a prova da obra.
+
+@trecho Beda | no lugar citado, no meio
+Para que, isto é, o sacerdote entendesse que ele fora curado não pela ordem da Lei, mas pela graça de Deus, acima da Lei.
+
+@ligacao
+Segue-se: E oferece pela tua purificação o que Moisés ordenou, em testemunho para eles.
+
+@trecho Teofilato | no fim do Comentário ao cap. de Marcos
+Mandou, com efeito, oferecer o dom que tinham por costume oferecer os que eram purificados, como em testemunho de que isto não era contra a Lei, mas antes confirmava a Lei, a tal ponto que ele mesmo operava os preceitos da Lei.
+
+@trecho Beda | no lugar citado, a partir do meio
+Se alguém, porém, estranha que o Senhor pareça aprovar o sacrifício judaico, quando a Igreja não o recebe, lembre-se de que ainda não oferecera na paixão o seu holocausto. Não convinha, porém, que fossem tirados os sacrifícios que significavam, antes que aquilo que era significado fosse confirmado pelo testemunho dos apóstolos que pregavam, e pela fé dos povos que criam.
+
+@trecho Teofilato | pouco antes do fim do Comentário ao cap. 1 de Marcos
+O leproso, porém, embora o Senhor o tivesse proibido, tornou público o benefício: por isso se segue: Mas ele, saindo, começou a pregar, e a divulgar o discurso. Convém, com efeito, que o beneficiado seja grato, e dê graças, ainda que o benfeitor não precise.
+
+@trecho Gregório | Morais, liv. 19, cap. 18
+Com razão, porém, se pergunta o que seja que o Senhor mandou ocultar o que fez, e nem por uma hora puderam ser ocultadas? Mas deve-se notar. Fazendo um milagre, mandou que fosse calado, e contudo não pôde ser calado, para que, isto é, os seus eleitos, seguindo os exemplos da sua doutrina, nas grandes coisas que fazem tenham por vontade ocultar-se, mas, para que aproveitem aos outros, sejam revelados contra a vontade. Não quis, pois, que algo se fizesse, e de modo algum pôde; mas deu, pelo magistério da doutrina, o exemplo do que os seus membros devem querer e do que se faça deles mesmo não querendo.
+
+@trecho Beda
+A salvação perfeita de um só, porém, leva muitas multidões ao Senhor: por isso se acrescenta: De modo que já não podia entrar abertamente na cidade, mas ficava fora, em lugares desertos.
+
+@trecho Crisóstomo | cap. 9, segundo a ordem dele, a partir do meio
+O leproso, com efeito, pregava por toda parte a admirável cura, de modo que todos corriam à vista e à fé daquele que curava: de modo que por isso o Senhor não podia evangelizar nas cidades, mas permanecia nos ermos: por isso se segue: E vinham a ele de toda parte.
+
+@trecho Jerônimo | Mc 1, sobre: E ia pregando
+Misticamente, a nossa lepra é o pecado do primeiro homem, que começou pela cabeça quando desejou os reinos do mundo: pois a raiz de todos os males é a cupidez:” 2Tm 6, por isso Giezi, tendo seguido a avareza, é coberto de lepra.
+
+@trecho Beda | cap. 9
+Estendida, porém, a mão do Salvador, isto é, o Verbo de Deus encarnado, tocando a natureza humana, é limpo da variedade do erro antigo.
+
+@trecho Jerônimo | no lugar citado
+Esta lepra, mostrada ao verdadeiro Sacerdote segundo a ordem de Melquisedec, é limpa pela oblação, dizendo-nos ele em Lc 11; “Dai esmola, e tudo vos é limpo.” Quanto ao fato de Jesus não poder entrar abertamente na cidade etc, significa-se que Jesus não foi manifestado a todos os que servem aos louvores largos e de plátanos, e às próprias vontades; mas aos que saem para fora com Pedro, e estão em lugares desertos, que o Senhor escolheu para orar e restaurar o povo, isto é, os que abandonam as delícias do mundo, e tudo o que possuem, para dizerem, A minha porção é o Senhor. A glória do Senhor, porém, é manifestada aos que vêm de toda parte, isto é, pelos planos e escarpados, aos quais nada pode separar da caridade de Cristo.
+
+@trecho Beda | Mc 2, cap. 10
+Também depois do milagre feito na cidade, o Senhor retira-se para o deserto, para mostrar que ama mais a vida quieta e afastada dos cuidados do século, e que por desejo dela aplica o cuidado a sanar os corpos.

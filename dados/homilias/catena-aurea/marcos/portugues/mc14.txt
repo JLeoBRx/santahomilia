@@ -1,0 +1,629 @@
+@capitulo 14 | Parma p. 419–429
+@lingua pt-BR
+@original latim/mc14.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 4, 2026-12-24); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/mc14.json
+
+@secao 1 | Vulgata Mc 14,1-2 | atual Mc 14,1-2 | Parma p. 419 (Evangelho), p. 419–420 (comentário)
+@evangelho
+Era, porém, a Páscoa e os ázimos dois dias depois; e os sumos sacerdotes e os escribas procuravam como o prenderiam com dolo e o matariam. Diziam, com efeito: Não no dia da festa, para que porventura não houvesse tumulto no povo.
+
+@trecho Jerônimo | no início do Comentário ao cap. 14
+Aspergiamos agora com o sangue o nosso livro e os umbrais das casas, e cinjamos com fio escarlate a casa da nossa oração, e atemos o escarlate na nossa mão, como a Zara, para podermos narrar a vaca ruiva imolada no vale. Com efeito, prestes a narrar a morte de Cristo, o evangelista antepõe: Era, porém, a Páscoa e os ázimos dois dias depois.
+
+@trecho Beda | no início do Comentário ao cap. 14 de Marcos
+A Páscoa, que em hebraico se diz fase, nomeia-se não pela paixão, como muitos pensam, mas pela passagem: porque o exterminador, vendo o sangue nas portas dos israelitas, passou além e não os feriu; ou porque o próprio Senhor, prestando auxílio ao seu povo, caminhou por cima.
+
+@trecho Jerônimo | pouco depois do início do Comentário ao cap. 14
+Ou então, fase interpreta-se passagem, e Páscoa, imolação. Na imolação do cordeiro e na passagem do povo pelo mar ou pelo Egito prefigura-se a paixão de Cristo e a redenção do povo tirado do inferno, quando nos visita dois dias depois, isto é, na lua cheia, na idade perfeita de Cristo: para que nem com alguma parte tenebrosa comamos as carnes do cordeiro imaculado, que tira os pecados do mundo, numa só casa, que é a Igreja católica, calçados de caridade e armados de virtude.
+
+@trecho Beda | cap. 63 sobre Marcos
+Isto, porém, segundo a Escritura do Antigo Testamento, distingue a Páscoa dos ázimos: que a Páscoa se chama só aquele dia em que o cordeiro era imolado ao entardecer, isto é, na décima quarta lua do primeiro mês; na décima quinta lua, porém, quando saiu do Egito, sucedia a festividade dos ázimos, que durante sete dias, isto é, até o vigésimo primeiro dia do mesmo mês, ao entardecer, é solenidade estabelecida. Os evangelistas, porém, costumam indiferentemente pôr tanto o dia dos ázimos pela Páscoa como pelos dias dos ázimos a Páscoa: por isso também Marcos diz aqui: Era, porém, a Páscoa, e os ázimos dois dias depois: porque, como o dia da Páscoa foi ordenado celebrar-se com pães ázimos, também nós, fazendo como que uma Páscoa perpétua, somos mandados a passar sempre deste mundo.
+
+@trecho Jerônimo | sobre: E os sumos sacerdotes procuravam
+Dos príncipes, porém, saiu a iniquidade em Babilônia, que deviam purificar o templo, os vasos e a si mesmos segundo a Lei para o consumo do cordeiro: por isso se segue: E os sumos sacerdotes e os escribas procuravam como o prenderiam com dolo e o matariam. Morta, porém, a cabeça, todo o corpo fica sem força: por isso os miseráveis fazem com que a cabeça morra. Evitam, porém, o dia da festa, o que lhes convém: com efeito, não há festividade para os que perderam a vida e a misericórdia: por isso se segue: Diziam, porém: Não no dia da festa, para que porventura não houvesse tumulto no povo.
+
+@trecho Beda | sobre: Não no dia da festa
+Não temendo, de fato, a sedição, como mostra o discurso simples; mas cuidando que não lhes fosse tirado das mãos pelo auxílio do povo.
+
+@trecho Teofilato | no início do Comentário
+O próprio Cristo, contudo, tinha fixado para si o tempo da paixão: quis, com efeito, ser crucificado na Páscoa, porque ele mesmo era a verdadeira Páscoa.
+
+@secao 2 | Vulgata Mc 14,3-9 | atual Mc 14,3-9 | Parma p. 419 (Evangelho), p. 420–421 (comentário)
+@evangelho
+E, estando em Betânia, em casa de Simão, o leproso, e estando ele reclinado à mesa, veio uma mulher com um alabastro de unguento de nardo genuíno, precioso; e, quebrado o alabastro, derramou-o sobre a cabeça dele. Havia, porém, alguns que levavam a mal, dizendo entre si: Para que esta perda de unguento? Podia, com efeito, este unguento vender-se por mais de trezentos denários, e dar-se aos pobres. E fremiam contra ela. Jesus, porém, disse: Deixai-a: por que lhe sois molestos? Fez uma boa obra para comigo. Com efeito, sempre tendes convosco os pobres, e, quando quiserdes, podeis fazer-lhes bem; a mim, porém, nem sempre me tereis. O que tinha, esta fez; antecipou-se a ungir o meu corpo para a sepultura. Em verdade vos digo: onde quer que for pregado este Evangelho em todo o mundo, também o que ela fez será narrado em memória dela.
+
+@trecho Beda | sobre: E, estando em Betânia
+Prestes a padecer pelo mundo inteiro e a remir todas as nações com o seu sangue, o Senhor demora-se em Betânia, isto é, na casa da obediência: por isso se diz: E, estando em Betânia, em casa de Simão, o leproso, e estando ele reclinado à mesa, veio uma mulher.
+
+@trecho Jerônimo | sobre: Procuravam os sumos sacerdotes
+Com efeito, o cervo novo volta sempre ao seu leito, isto é, o Filho do Pai, obediente até a morte, pede-nos obediência.
+
+@trecho Beda | cap. 43, sobre: Em casa de Simão
+Diz, porém, Simão, o leproso, não porque permanecesse leproso naquele tempo, mas porque, antes leproso, foi depois limpo pelo Salvador, permanecendo o nome antigo, para que apareça o poder de quem cura.
+
+@trecho Teofilato | pouco depois do início do Comentário
+Embora, porém, os quatro evangelistas mencionem o unguento da mulher, não é, contudo, uma só, mas duas: uma, de fato, a que é descrita por João, que é irmã de Lázaro, que, a saber, seis dias antes da Páscoa ungiu os pés de Jesus; outra, porém, a que é descrita pelos outros três evangelistas. Ainda mais, se atenderes, acharás que são três. Com efeito, uma é descrita por João, outra por Lucas, e outra pelos dois restantes. Aquela, com efeito, que Lucas descreve como meretriz, diz-se que veio a Jesus no meio do tempo da pregação. Esta, porém, que é descrita por Mateus e Marcos diz-se que veio no tempo da paixão, não se confessando pecadora.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 75
+Eu, porém, não julgo que se deva entender senão que não foi outra a mulher que, pecadora, então se aproximou dos pés de Jesus, mas que a mesma Maria fez isto duas vezes: uma vez, a saber, o que Lucas narrou, quando, aproximando-se primeiro com humildade e lágrimas, mereceu a remissão dos pecados: com efeito, também João o mencionou, quando começara a falar da ressurreição de Lázaro, antes que viesse a Betânia, dizendo no cap. 11: “Maria era aquela que ungiu o Senhor com unguento, e lhe enxugou os pés com os seus cabelos, cujo irmão Lázaro estava enfermo.” O que, porém, fez de novo em Betânia, é outra coisa, que não pertence à narração de Lucas; mas é narrada igualmente pelos outros três. O que, pois, Mateus e Marcos dizem, que a cabeça do Senhor foi banhada com aquele unguento, e João, os pés, entendamos que a mulher banhou não só a cabeça, mas também os pés do Senhor: a não ser porventura que, porque Marcos menciona a cabeça banhada depois de quebrado o alabastro, haja alguém tão caluniador que negue que no vaso quebrado pudesse ter restado algo com que banhasse também os pés do Senhor. Mas mais religiosamente sustentará alguém que não foi quebrado de modo a derramar tudo; ou então aceite que os pés foram banhados antes que aquele fosse quebrado, de modo que no vaso ainda íntegro restasse com que se banhasse também a cabeça.
+
+@trecho Beda | sobre o passo: E trouxe um alabastro
+O alabastro, porém, é um gênero de mármore branco, matizado de várias cores, que costumam escavar para vasos de unguentos, porque se diz que conserva muito bem incorruptas as coisas. O nardo, porém, é um arbusto aromático de raiz grande, como dizem, e grossa, mas curta, escura e frágil. Embora, porém, seja gordo, cheira como o cipreste, de sabor áspero, de folha pequena e densa, cujos cimos se espalham em espigas, e por isso os perfumistas celebram por dupla dote as espigas e as folhas do nardo. E é isto o que diz Marcos, Unguento de nardo genuíno, precioso: porque, a saber, o unguento que Maria trouxe ao Senhor não só foi feito da raiz do nardo, mas também, para ser mais precioso, a graça do seu odor e poder estava acumulada pela adição das espigas e das folhas dele.
+
+@trecho Teofilato | não muito longe do início
+Ou então, como se diz em grego, de nardo genuíno, isto é, fiel, porque o unguento de nardo foi feito sem dolo, com fidelidade.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 78
+Pode, porém, parecer contrário que Mateus e Marcos, depois de dizerem a Páscoa e os dois dias, mencionaram em seguida que Jesus estava em Betânia, onde se fala daquele unguento precioso; João, porém, diz que Jesus veio a Betânia seis dias antes da Páscoa, quando vai falar do mesmo unguento. Mas os que assim se movem não entendem que Mateus e Marcos puseram, recapitulando, o que em Betânia fora feito do unguento, não depois daquela predição dos dois dias, mas quando ainda faltavam seis dias para a Páscoa.
+
+@trecho Jerônimo | no lugar citado
+Misticamente, porém, Simão, o leproso, significa o mundo primeiro infiel e depois fiel; a mulher com o alabastro, a fé da Igreja, que diz em Ct 1: “O meu nardo deu o seu odor.” Nardo genuíno diz-se, isto é, fiel e precioso. A casa cheia de odor é o céu e a terra. O alabastro quebrado é o desejo carnal; que se quebra na cabeça, da qual todo o corpo está compaginado; estando ele reclinado, isto é, humilhando-se, para que a fé da pecadora o tocasse, que dos pés sobe à cabeça, e da cabeça desce aos pés pela fé, isto é, a Cristo e aos seus membros. Segue-se: Havia, porém, alguns que levavam a mal, dizendo entre si: Para que esta perda? Por sinédoque diz-se um por muitos, e muitos por um. Com efeito, o perdido Judas achou perdição na salvação, e na videira frutífera nasce o laço da morte. Sob pretexto de avareza, porém, fala o mistério da fé: pois a nossa fé é comprada por trezentos denários, nos dez sentidos, interiores a saber e exteriores, triplicados pelo corpo, pela alma e pelo espírito.
+
+@trecho Beda | sobre: E fremiam contra ela
+O que, porém, diz, E fremeram contra ela, de modo algum devemos crer que se disse dos apóstolos que amavam a Cristo, mas antes de Judas, sob o número plural.
+
+@trecho Teofilato | um tanto depois do início do Comentário
+Ou então, convenientemente parece insinuar-se que vários discípulos repreenderam a mulher, porque tinham ouvido muitas vezes Cristo ensinar sobre a esmola. Judas, porém, não levou a mal com a mesma intenção, mas por amor ao dinheiro e ao lucro torpe: por isso também João só a ele menciona, como repreendendo a mulher com intenção fraudulenta. Diz, porém: E fremeram contra ela; isto é, eram-lhe molestos, censurando-a e infligindo-lhe injúrias. O Senhor repreende, porém, os discípulos, porque impedem o desejo da mulher: por isso se segue: Jesus, porém, disse: Deixai-a: por que lhe sois molestos? Pois, depois que ela oferecera o presente, pervertiam-na com opróbrios.
+
+@trecho Orígenes | sobre Mateus (tratado 25)
+Doeram-se, com efeito, da perda do unguento, que podia vender-se por grande preço e dar-se aos pobres; contudo, isto não devia fazer-se, porque era conveniente que sobre a cabeça de Cristo se derramasse com santa e decente infusão: por isso se segue: Fez uma boa obra para comigo. Tão eficaz é o louvor desta boa obra que nos exorta a todos a encher a cabeça do Senhor de obras odoríferas e preciosas, para que de nós se diga que fizemos uma boa obra sobre a cabeça de Cristo: porque sempre, de fato, enquanto estamos nesta vida, temos conosco os pobres, que precisam do cuidado dos que progrediram na palavra e se tornaram ricos na sabedoria de Deus; não podem, porém, bastar para ter sempre consigo, de dia e de noite, o Filho de Deus, isto é, o Verbo e a Sabedoria de Deus: segue-se, com efeito: Com efeito, sempre tendes convosco os pobres, e, quando quiserdes, podeis fazer-lhes bem: a mim, porém, nem sempre me tereis.
+
+@trecho Beda | sobre: A mim, porém, nem sempre me tereis
+A mim, de fato, parece que neste lugar falou da presença corporal, porque de modo algum estará com eles depois da ressurreição como então, em toda convivência e familiaridade.
+
+@trecho Jerônimo | Mc 14, sobre: Fez uma boa obra
+Diz também: Fez uma boa obra para comigo: porque quem crê em Deus, é-lhe reputado como justiça. Uma coisa é, com efeito, crer-lhe, e outra, crer nele; isto é, lançar-se todo nele.
+
+@ligacao
+Segue-se: O que tinha, isto é, o que pôde, isso fez: antecipou-se a ungir o meu corpo para a sepultura.
+
+@trecho Beda | no mesmo lugar
+Como se dissesse: Vós pensais que é perda de unguento: é ofício de sepultura.
+
+@trecho Teofilato | no mesmo lugar
+Antecipou-se, com efeito, como que conduzida por Deus, a ungir o meu corpo, em sinal de sepultura; com o que confunde o traidor, como se lhe dissesse: Com que consciência confundes a mulher, que unge para a sepultura o meu corpo; e a ti mesmo não confundes, tu que me entregarás à morte? O Senhor profetiza, porém, em seguida duas profecias: a saber, que o Evangelho será pregado em todo o mundo, e que a obra da mulher será louvada: por isso se segue: Em verdade vos digo: onde quer que for pregado, etc.
+
+@trecho Beda | sobre: Onde quer que for pregado o Evangelho
+Deve-se notar, porém, que, assim como Maria alcançou glória em todo o orbe pelo obséquio que prestou ao Senhor, assim, ao contrário, aquele que não temeu depreciar o obséquio dela foi infamado longe e largamente: mas o Senhor, remunerando o bem com digno louvor, passou em silêncio as futuras injúrias do ímpio.
+
+@secao 3 | Vulgata Mc 14,10-11 | atual Mc 14,10-11 | Parma p. 419 (Evangelho), p. 421–422 (comentário)
+@evangelho
+E Judas Iscariotes, um dos doze, foi aos sumos sacerdotes, para entregá-lo a eles: os quais, ouvindo-o, alegraram-se, e prometeram dar-lhe dinheiro. E procurava como o entregaria oportunamente.
+
+@trecho Beda | sobre: Judas Iscariotes
+O infeliz Judas quer compensar com o preço do mestre o dano que cria ter feito pela efusão do unguento: por isso se diz: E Judas Iscariotes, um dos doze, foi aos sumos sacerdotes, para entregá-lo a eles.
+
+@trecho Crisóstomo | no sermão da Paixão
+Que me falas da sua pátria? Oxalá tivesse sido lícito ignorar também a ele. Mas havia outro discípulo, que se chamava Judas de Tiago, zelota: e para que, pela denominação do sobrenome, não haja confusão de pessoas, por isso o separou daquele. Não disse, porém, Judas, o traidor, para ensinar a ignorar as detrações e a evitar as acusações. O que, porém, diz, Um dos doze, aumenta a detestabilidade do traidor: pois havia também outros discípulos, que eram em número de setenta: mas aqueles não foram associados como íntimos, nem com tanta confiança; estes, porém, os doze, foram aprovados: esta era a caterva legal, da qual saiu o traidor maligno.
+
+@trecho Jerônimo | sobre: Antecipou-se a ungir o corpo
+Era, contudo, um do número dos doze, não um pelo mérito; um pelo corpo, não um pelo ânimo. Foi, porém, aos príncipes depois que saiu, e entrou nele satanás: cada animal junta-se ao que lhe é semelhante.
+
+@trecho Beda | sobre: Judas Iscariotes
+O que, porém, disse, Foi, mostra que ele não foi convidado pelos príncipes, nem constrangido por nenhuma necessidade; mas que, por vontade própria, de mente criminosa, entrou no desígnio.
+
+@trecho Teofilato | sobre: Para entregá-lo a eles
+Diz, porém, Para entregá-lo a eles; isto é, para lhes anunciar quando estivesse sozinho. Temiam, porém, lançar-se contra ele quando ensinava, por causa da multidão.
+
+@trecho Jerônimo
+Promete, porém, entregá-lo, como seu mestre, o diabo, dizia antes em Lc 4: “Dar-te-ei todo este poder.” Segue-se: Os quais, ouvindo-o, alegraram-se, e prometeram dar-lhe dinheiro. Prometem, de fato, dinheiro, e perdem a vida, que ele recebe quando perde a vida.
+
+@trecho Crisóstomo | no sermão da Paixão
+Ó demência, antes cupidez do traidor! A cupidez gerou, com efeito, todos os males: pois a cupidez retém as almas, e as constringe atadas com todos os nós, e impõe o esquecimento das coisas, e mostra a alienação da mente. Por esta insânia da cupidez Judas esqueceu-se da convivência, da mesa, do discipulado, da advertência, da persuasão: pois se segue: E procurava como o entregaria oportunamente.
+
+@trecho Jerônimo
+Mas a oportunidade do dolo nunca se encontra de modo que não seja vingada aqui ou ali.
+
+@trecho Beda | sobre: Os quais, ouvindo-o, alegraram-se
+Muitos hoje abominam o crime de Judas, que vendeu por dinheiro o Senhor, Mestre e seu Deus, como imenso e nefando, e contudo não se guardam: pois, quando por presentes desprezam os direitos da caridade e da verdade, entregam a Deus, que é caridade e verdade.
+
+@secao 4 | Vulgata Mc 14,12-16 | atual Mc 14,12-16 | Parma p. 419 (Evangelho), p. 422 (comentário)
+@evangelho
+E no primeiro dia dos ázimos, quando imolavam a Páscoa, dizem-lhe os discípulos: Aonde queres que vamos, e preparemos para que comas a Páscoa? E envia dois dos seus discípulos, e diz-lhes: Ide à cidade, e virá ao vosso encontro um homem levando um jarro de água: segui-o; e onde quer que entrar, dizei ao senhor da casa: O Mestre diz: Onde está a minha refeição, onde coma a Páscoa com os meus discípulos? E ele vos mostrará um grande cenáculo arrumado, e ali preparai para nós. E foram os seus discípulos, e vieram à cidade, e acharam como lhes dissera, e prepararam a Páscoa.
+
+@trecho Crisóstomo | no sermão da Paixão
+Quando Judas tratava da traição, os outros discípulos estão solícitos com o preparo da Páscoa: por isso se diz: E no primeiro dia dos ázimos, quando imolavam a Páscoa, dizem-lhe os discípulos: Aonde queres que vamos e te preparemos para comeres a Páscoa?
+
+@trecho Beda | cap. 44, sobre: E no primeiro dia dos ázimos
+Chama primeiro dia dos ázimos o décimo quarto dia do primeiro mês, quando, lançado fora o fermento, costumavam imolar, isto é, matar o cordeiro, ao entardecer; o que expondo, o Apóstolo diz em Cl 3: “Cristo, nossa Páscoa, foi imolado:” o qual, embora tenha sido crucificado no dia seguinte, isto é, na décima quinta lua, contudo, na noite em que o cordeiro era imolado, entregando também os mistérios do seu corpo e sangue para serem celebrados, e preso e atado pelos judeus, consagrou o início da própria imolação, isto é, da sua paixão.
+
+@trecho Jerônimo | no mesmo lugar
+Os ázimos, porém, que se comem com amargura, isto é, com alfaces silvestres, são a nossa redenção; a amargura, porém, é a paixão do Senhor.
+
+@trecho Teofilato | sobre: Aonde queres que vamos?
+Por isto, porém, que dizem os discípulos, Aonde queres que vamos?, vê-se manifestamente que Cristo não tinha nenhuma hospedagem; mas nem os discípulos casas próprias: se as tivessem, tê-lo-iam levado a elas.
+
+@trecho Jerônimo
+Dizem também, Aonde queres que vamos?, para que com a vontade de Deus dirijamos os nossos passos. O Senhor indica, porém, com quem come a Páscoa; e, a seu modo, envia dois, o que expusemos acima: por isso se segue: E envia dois dos seus discípulos, e diz-lhes, Ide à cidade.
+
+@trecho Teofilato
+Envia, de fato, dos seus discípulos, Pedro, a saber, e João, como diz Lucas, a um homem desconhecido, dando a entender com isto que podia não padecer. Pois quem moveu a mente do desconhecido para que os recebesse, que não operaria nos outros? Dá-lhes também um sinal, para que, a saber, achassem a casa, quando acrescenta: E virá ao vosso encontro um homem levando um jarro de água.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 80
+Marcos diz jarro, que Lucas ânfora: aquele significou o gênero do vaso, este a medida; ambos guardaram a verdade da sentença.
+
+@trecho Beda | sobre: E envia dois
+É indício, porém, da presença da divindade que, falando com os discípulos, soube o que haveria de ser em outro lugar: por isso se segue: E foram os seus discípulos, e vieram à cidade, e acharam como lhes dissera, e prepararam a Páscoa.
+
+@trecho Crisóstomo | no sermão da Paixão
+Não aquilo que é nosso, mas por ora dos judeus; aquilo, porém, que é nosso não só o instituiu, mas ele mesmo se fez Páscoa. Mas por que também comeu aquela? Porque “foi feito sob a Lei, para remir os que estavam sob a Lei” (Gl 4), e para que ele mesmo desse repouso à Lei: e para que ninguém diga que por isso a anulou, porque não pôde cumpri-la, como molesta e árdua, ele mesmo antes a cumpriu, e assim a fez descansar.
+
+@trecho Jerônimo
+Misticamente, porém, a cidade é a Igreja, que é cingida pelo muro da fé: o homem que vem ao encontro é o povo primitivo; a ânfora de água, a Lei da letra.
+
+@trecho Beda
+Ou então, a água é o lavacro da graça; o jarro designa a fragilidade daqueles por meio dos quais a mesma graça havia de ser mostrada ao mundo.
+
+@trecho Teofilato
+Leva o jarro de água quem foi batizado; quem, porém, carrega o batismo, chega ao repouso vivendo segundo a razão, e, como numa casa, goza de repouso: por isso acrescenta: Segui-o.
+
+@trecho Jerônimo
+Aquele, a saber, que conduz ao alto, onde está a refeição de Cristo. O senhor da casa é Pedro Apóstolo, a quem o Senhor confiou a sua casa, para que haja uma só fé sob um só pastor; o cenáculo grande é a Igreja grande, na qual se narra o nome do Senhor, arrumada com a variedade das virtudes e das línguas.
+
+@trecho Beda | sobre: Vos mostrará um cenáculo
+Ou então, o cenáculo grande é espiritualmente a Lei, que, saindo das estreitezas da letra, e em lugar sublime, isto é, no alto terraço da mente, recebe o Salvador. Foram, porém, de propósito omitidos os nomes, seja do carregador de água, seja do senhor da casa, para que se signifique que deve ser dada faculdade a todos os que querem celebrar a verdadeira Páscoa, isto é, ser imbuídos dos sacramentos de Cristo, e que procuram recebê-lo na hospedagem da sua mente.
+
+@trecho Teofilato
+Ou então, o senhor da casa é o intelecto, que mostra o cenáculo grande, isto é, a altura das inteligências; o qual, ainda que seja alto, contudo nada tem de vanglória e de orgulho: mas é arrumado, e torna-se plano pela humildade. Ali, porém, isto é, em tal mente, prepara-se a Páscoa para Cristo, por Pedro, a saber, e João, isto é, pela ação e pela contemplação.
+
+@secao 5 | Vulgata Mc 14,17-21 | atual Mc 14,17-21 | Parma p. 419 (Evangelho), p. 422–423 (comentário)
+@evangelho
+Ao entardecer, porém, veio com os doze. E estando eles reclinados à mesa e comendo, disse Jesus: Em verdade vos digo que um de vós me entregará, aquele que come comigo. Eles, porém, começaram a entristecer-se e a dizer-lhe um por um: Porventura eu? Ele lhes disse: Um dos doze, que mete comigo a mão no prato. E o Filho do homem, de fato, vai, como está escrito dele: ai, porém, daquele homem por quem o Filho do homem será entregue: bom lhe seria se não tivesse nascido aquele homem.
+
+@trecho Beda | sobre: Ao entardecer, porém
+O Senhor, que predissera a paixão, prediz também o traidor, dando lugar à penitência; para que, tendo entendido que se sabiam os seus pensamentos, se arrependesse do seu feito: por isso se diz: Ao entardecer, porém, veio com os doze: e estando eles reclinados à mesa e comendo, disse Jesus: Em verdade vos digo que um de vós me entregará, aquele que come comigo.
+
+@trecho Crisóstomo | no sermão da Paixão
+Onde se vê que não o publicava abertamente a todos, para não o fazer mais impudente; nem tampouco o passava inteiramente em silêncio, para que, julgando-se oculto, não se apressasse audaciosamente para a traição.
+
+@trecho Teofilato | sobre: E quando estavam reclinados
+Mas como ceavam reclinados, quando a Lei preceituava que os eleitos deviam comer a Páscoa de pé? É provável, porém, que antes tenham cumprido a Páscoa legal, depois se tenham reclinado, começando ele a entregar a sua própria Páscoa.
+
+@trecho Jerônimo | sobre: Ao entardecer
+A tarde do dia indica, porém, a tarde do mundo: pela undécima hora, com efeito, vêm os últimos, que, primeiros, recebem o denário da vida eterna. Todos os discípulos, pois, são tocados pelo Senhor; para que se faça a harmonia da cítara, todas as cordas bem estendidas respondem com voz consonante; pois se segue: Eles, porém, começaram a entristecer-se e a dizer-lhe um por um: Porventura eu? Um, porém, remisso e embebido do amor ao dinheiro, disse: “Porventura sou eu, Rabi?” como se lê em Mateus, cap. 27.
+
+@trecho Teofilato | sobre: Começaram a ficar tristes
+Começaram, porém, os outros discípulos a entristecer-se pela palavra do Senhor: pois, ainda que estivessem fora desta paixão, creem contudo mais nele, que conhece os corações de todos, do que em si mesmos.
+
+@ligacao
+Segue-se: Ele lhes disse: Um dos doze, que mete comigo a mão no prato.
+
+@trecho Beda | sobre: Um dos doze, que mete
+Judas, a saber, que, entristecidos os outros e retirando a mão, mete a mão no prato com o mestre: e porque antes dissera, Um de vós me entregará, e o traidor persevera no mal, acusa mais manifestamente; e contudo não designa o nome próprio.
+
+@trecho Jerônimo | no lugar citado
+Diz, porém, Um dos doze, como separado deles: com efeito, o lobo separa à parte a ovelha que toma. A ovelha que sai do redil fica exposta às mordidas do lobo. Judas, porém, nem na primeira nem na segunda vez repreendido, não retira o pé da traição: por isso se prediz a pena; para que, a quem a vergonha não vencera, os suplícios anunciados corrijam: e é isto o que se acrescenta: E o Filho do homem, de fato, vai, como está escrito dele.
+
+@trecho Teofilato | sobre: O Filho do homem vai
+Por isto que se diz, Vai, mostra-se que a morte de Cristo foi voluntária, e não necessária.
+
+@trecho Jerônimo | no lugar citado
+Mas porque muitos, como Judas, fazem o bem, mas de modo algum lhes aproveita, acrescenta-se com razão: Ai, porém, daquele homem por quem o Filho do homem será entregue.
+
+@trecho Beda | no mesmo lugar
+Mas também hoje, para sempre, ai daquele homem que, maligno, se aproxima da mesa do Senhor. Com efeito, aquele, a exemplo de Judas, entrega o Filho do homem, não, de fato, aos judeus pecadores, mas contudo aos seus membros pecadores.
+
+@ligacao
+Segue-se: Bom lhe seria se não tivesse nascido aquele homem.
+
+@trecho Jerônimo | sobre: Melhor lhe seria
+A saber, ficando oculto no útero materno: melhor é, com efeito, não ser do que ser para os tormentos.
+
+@trecho Teofilato
+Quanto, com efeito, ao fim, melhor lhe teria sido existir, se não se tornasse traidor; pois Deus o faz para as boas obras; mas, depois que chegou a tão grande malícia, melhor lhe teria sido se não tivesse nascido.
+
+@secao 6 | Vulgata Mc 14,22-25 | atual Mc 14,22-25 | Parma p. 419 (Evangelho), p. 423–424 (comentário)
+@evangelho
+E, enquanto eles comiam, tomou Jesus o pão, e, abençoando-o, partiu-o, e deu-lhes, e disse: Tomai, isto é o meu corpo. E, tomado o cálice, dando graças, deu-lhes; e beberam dele todos. E disse-lhes: Este é o meu sangue do novo testamento, que será derramado por muitos. Em verdade vos digo que já não beberei deste produto da videira até aquele dia em que o beba novo no reino de Deus.
+
+@trecho Beda | sobre o passo: Enquanto eles comiam, tomou Jesus
+Terminadas as solenidades da antiga Páscoa, passou à nova, para substituir, a saber, em lugar da carne e do sangue do cordeiro, o sacramento do seu corpo e sangue: por isso se diz: E, enquanto eles comiam, tomou Jesus o pão: para mostrar, a saber, que ele mesmo é aquele a quem o Senhor jurou no Sl 109: “Tu és sacerdote para sempre segundo a ordem de Melquisedec.”
+
+@ligacao
+Segue-se: E, abençoando-o, partiu-o.
+
+@trecho Teofilato | Mc 14, sobre o passo: Dando graças, partiu
+Isto é, dando graças, partiu: o que também nós fazemos, acrescentando orações.
+
+@trecho Beda
+Parte também ele mesmo o pão que estende aos discípulos, para mostrar que a fração do seu corpo não se dará sem a sua própria vontade ou providência; o qual também abençoou, porque a natureza humana que, prestes a padecer, assumiu, ele mesmo, junto com o Pai e o Espírito Santo, encheu com a graça do poder divino. Abençoou o pão e o partiu: porque se dignou submeter à morte o homem assumido de tal modo que mostrasse que nele estava o poder da imortalidade divina; e por isso ensinasse que ele havia de ser mais rapidamente ressuscitado da morte.
+
+@ligacao
+Segue-se: E deu-lhes, e disse: Tomai: isto é o meu corpo.
+
+@trecho Teofilato | sobre: Isto é o corpo
+Isto, a saber, que agora dou, e que agora tomais. O pão, porém, não é só figura do corpo de Cristo, mas se transmuda no próprio corpo de Cristo: pois o Senhor diz em Jo 6: “O pão que eu darei é a minha carne:” mas contudo a carne de Cristo não se vê, por causa da nossa fraqueza: o pão e o vinho, com efeito, são do nosso costume; se víssemos, porém, a carne e o sangue, não suportaríamos tomá-los. Por isso o Senhor, condescendendo com a nossa fraqueza, conserva as espécies do pão e do vinho: mas converte o pão e o vinho na verdade da carne e do sangue.
+
+@trecho Crisóstomo | no sermão da Paixão
+E agora também aquele Cristo está presente: o que ornou aquela mesa, ele mesmo também consagra esta. Com efeito, não é um homem que faz das coisas postas o corpo e o sangue de Cristo; mas aquele que por nós foi crucificado, Cristo. Pela boca do sacerdote são proferidas as palavras, e pelo poder de Deus e pela graça são consagradas. Com esta palavra que diz, Isto é o meu corpo, as coisas postas são consagradas: e assim como aquela voz que diz em Gn 1: “Crescei e multiplicai-vos, e enchei,” foi dita uma só vez, mas em todo tempo sente o efeito para a geração, operando a natureza; assim também esta voz foi dita uma só vez, mas por todas as mesas da Igreja até o dia de hoje e até a sua vinda dá firmeza ao sacrifício.
+
+@trecho Jerônimo | no lugar citado
+Misticamente, porém, o Senhor transfigura em pão o seu corpo, que é a Igreja presente, a qual é recebida na fé, é abençoada no número, é partida nas paixões, é dada nos exemplos, é tomada nas doutrinas, é formada em seu sangue no cálice, misturado de vinho e água: para que por um sejamos purgados das culpas, por outro remidos das penas. Com efeito, pelo sangue do cordeiro as casas são guardadas do golpe do anjo, e pela água do mar Vermelho são extintos os inimigos; os quais são os mistérios da Igreja de Cristo: por isso se segue: E, tomado o cálice, dando graças, deu-lhes: pela graça, com efeito, e não pelos méritos fomos salvos por Deus.
+
+@trecho Gregório | Morais, liv. 2 (sobre o passo: “Como aprouve ao Senhor, assim foi feito:” cap. 24, nos exemplares novos)
+Quando também se aproximava da paixão, diz-se que, tomado o pão, deu graças. Deu graças, pois, aquele que tomou sobre si os flagelos da iniquidade alheia; e quem nada mostrou digno de açoite, humildemente bendiz na paixão, para mostrar daqui o que cada um deve fazer no flagelo da culpa, se ele mesmo suporta com ânimo igual os flagelos da culpa alheia: para mostrar daqui também o que faz na correção o súdito, se, posto no flagelo, deu graças ao Pai aquele que lhe é igual.
+
+@trecho Beda | sobre: Este é o meu sangue
+Porque devemos permanecer nós em Cristo, e Cristo em nós, o vinho do cálice do Senhor mistura-se com água. Atestando, com efeito, João, as águas são povos; e não é lícito a ninguém oferecer nem só a água nem só o vinho, para que tal oblação não signifique que a cabeça deva ser separada dos membros, e nem aconteça poder Cristo padecer sem o amor da nossa redenção, ou sermos nós salvos e podermos ser oferecidos sem a paixão dele.
+
+@ligacao
+Segue-se: E beberam dele todos.
+
+@trecho Jerônimo | sobre: E beberam dele todos
+Embriaguez feliz, saciedade salutar, que, quanto mais copiosamente se toma, tanto mais se digna dar sobriedade à mente.
+
+@trecho Teofilato | no mesmo lugar
+Alguns dizem, porém, que Judas não foi participante dos mistérios, mas que saiu antes que o Senhor distribuísse os mistérios. Outros dizem também que lhe entregou daquele mistério.
+
+@trecho Crisóstomo | no sermão da Paixão
+Cristo, com efeito, oferecia o seu sangue ao que o vendeu, para que tivesse a remissão dos pecados, se contudo não tivesse querido ser ímpio.
+
+@trecho Jerônimo | no lugar citado
+Bebe, pois, Judas, mas não se sacia; nem extingue a sede do fogo eterno, porque toma indignamente os mistérios de Cristo. Há, com efeito, na Igreja os que o sacrifício não purifica, mas o pensamento insensato os conduz às culpas, os quais se misturaram aos lodosos fedores da crueldade.
+
+@trecho Crisóstomo | no sermão da Paixão
+Ninguém, pois, seja Judas na mesa do Senhor. Este sacrifício é alimento espiritual: pois assim como o alimento corporal, quando encontra o ventre ocupado por humores adversos, faz mais dano; assim é também este alimento espiritual: se encontra alguém manchado de malignidade, perde-o mais, não por sua natureza, mas pelo vício de quem o recebe. Pura seja, pois, a mente em tudo, pura a cogitação, porque também o sacrifício é puro.
+
+@ligacao
+Segue-se: E disse-lhes: Este é o meu sangue do novo testamento.
+
+@trecho Beda | no lugar citado
+Isto diz respeito à distinção do antigo testamento, que foi dedicado com sangue de bodes e de novilhos, dizendo o legislador ao aspergir: “Este é o sangue do testamento que Deus mandou a vós.”
+
+@ligacao
+Segue-se: Que será derramado por muitos.
+
+@trecho Jerônimo | no lugar citado
+Com efeito, não purifica a todos.
+
+@ligacao
+Segue-se: Em verdade vos digo que já não beberei do produto da videira até aquele dia, em que o beba novo no reino de Deus.
+
+@trecho Teofilato | sobre: Não beberei do fruto da videira
+Como se dissesse: Não beberei do vinho até a ressurreição: com efeito, chama reino a ressurreição, como se então tivesse reinado contra a morte. Depois da ressurreição, porém, bebe e come com os discípulos, mostrando que era o mesmo que padeceu. Bebe aquele novo, porém, isto é, de um modo novo e alheio: com efeito, não tinha corpo passível, necessitado de alimento, mas imortal e incorruptível. Deve-se entender, porém, também assim. A videira é o próprio Senhor, o produto da videira, os mistérios e o intelecto oculto; que gera ele mesmo, o que ensina ao homem a ciência. No reino de Deus, porém, isto é, no século futuro, beberá com os seus discípulos os mistérios e a sabedoria, ensinando-nos certas coisas novas, e revelando o que agora oculta.
+
+@trecho Beda | no mesmo lugar
+Ou de outro modo. Que a sinagoga foi chamada videira, ou vinha do Senhor, o testemunha Isaías, cap. 5, dizendo: “A vinha do Senhor Sabaot é a casa de Israel.” Prestes, pois, a ir à paixão, o Senhor diz: Já não beberei do produto da videira; como se dissesse abertamente: Não me deleitarei mais com as cerimônias carnais da sinagoga, nas quais também estes ritos do cordeiro pascal tiveram lugar principal. Virá, com efeito, o tempo da minha ressurreição; virá aquele dia em que, posto no reino de Deus, isto é, elevado à glória da vida imortal, serei inundado de alegria convosco, pela salvação do mesmo povo, regenerado na fonte da graça espiritual.
+
+@trecho Jerônimo | no mesmo lugar
+Deve-se considerar, porém, que aqui o Senhor muda só o sacrifício, mas não muda o tempo, para que nós nunca façamos a ceia do Senhor antes da décima quarta lua. Quem faz na décima quarta a ressurreição, na undécima lua fará a ceia do Senhor; o que nunca foi feito no testamento antigo nem no novo.
+
+@secao 7 | Vulgata Mc 14,26-31 | atual Mc 14,26-31 | Parma p. 419 (Evangelho), p. 424–425 (comentário)
+@evangelho
+E, cantado o hino, saíram para o monte das Oliveiras. E Jesus lhes disse: Todos vos escandalizareis em mim nesta noite: porque está escrito: Ferirei o pastor, e as ovelhas se dispersarão. Mas, depois que eu tiver ressuscitado, preceder-vos-ei na Galileia. Pedro, porém, disse-lhe: Ainda que todos se tenham escandalizado, não eu. E Jesus lhe disse: Em verdade te digo que tu, hoje, nesta noite, antes que o galo dê a voz duas vezes, hás de negar-me três vezes. Ele, porém, falava ainda mais: Ainda que me seja necessário morrer junto contigo, não te negarei. Do mesmo modo, porém, todos diziam também.
+
+@trecho Hilário
+Assim como deram graças antes de beberem, assim também dão graças depois de terem bebido: por isso se diz: E, cantado o hino, saíram para o monte das Oliveiras: para que aprendas a render ações de graças tanto antes como depois da comida.
+
+@trecho Jerônimo
+Hino, com efeito, diz o louvor do Senhor, como está no Sl 21: “Comerão os pobres e serão saciados, e louvarão ao Senhor os que o buscam: e adoraram e comeram todos os gordos da terra.”
+
+@trecho Teofilato | sobre: E, cantado o hino
+Mostra também aqui, ao mesmo tempo, que lhe era digno de ser abraçado morrer por nós: porque, quando ia ser entregue, se dignou louvar a Deus. Ensina-nos também, quando caímos em angústias pela salvação de muitos, a não nos entristecermos, mas a dar graças a Deus, que na nossa tribulação opera a salvação de muitos.
+
+@trecho Beda | no mesmo lugar
+Pode também entender-se aquele hino que o Senhor, segundo João, cantava dando graças ao Pai; no qual rogava, de olhos levantados para o alto, por si mesmo, pelos discípulos e por aqueles que haviam de crer pela palavra deles.
+
+@trecho Teofilato | sobre: Saíram para o monte
+Saiu, porém, para o monte, para que, vindo a ele, que estava solitário, o prendessem sem tumulto. Se, com efeito, tivessem vindo quando permanecia na cidade, porventura a multidão do povo teria sido perturbada; e então os inimigos pareceriam, manifestamente, aproveitando a ocasião, matá-lo justamente como quem agita o povo.
+
+@trecho Beda | no mesmo lugar
+Belamente também o Senhor leva os discípulos, imbuídos dos sacramentos, ao monte das Oliveiras, para designar tipicamente que nós, pela recepção dos sacramentos, devemos subir aos dons mais altos das virtudes e aos carismas do Espírito Santo, com os quais sejamos ungidos no coração.
+
+@trecho Jerônimo
+No monte das Oliveiras também Jesus é preso, donde sobe aos céus; para que saibamos que subimos aos céus dali de onde vigiamos e oramos, e somos atados, e não resistimos na terra.
+
+@trecho Beda | no lugar citado
+O Senhor prediz, porém, aos discípulos o que hão de padecer; para que, quando tiverem padecido, não desesperem da salvação, mas, fazendo penitência, sejam libertados: por isso se segue: E Jesus lhes disse: Todos vos escandalizareis em mim nesta noite.
+
+@trecho Jerônimo | sobre: Todos vos escandalizareis
+Todos, de fato, caem, mas nem todos jazem. Porventura, com efeito, o que dorme não tornará a levantar-se? É carnal cair, mas é diabólico jazer.
+
+@trecho Teofilato | no lugar citado
+Permitiu, porém, o Senhor que caíssem, para que não confiem em si mesmos; e para que não parecesse que o que predissera o predissera por algum argumento aparente, introduz o testemunho do profeta Zacarias: por isso se segue: Ferirei o pastor, e as ovelhas do rebanho se dispersarão.
+
+@trecho Beda | sobre: Ferirei o pastor
+Isto está escrito com outras palavras no profeta Zacarias, cap. 13, e é dito em pessoa do profeta ao Senhor: “Fere o pastor, e as ovelhas se dispersarão.” O profeta, com efeito, pede a paixão do Senhor; o Pai responde: Ferirei o pastor, pelas preces dos inferiores. O Filho é enviado pelo Pai, e é ferido; isto é, encarna-se e padece.
+
+@trecho Teofilato | Mc 14, perto do meio
+Diz, porém, o Pai, Ferirei o pastor, porque deixou que ele fosse ferido. Chama ovelhas os discípulos, como inocentes e como sem malícia. Por fim, introduz a consolação, dizendo: Mas, depois que eu tiver ressuscitado, preceder-vos-ei na Galileia.
+
+@trecho Jerônimo | sobre: Saíram para o monte das Oliveiras
+No qual se promete a verdadeira ressurreição, para que não se extinga a esperança. Segue-se: Pedro, porém, disse-lhe: Ainda que todos se tenham escandalizado, não eu. Eis que a ave sem penas se esforça por voar ao alto: mas o corpo agrava a alma, para que pelo temor da morte humana seja superado o temor do Senhor.
+
+@trecho Beda | sobre: Em verdade te digo
+E Pedro, pois, prometia pelo ardor da fé, e o Salvador, como Deus, conhecia o futuro: por isso se segue: E Jesus lhe disse: Em verdade te digo que tu, hoje, nesta noite, antes que o galo dê a voz duas vezes, hás de negar-me três vezes.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. cap. 2
+Dizendo todos os evangelistas que o Senhor predisse que Pedro o negaria antes que o galo cantasse; Marcos só isto narrou mais expressamente: por isso a alguns parece não concordar com os demais, porque pouco atendem. Toda a negação de Pedro é, com efeito, tríplice: a qual, se toda ela começasse depois do primeiro canto do galo, pareceriam os outros três evangelistas ter dito falso: que, a saber, antes que o galo cantasse, o negaria três vezes. De novo, se tivesse realizado toda a tríplice negação antes que o galo começasse a cantar, Marcos teria dito superfluamente, em pessoa do Senhor: Antes que o galo dê a voz duas vezes, hás de negar-me três vezes. Mas, porque antes do primeiro canto do galo foi começada aquela tríplice negação, aqueles três atenderam não a quando Pedro a completaria, mas a quanta haveria de ser, isto é, tríplice, e a quando começaria, isto é, antes do canto do galo: embora no ânimo dele toda ela tenha sido concebida também antes do primeiro canto do galo. Marcos, porém, falou mais claramente do intervalo das mesmas vozes.
+
+@trecho Teofilato | Mc 14, perto do meio do Comentário
+O que assim se entende. Pedro negou uma vez; depois o galo cantou; negando ele, porém, com outras duas negações, então o galo emitiu a voz pela segunda vez.
+
+@trecho Jerônimo | sobre: Antes que o galo
+O galo, mensageiro da luz, quem é senão o Espírito Santo? Por cuja voz, na profecia e nos apóstolos, somos despertados da tríplice negação para os choros amaríssimos depois da queda, nós que pensamos mal de Deus, e falamos mal aos próximos, e agimos mal para conosco mesmos.
+
+@trecho Beda | sobre: Ainda que todos se escandalizem
+A fé do apóstolo Pedro e o afeto ardente ao Senhor mostram-se em seguida: segue-se, com efeito: Ele, porém, falava ainda mais: Ainda que me seja necessário morrer junto contigo, não te negarei.
+
+@trecho Teofilato | no lugar citado
+Também os outros discípulos mostraram fervor intrépido: pois se segue: Do mesmo modo, porém, todos diziam também: mas contudo resistiam à verdade, que Cristo predissera.
+
+@secao 8 | Vulgata Mc 14,32-42 | atual Mc 14,32-42 | Parma p. 419 (Evangelho), p. 425–426 (comentário)
+@evangelho
+E vão a uma propriedade, cujo nome é Getsêmani; e disse aos seus discípulos: Sentai-vos aqui enquanto eu oro. E toma consigo Pedro, Tiago e João; e começou a ter pavor e a angustiar-se. E disse-lhes: Triste está a minha alma até a morte. Esperai aqui e vigiai. E, tendo-se adiantado um pouco, prostrou-se sobre a terra, e orava para que, se fosse possível, passasse dele a hora: e disse: Abba, Pai, todas as coisas te são possíveis: afasta de mim este cálice. Mas não o que eu quero, mas o que tu. E vem, e acha-os dormindo; e diz a Pedro: Simão, dormes? Não pudestes vigiar uma hora comigo? Vigiai e orai, para que não entreis em tentação. O espírito, de fato, está pronto, mas a carne é fraca. E, afastando-se de novo, orou, dizendo o mesmo discurso. E, voltando de novo, achou-os dormindo: estavam, com efeito, os seus olhos pesados, e não sabiam o que lhe responder. E vem pela terceira vez, e diz-lhes: Dormi já e repousai. Basta. Veio a hora, eis que o Filho do homem será entregue nas mãos dos pecadores. Levantai-vos, vamos. Eis que está perto o que me entregará.
+
+@trecho Glosa
+Depois que o Senhor predissera o escândalo dos discípulos, o evangelista narra agora a oração dele, na qual se crê que orou pelos discípulos: e, descrevendo primeiro o lugar da oração, diz: E vão a uma propriedade cujo nome é Getsêmani.
+
+@trecho Beda | sobre: Vão ao lugar cujo nome é Getsêmani
+Mostra-se até hoje o lugar de Getsêmani, onde o Senhor orou, ao pé do monte das Oliveiras. Interpreta-se, porém, Getsêmani vale dos gordos, ou das gorduras. Quando o Senhor ora no monte, ensina-nos que se devem buscar coisas sublimes orando. Mas, quando ora no vale da gordura, insinua-nos que a humildade deve ser guardada sempre nas orações, e a gordura da dileção interior. Ele mesmo também, pelo vale da humildade e pela gordura da caridade, sofreu por nós a morte.
+
+@trecho Jerônimo | sobre: Sentai-vos aqui
+No vale das gorduras também os touros gordos o cercaram. Segue-se: E disse aos seus discípulos: Sentai-vos aqui enquanto eu oro. Separam-se na oração os que se separam na paixão: porque ele ora, eles dormem, oprimidos pela preguiça do coração.
+
+@trecho Teofilato | no mesmo lugar
+Era também costume dele orar sempre a sós, dando-nos a forma de procurarmos o silêncio e a solidão nas orações. Segue-se: E toma consigo Pedro, Tiago e João. Só estes três toma, que tinham sido espectadores da sua glória no monte Tabor, para que os que tinham visto as coisas gloriosas vissem também as tristes, e aprendessem que era verdadeiro homem nisto que se entristece: por isso se segue: E começou a ter pavor e a angustiar-se. Porque, com efeito, assumira o homem inteiro, assumiu também as propriedades naturais do homem, ter pavor, angustiar-se e entristecer-se, naturalmente; pois os homens naturalmente vão contra a vontade à morte: por isso se segue: E disse-lhes: Triste está a minha alma até a morte.
+
+@trecho Beda | sobre: Triste está
+Como Deus, expõe no corpo a fragilidade da carne, para que fosse excluída a impiedade dos que censuram o sacramento da encarnação; pois quem assumiu o corpo devia assumir todas as coisas que são do corpo, para ter fome, ter sede, angustiar-se, entristecer-se: a divindade, com efeito, não sabe ser mudada por estes afetos.
+
+@trecho Teofilato | no mesmo lugar
+Alguns entenderam isto, porém, como se dissesse: Entristeço-me, com efeito, não porque devo morrer, mas porque os israelitas, meus parentes, hão de crucificar-me, e por isso devem ser excluídos do reino de Deus.
+
+@trecho Jerônimo | sobre: Começou a ter pavor
+Nisto também somos ensinados a temer e a entristecer-nos antes do juízo da morte, o que não podemos dizer por nós, mas por ele: “Vem o príncipe deste mundo, e em mim nada tem:” Jo 14.
+
+@ligacao
+Segue-se: Esperai aqui, e vigiai.
+
+@trecho Beda | sobre: Esperai e vigiai
+Não os proíbe do sono da dormição, cujo tempo não havia, estando iminente o perigo, mas do sono da infidelidade e do torpor da mente. Avançando, porém, um pouco, caiu sobre o seu rosto, e mostra a humildade da mente pela atitude da carne: por isso se segue: E, tendo-se adiantado um pouco, prostrou-se sobre a terra, e orava para que, se fosse possível, passasse dele a hora.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 4, a partir do meio
+Não disse, Se pudesse fazer, mas Se fosse possível; pois é possível o que ele quiser. Assim, pois, foi dito, Se é possível, como se fosse dito: Se quisesse. E para que ninguém pensasse que ele diminuiu o poder do Pai, manifestou em que sentido deve ser aceito o que foi dito: pois se segue: E disse: Abba, Pai, todas as coisas te são possíveis: no que mostra bastante que foi dito, Se é possível, não por impossibilidade, mas pela vontade do Pai. Quanto a Marcos mencionar que ele disse não só Pai, mas Abba, Pai; isto é, Abba em hebraico, que em latim é Pai. E talvez o Senhor tenha dito ambos por algum sacramento, querendo mostrar que assumira aquela pessoa triste na pessoa do seu corpo, isto é, da Igreja, para a qual se fez pedra angular, vindo a ele em parte dos hebreus, a quem pertence o que diz Abba, em parte dos gentios, a quem pertence o que diz Pai.
+
+@trecho Beda | sobre: Não como eu quero
+Ora, porém, para que passe o cálice, para mostrar verdadeiramente que era homem: por isso acrescenta: Afasta de mim este cálice. Lembrando-se, porém, também para que foi enviado, cumpre a dispensação para a qual foi enviado, e clama: Mas não o que eu quero, mas o que tu; como se dissesse: Se morre a morte, não morrendo eu segundo a carne, passe o cálice; mas, porque isto não se fará de outro modo, não o que eu quero, mas o que tu. Muitos ainda se entristecem com a morte futura, mas tenham o coração reto, evitem a morte que podem; mas, se não podem, digam o que o Senhor disse por nós.
+
+@trecho Jerônimo | Mc 14, sobre o passo: Se é possível
+Daí também, até o fim, não cessa de nos ensinar a obedecer aos pais e a antepor a vontade deles à nossa vontade. Segue-se: E vem, e acha-os dormindo. Assim como dormem na mente, assim também no corpo. Depois da oração, porém, o Senhor, vindo e vendo os discípulos dormindo, repreende só Pedro: por isso se segue: E diz a Pedro: Simão, dormes? Não pudeste vigiar uma hora comigo? como se dissesse: Tu que não pudeste vigiar uma hora comigo, como desprezarás a morte, tu que prometes morrer comigo?
+
+@ligacao
+Segue-se: Vigiai e orai, para que não entreis em tentação, a saber, de me negar.
+
+@trecho Beda | sobre: Orai para que não entreis em tentação
+Não diz, Orai para não serdes tentados, porque é impossível que a alma humana não seja tentada; mas para que não entreis em tentação; isto é, para que a tentação não vos supere.
+
+@trecho Jerônimo | sobre: Vigiai e orai
+Diz-se que entra em tentação aquele que negligencia orar.
+
+@ligacao
+Segue-se: O espírito, de fato, está pronto, mas a carne é fraca.
+
+@trecho Teofilato | Mc 14, a partir do meio do Comentário
+Como se dissesse: O vosso espírito, de fato, está pronto para não me negar, e por isso o prometeis; mas a vossa carne é de tal modo fraca que, se o Senhor não der pela oração poder à carne, entrareis em tentação.
+
+@trecho Beda | sobre: O espírito está pronto
+Reprime aqui os temerários, que, o que quer que tenham crido, julgam poder conseguir. Mas, quanto confiamos pelo ardor da mente, tanto temamos pela fragilidade da carne. Este lugar também vale contra os que dizem que houve no Senhor uma só operação e uma só vontade. Mostra, com efeito, duas vontades: a humana, a saber, que por causa da fraqueza da carne recusa a paixão; e a divina, que é prontíssima.
+
+@ligacao
+Segue-se: E, afastando-se de novo, orou, dizendo o mesmo discurso.
+
+@trecho Teofilato | no lugar citado
+Para afirmar, a saber, pela segunda oração, que era verdadeiro homem. Segue-se, E, voltando de novo, achou-os dormindo; contudo não os repreende com veemência: Estavam, com efeito, os seus olhos pesados, a saber, de sono, e não sabiam o que lhe responder. Por isto aprende a fraqueza humana, para que, a saber, pesados de sono, não prometamos aquilo que nos é impossível. Por isso foi pela terceira vez orar, pela razão dita: por isso se segue: E vem pela terceira vez, e diz-lhes: Dormi já e repousai. Não se perturba contra eles, embora depois da repreensão tenham feito pior; mas diz-lhes ironicamente: Dormi já, e repousai: porque já sabia que o traidor se aproximava. E que o disse ironicamente, aparece por isto que se acrescenta: Basta. Veio a hora: eis que o Filho do homem será entregue nas mãos dos pecadores. Dizia isto zombando do sono deles: como se dissesse: Agora é tempo de dormirdes, quando o inimigo se aproxima. Depois acrescenta: Levantai-vos, vamos: eis que está perto o que me entregará. Não diz isto para que fugissem, mas para que fossem ao encontro dos inimigos.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 4
+Ou de outro modo. Por isto que, tendo dito, Dormi já e repousai, acrescenta, Basta, e depois infere, Veio a hora, eis que será entregue o Filho do homem; deve-se entender certamente que depois daquele Dormi e repousai, o Senhor se calou por algum tempo, para que se fizesse o que antepusera; e então inferiu, Veio a hora; e por isso interpõe, Basta, a saber, que repousastes.
+
+@trecho Jerônimo | no lugar citado
+A tríplice dormição dos discípulos significa os três mortos que o Senhor ressuscitou: o primeiro na casa, o segundo junto ao sepulcro, o terceiro do sepulcro. A tríplice vigília do Senhor, porém, ensina-nos a pedir, orando, perdão pelas coisas passadas, futuras e presentes.
+
+@secao 9 | Vulgata Mc 14,43-52 | atual Mc 14,43-52 | Parma p. 419 (Evangelho), p. 426–427 (comentário)
+@evangelho
+E, ainda ele falando, veio Judas Iscariotes, um dos doze, e com ele uma grande multidão com espadas e paus, enviados pelos sumos sacerdotes, e escribas, e anciãos. O traidor, porém, lhes tinha dado um sinal, dizendo: Aquele a quem eu tiver beijado, esse é: prendei-o e levai-o com cautela. E, tendo chegado, logo aproximando-se dele, disse: Salve, Rabi; e beijou-o. Eles, porém, lançaram as mãos sobre Jesus e prenderam-no. Um dos circunstantes, porém, puxando a espada, feriu o servo do sumo sacerdote, e cortou-lhe uma orelha. E, respondendo, disse-lhes: Como a um ladrão saístes com espadas e paus para me prender? Todos os dias eu estava convosco no templo ensinando, e não me prendestes; mas é para que se cumpram as Escrituras. Então os seus discípulos, deixando-o, fugiram todos. Um jovem, porém, seguia-o, coberto com um lençol sobre o corpo nu; e prenderam-no; ele, porém, deixado o lençol, fugiu nu deles.
+
+@trecho Beda | sobre: Levantai-vos, vamos
+Depois que o Senhor orara pela terceira vez e obtivera que o temor dos apóstolos fosse corrigido pela penitência que se seguiria, vai seguro quanto à sua paixão ao encontro dos perseguidores; da vinda dos quais o evangelista diz: E, ainda ele falando, veio Judas Iscariotes, um dos doze.
+
+@trecho Teofilato | sobre: Aproximou-se Judas
+Isto não se põe em vão, mas para maior acusação do traidor: porque, sendo do primeiro coro dos discípulos, voltou-se em raiva contra o Senhor.
+
+@ligacao
+Segue-se: E com ele uma grande multidão com espadas e paus, enviados pelos sumos sacerdotes, e escribas, e anciãos.
+
+@trecho Jerônimo | no lugar citado
+Apoia-se, com efeito, no poder do século quem desespera do auxílio de Deus.
+
+@trecho Beda | sobre: Deu-lhes, porém, um sinal
+Ainda conserva, contudo, Judas algo do pudor de discípulo, ao não entregá-lo abertamente aos perseguidores, mas por um sinal de beijo: por isso se segue: O traidor, porém, lhes tinha dado um sinal, dizendo: Aquele a quem eu tiver beijado, esse é: prendei-o e levai-o com cautela.
+
+@trecho Teofilato | sobre: Beijou-o
+Vê a sua insensibilidade, como acreditava enganar Cristo com um beijo, para ser tido como amigo. Se eras amigo, porém, ó Judas, por causa de quem vieste com os inimigos? Mas toda perversidade é sem providência.
+
+@ligacao
+Segue-se: E, tendo chegado, logo aproximando-se dele, disse: Salve, Rabi; e beijou-o.
+
+@trecho Jerônimo | no mesmo lugar
+Judas dá o sinal do beijo com o veneno do dolo: assim Caim ofereceu um sacrifício enganoso e reprovado.
+
+@trecho Beda | no lugar citado
+Com inveja e confiança criminosa chama-o mestre, e dá o beijo àquele a quem entrega. O Senhor recebe, porém, o beijo do traidor, não para nos ensinar a simular, mas para não parecer fugir da traição; e ao mesmo tempo cumprindo aquilo do Sl 119: “Com os que odeiam a paz eu era pacífico.”
+
+@ligacao
+Segue-se: Um dos circunstantes, porém, puxando a espada, feriu o servo do sumo sacerdote, e cortou-lhe a orelha.
+
+@trecho Beda | sobre: Um, porém, puxando a espada
+Pedro fez isto, como declara João, com o mesmo ardor de ânimo com que fazia o resto: sabia, com efeito, como Finéias, punindo os sacrílegos, recebeu o prêmio da justiça e do sacerdócio perene.
+
+@trecho Teofilato | no mesmo lugar
+Marcos cala, porém, o nome dele, para não parecer louvar o seu mestre como zeloso por Cristo. Dá a entender, porém, Pedro, por isto, que eram desobedientes e incrédulos, desprezando as Escrituras; pois, se tivessem tido ouvidos que ouvem as Escrituras, não teriam crucificado o Senhor da glória. Cortou, porém, a orelha do servo do sumo sacerdote: pois os sumos sacerdotes primeiro passavam por cima das Escrituras, como servos que se tornaram não ouvintes.
+
+@ligacao
+Segue-se: E, respondendo, Jesus disse-lhes: Como a um ladrão saístes com espadas e paus?
+
+@trecho Beda | sobre: Como a um ladrão saístes
+Como se dissesse: É tolice procurar com espadas e bastões aquele que espontaneamente se entregou às vossas mãos, e de noite, como a quem se esconde, investigar por um traidor aquele que todos os dias ensinava no templo.
+
+@trecho Teofilato | sobre: Todos os dias eu estava convosco
+Isto, porém, mostra a sua divindade: quando, com efeito, ensinava no templo, não puderam prendê-lo, embora estivesse nas suas mãos, porque ainda não chegara o tempo da paixão; quando, porém, ele mesmo quis, então se entregou a si mesmo, para que se cumprissem as Escrituras: porque como cordeiro foi levado ao matadouro, não clamando nem vociferando, mas padecendo voluntariamente: Is 53.
+
+@ligacao
+Segue-se: Então os seus discípulos, deixando-o, fugiram todos.
+
+@trecho Beda | sobre: Para que se cumpram as Escrituras
+Nisto se cumpre a palavra que o Senhor dissera, que todos os discípulos se escandalizariam nele naquela mesma noite. Segue-se: Um jovem, porém, seguia-o, coberto com um lençol sobre o corpo nu: subentende-se, o corpo: porque não tinha outra veste senão só o lençol. Segue-se: E prenderam-no. Ele, porém, deixado o lençol, fugiu nu deles: daqueles, a saber, cuja presença e obras detestava, não do Senhor, cujo amor, mesmo ausente com o corpo, guardou fixo na mente.
+
+@trecho Jerônimo | sobre: Um jovem
+Assim também José, deixado o manto, fugiu nu das mãos da mulher impudica; quem quer fugir das mãos dos iníquos, deixando com a mente as coisas que são do mundo, fuja atrás de Jesus.
+
+@trecho Teofilato | no mesmo lugar
+Parece provável, porém, que este jovem era daquela casa em que tinham comido a Páscoa. Alguns dizem, porém, que este jovem foi Tiago, irmão do Senhor, que se dizia o justo, que recebeu dos apóstolos, depois da ascensão de Cristo, a cátedra de Jerusalém.
+
+@trecho Gregório | Morais, liv. 14 (cap. 26, sobre o passo: “À minha pele, consumidas as carnes;” nos exemplares novos é 23)
+Ou então, isto se diz de João, o qual, embora tenha voltado depois à cruz, para ouvir as palavras do Redentor, contudo antes fugiu aterrorizado. Pois que ele era então jovem, é indício a longa vida dele na carne depois disto. Pôde, com efeito, acontecer que, escapando por uma hora das mãos dos que o prendiam, logo, retomada a veste, voltasse, e, na noite de luz duvidosa, se misturasse às turbas dos que levavam Jesus, como um deles, até chegar ao átrio do pontífice, a quem era conhecido, como ele mesmo menciona no seu Evangelho. Assim como Pedro, que lavou com lágrimas de penitência a culpa da negação, mostra a recuperação dos que caem no martírio; assim os outros discípulos, que se anteciparam fugindo ao momento da prisão, ensinam a cautela de fugir aos que se sentem menos idôneos para tolerar os suplícios.
+
+@secao 10 | Vulgata Mc 14,53-59 | atual Mc 14,53-59 | Parma p. 419 (Evangelho), p. 427 (comentário)
+@evangelho
+E levaram Jesus ao sumo sacerdote, e reuniram-se todos os sacerdotes, escribas e anciãos. Pedro, porém, seguiu-o de longe até dentro do átrio do sumo sacerdote, e estava sentado com os servos junto ao fogo, e aquecia-se. Os sumos sacerdotes, porém, e todo o conselho procuravam contra Jesus um testemunho, para o entregarem à morte; e não o achavam. Muitos, porém, davam falso testemunho contra ele, e os testemunhos não concordavam. E alguns, levantando-se, davam falso testemunho contra ele, dizendo: Nós o ouvimos dizer: Eu destruirei este templo feito por mão, e depois de três dias edificarei outro não feito por mão. E o testemunho deles não concordava.
+
+@trecho Glosa
+O evangelista narrara acima como o Senhor fora preso pelos servos dos sacerdotes; agora começa a narrar como na casa do príncipe dos sacerdotes foi condenado à morte: por isso se diz: E levaram Jesus ao sumo sacerdote.
+
+@trecho Beda | sobre: E levaram Jesus
+Por sumo sacerdote entende Caifás, que, como escreve João, era pontífice naquele ano; do qual testemunha Josefo que comprou o pontificado do príncipe romano.
+
+@ligacao
+Segue-se: E reuniram-se num só lugar todos os sacerdotes, escribas e anciãos.
+
+@trecho Jerônimo | sobre: Um jovem
+Então foi feita a congregação de touros entre as vacas dos povos. Segue-se: Pedro, porém, seguia-o de longe até dentro do átrio do sumo sacerdote. O temor o retrai, mas a caridade o atrai.
+
+@trecho Beda | sobre: Pedro seguia de longe
+Com razão, porém, seguia de longe aquele que logo ia negar: não poderia, com efeito, negar se tivesse aderido de perto a Cristo.
+
+@ligacao
+Segue-se: E estava sentado com os servos junto ao fogo, e aquecia-se.
+
+@trecho Jerônimo | sobre: Estava sentado com os servos
+No átrio aquece-se junto ao fogo com os servos. O átrio do sacerdote é o circuito secular; os servos são demônios, com os quais quem permanece não pode chorar os pecados; o fogo é o desejo carnal.
+
+@trecho Beda | no mesmo lugar
+O fogo é, com efeito, a caridade, da qual se diz em Lc 12: “Vim lançar fogo sobre a terra:” o qual, descendo sobre os que creem, ensinou-os a louvar o Senhor em várias línguas. Há também o fogo da cupidez, do qual se diz em Os 7: “Todos adúlteros, como um forno os seus corações.” Este fogo, aceso no átrio de Caifás por instigação do espírito maligno, armava as línguas dos pérfidos para negar, para blasfemar do Senhor. O que, com efeito, dentro da casa o sínodo maligno fazia, isto o fogo aceso no átrio, entre os frios da noite, figurava. Porque, com efeito, abunda a iniquidade, esfria a caridade de muitos. Entorpecido por esta frieza por uma hora, Pedro desejava como que aquecer-se nas brasas dos servos de Caifás; porque buscava o consolo da comodidade temporal na companhia dos pérfidos.
+
+@ligacao
+Segue-se: Os sumos sacerdotes, porém, e todo o conselho procuravam contra Jesus um testemunho, para o entregarem à morte.
+
+@trecho Teofilato | sobre: Os sumos sacerdotes e todo o conselho
+Preceituando a lei que houvesse um só sumo sacerdote, então eram muitos os substituídos e destituídos a cada ano pelo príncipe dos romanos. Chama, pois, sumos sacerdotes aqueles que, cumprindo o tempo determinado para eles, já o tinham cumprido e tinham sido destituídos do sacerdócio. Realizam, porém, a figura de um juízo, que faziam como pré-julgamento, procurando testemunhos, para parecerem condenar e perder com justiça.
+
+@trecho Jerônimo | sobre: Muitos, porém, testemunho
+Mas a iniquidade mentiu a si mesma, como a rainha contra José e os sacerdotes contra Susana. Mas o fogo sem matéria se extingue: por isso se segue: Não o achavam: muitos, com efeito, davam falso testemunho contra ele, e os testemunhos não concordavam. Pois o que varia é tido por incerto. Segue-se: E alguns, levantando-se, davam falso testemunho. É costume dos hereges tirar uma sombra da verdade. Ele não disse o que eles dizem, mas uma palavra semelhante sobre o templo do seu corpo, que ressuscitou depois de dois dias.
+
+@trecho Teofilato | sobre: Nós o ouvimos dizer
+Com efeito, o Senhor não dissera, Eu destruirei aquele; mas “Destruí:” nem disse feito por mão; mas simplesmente, “templo.”
+
+@trecho Jerônimo
+Disse também, Levantarei, significando um animal vivo, e um templo que respira. É falsa testemunha aquele que entende o que foi dito no sentido em que não se diz.
+
+@secao 11 | Vulgata Mc 14,60-65 | atual Mc 14,60-65 | Parma p. 419 (Evangelho), p. 427–428 (comentário)
+@evangelho
+E, levantando-se no meio, o sumo sacerdote interrogou Jesus, dizendo: Não respondes nada ao que te objetam estes? Ele, porém, calava-se, e nada respondeu. De novo o sumo sacerdote o interrogava, e disse: Tu és o Cristo, Filho do Deus bendito? Jesus, porém, disse-lhe: Eu sou: e vereis o Filho do homem sentado à direita do poder de Deus, e vindo com as nuvens do céu. O sumo sacerdote, porém, rasgando as suas vestes, disse: Por que ainda desejamos testemunhas? Ouvistes a blasfêmia. Que vos parece? Eles todos o condenaram como réu de morte. E começaram alguns a cuspir nele, e a cobrir-lhe o rosto, e a esbofeteá-lo com punhos, e a dizer-lhe: Profetiza. E os servos o feriam com bofetadas.
+
+@trecho Beda | sobre: Não respondes nada?
+Quanto mais Jesus se calava diante das falsas testemunhas e dos sacerdotes ímpios, indignos da sua resposta, tanto mais o pontífice, vencido pelo furor, o provoca a responder, para achar, por qualquer ocasião de discurso, lugar de acusar: por isso se diz: E, levantando-se no meio, o sumo sacerdote interrogou Jesus, dizendo: Não respondes nada ao que te objetam estes? O príncipe, irado de fato e impaciente, não achando lugar para a calúnia, levanta-se do trono, para mostrar pelo movimento do corpo a insânia da mente.
+
+@trecho Jerônimo | sobre: Alguns, porém
+Mas o próprio Deus e nosso Salvador, que trouxe a salvação ao mundo e socorreu o gênero humano com a sua piedade, como ovelha ao matadouro é conduzido sem voz, e emudeceu, e calou-se dos bens: por isso se segue: Ele, porém, calava-se, e nada respondeu. O silêncio de Cristo absolve a apologia, isto é, a escusa de Adão.
+
+@trecho Teofilato | sobre: Ele se calava
+Calava-se, porém, sabendo que não atenderiam às suas palavras: por isso, segundo Lucas, cap. 22, respondeu: “Se eu vos disser, não crereis em mim:” por isso se segue: De novo o sumo sacerdote o interrogou, e disse-lhe: Tu és o Cristo, Filho do Deus bendito? Pergunta isto, de fato, o sumo sacerdote, não para que, aprendendo, cresse, mas para colher daí alguma ocasião. Pergunta, porém: Tu és o Cristo, Filho do Deus bendito? Muitos eram, com efeito, os cristos, isto é, ungidos, como os reis e os sumos sacerdotes; mas nenhum deles se dizia Filho do Deus bendito, como sempre louvado.
+
+@trecho Jerônimo | sobre: Tu és o Cristo?
+Esperavam-no, porém, de longe, a quem de perto não veem; como Isaac, de olhos escurecidos, não reconhece Jacó sob as suas mãos; mas de longe canta as coisas futuras dele. Segue-se: Jesus, porém, disse-lhes, Eu sou; para que, a saber, fiquem inescusáveis.
+
+@trecho Teofilato | sobre: De novo o sumo sacerdote
+Sabia, com efeito, que não creriam: contudo respondeu: para que não dissessem depois: Se tivéssemos ouvido dele alguma coisa, teríamos crido nele. Isto, porém, é em prejuízo deles: porque ouviram e não creram.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 6 e 7
+Mateus, porém, cap. 26, não disse que Jesus respondeu, Eu sou, mas “Tu o disseste;” mas Marcos mostra que valia tanto o que lhe diz, “Tu o disseste” quanto se dissesse, Eu sou.
+
+@ligacao
+Segue-se: E vereis o Filho do homem sentado à direita do poder de Deus, e vindo com as nuvens do céu.
+
+@trecho Teofilato | sobre: Vereis o Filho do homem
+Como se dissesse: Ver-me-eis como Filho do homem sentado à direita do Pai. Poder, com efeito, aqui diz o Pai. Não virá, porém, sem corpo; mas qual apareceu aos que o crucificavam, tal lhes aparecerá no juízo.
+
+@trecho Beda | no mesmo lugar
+Se, pois, para ti, ó judeu, ó pagão e herege, o desprezo, a fraqueza e a cruz em Cristo são injúria; vê que por isso o Filho do homem há de sentar-se à direita de Deus Pai, e há de estar com as nuvens do céu na sua majestade.
+
+@trecho Jerônimo | no lugar citado
+E de fato o sacerdote pergunta pelo Filho de Deus, e Jesus responde o Filho do homem: para que daqui entendamos que o Filho de Deus é o mesmo que o Filho do homem; e para que não façamos quaternidade na Trindade; mas o homem esteja em Deus, e Deus no homem. Diz, porém, Sentado à direita do poder; isto é, reinando na vida sempiterna e com poder divino. E vindo com as nuvens do céu. Em nuvem subiu, com nuvem virá; isto é, em seu corpo só, que tomou da Virgem, subiu, e com a Igreja multiforme, que é o seu corpo e a sua plenitude, há de vir ao juízo.
+
+@trecho Leão Papa | sermão 6 sobre a Paixão do Senhor
+Caifás, porém, para exagerar a indignação do discurso ouvido, rasgou as suas vestes; e, sem saber o que significava esta insânia, privou-se da honra sacerdotal: esquecido do preceito que se lê acerca do príncipe dos sacerdotes em Lv 21, “Da sua cabeça não tirará a tiara, e as suas vestes não rasgará.” Pois se segue: O sumo sacerdote, porém, rasgando as suas vestes, disse: Por que ainda desejamos testemunhas? Ouvistes a blasfêmia: que vos parece?
+
+@trecho Teofilato | sobre: O sumo sacerdote rasgando as vestes
+O sacerdote cumpre, de fato, o costume judaico: quando, com efeito, lhes acontecia algo intolerável e triste, rasgavam as vestes. Para mostrar, pois, que Cristo dissera uma grande e intolerável blasfêmia, rasgou as vestes.
+
+@trecho Beda | no mesmo lugar
+Por um mistério mais alto, porém, aconteceu que na paixão do Senhor o pontífice dos judeus rasgasse ele mesmo as suas vestes, isto é, o éfode; ao passo que a túnica do Senhor não pôde ser rasgada nem pelos próprios soldados que o crucificaram. Figurava-se, com efeito, que o sacerdócio dos judeus havia de ser rasgado pelos crimes dos próprios pontífices; a solidez da Igreja, porém, que costuma ser chamada veste do seu Redentor, nunca pode ser rompida.
+
+@trecho Teofilato | no mesmo lugar
+Daí, porém, havia de ser rasgado o sacerdócio dos judeus, porque condenaram Cristo como réu de morte: por isso se segue: Eles todos o condenaram como réu de morte.
+
+@trecho Jerônimo | no mesmo lugar
+Condenam-no, de fato, como réu de morte, para que com o seu reato solvesse o nosso reato. Segue-se: E começaram alguns a cuspir nele: para que, a saber, recebidos os escarros, lavasse a face da nossa alma; e com o véu do seu rosto tirasse o véu dos nossos corações; e com os punhos, com que foi golpeado na cabeça, sanasse a cabeça do gênero humano, que é Adão; e com as bofetadas com que foi esbofeteado, o seu máximo louvor aplaudisse com as nossas mãos e lábios: como se diz no Sl 46: “Povos todos, batei palmas.”
+
+@trecho Beda | sobre: Profetiza
+O que, porém, lhe dizem: Profetiza: quem é que te feriu? fazem como que por injúria daquele que quis ser tido pelos povos como profeta.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 6
+Entende-se que o Senhor padeceu isto até de manhã na casa do príncipe dos sacerdotes; aonde primeiro foi levado.
+
+@secao 12 | Vulgata Mc 14,66-72 | atual Mc 14,66-72 | Parma p. 419 (Evangelho), p. 428–429 (comentário)
+@evangelho
+E, estando Pedro embaixo no átrio, veio uma das criadas do sumo sacerdote: e, tendo visto Pedro que se aquecia, olhando para ele disse: Tu também estavas com Jesus Nazareno. Ele, porém, negou, dizendo: Nem sei, nem entendo o que dizes. E saiu para fora, diante do átrio, e o galo cantou. De novo, porém, tendo-o visto a criada, começou a dizer aos circunstantes que este era deles. Ele, porém, negou de novo. E, depois de um pouco, de novo os que estavam presentes diziam a Pedro: Verdadeiramente és deles: pois também és galileu. Ele, porém, começou a anatematizar e a jurar: Não conheço este homem de quem falais. E logo o galo cantou pela segunda vez: e lembrou-se Pedro da palavra que lhe dissera Jesus: Antes que o galo cante duas vezes, três vezes me negarás: e começou a chorar.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 6
+Da tentação de Pedro, que se deu entre as preditas injúrias do Senhor, nem todos os evangelistas narram na mesma ordem. Lucas, com efeito, expõe primeiro a tentação de Pedro, depois por fim as injúrias do Senhor; João, porém, começa a falar da tentação de Pedro, e interpõe algumas coisas sobre as injúrias do Senhor, e acrescenta que dali foi enviado ao pontífice Caifás; e dali recapitula, para expor a tentação de Pedro que começara. Mateus e Marcos, porém, mencionam primeiro as injúrias de Cristo, depois a tentação de Pedro, da qual se diz: E, estando Pedro embaixo no átrio, veio uma das criadas do sumo sacerdote.
+
+@trecho Beda
+Que quer dizer, porém, que primeiro o entrega a criada; quando os homens poderiam certamente reconhecê-lo mais, senão para que também este sexo parecesse ter pecado na morte do Senhor, e este sexo fosse remido pela paixão do Senhor?
+
+@ligacao
+Segue-se: Ele, porém, negou, dizendo: Nem sei, nem entendo o que dizes.
+
+@trecho Jerônimo | sobre: Veio uma das criadas
+Pedro sem o Espírito cedeu à voz da criada; com o Espírito não cede nem a príncipes nem a reis.
+
+@trecho Teofilato | no mesmo lugar
+Isto, porém, permitiu o Senhor que ele sofresse por dispensação, para que, a saber, não se exaltasse; e ao mesmo tempo para que se mostre misericordioso para com os pecadores, como instruído por si mesmo no evento da fraqueza humana.
+
+@ligacao
+Segue-se: E saiu para fora, diante do átrio, e o galo cantou.
+
+@trecho Beda | sobre: Saiu para fora
+Deste canto do galo calam os outros evangelistas; não o negam, contudo: como também outros passam em silêncio muitas outras coisas que outros narram.
+
+@ligacao
+Segue-se: De novo, porém, tendo-o visto a criada, começou a dizer aos circunstantes que este era deles.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 6
+Esta criada não é a mesma, mas outra, como diz Mateus. Sem dúvida isto também se entende, porque na segunda negação foi interpelado por dois: pela criada, a saber, que mencionam Mateus e Marcos, e por outro que menciona Lucas. Segue-se: Ele, porém, negou de novo. Pedro já tinha voltado, para, como diz João, de pé junto ao fogo, negar de novo: por isso a criada dizia o que acima foi dito, não a ele, a saber, Pedro, mas a estes que, tendo ele saído, ali tinham ficado; de modo, porém, que ele ouvisse; por isso, voltando e de novo de pé junto ao fogo, resistia negando às palavras deles. Com efeito, claramente se colhe, comparados todos os testemunhos dos evangelistas sobre este assunto, que Pedro não negou pela segunda vez diante da porta, mas dentro, no átrio, junto ao fogo; que Mateus e Marcos, porém, que mencionaram que ele saíra para fora, calaram o seu regresso por brevidade.
+
+@trecho Beda | sobre: Tendo-o visto outra criada
+Nesta negação de Pedro, porém, aprendemos que Cristo é negado não só por aquele que diz que ele não é Cristo; mas também por aquele que, sendo-o, nega ser cristão: o Senhor, com efeito, não diz a Pedro, Negarás o meu discípulo, mas Negar-me-ás. Negou, pois, Cristo quando negou ser discípulo dele. Segue-se: E, depois de um pouco, de novo os que estavam presentes diziam a Pedro: Verdadeiramente és deles; pois também és galileu. Não porque os galileus falassem outra língua que os de Jerusalém, que eram certamente hebreus: mas porque cada província e região tem as suas propriedades, e não podem evitar o som vernáculo de falar.
+
+@trecho Teofilato | não longe do fim do Comentário
+Pedro, pois, aterrorizado de temor, e esquecido da palavra do Senhor, que diz em Mt 10: “Aquele que me confessar diante dos homens, confessá-lo-ei também eu diante de meu Pai:” negou o Senhor: por isso se segue: Ele, porém, começou a anatematizar e a jurar: Não conheço este homem de quem falais:
+
+@trecho Beda
+Quão nocivos são os conselhos dos perversos! Entre infiéis negou conhecer o homem que entre os discípulos confessara como Deus. A Escritura sagrada costuma, porém, designar o mérito das causas pelo estado dos tempos, donde Pedro, que negou à meia-noite, ao canto do galo fez penitência: por isso se acrescenta: E logo o galo cantou de novo. E lembrou-se Pedro da palavra que lhe dissera Jesus: Antes que o galo cante duas vezes, três vezes me negarás: e começou a chorar.
+
+@trecho Teofilato | perto do fim do Comentário
+As lágrimas, com efeito, levaram Pedro a Cristo pela penitência. Confundam-se, pois, os novacianos, que dizem que quem pecar depois de receber o batismo não é recebido para que lhe seja perdoado o delito. Eis, com efeito, que Pedro, que também tomou o corpo e o sangue de Cristo, foi recebido pela penitência. E os defeitos dos santos foram por isso escritos, para que também nós, se por incautela cairmos, tenhamos recurso pelo exemplo deles, e esperemos ser aliviados pela penitência.
+
+@trecho Jerônimo | perto do fim do Comentário
+Misticamente, porém, a primeira criada é a hesitação; a segunda, o consentimento; o terceiro, homem, é o ato. Esta tríplice negação, lava-a, por meio de prantos, a recordação da palavra de Cristo. Então canta-nos o galo quando algum pregador desperta pela penitência os nossos corações para a compunção; então começamos a chorar quando somos inflamados por dentro pela centelha da ciência; e saímos para fora quando lançamos fora o que fomos por dentro.

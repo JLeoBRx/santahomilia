@@ -1,0 +1,276 @@
+{
+ "mudancas": [
+  {
+   "bloco": "secao 1 trecho 3",
+   "antes": "as quais levam ao sepulcro unguentos não por fé, como a um vivo, mas como a um morto",
+   "depois": "as quais levam ao sepulcro não fé, como a um vivo, mas unguentos, como a um morto",
+   "motivo": "R-mc16-01 (revisor): «quae non ut viventi fidem, sed ut mortuo unguenta deferunt»: os dois objetos se opõem, fé ao vivo, unguentos ao morto."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "antes": "Muito cedo, nascido já o sol, isto é",
+   "depois": "Muito cedo, nascendo já o sol, isto é",
+   "motivo": "R-mc16-02 (revisor): Agostinho cita aqui «Valde mane oriente jam sole» (particípio presente: o sol que está nascendo, a aurora); só a segunda citação traz «orto»."
+  },
+  {
+   "bloco": "secao 1 trecho 12",
+   "antes": "Esta revolução da pedra",
+   "depois": "Este revolvimento da pedra",
+   "motivo": "R-mc16-03 (revisor): «revolutio lapidis»: o ato de revolver a pedra; «revolução» dá ideia alheia."
+  },
+  {
+   "bloco": "secao 1 trecho 12",
+   "antes": "a lei, com efeito, foi escrita em pedra",
+   "depois": "a Lei, com efeito, foi escrita em pedra",
+   "motivo": "R-mc16-04 (revisor): a Lei de Moisés: maiúscula, regra da tradução."
+  },
+  {
+   "bloco": "secao 1 trecho 13",
+   "antes": "E mais grande já por mérito que por forma, o qual basta",
+   "depois": "E já maior pelo mérito que pela forma, a qual basta",
+   "motivo": "R-mc16-05 (revisor): G-03: «plus … magnus» é o comparativo «maior»; «qui … sufficit» refere-se à pedra («lapis»), daí «a qual»."
+  },
+  {
+   "bloco": "secao 1 trecho 16",
+   "antes": "devemos entender que, ao entrar no monumento, entraram em alguns cercados de muro, pela qual é crível que o lugar estava então fortificado em algum espaço diante da pedra",
+   "depois": "devemos entender o entrar no monumento como entrar em algum recinto de muro, com o qual é crível que o lugar estivesse então cercado, em algum espaço diante da rocha",
+   "motivo": "R-mc16-06 (revisor): G-07: «intrantes in monumentum in aliqua septa maceriae debemus accipere»: é a leitura do «entrando no monumento»; «qua» retoma «maceriae» (o muro); «petram» é aqui a rocha de que se talhou o sepulcro («qua excisa»), distinta da pedra que o fechava («lapidem»), que aparece na mesma frase."
+  },
+  {
+   "bloco": "secao 1 trecho 21",
+   "antes": "nada recebe da esquerda",
+   "depois": "nada recebe de sinistro",
+   "motivo": "R-mc16-07 (revisor): G-04 e D5: Parma imprime «nil sinistram» (visto na imagem, p. 438), erro por «nil sinistrum» (Turim): «nada de sinistro», com o jogo entre esquerda e sinistro que o português conserva."
+  },
+  {
+   "bloco": "secao 1 trecho 27",
+   "antes": "nela, com efeito, está",
+   "depois": "pois nela está",
+   "motivo": "R-mc16-08 (revisor): «enim … namque»: dois conectivos seguidos; o segundo fica «pois»."
+  },
+  {
+   "bloco": "secao 1 trecho 29",
+   "antes": "ele que contudo nunca faltava",
+   "depois": "ele que contudo em parte alguma faltava",
+   "motivo": "R-mc16-09 (revisor): «nusquam» é de lugar: «em parte alguma»."
+  },
+  {
+   "bloco": "secao 1 trecho 31",
+   "antes": "que vos precederá em Às mulheres",
+   "depois": "que vos precederá à Galileia. Às mulheres",
+   "motivo": "R-mc16-10 (revisor): G-01: «Galilaeam.» está impresso em Parma (visto na imagem, p. 438) e foi reposto no latim (P27)."
+  },
+  {
+   "bloco": "secao 1 trecho 40",
+   "antes": "Ou por causa dos judeus ou pelo temor da visão retida, calavam",
+   "depois": "Retidas ou por causa dos judeus ou pelo temor da visão, calavam",
+   "motivo": "R-mc16-11 (revisor): «detentae» é nominativo plural (as mulheres), não genitivo de «visionis»: «retidas … calavam»."
+  },
+  {
+   "bloco": "secao 2 trecho 2",
+   "antes": "e de manhã a alegria.”.",
+   "depois": "e de manhã a alegria.”",
+   "motivo": "R-mc16-12 (revisor): o latim foi corrigido pela imagem de Parma («laetitia. »», sem o ponto depois das aspas)."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "antes": "Ou diz sete demônios contrários às sete virtudes do espírito, como espírito sem temor",
+   "depois": "Ou chama sete demônios aos espíritos contrários às sete virtudes, como o espírito sem temor",
+   "motivo": "R-mc16-13 (revisor): G-13: «spiritus contrarios» é acusativo plural, objeto de «dicit», com «septem daemonia» como predicativo: «chama sete demônios aos espíritos contrários»."
+  },
+  {
+   "bloco": "secao 2 trecho 14",
+   "antes": "depois do meio do Comentário ao cap. 16",
+   "depois": "a partir do meio do Comentário ao cap. 16",
+   "motivo": "R-mc16-14 (revisor): G-16: «a med.» está na tabela de TRADUCAO.md: «a partir do meio»."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "antes": "ressuscitado, E disse-lhes",
+   "depois": "ressuscitado. E disse-lhes",
+   "motivo": "R-mc16-15 (revisor): o latim foi corrigido pela imagem de Parma («crediderunt. Et dixit»)."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "antes": "Marcos quis agora comemorar brevemente",
+   "depois": "Marcos quis agora mencionar brevemente",
+   "motivo": "R-mc16-16 (revisor): «commemorare»: «mencionar», como no resto da tradução."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "antes": "subrogado",
+   "depois": "sub-rogado",
+   "motivo": "R-mc16-17 (revisor): grafia: «sub-rogar»."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "antes": "Quem, porém, crer, será condenado",
+   "depois": "Quem, porém, não crer, será condenado",
+   "motivo": "R-mc16-18 (revisor): G-18 e D5: Parma imprime «Qui vero crediderit, condemnabitur» (visto na imagem, p. 440), sem «non», como Vivès e Turim; é a citação de Mc 16,16, e a tradução lê «non crediderit»."
+  },
+  {
+   "bloco": "secao 3 trecho 11",
+   "antes": "Isto é, dispersarão os intelectuais",
+   "depois": "Isto é, dispersarão as intelectuais",
+   "motivo": "R-mc16-19 (revisor): G-19: «intellectuales» refere-se às serpentes do lema («serpentes tollent»), como o «intellectualiter» seguinte; o feminino o mostra sem acrescentar palavra."
+  },
+  {
+   "bloco": "secao 3 trecho 11",
+   "antes": "os venenos bebidos não podiam prejudicar a muitos, munidos do selo de Cristo",
+   "depois": "os venenos bebidos, munidos do selo de Cristo, não podiam prejudicar a muitos",
+   "motivo": "R-mc16-20 (revisor): «venena bibita Christi munita signaculo»: «munita» concorda com «venena»."
+  },
+  {
+   "bloco": "secao 3 trecho 12",
+   "antes": "mas não fará mal aos que, sempre que veem",
+   "depois": "mas não lhes fará mal; os quais, sempre que veem",
+   "motivo": "R-mc16-21 (revisor): G-20: «non eis nocebit» fecha a frase dos que bebem; «qui, quoties … super aegros manus imponunt» é nova frase, paralela a «qui … serpentes tollunt»."
+  },
+  {
+   "bloco": "secao 4 trecho 5",
+   "antes": "sobre: aquilo, Cooperando o Senhor",
+   "depois": "sobre o passo: Cooperando o Senhor",
+   "motivo": "R-mc16-22 (revisor): G-26: «super illud» como «immediate ante illud» → «imediatamente antes do passo»."
+  },
+  {
+   "bloco": "secao 1 trecho 22",
+   "antes": "\nOu então apareceu coberto com estola",
+   "depois": "\nOu então, apareceu coberto com estola",
+   "motivo": "H-mc16-01 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 3 trecho 1",
+   "antes": "recorda a última das aparições",
+   "depois": "menciona a última das aparições",
+   "motivo": "H-mc16-02 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "antes": "que se recordam nos Atos",
+   "depois": "que se mencionam nos Atos",
+   "motivo": "H-mc16-03 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 1 trecho 22",
+   "antes": "da veste denuncia o esplendor",
+   "depois": "da veste declara o esplendor",
+   "motivo": "H-mc16-04 (revisor): Fecho da Etapa 2 (2-04): «denuntiare» → «declarar»; «denunciar» é acusar (lição 8 do ciclo 1)."
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "secao 1 trecho 7",
+   "latim": "salus humani generis provenit",
+   "traducao": "a salvação do gênero humano surgiu",
+   "nota": "«provenit» (perfeito, ou presente de «provenire») → «surgiu»; frase de Jerônimo muito densa, registrada em G."
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "latim": "Ecclesia, quando genus humanum exemplo suae resurrectionis animavit",
+   "traducao": "toda a Igreja cantasse os louvores de Cristo, segundo o exemplo das mulheres, quando animou o gênero humano pelo exemplo da sua ressurreição",
+   "nota": "«Ecclesia» é o sujeito de «caneret» (oração final); «quando … animavit» é subordinada temporal; registrado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 13",
+   "latim": "Et plus jam magnus merito quam forma",
+   "traducao": "E já maior pelo mérito que pela forma, a qual basta",
+   "nota": "«plus jam magnus» ao pé da letra («mais já grande»); a ordem das palavras do latim foi mantida; registrado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 16",
+   "latim": "in aliqua septa maceriae debemus accipere, qua communitum locum tunc fuisse credibile est",
+   "traducao": "devemos entender o entrar no monumento como entrar em algum recinto de muro, com o qual é crível que o lugar estivesse então cercado, em algum espaço diante da rocha",
+   "nota": "«qua» é feminino singular e retoma «maceriae»; o plural «septa» fica «cercados»."
+  },
+  {
+   "bloco": "secao 1 trecho 21",
+   "latim": "non est ex mortali vellere, sed ex virtute vitali splendens caelesti lumine",
+   "traducao": "não é de lã mortal, mas de poder vital, resplandecendo com luz celeste",
+   "nota": "«vellere» → «lã»; «virtute» → «poder» (registrado em G:virtus); «splendens» concorda com «Stola»."
+  },
+  {
+   "bloco": "secao 1 trecho 26",
+   "latim": "nec tamen substantialiter, sed nuncupative",
+   "traducao": "não contudo substancialmente, mas por nome",
+   "nota": "«nuncupative» → «por nome» (literal: «nuncupativamente»)."
+  },
+  {
+   "bloco": "secao 1 trecho 38",
+   "latim": "Sepulcrum, qui mori non potest, timere nescit",
+   "traducao": "Quem não pode morrer não sabe temer o sepulcro",
+   "nota": "«Sepulcrum» é o objeto de «timere» (Arquivo e Vivès trazem a mesma forma); «qui mori non potest» é o sujeito (o anjo). Registrado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 31",
+   "latim": "quia praecedet vos in Galilaeam. Mulieribus dicitur ut nuntient Apostolis",
+   "traducao": "que vos precederá à Galileia. Às mulheres se diz que anunciem aos apóstolos",
+   "nota": "falta «Galilaeam.» depois de «in» (o Tesseract a traz); não acrescentei a palavra; «Mulieribus» dativo → «às mulheres»; registrado em G. Revisão (ciclo 5, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «quia praecedet vos in Mulieribus dicitur» → «quia praecedet vos in Galilaeam. Mulieribus dicitur» (revisao/palavras-repostas.json, P27)."
+  },
+  {
+   "bloco": "secao 1 trecho 21",
+   "latim": "quia resurrectio recipit nil sinistram",
+   "traducao": "porque a ressurreição nada recebe de sinistro",
+   "nota": "«nil sinistram» (as testemunhas trazem a mesma forma) → «nada da esquerda»; registrado em G."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "latim": "ibi puncta: deinde dicas",
+   "traducao": "aí pontua: depois dize",
+   "nota": "«puncta» imperativo, «dicas» subjuntivo jussivo; registrado em G."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "Aut septem daemonia septem virtutibus spiritus contrarios dicit",
+   "traducao": "Ou chama sete demônios aos espíritos contrários às sete virtudes, como o espírito sem temor",
+   "nota": "sujeito de «dicit» (Marcos) não dito; «spiritus» genitivo singular → «do espírito»; registrado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "latim": "Qui vero crediderit, condemnabitur",
+   "traducao": "Quem, porém, não crer, será condenado",
+   "nota": "o latim traz «crediderit» onde o Evangelho traz «non crediderit»; traduzido como está; registrado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 11",
+   "latim": "Hoc est, dispergent intellectuales",
+   "traducao": "Isto é, dispersarão as intelectuais",
+   "nota": "«intellectuales» sem substantivo; nenhuma palavra acrescentada; registrado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "latim": "quo ad usque ad finem mundi redeat",
+   "traducao": "até que volte no fim do mundo",
+   "nota": "«quo ad usque ad» estranho (as testemunhas trazem a mesma forma); «redeat» subjuntivo → «volte»; registrado em G."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l455:436:1387",
+   "bloco": "secao 1 trecho 41",
+   "parma": "exiernnt",
+   "le": "exierunt",
+   "traducao": "saíram depressa do monumento",
+   "nota": "«exiernnt» → «exierunt» (D5, certo; Vivès e Turim «exierunt»): «E saíram depressa do monumento com temor e grande alegria»."
+  },
+  {
+   "chave": "l454:1285:1270",
+   "bloco": "secao 1 trecho 21",
+   "parma": "sinistram.",
+   "le": "sinistrum.",
+   "traducao": "nada recebe de sinistro",
+   "nota": "Revisão (ciclo 5, regra D6): Parma imprime «sinistram.» (visto na imagem, p. 438); a tradução segue «sinistrum.» (tabela D5, certo)."
+  },
+  {
+   "chave": "l456:2647:1131",
+   "bloco": "secao 3 trecho 4",
+   "parma": "crediderit,",
+   "le": "non crediderit,",
+   "traducao": "Quem, porém, não crer, será condenado",
+   "nota": "Revisão (ciclo 5, regra D6): Parma imprime «Qui vero crediderit, condemnabitur» (visto na imagem, p. 440), sem «non», e Vivès e Turim também; é a citação de Mc 16,16, que o Evangelho do capítulo traz com «non crediderit». A tradução lê «non crediderit» (tabela D5, certo)."
+  }
+ ],
+ "exames": {
+  "secao 1 trecho 9: razao": "O trecho de Teofilato tem 17 palavras latinas; «Una sabbatorum» (2 palavras) pede «No primeiro dos sábados» (4 palavras), e o português precisa de artigos e de «se chamam» para «nuncupantur» e «dicitur»; nada foi acrescentado além da construção, e o trecho foi relido ao lado do latim.",
+  "secao 3 trecho 6: razao": "O trecho de Jerônimo tem 16 palavras latinas e é elíptico: o português exige «a incredulidade», «a dureza do coração de pedra», «para que lhe suceda» (duas vezes) e «o coração de carne cheio de caridade», com artigos e preposições que o latim dispensa; nada foi acrescentado além da construção, e o trecho foi relido ao lado do latim."
+ }
+}

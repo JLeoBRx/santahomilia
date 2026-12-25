@@ -1,0 +1,3345 @@
+{
+ "segmentacao": {
+  "registradas": 26,
+  "aplicadas": [
+   "S01",
+   "S02",
+   "S03",
+   "S04",
+   "S05",
+   "S06",
+   "S07",
+   "S08",
+   "S09",
+   "S10",
+   "S11",
+   "S12",
+   "S13",
+   "S14",
+   "S15",
+   "S16",
+   "S17",
+   "S18",
+   "S19",
+   "S20",
+   "S21",
+   "S22",
+   "S23",
+   "S24",
+   "S25",
+   "S26"
+  ]
+ },
+ "palavras_repostas": {
+  "registradas": 27,
+  "aplicadas": [
+   "P01",
+   "P02",
+   "P03",
+   "P04",
+   "P05",
+   "P06",
+   "P07",
+   "P08",
+   "P09",
+   "P10",
+   "P11",
+   "P12",
+   "P13",
+   "P14",
+   "P15",
+   "P16",
+   "P17",
+   "P18",
+   "P19",
+   "P20",
+   "P21",
+   "P22",
+   "P23",
+   "P24",
+   "P25",
+   "P26",
+   "P27"
+  ]
+ },
+ "estatisticas": {
+  "so_a_base": 840,
+  "decisao": 1783,
+  "pontuacao": 2761,
+  "unanime": 75467,
+  "maioria": 15510,
+  "lexico": 246,
+  "autor": 1408,
+  "parma_no_empate": 38,
+  "acrescentada": 6,
+  "duvida": 34,
+  "virgula": 114,
+  "ponto_tirado": 50,
+  "ponto_da_abreviatura": 1,
+  "caixa_no_meio": 14,
+  "fecho_repetido": 28,
+  "mare_marc": 5,
+  "metade_tirada": 17,
+  "tirada": 478
+ },
+ "decisoes": {
+  "registradas": 1783,
+  "aplicadas": 1783,
+  "sem_lugar": []
+ },
+ "duvidas_pendentes": 0,
+ "divisao": {
+  "0": {
+   "avisos": [
+    "epístola: 315 palavras; epígrafe: 38; prefácio: 777"
+   ],
+   "conferencia": []
+  },
+  "1": {
+   "avisos": [
+    "seção 3: no Evangelho o OCR lê «9.»",
+    "seção 5: no Evangelho o OCR lê «9.»",
+    "seção 13: no Evangelho o OCR lê «15.»"
+   ],
+   "conferencia": []
+  },
+  "2": {
+   "avisos": [
+    "seção 3: no Evangelho o OCR lê «5.»"
+   ],
+   "conferencia": []
+  },
+  "3": {
+   "avisos": [
+    "seção 3: no Evangelho o OCR lê «9.»",
+    "seção 4: no Evangelho o OCR lê «Et»",
+    "seção 4: no comentário o OCR lê «evitentur.»"
+   ],
+   "conferencia": [
+    "seção 4: sem número correspondente em Vivès ou Turim"
+   ]
+  },
+  "4": {
+   "avisos": [
+    "seção 1: no Evangelho o OCR lê «A.»",
+    "seção 5: no Evangelho o OCR lê «9.»"
+   ],
+   "conferencia": []
+  },
+  "5": {
+   "avisos": [
+    "seção 3: no Evangelho o OCR lê «9.»"
+   ],
+   "conferencia": []
+  },
+  "6": {
+   "avisos": [
+    "seção 3: no Evangelho o OCR lê «9.»",
+    "seção 4: no Evangelho o OCR lê «Ipse»",
+    "seção 5: no Evangelho o OCR lê «9.»",
+    "seção 7: no comentário o OCR lê «fient.»"
+   ],
+   "conferencia": []
+  },
+  "7": {
+   "avisos": [
+    "seção 3: no Evangelho o OCR lê «9.»"
+   ],
+   "conferencia": []
+  },
+  "8": {
+   "avisos": [
+    "seção 3: no Evangelho o OCR lê «9.»"
+   ],
+   "conferencia": []
+  },
+  "9": {
+   "avisos": [
+    "seção 3: no Evangelho o OCR lê «9.»",
+    "seção 4: no Evangelho o OCR lê «A4.»",
+    "seção 4: no comentário o OCR lê «2.»"
+   ],
+   "conferencia": []
+  },
+  "10": {
+   "avisos": [
+    "seção 3: no Evangelho o OCR lê «9.»",
+    "seção 4: no comentário o OCR lê «est.»"
+   ],
+   "conferencia": []
+  },
+  "11": {
+   "avisos": [
+    "seção 4: no Evangelho o OCR lê «Et»",
+    "seção 5: no Evangelho o OCR lê «9.»"
+   ],
+   "conferencia": []
+  },
+  "12": {
+   "avisos": [
+    "seção 1: no Evangelho o OCR lê «l1.»",
+    "seção 3: no Evangelho o OCR lê «9.»",
+    "seção 5: no Evangelho o OCR lê «9.»"
+   ],
+   "conferencia": []
+  },
+  "13": {
+   "avisos": [
+    "seção 3: no Evangelho o OCR lê «9.»",
+    "seção 5: no comentário o OCR lê «3.»",
+    "seção 6: no comentário o OCR lê «5.»"
+   ],
+   "conferencia": []
+  },
+  "14": {
+   "avisos": [
+    "seção 1: no Evangelho o OCR lê «4.»",
+    "seção 3: no Evangelho o OCR lê «5.»",
+    "seção 4: no Evangelho o OCR lê «Et»",
+    "seção 7: no Evangelho o OCR lê «4.»",
+    "seção 9: no Evangelho o OCR lê «9.-Et»"
+   ],
+   "conferencia": []
+  },
+  "15": {
+   "avisos": [
+    "seção 3: no Evangelho o OCR lê «9.»",
+    "seção 5: no Evangelho o OCR lê «9.»"
+   ],
+   "conferencia": []
+  },
+  "16": {
+   "avisos": [
+    "seção 3: no Evangelho o OCR lê «9.»"
+   ],
+   "conferencia": []
+  }
+ },
+ "nomes_pela_posicao": [],
+ "indicacoes_sem_fim": [],
+ "variantes": [
+  {
+   "chave": "l352:641:2524",
+   "texto": "et",
+   "outras": {
+    "vives": "ex",
+    "turim": "ex"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 0,
+   "pagina": 336
+  },
+  {
+   "chave": "l358:2648:965",
+   "texto": "ante",
+   "outras": {
+    "vives": "antequam",
+    "turim": "antequam"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 1,
+   "pagina": 342
+  },
+  {
+   "chave": "l365:2125:1729",
+   "texto": "Sic",
+   "outras": {
+    "vives": "et",
+    "turim": "et"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 2,
+   "pagina": 349
+  },
+  {
+   "chave": "l368:647:1012",
+   "texto": "curae",
+   "outras": {
+    "vives": "cura",
+    "turim": "cura"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 2,
+   "pagina": 352
+  },
+  {
+   "chave": "l372:2143:497",
+   "texto": "sit",
+   "outras": {
+    "vives": "fit",
+    "turim": "fit"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 3,
+   "pagina": 356
+  },
+  {
+   "chave": "l373:1656:1222",
+   "texto": "Judaei",
+   "outras": {
+    "vives": "Juda^i",
+    "turim": "Judai"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 3,
+   "pagina": 357
+  },
+  {
+   "chave": "l373:410:2198",
+   "texto": "coepit",
+   "outras": {
+    "vives": "ccepit",
+    "turim": "ccepit"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 4,
+   "pagina": 357
+  },
+  {
+   "chave": "l374:574:3829",
+   "texto": "Ed",
+   "outras": {
+    "vives": "Et",
+    "turim": "Ht"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 4,
+   "pagina": 358
+  },
+  {
+   "chave": "l382:291:2944",
+   "texto": "crudelitatis",
+   "outras": {
+    "vives": "credulitatis",
+    "turim": "credulitatis"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 5,
+   "pagina": 366
+  },
+  {
+   "chave": "l385:1587:3738",
+   "texto": "noe",
+   "outras": {
+    "vives": "nec",
+    "turim": "nec"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 6,
+   "pagina": 369
+  },
+  {
+   "chave": "l395:2278:799",
+   "texto": "sensum",
+   "outras": {
+    "vives": "sensuum",
+    "turim": "sensuum"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 7,
+   "pagina": 379
+  },
+  {
+   "chave": "l401:1380:3139",
+   "texto": "saepe",
+   "outras": {
+    "vives": "s»pe",
+    "turim": "spe"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 8,
+   "pagina": 385
+  },
+  {
+   "chave": "l403:875:3635",
+   "texto": "eas",
+   "outras": {
+    "vives": "eos",
+    "turim": "eos"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 9,
+   "pagina": 387
+  },
+  {
+   "chave": "l403:1512:3636",
+   "texto": "unam",
+   "outras": {
+    "vives": "unum^",
+    "turim": "unum"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 9,
+   "pagina": 387
+  },
+  {
+   "chave": "l404:885:1720",
+   "texto": "doctrinae",
+   "outras": {
+    "vives": "doctrina^,",
+    "turim": "doctrina"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 9,
+   "pagina": 388
+  },
+  {
+   "chave": "l411:424:3790",
+   "texto": "Judaeae",
+   "outras": {
+    "vives": "Jud*ae",
+    "turim": "Jude"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 10,
+   "pagina": 395
+  },
+  {
+   "chave": "l412:795:3609",
+   "texto": "male",
+   "outras": {
+    "vives": "mala",
+    "turim": "mala"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 10,
+   "pagina": 396
+  },
+  {
+   "chave": "l418:697:2778",
+   "texto": "coepit",
+   "outras": {
+    "vives": "ccepit",
+    "turim": "ccepit"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 10,
+   "pagina": 402
+  },
+  {
+   "chave": "l436:1183:2746",
+   "texto": "Bethaniae",
+   "outras": {
+    "vives": "Bethania;",
+    "turim": "Bethania)."
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 14,
+   "pagina": 420
+  },
+  {
+   "chave": "l444:1174:1323",
+   "texto": "fiant",
+   "outras": {
+    "vives": "sint",
+    "turim": "sint."
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 14,
+   "pagina": 428
+  },
+  {
+   "chave": "l447:2103:1844",
+   "texto": "sacrae",
+   "outras": {
+    "vives": "sacra;",
+    "turim": "sacra"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 15,
+   "pagina": 431
+  },
+  {
+   "chave": "l449:434:493",
+   "texto": "quae",
+   "outras": {
+    "vives": "qua?",
+    "turim": "qua"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 15,
+   "pagina": 433
+  },
+  {
+   "chave": "l455:642:1119",
+   "texto": "super",
+   "outras": {
+    "vives": "per",
+    "turim": "per"
+   },
+   "regra": "parma_no_empate",
+   "capitulo": 16,
+   "pagina": 439
+  }
+ ],
+ "linhas_tiradas": [
+  {
+   "chave": "l351:700:1431",
+   "texto": "RO",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:769:1431",
+   "texto": "CHE",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:836:1427",
+   "texto": "EE",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:971:1431",
+   "texto": "L6",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1039:1431",
+   "texto": "CE",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1107:1433",
+   "texto": "C.",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1132:1433",
+   "texto": "2",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1174:1432",
+   "texto": "0o",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1241:1431",
+   "texto": "9",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1308:1427",
+   "texto": "v.",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1343:1431",
+   "texto": "CEoE",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1416:1433",
+   "texto": "C",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1483:1427",
+   "texto": "E67",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1550:1427",
+   "texto": "cro",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1617:1427",
+   "texto": "E»",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1687:1427",
+   "texto": "t6»",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1754:1427",
+   "texto": "E",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1821:1427",
+   "texto": "P",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1888:1427",
+   "texto": "CAD",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1955:1433",
+   "texto": "e",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1987:1432",
+   "texto": "E",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:2023:1434",
+   "texto": "C65",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:2096:1434",
+   "texto": "373",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:2157:1432",
+   "texto": "EC",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:2294:1432",
+   "texto": "E",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:2364:1427",
+   "texto": "E»",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:2431:1434",
+   "texto": "E",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:2460:1427",
+   "texto": "E",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:2498:1431",
+   "texto": "ET",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l381:2958:1261",
+   "texto": "ualeat",
+   "capitulo": null,
+   "pagina": 365
+  },
+  {
+   "chave": "l381:2958:1194",
+   "texto": "na",
+   "capitulo": null,
+   "pagina": 365
+  },
+  {
+   "chave": "l381:2958:1167",
+   "texto": "UR",
+   "capitulo": null,
+   "pagina": 365
+  },
+  {
+   "chave": "l381:2958:1147",
+   "texto": "o",
+   "capitulo": null,
+   "pagina": 365
+  },
+  {
+   "chave": "l381:2958:1128",
+   "texto": "sw",
+   "capitulo": null,
+   "pagina": 365
+  },
+  {
+   "chave": "l381:2958:1047",
+   "texto": "m",
+   "capitulo": null,
+   "pagina": 365
+  },
+  {
+   "chave": "l381:2962:1037",
+   "texto": "es",
+   "capitulo": null,
+   "pagina": 365
+  },
+  {
+   "chave": "l381:2971:1214",
+   "texto": "rar",
+   "capitulo": null,
+   "pagina": 365
+  },
+  {
+   "chave": "l391:164:3250",
+   "texto": "El",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:235:3245",
+   "texto": "oESEDCS",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:369:3245",
+   "texto": "CoL.",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:438:3245",
+   "texto": "EC",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:573:3245",
+   "texto": "L",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:764:3245",
+   "texto": "EO",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:998:3245",
+   "texto": "60",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:1079:3245",
+   "texto": "CHO",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:1167:3245",
+   "texto": "EI.",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:1232:3245",
+   "texto": "0o",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:1332:3245",
+   "texto": "EHE",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:1397:3245",
+   "texto": "OCHO",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:1470:3245",
+   "texto": "6nC",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:1531:3262",
+   "texto": "ECT",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:1665:3261",
+   "texto": "EDD",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:1799:3245",
+   "texto": "CHE",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:1864:3245",
+   "texto": "EHE",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:1933:3245",
+   "texto": "CREO",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:2002:3261",
+   "texto": "UP",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:2068:3245",
+   "texto": "CHO",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:2129:3260",
+   "texto": "T",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:2171:3260",
+   "texto": "OE",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:2263:3245",
+   "texto": "EHE",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:2336:3245",
+   "texto": "IHE",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l391:2397:3257",
+   "texto": "EE",
+   "capitulo": null,
+   "pagina": 375
+  },
+  {
+   "chave": "l408:0:2253",
+   "texto": "000",
+   "capitulo": null,
+   "pagina": 392
+  },
+  {
+   "chave": "l408:0:2164",
+   "texto": "9o",
+   "capitulo": null,
+   "pagina": 392
+  },
+  {
+   "chave": "l408:0:2134",
+   "texto": "tM",
+   "capitulo": null,
+   "pagina": 392
+  },
+  {
+   "chave": "l408:0:2113",
+   "texto": "o0",
+   "capitulo": null,
+   "pagina": 392
+  },
+  {
+   "chave": "l408:0:2094",
+   "texto": "o",
+   "capitulo": null,
+   "pagina": 392
+  },
+  {
+   "chave": "l408:0:1693",
+   "texto": "2EERNEEEttÉExEDEEEN",
+   "capitulo": null,
+   "pagina": 392
+  },
+  {
+   "chave": "l435:176:271",
+   "texto": "E0",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:252:271",
+   "texto": "EP",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:319:271",
+   "texto": "Ie",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:382:271",
+   "texto": "AP",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:449:271",
+   "texto": "MID",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:522:271",
+   "texto": "um",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:652:271",
+   "texto": "LAPLQGR",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:805:281",
+   "texto": "EX",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:872:271",
+   "texto": "EXTDEH",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:1009:271",
+   "texto": "EC",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:1076:271",
+   "texto": "66",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:1146:271",
+   "texto": "C6",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:1209:271",
+   "texto": "EE",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:1272:271",
+   "texto": "E7",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:1342:271",
+   "texto": "Ex",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:1409:283",
+   "texto": "v.",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:1442:271",
+   "texto": "E75",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:1509:271",
+   "texto": "E67",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:1602:279",
+   "texto": "C",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:1642:271",
+   "texto": "Eo",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:1742:271",
+   "texto": "07",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:1779:271",
+   "texto": "Eo",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:1809:271",
+   "texto": "c",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:1842:271",
+   "texto": "E?",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:1909:271",
+   "texto": "Co",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:1976:271",
+   "texto": "t",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:2042:271",
+   "texto": "E",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:2109:271",
+   "texto": "E",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:2175:275",
+   "texto": "CLE",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:2246:271",
+   "texto": "»",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:2309:271",
+   "texto": "En",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:2446:271",
+   "texto": "cnt",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l435:2592:277",
+   "texto": "c",
+   "capitulo": null,
+   "pagina": 419
+  },
+  {
+   "chave": "l458:844:459",
+   "texto": "wilbqst",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:964:461",
+   "texto": "aries",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1166:458",
+   "texto": "wi",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1224:459",
+   "texto": "ans",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1370:458",
+   "texto": "bosp",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:744:630",
+   "texto": "ilavshdux",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1022:629",
+   "texto": "een",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1226:626",
+   "texto": "non",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1336:632",
+   "texto": "Afr",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1500:628",
+   "texto": "not",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:672:846",
+   "texto": "1",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:742:791",
+   "texto": "eiu",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:871:795",
+   "texto": "Dis",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:984:797",
+   "texto": "Vra",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1115:793",
+   "texto": "W",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1156:801",
+   "texto": "gi",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1221:800",
+   "texto": "Eu",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1432:798",
+   "texto": "das",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:567:904",
+   "texto": "in",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:635:925",
+   "texto": "ig",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:691:885",
+   "texto": "eft",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:812:919",
+   "texto": "w",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:883:910",
+   "texto": "I",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:983:912",
+   "texto": "nizeb",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1159:926",
+   "texto": "p",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1211:920",
+   "texto": "ducens",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1407:907",
+   "texto": "sien",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1551:916",
+   "texto": "bi",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:874:1193",
+   "texto": "ubii",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1022:1184",
+   "texto": "regt",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1219:1213",
+   "texto": "s",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1219:1203",
+   "texto": "sHie",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1328:1153",
+   "texto": "pomse.",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:434:1315",
+   "texto": "a",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:504:1315",
+   "texto": "afit",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:668:1309",
+   "texto": "1",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:723:1307",
+   "texto": "atiniftm",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:882:1296",
+   "texto": "d",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:938:1311",
+   "texto": "TID",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1010:1312",
+   "texto": "TS",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1147:1324",
+   "texto": "l",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1230:1279",
+   "texto": "Erin",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1342:1307",
+   "texto": "kite",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1500:1296",
+   "texto": "fot",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:450:1472",
+   "texto": "LEAN",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:700:1496",
+   "texto": "1",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:751:1480",
+   "texto": "0591",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1128:1496",
+   "texto": "pc",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1196:1487",
+   "texto": "mihup.",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1344:1480",
+   "texto": "Arotahidod",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:400:1532",
+   "texto": "An",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:649:1526",
+   "texto": "hh",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:776:1543",
+   "texto": "tow",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:865:1548",
+   "texto": "rov",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:966:1530",
+   "texto": "m.",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1154:1552",
+   "texto": "p",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1210:1547",
+   "texto": "een",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1367:1538",
+   "texto": "yub",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1428:1538",
+   "texto": "nho",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1540:1536",
+   "texto": "dt",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:399:1596",
+   "texto": "T9060",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:629:1591",
+   "texto": "Mboqrup",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:839:1608",
+   "texto": "E",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:850:1595",
+   "texto": "UD",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1030:1602",
+   "texto": "E",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1122:1599",
+   "texto": "s",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1241:1595",
+   "texto": "ed",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1331:1585",
+   "texto": "ety",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1538:1600",
+   "texto": "vet",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:403:1654",
+   "texto": "at",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:496:1651",
+   "texto": "TH",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:588:1647",
+   "texto": "towhua",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:866:1650",
+   "texto": "wh",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:953:1648",
+   "texto": "4l",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1062:1666",
+   "texto": "envi",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1121:1666",
+   "texto": "ud",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1164:1667",
+   "texto": "or",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1242:1670",
+   "texto": "s",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1282:1662",
+   "texto": "Hic",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1426:1618",
+   "texto": "oDiP",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1530:1645",
+   "texto": "si",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:678:1771",
+   "texto": "jut",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:723:1764",
+   "texto": "ÉL",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:806:1777",
+   "texto": "iP",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:860:1755",
+   "texto": "i",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1028:1765",
+   "texto": "iii",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1156:1768",
+   "texto": "ag",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1200:1768",
+   "texto": "ar.",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1352:1762",
+   "texto": "dde.",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1504:1765",
+   "texto": "is",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:128:1976",
+   "texto": "s",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:269:1992",
+   "texto": "EE",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:454:2000",
+   "texto": "GU",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:566:1995",
+   "texto": "ALDEA.",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:993:2026",
+   "texto": "E",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1050:2005",
+   "texto": "IMPGPUOOSN",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1298:1993",
+   "texto": "difti",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1415:1989",
+   "texto": "atl",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1498:2000",
+   "texto": "Sf",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:193:2045",
+   "texto": "E",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:540:2060",
+   "texto": "NN",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:648:2030",
+   "texto": "e",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:729:2040",
+   "texto": "Hat",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:915:2059",
+   "texto": "iiid",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1032:2041",
+   "texto": "aiti",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1167:2048",
+   "texto": "Stuels",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1329:2050",
+   "texto": "d",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1407:2052",
+   "texto": "P",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1454:2058",
+   "texto": "mira",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:135:2226",
+   "texto": "M",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:398:2220",
+   "texto": "(SE",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:522:2227",
+   "texto": "oL",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:566:2211",
+   "texto": "nn",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:663:2216",
+   "texto": "hé",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:723:2194",
+   "texto": "iig",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:923:2225",
+   "texto": "o",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:947:2221",
+   "texto": "Logd",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1078:2221",
+   "texto": "hd",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1152:2214",
+   "texto": "essyqust",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1373:2231",
+   "texto": "ie",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1519:2219",
+   "texto": "LR",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:421:2339",
+   "texto": "DH",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:500:2335",
+   "texto": "ond",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:603:2344",
+   "texto": "106",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:713:2336",
+   "texto": "b",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:800:2326",
+   "texto": "ow",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:906:2347",
+   "texto": ":",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:915:2344",
+   "texto": "Wpeg",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1059:2339",
+   "texto": "balli",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1188:2344",
+   "texto": "ba",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1270:2348",
+   "texto": "m",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1337:2336",
+   "texto": "Mq",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1460:2304",
+   "texto": "cents",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1595:2363",
+   "texto": "j",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:448:2399",
+   "texto": "A",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:595:2410",
+   "texto": "ü",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:597:2392",
+   "texto": "rade",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:744:2402",
+   "texto": "7",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:757:2386",
+   "texto": "Maps",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:855:2403",
+   "texto": "ULL",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1029:2392",
+   "texto": "HDI",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1152:2397",
+   "texto": "FOIOHTES",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1315:2422",
+   "texto": "f",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1359:2355",
+   "texto": "S",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1456:2361",
+   "texto": "ih",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1560:2407",
+   "texto": "P",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:398:2613",
+   "texto": "ip",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:468:2616",
+   "texto": "ma",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:646:2619",
+   "texto": "cao",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:727:2619",
+   "texto": "ont",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:841:2620",
+   "texto": "Fon",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1012:2634",
+   "texto": "Hr",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1078:2639",
+   "texto": "3",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1157:2629",
+   "texto": "ien",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1285:2612",
+   "texto": "y",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1368:2632",
+   "texto": "g.",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1435:2632",
+   "texto": "Uy",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:350:2729",
+   "texto": "Tt",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:397:2725",
+   "texto": "A",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:419:2741",
+   "texto": "MO",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:530:2743",
+   "texto": "1",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:591:2735",
+   "texto": "mus",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:752:2736",
+   "texto": "c4",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:843:2731",
+   "texto": "0y",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:915:2741",
+   "texto": "uhi",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1015:2727",
+   "texto": "aed",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1188:2739",
+   "texto": "3!",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1326:2750",
+   "texto": "qi",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1414:2705",
+   "texto": "aiti",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1535:2761",
+   "texto": "7",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:14:2800",
+   "texto": "M",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:323:2813",
+   "texto": "NA",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:503:2806",
+   "texto": ",",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:550:2800",
+   "texto": "IRISH",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:707:2820",
+   "texto": "mbi",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:815:2825",
+   "texto": "UM",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:895:2824",
+   "texto": "ETPFEERUA",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1208:2810",
+   "texto": "X5",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1254:2811",
+   "texto": "M",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1288:2816",
+   "texto": "u",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1312:2803",
+   "texto": "b)",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1346:2803",
+   "texto": "moni",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1551:2817",
+   "texto": "v",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:672:2933",
+   "texto": "um",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:766:2928",
+   "texto": "Ju",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:851:2924",
+   "texto": "Ai.",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:927:2931",
+   "texto": "94",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:968:2923",
+   "texto": "i",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1303:2920",
+   "texto": "j2n",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1367:2922",
+   "texto": "(PTS",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:427:2970",
+   "texto": "9",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:590:2972",
+   "texto": "nata",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:832:2960",
+   "texto": "dio",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1127:2978",
+   "texto": "Itin",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1279:2942",
+   "texto": "diai",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1400:2965",
+   "texto": "trap",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:16:3066",
+   "texto": "Ere",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:180:3086",
+   "texto": ":",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:304:3070",
+   "texto": "m",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:446:3070",
+   "texto": "y",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:592:3054",
+   "texto": "dra",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:723:3074",
+   "texto": "n",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1040:3071",
+   "texto": ":",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1174:3069",
+   "texto": "2",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1311:3077",
+   "texto": "f",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1496:3064",
+   "texto": "TN",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:449:3270",
+   "texto": "ornnes",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:624:3265",
+   "texto": "HEHIQSIDSTHBUROO?",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1024:3264",
+   "texto": "D62IUDSIP",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1246:3268",
+   "texto": "HOT",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1366:3265",
+   "texto": "IGOSSIA.",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1550:3270",
+   "texto": "9»",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:642:3429",
+   "texto": "gen",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:755:3434",
+   "texto": "mult",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1019:3427",
+   "texto": "onde",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1180:3431",
+   "texto": "uTO",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1222:3422",
+   "texto": "009",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:29:3483",
+   "texto": "pr.",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:853:3482",
+   "texto": "m",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:909:3444",
+   "texto": "P:",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1034:3483",
+   "texto": "WITOATHAD",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1324:3480",
+   "texto": "UT",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:54:3530",
+   "texto": "d",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:878:3552",
+   "texto": "3",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:947:3534",
+   "texto": "Berta",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1090:3548",
+   "texto": "hà",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1192:3530",
+   "texto": "M",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:13:3566",
+   "texto": "ev",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:830:3554",
+   "texto": "Ai",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:963:3564",
+   "texto": "!",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:996:3558",
+   "texto": "3?",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1053:3540",
+   "texto": "bj",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1136:3557",
+   "texto": "p",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1193:3551",
+   "texto": "6",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1286:3546",
+   "texto": "l",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:81:3690",
+   "texto": "z",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:844:3673",
+   "texto": "1",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:959:3664",
+   "texto": "kin",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1100:3653",
+   "texto": "pdifsomds",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:11:3732",
+   "texto": "4",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:80:3744",
+   "texto": "M",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:934:3720",
+   "texto": "0D",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1012:3723",
+   "texto": "20Up",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1738:631",
+   "texto": "DM",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1883:631",
+   "texto": "idi",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2080:576",
+   "texto": "bd",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2287:640",
+   "texto": "4",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1719:736",
+   "texto": "VIBBIISE",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1881:748",
+   "texto": "vito",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2029:748",
+   "texto": "van",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2226:781",
+   "texto": "v",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2277:733",
+   "texto": "khgid",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2390:734",
+   "texto": "Ww.",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1728:961",
+   "texto": "ICIPA",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1915:967",
+   "texto": "ree",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2040:972",
+   "texto": "2",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2144:973",
+   "texto": "eol",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2278:972",
+   "texto": "ü",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1726:1143",
+   "texto": "Ey",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1830:1149",
+   "texto": "Ow",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1880:1142",
+   "texto": "sore",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2057:1133",
+   "texto": "a",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2086:1139",
+   "texto": "fot",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2315:1148",
+   "texto": "I",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2399:1086",
+   "texto": "nd",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2603:1184",
+   "texto": "t",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1709:1256",
+   "texto": "3p?",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1879:1250",
+   "texto": "3897",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2039:1255",
+   "texto": "egit",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2294:1256",
+   "texto": "pel",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1711:1427",
+   "texto": "adis",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1822:1397",
+   "texto": "Lwübvbib:",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2066:1416",
+   "texto": "Mer?",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2218:1432",
+   "texto": "tod",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2305:1426",
+   "texto": "fout",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1716:1895",
+   "texto": "nie",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1831:1880",
+   "texto": "ad",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1884:1882",
+   "texto": "tah",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2084:1867",
+   "texto": "T",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2144:1880",
+   "texto": "1",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2208:1880",
+   "texto": "iy",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2275:1882",
+   "texto": "zn",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2364:1888",
+   "texto": "n",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2557:1920",
+   "texto": ")",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1714:1995",
+   "texto": "Jade",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1883:1997",
+   "texto": "hodgp",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2023:1996",
+   "texto": "48",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2108:1994",
+   "texto": "ptio",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2318:1994",
+   "texto": "er",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2430:1996",
+   "texto": "mde",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1704:2498",
+   "texto": "doge",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1843:2506",
+   "texto": "mal",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1992:2510",
+   "texto": "wy",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2096:2504",
+   "texto": "rimis",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2281:2440",
+   "texto": "sien",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1711:2560",
+   "texto": "kon",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1910:2564",
+   "texto": "zdi",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2014:2551",
+   "texto": "t",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2048:2545",
+   "texto": "ye",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2131:2573",
+   "texto": "La",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2186:2563",
+   "texto": "e",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2215:2557",
+   "texto": "iiit",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2391:2556",
+   "texto": "Men",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2518:2548",
+   "texto": "by",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1708:2647",
+   "texto": "ii",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1772:2686",
+   "texto": "2",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1885:2677",
+   "texto": "b",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1968:2681",
+   "texto": "y",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2020:2677",
+   "texto": "oa",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2187:2688",
+   "texto": "B.",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2246:2654",
+   "texto": "Jàjs",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2384:2654",
+   "texto": "alice",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1706:3195",
+   "texto": "Ced",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1870:3181",
+   "texto": "agp",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2012:3186",
+   "texto": "da",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2105:3190",
+   "texto": "dip",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2242:3173",
+   "texto": "han",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1702:3533",
+   "texto": "dfüsmetoss",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1968:3522",
+   "texto": "Ü",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2011:3542",
+   "texto": "pd",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2147:3536",
+   "texto": "NE",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2254:3529",
+   "texto": "z",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2295:3530",
+   "texto": "E",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1705:3607",
+   "texto": "T",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1824:3591",
+   "texto": "EENSITTAME",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2090:3579",
+   "texto": "vltqu",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2257:3598",
+   "texto": "H2",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2022:3644",
+   "texto": "dpots.",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2216:3638",
+   "texto": "emderdesa",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2531:3683",
+   "texto": "MM",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1702:3660",
+   "texto": "HA",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1897:3653",
+   "texto": "URTITTAM",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2183:3698",
+   "texto": "gu135Y",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2343:3696",
+   "texto": "viride",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2539:3715",
+   "texto": "ud",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1824:3715",
+   "texto": "diganrowp",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2098:3702",
+   "texto": "255",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1773:3771",
+   "texto": "Je»",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1891:3758",
+   "texto": "siifhbnlduisr",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2162:3754",
+   "texto": "veio",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2294:3757",
+   "texto": "nint",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2481:3763",
+   "texto": "ated",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1870:3880",
+   "texto": "h",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1930:3893",
+   "texto": "25",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2011:3894",
+   "texto": "34.",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2106:3888",
+   "texto": "mn",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2224:3891",
+   "texto": "mM",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2280:3876",
+   "texto": "orae",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2399:3874",
+   "texto": "o14",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2457:3870",
+   "texto": "dui",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2075:3929",
+   "texto": "an",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2138:3936",
+   "texto": "edt",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2223:3941",
+   "texto": "yM",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2236:3926",
+   "texto": "MAU",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2352:3923",
+   "texto": "D",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:2408:3884",
+   "texto": "or",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l460:1534:2138",
+   "texto": "V",
+   "capitulo": null,
+   "pagina": 444
+  },
+  {
+   "chave": "l460:1611:2120",
+   "texto": "CATENLE",
+   "capitulo": null,
+   "pagina": 444
+  },
+  {
+   "chave": "l460:1862:2115",
+   "texto": "BUBER",
+   "capitulo": null,
+   "pagina": 444
+  },
+  {
+   "chave": "l460:2032:2109",
+   "texto": "KYXRUELA",
+   "capitulo": null,
+   "pagina": 444
+  },
+  {
+   "chave": "l362:1832:3212",
+   "texto": "bus",
+   "capitulo": null,
+   "pagina": 346
+  },
+  {
+   "chave": "l363:95:2713",
+   "texto": "bebant",
+   "capitulo": null,
+   "pagina": 347
+  },
+  {
+   "chave": "l363:1394:2042",
+   "texto": "retur",
+   "capitulo": null,
+   "pagina": 347
+  },
+  {
+   "chave": "l365:91:2898",
+   "texto": "mus,",
+   "capitulo": null,
+   "pagina": 349
+  },
+  {
+   "chave": "l383:43:2597",
+   "texto": "tantis,",
+   "capitulo": null,
+   "pagina": 367
+  },
+  {
+   "chave": "l411:288:1214",
+   "texto": "verunt",
+   "capitulo": null,
+   "pagina": 395
+  },
+  {
+   "chave": "l414:1571:2833",
+   "texto": "runt.",
+   "capitulo": null,
+   "pagina": 398
+  },
+  {
+   "chave": "l415:1413:2105",
+   "texto": "tur",
+   "capitulo": null,
+   "pagina": 399
+  },
+  {
+   "chave": "l415:1410:3577",
+   "texto": "tem",
+   "capitulo": null,
+   "pagina": 399
+  },
+  {
+   "chave": "l418:1685:1875",
+   "texto": "mus",
+   "capitulo": null,
+   "pagina": 402
+  },
+  {
+   "chave": "l426:1542:480",
+   "texto": "bant",
+   "capitulo": null,
+   "pagina": 410
+  },
+  {
+   "chave": "l440:243:1234",
+   "texto": "gendum",
+   "capitulo": null,
+   "pagina": 424
+  },
+  {
+   "chave": "l441:1490:1373",
+   "texto": "qui",
+   "capitulo": null,
+   "pagina": 425
+  },
+  {
+   "chave": "l442:1695:624",
+   "texto": "tio",
+   "capitulo": null,
+   "pagina": 426
+  },
+  {
+   "chave": "l449:139:1670",
+   "texto": "tur",
+   "capitulo": null,
+   "pagina": 433
+  },
+  {
+   "chave": "l456:398:1126",
+   "texto": "tionem",
+   "capitulo": null,
+   "pagina": 440
+  },
+  {
+   "chave": "l456:405:3398",
+   "texto": "übus",
+   "capitulo": null,
+   "pagina": 440
+  }
+ ]
+}

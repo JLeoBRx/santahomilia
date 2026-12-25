@@ -1,0 +1,227 @@
+@capitulo 3 | Parma p. 352–357
+@lingua pt-BR
+@original latim/mc03.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 2, 2026-12-24); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/mc03.json
+
+@secao 1 | Vulgata Mc 3,1-5 | atual Mc 3,1-5 | Parma p. 352 (Evangelho), p. 352–353 (comentário)
+@evangelho
+E entrou de novo na sinagoga; e havia ali um homem que tinha a mão seca. E observavam-no, para ver se curaria nos sábados, a fim de o acusarem. E disse ao homem que tinha a mão seca, Levanta-te no meio, E diz-lhes: É lícito nos sábados fazer o bem, ou o mal? Salvar a alma, ou perdê-la? Mas eles calavam. E, olhando em volta para eles com ira, entristecido pela cegueira do coração deles, diz ao homem, Estende a tua mão. E ele a estendeu, e a mão lhe foi restituída.
+
+@trecho Teofilato | Mc cap. 3, no início do Comentário
+Depois que o Senhor confundiu com o exemplo de Davi os judeus, que tinham acusado os discípulos de arrancarem espigas no sábado, reconduzindo-os agora mais amplamente à verdade, opera um milagre no sábado, mostrando que, se operar milagres no sábado para a salvação dos homens é piedoso, não é mau operar no sábado as coisas necessárias ao corpo. Diz, pois: E entrou de novo na sinagoga, e havia ali um homem que tinha a mão seca. E observavam-no, para ver se curaria nos sábados, a fim de o acusarem.
+
+@trecho Beda | cap. 14 sobre Marcos, perto do início
+Porque, com efeito, o mestre havia desculpado com um exemplo aceitável a violação do sábado, que censuravam nos discípulos, querem agora caluniá-lo observando-o, a fim de que, se curar no sábado, o acusem de transgressão, e, se não curar, de crueldade ou de fraqueza.
+
+@ligacao
+Segue-se: E disse ao homem que tinha a mão seca, Levanta-te no meio.
+
+@trecho Crisóstomo
+Colocou, de fato, aquele no meio, para que ficassem aterrados com a vista, e, vendo-o, tivessem compaixão e depusessem a malícia.
+
+@trecho Beda | cap. 14 sobre Marcos
+E antecipando-se à calúnia dos judeus, que lhe haviam preparado, repreende-os, porque violavam com má tentação os preceitos da Lei: por isso se segue: E diz-lhes: É lícito no sábado fazer o bem, ou o mal? Pergunta isto, porém, porque julgavam que no sábado se devia descansar também das boas obras, quando a Lei manda abster-se das más, dizendo em Lv 23: “Não fareis nele nenhuma obra servil,” isto é, pecado: porque “quem comete pecado é servo do pecado:” Jo 8. É o mesmo, porém, o que tinha dito antes, Fazer o bem, ou o mal, e o que depois acrescenta: Salvar a alma, ou perdê-la? isto é, curar o homem, ou não: não que Deus, sumamente bom, possa ser para nós autor de perdição: mas porque, no costume da Escritura, o não salvar dele se diz perder. Se alguém, porém, se pergunta por que o Senhor, estando para curar o corpo, interrogou sobre a salvação da alma, entenda ou que a alma, segundo o modo das Escrituras, está posta em lugar do homem, como se diz em Ex 1: “Estas são as almas que saíram da coxa de Jacó:” ou que ele fazia aqueles milagres pela salvação da alma: ou que a própria cura da mão significava a salvação da alma.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 35
+Mas pode causar dúvida como Mateus disse que eles interrogaram o Senhor se é lícito curar no sábado, quando Marcos refere que antes foram interrogados pelo Senhor: É lícito no sábado fazer o bem, ou o mal? Deve-se entender, portanto, que eles primeiro interrogaram o Senhor se é lícito curar no sábado, depois que ele, entendendo os pensamentos deles, que buscavam ocasião de acusar, pôs no meio aquele que ia sanar, e interrogou o que Marcos e Lucas mencionam que interrogou; e então, calando-se eles, propôs a semelhança da ovelha, e concluiu que é lícito fazer o bem nos sábados.
+
+@ligacao
+Segue-se: Mas eles calavam.
+
+@trecho Crisóstomo
+Sabiam, com efeito, que ele o curaria sem dúvida. Segue-se: E, olhando em volta para eles com ira. Que ele os olhe em volta com ira, e se entristeça pela cegueira do coração deles convém à humanidade, que se dignou assumir por nós. À palavra, porém, junta o milagre: por isso só com a voz o homem é curado: por isso se segue: E ele a estendeu, e a mão lhe foi restituída: respondendo por todas estas coisas em favor dos discípulos, e mostrando ao mesmo tempo que a sua vida existe acima da Lei.
+
+@trecho Beda | cap. 14 sobre Marcos, no início
+Misticamente, porém, o homem que tinha a mão seca indica o gênero humano, ressequido pela infecundidade da boa obra, mas curado pela misericórdia do Senhor; cuja destra, que no primeiro pai, ao colher os frutos da árvore proibida, tinha secado, foi restituída à saúde pelos sucos das boas obras, pela graça do Redentor, quando estendeu na cruz da árvore as mãos inocentes. E bem estava a mão seca na sinagoga: porque onde é maior o dom da ciência, aí é mais grave o perigo de uma culpa sem desculpa.
+
+@trecho Jerônimo | Mc 3, no início do Comentário
+Ou então, significa os avaros, que, podendo dar, querem receber, rapinar, e não distribuir; aos quais se diz que estendam as suas mãos; isto é: “quem furtava já não furte, mas trabalhe antes, operando com a sua mão o que é bom, para ter com que socorrer os necessitados:” Ef 4.
+
+@trecho Teofilato | cap. 3 sobre Marcos, pouco depois do início
+Ou então, tem a mão direita seca quem quer que não opera as coisas que são do lado direito: pois desde que a nossa mão se põe em obras proibidas, desde então seca na operação do bem. De novo, porém, será restaurada quando estiver firme na virtude: por isso Cristo diz: Levanta-te, a saber, dos pecados, e fica de pé no meio: e não se estende nem para a diminuição nem para a superabundância.
+
+@secao 2 | Vulgata Mc 3,6-12 | atual Mc 3,6-12 | Parma p. 352 (Evangelho), p. 353–354 (comentário)
+@evangelho
+Saindo, porém, os fariseus, logo, com os herodianos, faziam conselho contra ele, sobre como o perderiam. Mas Jesus, com os seus discípulos, retirou-se para o mar: e uma grande multidão da Galileia e da Judeia o seguiu, e de Jerusalém, e da Idumeia, e de além do Jordão, e os que estavam em volta de Tiro e de Sidom, uma grande multidão, ouvindo as coisas que fazia, veio a ele. E disse Jesus aos seus discípulos que lhe servissem numa barquinha por causa da multidão, para que não o apertassem. Pois sanava a muitos, de modo que se precipitavam sobre ele, para o tocarem. E todos os que tinham chagas, e espíritos imundos, quando o viam, prostravam-se diante dele, e clamavam, dizendo: Tu és o Filho de Deus. E ele os ameaçava com veemência, para que o não manifestassem.
+
+@trecho Beda | cap. 15 sobre Marcos, perto do início
+Os fariseus, tomando por crime que, à palavra do Senhor, aquele que estava enfermo estendeu sã a mão direita, fizeram conselho sobre a voz do Salvador: por isso se diz: Saindo, porém, os fariseus, logo com os herodianos faziam conselho contra ele, sobre como o perderiam: como se cada um deles não fizesse coisas maiores nos sábados, levando alimentos, estendendo o cálice, e executando as demais coisas necessárias ao sustento. Nem podia, com efeito, ser convencido de ter trabalhado no sábado aquele que disse, e foram feitas.
+
+@trecho Teofilato | Mc 3, sobre: Saídos os fariseus com os herodianos
+Chamam-se herodianos, porém, os soldados do rei Herodes. Pois tinha surgido uma certa heresia nova, que dizia que Herodes era o Cristo. Pois a profecia de Jacó insinuava que, quando faltassem os príncipes de Judá, então viria o Cristo: e porque no tempo de Herodes não restava nenhum dos príncipes judeus, mas ele reinava sozinho, sendo estrangeiro: alguns julgaram que ele era o Cristo, e constituíram uma heresia. Estes, pois, com os fariseus, procuravam matar o Cristo.
+
+@trecho Beda | cap. 15 sobre Marcos, no início
+Ou então, chama herodianos os ministros de Herodes tetrarca, os quais, por causa das inimizades que o seu senhor tinha contra João, perseguiam com insídias e ódios também o Salvador, a quem João pregava. Segue-se: Mas Jesus, com os seus discípulos, retirou-se para o mar; como homem que foge das insídias dos perseguidores: porque nem ainda tinha chegado a hora da sua paixão, nem fora de Jerusalém havia lugar da paixão: onde também deu aos seus o exemplo de fugirem para outra, se numa cidade sofressem perseguição.
+
+@trecho Teofilato | Mc 3, sobre: Mandou aos discípulos que se aproximassem da barquinha
+Ao mesmo tempo retira-se também, para fazer bem a muitíssimos, afastando-se dos ingratos, pois muitos o seguiram e ele os sarou: com efeito, segue-se: E uma grande multidão da Galileia e da Judeia o seguiu. Os tírios e sidônios, sendo estrangeiros, recebem utilidade de Cristo; os seus parentes, porém, isto é, os judeus, o perseguiam; e assim não há nenhuma utilidade do parentesco, se não existe semelhança de bondade.
+
+@trecho Beda | cap. 15, entre o início e o meio
+Aqueles, com efeito, vendo as obras do seu poder e ouvindo as palavras da sua doutrina, o perseguiam; estes, porém, levados apenas pela fama do seu poder, reunida uma enorme multidão, vêm para o ouvir e para implorar o auxílio da salvação: por isso se segue: E disse aos seus discípulos que lhe servissem numa barquinha.
+
+@trecho Teofilato | no lugar citado
+Vê, porém, a sua glória ocultada: com efeito, para que a multidão não o ferisse, pede a barquinha, para que, entrando nela, se conserve ileso. Segue-se: E todos os que tinham chagas, e espíritos imundos, quando o viam, prostravam-se diante dele. Chama chagas, porém, as enfermidades: pois o próprio Deus nos fere, como o pai aos filhos.
+
+@trecho Beda | cap. 15 sobre Marcos, a partir do meio
+Prostravam-se, pois, diante do Senhor, tanto os que tinham chagas de enfermidades corporais como os que eram vexados por espíritos imundos; mas os enfermos com a simples intenção de obter a saúde, os endemoninhados, porém, ou antes os demônios que habitavam neles, coagidos pela força do temor divino, foram compelidos não só a prostrar-se diante dele, mas também a confessar a sua majestade: por isso se segue: E clamavam, dizendo, Tu és o Filho de Deus. Aqui é de admirar a cegueira dos arianos, que depois da glória da ressurreição negam o Filho de Deus, a quem os demônios, ainda revestido de carne mortal, professam Filho de Deus. Segue-se: E ele os ameaçava com veemência para que o não manifestassem. “Ao pecador, com efeito, disse Deus: Por que tu narras as minhas justiças?” Sl 49. É proibido, pois, ao pecador pregar o Senhor, para que ninguém, ao ouvir o pregador, siga quem erra: pois mau mestre é o diabo, que muitas vezes mistura o falso com o verdadeiro, a fim de, sob a aparência da verdade, encobrir o testemunho de fraude. De resto, não só os demônios, mas também os sarados por Cristo e os apóstolos, antes da paixão, recebem ordem de calar sobre ele: para que, pregada a majestade divina, não fosse adiada a dispensação da paixão. Segundo a alegoria, porém, o fato de o Senhor, saindo da sinagoga, se ter retirado para o mar prefigurou a salvação dos gentios, aos quais se dignou vir pela fé, abandonada a Judeia por causa da perfídia. Com razão, pois, as nações, lançadas de cá para lá pelos diversos desvios dos erros, são comparadas à instabilidade do mar. Uma grande multidão, porém, de diversas províncias seguiu aquele que, pregando os apóstolos, acolheu benignamente as muitas nações que vinham a ele. A barquinha, porém, que serve ao Senhor no mar é a Igreja congregada dos gentios. Por causa da multidão, porém, para não ser apertado, sobe na barquinha: porque, fugindo das mentes turbulentas dos carnais, alegra-se de vir e de fazer morada junto dos que desprezam a glória do século. Há diferença, porém, entre apertar o Senhor e tocá-lo: apertam-no, com efeito, os que com pensamentos ou atos carnais perturbam a paz, na qual permanece a verdade; toca-o, porém, quem, pela fé e pela dileção, o recebeu no coração: por isso os que o tocaram são ditos salvos.
+
+@trecho Teofilato | Mc 9, sobre: Saídos os fariseus juntamente com os herodianos
+Moralmente, porém, os herodianos, isto é, os carnais, querem matar o Cristo: Herodes, com efeito, se interpreta de pele. Os que, porém, saem da sua pátria, isto é, do hábito carnal, estes seguem o Cristo, e as suas chagas são curadas, isto é, os pecados, que ferem a consciência. Jesus, porém, em nós é a razão, que manda que a nossa barquinha, isto é, o corpo, a sirva, para que as perturbações das coisas não oprimam a razão.
+
+@secao 3 | Vulgata Mc 3,13-19 | atual Mc 3,13-19 | Parma p. 352 (Evangelho), p. 354–355 (comentário)
+@evangelho
+E subindo ao monte, chamou a si os que ele mesmo quis, e vieram a ele: e fez que fossem doze com ele, e para os enviar a pregar; e deu-lhes o poder de curar as enfermidades, e de expulsar os demônios. E impôs a Simão o nome de Pedro, e a Tiago de Zebedeu, e a João irmão de Tiago, e impôs-lhes os nomes de Boanerges, que é filhos do trovão, e a André, e a Filipe, e a Bartolomeu, e a Mateus, e a Tomé, e a Tiago de Alfeu, e a Tadeu, e a Simão Cananeu, e a Judas Iscariotes, que o entregou.
+
+@trecho Beda | cap. 16 sobre Marcos
+Depois que proibiu os espíritos nefandos de o pregarem, elegeu santos, que tanto expulsassem os espíritos imundos como pregassem o Evangelho: por isso se diz: E subindo ao monte, chamou a si os que ele mesmo quis.
+
+@trecho Teofilato | cap. 3 no meio do Comentário
+Lucas, porém, diz que subiu para orar: pois depois da demonstração dos milagres ora, ensinando-nos que convém dar graças quando conseguimos algum bem, e atribuir isto ao poder divino.
+
+@trecho Crisóstomo
+Instrui também os prelados da Igreja a passar a noite em orações antes de fazerem a ordenação, para que o seu ofício não seja frustrado. Quando, pois, segundo Lucas, se fez dia, chamou os que quis: havia, com efeito, muitos que o seguiam.
+
+@trecho Beda | cap. 16, não longe do início
+Não era, com efeito, da escolha e do empenho deles, mas da dignação divina e da graça que fossem chamados ao apostolado. O monte também, em que o Senhor elegeu os apóstolos, designa a altura da justiça em que haviam de ser instruídos, e que haviam de pregar aos homens.
+
+@trecho Jerônimo | sobre: E subindo ao monte
+Ou então, Cristo é espiritualmente um monte, do qual correm águas vivas, prepara-se leite para a salvação dos pequeninos, reconhece-se a gordura espiritual, e tudo o que se crê sumamente bom está constituído na graça deste monte. Ao monte, pois, são chamados os excelsos em méritos e em palavras, para que o lugar convenha aos méritos elevados. Segue-se: E vieram a ele; e fez que fossem doze com ele, e para os enviar a pregar. Pois o Senhor amou a beleza de Jacó, para que eles estejam sobre doze tronos julgando as doze tribos de Israel, os quais também, de três em três e de quatro em quatro, velam ao redor do tabernáculo do Senhor, e levam aos ombros das obras as santas palavras do Senhor.
+
+@trecho Beda | cap. 16 sobre Marcos
+Neste mistério, com efeito, os filhos de Israel acampavam outrora ao redor do tabernáculo, para que de todos os lados, em quadrado, ficassem três tribos. Três vezes quatro, porém, fazem doze, e três vezes quatro foram os apóstolos enviados a pregar; para que, por todas as regiões do orbe quadrado, batizassem os gentios em nome do Pai e do Filho, e do Espírito Santo. Segue-se: E deu-lhes poder de curar as enfermidades e de expulsar os demônios; a saber, para que a grandeza dos fatos atestasse a grandeza das promessas celestes e fizessem coisas novas os que pregavam coisas novas.
+
+@trecho Teofilato | cap. 3, a partir do meio do Comentário
+Enumera, porém, os nomes dos apóstolos, para que, por causa dos falsos apóstolos que se devem evitar, os verdadeiros sejam conhecidos; e por isso se segue: E impôs a Simão o nome de Pedro.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 17
+Ninguém julgue, porém, que Simão recebeu agora o nome para ser chamado Pedro, a fim de que isto não seja contrário a João, que refere ter-lhe sido dito muito antes, no cap. 1: “Tu serás chamado Cefas, que se interpreta Pedro.” Marcos, porém, mencionou isto por recapitulação: querendo, com efeito, enumerar os nomes dos doze apóstolos, e sendo-lhe necessário dizer Pedro, quis insinuar brevemente que ele não se chamava antes assim, mas que o Senhor lhe impôs este nome.
+
+@trecho Beda | cap. 16 sobre Marcos, sobre: E impôs a Simão o nome
+Quis, porém, o Senhor que ele fosse chamado antes de outro modo, para que, da própria mudança do nome, se recomendasse o mistério. É, pois, o mesmo em grego ou em latim Pedro que em siríaco Cefas; e em ambas as línguas o nome deriva de pedra, e não há dúvida de que é aquela da qual diz Paulo em 1Cor 1: “A pedra, porém, era Cristo”: pois assim como Cristo era a luz verdadeira, e concedeu aos apóstolos que fossem chamados luz do mundo; assim também a Simão, que cria na Pedra, Cristo concedeu o nome de Pedra.
+
+@trecho Jerônimo | no lugar citado
+Da obediência, porém, que Simão significa, sobe-se ao conhecimento, que Pedro significa.
+
+@ligacao
+Segue-se: E a Tiago de Zebedeu e a João irmão de Tiago.
+
+@trecho Beda
+Subentende-se do que precede: chamou a si, subindo ao monte.
+
+@trecho Jerônimo | no lugar citado
+Tiago, isto é, que tem suplantados todos os desejos da carne, e João, que recebeu por graça o que outros têm por trabalho.
+
+@ligacao
+Segue-se: E impôs-lhes os nomes de Boanerges.
+
+@trecho Crisóstomo
+Os filhos de Zebedeu, de fato, assim os chama por isto: porque deviam difundir pelo orbe da terra os grandes e claros ditos da divindade.
+
+@trecho Jerônimo | no lugar citado
+Ou então, por isto se mostra o sublime mérito dos três primeiros, que no monte merecem ouvir o trovão do Pai que troveja do Filho por meio da nuvem, Mt 17: “Este é o meu Filho amado:” para que eles mesmos, por meio da nuvem da carne e do fogo das palavras, como relâmpagos em chuva, os espalhassem pelas terras; porque o Senhor fez os relâmpagos em chuva, para que a misericórdia apague o que o juízo queima. Segue-se, E a André, que varonilmente faz violência à perdição, para que tenha sempre em si a resposta de morte, e a sua alma esteja sempre em suas mãos.
+
+@trecho Beda | cap. 16 sobre Marcos, antes do meio do Comentário
+André, com efeito, é nome grego, e se interpreta varonil, de Ἀνδρος, Andros, que é varão: porque varonilmente aderiu ao Senhor.
+
+@ligacao
+Segue-se: E a Filipe.
+
+@trecho Jerônimo
+O qual é boca de lâmpada, que pode iluminar pela boca o que concebeu no coração, a quem deu o Senhor a abertura da boca que ilumina. Sabemos que este modo de falar é próprio das divinas Escrituras: que os nomes hebraicos são postos em vista de algum mistério de significação. Segue-se: E a Bartolomeu, que é filho do que suspende as águas, aquele, a saber, que disse em Is 5: “E mandarei às minhas nuvens que não chovam chuva sobre ela.” O nome de filho de Deus, porém, adquire-se pela paz e pela dileção do inimigo: “Bem-aventurados, com efeito, os pacíficos, porque são filhos de Deus:” e “Amai os vossos inimigos, para que sejais filhos de Deus:” Mt 5. Segue-se, E a Mateus, que é dado, a quem é dado pelo Senhor que não só alcance a remissão dos pecados, mas seja inscrito no número dos apóstolos. E a Tomé, que é abismo: pois, conhecendo muitas coisas profundas, proferem-nas em nome de Deus. Segue-se, E a Tiago de Alfeu, isto é, do douto, ou do milésimo, a cujo lado cairão mil. Este é o outro Tiago, para o qual a luta não é contra a carne e o sangue, mas contra as maldades espirituais. Segue-se, E a Tadeu: isto é, coraçãozinho, isto é, cultor do coração, que guarda o seu coração com toda a vigilância.
+
+@trecho Beda | cap. 16, sobre Marcos, a partir do meio do Comentário
+Tadeu é, porém, o mesmo que Lucas, no Evangelho e nos Atos dos Apóstolos, chama Judas de Tiago: era, com efeito, irmão de Tiago, irmão do Senhor, como ele mesmo escreveu na sua Epístola. Segue-se, E a Simão Cananeu, e a Judas Iscariotes, que o entregou. Pôs isto com um acréscimo, para distinguir de Simão Pedro e de Judas de Tiago. Simão, porém, diz-se Cananeu da aldeia de Caná da Galileia; Judas, porém, Iscariotes, da aldeia em que nasceu, ou diz-se da tribo de Issacar.
+
+@trecho Teofilato | Mc 3, a partir do meio do Comentário
+Mas por que é contado entre os apóstolos? Para que aprendamos que Deus não rejeita ninguém por causa da futura malícia, mas por causa da virtude presente o faz julgar digno.
+
+@trecho Jerônimo | a partir do meio do Comentário
+Simão, porém, se interpreta o que põe tristeza: “Bem-aventurados, com efeito, os que choram agora, porque eles serão consolados”. Mt 5, Cananeu, porém, isto é, zelote, diz-se aquele a quem o zelo da casa de Deus devorou. Judas, porém, Iscariotes é aquele que não apaga o seu pecado pela penitência: Judas, com efeito, se interpreta confessante, ou glorioso: Iscariotes, porém, memória da morte. Há, porém, muitos confessores na Igreja soberbos e gloriosos, como Simão o mago e Ário e os demais hereges; cuja memória mortal é por isso celebrada na Igreja, para que sejam evitados.
+
+@secao 4 | Vulgata Mc 3,20-22 | atual Mc 3,20-22 | Parma p. 352 (Evangelho), p. 355 (comentário)
+@evangelho
+E vêm para casa, e a multidão se reuniu de novo, de modo que não podiam sequer comer pão; e, quando os seus ouviram, saíram para o deter: pois diziam, que foi mudado em furor. E os escribas que tinham descido de Jerusalém diziam, que tem Belzebu, e que pelo príncipe dos demônios expulsa os demônios.
+
+@trecho Beda | cap. 16 sobre Marcos
+O Senhor reconduz à casa os apóstolos escolhidos no monte, como que os admoestando a que, depois de recebido o grau do apostolado, voltem à sua consciência: por isso se diz: E vêm para casa, e a multidão se reuniu de novo, de modo que não podiam sequer comer pão.
+
+@trecho Crisóstomo
+Ingratas eram, de fato, as multidões dos príncipes, a quem a soberba impede de conhecer; grata, porém, vem a Jesus a multidão do povo.
+
+@trecho Beda | cap. 16, sobre o passo: E a multidão se reuniu
+Quão feliz, porém, a frequência da multidão que acorre, a qual teve tanto cuidado em obter a salvação que ao autor da salvação, e aos que estavam com ele, nem sequer a hora de comer ficava livre; mas aquele a quem a multidão de fora frequenta, a este a estima dos parentes tem em pouco: com efeito, segue-se: E, quando os seus ouviram, saíram para o deter. Como, pois, não podiam compreender a altura da sabedoria que ouviam, julgavam que ele tinha falado como que fora de si: por isso se segue: Diziam, com efeito, que foi mudado em furor.
+
+@trecho Teofilato | Mc 3, sobre: Diziam que foi mudado em furor
+Isto é, tem demônio, e enfurece-se: e por isso queriam detê-lo, para o encarcerarem como endemoninhado. E isto, de fato, queriam os seus, isto é, os parentes, talvez conterrâneos dele, ou irmãos dele. Foi, porém, tola a insânia, porque concebem mudado em furor o autor de tantos milagres da divina sabedoria.
+
+@trecho Beda | cap. 16 sobre Marcos, no mesmo lugar
+Muito difere, porém, entre os que não entendem a palavra de Deus por lentidão da mente, como foram aqueles de quem se disse, e os que blasfemam de propósito o que entendem, dos quais se acrescenta: E os escribas que tinham descido de Jerusalém diziam que tem Belzebu. O que, com efeito, não tinham podido negar, esforçam-se por perverter com interpretação sinistra; como se as obras não fossem da divindade, mas do imundíssimo espírito, isto é, de Belzebu, que era o deus de Acaron. Pois Beel é, de fato, varão, Zebub porém chama-se mosca, Belzebu, pois, isto é, varão das moscas se interpreta; por causa da imundície do sangue imolado, por cujo imundíssimo rito o chamavam príncipe dos demônios, quando acrescentam: E que pelo príncipe dos demônios expulsa os demônios.
+
+@trecho Jerônimo | Mc 3, sobre: E vêm à casa
+Misticamente, porém, a casa à qual vêm é a Igreja primitiva; as multidões que impedem que se coma pão são os pecados e os vícios: “quem come indignamente, come e bebe o juízo para si:” 1Cor 11.
+
+@trecho Beda | cap. 16 sobre Marcos, não longe do fim
+Os escribas também, descendo de Jerusalém, blasfemam; a multidão, porém, vinda de Jerusalém seguiu o Senhor, e de outras regiões dos judeus ou dos gentios: porque assim havia de ser o tempo da paixão, que a multidão do povo dos judeus o conduzisse a Jerusalém com palmas e louvores, e os gentios desejassem vê-lo; mas os escribas e fariseus tramassem a sua morte.
+
+@secao 5 | Vulgata Mc 3,23-30 | atual Mc 3,23-30 | Parma p. 352 (Evangelho), p. 355–356 (comentário)
+@evangelho
+E, convocados eles, dizia-lhes em parábolas: Como pode satanás expulsar satanás? E se um reino se dividir contra si mesmo, esse reino não pode subsistir. E se uma casa se dividir contra si mesma, essa casa não pode subsistir. E se satanás se levantar contra si mesmo, está dividido, e não poderá subsistir, mas tem fim. Ninguém pode saquear os vasos do forte, tendo entrado na casa, se primeiro não atar o forte, e então saqueará a casa dele. Em verdade vos digo que todos os pecados serão perdoados aos filhos dos homens, e as blasfêmias com que tiverem blasfemado; mas quem tiver blasfemado contra o Espírito Santo não tem remissão para sempre, mas será réu de um delito eterno: porque diziam: Tem um espírito imundo.
+
+@trecho Crisóstomo | hom. 42 sobre Mateus e hom. 29 na obra incompleta
+Posta a blasfêmia dos escribas, o Senhor mostra que seria impossível o que diziam, confirmando a sua prova com um exemplo: por isso diz: E, convocados eles, dizia-lhes em parábolas: Como pode satanás expulsar satanás? como se dissesse: Um reino dividido contra si por uma guerra intestina necessariamente é desolado: o que se vê tanto numa casa como numa cidade. Por isso, mesmo que o reino de satanás esteja dividido contra si mesmo, de modo que satanás repila satanás dos homens, a desolação aproximou-se dos reinos dos demônios: o reino deles, porém, está em que mantenham os homens sujeitos. Se, pois, são expulsos dos homens, isto não é outra coisa senão que o reino deles se dissolve. Se, porém, ainda mantêm o poder sobre os homens, é manifesto que o reino do maligno ainda está de pé, e não está dividido contra si mesmo.
+
+@trecho Glosa
+E porque já mostrou com um exemplo que um demônio não expulsa um demônio, dizendo: Ninguém pode saquear os vasos do forte, tendo entrado na casa, etc.
+
+@trecho Teofilato | Mc 3, sobre: Quando o forte armado
+O exemplo é este. O demônio é o forte, os vasos dele são os homens em que é recebido: se alguém, pois, não vencer primeiro o demônio e o atar, como saquearia os vasos dele, isto é, os endemoninhados? Assim também eu, que saqueio os vasos dele, isto é, liberto os homens da paixão demoníaca, primeiro ato os demônios, venço-os, e sou inimigo deles. Como, pois, dizeis que tenho Belzebu, e que, sendo amigo do demônio, expulso os demônios?
+
+@trecho Beda | cap. 17, perto do início
+Atou também o Senhor o forte, isto é, o diabo, isto é, conteve-o da sedução dos eleitos, e, entrando na casa, isto é, no mundo, saqueou a casa dele e os vasos, isto é, os homens: porque os arrancados aos laços do diabo uniu à sua Igreja. Ou então saqueou a casa dele, porque todas as partes do mundo, de que outrora era denominado o antigo inimigo, distribuiu aos apóstolos e aos seus sucessores, para que convertessem os povos ao caminho da vida. Mostra, porém, o Senhor que cometiam um grande crime os que clamavam que era do diabo o que haviam reconhecido ser de Deus, quando acrescenta: Em verdade vos digo que todos os pecados serão perdoados aos filhos dos homens, e as blasfêmias com que tiverem blasfemado. Todos os pecados e blasfêmias, de fato, não são perdoados indistintamente a todos os homens, mas àqueles que, por seus erros, tiverem feito nesta vida a devida penitência: e assim não tem lugar nem Novato, que nega que se deva conceder perdão aos penitentes que caíram no martírio, nem Orígenes, que afirma que, depois do juízo universal, passadas embora as voltas dos séculos, todos os pecadores hão de alcançar o perdão dos pecados: cujo erro as palavras seguintes do Senhor refutam, quando se acrescenta: Mas quem tiver blasfemado contra o Espírito Santo não tem remissão para sempre.
+
+@trecho Crisóstomo | hom. 42 sobre Mateus, a partir do meio
+E, de fato, a blasfêmia que se dava contra ele diz que tem desculpa, porque então parecia um homem desprezado e de estirpe frágil; mas a injúria a Deus não tem remissão. A blasfêmia, porém, contra o Espírito Santo é contra Deus. A operação do Espírito Santo é, com efeito, o reino de Deus; e por isso diz que é irremissível a blasfêmia do Espírito Santo. Em lugar do que aqui se acrescenta, Mas será réu de um delito eterno, diz o outro evangelista (Mt 12): “Nem neste século, nem no futuro:” pelo que se entende o juízo que é segundo a Lei e futuro. Como, com efeito, a Lei manda matar o que maldiz a Deus, neste da Lei segunda não tem desculpa: todo o que, porém, é batizado, está fora deste século. Ocultava-se, porém, aos judeus a remissão que se dá pelo batismo. Quem, pois, atribui ao demônio os milagres e a expulsão dos demônios, que são apenas próprios do Espírito Santo, nenhuma desculpa lhe restará da blasfêmia. Mas nem tal blasfêmia, sendo contra o Espírito Santo, parece ser remitida: por isso, explicando, acrescenta: Porque diziam: Tem um espírito imundo.
+
+@trecho Teofilato | Mc 3, ao fim do Comentário
+Deve-se entender, porém, que não conseguirão o perdão, se não fizerem penitência. Quando, porém, se escandalizavam na carne de Cristo, mesmo que não fizessem penitência, tinham algo de desculpa e conseguiam algo de remissão.
+
+@trecho Jerônimo
+Ou então, diz isto; porque não merecerá fazer penitência, para ser recebido, quem, entendendo o Cristo, dizia que era o príncipe dos demônios.
+
+@trecho Beda | cap. 17 sobre Marcos
+Nem por isso os que creem que o Espírito Santo não é Deus incorrem no crime de blasfêmia irremissível: porque não por inveja diabólica, mas por ignorância humana levados, fazem isto.
+
+@trecho Agostinho | Sobre as palavras do Senhor
+Ou então, a própria impenitência é a blasfêmia do Espírito Santo, que não será perdoada. Contra o Espírito Santo, com efeito, pelo qual os pecados são perdoados, diz uma palavra, seja em pensamento, seja com a língua, quem entesoura para si um coração impenitente. Acrescenta, porém: Porque dizia: Tem um espírito imundo: para mostrar que dali surgiu a causa de dizer isto, por dizerem que ele expulsava o demônio em Belzebu; não porque houvesse blasfêmia que não é perdoada, quando também esta seja perdoada, se se seguir reta penitência; mas dali surgiu a causa de ser proferida pelo Senhor aquela sentença, feita menção do espírito imundo, que o Senhor mostrou dividido contra si mesmo por causa do Espírito Santo, que também aos que reúne torna indivisos, perdoando os pecados, que estavam divididos contra si; a este dom da remissão não resiste senão quem tiver tido a dureza do coração impenitente. Pois em outro lugar os judeus disseram do Senhor que tinha demônio; mas nem aí disse algo sobre a blasfêmia do Espírito Santo: porque não objetaram assim o espírito imundo de modo que pudesse mostrar-se dividido contra si pela sua boca, como Belzebu, por quem disseram que os demônios podiam ser expulsos.
+
+@secao 6 | Vulgata Mc 3,31-35 | atual Mc 3,31-35 | Parma p. 352 (Evangelho), p. 356–357 (comentário)
+@evangelho
+E vieram a mãe dele e os irmãos, e, estando de pé, mandaram a ele, chamando-o. E a multidão estava sentada ao redor dele; e dizem-lhe: Eis que a tua mãe e os teus irmãos estão fora e te procuram. E, respondendo-lhes, disse: Quem é a minha mãe e os meus irmãos? E, olhando em volta para os que estavam sentados em torno dele, disse: Eis a minha mãe e os meus irmãos. Pois quem fizer a vontade de Deus, este é meu irmão, e minha irmã, e minha mãe.
+
+@trecho Teofilato | Mc 3, não longe do fim do Comentário
+Como os parentes do Senhor tinham vindo para o deter como mudado em furor, a sua mãe, retida pela compaixão do amor, vem a ele: por isso se diz: E vieram a mãe dele e os irmãos, e, estando de fora, mandaram a ele chamando-o.
+
+@trecho Crisóstomo
+Disto, porém, fique manifesto que nem sempre estavam com ele os seus irmãos e a mãe: porque, porém, era amado, vêm a ele por reverência e afeto, esperando de fora: por isso se segue: E a multidão estava sentada ao redor dele; e dizem-lhe: Eis que a tua mãe e os teus irmãos estão fora e te procuram.
+
+@trecho Beda | cap. 17, entre o meio e o fim
+Os irmãos do Senhor não se devem julgar filhos da sempre Virgem Maria, segundo Helvídio, nem filhos de José de outra esposa, segundo alguns: mas deve-se entender que são antes parentes dele.
+
+@trecho Crisóstomo
+O outro evangelista, porém, diz (Jo 7) que “os seus irmãos ainda não criam nele:” com o que condiz o que aqui se diz, que o procuravam esperando de fora: e segundo a mesma intenção o Senhor não faz menção deles como de parentes: por isso se segue: E, respondendo-lhes, disse: Quem é a minha mãe e os meus irmãos? Isto, porém, não o disse reprovando totalmente a mãe e os irmãos, mas mostrando que acima de toda parentela temporal convém honrar primeiro a própria alma: por isso convenientemente se diz isto aos que o chamavam à conversa dos parentes, como a algo mais útil que a doutrina da salvação.
+
+@trecho Beda | cap. 17 sobre Marcos, entre o meio e o fim
+Solicitado, pois, no ofício da palavra, dissimula sair, não recusando o obséquio da piedade materna; mas mostra dever-se mais aos mistérios paternos que aos afetos maternos. Nem despreza injuriosamente os irmãos, mas, preferindo a obra espiritual à parentela da carne, ensina que é mais religiosa a união dos corações que a dos corpos: por isso se segue: E, olhando em volta para os que estavam sentados em torno dele, disse: Eis a minha mãe e os meus irmãos.
+
+@trecho Crisóstomo
+Nisto o Senhor mostra que convém honrar, acima de todos os consanguíneos, os que são próximos na fé. Alguém se torna, de fato, mãe de Jesus ao pregar: como que gera, com efeito, o Senhor aquele que o tiver infundido no coração de quem ouve.
+
+@trecho Jerônimo | no fim do Comentário ao cap. 3 de Marcos
+Saibamos, porém, que somos irmãos dele e irmãs, se cumprirmos a vontade do Pai, para que sejamos coerdeiros dele: por isso se segue: Pois quem fizer a vontade de Deus, este é meu irmão, e minha irmã, e minha mãe.
+
+@trecho Teofilato | no fim do Comentário ao cap. 3 de Marcos
+Portanto, não negando a mãe, disse isto, mas mostrando que ela não só é digna de honra por ter gerado o Cristo, mas por toda outra virtude.
+
+@trecho Beda | cap. 17 sobre Marcos, não longe do fim
+Misticamente, porém, a mãe e os irmãos de Jesus são a sinagoga, de cuja carne foi dado à luz, e o povo dos judeus, que, ensinando o Salvador no interior, vindo não conseguem entrar, porque espiritualmente não conseguem entender o que foi dito. A multidão, porém, antecipando-se, entra, porque, tardando a Judeia, a gentilidade correu para Cristo: com efeito, os seus parentes, estando de fora, querem ver o Senhor, quando os judeus se fixaram fora na guarda da letra, e antes forçam Cristo a sair para ensinar as coisas carnais, do que consentem em entrar para aprender as espirituais. Se, pois, os que estão de fora nem sequer eles são reconhecidos como parentes, como seremos nós reconhecidos, se ficarmos de fora? Dentro, com efeito, está a palavra, dentro está a luz.

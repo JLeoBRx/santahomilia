@@ -1,0 +1,240 @@
+@capitulo 7 | Parma p. 375–380
+@lingua pt-BR
+@original latim/mc07.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 3, 2026-12-24); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/mc07.json
+
+@secao 1 | Vulgata Mc 7,1-13 | atual Mc 7,1-13 | Parma p. 375 (Evangelho), p. 376–377 (comentário)
+@evangelho
+E reuniram-se junto dele os fariseus, e alguns dos escribas, vindos de Jerusalém; e, tendo visto alguns dos seus discípulos comerem pães com mãos comuns, isto é, não lavadas, repreenderam-nos. Com efeito, os fariseus, e todos os judeus, se não lavam muitas vezes as mãos, não comem, mantendo a tradição dos anciãos; e da praça, se não se banham, não comem; e há muitas outras coisas que lhes foram transmitidas para observar, banhos de cálices, e de jarros, e de utensílios de bronze, e de leitos. E interrogaram-no os fariseus e os escribas: Por que não andam os teus discípulos segundo a tradição dos anciãos, mas comem o pão com mãos comuns? Mas ele, respondendo, disse-lhes: Bem profetizou Isaías de vós, hipócritas, como está escrito: Este povo honra-me com os lábios; o coração deles, porém, está longe de mim. Em vão, porém, me adoram, ensinando doutrinas e preceitos de homens. Pois, deixando o mandamento de Deus, mantendes as tradições dos homens, banhos de jarros e de cálices, e fazeis muitas outras coisas semelhantes a estas. E dizia-lhes: Bem anulastes o preceito de Deus, para guardardes a vossa tradição. Moisés, com efeito, disse: Honra o teu pai e a tua mãe; e, Quem amaldiçoar o pai ou a mãe, morra de morte. Vós, porém, dizeis: Se um homem disser ao pai ou à mãe: Corban, que é dom, o que de mim, te será proveitoso, e não o deixais fazer mais nada pelo seu pai ou pela sua mãe, rescindindo a palavra de Deus pela vossa tradição que transmitistes. E fazeis muitas coisas semelhantes a estas.
+
+@trecho Beda | cap. 29, no início
+Os homens da terra de Genesaré, que pareciam menos instruídos, não só eles mesmos vêm, mas também trazem ao Senhor os seus enfermos, para que mereçam tocar ao menos a sua orla. Mas os fariseus e os escribas, que deviam ser os doutores do povo, concorrem ao Senhor não para buscar remédio, mas para provocar combates de questões: por isso se diz: E reuniram-se junto dele os fariseus, e alguns dos escribas, vindos de Jerusalém; e, tendo visto alguns dos seus discípulos comerem pães com mãos comuns, isto é, não lavadas, repreenderam-nos.
+
+@trecho Teofilato | no início do Comentário
+Os discípulos do Senhor, com efeito, instruídos a operar só o que é da virtude, comiam simplesmente sem lavar as mãos. Os fariseus, porém, querendo achar ocasião, aproveitaram isto; e não os repreendiam, por certo, como transgressores da Lei, mas porque transgrediam as tradições dos anciãos: por isso se segue: Com efeito, os fariseus, e todos os judeus, se não lavam muitas vezes as mãos, não comem, mantendo a tradição dos anciãos.
+
+@trecho Beda | cap. 29, não longe do início
+Recebendo, com efeito, carnalmente as palavras espirituais dos profetas, que estes prescreviam a respeito da correção do coração e da obra, dizendo, Is 1: “Lavai-vos e sede puros:” e no mesmo lugar, 52: “Purificai-vos, vós que levais os vasos do Senhor,” estes observavam isso só quanto a lavar o corpo. É, pois, supersticiosa a tradição dos homens de lavar mais vezes, para comer o pão, os que já foram lavados uma vez, e de não comer da praça, se não se banharem. Mas é necessário que aqueles que desejam participar do pão que desce do céu purifiquem as suas obras muitas vezes com esmolas, lágrimas e outros frutos de justiça. É necessário também que as máculas que alguém contraiu pelos cuidados temporais dos negócios as limpe com a insistência subsequente de bons pensamentos e de atos. Em vão, porém, os judeus lavam as mãos, e se banham ao voltar da praça, enquanto desprezam ser lavados na fonte do Salvador: em vão observam o banho dos vasos aqueles que negligenciam lavar as imundícies dos seus corpos e corações.
+
+@ligacao
+Segue-se: E interrogaram-no os fariseus e os escribas: Por que não andam os teus discípulos segundo a tradição dos anciãos, mas comem o pão com mãos comuns?
+
+@trecho Jerônimo | sobre Mateus (cap. 15)
+Espantosa é a estultícia dos fariseus e dos escribas. Acusam o Filho de Deus de não observar as tradições e os preceitos dos homens. Aqui, porém, comum se põe por imundo: o povo dos judeus, com efeito, jactando-se de ser parte de Deus, chama comuns os alimentos de que todos usam.
+
+@trecho Jerônimo | no mesmo lugar
+Com a forquilha da razão, porém, embota o supérfluo latido dos fariseus, isto é, com a interpretação de Moisés e de Isaías, para que nós vençamos com a palavra da Escritura os hereges adversários: por isso se segue: Mas ele, respondendo, disse: Bem profetizou Isaías de vós, hipócritas, como está escrito. Este povo honra-me com os lábios; o coração deles, porém, está longe de mim.
+
+@trecho Crisóstomo | hom. 52 sobre Mateus
+Porque, com efeito, acusavam os discípulos não da transgressão da Lei, mas da dos anciãos, confunde-os injuriosamente, chamando-os hipócritas, como se recomendassem com certa reverência o que não convinha. Acrescenta, porém, a palavra do profeta Isaías, como dita a respeito deles; como se dissesse: Assim como estes, de quem se diz que honram a Deus com os lábios, mas o coração deles está longe dele, dizem em vão que guardam a piedade, honrando doutrinas de homens; assim também vós, que abandonais o que deve ser curado interiormente, acusais os que cultivam a justiça.
+
+@trecho Jerônimo | perto do início do Comentário ao cap. 7 de Marcos
+A tradição farisaica, porém, nas mesas e nos vasos, deve ser cortada e entregue: muitas vezes, com efeito, os mandamentos de Deus cedem às tradições dos homens: por isso se segue: Abandonando os mandamentos de Deus, mantendes as tradições dos homens, banhos de jarros.
+
+@trecho Crisóstomo | hom. 52 sobre Mateus, entre o início e o meio
+Para os arguir, porém, como quem não guarda a reverência de Deus, por causa da tradição feita pelos anciãos, oposta às divinas Escrituras, acrescenta: Moisés, com efeito, disse: Honra o teu pai e a tua mãe; e, Quem amaldiçoar o pai ou a mãe, morra de morte.
+
+@trecho Beda | cap. 29 sobre Marcos, antes do meio
+A honra nas Escrituras não se sente tanto na saudação e nos deveres prestados quanto na esmola e na doação de dádivas: “Honra (diz o Apóstolo, 1Tm 5) as viúvas que são verdadeiramente viúvas.”
+
+@trecho Crisóstomo
+Sendo, porém, tal a Lei divina, e postos tais ministros contra os que a transgridem, vós transgredis levianamente o preceito divino, observando as tradições dos anciãos: por isso se segue: Vós, porém, dizeis: Se um homem disser ao pai ou à mãe: Corban, que é dom, o que de mim te será proveitoso: subentenda-se: ficará livre da observância do mandamento mencionado, por isso se segue: E não o deixais fazer mais nada pelo seu pai ou pela sua mãe.
+
+@trecho Teofilato | entre o início e o meio do Comentário ao cap. 7 de Marcos
+Querendo, com efeito, os fariseus comer o que era oferecido, instruíam os filhos de que, quando tivessem alguns bens próprios e os pais os pedissem, lhes respondessem: Corban, isto é, dom, o que me pedes já ofereci ao Senhor, e assim não as exigissem, como coisas oferecidas ao Senhor, isto é, proveitosas para a salvação dos pais: e assim enganavam os filhos, para que não honrassem os pais, e eles mesmos devorassem as ofertas. Isto, pois, o Senhor lhes censura, porque por lucro transgrediam a Lei divina: por isso se segue: Rescindindo a palavra de Deus pela vossa tradição que transmitistes. E fazeis muitas coisas semelhantes a estas, a saber, transgredindo os preceitos de Deus, para observardes as tradições dos homens.
+
+@trecho Crisóstomo | hom. 32 sobre Mateus, antes do meio
+Ou então, pode dizer-se que os fariseus ensinavam os jovens que, se alguém, por injúria feita ao pai ou à mãe, oferecesse uma dádiva a Deus, ficava isento, como quem dá a Deus dádivas que se devem ao pai; e, dizendo isto, não permitiam que os pais fossem honrados.
+
+@trecho Beda | cap. 29 sobre Marcos
+Pode, porém, ter também este sentido, brevemente. O dom que é de mim te será proveitoso. Obrigais, diz, os filhos a dizerem aos seus pais: Qualquer dom que eu ia oferecer a Deus, consumo-o nos teus alimentos, e te aproveita, ó pai e mãe; como se dissessem, não aproveita; de modo que aqueles, temendo receber o que viam consagrado a Deus, preferissem levar uma vida pobre a comer dos bens consagrados.
+
+@trecho Jerônimo | perto do início do Comentário ao cap. 7 de Marcos
+Misticamente, porém, que os discípulos comam sem lavar as mãos significa a futura comunhão dos gentios. A limpeza e o batismo farisaicos são estéreis: a comunhão apostólica, não lavada, estende os seus ramos até o mar.
+
+@secao 2 | Vulgata Mc 7,14-23 | atual Mc 7,14-23 | Parma p. 376 (Evangelho), p. 377–378 (comentário)
+@evangelho
+E, chamando de novo a multidão, dizia-lhes: Ouvi-me todos, e entendei. Nada há fora do homem que, entrando nele, possa contaminá-lo; mas as coisas que saem do homem, essas são as que contaminam o homem. Se alguém tem ouvidos para ouvir, ouça. E, tendo entrado em casa, longe da multidão, interrogavam-no os seus discípulos sobre a parábola. E disse-lhes: Assim também vós sois imprudentes? Não entendeis que tudo o que de fora entra no homem não pode contaminá-lo: porque não entra no seu coração, mas vai ao ventre, e sai para a latrina, purificando todos os alimentos? Dizia, porém, que as coisas que saem do homem, essas contaminam o homem; pois de dentro, do coração dos homens, procedem os maus pensamentos, adultérios, fornicações, homicídios, furtos, avarezas, malícias, dolo, impudicícias, olho mau, blasfêmias, soberbas e estultícia. Todos estes males procedem de dentro, e contaminam o homem.
+
+@trecho Crisóstomo
+Considerando os judeus a limpeza corporal da Lei, e murmurando a respeito dela, o Senhor quer introduzir o contrário: por isso se diz: E, chamando de novo a multidão, dizia-lhes: Ouvi-me todos, e entendei. Nada há fora do homem que, entrando nele, possa contaminá-lo; mas as coisas que saem do homem, essas são as que contaminam o homem; isto é, tornam-no imundo. As coisas que são de Cristo, com efeito, consideram-se dentro do homem; as que são da Lei, porém, veem-se mais fora do homem; a estas, como a coisas corporais, a cruz de Cristo devia pôr fim em breve.
+
+@trecho Teofilato | Mc 7, sobre: Nada há fora do homem que entre nele
+Diz isto, porém, o Senhor querendo instruir os homens de que não se devem entender corporalmente as observâncias de alimentos, que a Lei menciona; e a partir disto começou a manifestar-lhes a intenção da Lei.
+
+@trecho Crisóstomo
+Acrescenta, porém: Se alguém tem ouvidos para ouvir, ouça. Com efeito, não tinha aberto manifestamente quais eram aquelas coisas que procediam do homem e contaminam o homem; e por causa desta palavra os apóstolos creram que o referido discurso do Senhor insinuava algo mais profundo: por isso se segue: E, tendo entrado em casa, longe da multidão, interrogavam-no os seus discípulos sobre a parábola. Chamavam parábola, porém, a um discurso não manifesto.
+
+@trecho Teofilato | Mc 7, no meio
+O Senhor, porém, primeiro os repreende: por isso se segue: E disse-lhes: Assim também vós sois imprudentes?
+
+@trecho Beda
+Vicioso é, com efeito, o ouvinte que quer entender de modo manifesto as coisas obscuras, ou de modo obscuro as coisas ditas manifestamente.
+
+@trecho Teofilato
+Depois o Senhor manifesta o que estava oculto, dizendo: Não entendeis que tudo o que de fora entra no homem não pode contaminá-lo?
+
+@trecho Beda | cap. 29
+Os judeus, com efeito, jactando-se de ser parte de Deus, chamam comuns os alimentos de que todos os homens usam, como ostras, lebres e animais semelhantes. Nem mesmo o idolotito, enquanto alimento e criatura de Deus, mas a invocação dos demônios é que o torna imundo. E acrescenta a causa, dizendo: Porque não entra no seu coração. O lugar principal da alma, segundo Platão, está no cérebro; mas, segundo Cristo, no coração.
+
+@trecho Glosa
+Diz-se, pois, No seu coração, isto é, na mente, que é a parte principal da alma, da qual depende toda a vida do homem: por isso, segundo ela, é necessário que o homem seja julgado limpo ou imundo; e assim as coisas que não chegam à mente não podem trazer imundície ao homem. Os alimentos, pois, porque não chegam à mente, não podem, segundo a sua natureza, contaminar o homem; mas o uso desordenado dos alimentos, que provém da desordem da mente, pertence à imundície do homem. Que os alimentos não cheguem à mente, mostra-o pelo que acrescenta, dizendo: Mas vai ao ventre, e sai para a latrina, purificando todos os alimentos. Diz isto, porém, para que não se entenda que dos alimentos algo permaneça ali no corpo. Permanece, com efeito, o que é necessário para o alimento e o crescimento do corpo; sai, porém, o que é supérfluo, como uma purgação do alimento que fica por dentro.
+
+@trecho Agostinho | Oitenta e três questões (questão 73)
+Algumas coisas, com efeito, se aproximam de tal modo que também mudam e são mudadas; como o próprio alimento, perdendo a sua aparência, converte-se no nosso corpo, e nós, restaurados, mudamo-nos em força. Mas também o humor muito tênue, quando o alimento foi cozido e digerido nas veias e nas outras artérias, escoa-se por meatos ocultos, que os gregos chamam poros, e vai à latrina.
+
+@trecho Beda | cap. 29, perto do fim
+Assim, pois, os alimentos não tornam os homens imundos, mas a malícia, que opera paixões procedentes do interior: por isso se segue: Dizia, porém, que as coisas que saem do homem, essas contaminam o homem.
+
+@trecho Glosa
+A razão disto indica-a quando acrescenta: Pois de dentro, do coração do homem, procedem os maus pensamentos. E assim fica claro que os maus pensamentos pertencem à mente, que aqui se chama coração; segundo a qual o homem se diz bom ou mau, limpo ou imundo.
+
+@trecho Beda | cap. 29
+Daqui, porém, são refutados os que pensam que os pensamentos são enviados pelo diabo, e não nascem da própria vontade. O diabo pode ser incitador e auxiliador dos maus pensamentos: autor, não pode ser.
+
+@trecho Glosa
+Dos maus pensamentos procedem, além disso, os maus atos; dos quais acrescenta: Adultérios, que consistem na violação do leito alheio, fornicações, que são coitos ilícitos de pessoas desligadas do matrimônio, homicídios, pelos quais se inflige dano às pessoas dos próximos, furtos, pelos quais se subtraem coisas, avarezas, enquanto se retém algo injustamente, malícias, que consistem em calúnias contra os próximos, dolo, no engano deles, impudicícias, quanto a qualquer corrupção da mente ou do corpo.
+
+@trecho Teofilato | Mc 7, pouco antes do meio
+Olho mau, isto é, ódio e adulação: pois quem odeia tem olho mau e invejoso para com aquele que odeia; e o adulador, não vendo com olho reto as coisas do próximo, conduz-o ao próprio mal: blasfêmias, isto é, injúrias contra Deus: soberba, isto é, desprezo de Deus, a saber, quando alguém atribui o bem que opera, não a Deus, mas à sua virtude: estultícia, isto é, injúria contra o próximo.
+
+@trecho Glosa
+Ou então, a estultícia é quando não se pensa retamente de Deus: contraria, com efeito, a sabedoria, que é o conhecimento das coisas divinas. Segue-se: Todos estes males procedem de dentro, e contaminam o homem. Imputa-se, com efeito, como culpa ao homem aquilo que está em seu poder. Tais coisas, porém, são as que procedem da vontade interior, pela qual o homem é senhor dos seus atos.
+
+@secao 3 | Vulgata Mc 7,24-30 | atual Mc 7,24-30 | Parma p. 376 (Evangelho), p. 378–379 (comentário)
+@evangelho
+E, levantando-se dali, foi para as regiões de Tiro e de Sidom: e, entrando numa casa, não quis que ninguém o soubesse, e não pôde ocultar-se. Pois uma mulher, logo que ouviu falar dele, cuja filha tinha um espírito imundo, entrou e prostrou-se a seus pés: era, com efeito, uma mulher gentia, siro-fenícia de nascimento. E rogava-lhe que expulsasse o demônio da sua filha. Ele disse-lhe: Deixa primeiro saciarem-se os filhos: pois não é bom tomar o pão dos filhos e lançá-lo aos cães. Mas ela respondeu, e disse-lhe: Sim, Senhor: pois também os cachorrinhos comem debaixo da mesa das migalhas dos meninos. E disse-lhe: Por esta palavra, vai: saiu o demônio da tua filha. E, tendo ido para a sua casa, achou a menina deitada sobre o leito, e que o demônio tinha saído.
+
+@trecho Teofilato | Mc 7, a partir do meio do Comentário
+Depois que o Senhor ensinara a respeito dos alimentos; vendo que os judeus eram incrédulos, entra nas regiões dos gentios: sendo, com efeito, infiéis os judeus, a salvação se volta para os gentios: por isso se diz: E, levantando-se dali, foi para as regiões de Tiro e de Sidom.
+
+@trecho Crisóstomo
+Tiro e Sidom eram lugares de cananeus. Vem, pois, a eles o Senhor, não como a parentes, mas como àqueles aos quais nada é comum com os pais, aos quais foi feita a promessa: e por isso vem assim, para que a sua vinda não aparecesse aos tírios e sidônios: por isso se segue: E, entrando numa casa, não quis que ninguém o soubesse: ainda não chegara, com efeito, o tempo de habitar com os gentios, e de os conduzir à fé: o tempo disto, com efeito, era devido depois da cruz e da ressurreição.
+
+@trecho Teofilato | Mc 7, a partir do meio
+Ou então, entra às ocultas, para que os judeus não tomassem ocasião contra ele, como se tivesse passado para as nações imundas.
+
+@ligacao
+Segue-se: E não pôde ocultar-se.
+
+@trecho Agostinho | Questões do Novo e do Antigo Testamento, cap. 77
+Se, porém, quis, e não pôde, a sua vontade parece fraca. Impossível é, porém, que a vontade do Salvador não se cumpra, nem pode querer o que sabe que não deve acontecer; por isso deve-se dizer que quis o que aconteceu. Deve-se notar, porém, que isto se passou nas regiões dos gentios, aos quais ainda não era tempo de pregar; contudo, não acolher os que vinham espontaneamente à fé seria inveja. Assim, pois, aconteceu que o Salvador não foi divulgado pelos discípulos, mas foi divulgado por outros que o tinham visto entrar na casa, e começou-se a saber que estava na casa. Pelos seus quis, pois, não ser proclamado; quis, porém, ser procurado; e assim aconteceu.
+
+@trecho Beda | cap. 30 sobre Marcos
+Entrando também na casa, mandou aos discípulos que a ninguém, em região desconhecida, revelassem quem era, para que aprendessem com o seu exemplo, aqueles a quem conferisse a graça de curar os enfermos, a evitar, na exibição dos milagres, a glória do favor humano o quanto pudessem, e contudo não cessar da piedosa obra de virtude, quando isto ou a fé dos bons com justiça o merecesse, ou a infidelidade dos maus necessariamente o forçasse. Ele mesmo, com efeito, tornou pública a sua entrada ali a uma mulher gentia, e a quem quis.
+
+@trecho Agostinho | Questões do Novo e do Antigo Testamento, questão 77
+Por fim, a mulher cananeia, ouvindo falar dele, entrou junto a ele; a qual, se primeiro não se tivesse submetido a Deus, não teria alcançado o benefício dos judeus: dela se segue: Pois uma mulher, logo que ouviu falar dele, cuja filha tinha um espírito imundo, entrou, e prostrou-se a seus pés.
+
+@trecho Crisóstomo
+Por isto, porém, quis o Senhor mostrar aos discípulos que também aos gentios abriu a porta da salvação: por isso também se descreve a origem da mulher quando se acrescenta: Era, com efeito, uma mulher gentia, siro-fenícia de nascimento, isto é, da Síria da Fenícia.
+
+@ligacao
+Segue-se: E rogava-lhe que expulsasse o demônio da sua filha.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 49
+Parece, porém, trazer alguma questão de contradição, porque diz que o Senhor estava em casa quando veio a ele a mulher, rogando pela sua filha. Mas como Mateus diz, no cap. 15, que os discípulos assim sugeriram ao Senhor: “Despede-a, porque grita atrás de nós:” nada mais parece significar senão que aquela mulher soltou vozes suplicantes atrás do Senhor que caminhava. Como, pois, em casa, a não ser porque se deve entender que Marcos disse, de fato, que entrou onde estava Jesus, tendo antes dito que ele estivera em casa? Mas porque Mateus diz: “Não lhe respondeu palavra” deu a entender que naquele silêncio Jesus saíra daquela casa; e assim as demais coisas se entrelaçam, que já em nada discordam.
+
+@ligacao
+Segue-se: Ele disse-lhe: Deixa primeiro saciarem-se os filhos.
+
+@trecho Beda | cap. 30, no meio
+Como se dissesse: Haverá de acontecer que também vós, que sois dos gentios, alcanceis a salvação; mas convém primeiro que os judeus, que pelo mérito da antiga dileção costumam ser contados com o nome de filhos de Deus, sejam restaurados com o pão celeste; e assim, por fim, se ministre aos gentios o alimento da vida.
+
+@ligacao
+Segue-se: Não é bom tomar o pão dos filhos e lançá-lo aos cães.
+
+@trecho Crisóstomo
+Disse, porém, esta palavra: não porque nele haja defeito de poder para beneficiar a todos, mas porque o seu benefício distribuído aos judeus e aos gentios, que não têm comunhão entre si, causaria antes provocação.
+
+@trecho Teofilato | Mc 7, a partir do meio do Comentário
+Chama cães aos gentios, como considerados celerados pelos judeus; diz pão, porém, o benefício, que o Senhor prometeu aos filhos, isto é, aos judeus. O sentido é, pois, que não convém que os gentios sejam primeiro partícipes do benefício que principalmente foi prometido aos judeus. Por isso o Senhor não a atende logo, mas adia a graça, para também mostrar a fé constante da mulher, e para que aprendamos a não desfalecer logo quando oramos, mas a insistir até que recebamos.
+
+@trecho Crisóstomo
+Do mesmo modo também, para mostrar aos judeus que não dava igualmente a eles e aos estrangeiros a saúde, e para que, manifestada a fé da mulher, mais se manifestasse a infidelidade dos judeus. A mulher, com efeito, não o levou a mal, mas confirmou com muita reverência a palavra do Senhor: por isso se segue: Mas ela respondeu e disse-lhe: Sim, Senhor: pois também os cachorrinhos debaixo da mesa das migalhas dos meninos.
+
+@trecho Teofilato | no lugar citado
+Como se dissesse: Os judeus têm o pão inteiro, a saber, o que desce do céu, e também os teus benefícios; eu peço as migalhas, a saber, uma pequena parte do benefício.
+
+@trecho Crisóstomo
+O fato de se considerar na ordem dos cães é de reverência, como se dissesse: Tenho por graça estar também no número dos cães, e comer não de uma mesa alheia, mas da própria mesa do dono.
+
+@trecho Teofilato | no mesmo lugar
+Porque, pois, a mulher respondia com toda sabedoria, obteve o que desejava: por isso se segue: E disse-lhe etc. Não disse: O meu poder te salvou; mas Por esta palavra, isto é, pela tua fé, que se demonstra nesta palavra: vai, saiu o demônio da tua filha.
+
+@ligacao
+Segue-se: E, tendo ido para a sua casa, achou a menina deitada sobre o leito, e que o demônio tinha saído.
+
+@trecho Beda | cap. 30 sobre Marcos, no fim dele
+Por causa da palavra humilde e fiel da mãe, o demônio deixou a filha: onde se dá o exemplo de catequizar e batizar crianças: porque, evidentemente, pela fé e pela confissão dos pais no batismo são libertados do diabo os pequenos, que ainda não podem por si mesmos saber, nem fazer algo de bom ou de mau.
+
+@trecho Jerônimo | Mc 7, antes do meio do Comentário
+Misticamente, porém, a mulher gentia que pede pela filha é a nossa mãe, a Igreja Romana. A sua filha endemoninhada é a nação bárbara ocidental; cuja fé fez do cão uma ovelha. Deseja tomar as migalhas do entendimento espiritual, não o pão não partido da letra.
+
+@trecho Teofilato | Mc 7, a partir do meio do Comentário
+Também a alma de cada um de nós, quando peca, é mulher. Esta alma tem como filha enferma os atos perversos; esta filha tem demônio: pois os atos perversos são dos demônios. Os que são pecadores, porém, chamam-se cachorrinhos cheios de imundícies. Por isso não somos dignos de receber o pão de Deus, ou de nos tornarmos partícipes dos mistérios imaculados de Deus. Se, porém, reconhecendo-nos a nós mesmos, pela humildade, como cachorrinhos, confessarmos os nossos pecados, então será curada a filha, a saber, a operação perversa.
+
+@secao 4 | Vulgata Mc 7,31-37 | atual Mc 7,31-37 | Parma p. 376 (Evangelho), p. 379–380 (comentário)
+@evangelho
+E, saindo de novo das regiões de Tiro, veio por Sidom ao mar da Galileia, pelo meio das regiões da Decápole. E trazem-lhe um surdo e mudo; e rogavam-lhe que lhe imponha a mão. E, tomando-o à parte, longe da multidão, meteu os seus dedos na sua orelha, e, cuspindo, tocou-lhe a língua, e, olhando para o céu, gemeu, e disse-lhe: Éfeta, que é: Abre-te. E logo se abriram as suas orelhas, e foi solto o laço da sua língua, e falava corretamente. E mandou-lhes que a ninguém o dissessem. Quanto mais, porém, lhes mandava, tanto mais ainda pregavam, e tanto mais se admiravam, dizendo: Tudo fez bem, e fez os surdos ouvir e os mudos falar.
+
+@trecho Teofilato | a partir do meio do Comentário
+Nos lugares dos gentios não queria o Senhor demorar-se, para não dar aos judeus ocasião de o julgarem transgressor da Lei, porque se misturava com os gentios; e por isso volta logo: por isso se diz: E, saindo de novo das regiões de Tiro, veio por Sidom ao mar da Galileia, pelo meio das regiões da Decápole.
+
+@trecho Beda | cap. 31, no início
+Decápole é uma região de dez cidades além do Jordão, a oriente, defronte da Galileia. O que, pois, se diz, que o Senhor veio ao mar da Galileia pelo meio das regiões da Decápole, não significa que tenha entrado nas próprias regiões da Decápole, pois não se diz que tenha navegado o mar: mas antes que chegou até o mar, e chegou ao próprio lugar que olhava para o meio das regiões da Decápole, situadas muito além do mar.
+
+@ligacao
+Segue-se: E trazem-lhe um surdo e mudo, e rogavam-lhe que lhe imponha a mão.
+
+@trecho Teofilato | Mc 7, um tanto antes do fim do Comentário
+O que se põe com acerto depois da libertação do endemoninhado: pois tal enfermidade vinha do demônio.
+
+@ligacao
+Segue-se: E, tomando-o à parte, longe da multidão, meteu os seus dedos na sua orelha.
+
+@trecho Crisóstomo
+Tomou à parte, longe da multidão, o surdo e mudo que lhe foi apresentado, para não fazer manifestamente os milagres divinos, instruindo-nos a lançar fora a vanglória e o orgulho: com efeito, nada há por que alguém opere milagres tanto como se cultivar a humildade e seguir a modéstia. Meteu, porém, os dedos na orelha, embora pudesse curar com a palavra, para mostrar que o corpo unido à divindade, e a sua operação, estava enriquecido de poder divino. Porque, com efeito, por causa da transgressão de Adão a natureza humana incorrera em muita paixão e lesão dos membros e dos sentidos, Cristo, vindo, demonstrou em si mesmo a perfeição da natureza humana; e por isso abriu as orelhas com os dedos e deu a fala com a saliva: por isso se segue: E, cuspindo, tocou-lhe a língua.
+
+@trecho Teofilato | Mc 7, não longe do fim do Comentário
+A saber, para mostrar que todos os membros do seu corpo sagrado são divinos e santos; como também a saliva, que dissolve o laço da língua. Com efeito, toda saliva é um supérfluo; mas no Senhor todas as coisas foram divinas.
+
+@ligacao
+Segue-se: E, olhando para o céu, gemeu, e disse: Éfeta, que é: Abre-te.
+
+@trecho Beda | cap. 31, a partir do meio
+Olhou, de fato, para o céu, para ensinar que dali se deve buscar a fala para os mudos, dali o ouvido para os surdos, dali o remédio para todos os enfermos. Gemeu, porém, não porque lhe fosse necessário pedir algo ao Pai com gemido, ele que, com o Pai, dá tudo aos que pedem, mas para nos dar exemplos de gemer, quando, pelos nossos erros, ou pelos dos nossos próximos, invocamos os auxílios da piedade do alto.
+
+@trecho Crisóstomo
+Ao mesmo tempo também gemeu, tomando em si mesmo a nossa causa, e compadecido da natureza humana, vendo a miséria em que o gênero humano caíra.
+
+@trecho Beda | cap. 31, a partir do meio
+O que, porém, diz, Éfeta, isto é, Abre-te, refere-se propriamente às orelhas: as orelhas, com efeito, deviam ser abertas para ouvir, a língua, porém, para poder falar, devia ser solta das ataduras da sua lentidão: por isso se segue: E logo se abriram as suas orelhas, e foi solto o laço da sua língua, e falava corretamente: onde as duas naturezas do único e mesmo Cristo se distinguem manifestamente. Olhando, de fato, para o céu, gemeu como homem que suplica a Deus, mas logo, com uma só palavra, curou como quem é poderoso pela majestade divina.
+
+@ligacao
+Segue-se: E mandou-lhes que a ninguém o dissessem.
+
+@trecho Jerônimo | Mc 7, perto do fim do Comentário
+Com isto ensinou que não se deve gloriar nos milagres; mas na cruz e na humilhação.
+
+@trecho Crisóstomo
+Mandou também ocultar o milagre, para não inflamar antes do tempo os judeus a cometer o homicídio por inveja.
+
+@trecho Jerônimo | no fim do Comentário ao cap. 7 de Marcos
+Uma cidade posta sobre um monte, vista por todos os lados, não pode esconder-se e a humildade sempre precede a glória: por isso se segue: Quanto mais, porém, lhes mandava, tanto mais ainda pregavam.
+
+@trecho Teofilato | no fim do Comentário
+Aprendemos, porém, daqui que, quando concedemos benefícios a alguém, de modo nenhum devemos buscar aplausos e louvores; quando, porém, recebemos benefícios, devemos pregar e louvar os benfeitores, ainda que não queiram.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 4, cap. 4
+Se, porém, sabia que eles (como aquele que tinha conhecidas as vontades dos homens, presentes e futuras; pregariam tanto mais, quanto mais lhes mandava que não pregassem; com que fim mandava isto; senão porque queria mostrar aos preguiçosos com quanta maior alegria, com quanto maior fervor devem pregá-lo aqueles a quem manda que preguem, quando aqueles que eram proibidos não podiam calar-se. Da pregação, porém, dos que foram salvos por Cristo, crescia a admiração das multidões e a confissão dos benefícios de Cristo: por isso se segue: E tanto mais se admiravam, dizendo: Tudo fez bem, isto, a saber, fez os surdos ouvir: e os mudos falar.
+
+@trecho Jerônimo | sobre: E, saindo de novo das regiões
+Misticamente, porém, Tiro interpreta-se angústia, e significa a Judeia, à qual o Senhor diz em Is 28: “O leito foi estreitado;” dela se afasta para outras nações. Sidom interpreta-se caça. A fera indômita, porém, é a nossa nação, e o mar, que é a volubilidade ondulante. Pelo meio das regiões da Decápole, porém, que se interpreta mandamentos do decálogo, o Salvador veio para salvar os gentios. O gênero humano, porém, por muitos membros, como um só homem consumido por variada peste, é enumerado no protoplasto: cega-se quando viu mal, torna-se surdo quando ouve, emudece quando fala. Rogam-lhe, porém, que lhe imponha a mão, porque muitos justos e patriarcas desejavam e esperavam que o Senhor viria a encarnar-se.
+
+@trecho Beda | cap. 31 sobre Marcos
+Ou então, surdo e mudo é aquele que nem tem ouvidos para ouvir as palavras de Deus, nem abre a boca para falar; os quais é necessário que aqueles que já aprenderam a falar e a ouvir as divinas palavras ofereçam ao Senhor para serem curados.
+
+@trecho Jerônimo
+Conduzido à parte, porém, sempre longe dos pensamentos turbulentos, dos atos desordenados e dos discursos incompostos, é aquele que merece ser curado. Os dedos, porém, que se metem nas orelhas, são as palavras ou os dons do Espírito, do qual se diz em Ex 8: “Este é o dedo de Deus.” A saliva, porém, é a sabedoria divina, que solta o laço dos lábios do gênero humano, para que diga: “Creio em Deus Pai todo-poderoso,” e o resto. Olhando, porém, para o céu, gemeu, isto é, ensinou-nos a gemer, e a elevar ao céu os tesouros do nosso coração: porque pelo gemido da compunção íntima se purgam as frivolidades da alegria da carne. Abriram-se, porém, as orelhas para os hinos, cânticos e salmos. Soltou a língua, para que profira uma boa palavra, que nem os açoites podem conter.

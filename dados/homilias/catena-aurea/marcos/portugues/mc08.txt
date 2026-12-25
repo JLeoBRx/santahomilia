@@ -1,0 +1,319 @@
+@capitulo 8 | Parma p. 380–386
+@lingua pt-BR
+@original latim/mc08.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 3, 2026-12-24); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/mc08.json
+
+@secao 1 | Vulgata Mc 8,1-9 | atual Mc 8,1-9 | Parma p. 380 (Evangelho), p. 380–382 (comentário)
+@evangelho
+Naqueles dias, estando de novo com Jesus uma grande multidão, e não tendo o que comer, convocados os discípulos, disse-lhes: Tenho compaixão da multidão: porque eis que já há três dias me aguardam, e não têm o que comer. E se os despedir em jejum para a sua casa, desfalecerão no caminho: pois alguns deles vieram de longe. E os seus discípulos responderam-lhe: De onde poderá alguém saciá-los de pães aqui no deserto? E interrogou-os: Quantos pães tendes? Eles disseram: Sete. E mandou à multidão que se assentasse sobre a terra: e, tomando os sete pães, dando graças, partiu-os, e dava-os aos seus discípulos para que os pusessem diante deles; e puseram-nos diante da multidão. E tinham poucos peixinhos; e também estes abençoou, e mandou pôr diante. E comeram, e ficaram saciados: e levantaram o que sobrara dos pedaços, sete cestas: eram, porém, os que tinham comido cerca de quatro mil: e despediu-os.
+
+@trecho Teofilato | no início do Comentário ao cap. 8 de Marcos
+Depois que o Senhor realizara acima o milagre da multiplicação dos pães, agora, de novo, tendo ocasião conveniente, leva a operar um milagre semelhante: por isso se diz: Naqueles dias, estando de novo com Jesus uma multidão, e não tendo o que comer, convocados os discípulos, disse-lhes. Tenho compaixão da multidão: porque eis que já há três dias me aguardam, e não têm o que comer. Com efeito, nem sempre fazia milagres a respeito de alimentos, para que não o seguissem por causa do próprio alimento. E agora, portanto, não teria feito este milagre, senão porque via iminente um perigo para as multidões: por isso se segue: E se os despedir em jejum para a sua casa, desfalecerão no caminho: pois alguns deles vieram de longe.
+
+@trecho Beda | cap. 32, sobre o passo: Tenho compaixão
+Por que aguardam três dias os que vêm de longe: Mateus diz mais plenamente assim, no cap. 15: “E, subindo ao monte, sentava-se; e aproximaram-se dele multidões numerosas, trazendo muitos enfermos, e lançaram-nos a seus pés, e ele os curou.”
+
+@trecho Teofilato | Mc 8, no início do Comentário
+Os discípulos ainda não entendiam, nem criam no seu poder por causa dos milagres anteriores: por isso se segue: E os seus discípulos responderam-lhe: De onde poderá alguém saciá-los de pães aqui no deserto? O próprio Senhor, porém, não os censura, instruindo-nos com isto que não devemos irar-nos gravemente com os ignorantes e os que não entendem, mas compadecer-nos da sua ignorância: por isso se segue: E interrogou-os: Quantos pães tendes? Eles disseram: Sete.
+
+@trecho Remígio | sobre Mateus
+Não interrogou porque ignorasse quantos tinham; mas para que, enquanto eles respondem, Sete, quanto menos fossem, tanto mais se divulgasse o milagre, e se tornasse mais notório. Segue-se: E mandou à multidão que se assentasse sobre a terra. Na refeição anterior diz-se que se assentaram sobre o feno; aqui, porém, sobre a terra. Segue-se: E, tomando os sete pães, dando graças, partiu-os. Ao dar graças, deixou-nos exemplo de que por todos os dons que nos foram concedidos do céu lhe rendamos graças. E deve-se notar que o Senhor não deu os pães à multidão, mas aos discípulos, e os discípulos deram-nos às multidões: segue-se, com efeito: E deu-os aos seus discípulos para que os pusessem diante deles; e puseram-nos diante da multidão. Não só os pães, mas também os peixinhos, abençoando, mandou pôr diante: segue-se, com efeito: E tinha poucos peixinhos; e também estes abençoou, e mandou pôr diante. E comeram, e ficaram saciados.
+
+@trecho Beda | cap. 32 sobre Marcos, no início
+Nesta leitura, pois, deve-se considerar, no único e mesmo Redentor nosso, a operação distinta da divindade e da humanidade, e o erro de Êutiques, que presume ensinar como doutrina uma só operação em Cristo, erro que deve ser expulso para longe das regiões cristãs. Quem, com efeito, não vê que o ter o Senhor compaixão da multidão é afeto e compaixão da fragilidade humana? Que, porém, tenha saciado quatro mil homens com sete pães e poucos peixinhos, é obra do poder divino.
+
+@ligacao
+Segue-se: E levantaram o que sobrara dos pedaços, sete cestas.
+
+@trecho Teofilato | Mc 8, sobre: Levantaram sete cestas
+As multidões, comendo e saciadas, não levam consigo as sobras dos pães, mas os próprios discípulos as levantaram, como também antes os cestos: no que, segundo a história, aprendemos que convém nos contentarmos com o que basta, e não buscar mais. Depois descreve-se o número dos que comiam quando se diz: Eram, porém, os que tinham comido cerca de quatro mil: e despediu-os. Onde se deve considerar que Cristo não despede ninguém em jejum: quer, com efeito, que todos sejam nutridos pela sua graça.
+
+@trecho Beda | cap. 32, pouco depois do início
+Nisto, porém, difere tipicamente esta refeição daquela dos cinco pães e dos dois peixes: que ali foi significada a letra do antigo testamento, cheia de graça espiritual; aqui, porém, foram mostradas a verdade e a graça do novo testamento, a serem ministradas aos fiéis. A multidão aguarda o Senhor por três dias por causa da cura dos enfermos, como narra Mateus, quando os eleitos, na fé da santa Trindade, suplicam pelos pecados com instância perseverante. Ou porque se convertem ao Senhor pela obra, pela palavra e pelo pensamento.
+
+@trecho Teofilato | Mc 8, não longe do início
+Ou então, pelos que esperam por três dias, significa os batizados. O batismo, com efeito, chama-se iluminação, e realiza-se com tripla imersão.
+
+@trecho Gregório | Morais, liv. 1 (cap. 9, sobre: “E os seus filhos iam, e faziam banquetes:” cap. 8, nos exemplares novos)
+Não quer, porém, despedi-los em jejum, para que não desfaleçam no caminho: convém, com efeito, que na pregação recebam a palavra de consolação, para que, permanecendo em jejum do alimento da verdade, não sucumbam no trabalho desta vida.
+
+@trecho Ambrósio | sobre Lucas
+O Senhor, que é bom, exige, de fato, os esforços, fornece as forças, não quer despedi-los em jejum, para que não desfaleçam no caminho; isto é, ou no curso desta vida, ou antes que cheguem à cabeça do caminho, a saber, ao Pai, e entendam que Cristo é do Pai: para que, porventura, ao receberem que nasceu da Virgem, não comecem a estimar, não o poder de Deus, mas o do homem. Divide, pois, os alimentos o Senhor Jesus, e ele de fato quer dar a todos, não nega a ninguém, é o dispensador de todos; mas, enquanto ele parte os pães, para dar aos discípulos: se tu não estenderes as tuas mãos para receber para ti os alimentos, desfalecerás no caminho, e não poderás lançar a culpa naquele que tem compaixão e divide.
+
+@trecho Beda | cap. 32, sobre: Alguns deles vieram de longe
+Os que, porém, depois dos delitos da carne, depois dos furtos, violências e homicídios voltam à penitência, vêm ao Senhor de longe. Quanto mais, com efeito, cada um errou em obra má, tanto mais se afastou de Deus onipotente; e os que creem, vindos dos gentios, vieram de longe a Cristo; os judeus, porém, de perto, que eram instruídos pelas letras da Lei e dos profetas a partir dele. Acima, porém, na refeição dos cinco pães, a multidão assentava-se sobre o feno verde, aqui, porém, sobre a terra: porque pela Escritura da Lei somos mandados a reprimir os desejos da carne; no novo testamento, porém, é-nos prescrito deixar a própria terra e os bens temporais.
+
+@trecho Teofilato | um tanto depois do início do Comentário ao cap. 8
+Os sete pães, porém, são os discursos espirituais: pois o número setenário é significativo do Espírito Santo, que tudo aperfeiçoa: no número setenário, com efeito, dos dias a nossa vida se aperfeiçoa.
+
+@trecho Jerônimo | no início do Comentário ao cap. 8 de Marcos
+Ou então, os sete pães são os dons do Espírito Santo, os pedaços dos pães são os entendimentos místicos desta semana.
+
+@trecho Beda | cap. 32, a partir do meio dele
+Que o Senhor tenha partido os pães significa a abertura dos sacramentos; que tenha dado graças, mostra quanto se alegra com a salvação do gênero humano; que tenha dado os pães aos discípulos para que os pusessem diante da multidão, significa que concedeu aos apóstolos os dons espirituais da ciência, e quis que por meio do ministério deles se distribuíssem à sua Igreja os alimentos da vida.
+
+@trecho Jerônimo | Mc 8, pouco depois do início do Comentário
+Os peixinhos abençoados são os livros do novo testamento, pois o Senhor ressuscitando pede uma parte de peixe assado: ou nos peixinhos entendemos os santos, cuja Escritura do novo testamento contém a fé, a vida e as paixões; os quais, arrancados às ondas turbulentas deste século, deram-nos, com o seu exemplo, uma refeição interior.
+
+@trecho Beda | cap. 32
+O que, porém, sobrou às multidões saciadas, os apóstolos o levantam: porque os preceitos mais altos de perfeição, que a multidão não consegue alcançar, pertencem àqueles que transcendem o modo de vida comum do povo de Deus; e, contudo, diz-se que a multidão se saciou: porque, embora não possam deixar os seus bens, nem cumprir o que se diz das virgens; contudo, ouvindo os mandamentos da Lei de Deus, chegam à vida eterna.
+
+@trecho Jerônimo | pouco depois do início do Comentário ao cap. 13 de Marcos
+As sete cestas, porém, são as sete Igrejas, os quatro mil são o ano do novo testamento, com as quatro estações. Também com razão são quatro mil, para que, pelo próprio número, ensinassem terem sido apascentados com alimentos evangélicos.
+
+@trecho Teofilato | al., a partir do início do Comentário ao cap. 8 de Marcos
+Ou então, são quatro mil, isto é, aperfeiçoados pelas quatro virtudes; e por isso, como mais fortes, comendo mais, deixaram menos. Neste milagre, com efeito, sobram sete cestas, no milagre dos cinco pães, doze cestos: porque eram cinco mil, isto é, servindo aos cinco sentidos, e por isso não puderam comer, mas se contentaram com pouco: por isso superabundam muitas sobras dos pedaços.
+
+@secao 2 | Vulgata Mc 8,10-21 | atual Mc 8,10-21 | Parma p. 380 (Evangelho), p. 382–383 (comentário)
+@evangelho
+E logo, subindo à barca com os seus discípulos, veio às partes de Dalmanuta. E saíram os fariseus, e começaram a discutir com ele, pedindo-lhe um sinal do céu, tentando-o. E, gemendo no espírito, disse: Por que pede esta geração um sinal? Em verdade vos digo: se se der a esta geração um sinal. E, deixando-os, subiu de novo à barca, e foi para o outro lado do estreito. E esqueceram-se de tomar pão, e não tinham consigo na barca senão um só pão. E recomendava-lhes, dizendo: Vede e guardai-vos do fermento dos fariseus e do fermento de Herodes. E pensavam entre si, dizendo: Que não temos pães. Tendo-o conhecido, disse-lhes Jesus: Por que pensais que não tendes pães? Ainda não conheceis, nem entendeis? Ainda tendes cego o vosso coração? Tendo olhos, não vedes, e tendo ouvidos, não ouvis? Nem vos lembrais de quando parti os cinco pães para os cinco mil, e quantos cestos cheios de pedaços levantastes? Dizem-lhe: Doze. Quando também os sete pães para os quatro mil, quantas cestas de pedaços levantastes? E dizem-lhe: Sete. E dizia-lhes: Como ainda não entendeis?
+
+@trecho Teofilato | sobre: E logo entrou na barca
+Depois que o Senhor operou o milagre dos pães, retira-se logo para outro lugar, para que, por causa do milagre, as multidões não o prendessem, para o fazerem rei: por isso se diz: E logo, subindo à barca com os seus discípulos, veio às partes de Dalmanuta.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 51
+Em Mateus, porém, cap. 16, lê-se que “veio às regiões de Magedã:” Não se deve, porém, duvidar de que seja o mesmo lugar sob ambos os nomes: pois muitos códices, também segundo Marcos, não têm senão Magedã.
+
+@ligacao
+Segue-se: E saíram os fariseus, e começaram a discutir com ele, pedindo-lhe um sinal do céu, tentando-o.
+
+@trecho Beda | cap. 33, pouco depois do início
+Os fariseus, pois, pedem um sinal do céu, para que aquele que saciou muitos milhares de homens, pela segunda vez, com poucos pães, agora, à maneira de Moisés, enviado o maná do céu e disperso por toda parte, reanime todo o povo no último tempo: o que perguntam no Evangelho de João, dizendo no cap. 6: “Que sinal fazes, para que vejamos e creiamos em ti? Nossos pais comeram o maná no deserto, como está escrito: Deu-lhes a comer o pão do céu.”
+
+@trecho Teofilato | Mc 8, sobre: Pedindo um sinal
+Ou então, pedem um sinal do céu, a saber, que fizesse parar o sol e a lua, pedisse granizo e mudasse o ar. Acreditavam, com efeito, que não podia fazer sinais do céu, mas que só em Belzebu podia fazer sinal na terra.
+
+@trecho Beda | cap. 33
+Assim como, porém, estando para saciar acima a multidão que crê, dava graças, assim agora, por causa do pedido estulto dos fariseus, geme: porque, levando consigo os afetos da natureza humana, assim como se alegra com a salvação dos homens, assim também se aflige pelos erros deles: por isso se segue: E, gemendo no espírito, disse: Por que pede esta geração um sinal? Em verdade vos digo: se se der a esta geração um sinal; isto é, não se dará, segundo aquilo do Salmo 88: “Uma vez jurei no meu santo, se mentir a Davi” isto é, não mentirei a Davi.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 51
+Não perturbe, porém, que Marcos não diz que se respondeu aos que pediam um sinal do céu o mesmo que Mateus sobre Jonas; mas diz que o Senhor respondeu: Não se dará sinal a ela: deve-se entender, com efeito, tal qual pediam, isto é, do céu. Omitiu, porém, dizer de Jonas, o que Mateus mencionou.
+
+@trecho Teofilato | no lugar citado
+Por isso, porém, o Senhor não os atende, porque outro é o tempo dos sinais celestes, a saber, o tempo da segunda vinda, quando as potências dos céus serão abaladas, e a lua não dará a sua luz. No tempo, porém, da primeira vinda não acontecem tais coisas, mas tudo é cheio de mansidão.
+
+@trecho Beda | cap. 33, antes do meio
+Também não se devia dar sinal celeste à geração dos que tentavam o Senhor. Mas à geração dos que buscam o Senhor mostrou um sinal do céu, quando, à vista dos apóstolos, subiu ao céu.
+
+@ligacao
+Segue-se: E, deixando-os, subiu de novo à barca, e foi para o outro lado do estreito.
+
+@trecho Teofilato | sobre o passo: E, tendo-os deixado
+O Senhor, de fato, deixa os fariseus como incorrigíveis: pois onde há esperança de correção, aí se deve demorar; onde, porém, o mal é incorrigível, dali se deve retirar.
+
+@ligacao
+Segue-se: E esqueceram-se de tomar pão, e não tinham consigo na barca senão um só pão.
+
+@trecho Beda | cap. 33, no meio
+Pergunta alguém: Como não tinham pães os que, cheias as sete cestas, subiram logo à barquinha? Mas a Escritura testemunha que se esqueceram de os levar consigo: o que é indício de quão pouco cuidado da carne tinham nas demais coisas aqueles a quem a própria necessidade de reparar o corpo saíra da mente pela atenção ao acompanhamento do Senhor.
+
+@trecho Teofilato | sobre: Esqueceram-se de tomar pães
+Por dispensação também os discípulos se esqueceram de tomar pães, para que, repreendidos por Cristo, se tornassem melhores, e chegassem ao conhecimento do poder de Cristo: segue-se, com efeito: E recomendava-lhes, dizendo: Vede, e guardai-vos do fermento dos fariseus e do fermento de Herodes.
+
+@trecho Crisóstomo
+Mateus diz no cap. 16: “Do fermento dos fariseus e dos saduceus;” Lucas, porém, no cap. 12, só dos fariseus. Três, pois, nomeiam os fariseus, como principais; Mateus e Marcos, porém, repartiram entre si os secundários. Convenientemente, porém, Marcos pôs o de Herodes, como que deixados por Mateus os herodianos para suplemento da sua narração. Dizendo isto, porém, vai conduzindo pouco a pouco os discípulos ao entendimento e à fé.
+
+@trecho Teofilato | sobre: Guardai-vos do fermento dos fariseus
+Chama fermento dos fariseus e dos herodianos à doutrina deles, como danosa e corruptora e cheia de velha malícia. Os herodianos, com efeito, eram doutores que diziam que Herodes era o Cristo.
+
+@trecho Beda | cap. 33 sobre Marcos, a partir do meio dele
+Ou então, o fermento dos fariseus é pospor os decretos da Lei divina às tradições dos homens, pregar a Lei com palavras e combatê-la com obras; tentar o Senhor, não crer na sua doutrina ou nas suas obras. O fermento de Herodes, porém, é o adultério, o homicídio, a temeridade de jurar, a simulação de religião e o ódio a Cristo e ao seu precursor.
+
+@trecho Teofilato | pouco antes do meio do Comentário
+Os próprios discípulos, porém, julgaram que o Senhor falara do fermento dos pães: por isso se segue: E pensavam entre si, dizendo: Que não temos pães. Isto, porém, diziam como quem não entende o poder de Cristo, de que podia fazer pães do que não existe: por isso o Senhor os repreende: segue-se, com efeito: Tendo-o conhecido, Jesus disse-lhes: Por que pensais que não tendes pães?
+
+@trecho Beda | cap. 33, não longe do fim
+Por ocasião, porém, do preceito que o Salvador dera, dizendo: Guardai-vos do fermento dos fariseus e do fermento de Herodes: ensina-lhes o que significam os cinco pães e os sete, dos quais acrescenta: Nem vos lembrais de quando parti os cinco pães? etc. Se, com efeito, o fermento mencionado significasse tradições perversas; por que os alimentos com que foi nutrido o povo de Deus não significariam a verdadeira doutrina?
+
+@secao 3 | Vulgata Mc 8,22-26 | atual Mc 8,22-26 | Parma p. 380 (Evangelho), p. 383 (comentário)
+@evangelho
+E vêm a Betsaida, e trazem-lhe um cego, e rogavam-lhe que o tocasse. E, tomando a mão do cego, levou-o para fora da aldeia, e, cuspindo-lhe nos olhos, impostas as suas mãos, perguntou-lhe se via alguma coisa. E, olhando, disse: Vejo homens como árvores que andam. Depois, de novo pôs as mãos sobre os olhos dele; e começou a ver, e foi restabelecido, de modo que via tudo claramente. E enviou-o para a sua casa, dizendo: Vai para a tua casa, e se entrares na aldeia, não o digas a ninguém.
+
+@trecho Glosa
+Depois da refeição das multidões, o evangelista acrescenta a iluminação do cego, dizendo: E vêm a Betsaida e trazem-lhe um cego, e rogavam-lhe que o tocasse.
+
+@trecho Beda | cap. 34, no início
+Sabendo que o toque do Senhor, assim como podia limpar o leproso, podia iluminar o cego.
+
+@ligacao
+Segue-se: E, tomando a mão do cego, levou-o para fora da aldeia.
+
+@trecho Teofilato | pouco antes do meio do Comentário
+Parece, com efeito, que Betsaida estava infectada de muita infidelidade: por isso o Senhor a repreende em Mt 11: “Ai de ti, Betsaida: porque se em Tiro e em Sidom se tivessem feito os milagres que se fizeram em vós, há muito tempo teriam feito penitência em pano de saco e cinza.” Nesta, pois, leva para fora da aldeia o cego que lhe fora trazido: não era, com efeito, verdadeira a fé dos que o traziam.
+
+@ligacao
+Segue-se: E, cuspindo-lhe nos olhos, impostas as suas mãos, perguntou-lhe se via alguma coisa.
+
+@trecho Crisóstomo
+Cospe, de fato, e impõe as mãos ao cego, querendo mostrar que a palavra divina, unida à operação, aproveita admiravelmente. A mão, com efeito, é demonstrativa da operação, a saliva, porém, do discurso proferido pela boca. Pergunta, porém, se via alguma coisa; o que não fez com os outros curados, significando que, por causa da fé imperfeita dos que o traziam e do próprio cego, os olhos dele não estavam totalmente abertos: por isso se segue: E, olhando, disse: Vejo homens como árvores que andam. Porque, com efeito, estava ainda retido na infidelidade, declarava ver obscuramente os homens.
+
+@trecho Beda | cap. 34, a partir do meio
+Vendo, de fato, a forma dos corpos entre sombras, mas, estando a vista ainda turva, sem poder discernir nenhum traço dos membros, tal como costumam aparecer as árvores densas aos que olham de longe, ou na luz noturna; de modo que não se pode facilmente discernir se é árvore ou homem.
+
+@trecho Teofilato | perto do meio do Comentário
+Por isso, porém, não o faz ver logo perfeitamente, mas em parte, porque não tinha fé perfeita: pois a cura se dá segundo a fé.
+
+@trecho Crisóstomo
+Conduz-o, porém, do início do sentido restituído à apreensão da fé; e assim o fez ver perfeitamente: por isso se segue: Depois, de novo pôs as mãos sobre os olhos dele e começou a ver. E depois acrescenta: E foi restabelecido, de modo que via tudo claramente; curado, a saber, no sentido e no entendimento perfeitamente.
+
+@ligacao
+Segue-se: Enviou-o para a sua casa, dizendo: Vai para a tua casa; e se entrares na aldeia, não o digas a ninguém.
+
+@trecho Teofilato | no lugar citado
+Isto, de fato, lhe ordenou, porque eram infiéis, como se disse, para que não fosse porventura prejudicado por eles na alma, e eles, não crendo, não incorressem em crime mais grave.
+
+@trecho Beda | sobre Lucas (cap. 34, no fim)
+Ou então, deu exemplo aos seus para que, dos milagres que fazem, não busquem o favor do vulgo. Misticamente, porém, Betsaida é interpretada casa do vale, isto é, o mundo, que é vale de lágrimas. Trazem, porém, ao Senhor o cego; isto é, aquele que não vê o que foi, o que é e o que será. Rogam-lhe que o tocasse. Quem, com efeito, é o que é tocado, senão o que é compungido?
+
+@trecho Beda | cap. 34, entre o início e o meio
+O Senhor, com efeito, toca-nos quando ilumina a mente com o sopro do seu espírito, e nos inflama ao conhecimento da nossa própria fraqueza e ao zelo da boa ação. Tomou a mão do cego, para o confortar à execução da boa obra.
+
+@trecho Jerônimo
+E levou-o para fora da aldeia, isto é, da vizinhança dos males. Cuspiu, porém, nos olhos dele, para que vejam a vontade do Senhor pelo sopro do Espírito Santo. Impostas, porém, as mãos, pergunta-lhe se via: porque pelas obras do Senhor se vê a sua majestade.
+
+@trecho Beda | cap. 34, perto do meio
+Ou então, cuspindo nos olhos do cego, impõe as suas mãos para que veja: porque limpou dele a cegueira do gênero humano por dons invisíveis e pelos sacramentos da humanidade assumida. A saliva também, que procede da cabeça do homem, designa a graça do Espírito Santo. Mas aquele que podia curar de uma só vez todo com uma só palavra, cura-o aos poucos, para mostrar a grandeza da cegueira humana, que dificilmente e como que por degraus volta à luz: e indica-nos a sua graça, pela qual ajuda cada incremento de perfeição. Quem quer que esteja tão oprimido pela obscuridade de longo tempo, que não saiba discernir entre o bem e o mal, vê os homens que andam como se fossem árvores, porque vê os atos da multidão sem a luz do discernimento.
+
+@trecho Jerônimo | sobre: E, olhando, disse
+Ou então, vê os homens como árvores, porque julga todos os homens superiores a si. De novo, porém, pôs as mãos sobre os olhos dele, para que visse claramente tudo; isto é, pelas obras visíveis entendesse também o que o olho não viu, e contemplasse com o olho do coração limpo o estado claro da sua alma depois da ferrugem do pecado. Enviou-o para a sua casa, isto é, para o seu coração, para que visse o que antes não viu. O homem, com efeito, desesperando da salvação, não julga poder de modo algum o que o iluminado pode realizar.
+
+@trecho Teofilato | perto do meio do Comentário
+Ou então, depois que o curou, envia-o para casa: pois a casa de cada um de nós é o céu, e as moradas que há nele.
+
+@trecho Jerônimo | sobre: E se entrares na aldeia
+Diz-lhe, porém: E se entrares na aldeia, não o digas a ninguém; isto é, aos vizinhos narra sempre a tua cegueira, não o poder.
+
+@secao 4 | Vulgata Mc 8,27-33 | atual Mc 8,27-33 | Parma p. 380 (Evangelho), p. 383–384 (comentário)
+@evangelho
+E entrou Jesus, e os seus discípulos, nos povoados de Cesareia de Filipe; e no caminho interrogava os seus discípulos, dizendo-lhes: Quem dizem os homens que eu sou? Eles responderam-lhe, dizendo: Uns, João Batista, outros, Elias, outros, porém, como um dos profetas. Então diz-lhes: E vós, quem dizeis que eu sou? Respondendo, Pedro disse-lhe: Tu és o Cristo. E ameaçou-os, para que a ninguém falassem dele. E começou a ensiná-los que convém que o Filho do homem padeça muito, e seja reprovado pelos anciãos, e pelos sumos sacerdotes e escribas, e seja morto, e depois de três dias ressuscite: e dizia a palavra abertamente. E Pedro, tomando-o, começou a repreendê-lo: Senhor, sê-te propício: pois isto não será. Ele, voltando-se e vendo os seus discípulos, ameaçou Pedro, dizendo: Vai para trás de mim, satanás, porque não pensas as coisas que são de Deus, mas as que são dos homens.
+
+@trecho Teofilato | pouco depois do meio do Comentário
+Depois que levou os seus discípulos para longe dos judeus, então interroga sobre si mesmo, para que, não temendo os judeus, respondam a verdade; por isso se diz: E entrou Jesus, e os seus discípulos, no povoado de Cesareia de Filipe.
+
+@trecho Jerônimo | sobre Mateus, cap. 16
+Este Filipe foi irmão de Herodes, do qual falamos acima, que, em honra de Tibério César, chamou Cesareia de Filipe, que agora se chama Paneas.
+
+@ligacao
+Segue-se: E no caminho interrogava os seus discípulos, dizendo-lhes: Quem dizem os homens que eu sou?
+
+@trecho Crisóstomo
+Interroga sabendo, de fato, porque convinha que os discípulos o louvassem alguma vez melhor do que as multidões.
+
+@trecho Beda | cap. 35, no início
+Por isso interroga primeiro a opinião dos homens, a fim de explorar a fé dos discípulos, para que a confissão deles não parecesse confirmada pela opinião do vulgo.
+
+@ligacao
+Segue-se: Eles responderam-lhe, dizendo: Uns, João Batista, outros, Elias, outros, porém, como um dos profetas.
+
+@trecho Teofilato | Mc 8, a partir do meio
+Muitos, com efeito, julgavam que João ressuscitara dos mortos, como também Herodes acreditava, e que após a sua ressurreição tinha operado milagres. Depois, porém, que vai investigar deles a suspeita dos outros, interroga-os a respeito do que se tem na mente deles sobre isto: por isso se segue: Então diz-lhes: E vós, quem dizeis que eu sou?
+
+@trecho Crisóstomo | hom. 55 sobre Mateus, sobre o passo: “E vós, quem dizeis que eu sou?”
+Pelo próprio modo da interrogação, leva-os a um entendimento maior, a estimar algo maior a respeito dele, para que não concordem com as multidões. Que, porém, o cume dos discípulos, a boca dos apóstolos, tenha respondido, interrogados todos, manifesta-se quando se acrescenta: Respondendo, Pedro disse-lhe: Tu és o Cristo.
+
+@trecho Teofilato | Mc 8, a partir do meio dele
+Confessa, de fato, que ele é o Cristo anunciado pelos profetas. Mas o que o Senhor respondeu à confissão de Pedro, e como o beatificou, o evangelista Marcos passa por alto, para que, narrando tais coisas, não parecesse conceder um favor a Pedro, seu mestre; Mateus, porém, trata disto claramente.
+
+@trecho Orígenes | sobre Mateus (tratado 1 sobre Mateus, a partir do meio)
+Ou então, porque Marcos e Lucas escreveram que Pedro, respondendo, disse: Tu és o Cristo, não acrescentando o que está posto em Mateus: “Filho de Deus vivo;” por isso não escreveram a bem-aventurança referida à confissão.
+
+@ligacao
+Segue-se: E ameaçou-os, para que a ninguém falassem dele:
+
+@trecho Teofilato | a partir do meio do Comentário
+Queria, com efeito, ocultar por ora a sua glória, para que muitos não se escandalizassem dele e merecessem pena maior.
+
+@trecho Crisóstomo
+Ou então, para que, consumado o escândalo da cruz, fixe pura a fé na mente deles: antes, com efeito, de perfeita a paixão, perto da ascensão disse-lhes em Mt 28: “Ide, ensinai todas as gentes.”
+
+@trecho Teofilato | Mc 8, a partir do meio do Comentário
+Depois, porém, que o Senhor aceitou a confissão dos discípulos que diziam que era verdadeiro Deus, então revela-lhes o mistério da cruz: por isso se segue: E começou a ensiná-los que convém que o Filho do homem padeça muito, e seja reprovado pelos anciãos, e pelos sumos sacerdotes, e pelos escribas, e seja morto, e depois de três dias ressuscite e dizia a palavra abertamente, a saber, da paixão futura. Os discípulos, porém, não entendiam a ordem da verdade, nem podiam compreender a ressurreição; mas julgavam melhor que ele não padecesse.
+
+@trecho Crisóstomo
+Predissera-lhes, contudo, isto o Senhor, por esta ocasião, para mostrar que, depois da cruz e da ressurreição, convinha que Cristo fosse pregado por testemunhas. De novo Pedro, sendo fervoroso, só assume a audácia de discutir isto: por isso se segue: E Pedro, tomando-o, começou a repreendê-lo: Senhor, sê-te propício: pois isto não será.
+
+@trecho Beda | cap. 35
+Disse, porém, isto com afeto de quem ama e deseja; como se dissesse: Isto não pode acontecer, e os meus ouvidos não aceitam que o Filho de Deus deva ser morto.
+
+@trecho Crisóstomo | hom. 55 sobre Mateus, sobre o passo: “Sê-te propício”
+Que é, porém, isto, que Pedro, que alcançara a revelação do Pai, tenha caído tão depressa e se tenha tornado instável? Mas dizemos que não é de admirar que ignorasse isto quem não recebera a revelação sobre a paixão. Que Cristo era o Filho de Deus vivo, aprendera-o por revelação; o mistério, porém, da cruz e da ressurreição ainda não lhe fora revelado. Ele, porém, mostrando que lhe convinha ir à paixão, repreendeu Pedro: por isso se segue: Ele, voltando-se e vendo os seus discípulos, ameaçou Pedro, dizendo: Vai para trás de mim, satanás.
+
+@trecho Teofilato | sobre o passo: Vai-te para trás de mim, satanás
+O Senhor, com efeito, querendo mostrar que a sua paixão devia acontecer pela salvação dos homens, e que só satanás não queria que Cristo padecesse, para que não se salvasse o gênero humano. Chamou satanás a Pedro, porque pensava o que é de satanás, não querendo que Cristo padecesse, mas opondo-se a ele; satanás, com efeito, interpreta-se adversário.
+
+@trecho Crisóstomo
+Ao demônio, porém, que o tentava, não disse: Vai atrás de mim, mas a Pedro diz: Vai para trás de mim; isto é, segue-me, e não resistas ao desígnio voluntário da minha paixão.
+
+@ligacao
+Segue-se: Porque não pensas as coisas que são de Deus, mas as dos homens.
+
+@trecho Teofilato | no lugar citado
+Diz que Pedro pensa o que é dos homens, enquanto de certo modo pensava segundo as afeições carnais: Pedro, com efeito, queria que Cristo lhe concedesse repouso, e não fosse crucificado.
+
+@secao 5 | Vulgata Mc 8,34-39 | atual Mc 8,34-9,1 | Parma p. 380 (Evangelho), p. 384–386 (comentário)
+@evangelho
+E, convocada a multidão com os seus discípulos, disse-lhes: Se alguém quer seguir-me, renegue a si mesmo, e tome a sua cruz, e siga-me. Pois quem quiser salvar a sua alma, perdê-la-á; quem, porém, perder a sua alma por mim e pelo Evangelho, salvá-la-á. Pois que aproveitará ao homem se ganhar o mundo inteiro e fizer detrimento da sua alma? Ou que dará o homem em troca da sua alma? Pois quem me tiver confessado, e as minhas palavras, nesta geração adúltera e pecadora, e o Filho do homem o confessará, quando vier na glória de seu Pai com os santos anjos. E dizia-lhes: Em verdade vos digo que há alguns dos que aqui estão que não provarão a morte até que vejam o reino de Deus que vem com poder.
+
+@trecho Beda | cap. 36 sobre Marcos, no início
+Depois que mostrou aos discípulos o mistério da sua paixão e ressurreição, exorta-os, junto com a multidão, a seguir o exemplo da sua paixão: por isso se segue: E, convocada a multidão com os seus discípulos, disse-lhes. Se alguém quer seguir-me, renegue a si mesmo.
+
+@trecho Crisóstomo | hom. 36 sobre Mateus, no início
+Como se dissesse a Pedro: Tu, de fato, repreendes-me que quero sofrer a paixão; eu, porém, digo-te que não só é nocivo impedir-me de padecer; mas nem poderás salvar-te se tu mesmo não morreres. Diz, porém: Se alguém quer seguir-me, como se dissesse: Chamo ao bem, que cada um deve querer; não a coisas más e pesadas, para que sejas forçado. Quem, com efeito, usa de violência, frequentemente impede; quem, porém, deixa o ouvinte em liberdade, atrai-o mais. Alguém, porém, renega a si mesmo quando não tem nenhum cuidado do seu corpo, de modo que, quer seja flagelado, quer padeça algo semelhante, o suporte com paciência.
+
+@trecho Teofilato | sobre: Renegue a si mesmo
+Com efeito, assim como quem renega a outro, a saber, a um irmão ou a um pai, ainda que ele seja ferido e morra, não se compadece nem se condói dele, assim também nós devemos desprezar o nosso corpo, de modo que, se acontecer ser ferido, ou padecer algo semelhante, não nos preocupemos.
+
+@trecho Crisóstomo | hom. 36 sobre Mateus, pouco depois do início
+Não diz, porém, que poupe a si mesmo, mas, o que é mais, que renegue a si mesmo, como se nada tivesse de comum consigo, mas o exponha aos perigos e a respeito deles se disponha como se outro padecesse, e isto é poupar a si mesmo: porque os pais então perdoam aos seus filhos, quando, entregando-os aos mestres, lhes mandam não os poupar. Até onde, porém, convém renegar a si mesmo, mostra-o ao acrescentar: E tome a sua cruz; como se dissesse: Até a morte ignominiosíssima.
+
+@trecho Teofilato | sobre: E tome a sua cruz
+Com efeito, a cruz então parecia ignominiosa, porque nela eram pregados os malfeitores.
+
+@trecho Jerônimo | no fim do Comentário ao cap. 8 de Marcos
+Ou de outro modo. Assim como o piloto perito, prevendo a tempestade na bonança, quer que os seus marinheiros estejam preparados; assim também o Senhor diz: Se alguém quer seguir-me, renegue a si mesmo; isto é, de um faça-se outro.
+
+@trecho Beda | cap. 36, pouco depois do início
+Então, com efeito, renegamos a nós mesmos quando evitamos o que fomos pela velhice, e nos esforçamos pelo que somos chamados pela novidade. A cruz, porém, é tomada quando o corpo é afligido pela abstinência, ou o ânimo é afligido pela compaixão do próximo.
+
+@trecho Teofilato | sobre o passo: E me siga
+Porque, porém, depois da cruz convém que tenhamos outra virtude, acrescentou: E siga-me.
+
+@trecho Crisóstomo | hom. 56 sobre Mateus
+Diz isto, porém, porque acontece que alguém que padece não segue a Cristo, a saber, quando alguém não padece por Cristo: segue, com efeito, a Cristo quem anda atrás dele, quem se conforma com a sua morte, desprezando também os principados e as potestades, sob os quais pecava antes da vinda de Cristo. Segue-se: Pois quem quiser salvar a sua alma, perdê-la-á; quem, porém, perder a sua alma por mim e pelo Evangelho, salvá-la-á: como se dissesse: Isto vos mando, como quem vos poupa: pois quem poupa o seu filho, perde-o; quem, porém, não poupa, salva-o. Convém, pois, que estejamos continuamente preparados para a morte. Se, com efeito, nos combates materiais quem está preparado para a morte é melhor do que os outros, não podendo ninguém ressuscitá-lo depois da morte, muito mais nos combates espirituais, existindo tão grande esperança de ressurreição, que quem põe a sua alma na morte: salva-a.
+
+@trecho Remígio
+A alma, porém, neste lugar deve entender-se como a vida presente, e não a própria substância da alma.
+
+@trecho Crisóstomo | hom. 56, no lugar citado, pouco antes do meio
+Porque, pois, dissera: Quem quiser salvar a sua alma, perdê-la-á: para que ninguém julgue igual esta perdição e aquela salvação, acrescenta: Pois que aproveitará ao homem se ganhar o mundo inteiro e fizer detrimento da sua alma? Ou que troca dará o homem pela sua alma? como se dissesse: Não digas que salvou a sua alma quem fugiu aos perigos da cruz: quando, com efeito, com a sua alma, isto é, esta vida, alguém ganha o orbe da terra, que mais haverá para ele, perecendo a alma? Acaso tem outra alma para dar pela alma? Pelo preço, com efeito, pode alguém trocar uma casa: perdendo, porém, a alma, não pode dar outra alma. Com cautela, porém, diz: Ou que troca dará o homem? Deus, com efeito, pela nossa salvação deu em troca o precioso sangue de Jesus Cristo.
+
+@trecho Beda | cap. 36, a partir do meio
+Ou então, diz isto porque, no tempo da perseguição, deve-se pôr a alma; no tempo da paz, porém, devem-se quebrar os desejos terrenos: o que significa quando diz: Pois que aproveitará ao homem? etc. Muitas vezes, porém, somos impedidos pelo costume do pudor, de modo que não podemos exprimir pela voz a retidão que guardamos na mente; e por isso se acrescenta: Pois quem me tiver confessado, e as minhas palavras, nesta geração adúltera e pecadora, e o Filho do homem o confessará, quando vier na glória de seu Pai com os santos anjos.
+
+@trecho Teofilato | não longe do fim
+Não é, com efeito, suficiente a fé que consiste só na mente, mas o Senhor requer a confissão da boca: santificada, com efeito, a alma pela fé, deve também o corpo ser santificado pela confissão.
+
+@trecho Crisóstomo
+Quem, porém, aprendeu isto, submeteu-se com desejo a confessar a Cristo sem confusão. Diz-se geração adúltera aquela que abandonou o Deus verdadeiro, esposo da alma, e não seguiu a doutrina de Cristo; mas, prostrada aos demônios, recebeu as sementes da impiedade, por isso também se diz pecadora. Quem, pois, entre estes tiver negado o domínio de Cristo e as palavras de Deus reveladas no Evangelho, receberá a pena digna da impiedade, ouvindo na segunda vinda em Mt 7: “Não vos conheço.”
+
+@trecho Teofilato | no lugar citado
+Quem, pois, tiver confessado que o crucificado é o seu Deus, também ele o confessará, não aqui onde Cristo é tido por pobre e miserável, mas na glória e com a multidão dos anjos.
+
+@trecho Gregório | hom. 32 sobre os Evangelhos
+Há, porém, alguns que confessam a Cristo porque veem que todos são cristãos. Não basta, pois, para prova da fé a voz que a profissão de uma coletividade defende contra o pudor. No tempo de paz, pois, há outra coisa, em que somos mostrados a nós mesmos. Muitas vezes receamos ser desprezados pelos próximos, desdenhamos tolerar as injúrias da palavra. Se porventura acontecer uma contenda com o próximo, enrubescemos de dar satisfação primeiro: o coração carnal, com efeito, enquanto busca a glória desta vida, rejeita a humildade.
+
+@trecho Teofilato | no lugar citado
+Porque, porém, falara da sua glória, querendo mostrar que não prometia coisas vãs, acrescenta-se: E dizia-lhes: Em verdade vos digo que há dos que aqui estão que não provarão a morte até que vejam o reino de Deus que vem com poder; como se dissesse: Alguns, isto é, Pedro, Tiago e João, não provarão a morte, até que eu lhes mostre na transfiguração com que glória hei de vir na segunda vinda: não era, com efeito, a transfiguração outra coisa senão o anúncio da segunda vinda, na qual tanto o próprio Cristo como os santos resplandecerão.
+
+@trecho Beda | cap. 36
+Por piedosa providência aconteceu que, provada por um breve momento a contemplação da alegria que sempre permanece, suportassem com mais fortaleza as adversidades.
+
+@trecho Crisóstomo | hom. 57 sobre Mateus
+Não declarou, porém, os nomes dos que haviam de subir, para que os demais discípulos não sofressem algo humano; prediz, porém, para que se tornem mais dóceis em torno de tal contemplação.
+
+@trecho Beda | cap. 37
+Ou então, o reino de Deus presente chama-se a Igreja. Alguns dos discípulos, porém, haviam de viver no Corpo até o ponto de verem a Igreja construída e erguida contra a glória do mundo. Aos discípulos rudes, com efeito, foi preciso prometer algo da vida presente, para que pudessem ser mais robustamente consolidados no futuro.
+
+@trecho Crisóstomo
+Misticamente, porém, a vida é Cristo, a morte, porém, o diabo. Provou a morte, porém, quem se demora nos pecados: ainda todo homem que tem doutrinas boas ou más, prova o pão da morte ou da vida. E de fato é menor mal ver a morte: mal é, porém, prová-la, mas ainda pior segui-la; o pior, porém, é ser submetido a ela.

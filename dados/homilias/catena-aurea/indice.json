@@ -1,0 +1,3163 @@
+{
+ "_leia": [
+  "Índice da Catena Aurea no site, separado do índice das homilias (decisão D2 do registro editorial da Catena). Gerado por ferramentas/homilias/catena/indice_site.mjs; não edite à mão.",
+  "livros.<id>.estado: «previa» (o site só mostra com o endereço ?previa) ou «publicada».",
+  "evangelhos: cada Evangelho de Marcos do índice das leituras (dados/leituras/indice.json), com as seções da Catena que leem ao menos um dos seus versículos, na numeração atual ([capítulo, seção]), se essas seções vão além dele («alem») e os dias em que é lido. Num versículo partido entre duas seções (Mc 6,6 e 15,20), a seção seguinte não o conta.",
+  "capitulos[].secoes[]: o alcance na numeração atual e na da Vulgata, os autores na ordem em que aparecem, o número de trechos e os dias em que a seção aparece."
+ ],
+ "obra": {
+  "titulo": "Catena Aurea",
+  "titulo_latino": "Catena aurea in quatuor Evangelia",
+  "compilador": "Santo Tomás de Aquino",
+  "compilador_titulo": "Presbítero e Doutor da Igreja",
+  "compilador_datas": "1225–1274",
+  "descricao": "Comentário contínuo aos Evangelhos, versículo a versículo, feito de trechos dos Padres latinos e gregos e de glosas, compilados por Santo Tomás de Aquino. O comentário a Mateus foi feito a pedido do papa Urbano IV; os de Marcos, Lucas e João, dedicados ao cardeal Anibaldo, foram concluídos depois da morte do papa (1264).",
+  "metodo": "O texto é a redação de Santo Tomás, e não a citação literal de cada autor. Cada trecho traz o nome do autor; as glosas vêm sob o nome «Glosa». Segundo as cartas dedicatórias, como as resume De Rubeis na advertência impressa na edição de Turim de 1902, Santo Tomás cortou partes dos textos para evitar a prolixidade, mudou a ordem das frases e das palavras para tornar o sentido mais claro e às vezes deu o sentido sem as palavras, sobretudo nas homilias de Crisóstomo, porque a tradução latina que tinha era defeituosa. Na carta dedicatória do comentário a Marcos, ele diz que fez traduzir para o latim exposições dos Doutores gregos.",
+  "autoria": "Os nomes dos autores estão como a Catena os dá, na forma portuguesa. Algumas dessas atribuições são hoje contestadas, e nem todos os autores citados são santos (Orígenes, Teofilato e Eusébio, por exemplo). O projeto não investigou a autoria trecho por trecho.",
+  "evangelho": "O texto do Evangelho no começo de cada seção é o que a Catena comenta (a Vulgata), traduzido do latim pelo projeto. Não é o texto do Lecionário: para as leituras da Missa, a Liturgia Diária da CNBB.",
+  "traducao": {
+   "credito": "Tradução do projeto Santa Homilia, feita do latim com inteligência artificial e conferida com o latim, trecho a trecho; nenhuma tradução portuguesa foi usada como base.",
+   "erros_de_parma": "Os erros de impressão de Parma ficam no texto latino como Parma os imprime; a tradução segue a leitura correta, e cada caso está registrado.",
+   "revisao_humana": "O texto ainda precisa de revisão humana independente."
+  }
+ },
+ "livros": {
+  "marcos": {
+   "titulo": "Evangelho segundo Marcos",
+   "sigla": "Mc",
+   "edicao": "Edição de Parma (Fiaccadori, Opera omnia, tomo 11, série de 1852–1873), conferida com as de Vivès (Paris, 1871, tomo 16) e de Turim (Marietti, 1902, volume 1), nas digitalizações do archive.org.",
+   "criterios": "Critérios e escolhas da tradução: dados/homilias/catena-aurea/marcos/TRADUCAO.md e DIARIO-DA-TRADUCAO.md.",
+   "estado": "publicada",
+   "capitulos": [
+    {
+     "n": 0,
+     "arquivo": "homilias/catena-aurea/marcos/portugues/mc00",
+     "parma": "Parma p. 335–337",
+     "secoes": [],
+     "partes": [
+      "Carta dedicatória",
+      "Prefácio"
+     ]
+    },
+    {
+     "n": 1,
+     "arquivo": "homilias/catena-aurea/marcos/portugues/mc01",
+     "parma": "Parma p. 337–347",
+     "secoes": [
+      {
+       "n": 1,
+       "atual": "Mc 1,1-1",
+       "vulgata": "Mc 1,1-1",
+       "autores": [
+        "Jerônimo",
+        "Beda",
+        "Hilário"
+       ],
+       "trechos": 4,
+       "dias": [
+        "2º Domingo do Advento, Ano B"
+       ]
+      },
+      {
+       "n": 2,
+       "atual": "Mc 1,2-3",
+       "vulgata": "Mc 1,2-3",
+       "autores": [
+        "Beda",
+        "Jerônimo",
+        "Crisóstomo",
+        "Agostinho",
+        "Teofilato"
+       ],
+       "trechos": 16,
+       "dias": [
+        "2º Domingo do Advento, Ano B"
+       ]
+      },
+      {
+       "n": 3,
+       "atual": "Mc 1,4-8",
+       "vulgata": "Mc 1,4-8",
+       "autores": [
+        "Jerônimo",
+        "Beda",
+        "Teofilato",
+        "Crisóstomo",
+        "Gregório",
+        "Glosa"
+       ],
+       "trechos": 20,
+       "dias": [
+        "2º Domingo do Advento, Ano B",
+        "6 de janeiro (tempo do Natal)",
+        "Batismo do Senhor, Ano B"
+       ]
+      },
+      {
+       "n": 4,
+       "atual": "Mc 1,9-11",
+       "vulgata": "Mc 1,9-11",
+       "autores": [
+        "Jerônimo",
+        "Crisóstomo",
+        "Beda",
+        "Agostinho"
+       ],
+       "trechos": 12,
+       "dias": [
+        "6 de janeiro (tempo do Natal)",
+        "Batismo do Senhor, Ano B"
+       ]
+      },
+      {
+       "n": 5,
+       "atual": "Mc 1,12-13",
+       "vulgata": "Mc 1,12-13",
+       "autores": [
+        "Crisóstomo",
+        "Beda",
+        "Jerônimo"
+       ],
+       "trechos": 7,
+       "dias": [
+        "1º Domingo da Quaresma, Ano B"
+       ]
+      },
+      {
+       "n": 6,
+       "atual": "Mc 1,14-15",
+       "vulgata": "Mc 1,14-15",
+       "autores": [
+        "Crisóstomo",
+        "Teofilato",
+        "Beda",
+        "Jerônimo"
+       ],
+       "trechos": 9,
+       "dias": [
+        "1º Domingo da Quaresma, Ano B",
+        "Segunda-feira da 1ª semana do Tempo Comum, Ano I",
+        "Segunda-feira da 1ª semana do Tempo Comum, Ano II",
+        "3º Domingo do Tempo Comum, Ano B"
+       ]
+      },
+      {
+       "n": 7,
+       "atual": "Mc 1,16-20",
+       "vulgata": "Mc 1,16-20",
+       "autores": [
+        "Glosa",
+        "Teofilato",
+        "Remígio",
+        "Beda",
+        "Jerônimo"
+       ],
+       "trechos": 8,
+       "dias": [
+        "Segunda-feira da 1ª semana do Tempo Comum, Ano I",
+        "Segunda-feira da 1ª semana do Tempo Comum, Ano II",
+        "3º Domingo do Tempo Comum, Ano B"
+       ]
+      },
+      {
+       "n": 8,
+       "atual": "Mc 1,21-22",
+       "vulgata": "Mc 1,21-22",
+       "autores": [
+        "Jerônimo",
+        "Teofilato",
+        "Beda"
+       ],
+       "trechos": 3,
+       "dias": [
+        "4º Domingo do Tempo Comum, Ano B",
+        "Terça-feira da 1ª semana do Tempo Comum, Ano I",
+        "Terça-feira da 1ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 9,
+       "atual": "Mc 1,23-28",
+       "vulgata": "Mc 1,23-28",
+       "autores": [
+        "Beda",
+        "Crisóstomo",
+        "Agostinho",
+        "Teofilato",
+        "Glosa",
+        "Jerônimo"
+       ],
+       "trechos": 13,
+       "dias": [
+        "4º Domingo do Tempo Comum, Ano B",
+        "Terça-feira da 1ª semana do Tempo Comum, Ano I",
+        "Terça-feira da 1ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 10,
+       "atual": "Mc 1,29-31",
+       "vulgata": "Mc 1,29-31",
+       "autores": [
+        "Beda",
+        "Teofilato",
+        "Crisóstomo",
+        "Jerônimo"
+       ],
+       "trechos": 8,
+       "dias": [
+        "Quarta-feira da 1ª semana do Tempo Comum, Ano I",
+        "Quarta-feira da 1ª semana do Tempo Comum, Ano II",
+        "5º Domingo do Tempo Comum, Ano B"
+       ]
+      },
+      {
+       "n": 11,
+       "atual": "Mc 1,32-34",
+       "vulgata": "Mc 1,32-34",
+       "autores": [
+        "Teofilato",
+        "Crisóstomo",
+        "Agostinho",
+        "Beda",
+        "Jerônimo"
+       ],
+       "trechos": 9,
+       "dias": [
+        "Quarta-feira da 1ª semana do Tempo Comum, Ano I",
+        "Quarta-feira da 1ª semana do Tempo Comum, Ano II",
+        "5º Domingo do Tempo Comum, Ano B"
+       ]
+      },
+      {
+       "n": 12,
+       "atual": "Mc 1,35-39",
+       "vulgata": "Mc 1,35-39",
+       "autores": [
+        "Teofilato",
+        "Crisóstomo",
+        "Agostinho",
+        "Beda"
+       ],
+       "trechos": 9,
+       "dias": [
+        "Quarta-feira da 1ª semana do Tempo Comum, Ano I",
+        "Quarta-feira da 1ª semana do Tempo Comum, Ano II",
+        "5º Domingo do Tempo Comum, Ano B"
+       ]
+      },
+      {
+       "n": 13,
+       "atual": "Mc 1,40-45",
+       "vulgata": "Mc 1,40-45",
+       "autores": [
+        "Beda",
+        "Agostinho",
+        "Teofilato",
+        "Crisóstomo",
+        "Gregório",
+        "Jerônimo"
+       ],
+       "trechos": 21,
+       "dias": [
+        "Quinta-feira da 1ª semana do Tempo Comum, Ano I",
+        "Quinta-feira da 1ª semana do Tempo Comum, Ano II",
+        "6º Domingo do Tempo Comum, Ano B"
+       ]
+      }
+     ],
+     "partes": []
+    },
+    {
+     "n": 2,
+     "arquivo": "homilias/catena-aurea/marcos/portugues/mc02",
+     "parma": "Parma p. 347–352",
+     "secoes": [
+      {
+       "n": 1,
+       "atual": "Mc 2,1-12",
+       "vulgata": "Mc 2,1-12",
+       "autores": [
+        "Beda",
+        "Agostinho",
+        "Crisóstomo",
+        "Teofilato",
+        "Cirilo",
+        "Jerônimo"
+       ],
+       "trechos": 22,
+       "dias": [
+        "Sexta-feira da 1ª semana do Tempo Comum, Ano I",
+        "Sexta-feira da 1ª semana do Tempo Comum, Ano II",
+        "7º Domingo do Tempo Comum, Ano B"
+       ]
+      },
+      {
+       "n": 2,
+       "atual": "Mc 2,13-17",
+       "vulgata": "Mc 2,13-17",
+       "autores": [
+        "Beda",
+        "Teofilato",
+        "Crisóstomo",
+        "Jerônimo"
+       ],
+       "trechos": 11,
+       "dias": [
+        "Sábado da 1ª semana do Tempo Comum, Ano I",
+        "Sábado da 1ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 3,
+       "atual": "Mc 2,18-22",
+       "vulgata": "Mc 2,18-22",
+       "autores": [
+        "Glosa",
+        "Teofilato",
+        "Agostinho",
+        "Crisóstomo",
+        "Beda"
+       ],
+       "trechos": 15,
+       "dias": [
+        "Segunda-feira da 2ª semana do Tempo Comum, Ano I",
+        "Segunda-feira da 2ª semana do Tempo Comum, Ano II",
+        "8º Domingo do Tempo Comum, Ano B"
+       ]
+      },
+      {
+       "n": 4,
+       "atual": "Mc 2,23-28",
+       "vulgata": "Mc 2,23-28",
+       "autores": [
+        "Crisóstomo",
+        "Beda",
+        "Agostinho",
+        "Teofilato"
+       ],
+       "trechos": 11,
+       "dias": [
+        "9º Domingo do Tempo Comum, Ano B",
+        "Terça-feira da 2ª semana do Tempo Comum, Ano I",
+        "Terça-feira da 2ª semana do Tempo Comum, Ano II"
+       ]
+      }
+     ],
+     "partes": []
+    },
+    {
+     "n": 3,
+     "arquivo": "homilias/catena-aurea/marcos/portugues/mc03",
+     "parma": "Parma p. 352–357",
+     "secoes": [
+      {
+       "n": 1,
+       "atual": "Mc 3,1-5",
+       "vulgata": "Mc 3,1-5",
+       "autores": [
+        "Teofilato",
+        "Beda",
+        "Crisóstomo",
+        "Agostinho",
+        "Jerônimo"
+       ],
+       "trechos": 9,
+       "dias": [
+        "9º Domingo do Tempo Comum, Ano B",
+        "Quarta-feira da 2ª semana do Tempo Comum, Ano I",
+        "Quarta-feira da 2ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 2,
+       "atual": "Mc 3,6-12",
+       "vulgata": "Mc 3,6-12",
+       "autores": [
+        "Beda",
+        "Teofilato"
+       ],
+       "trechos": 8,
+       "dias": [
+        "9º Domingo do Tempo Comum, Ano B",
+        "Quarta-feira da 2ª semana do Tempo Comum, Ano I",
+        "Quarta-feira da 2ª semana do Tempo Comum, Ano II",
+        "Quinta-feira da 2ª semana do Tempo Comum, Ano I",
+        "Quinta-feira da 2ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 3,
+       "atual": "Mc 3,13-19",
+       "vulgata": "Mc 3,13-19",
+       "autores": [
+        "Beda",
+        "Teofilato",
+        "Crisóstomo",
+        "Jerônimo",
+        "Agostinho"
+       ],
+       "trechos": 19,
+       "dias": [
+        "Sexta-feira da 2ª semana do Tempo Comum, Ano I",
+        "Sexta-feira da 2ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 4,
+       "atual": "Mc 3,20-22",
+       "vulgata": "Mc 3,20-22",
+       "autores": [
+        "Beda",
+        "Crisóstomo",
+        "Teofilato",
+        "Jerônimo"
+       ],
+       "trechos": 7,
+       "dias": [
+        "Sábado da 2ª semana do Tempo Comum, Ano I",
+        "Sábado da 2ª semana do Tempo Comum, Ano II",
+        "10º Domingo do Tempo Comum, Ano B",
+        "Segunda-feira da 3ª semana do Tempo Comum, Ano I",
+        "Segunda-feira da 3ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 5,
+       "atual": "Mc 3,23-30",
+       "vulgata": "Mc 3,23-30",
+       "autores": [
+        "Crisóstomo",
+        "Glosa",
+        "Teofilato",
+        "Beda",
+        "Jerônimo",
+        "Agostinho"
+       ],
+       "trechos": 9,
+       "dias": [
+        "10º Domingo do Tempo Comum, Ano B",
+        "Segunda-feira da 3ª semana do Tempo Comum, Ano I",
+        "Segunda-feira da 3ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 6,
+       "atual": "Mc 3,31-35",
+       "vulgata": "Mc 3,31-35",
+       "autores": [
+        "Teofilato",
+        "Crisóstomo",
+        "Beda",
+        "Jerônimo"
+       ],
+       "trechos": 9,
+       "dias": [
+        "10º Domingo do Tempo Comum, Ano B",
+        "Terça-feira da 3ª semana do Tempo Comum, Ano I",
+        "Terça-feira da 3ª semana do Tempo Comum, Ano II"
+       ]
+      }
+     ],
+     "partes": []
+    },
+    {
+     "n": 4,
+     "arquivo": "homilias/catena-aurea/marcos/portugues/mc04",
+     "parma": "Parma p. 357–363",
+     "secoes": [
+      {
+       "n": 1,
+       "atual": "Mc 4,1-20",
+       "vulgata": "Mc 4,1-20",
+       "autores": [
+        "Teofilato",
+        "Beda",
+        "Jerônimo",
+        "Crisóstomo",
+        "Agostinho",
+        "Glosa"
+       ],
+       "trechos": 33,
+       "dias": [
+        "Quarta-feira da 3ª semana do Tempo Comum, Ano I",
+        "Quarta-feira da 3ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 2,
+       "atual": "Mc 4,21-25",
+       "vulgata": "Mc 4,21-25",
+       "autores": [
+        "Crisóstomo",
+        "Jerônimo",
+        "Teofilato",
+        "Beda"
+       ],
+       "trechos": 13,
+       "dias": [
+        "Quinta-feira da 3ª semana do Tempo Comum, Ano I",
+        "Quinta-feira da 3ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 3,
+       "atual": "Mc 4,26-29",
+       "vulgata": "Mc 4,26-29",
+       "autores": [
+        "Crisóstomo",
+        "Jerônimo",
+        "Teofilato",
+        "Gregório"
+       ],
+       "trechos": 13,
+       "dias": [
+        "11º Domingo do Tempo Comum, Ano B",
+        "Sexta-feira da 3ª semana do Tempo Comum, Ano I",
+        "Sexta-feira da 3ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 4,
+       "atual": "Mc 4,30-34",
+       "vulgata": "Mc 4,30-34",
+       "autores": [
+        "Glosa",
+        "Teofilato",
+        "Crisóstomo",
+        "Jerônimo",
+        "Beda"
+       ],
+       "trechos": 9,
+       "dias": [
+        "11º Domingo do Tempo Comum, Ano B",
+        "Sexta-feira da 3ª semana do Tempo Comum, Ano I",
+        "Sexta-feira da 3ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 5,
+       "atual": "Mc 4,35-41",
+       "vulgata": "Mc 4,35-40",
+       "autores": [
+        "Jerônimo",
+        "Remígio",
+        "Crisóstomo",
+        "Teofilato",
+        "Glosa",
+        "Beda"
+       ],
+       "trechos": 10,
+       "dias": [
+        "12º Domingo do Tempo Comum, Ano B",
+        "Sábado da 3ª semana do Tempo Comum, Ano I",
+        "Sábado da 3ª semana do Tempo Comum, Ano II"
+       ]
+      }
+     ],
+     "partes": []
+    },
+    {
+     "n": 5,
+     "arquivo": "homilias/catena-aurea/marcos/portugues/mc05",
+     "parma": "Parma p. 363–368",
+     "secoes": [
+      {
+       "n": 1,
+       "atual": "Mc 5,1-20",
+       "vulgata": "Mc 5,1-20",
+       "autores": [
+        "Teofilato",
+        "Beda",
+        "Crisóstomo",
+        "Agostinho",
+        "Gregório de Nissa",
+        "Cirilo",
+        "Remígio",
+        "Tito",
+        "Jerônimo",
+        "Gregório"
+       ],
+       "trechos": 35,
+       "dias": [
+        "Segunda-feira da 4ª semana do Tempo Comum, Ano I",
+        "Segunda-feira da 4ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 2,
+       "atual": "Mc 5,21-34",
+       "vulgata": "Mc 5,21-34",
+       "autores": [
+        "Teofilato",
+        "Agostinho",
+        "Crisóstomo",
+        "Beda",
+        "Jerônimo"
+       ],
+       "trechos": 17,
+       "dias": [
+        "13º Domingo do Tempo Comum, Ano B",
+        "Terça-feira da 4ª semana do Tempo Comum, Ano I",
+        "Terça-feira da 4ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 3,
+       "atual": "Mc 5,35-43",
+       "vulgata": "Mc 5,35-43",
+       "autores": [
+        "Teofilato",
+        "Agostinho",
+        "Crisóstomo",
+        "Jerônimo",
+        "Beda",
+        "Glosa",
+        "Gregório"
+       ],
+       "trechos": 15,
+       "dias": [
+        "13º Domingo do Tempo Comum, Ano B",
+        "Terça-feira da 4ª semana do Tempo Comum, Ano I",
+        "Terça-feira da 4ª semana do Tempo Comum, Ano II"
+       ]
+      }
+     ],
+     "partes": []
+    },
+    {
+     "n": 6,
+     "arquivo": "homilias/catena-aurea/marcos/portugues/mc06",
+     "parma": "Parma p. 368–375",
+     "secoes": [
+      {
+       "n": 1,
+       "atual": "Mc 6,1-6",
+       "vulgata": "Mc 6,1-6",
+       "autores": [
+        "Teofilato",
+        "Beda",
+        "Agostinho",
+        "Jerônimo"
+       ],
+       "trechos": 8,
+       "dias": [
+        "14º Domingo do Tempo Comum, Ano B",
+        "Quarta-feira da 4ª semana do Tempo Comum, Ano I",
+        "Quarta-feira da 4ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 2,
+       "atual": "Mc 6,6-13",
+       "vulgata": "Mc 6,6-13",
+       "autores": [
+        "Teofilato",
+        "Beda",
+        "Gregório",
+        "Crisóstomo",
+        "Agostinho"
+       ],
+       "trechos": 15,
+       "dias": [
+        "15º Domingo do Tempo Comum, Ano B",
+        "Quinta-feira da 4ª semana do Tempo Comum, Ano I",
+        "Quinta-feira da 4ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 3,
+       "atual": "Mc 6,14-16",
+       "vulgata": "Mc 6,14-16",
+       "autores": [
+        "Glosa",
+        "Crisóstomo",
+        "Jerônimo",
+        "Beda",
+        "Teofilato",
+        "Agostinho"
+       ],
+       "trechos": 8,
+       "dias": [
+        "Sexta-feira da 4ª semana do Tempo Comum, Ano I",
+        "Sexta-feira da 4ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 4,
+       "atual": "Mc 6,17-29",
+       "vulgata": "Mc 6,17-29",
+       "autores": [
+        "Teofilato",
+        "Beda",
+        "Glosa",
+        "Remígio",
+        "Gregório",
+        "Jerônimo"
+       ],
+       "trechos": 20,
+       "dias": [
+        "Sexta-feira da 4ª semana do Tempo Comum, Ano I",
+        "Sexta-feira da 4ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 5,
+       "atual": "Mc 6,30-34",
+       "vulgata": "Mc 6,30-34",
+       "autores": [
+        "Glosa",
+        "Jerônimo",
+        "Teofilato",
+        "Beda",
+        "Agostinho"
+       ],
+       "trechos": 13,
+       "dias": [
+        "16º Domingo do Tempo Comum, Ano B",
+        "Sábado da 4ª semana do Tempo Comum, Ano I",
+        "Sábado da 4ª semana do Tempo Comum, Ano II",
+        "Terça-feira depois da Epifania"
+       ]
+      },
+      {
+       "n": 6,
+       "atual": "Mc 6,35-44",
+       "vulgata": "Mc 6,35-44",
+       "autores": [
+        "Teofilato",
+        "Beda",
+        "Agostinho",
+        "Crisóstomo",
+        "Gregório",
+        "Jerônimo"
+       ],
+       "trechos": 15,
+       "dias": [
+        "Terça-feira depois da Epifania"
+       ]
+      },
+      {
+       "n": 7,
+       "atual": "Mc 6,45-52",
+       "vulgata": "Mc 6,45-52",
+       "autores": [
+        "Glosa",
+        "Crisóstomo",
+        "Beda",
+        "Teofilato",
+        "Agostinho",
+        "Jerônimo"
+       ],
+       "trechos": 19,
+       "dias": [
+        "Quarta-feira depois da Epifania"
+       ]
+      },
+      {
+       "n": 8,
+       "atual": "Mc 6,53-56",
+       "vulgata": "Mc 6,53-56",
+       "autores": [
+        "Glosa",
+        "Teofilato",
+        "Beda",
+        "Jerônimo"
+       ],
+       "trechos": 6,
+       "dias": [
+        "Segunda-feira da 5ª semana do Tempo Comum, Ano I",
+        "Segunda-feira da 5ª semana do Tempo Comum, Ano II"
+       ]
+      }
+     ],
+     "partes": []
+    },
+    {
+     "n": 7,
+     "arquivo": "homilias/catena-aurea/marcos/portugues/mc07",
+     "parma": "Parma p. 375–380",
+     "secoes": [
+      {
+       "n": 1,
+       "atual": "Mc 7,1-13",
+       "vulgata": "Mc 7,1-13",
+       "autores": [
+        "Beda",
+        "Teofilato",
+        "Jerônimo",
+        "Crisóstomo"
+       ],
+       "trechos": 14,
+       "dias": [
+        "22º Domingo do Tempo Comum, Ano B",
+        "Terça-feira da 5ª semana do Tempo Comum, Ano I",
+        "Terça-feira da 5ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 2,
+       "atual": "Mc 7,14-23",
+       "vulgata": "Mc 7,14-23",
+       "autores": [
+        "Crisóstomo",
+        "Teofilato",
+        "Beda",
+        "Glosa",
+        "Agostinho"
+       ],
+       "trechos": 15,
+       "dias": [
+        "22º Domingo do Tempo Comum, Ano B",
+        "Quarta-feira da 5ª semana do Tempo Comum, Ano I",
+        "Quarta-feira da 5ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 3,
+       "atual": "Mc 7,24-30",
+       "vulgata": "Mc 7,24-30",
+       "autores": [
+        "Teofilato",
+        "Crisóstomo",
+        "Agostinho",
+        "Beda",
+        "Jerônimo"
+       ],
+       "trechos": 18,
+       "dias": [
+        "Quinta-feira da 5ª semana do Tempo Comum, Ano I",
+        "Quinta-feira da 5ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 4,
+       "atual": "Mc 7,31-37",
+       "vulgata": "Mc 7,31-37",
+       "autores": [
+        "Teofilato",
+        "Beda",
+        "Crisóstomo",
+        "Jerônimo",
+        "Agostinho"
+       ],
+       "trechos": 16,
+       "dias": [
+        "23º Domingo do Tempo Comum, Ano B",
+        "Sexta-feira da 5ª semana do Tempo Comum, Ano I",
+        "Sexta-feira da 5ª semana do Tempo Comum, Ano II"
+       ]
+      }
+     ],
+     "partes": []
+    },
+    {
+     "n": 8,
+     "arquivo": "homilias/catena-aurea/marcos/portugues/mc08",
+     "parma": "Parma p. 380–386",
+     "secoes": [
+      {
+       "n": 1,
+       "atual": "Mc 8,1-9",
+       "vulgata": "Mc 8,1-9",
+       "autores": [
+        "Teofilato",
+        "Beda",
+        "Remígio",
+        "Gregório",
+        "Ambrósio",
+        "Jerônimo"
+       ],
+       "trechos": 18,
+       "dias": [
+        "Sábado da 5ª semana do Tempo Comum, Ano I",
+        "Sábado da 5ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 2,
+       "atual": "Mc 8,10-21",
+       "vulgata": "Mc 8,10-21",
+       "autores": [
+        "Teofilato",
+        "Agostinho",
+        "Beda",
+        "Crisóstomo"
+       ],
+       "trechos": 16,
+       "dias": [
+        "Sábado da 5ª semana do Tempo Comum, Ano I",
+        "Sábado da 5ª semana do Tempo Comum, Ano II",
+        "Segunda-feira da 6ª semana do Tempo Comum, Ano I",
+        "Segunda-feira da 6ª semana do Tempo Comum, Ano II",
+        "Terça-feira da 6ª semana do Tempo Comum, Ano I",
+        "Terça-feira da 6ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 3,
+       "atual": "Mc 8,22-26",
+       "vulgata": "Mc 8,22-26",
+       "autores": [
+        "Glosa",
+        "Beda",
+        "Teofilato",
+        "Crisóstomo",
+        "Jerônimo"
+       ],
+       "trechos": 15,
+       "dias": [
+        "Quarta-feira da 6ª semana do Tempo Comum, Ano I",
+        "Quarta-feira da 6ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 4,
+       "atual": "Mc 8,27-33",
+       "vulgata": "Mc 8,27-33",
+       "autores": [
+        "Teofilato",
+        "Jerônimo",
+        "Crisóstomo",
+        "Beda",
+        "Orígenes"
+       ],
+       "trechos": 17,
+       "dias": [
+        "Quinta-feira da 6ª semana do Tempo Comum, Ano I",
+        "Quinta-feira da 6ª semana do Tempo Comum, Ano II",
+        "24º Domingo do Tempo Comum, Ano B"
+       ]
+      },
+      {
+       "n": 5,
+       "atual": "Mc 8,34-9,1",
+       "vulgata": "Mc 8,34-39",
+       "autores": [
+        "Beda",
+        "Crisóstomo",
+        "Teofilato",
+        "Jerônimo",
+        "Remígio",
+        "Gregório"
+       ],
+       "trechos": 21,
+       "dias": [
+        "24º Domingo do Tempo Comum, Ano B",
+        "Sexta-feira da 6ª semana do Tempo Comum, Ano I",
+        "Sexta-feira da 6ª semana do Tempo Comum, Ano II"
+       ]
+      }
+     ],
+     "partes": []
+    },
+    {
+     "n": 9,
+     "arquivo": "homilias/catena-aurea/marcos/portugues/mc09",
+     "parma": "Parma p. 386–394",
+     "secoes": [
+      {
+       "n": 1,
+       "atual": "Mc 9,2-8",
+       "vulgata": "Mc 9,1-7",
+       "autores": [
+        "Jerônimo",
+        "Crisóstomo",
+        "Teofilato",
+        "Beda",
+        "Gregório",
+        "Orígenes",
+        "Remígio"
+       ],
+       "trechos": 24,
+       "dias": [
+        "2º Domingo da Quaresma, Ano B",
+        "Transfiguração do Senhor (06/08), Ano B",
+        "Transfiguração do Senhor (06/08), Ano B, quando cai em domingo",
+        "Sábado da 6ª semana do Tempo Comum, Ano I",
+        "Sábado da 6ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 2,
+       "atual": "Mc 9,9-13",
+       "vulgata": "Mc 9,8-12",
+       "autores": [
+        "Orígenes",
+        "Crisóstomo",
+        "Teofilato",
+        "Jerônimo",
+        "Beda",
+        "Glosa"
+       ],
+       "trechos": 15,
+       "dias": [
+        "2º Domingo da Quaresma, Ano B",
+        "Transfiguração do Senhor (06/08), Ano B",
+        "Transfiguração do Senhor (06/08), Ano B, quando cai em domingo",
+        "Sábado da 6ª semana do Tempo Comum, Ano I",
+        "Sábado da 6ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 3,
+       "atual": "Mc 9,14-29",
+       "vulgata": "Mc 9,13-28",
+       "autores": [
+        "Teofilato",
+        "Jerônimo",
+        "Beda",
+        "Crisóstomo",
+        "Glosa",
+        "Gregório"
+       ],
+       "trechos": 33,
+       "dias": [
+        "Segunda-feira da 7ª semana do Tempo Comum, Ano I",
+        "Segunda-feira da 7ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 4,
+       "atual": "Mc 9,30-37",
+       "vulgata": "Mc 9,29-36",
+       "autores": [
+        "Teofilato",
+        "Beda",
+        "Jerônimo",
+        "Crisóstomo"
+       ],
+       "trechos": 14,
+       "dias": [
+        "25º Domingo do Tempo Comum, Ano B",
+        "Terça-feira da 7ª semana do Tempo Comum, Ano I",
+        "Terça-feira da 7ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 5,
+       "atual": "Mc 9,38-42",
+       "vulgata": "Mc 9,37-41",
+       "autores": [
+        "Beda",
+        "Crisóstomo",
+        "Teofilato",
+        "Agostinho",
+        "Gregório"
+       ],
+       "trechos": 15,
+       "dias": [
+        "Quarta-feira da 7ª semana do Tempo Comum, Ano I",
+        "Quarta-feira da 7ª semana do Tempo Comum, Ano II",
+        "26º Domingo do Tempo Comum, Ano B",
+        "Quinta-feira da 7ª semana do Tempo Comum, Ano II",
+        "Quinta-feira da 7ª semana do Tempo Comum, Ano I"
+       ]
+      },
+      {
+       "n": 6,
+       "atual": "Mc 9,43-50",
+       "vulgata": "Mc 9,42-49",
+       "autores": [
+        "Beda",
+        "Crisóstomo",
+        "Glosa",
+        "Jerônimo",
+        "Agostinho",
+        "Teofilato",
+        "Gregório"
+       ],
+       "trechos": 23,
+       "dias": [
+        "26º Domingo do Tempo Comum, Ano B",
+        "Quinta-feira da 7ª semana do Tempo Comum, Ano II",
+        "Quinta-feira da 7ª semana do Tempo Comum, Ano I"
+       ]
+      }
+     ],
+     "partes": []
+    },
+    {
+     "n": 10,
+     "arquivo": "homilias/catena-aurea/marcos/portugues/mc10",
+     "parma": "Parma p. 395–402",
+     "secoes": [
+      {
+       "n": 1,
+       "atual": "Mc 10,1-12",
+       "vulgata": "Mc 10,1-12",
+       "autores": [
+        "Beda",
+        "Teofilato",
+        "Crisóstomo",
+        "Agostinho",
+        "Jerônimo",
+        "Glosa"
+       ],
+       "trechos": 23,
+       "dias": [
+        "Sexta-feira da 7ª semana do Tempo Comum, Ano I",
+        "Sexta-feira da 7ª semana do Tempo Comum, Ano II",
+        "27º Domingo do Tempo Comum, Ano B"
+       ]
+      },
+      {
+       "n": 2,
+       "atual": "Mc 10,13-16",
+       "vulgata": "Mc 10,13-16",
+       "autores": [
+        "Teofilato",
+        "Crisóstomo",
+        "Orígenes",
+        "Beda"
+       ],
+       "trechos": 8,
+       "dias": [
+        "27º Domingo do Tempo Comum, Ano B",
+        "Sábado da 7ª semana do Tempo Comum, Ano I",
+        "Sábado da 7ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 3,
+       "atual": "Mc 10,17-27",
+       "vulgata": "Mc 10,17-27",
+       "autores": [
+        "Beda",
+        "Teofilato",
+        "Crisóstomo",
+        "Orígenes"
+       ],
+       "trechos": 22,
+       "dias": [
+        "Segunda-feira da 8ª semana do Tempo Comum, Ano I",
+        "Segunda-feira da 8ª semana do Tempo Comum, Ano II",
+        "28º Domingo do Tempo Comum, Ano B"
+       ]
+      },
+      {
+       "n": 4,
+       "atual": "Mc 10,28-31",
+       "vulgata": "Mc 10,28-31",
+       "autores": [
+        "Glosa",
+        "Teofilato",
+        "Beda",
+        "Crisóstomo",
+        "Jerônimo"
+       ],
+       "trechos": 8,
+       "dias": [
+        "28º Domingo do Tempo Comum, Ano B",
+        "Terça-feira da 8ª semana do Tempo Comum, Ano I",
+        "Terça-feira da 8ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 5,
+       "atual": "Mc 10,32-34",
+       "vulgata": "Mc 10,32-34",
+       "autores": [
+        "Beda",
+        "Teofilato",
+        "Crisóstomo",
+        "Glosa"
+       ],
+       "trechos": 7,
+       "dias": [
+        "Quarta-feira da 8ª semana do Tempo Comum, Ano I",
+        "Quarta-feira da 8ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 6,
+       "atual": "Mc 10,35-40",
+       "vulgata": "Mc 10,35-40",
+       "autores": [
+        "Crisóstomo",
+        "Teofilato",
+        "Agostinho",
+        "Beda"
+       ],
+       "trechos": 13,
+       "dias": [
+        "Quarta-feira da 8ª semana do Tempo Comum, Ano I",
+        "Quarta-feira da 8ª semana do Tempo Comum, Ano II",
+        "29º Domingo do Tempo Comum, Ano B"
+       ]
+      },
+      {
+       "n": 7,
+       "atual": "Mc 10,41-45",
+       "vulgata": "Mc 10,41-45",
+       "autores": [
+        "Teofilato",
+        "Beda"
+       ],
+       "trechos": 4,
+       "dias": [
+        "Quarta-feira da 8ª semana do Tempo Comum, Ano I",
+        "Quarta-feira da 8ª semana do Tempo Comum, Ano II",
+        "29º Domingo do Tempo Comum, Ano B"
+       ]
+      },
+      {
+       "n": 8,
+       "atual": "Mc 10,46-52",
+       "vulgata": "Mc 10,46-52",
+       "autores": [
+        "Jerônimo",
+        "Beda",
+        "Agostinho",
+        "Crisóstomo",
+        "Orígenes",
+        "Teofilato"
+       ],
+       "trechos": 20,
+       "dias": [
+        "30º Domingo do Tempo Comum, Ano B",
+        "Quinta-feira da 8ª semana do Tempo Comum, Ano I",
+        "Quinta-feira da 8ª semana do Tempo Comum, Ano II"
+       ]
+      }
+     ],
+     "partes": []
+    },
+    {
+     "n": 11,
+     "arquivo": "homilias/catena-aurea/marcos/portugues/mc11",
+     "parma": "Parma p. 402–408",
+     "secoes": [
+      {
+       "n": 1,
+       "atual": "Mc 11,1-10",
+       "vulgata": "Mc 11,1-10",
+       "autores": [
+        "Crisóstomo",
+        "Teofilato",
+        "Beda",
+        "Agostinho",
+        "Jerônimo",
+        "Ambrósio"
+       ],
+       "trechos": 33,
+       "dias": []
+      },
+      {
+       "n": 2,
+       "atual": "Mc 11,11-14",
+       "vulgata": "Mc 11,11-14",
+       "autores": [
+        "Beda",
+        "Crisóstomo",
+        "Teofilato",
+        "Jerônimo"
+       ],
+       "trechos": 7,
+       "dias": [
+        "Sexta-feira da 8ª semana do Tempo Comum, Ano I",
+        "Sexta-feira da 8ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 3,
+       "atual": "Mc 11,15-18",
+       "vulgata": "Mc 11,15-18",
+       "autores": [
+        "Beda",
+        "Teofilato",
+        "Jerônimo",
+        "Agostinho",
+        "Glosa"
+       ],
+       "trechos": 12,
+       "dias": [
+        "Sexta-feira da 8ª semana do Tempo Comum, Ano I",
+        "Sexta-feira da 8ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 4,
+       "atual": "Mc 11,19-26",
+       "vulgata": "Mc 11,19-26",
+       "autores": [
+        "Jerônimo",
+        "Teofilato",
+        "Agostinho",
+        "Beda",
+        "Crisóstomo"
+       ],
+       "trechos": 15,
+       "dias": [
+        "Sexta-feira da 8ª semana do Tempo Comum, Ano I",
+        "Sexta-feira da 8ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 5,
+       "atual": "Mc 11,27-33",
+       "vulgata": "Mc 11,27-33",
+       "autores": [
+        "Teofilato",
+        "Beda",
+        "Jerônimo"
+       ],
+       "trechos": 6,
+       "dias": [
+        "Sábado da 8ª semana do Tempo Comum, Ano I",
+        "Sábado da 8ª semana do Tempo Comum, Ano II"
+       ]
+      }
+     ],
+     "partes": []
+    },
+    {
+     "n": 12,
+     "arquivo": "homilias/catena-aurea/marcos/portugues/mc12",
+     "parma": "Parma p. 408–413",
+     "secoes": [
+      {
+       "n": 1,
+       "atual": "Mc 12,1-12",
+       "vulgata": "Mc 12,1-12",
+       "autores": [
+        "Glosa",
+        "Jerônimo",
+        "Beda",
+        "Teofilato",
+        "Agostinho"
+       ],
+       "trechos": 21,
+       "dias": [
+        "Segunda-feira da 9ª semana do Tempo Comum, Ano I",
+        "Segunda-feira da 9ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 2,
+       "atual": "Mc 12,13-17",
+       "vulgata": "Mc 12,13-17",
+       "autores": [
+        "Beda",
+        "Teofilato",
+        "Jerônimo"
+       ],
+       "trechos": 10,
+       "dias": [
+        "Terça-feira da 9ª semana do Tempo Comum, Ano I",
+        "Terça-feira da 9ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 3,
+       "atual": "Mc 12,18-27",
+       "vulgata": "Mc 12,18-27",
+       "autores": [
+        "Glosa",
+        "Teofilato",
+        "Beda",
+        "Jerônimo"
+       ],
+       "trechos": 13,
+       "dias": [
+        "Quarta-feira da 9ª semana do Tempo Comum, Ano I",
+        "Quarta-feira da 9ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 4,
+       "atual": "Mc 12,28-34",
+       "vulgata": "Mc 12,28-34",
+       "autores": [
+        "Glosa",
+        "Jerônimo",
+        "Teofilato",
+        "Beda",
+        "Agostinho"
+       ],
+       "trechos": 10,
+       "dias": [
+        "Sexta-feira da 3ª semana da Quaresma",
+        "31º Domingo do Tempo Comum, Ano B",
+        "Quinta-feira da 9ª semana do Tempo Comum, Ano I",
+        "Quinta-feira da 9ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 5,
+       "atual": "Mc 12,35-37",
+       "vulgata": "Mc 12,35-37",
+       "autores": [
+        "Teofilato",
+        "Jerônimo",
+        "Glosa",
+        "Beda"
+       ],
+       "trechos": 6,
+       "dias": [
+        "Sexta-feira da 9ª semana do Tempo Comum, Ano I",
+        "Sexta-feira da 9ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 6,
+       "atual": "Mc 12,38-40",
+       "vulgata": "Mc 12,38-40",
+       "autores": [
+        "Jerônimo",
+        "Beda",
+        "Teofilato"
+       ],
+       "trechos": 7,
+       "dias": [
+        "32º Domingo do Tempo Comum, Ano B",
+        "Sábado da 9ª semana do Tempo Comum, Ano I",
+        "Sábado da 9ª semana do Tempo Comum, Ano II"
+       ]
+      },
+      {
+       "n": 7,
+       "atual": "Mc 12,41-44",
+       "vulgata": "Mc 12,41-44",
+       "autores": [
+        "Beda",
+        "Teofilato",
+        "Jerônimo"
+       ],
+       "trechos": 6,
+       "dias": [
+        "32º Domingo do Tempo Comum, Ano B",
+        "Sábado da 9ª semana do Tempo Comum, Ano I",
+        "Sábado da 9ª semana do Tempo Comum, Ano II"
+       ]
+      }
+     ],
+     "partes": []
+    },
+    {
+     "n": 13,
+     "arquivo": "homilias/catena-aurea/marcos/portugues/mc13",
+     "parma": "Parma p. 413–418",
+     "secoes": [
+      {
+       "n": 1,
+       "atual": "Mc 13,1-2",
+       "vulgata": "Mc 13,1-2",
+       "autores": [
+        "Beda",
+        "Teofilato",
+        "Jerônimo"
+       ],
+       "trechos": 5,
+       "dias": []
+      },
+      {
+       "n": 2,
+       "atual": "Mc 13,3-8",
+       "vulgata": "Mc 13,3-8",
+       "autores": [
+        "Beda",
+        "Agostinho",
+        "Teofilato"
+       ],
+       "trechos": 6,
+       "dias": []
+      },
+      {
+       "n": 3,
+       "atual": "Mc 13,9-13",
+       "vulgata": "Mc 13,9-13",
+       "autores": [
+        "Beda",
+        "Teofilato",
+        "Agostinho",
+        "Glosa"
+       ],
+       "trechos": 9,
+       "dias": []
+      },
+      {
+       "n": 4,
+       "atual": "Mc 13,14-20",
+       "vulgata": "Mc 13,14-20",
+       "autores": [
+        "Glosa",
+        "Agostinho",
+        "Beda",
+        "Teofilato",
+        "Jerônimo"
+       ],
+       "trechos": 23,
+       "dias": []
+      },
+      {
+       "n": 5,
+       "atual": "Mc 13,21-27",
+       "vulgata": "Mc 13,21-27",
+       "autores": [
+        "Teofilato",
+        "Agostinho",
+        "Gregório",
+        "Beda",
+        "Jerônimo"
+       ],
+       "trechos": 16,
+       "dias": [
+        "33º Domingo do Tempo Comum, Ano B"
+       ]
+      },
+      {
+       "n": 6,
+       "atual": "Mc 13,28-31",
+       "vulgata": "Mc 13,28-31",
+       "autores": [
+        "Beda",
+        "Teofilato",
+        "Agostinho",
+        "Jerônimo"
+       ],
+       "trechos": 8,
+       "dias": [
+        "33º Domingo do Tempo Comum, Ano B"
+       ]
+      },
+      {
+       "n": 7,
+       "atual": "Mc 13,32-37",
+       "vulgata": "Mc 13,32-37",
+       "autores": [
+        "Teofilato",
+        "Hilário",
+        "Jerônimo",
+        "Beda",
+        "Gregório",
+        "Agostinho"
+       ],
+       "trechos": 10,
+       "dias": [
+        "33º Domingo do Tempo Comum, Ano B",
+        "1º Domingo do Advento, Ano B"
+       ]
+      }
+     ],
+     "partes": []
+    },
+    {
+     "n": 14,
+     "arquivo": "homilias/catena-aurea/marcos/portugues/mc14",
+     "parma": "Parma p. 419–429",
+     "secoes": [
+      {
+       "n": 1,
+       "atual": "Mc 14,1-2",
+       "vulgata": "Mc 14,1-2",
+       "autores": [
+        "Jerônimo",
+        "Beda",
+        "Teofilato"
+       ],
+       "trechos": 7,
+       "dias": []
+      },
+      {
+       "n": 2,
+       "atual": "Mc 14,3-9",
+       "vulgata": "Mc 14,3-9",
+       "autores": [
+        "Beda",
+        "Jerônimo",
+        "Teofilato",
+        "Agostinho",
+        "Orígenes"
+       ],
+       "trechos": 17,
+       "dias": []
+      },
+      {
+       "n": 3,
+       "atual": "Mc 14,10-11",
+       "vulgata": "Mc 14,10-11",
+       "autores": [
+        "Beda",
+        "Crisóstomo",
+        "Jerônimo",
+        "Teofilato"
+       ],
+       "trechos": 9,
+       "dias": []
+      },
+      {
+       "n": 4,
+       "atual": "Mc 14,12-16",
+       "vulgata": "Mc 14,12-16",
+       "autores": [
+        "Crisóstomo",
+        "Beda",
+        "Jerônimo",
+        "Teofilato",
+        "Agostinho"
+       ],
+       "trechos": 15,
+       "dias": [
+        "Corpo e Sangue de Cristo, Ano B",
+        "Domingo de Ramos, Ano B"
+       ]
+      },
+      {
+       "n": 5,
+       "atual": "Mc 14,17-21",
+       "vulgata": "Mc 14,17-21",
+       "autores": [
+        "Beda",
+        "Crisóstomo",
+        "Teofilato",
+        "Jerônimo"
+       ],
+       "trechos": 12,
+       "dias": []
+      },
+      {
+       "n": 6,
+       "atual": "Mc 14,22-25",
+       "vulgata": "Mc 14,22-25",
+       "autores": [
+        "Beda",
+        "Teofilato",
+        "Crisóstomo",
+        "Jerônimo",
+        "Gregório"
+       ],
+       "trechos": 18,
+       "dias": [
+        "Corpo e Sangue de Cristo, Ano B",
+        "Domingo de Ramos, Ano B"
+       ]
+      },
+      {
+       "n": 7,
+       "atual": "Mc 14,26-31",
+       "vulgata": "Mc 14,26-31",
+       "autores": [
+        "Hilário",
+        "Jerônimo",
+        "Teofilato",
+        "Beda",
+        "Agostinho"
+       ],
+       "trechos": 19,
+       "dias": [
+        "Corpo e Sangue de Cristo, Ano B",
+        "Domingo de Ramos, Ano B"
+       ]
+      },
+      {
+       "n": 8,
+       "atual": "Mc 14,32-42",
+       "vulgata": "Mc 14,32-42",
+       "autores": [
+        "Glosa",
+        "Beda",
+        "Jerônimo",
+        "Teofilato",
+        "Agostinho"
+       ],
+       "trechos": 18,
+       "dias": []
+      },
+      {
+       "n": 9,
+       "atual": "Mc 14,43-52",
+       "vulgata": "Mc 14,43-52",
+       "autores": [
+        "Beda",
+        "Teofilato",
+        "Jerônimo",
+        "Gregório"
+       ],
+       "trechos": 15,
+       "dias": []
+      },
+      {
+       "n": 10,
+       "atual": "Mc 14,53-59",
+       "vulgata": "Mc 14,53-59",
+       "autores": [
+        "Glosa",
+        "Beda",
+        "Jerônimo",
+        "Teofilato"
+       ],
+       "trechos": 10,
+       "dias": []
+      },
+      {
+       "n": 11,
+       "atual": "Mc 14,60-65",
+       "vulgata": "Mc 14,60-65",
+       "autores": [
+        "Beda",
+        "Jerônimo",
+        "Teofilato",
+        "Agostinho",
+        "Leão Papa"
+       ],
+       "trechos": 16,
+       "dias": []
+      },
+      {
+       "n": 12,
+       "atual": "Mc 14,66-72",
+       "vulgata": "Mc 14,66-72",
+       "autores": [
+        "Agostinho",
+        "Beda",
+        "Jerônimo",
+        "Teofilato"
+       ],
+       "trechos": 11,
+       "dias": []
+      }
+     ],
+     "partes": []
+    },
+    {
+     "n": 15,
+     "arquivo": "homilias/catena-aurea/marcos/portugues/mc15",
+     "parma": "Parma p. 429–436",
+     "secoes": [
+      {
+       "n": 1,
+       "atual": "Mc 15,1-5",
+       "vulgata": "Mc 15,1-5",
+       "autores": [
+        "Beda",
+        "Teofilato",
+        "Agostinho"
+       ],
+       "trechos": 7,
+       "dias": []
+      },
+      {
+       "n": 2,
+       "atual": "Mc 15,6-15",
+       "vulgata": "Mc 15,6-15",
+       "autores": [
+        "Beda",
+        "Glosa",
+        "Agostinho",
+        "Teofilato",
+        "Jerônimo"
+       ],
+       "trechos": 10,
+       "dias": []
+      },
+      {
+       "n": 3,
+       "atual": "Mc 15,16-20",
+       "vulgata": "Mc 15,16-20",
+       "autores": [
+        "Teofilato",
+        "Beda",
+        "Agostinho",
+        "Jerônimo"
+       ],
+       "trechos": 10,
+       "dias": []
+      },
+      {
+       "n": 4,
+       "atual": "Mc 15,20-28",
+       "vulgata": "Mc 15,20-28",
+       "autores": [
+        "Glosa",
+        "Jerônimo",
+        "Teofilato",
+        "Beda",
+        "Agostinho"
+       ],
+       "trechos": 25,
+       "dias": []
+      },
+      {
+       "n": 5,
+       "atual": "Mc 15,29-32",
+       "vulgata": "Mc 15,29-32",
+       "autores": [
+        "Jerônimo",
+        "Teofilato",
+        "Beda",
+        "Agostinho"
+       ],
+       "trechos": 6,
+       "dias": []
+      },
+      {
+       "n": 6,
+       "atual": "Mc 15,33-37",
+       "vulgata": "Mc 15,33-37",
+       "autores": [
+        "Beda",
+        "Agostinho",
+        "Teofilato",
+        "Jerônimo"
+       ],
+       "trechos": 11,
+       "dias": []
+      },
+      {
+       "n": 7,
+       "atual": "Mc 15,38-41",
+       "vulgata": "Mc 15,38-41",
+       "autores": [
+        "Glosa",
+        "Jerônimo",
+        "Teofilato",
+        "Beda",
+        "Agostinho",
+        "Orígenes"
+       ],
+       "trechos": 10,
+       "dias": []
+      },
+      {
+       "n": 8,
+       "atual": "Mc 15,42-47",
+       "vulgata": "Mc 15,42-47",
+       "autores": [
+        "Glosa",
+        "Beda",
+        "Jerônimo",
+        "Teofilato"
+       ],
+       "trechos": 11,
+       "dias": []
+      }
+     ],
+     "partes": []
+    },
+    {
+     "n": 16,
+     "arquivo": "homilias/catena-aurea/marcos/portugues/mc16",
+     "parma": "Parma p. 436–441",
+     "secoes": [
+      {
+       "n": 1,
+       "atual": "Mc 16,1-8",
+       "vulgata": "Mc 16,1-8",
+       "autores": [
+        "Jerônimo",
+        "Glosa",
+        "Severiano",
+        "Teofilato",
+        "Gregório",
+        "Agostinho",
+        "Beda"
+       ],
+       "trechos": 42,
+       "dias": [
+        "Vigília Pascal, Ano B"
+       ]
+      },
+      {
+       "n": 2,
+       "atual": "Mc 16,9-13",
+       "vulgata": "Mc 16,9-13",
+       "autores": [
+        "Agostinho",
+        "Beda",
+        "Teofilato",
+        "Gregório",
+        "Jerônimo",
+        "Severiano"
+       ],
+       "trechos": 15,
+       "dias": [
+        "Sábado da oitava da Páscoa"
+       ]
+      },
+      {
+       "n": 3,
+       "atual": "Mc 16,14-18",
+       "vulgata": "Mc 16,14-18",
+       "autores": [
+        "Glosa",
+        "Gregório",
+        "Jerônimo",
+        "Agostinho",
+        "Teofilato",
+        "Beda"
+       ],
+       "trechos": 12,
+       "dias": [
+        "Sábado da oitava da Páscoa",
+        "Conversão de São Paulo, Apóstolo (25/01)",
+        "Ascensão do Senhor, Ano B",
+        "São Marcos Evangelista (25/04)"
+       ]
+      },
+      {
+       "n": 4,
+       "atual": "Mc 16,19-20",
+       "vulgata": "Mc 16,19-20",
+       "autores": [
+        "Jerônimo",
+        "Agostinho",
+        "Gregório",
+        "Beda",
+        "Teofilato"
+       ],
+       "trechos": 8,
+       "dias": [
+        "Ascensão do Senhor, Ano B",
+        "São Marcos Evangelista (25/04)"
+       ]
+      }
+     ],
+     "partes": []
+    }
+   ]
+  }
+ },
+ "evangelhos": {
+  "Mc 1,1-8": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "2º Domingo do Advento, Ano B"
+   ]
+  },
+  "Mc 1,7-11": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "6 de janeiro (tempo do Natal)",
+    "Batismo do Senhor, Ano B"
+   ]
+  },
+  "Mc 1,12-15": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "1º Domingo da Quaresma, Ano B"
+   ]
+  },
+  "Mc 1,14-20": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Segunda-feira da 1ª semana do Tempo Comum, Ano I",
+    "Segunda-feira da 1ª semana do Tempo Comum, Ano II",
+    "3º Domingo do Tempo Comum, Ano B"
+   ]
+  },
+  "Mc 1,21-28": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     1,
+     8
+    ],
+    [
+     1,
+     9
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "4º Domingo do Tempo Comum, Ano B"
+   ]
+  },
+  "Mc 1,21b-28": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     1,
+     8
+    ],
+    [
+     1,
+     9
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Terça-feira da 1ª semana do Tempo Comum, Ano I",
+    "Terça-feira da 1ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 1,29-39": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     1,
+     10
+    ],
+    [
+     1,
+     11
+    ],
+    [
+     1,
+     12
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Quarta-feira da 1ª semana do Tempo Comum, Ano I",
+    "Quarta-feira da 1ª semana do Tempo Comum, Ano II",
+    "5º Domingo do Tempo Comum, Ano B"
+   ]
+  },
+  "Mc 1,40-45": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     1,
+     13
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Quinta-feira da 1ª semana do Tempo Comum, Ano I",
+    "Quinta-feira da 1ª semana do Tempo Comum, Ano II",
+    "6º Domingo do Tempo Comum, Ano B"
+   ]
+  },
+  "Mc 2,1-12": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     2,
+     1
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Sexta-feira da 1ª semana do Tempo Comum, Ano I",
+    "Sexta-feira da 1ª semana do Tempo Comum, Ano II",
+    "7º Domingo do Tempo Comum, Ano B"
+   ]
+  },
+  "Mc 2,13-17": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     2,
+     2
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Sábado da 1ª semana do Tempo Comum, Ano I",
+    "Sábado da 1ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 2,18-22": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     2,
+     3
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Segunda-feira da 2ª semana do Tempo Comum, Ano I",
+    "Segunda-feira da 2ª semana do Tempo Comum, Ano II",
+    "8º Domingo do Tempo Comum, Ano B"
+   ]
+  },
+  "Mc 2,23-3,6": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "9º Domingo do Tempo Comum, Ano B"
+   ]
+  },
+  "Mc 2,23-28": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     2,
+     4
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Terça-feira da 2ª semana do Tempo Comum, Ano I",
+    "Terça-feira da 2ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 3,1-6": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "Quarta-feira da 2ª semana do Tempo Comum, Ano I",
+    "Quarta-feira da 2ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 3,7-12": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     3,
+     2
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "Quinta-feira da 2ª semana do Tempo Comum, Ano I",
+    "Quinta-feira da 2ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 3,13-19": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     3,
+     3
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Sexta-feira da 2ª semana do Tempo Comum, Ano I",
+    "Sexta-feira da 2ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 3,20-21": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     3,
+     4
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "Sábado da 2ª semana do Tempo Comum, Ano I",
+    "Sábado da 2ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 3,20-35": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     6
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "10º Domingo do Tempo Comum, Ano B"
+   ]
+  },
+  "Mc 3,22-30": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "Segunda-feira da 3ª semana do Tempo Comum, Ano I",
+    "Segunda-feira da 3ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 3,31-35": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     3,
+     6
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Terça-feira da 3ª semana do Tempo Comum, Ano I",
+    "Terça-feira da 3ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 4,1-20": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     4,
+     1
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Quarta-feira da 3ª semana do Tempo Comum, Ano I",
+    "Quarta-feira da 3ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 4,21-25": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     4,
+     2
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Quinta-feira da 3ª semana do Tempo Comum, Ano I",
+    "Quinta-feira da 3ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 4,26-34": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "11º Domingo do Tempo Comum, Ano B",
+    "Sexta-feira da 3ª semana do Tempo Comum, Ano I",
+    "Sexta-feira da 3ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 4,35-41": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     4,
+     5
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "12º Domingo do Tempo Comum, Ano B",
+    "Sábado da 3ª semana do Tempo Comum, Ano I",
+    "Sábado da 3ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 5,1-20": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     5,
+     1
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Segunda-feira da 4ª semana do Tempo Comum, Ano I",
+    "Segunda-feira da 4ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 5,21-43": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "13º Domingo do Tempo Comum, Ano B",
+    "Terça-feira da 4ª semana do Tempo Comum, Ano I",
+    "Terça-feira da 4ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 6,1-6": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     6,
+     1
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "14º Domingo do Tempo Comum, Ano B",
+    "Quarta-feira da 4ª semana do Tempo Comum, Ano I",
+    "Quarta-feira da 4ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 6,7-13": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     6,
+     2
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "15º Domingo do Tempo Comum, Ano B",
+    "Quinta-feira da 4ª semana do Tempo Comum, Ano I",
+    "Quinta-feira da 4ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 6,14-29": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Sexta-feira da 4ª semana do Tempo Comum, Ano I",
+    "Sexta-feira da 4ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 6,30-34": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     6,
+     5
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "16º Domingo do Tempo Comum, Ano B",
+    "Sábado da 4ª semana do Tempo Comum, Ano I",
+    "Sábado da 4ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 6,34-44": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     6
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "Terça-feira depois da Epifania"
+   ]
+  },
+  "Mc 6,45-52": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     6,
+     7
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Quarta-feira depois da Epifania"
+   ]
+  },
+  "Mc 6,53-56": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     6,
+     8
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Segunda-feira da 5ª semana do Tempo Comum, Ano I",
+    "Segunda-feira da 5ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 7,1-8.14-15.21-23": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "22º Domingo do Tempo Comum, Ano B"
+   ]
+  },
+  "Mc 7,1-13": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     7,
+     1
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Terça-feira da 5ª semana do Tempo Comum, Ano I",
+    "Terça-feira da 5ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 7,14-23": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     7,
+     2
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Quarta-feira da 5ª semana do Tempo Comum, Ano I",
+    "Quarta-feira da 5ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 7,24-30": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     7,
+     3
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Quinta-feira da 5ª semana do Tempo Comum, Ano I",
+    "Quinta-feira da 5ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 7,31-37": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     7,
+     4
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "23º Domingo do Tempo Comum, Ano B",
+    "Sexta-feira da 5ª semana do Tempo Comum, Ano I",
+    "Sexta-feira da 5ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 8,1-10": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "Sábado da 5ª semana do Tempo Comum, Ano I",
+    "Sábado da 5ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 8,11-13": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     8,
+     2
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "Segunda-feira da 6ª semana do Tempo Comum, Ano I",
+    "Segunda-feira da 6ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 8,14-21": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     8,
+     2
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "Terça-feira da 6ª semana do Tempo Comum, Ano I",
+    "Terça-feira da 6ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 8,22-26": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     8,
+     3
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Quarta-feira da 6ª semana do Tempo Comum, Ano I",
+    "Quarta-feira da 6ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 8,27-33": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     8,
+     4
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Quinta-feira da 6ª semana do Tempo Comum, Ano I",
+    "Quinta-feira da 6ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 8,27-35": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "24º Domingo do Tempo Comum, Ano B"
+   ]
+  },
+  "Mc 8,34-9,1": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     8,
+     5
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Sexta-feira da 6ª semana do Tempo Comum, Ano I",
+    "Sexta-feira da 6ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 9,2-10": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "2º Domingo da Quaresma, Ano B",
+    "Transfiguração do Senhor (06/08), Ano B",
+    "Transfiguração do Senhor (06/08), Ano B, quando cai em domingo"
+   ]
+  },
+  "Mc 9,2-13": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Sábado da 6ª semana do Tempo Comum, Ano I",
+    "Sábado da 6ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 9,14-29": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     9,
+     3
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Segunda-feira da 7ª semana do Tempo Comum, Ano I",
+    "Segunda-feira da 7ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 9,30-37": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     9,
+     4
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "25º Domingo do Tempo Comum, Ano B",
+    "Terça-feira da 7ª semana do Tempo Comum, Ano I",
+    "Terça-feira da 7ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 9,38-40": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     9,
+     5
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "Quarta-feira da 7ª semana do Tempo Comum, Ano I",
+    "Quarta-feira da 7ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 9,38-43.45.47-48": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     6
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "26º Domingo do Tempo Comum, Ano B"
+   ]
+  },
+  "Mc 9,41-43.45-56.47-50": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     6
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "Quinta-feira da 7ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 9,41-50": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     6
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "Quinta-feira da 7ª semana do Tempo Comum, Ano I"
+   ]
+  },
+  "Mc 10,1-12": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     10,
+     1
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Sexta-feira da 7ª semana do Tempo Comum, Ano I",
+    "Sexta-feira da 7ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 10,2-16": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     10,
+     1
+    ],
+    [
+     10,
+     2
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "27º Domingo do Tempo Comum, Ano B"
+   ]
+  },
+  "Mc 10,13-16": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     10,
+     2
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Sábado da 7ª semana do Tempo Comum, Ano I",
+    "Sábado da 7ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 10,17-27": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     10,
+     3
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Segunda-feira da 8ª semana do Tempo Comum, Ano I",
+    "Segunda-feira da 8ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 10,17-30": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     10,
+     3
+    ],
+    [
+     10,
+     4
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "28º Domingo do Tempo Comum, Ano B"
+   ]
+  },
+  "Mc 10,28-31": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     10,
+     4
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Terça-feira da 8ª semana do Tempo Comum, Ano I",
+    "Terça-feira da 8ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 10,32-45": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     10,
+     5
+    ],
+    [
+     10,
+     6
+    ],
+    [
+     10,
+     7
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Quarta-feira da 8ª semana do Tempo Comum, Ano I",
+    "Quarta-feira da 8ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 10,35-45": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     10,
+     6
+    ],
+    [
+     10,
+     7
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "29º Domingo do Tempo Comum, Ano B"
+   ]
+  },
+  "Mc 10,46-52": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     10,
+     8
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "30º Domingo do Tempo Comum, Ano B",
+    "Quinta-feira da 8ª semana do Tempo Comum, Ano I",
+    "Quinta-feira da 8ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 11,11-26": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Sexta-feira da 8ª semana do Tempo Comum, Ano I",
+    "Sexta-feira da 8ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 11,27-33": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     11,
+     5
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Sábado da 8ª semana do Tempo Comum, Ano I",
+    "Sábado da 8ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 12,1-12": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     12,
+     1
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Segunda-feira da 9ª semana do Tempo Comum, Ano I",
+    "Segunda-feira da 9ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 12,13-17": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     12,
+     2
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Terça-feira da 9ª semana do Tempo Comum, Ano I",
+    "Terça-feira da 9ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 12,18-27": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     12,
+     3
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Quarta-feira da 9ª semana do Tempo Comum, Ano I",
+    "Quarta-feira da 9ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 12,28b-34": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     12,
+     4
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Sexta-feira da 3ª semana da Quaresma",
+    "31º Domingo do Tempo Comum, Ano B",
+    "Quinta-feira da 9ª semana do Tempo Comum, Ano I",
+    "Quinta-feira da 9ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 12,35-37": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     12,
+     5
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Sexta-feira da 9ª semana do Tempo Comum, Ano I",
+    "Sexta-feira da 9ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 12,38-44": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     12,
+     6
+    ],
+    [
+     12,
+     7
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "32º Domingo do Tempo Comum, Ano B",
+    "Sábado da 9ª semana do Tempo Comum, Ano I",
+    "Sábado da 9ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 13,24-32": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     13,
+     5
+    ],
+    [
+     13,
+     6
+    ],
+    [
+     13,
+     7
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "33º Domingo do Tempo Comum, Ano B"
+   ]
+  },
+  "Mc 13,33-37": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     13,
+     7
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "1º Domingo do Advento, Ano B"
+   ]
+  },
+  "Mc 14,12-16.22-26": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     14,
+     4
+    ],
+    [
+     14,
+     6
+    ],
+    [
+     14,
+     7
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "Corpo e Sangue de Cristo, Ano B",
+    "Domingo de Ramos, Ano B"
+   ]
+  },
+  "Mc 16,1-7": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     16,
+     1
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "Vigília Pascal, Ano B"
+   ]
+  },
+  "Mc 16,9-15": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     16,
+     2
+    ],
+    [
+     16,
+     3
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "Sábado da oitava da Páscoa"
+   ]
+  },
+  "Mc 16,15-18": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     16,
+     3
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "Conversão de São Paulo, Apóstolo (25/01)"
+   ]
+  },
+  "Mc 16,15-20": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     16,
+     3
+    ],
+    [
+     16,
+     4
+    ]
+   ],
+   "alem": true,
+   "dias": [
+    "Ascensão do Senhor, Ano B",
+    "São Marcos Evangelista (25/04)"
+   ]
+  }
+ }
+}

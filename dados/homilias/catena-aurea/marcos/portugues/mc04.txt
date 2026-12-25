@@ -1,0 +1,286 @@
+@capitulo 4 | Parma p. 357–363
+@lingua pt-BR
+@original latim/mc04.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 2, 2026-12-24); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/mc04.json
+
+@secao 1 | Vulgata Mc 4,1-20 | atual Mc 4,1-20 | Parma p. 357 (Evangelho), p. 357–360 (comentário)
+@evangelho
+E de novo começou a ensinar junto ao mar; e reuniu-se junto a ele uma grande multidão, de modo que, subindo a uma barca, se sentou no mar: e toda a multidão estava em terra junto ao mar: e ensinava-lhes muitas coisas em parábolas, e dizia-lhes na sua doutrina: Ouvi: eis que saiu o semeador a semear: e enquanto semeia, uma parte caiu junto ao caminho, e vieram as aves do céu, e a comeram: outra parte, porém, caiu sobre os pedregais, onde não tinha muita terra; e logo brotou, porque não tinha profundidade de terra; e quando nasceu o sol, abrasou-se, e porque não tinha raiz, secou: e outra caiu nos espinhos, e subiram os espinhos, e a sufocaram, e não deu fruto: e outra caiu em terra boa, e dava fruto que subia, e crescia, e trazia um trinta, e um sessenta, e um cem. E dizia: Quem tem ouvidos de ouvir, ouça. E quando esteve a sós, interrogaram-no os doze que estavam com ele, sobre a parábola. E dizia-lhes: A vós foi dado conhecer o mistério do reino de Deus, mas aos que estão de fora tudo se faz em parábolas: para que vendo vejam, e não vejam; e ouvindo ouçam, e não entendam, para que porventura não se convertam, e lhes sejam perdoados os pecados. E disse-lhes: Não conheceis esta parábola? E como conhecereis todas as parábolas? Quem semeia, semeia a palavra. Estes, porém, são os que estão junto ao caminho onde se semeia a palavra, e quando a ouviram, logo vem satanás, e tira a palavra que foi semeada nos seus corações: e estes são semelhantemente os que são semeados sobre os pedregais, os quais, quando ouviram a palavra, logo a recebem com alegria, e não têm raiz em si; mas são temporais, depois, surgida a tribulação e a perseguição por causa da palavra, logo se escandalizam: e outros são os que são semeados nos espinhos; estes são os que ouvem a palavra, e as angústias do século, e o engano das riquezas, e a concupiscência pelas demais coisas, entrando, sufocam a palavra, e fica sem fruto: e estes são os que foram semeados sobre a terra boa, os quais ouvem a palavra, e a recebem, e frutificam, um trinta, e um sessenta, e um cem.
+
+@trecho Teofilato | no início do Comentário ao cap. 4 de Marcos
+Embora o Senhor parecesse antes negligenciar a mãe, ainda assim a respeita: pois por isso sai junto ao mar: por isso se diz: E de novo começou Jesus a ensinar junto ao mar.
+
+@trecho Beda | cap. 18 sobre Marcos, no início
+Se, com efeito, examinamos o Evangelho de Mateus, é patente que esta doutrina do Senhor junto ao mar foi no mesmo dia em que o discurso anterior foi celebrado na casa: pois, terminado o primeiro discurso, Mateus acrescentou logo no cap. 13, dizendo: “Naquele dia, saindo da casa, sentava-se junto ao mar.”
+
+@trecho Jerônimo | Mc 4, no início do Comentário
+Começou, porém, a ensinar junto ao mar, para que o lugar de ensinar indique que os ouvintes eram amargos e instáveis.
+
+@trecho Beda | cap. 18, no lugar citado
+Deixada também a casa, começou a ensinar junto ao mar: porque, deixada a sinagoga, veio para reunir, pelos apóstolos, a multidão do povo gentio: por isso se segue: E reuniu-se junto a ele uma grande multidão, de modo que, subindo a uma barca, se sentou no mar.
+
+@trecho Crisóstomo
+Convém entender que isto não foi feito sem causa; mas para que não deixasse ninguém atrás de si, mas tivesse todos os ouvintes diante da face.
+
+@trecho Beda | no lugar citado, a partir do meio do Comentário
+Esta barca prefigurava a Igreja que devia ser edificada no meio das nações: na qual o Senhor consagra para si uma morada querida.
+
+@ligacao
+Segue-se: E dizia-lhes muitas coisas em parábolas.
+
+@trecho Jerônimo | pouco depois do início do Comentário ao cap. 4
+Parábola é uma comparação, feita sob alguma semelhança, de coisas de natureza discrepante: παραβολὴ paravoli, com efeito, em vocábulo grego diz-se semelhança, quando indicamos por algumas comparações aquilo que queremos que seja entendido. Assim, com efeito, dizemos que alguém é férreo quando desejamos que se entenda duro e forte: quando comparamos o veloz aos ventos ou às aves. Fala, porém, às multidões em parábolas segundo o costume da sua providência, para que os que não podiam captar as coisas celestes pudessem perceber, por uma semelhança terrena, as coisas ouvidas.
+
+@trecho Crisóstomo | hom. 45 sobre Mateus, antes do meio
+Com efeito, ergue pela parábola a mente dos ouvintes, para tornar mais manifesto o discurso, mostrando as coisas à vista.
+
+@trecho Teofilato | Mc 4, não longe do início
+E para tornar os ouvintes mais atentos, propõe a primeira parábola, a da semente, que é a palavra de Deus: por isso se segue: E dizia-lhes na sua doutrina: não de Moisés, não dos profetas, porque prega o seu Evangelho: Saiu o semeador a semear. O semeador, porém, é Cristo.
+
+@trecho Crisóstomo | hom. 45 sobre Mateus
+Não saiu, porém, quanto ao lugar, aquele que está presente a todos, e enche; mas quanto ao hábito e à dispensação, porque se tornou mais próximo de nós pelo manto da carne. Com efeito, porque não queríamos ir a ele, impedindo os pecados o nosso caminho, ele mesmo saiu a nós. Saiu, porém, pregando, a semear o discurso da piedade, que ele dizia copiosamente. Não repete, porém, a mesma palavra no que diz: Saiu o semeador a semear: com efeito, sai às vezes o semeador, ou para lavrar um campo novo, ou para arrancar as ervas más, ou para operar alguma outra coisa. Este, porém, saiu a semear.
+
+@trecho Beda | cap. 19 sobre Marcos, não longe do início
+Ou então, saiu a semear, quando, depois de chamada à sua fé a parte eleita da sinagoga, difundiu também para a vocação dos gentios os dons da sua graça:
+
+@trecho Crisóstomo | hom. 45 sobre Mateus, pouco antes do meio
+Assim como, porém, o semeador não discerne a terra sujeita, mas simplesmente e sem discrição lança a semente; assim também ele fala a todos: e para significar isto acrescenta: E enquanto semeia, uma parte caiu junto ao caminho.
+
+@trecho Teofilato | Mc 4, sobre: E enquanto semeia
+Vê que não disse que o lançou no caminho, mas que caiu: com efeito, quem semeia, quanto está nele, lança em terra boa, mas se esta for má, corrompe a palavra. O caminho, porém, é Cristo; os infiéis, porém, estão junto ao caminho, isto é, fora de Cristo.
+
+@trecho Beda | cap. 19 sobre Marcos, não longe do início
+Ou então, o caminho é a mente, trilhada pelo movimento assíduo de maus pensamentos, de modo que a semente da palavra não consiga germinar nela. E por isso, tudo o que de boa semente tocar a vizinhança de tal caminho, perece, e é arrebatado pelos demônios: por isso se segue: E vieram as aves do céu e a comeram. Com razão, porém, os demônios são chamados aves do céu, ou porque são de natureza celeste e espiritual, ou porque habitam no ar. Ou então os que estão junto ao caminho são negligentes e preguiçosos. Segue-se: Outra parte, porém, caiu sobre os pedregais. Chama pedra a dureza da mente proterva, terra a leveza da alma obediente, sol o fervor da perseguição que se enfurece. A profundidade, pois, da terra, que devia receber a semente de Deus, é a probidade de um ânimo exercitado nas disciplinas celestes e regularmente instruído para obedecer às divinas palavras. Os lugares pedregosos, porém, que não têm a força de receber a raiz, são aqueles corações que só com a doçura do discurso ouvido e com as promessas celestes se deleitam por um tempo; mas no tempo da tentação recuam, porque há pouco neles de desejo salutar, que conceba a semente da vida.
+
+@trecho Teofilato | Mc 4, sobre o passo: Outra parte caiu
+Ou então, pedregosos são os que, aderindo um pouco à pedra, isto é, a Cristo, enquanto por um tempo recebem a palavra, depois a rejeitam, recuando. Segue-se: E outra caiu entre os espinhos: pelo que são significadas as almas que cuidam de muitas coisas: pois os espinhos são os cuidados.
+
+@trecho Crisóstomo | hom. 45 sobre Mateus, a partir do meio
+Em seguida, porém, põe a terra boa, dizendo: E outra caiu em terra boa. Com efeito, segundo a condição da terra é a diferença dos frutos. É grande, porém, o amor do semeador pelos homens: porquanto adverte os primeiros, e não rejeita os segundos, e concede lugar aos terceiros.
+
+@trecho Teofilato | neste lugar
+Vê também como são muitíssimos os maus e poucos os que se salvam: pois a quarta parte da semente é encontrada salva.
+
+@trecho Crisóstomo | no lugar citado
+Contudo, a maior parte da semente não se perde por ocasião do semeador, mas da terra que recebe, isto é, da alma que ouve. E de fato o agricultor material, semeando deste modo, seria com razão censurado: pois não ignora que a pedra, ou o caminho, ou a terra espinhosa não se tornam terra fértil; nos seres racionais, porém, não é assim: pois é possível que a pedra se torne terra fértil, e o caminho não seja pisado, e os espinhos sejam destruídos; o que, se não pudesse ser feito, não teria semeado ali. Por isso, pois, nos dá a esperança da penitência. Segue-se: E dizia: Quem tem ouvidos de ouvir, ouça.
+
+@trecho Jerônimo | cap. 4, sobre: Quem tem ouvidos
+Todas as vezes que esta admoestação é interposta no Evangelho ou no Apocalipse de João, insinua-se que é místico isto que se diz, e que é para ser ouvido e aprendido: pois os ouvidos de ouvir são os do coração, e os ouvidos do sentido interior, de obedecer e de fazer o que foi mandado.
+
+@ligacao
+Segue-se: E quando esteve a sós, interrogavam-no os doze que estavam com ele sobre expor a parábola. E dizia-lhes: A vós foi dado saber o mistério do reino de Deus; mas aos que estão de fora tudo se faz em parábolas.
+
+@trecho Beda | cap. 19 sobre Marcos
+Como se dissesse: Vós, que sois dignos de ser instruídos em tudo o que convém à pregação, aprendereis a manifestação das parábolas. Para esses, porém, usei de parábolas, porque não são dignos de aprender por causa da sua malícia: pois os que não guardavam a obediência da Lei que tinham recebido, foi justo que não tivessem participação no novo discurso; mas sejam alheios a ambos. Mostra, com efeito, pela obediência dos discípulos que, pelo contrário, os demais se tornaram indignos da doutrina mística. Depois, porém, pela indução da voz profética, confunde a malícia deles, como que de longe confutada: por isso se segue: Para que vendo vejam e não vejam, e ouvindo ouçam e não entendam; como se dissesse: Para que se cumpra a profecia que isto prediz.
+
+@trecho Teofilato | neste lugar
+Deus, com efeito, os fez videntes, isto é, entendendo o bem; eles, porém, não veem, fingindo voluntariamente não ver, para que não se convertam, e se corrijam, como se invejassem a sua própria salvação.
+
+@ligacao
+Segue-se: Para que porventura não se convertam e lhes sejam perdoados os pecados.
+
+@trecho Crisóstomo | hom. 56 sobre Mateus
+Assim, pois, veem e não veem, ouvem e não entendem: com efeito, o que veem e ouvem acontece-lhes pela graça de Deus; mas que vejam e não entendam acontece-lhes porque não querem receber a graça, mas fecham os olhos, e fingem não ver, e não assentem ao que se diz; e assim não são mudados dos pecados pelo fato de verem e ouvirem, mas sofrem o contrário.
+
+@trecho Teofilato | neste lugar
+Ou então, pode-se entender de outro modo que aos demais falava em parábolas, para que vendo não vejam, e ouvindo não entendam. Deus, com efeito, dá a vista e o entendimento aos que pedem, mas aos demais cega, para que não lhes seja para maior repreensão o fato de que, quando entendiam, não quiseram fazer o que convém; por isso se segue: Para que porventura não se convertam e lhes sejam perdoados os pecados.
+
+@trecho Agostinho | Questões sobre os Evangelhos
+Ou então, entende-se que eles mereceram isto por seus pecados: não entender, e contudo isto mesmo lhes foi feito misericordiosamente, para que conhecessem os seus pecados e, convertidos, merecessem o perdão.
+
+@trecho Beda | cap. 19 sobre Marcos, pouco depois do meio
+Para os que estão de fora, pois, tudo se faz em parábolas, a saber, tanto os fatos como as palavras do Salvador: porque nem nos milagres que operava, nem nos arcanos que pregava, podem conhecê-lo como Deus; e por isso não podem chegar à remissão dos pecados.
+
+@trecho Crisóstomo
+O fato de que não lhes falava senão em parábolas, e nem de todo deixava de falar demonstra que aos que são próximos do bem, embora em si mesmos não tenham o bem, contudo lhes é mostrado o oculto. Quando, porém, alguém se aproxima com reverência e coração reto, consegue abundantemente a revelação das coisas ocultas; quando, porém, não sente coisas sãs, nem nas coisas que são fáceis para muitos será digno, nem sequer da audição delas.
+
+@ligacao
+Segue-se: E disse-lhes; Não conheceis esta parábola? E como conhecereis todas as parábolas?
+
+@trecho Jerônimo | Mc 4, no primeiro Comentário
+Convinha, pois, que aqueles a quem falava em parábolas procurassem o que não entendiam, e pelos apóstolos, que tinham por desprezados, aprendessem o mistério do reino, que eles mesmos não tinham.
+
+@trecho Glosa
+E por isso o Senhor, dizendo isto, mostra que convinha que eles entendessem tanto esta primeira parábola como todas as seguintes: por isso, expondo, acrescenta: Quem semeia, semeia a palavra.
+
+@trecho Crisóstomo | hom. 45 sobre Mateus, a partir do meio
+E de fato o profeta comparou a doutrina do povo à plantação de uma vinha; aqui, porém, à sementeira, manifestando por isto que a obediência é agora mais breve e mais fácil, e logo dará fruto.
+
+@trecho Beda | cap. 19 sobre Marcos
+Nesta exposição do Senhor compreende-se toda a diferença dos que puderam ouvir as palavras de salvação, mas não conseguem chegar à salvação. Há, com efeito, os que a palavra que ouvem a percebem sem nenhuma fé, nenhum entendimento, nenhuma ocasião ao menos de provar a utilidade; dos quais diz: Estes, porém, são os que estão junto ao caminho. Pois a palavra confiada aos seus corações, os espíritos imundos, como as aves a semente do caminho trilhado, logo a arrebatam. Há os que provam a utilidade da palavra ouvida e saboreiam o desejo; mas, para que não cheguem àquilo que provam, uns, aterrando-os com as adversidades desta vida, outros, lisonjeando-os com as prosperidades, os retardam; dos primeiros deles se diz: E estes são semelhantemente os que estão sobre os pedregais: dos outros se diz: E outros são os que estão entre os espinhos. Os espinhos, porém, chamam-se riquezas, porque com as picadas dos seus pensamentos laceram a mente; e quando a arrastam até o pecado, como que a ensanguentam com uma ferida infligida. Diz, porém: E as angústias do século, e o engano das riquezas: pois quem quer que o apetite supérfluo das riquezas engane, é necessário que logo a angústia de contínuos cuidados o aflija. Acrescenta, porém: E a concupiscência pelas demais coisas: porque quem, desprezados os mandamentos de Deus, estava afastado, cobiçando as demais coisas não pode chegar ao gozo da bem-aventurança. Sufocam, porém, tais concupiscências a palavra: porque, como que a entrada do sopro vital, matam o bom desejo, ao qual não permitem entrar. Excluem-se, porém, destas diferenças de homens os gentios, que nem merecem ouvir as palavras da vida.
+
+@trecho Teofilato | Mc 1, pouco antes do meio do Comentário
+Dos que recebem a semente, convenientemente, por sua vez, são três os graus: por isso se segue: E estes são os que foram semeados sobre a terra boa. Os que frutificam em cem são os que têm uma vida perfeita e obediente, como as virgens e os eremitas; os que em sessenta, os que se comportam medianamente, como os continentes e os que estão no cenóbio; os que em trinta, os que, de fato, são pequenos, produzindo fruto segundo a sua própria virtude, como os leigos e os que estão no matrimônio.
+
+@trecho Beda | cap. 19 sobre Marcos, não longe do fim
+Ou então, frutifica em trinta, quando alguém insinua nos corações dos eleitos a fé na santa Trindade; em sessenta, quando ensina a perfeição da boa operação; em cem, quando demonstra os prêmios do reino celeste: pois os cem, contando, são transferidos para a mão direita: por isso são postos com razão na significação: da bem-aventurança perpétua. A terra boa é, porém, a consciência dos eleitos, que faz o contrário de todas as três terras ditas: porque tanto recebe de bom grado a semente da palavra a ela confiada, como, recebida, a conserva constantemente entre as adversidades e as prosperidades até os tempos dos frutos.
+
+@trecho Jerônimo | Mc 4, al., a partir do início do Comentário
+Ou então, o fruto da terra está contido em trinta, sessenta e cem; isto é, na Lei e na profecia e no Evangelho.
+
+@secao 2 | Vulgata Mc 4,21-25 | atual Mc 4,21-25 | Parma p. 357 (Evangelho), p. 360 (comentário)
+@evangelho
+E dizia-lhes. Acaso vem a lâmpada para ser posta sob o alqueire, ou sob o leito? Não para ser posta sobre o candelabro? Pois não há nada escondido que não se manifeste, nem se fez algo oculto que não venha a público. Se alguém tem ouvidos de ouvir, ouça. E dizia-lhes: Vede o que ouvis. Na medida em que tiverdes medido, ser-vos-á medido de novo. Pois a quem tem, será dado: e a quem não tem, até o que tem será tirado dele.
+
+@trecho Crisóstomo
+Depois da interrogação dos discípulos acerca da parábola, e da explanação, acrescenta bem: E dizia-lhes: Acaso vem a lâmpada para ser posta sob o alqueire, ou sob o leito? Não para ser posta sobre o candelabro? como se dissesse: Por isso a parábola foi dita, não para ficar imanifesta, ou oculta, como que sob o alqueire, ou sob o leito, mas para ser manifestada aos dignos. A lâmpada em nós é a natureza intelectual, que segundo a proporção da iluminação, ou aparece claramente, ou obscuramente. Se, com efeito, as meditações que alimentam a luz, e as lembranças, em que tal lâmpada se acende, forem negligenciadas, logo se apaga.
+
+@trecho Jerônimo | Mc 4, sobre: Acaso vem a lâmpada
+Ou então, a lâmpada é a palavra acerca das três sementes; o alqueire, ou o leito, é o ouvido dos desobedientes; o candelabro são os apóstolos, que o Verbo de Deus iluminou: por isso se segue: Pois não há nada escondido. Escondido e oculto é a parábola da semente; vem, porém, a público, quando é tratada pelo Senhor.
+
+@trecho Teofilato | Mc 4, perto do meio do Comentário
+Ou então, aqui o Senhor adverte os discípulos a serem luminosos segundo a vida e o modo de vida; como se dissesse: Assim como a lâmpada é posta para luzir, assim todos olharão para a vossa vida. Portanto, procurai ter uma boa vida, e não vos senteis nos cantos; mas sede lâmpada: pois a lâmpada não sob o leito, mas posta sobre o candelabro, luz. Esta lâmpada, de fato, é necessário pôr sobre o candelabro, isto é, na altura do modo de vida que é segundo Deus, para que também aos outros possa luzir: não sob o alqueire, isto é, em torno da gula; nem sob o leito, isto é, no ócio: pois ninguém que se aplica aos alimentos, e ama o repouso, pode ser lâmpada que luz para todos.
+
+@trecho Beda | cap. 20 sobre Marcos, pouco depois do início
+Ou então, porque o tempo da nossa vida está contido sob a certa medida da divina providência, com razão é comparado ao alqueire: o leito, porém, é o corpo da alma, no qual, habitando temporariamente, repousa. Quem, pois, por amor da vida temporal e das seduções carnais esconde a palavra de Deus, cobre a lâmpada com o alqueire ou com o leito; põe, porém, a lâmpada sobre o candelabro quem submete o seu corpo ao ministério da palavra de Deus: por isso, com estas palavras, ensina tipicamente a figura de pregar: por isso se segue: Pois não há nada escondido que não seja revelado, nem se fez algo oculto que não venha a público; como se dissesse: Não vos envergonheis do Evangelho, mas entre as trevas dos perseguidores levantai a luz da palavra de Deus sobre o candelabro do vosso corpo, retendo com mente firme aquele dia em que Deus iluminará o escondido das trevas: pois então a vós aguarda louvor, e aos adversários, pena eterna.
+
+@trecho Crisóstomo
+Ou de outro modo. Não há nada escondido; como se dissesse: Se vós conduzirdes a vida com diligência, as acusações não poderão obscurecer a vossa lâmpada.
+
+@trecho Teofilato | Mc 4, depois do meio do Comentário
+Cada um de nós, com efeito, quer algo bom, quer algo mau tenha feito no passado, manifestam-se no presente, e muito mais no futuro. Que há, com efeito, mais oculto que Deus? Mas contudo também ele foi manifestado na carne.
+
+@ligacao
+Segue-se: Se alguém tem ouvidos de ouvir, ouça.
+
+@trecho Beda | cap. 20 sobre Marcos, sobre: Quem tem ouvidos de ouvir
+Isto é, se alguém tem o sentido de entender a palavra de Deus, não se subtraia, não volte o ouvido para as fábulas; mas ao que a verdade disse acomode o ouvido de perscrutar, as mãos de cumprir, a língua de pregar.
+
+@ligacao
+Segue-se: E dizia-lhes: Vede o que ouvis.
+
+@trecho Teofilato | Mc 4, no meio do Comentário
+Para que, a saber, não escapeis a nada do que vos é dito por mim. Na medida em que tiverdes medido, ser-vos-á medido de novo; isto é, qualquer medida de atenção que introduzirdes, tanta utilidade recebereis.
+
+@trecho Beda | sobre: Na medida em que tiverdes medido
+Ou de outro modo. Se com solicitude tiverdes procurado fazer todas as boas coisas que podeis, e dá-las a conhecer aos próximos: estará presente a divina piedade, que vos conferirá no presente o sentido de captar coisas mais altas e o afeto de realizar coisas melhores, e no futuro acrescentará a retribuição eterna; e por isso se acrescenta: E ser-vos-á acrescentado.
+
+@trecho Jerônimo | no lugar citado
+Ou de outro modo. Segundo a medida da fé é dividida a cada um a inteligência dos mistérios, e à ciência também serão acrescentadas virtudes. Segue-se: Pois a quem tem será dado; isto é, quem tem a fé terá a virtude; e quem tem a obra da palavra terá também a inteligência do mistério: e quem não tem, ao contrário, a fé fica falto de virtude; e quem não tem a obra da palavra carece da inteligência dele; e quem não entende já perdeu o ouvido.
+
+@trecho Crisóstomo | hom. 31, na obra incompleta, sobre Mateus, perto do fim
+Ou de outro modo. Quem tem, a saber, o afeto e a vontade de ouvir, e de pedir, ser-lhe-á dado, quem, porém, não tem o desejo da audição divina, e o que lhe acontece ter da Lei escrita será tirado dele.
+
+@trecho Beda | cap. 20 sobre Marcos, pouco antes do meio
+Às vezes, com efeito, o leitor engenhoso, negligenciando-se, priva-se da sabedoria, que o lento de engenho, elaborando com mais estudo, saboreia.
+
+@trecho Crisóstomo
+Pode-se, porém, dizer por isso que não tem, porque não tem a verdade. Diz, porém: O que tem, pelo fato de ter a mentira: pois pensa ter algo quem existe de intelecto mentiroso.
+
+@secao 3 | Vulgata Mc 4,26-29 | atual Mc 4,26-29 | Parma p. 357 (Evangelho), p. 360–361 (comentário)
+@evangelho
+E dizia: Assim é o reino de Deus, como se um homem lançasse a semente na terra, e dormisse, e se levantasse de noite e de dia, e a semente germinasse e crescesse enquanto ele não sabe. Pois a terra frutifica por si mesma, primeiro a erva, depois a espiga, depois o trigo cheio na espiga. E quando tiver produzido de si os frutos, logo mete a foice, porque está presente a ceifa.
+
+@trecho Crisóstomo
+Pôs acima a parábola das três sementes perdidas de diversos modos e de uma salva; da qual, segundo a proporção da fé e da operação, mostra três diferenças: aqui, porém, põe uma parábola somente dos salvos: por isso diz: E dizia: Assim é o reino de Deus, como se um homem lançasse a semente na terra.
+
+@trecho Jerônimo | sobre: Assim é o reino de Deus
+O reino de Deus é a Igreja, que é regida por Deus, e ela mesma rege os homens e os poderes contrários, e calca os vícios.
+
+@trecho Crisóstomo
+Ou então, chama reino de Deus a fé nele e a dispensação da humanidade; o qual reino é, de fato, como se um homem lançasse a sementeira: pois ele mesmo, sendo Deus e Filho de Deus, feito homem imutavelmente por nós, semeou a terra; isto é, iluminou todo o mundo com a palavra do divino conhecimento.
+
+@trecho Jerônimo | no lugar citado
+A semente, com efeito, é a palavra da vida; a terra, os corações humanos; e o dormir do homem é a morte do Salvador. A semente levanta-se de noite e de dia: porque, depois do sono de Cristo, o número dos que creem, pelas adversidades e prosperidades, germinou cada vez mais na fé, e cresceu na obra.
+
+@trecho Crisóstomo
+Ou então, levanta-se o próprio Cristo, que estava sentado esperando, por longanimidade, que os que recebem a semente frutificassem. Levanta-se, porém, isto é, erguendo-nos para a frutificação pela palavra da sua benevolência, por meio das armas da justiça à direita, pelas quais se significa o dia, e à esquerda, pelas quais se significa a noite das perseguições: pois por elas a semente germina, e não seca.
+
+@trecho Teofilato | neste lugar
+Ou de outro modo. Cristo dorme, isto é, sobe ao céu, onde, embora pareça dormir, levanta-se contudo de noite, quando pelas tentações nos ergue para o seu conhecimento; de dia, porém, quando por causa das orações dispõe a nossa salvação.
+
+@trecho Jerônimo | no lugar citado
+O que, porém, diz: Enquanto ele não sabe, é uma locução trópica; isto é, faz-nos não saber qual fruto traz até o fim.
+
+@trecho Crisóstomo
+Ou então, diz: Não sabe ele, para mostrar a livre vontade dos que recebem a palavra: pois à nossa vontade confia a obra, e não opera ele sozinho tudo, para que o bem não pareça involuntário: por isso acrescenta: Pois a terra frutifica por si mesma; isto é, não coagida por necessidade contra a própria vontade, mas é levada pela vontade a frutificar.
+
+@ligacao
+Primeiro a erva.
+
+@trecho Jerônimo | no lugar citado
+Isto é, o temor: “pois o princípio da sabedoria é o temor do Senhor:” Sl 110. Depois a espiga, isto é, a penitência lacrimosa; depois o fruto cheio na espiga, isto é, a caridade: “pois a plenitude da Lei é a caridade:” Rm 12.
+
+@trecho Crisóstomo
+Ou então, primeiro frutifica a erva na lei da natureza, crescendo pouco a pouco para o progresso; depois produz espigas para serem colhidas em feixe, e oferecidas no altar ao Senhor, a saber, na Lei de Moisés; depois o fruto cheio no Evangelho: ou porque não só nos convém reverdecer pela obediência, mas ser prudentes, e como espigas de caniço permanecer eretos, sem nos importarmos com os ventos que agitam. Convém-nos também cuidar da alma pela assiduidade da memória, para que, como espigas, levemos fruto; isto é, demonstremos completa a operação da virtude.
+
+@trecho Teofilato | Mc 4, sobre: A terra frutifica
+Com efeito, germinamos a erva quando mostramos o princípio do bem; depois a espiga, quando podemos resistir às tentações; depois o fruto, quando alguém opera o perfeito.
+
+@ligacao
+Segue-se: E quando tiver produzido de si os frutos, logo mete a foice, porque está presente a ceifa.
+
+@trecho Jerônimo | sobre: Mete a foice
+A foice é a morte, ou o juízo, que tudo corta; a ceifa é a consumação do século.
+
+@trecho Gregório | Morais, liv. 22, cap. 20
+Ou de outro modo. O homem lança a semente na terra quando insere no seu coração a boa intenção; dorme, porém, quem já repousa na esperança da boa obra; de noite, porém, se levanta, e de dia, porque progride entre as adversidades e as prosperidades, enquanto ele não sabe, ele que ainda não consegue medir os seus crescimentos, e contudo a virtude concebida é conduzida à perfeição. Quando, pois, concebemos bons desejos, lançamos a semente na terra; quando começamos a operar retamente; somos erva; quando crescemos até o progresso da boa obra, chegamos à espiga; quando na perfeição da mesma obra nos consolidamos, já produzimos o trigo cheio na espiga.
+
+@secao 4 | Vulgata Mc 4,30-34 | atual Mc 4,30-34 | Parma p. 357 (Evangelho), p. 361–362 (comentário)
+@evangelho
+E dizia. A que assemelharemos o reino de Deus, ou a que parábola o compararemos? É como o grão de mostarda, que, quando for semeado na terra, é menor que todas as sementes que há na terra, e quando tiver nascido, ergue-se em árvore, e se faz maior que todas as hortaliças, e faz ramos grandes, de modo que as aves do céu possam habitar sob a sua sombra. E com muitas parábolas tais lhes falava a palavra, conforme podiam ouvir; sem parábola, porém, não lhes falava. Em particular, porém, explicava tudo aos seus discípulos.
+
+@trecho Glosa
+Depois de ter posto a parábola da frutificação da semente do Evangelho, aqui acrescenta outra parábola para mostrar a excelência da doutrina evangélica sobre todas as outras doutrinas: por isso se diz: E dizia: A que assemelharemos o reino de Deus?
+
+@trecho Teofilato | Mc 4, a partir do meio do Comentário
+Pequeníssima é, de fato, a palavra da fé. Crê em Deus, e serás salvo. Mas espalhada sobre a terra, a pregação foi dilatada e aumentada, de modo que as aves do céu, isto é, os homens contemplativos, e elevados pelo intelecto e pelo conhecimento, habitam sob ela. Quantos sábios dos gentios, deixando a sabedoria, repousaram sob a pregação do Evangelho? Maior que todas, pois, se fez a pregação.
+
+@trecho Crisóstomo
+E também porque o que foi anunciado aos homens em breves discursos, a sabedoria que se diz entre os perfeitos o dilatou acima de todos os discursos: porque nada é maior que esta verdade.
+
+@trecho Teofilato | no lugar citado
+Fez, porém, ramos grandes: pois alguns dos apóstolos foram divididos para Roma, e alguns para a Índia, e alguns para outras partes da terra, como ramos.
+
+@trecho Jerônimo
+Ou então, esta semente é mínima no temor, grande, porém, na caridade, que é maior que todas as hortaliças, porque Deus é caridade, e toda carne é feno. Fez, porém, ramos de misericórdia e de compaixão, quando sob a sombra os pobres de Cristo, que são os animais do céu, se deleitam em habitar:
+
+@trecho Beda | cap. 20 sobre Marcos
+O homem, porém, que semeia, por muitos é entendido como o próprio Salvador, por outros, porém, como o próprio homem que semeia no seu coração.
+
+@trecho Crisóstomo
+Depois, porém, Marcos, comprazendo-se na brevidade, mostrando a natureza das parábolas, acrescenta: E com muitas parábolas tais lhes falava a palavra conforme podiam ouvir.
+
+@trecho Teofilato | Mc 4, sobre o passo: Sem parábola não lhes falava
+Porque as multidões eram indoutas, instrui-as a partir de coisas comestíveis e de nomes habituais; e por isso acrescenta: Sem parábola, porém, não lhes falava, para que, a saber, fossem movidas a aproximar-se e a interrogar. Segue-se: Em particular, porém, explicava tudo aos seus discípulos, a saber, aquelas coisas sobre as quais interrogavam como ignorantes, não simplesmente todas, tanto as manifestas como as imanifestas.
+
+@trecho Jerônimo | sobre: Em particular, porém, os discípulos
+Eles, com efeito, eram dignos de ouvir em particular os mistérios no íntimo, no temor da sabedoria, os que, afastados dos tumultos dos maus pensamentos, permaneciam na solidão das virtudes: pois a sabedoria é percebida no tempo do ócio.
+
+@secao 5 | Vulgata Mc 4,35-40 | atual Mc 4,35-41 | Parma p. 357 (Evangelho), p. 362–363 (comentário)
+@evangelho
+E disse-lhes naquele dia, quando já era tarde: Passemos para o outro lado. E, despedindo a multidão, tomam-no consigo, como estava na barca, e havia outras barcas com ele. E levantou-se uma grande tempestade de vento, e lançava as ondas na barca, de modo que a barca se enchia. E ele mesmo estava na popa, dormindo sobre o travesseiro; e despertam-no, e dizem-lhe: Mestre, não te diz respeito que pereçamos? E, levantando-se, ameaçou o vento, e disse ao mar: Cala-te, emudece. E cessou o vento. E fez-se grande calma. E disse-lhes: Por que sois tímidos? Ainda não tendes fé? E temeram com grande temor, e diziam uns aos outros: Quem pensas que é este, que o mar e os ventos lhe obedecem?
+
+@trecho Jerônimo | no mesmo lugar
+Depois da doutrina, vieram então ao mar, e são perturbados pelas ondas: por isso se diz: E disse-lhes naquele dia, quando já era tarde: Passemos para o outro lado.
+
+@trecho Remígio
+Lê-se, com efeito, que o Senhor teve três refúgios, a saber, o da barca, o do monte e o do deserto: todas as vezes que era apertado pelas multidões, refugiava-se em algum deles. Quando, pois, o Senhor viu muitas multidões à sua volta, querendo, como homem, esquivar a importunidade delas, mandou que os seus discípulos atravessassem.
+
+@ligacao
+Segue-se: E, despedindo a multidão, tomam-no consigo, como estava na barca.
+
+@trecho Crisóstomo
+O Senhor tomou, de fato, consigo os discípulos, para que fossem espectadores do milagre futuro; mas toma só a eles, para que os outros não conhecessem que eles eram de tão pouca fé: por isso, para mostrar que os outros atravessavam separadamente, acrescenta: E havia outras barcas com ele. Para que, porém, os discípulos não se ensoberbecessem por os ter tomado sozinhos, permite que sejam postos em perigo, também para que por isso aprendessem a suportar as tentações virilmente: por isso se segue: E levantou-se uma grande tempestade. Para que, porém, imprima neles maior sentido do milagre futuro, dá tempo ao temor, dormindo: por isso se segue: E ele mesmo estava na popa, dormindo sobre o travesseiro. Se, com efeito, tivesse vigiado, ou não teriam temido nem rogado, surgida a tempestade; ou não teriam julgado que ele fazia algo semelhante.
+
+@trecho Teofilato
+Deixou, pois, que eles caíssem no temor do perigo, para que conhecessem em si mesmos o poder dele, eles que viam outros beneficiados por ele. Dormia, porém, sobre o travesseiro da barca, pois era de madeira.
+
+@trecho Crisóstomo
+Mostrando a sua humildade, e daí ensinando muita sabedoria. Os discípulos, porém, que estavam em torno dele, ainda não conheciam a sua glória: e acreditavam, de fato, que, levantando-se, podia mandar nos ventos, mas que, repousando ou dormindo, de modo nenhum: e por isso se segue: E despertam-no, e dizem-lhe: Mestre, não te diz respeito que pereçamos?
+
+@trecho Teofilato | Mc 4, perto do fim do Comentário
+Ele, porém, levantando-se, ameaça primeiro o vento, que fazia a tempestade do mar e as ondas; e é isto que se acrescenta: E, levantando-se, ameaçou o vento: depois ordena ao mar: por isso se segue: E disse ao mar: Cala-te, emudece.
+
+@trecho Glosa
+Da agitação do mar, com efeito, surge um certo som, que parece ser uma certa fala do mar que ameaça perigo; e por isso convenientemente, sob certa metáfora, manda a tranquilidade com o vocábulo de taciturnidade; como também na contenção dos ventos, que com a sua violência perturbam o mar, chamou ameaça. Costumam, com efeito, os que têm poder, refrear com ameaça de penas aqueles que com violência perturbam a paz dos homens. Por isto, pois, se dá a entender que, assim como um rei qualquer pode comprimir os violentos com ameaça, e mitigar com os seus editos o murmúrio do povo súdito; assim Cristo, sendo rei de toda a criatura, com a sua ameaça conteve a violência dos ventos, e impôs taciturnidade ao mar: e logo seguiu-se o efeito; pois se segue: E cessou o vento, ao qual, a saber, tinha ameaçado, e fez-se grande calma; a saber, no mar, ao qual tinha imposto taciturnidade.
+
+@trecho Teofilato | Mc 4, perto do fim do Comentário
+Ameaçou também os discípulos, como não tendo fé: pois se segue: E disse-lhes: Por que sois tímidos? Ainda não tendes fé? Se, com efeito, tivessem tido fé, teriam acreditado que mesmo dormindo os podia salvar incólumes. Segue-se: E temeram com grande temor, e diziam uns aos outros: Quem pensas que é este, que os ventos e o mar lhe obedecem? Pois estavam em dúvida acerca dele: enquanto, com efeito, por uma ordem aplacou o mar, não com um bastão, como Moisés, não com preces, como Eliseu o Jordão, nem com a arca, como Josué, segundo isto parecia-lhes verdadeiramente Deus; segundo, porém, que dormia, homem.
+
+@trecho Jerônimo | sobre: E ele mesmo estava na popa
+Misticamente, porém, a popa é o início da Igreja, na qual o Senhor dorme corporalmente, porque nunca dorme o que guarda Israel: pois a popa contém os vivos com peles mortas, e afasta as ondas, e é consolidada com madeira; isto é, pela cruz e morte do Senhor a Igreja é salva. O travesseiro é o corpo do Senhor, ao qual a divindade, como cabeça, está inclinada. O vento e o mar são os demônios e os perseguidores; aos quais diz, Cala-te, quando refreia os editos dos reis iníquos, como quiser. A grande calma é a paz da Igreja depois da pressão, ou a vida teórica depois da vida ativa.
+
+@trecho Beda | cap. 21 sobre Marcos, perto do início
+Ou então, a barquinha em que subiu entende-se que é a árvore da paixão, pela qual os fiéis chegam à segurança do litoral seguro. As outras barcas que se diz terem estado com o Senhor significam aqueles que foram imbuídos da fé da cruz do Senhor, não porém açoitados pelo turbilhão das tribulações; ou, depois das tempestades das tentações, gozam da serenidade da paz. Enquanto os discípulos navegavam, Cristo adormeceu, porque, aos fiéis que meditam o repouso do reino futuro, chegou o tempo da paixão do Senhor: por isso se diz que isto foi feito à tarde, para que signifique o ocaso do verdadeiro sol não só o dormir do Senhor, mas a própria hora da luz que desce. Ao subir ele, porém, à popa da cruz, levantam-se as ondas dos perseguidores blasfemadores, excitadas por tempestades demoníacas; pelas quais, contudo, não é perturbada a sua paciência, mas é sacudida a fraqueza dos discípulos. Despertam, pois, os discípulos o Senhor: porque buscavam com grandíssimos votos a ressurreição daquele cuja morte tinham visto. Levantando-se, ameaçou o vento: porque, celebrada a ressurreição, abateu a soberba do diabo. Mandou o mar calar-se: porque, ressurgindo, deitou por terra a raiva dos judeus. Os discípulos, porém, são repreendidos: porque, depois da ressurreição, repreendeu-lhes a incredulidade deles. Também nós, quando, imbuídos do sinal da cruz do Senhor, nos dispomos a deixar o século, subimos à barca com Jesus, procuramos atravessar o mar: mas, enquanto navegamos, entre os frêmitos do mar ele adormece, quando, em meio aos usos das virtudes, ou aos ímpetos dos espíritos imundos, ou dos homens perversos, ou dos nossos próprios pensamentos, a chama do amor esfria. Mas entre tais tempestades despertemo-lo com solicitude: logo refreará a tempestade, restituirá a tranquilidade, concederá o porto da salvação.

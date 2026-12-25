@@ -1,0 +1,411 @@
+{
+ "_leia": "Registro editorial da Catena Aurea no projeto: as decisões do responsável, as etapas e as tarefas, com o resultado de cada uma. Os registros anteriores não se apagam; uma decisão nova acrescenta-se às anteriores.",
+ "obra": {
+  "titulo": "Catena aurea in quatuor Evangelia",
+  "compilador": "Santo Tomás de Aquino",
+  "piloto": "Catena sobre o Evangelho segundo Marcos",
+  "estudo": "ESTUDO-PRELIMINAR.md"
+ },
+ "decisoes": [
+  {
+   "id": "D1",
+   "tema": "Alcance",
+   "decisao": "Começar por Marcos, como piloto completo (texto latino, tradução e site), antes de assumir Mateus, Lucas e João.",
+   "estado": "aprovada",
+   "aprovacao": "«Aprovar piloto Marcos», resposta do responsável, em 23/12/2026, à pergunta «Aprova começar pela Catena de Marcos como piloto, com as recomendações do estudo?»",
+   "origem": "ESTUDO-PRELIMINAR.md, seções 7 e 8 (item 1)"
+  },
+  {
+   "id": "D2",
+   "tema": "Apresentação no site",
+   "decisao": "Um cartão da Catena em todo dia cujo Evangelho seja de Marcos, separado das homilias, que abre uma página com os trechos das seções correspondentes, na ordem do Evangelho, cada trecho com o nome do autor como a Catena o dá; no catálogo, Marcos por capítulo; um índice próprio, separado do índice das homilias.",
+   "estado": "aprovada",
+   "aprovacao": "«Aprovar piloto Marcos», resposta do responsável, em 23/12/2026, à pergunta «Aprova começar pela Catena de Marcos como piloto, com as recomendações do estudo?»",
+   "origem": "ESTUDO-PRELIMINAR.md, seções 5 e 8 (item 2)"
+  },
+  {
+   "id": "D3",
+   "tema": "Autoria",
+   "decisao": "Manter os nomes dos autores como a Catena os dá, com uma nota geral sobre o método de Santo Tomás e sobre as atribuições que hoje se contestam, sem investigar trecho por trecho.",
+   "estado": "aprovada",
+   "aprovacao": "«Aprovar piloto Marcos», resposta do responsável, em 23/12/2026, à pergunta «Aprova começar pela Catena de Marcos como piloto, com as recomendações do estudo?»",
+   "origem": "ESTUDO-PRELIMINAR.md, seção 8 (item 3)"
+  },
+  {
+   "id": "D4",
+   "tema": "Edição de base",
+   "decisao": "Parma (Fiaccadori, tomo 11) como edição de base; Vivès (tomo 16) e Turim (1902, volume 1) na conferência do OCR; a tradução inglesa de Oxford (1841–1845) só como consulta.",
+   "estado": "aprovada",
+   "aprovacao": "«Aprovar piloto Marcos», resposta do responsável, em 23/12/2026, à pergunta «Aprova começar pela Catena de Marcos como piloto, com as recomendações do estudo?»",
+   "origem": "ESTUDO-PRELIMINAR.md, seção 8 (item 4)"
+  },
+  {
+   "id": "D5",
+   "tema": "Erros de impressão de Parma no texto latino",
+   "decisao": "Nos 86 erros de impressão de Parma achados na Etapa 1 (71 certos e 15 prováveis), o texto latino de trabalho fica com a forma de Parma, a testemunha-base, e a nota de cada caso registra a leitura de Vivès, de Turim ou da Vulgata. A tradução (Etapa 2) traduz a leitura certa e registra o caso no diário. A tabela marcos/revisao/erros-de-parma.tsv dá, para cada caso, a chave da palavra, o capítulo, a página, o grau (certo ou provável), a forma de Parma, a leitura que a tradução segue, o contexto e a nota da decisão. Em dois casos prováveis («13» no capítulo 8 e «lib. 4, cap. 62» no 10) Vivès e Turim trazem o mesmo número e a tradução dá como está; em «contigereut», onde Vivès e Turim divergem, a tradução segue Vivès, a forma mais próxima das letras de Parma. Não entram nesta decisão as 58 grafias e variantes registradas com «assim em Parma», que ficam como estão, nem as quatro passagens de linha já corrigidas na Etapa 1.",
+   "estado": "aprovada",
+   "aprovacao": "«Podemos seguir A, é o caminho mais fiel a testemunha-base, mas documenta em nota com detalhes e mantendo a fidelidade deste projeto.», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Nos 86 erros de impressão de Parma, o latim mantém a forma de Parma (A) ou é corrigido (B)?»",
+   "origem": "marcos/RELATORIO-ETAPA1.md, seção 6",
+   "alteracoes": [
+    "Tarefa 1-07 (24/12/2026, com a autorização do responsável): a linha l385:351:3607 («ihi» → «ibi», capítulo 6, p. 369, grau «certo») saiu da tabela, porque a imagem mostra «ibi» (era leitura dos dois OCRs); entraram l387:2517:3167 («de mihi» → «des mihi») e l389:2210:3515 («vel sine» → «vel fine»), ambas «certo», no capítulo 6. A tabela tem 87 casos (72 certos e 15 prováveis); o texto da decisão acima fica como foi aprovado.",
+    "Tarefa 1-07, busca em mc01 a mc16 (24/12/2026, regra D6): entraram oito casos vistos na imagem de Parma: l354:2776:535 «faciam» → «faciem» (mc01, p. 338, certo), l354:2236:1735 «nomina» → «nomine» (mc01, p. 338, provável: Vivès também traz «nomina»), l358:2016:2838 «designat» → «desiderat» (mc01, p. 342, certo), l373:613:3645 «bi» → «hi» (mc04, p. 357, certo), l389:892:2442 «multa» → «multae» (mc06, p. 373, certo), l392:955:3458 «abluit» → «ablui» (mc07, p. 376, certo), l438:2720:1731 «cumque» → «eumque» (mc14, p. 422, certo) e l447:526:2807 «purpuram» → «purpura» (mc15, p. 431, certo). A tabela tem 95 casos (79 certos e 16 prováveis); o texto da decisão acima fica como foi aprovado.",
+    "Revisão do ciclo 3 da tradução (24/12/2026, regra D6): entraram 47 casos de mc07 a mc10 vistos na imagem de Parma (mc07 4, mc08 21, mc09 10, mc10 12; 39 certos e 8 prováveis: «pauci» → «paucis», «ponitus» → «potitus», «mundo» → «mando», «mitti» → «mittit», «respiscunt» → «desipiunt», «faciebat» → «faciebant», «Nolebant» → «Nolebat» e «retactus» → «refractus»). A tabela tem 142 casos (118 certos e 24 prováveis); o texto da decisão acima fica como foi aprovado.",
+    "Revisão do ciclo 4 da tradução (25/12/2026, regra D6): entraram 13 casos de mc11 a mc14 vistos na imagem de Parma (mc11 4, mc12 2, mc14 7; 12 certos e 1 provável, «ita» → «in» em mc11); dois deles («eum» → «cum» em mc11 e «contristar,» → «contristari» em mc14) já tinham decisão, substituída no lugar, com a nota anterior dentro da nova. Dois erros de impressão vistos na imagem ficam fora da tabela, porque estão na indicação do autor: «in factum est» (por «ita») e «Hic est sanguinis meus» (por «sanguis»), em mc14; as decisões da Etapa 1 ficam. A tabela tem 155 casos (130 certos e 25 prováveis); o texto da decisão acima fica como foi aprovado.",
+    "Revisão do ciclo 5 da tradução (25/12/2026, regra D6): entraram 7 casos de mc15 e mc16 vistos na imagem de Parma (mc15 5, mc16 2; todos certos): «loca» → «loco», «sed» → «fel», «quem» → «quam», «eum» → «cum» e «spiritulia» → «spiritualia» em mc15; «sinistram» → «sinistrum» e «crediderit» → «non crediderit» em mc16. O último é uma falta comum às três edições (Parma, Vivès e Turim), na citação de Mc 16,16, que o Evangelho do capítulo traz com «non»; entra na tabela com a nota «erro de impressão de Parma, comum às três edições». Um deles («eum» → «cum», mc15) já tinha decisão sem nota, substituída no lugar, com a nota anterior dentro da nova. A tabela tem 162 casos (137 certos e 25 prováveis); o texto da decisão acima fica como foi aprovado."
+   ]
+  },
+  {
+   "id": "D6",
+   "tema": "Falhas do latim de trabalho vistas na imagem de Parma",
+   "decisao": "Palavras perdidas (que Parma imprime e o texto de trabalho não tem), leituras erradas dos OCRs (onde Parma imprime a forma certa) e defeitos da divisão em trechos, achados pelo revisor e confirmados na imagem de Parma, são corrigidos pelo revisor no latim (decisoes.tsv, segmentacao.json ou palavras-repostas.json, com a evidência da imagem), sem nova pergunta a cada caso; a tradução é ajustada, e cada correção é relatada na revisão do ciclo. Um erro de impressão de Parma achado assim entra na tabela D5 e segue a D5. O que a imagem não resolve, ou que mude uma decisão do responsável, volta a ele.",
+   "estado": "aprovada",
+   "aprovacao": "«Aprovar os três», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Aprova o ciclo 2, a tarefa 1-07 com a regra permanente e o ciclo 3 (mc07 a mc10)?»",
+   "origem": "marcos/oficina/revisao.md, revisão do ciclo 2, «Para o responsável (proposta de tarefa 1-07)»",
+   "aplicacoes": [
+    "Tarefa 1-07, busca em mc01 a mc16 (24/12/2026): 14 palavras repostas e 54 leituras do OCR corrigidas, cada uma vista na imagem; relatadas em marcos/RELATORIO-ETAPA1.md, seção 11, e na revisão do ciclo 3.",
+    "Revisão do ciclo 3 da tradução, mc07 a mc10 (24/12/2026): 39 leituras do OCR corrigidas (decisoes.tsv), 47 erros de impressão de Parma na tabela D5 e três correções da divisão (S23 e S24, duas quebras de parágrafo no meio da frase em mc07; S25, o «est.» perdido no fim da seção 3 de mc10), cada uma vista na imagem; o «!» de «introibunt!» (mc10) não foi reposto, porque a correção S07 da tarefa 1-05 o deixou fora. Relatadas em marcos/oficina/revisao.md, revisão do ciclo 3.",
+    "Revisão do ciclo 4 da tradução, mc11 a mc14 (25/12/2026): 46 leituras do OCR corrigidas (decisoes.tsv), 13 erros de impressão de Parma na tabela D5, uma correção da divisão (S26, o «4» do lema seguinte no fim do Evangelho da seção 3 de mc14) e duas palavras repostas (P24 «in via», mc11; P25 «eo», mc14), cada uma vista na imagem. Relatadas em marcos/oficina/revisao.md, revisão do ciclo 4.",
+    "Revisão do ciclo 5 da tradução, mc15 e mc16 (25/12/2026): 9 leituras do OCR corrigidas (decisoes.tsv), 7 erros de impressão na tabela D5 e duas palavras repostas (P26 «Nihil», mc15; P27 «Galilaeam.», mc16), cada uma vista na imagem. Relatadas em marcos/oficina/revisao.md, revisão do ciclo 5."
+   ]
+  },
+  {
+   "id": "D7",
+   "tema": "Ordem dos livros depois de Marcos",
+   "decisao": "Fechar Marcos pelo plano atual (revisão e fechamento do ciclo 5, fecho da Etapa 2, Etapa 3 do site, merge e publicação, cada passo com a autorização do responsável); depois, João, com o mesmo processo de Marcos: levantamento (Etapa 0), texto latino (Etapa 1), tradução em ciclos com revisão (Etapa 2) e site (Etapa 3). Lucas e Mateus ficam para depois de João. Razão: o ano litúrgico iniciado no Advento de 2026 é o Ano B, que lê Marcos e completa os domingos com João; o Ano C (Lucas) começa no Advento de 2027. A ordem dos capítulos na tradução de João (a do livro ou a do calendário) fica para decidir no plano dos lotes de João.",
+   "estado": "aprovada",
+   "aprovacao": "«Certo, vamos manter o plano, revisar, fechar, como vc já determinou. E depois Joao em levantamento, Etapa ) e mesmo processo.», resposta do responsável, em 25/12/2026 (UTC), à recomendação do revisor de seguir com João depois de Marcos, depois Lucas e por último Mateus.",
+   "origem": "conversa com o responsável, 25/12/2026, depois da autorização do ciclo 5 de Marcos"
+  }
+ ],
+ "etapas": {
+  "etapa_0": {
+   "titulo": "Inventário de Marcos e decisões",
+   "estado": "concluída; aguarda a avaliação do responsável",
+   "relatorio": "marcos/INVENTARIO-ETAPA0.md",
+   "tarefas": [
+    {
+     "id": "0-01",
+     "titulo": "Registrar a aprovação do piloto e abrir os registros",
+     "resultado": "Decisões D1 a D4 registradas como aprovadas; LEIA-ME e este registro criados."
+    },
+    {
+     "id": "0-02",
+     "titulo": "Localizar Marcos nas três testemunhas e testar o acesso às imagens",
+     "resultado": "Marcos localizado no OCR de Parma (tomo 11), Vivès (tomo 16) e Turim (1902, vol. 1). O texto do OCR é acessível; as imagens das páginas não, porque os servidores de imagens do archive.org não estão liberados na rede desta sessão (ver o inventário, seção 7).",
+     "depois": "Em 23/12/2026 o responsável liberou iiif.archive.org na rede desta sessão. As imagens de Parma passaram a ser lidas: a imagem n é a página impressa n − 16 (conferido em cinco imagens), e a dúvida «hom. 15 / XIII / 18» da amostra foi resolvida na página 341 («hom. 13»)."
+    },
+    {
+     "id": "0-03",
+     "titulo": "Inventário: seções, versículos, leituras do site, autores e amostra de colação",
+     "resultado": "105 seções; tabela provisória em marcos/secoes.json, com a numeração atual dos versículos; 77 Evangelhos de Marcos nas leituras do site; contagem aproximada dos autores; amostra de colação de Mc 1, seções 6 e 7."
+    },
+    {
+     "id": "0-04",
+     "titulo": "Plano da Etapa 1",
+     "resultado": "Proposta no inventário, seção 8; depende de autorização do responsável."
+    }
+   ]
+  },
+  "etapa_1": {
+   "titulo": "Texto latino de trabalho de Marcos",
+   "estado": "concluída; o responsável decidiu os erros de impressão de Parma (D5); divisão em trechos corrigida (1-05), nove palavras repostas (1-06) e falhas vistas na imagem corrigidas (1-07) depois do encerramento",
+   "aprovacao": "«Autorizar Etapa 1», resposta do responsável, em 23/12/2026, à pergunta «Autoriza a Etapa 1 (texto latino de Marcos) conforme o plano?»",
+   "plano": "marcos/INVENTARIO-ETAPA0.md, seção 8",
+   "metodo": "Base: Parma, tomo 11 (D4). Além dos OCRs do archive.org de Parma, Vivès e Turim, entra uma quarta leitura: um OCR novo das imagens de Parma (Tesseract, latim), página por página, que dá a imagem e a posição de cada palavra. As quatro leituras são alinhadas palavra a palavra e votam; o que não se resolve pelas regras vai para a conferência na imagem de Parma, com a decisão registrada em marcos/revisao/. Ferramentas em ferramentas/homilias/catena/.",
+   "tarefas": [
+    {
+     "id": "1-01",
+     "titulo": "Fontes: a parte de Marcos dos três OCRs e o OCR novo das imagens de Parma",
+     "estado": "concluída",
+     "resultado": "Em marcos/fontes/: a parte de Marcos (da epístola dedicatória ao fim do capítulo 16) dos OCRs do archive.org de Parma (linhas 53941–71190, cerca de 102 mil palavras), Vivès (63200–83346) e Turim (65807–86365), sem mudança; e o OCR novo das imagens 351 a 460 de Parma (Tesseract 5.3.4, latim), um arquivo por imagem. Procedência, linhas e sha256 em fontes.json, conferidos pelos testes. A imagem n é a página impressa n − 16."
+    },
+    {
+     "id": "1-02",
+     "titulo": "Ferramenta de colação e de divisão em capítulos, seções e trechos",
+     "estado": "concluída",
+     "resultado": "Em ferramentas/homilias/catena/: leitura.py lê as páginas de Parma na ordem das colunas e faixas e tira as notas dos editores (o bloco depois do último espaço em branco da coluna, em letra menor e com as linhas mais juntas; acima dele, só o bloco que começa por «(1)» ou traz as marcas dos editores, «Al.», «Ex edit. P. Nicolai»; e as linhas que começam por «(1)»); as 1063 linhas tiradas, em 205 blocos, estão em marcos/revisao/notas-tiradas.tsv; todos os blocos trazem número de nota ou as marcas dos editores, menos um (p. 400, só variantes «fuit», «ex communione», «quidam», vista na imagem); dos nove que não começam por número, três foram vistos na imagem (p. 348, 390 e 400; na p. 348 duas linhas do corpo saíam e a regra foi corrigida) e os outros seis pelo texto (continuações de notas). colacao_marcos.py alinha as quatro leituras palavra a palavra e vota; tira os frisos e as linhas de nota que sobraram; grava o texto e a revisão (comando gerar) e monta as imagens das dúvidas (comando recortes). estrutura_marcos.py divide a epístola, o prefácio e os 16 capítulos nas 105 seções da tabela, e cada seção em trechos com o autor e a indicação da obra; confere a divisão pelo começo dos versículos na Vulgata e pelos números das seções em Vivès e Turim (um aviso: a seção 4 do capítulo 3 não tem número correspondente nas duas). Primeira votação: 712 palavras para conferir na imagem de Parma, em marcos/revisao/duvidas.json (527 sem maioria, 102 que não aparecem em Vivès nem em Turim, 58 com a grafia tomada de outra edição, 25 formas de erro de OCR); a contagem das regras e as variantes de Vivès e Turim em marcos/revisao/colacao.json."
+    },
+    {
+     "id": "1-03",
+     "titulo": "Texto latino capítulo por capítulo (prefácio e capítulos 1 a 16), com as dúvidas conferidas na imagem",
+     "estado": "concluída",
+     "andamento": "Os 17 arquivos (epístola e prefácio, capítulos 1 a 16) prontos: 1552 decisões na imagem (45 no capítulo 0, 144 no 1, 72 no 2, 72 no 3, 68 no 4, 54 no 5, 95 no 6, 99 no 7, 105 no 8, 171 no 9, 99 no 10, 84 no 11, 70 no 12, 58 no 13, 140 no 14, 123 no 15, 53 no 16; a contagem anterior dos capítulos 1, 5 e 6 contava três decisões repetidas, juntadas no capítulo 8). No capítulo 1 a ferramenta passou a: pôr os números em folhas próprias, em tamanho natural (o 3 de Parma tem o alto reto e nenhuma haste, o 5 tem haste à esquerda, e os dois OCRs leem o 3 como 5); conferir as indicações de obra (sinal estranho, abreviatura com vírgula, dois-pontos, «Mare» por «Marc.», parênteses desiguais) e os parênteses sem par no texto («per (idem» por «fidem»); marcar o J antes de consoante e as formas que os dois OCRs de Parma leem iguais e erradas; corrigir a maiúscula no meio de palavra conhecida («diXit»). Os erros de impressão de Parma ficam como Parma os traz, com a nota «erro de impressão de Parma» na decisão, para a lista que irá ao responsável no fim da Etapa 1. No capítulo 2 a ferramenta passou a tirar a segunda metade da palavra partida no fim da linha que sobrava sozinha (o OCR de Parma leu mal o hífen, «aufee» + «retur», e a votação já pusera «auferetur»): 17 em Marcos, conferidas uma a uma na lista; e a procurar o fecho da indicação até dez palavras adiante. No capítulo 3 a ferramenta passou a: (a) não cortar como cabeçalho a primeira linha do texto quando ela cai na faixa do alto da página (nas páginas ímpares o cabeçalho fica mais alto); o corte só leva a linha que traz o título corrente ou o número da página, ou que está acima dele; 11 linhas voltaram em Marcos, entre elas uma do capítulo 1 («et societate pravorum, divinis per omnia servire»); (b) mandar às folhas de números todo número que nem Vivès nem Turim confirmam (no empate de dois contra dois Parma ganhava, e os dois OCRs de Parma leem o 3 como 5): 82 em Marcos, e três já corrigidos nos capítulos 0 e 1 («lib. 13», «hom. 13»); (c) tirar a chamada de nota dos editores seguida de «?» ou «!» («intelligit (4)?»). No capítulo 4 a ferramenta passou a mandar à conferência o sinal estranho do OCR novo («&», «|», «///») onde duas outras leituras trazem palavra ou número: a regra do sinal solto o apagava, e 7 palavras curtas se perdiam em Marcos, três delas nos capítulos já prontos («Marc. 1», «cap. 4», «Et Thadaeum»), agora repostas; e a tirar o ponto dobrado que fica no fim da indicação quando a chamada de nota vem depois de uma abreviatura («de Quaest. Evang. (4).»). No capítulo 5 a ferramenta passou a mandar à conferência toda palavra que só o OCR novo leu, sem outra leitura no lugar: 46 em Marcos; nos capítulos já prontos eram sobras de palavra partida («Ve. Venisti», «ea. casum»), de palavra grega («x χριστος»), uma letra solta («tribulationum m») e um «ae» por «ac», agora corrigidos na imagem; e passou a fechar a indicação sem parênteses na palavra maiúscula depois da abreviatura («Remigius super Matth. Idcirco»), a aceitar o número do livro antes da obra («Gregorius 7 Moral.», «31 Mor.») e a ler «Nissenus», como Parma escreve, como segundo nome. No capítulo 6 a ferramenta passou a mandar à imagem as duas formas desconhecidas empatadas, duas leituras contra duas («seaturiebat» e «scaturiebat», «quieseat» e «quiescat»), em vez de ficar com a do OCR novo: 8 nos capítulos 1 a 6, conferidas; nos capítulos já prontos a forma escrita estava certa. No capítulo 7 a ferramenta passou a: manter «eum» no léxico (a forma «eum_» da lista de erros de OCR, normalizada, tirava «eum» do léxico, e o «cum» que um OCR lê no lugar ganhava a votação); mandar à imagem toda divergência entre «cum» e «eum» nas leituras, salvo quando as outras três concordam com a forma escolhida (31 conferidas nos capítulos 1 a 6; a votação antiga tinha posto «cum» em 20 lugares onde Parma tem «eum», e a nova poria «eum» em 4 onde Parma tem «cum»: «unus spiritus cum Deo», «vetere homine cum actibus», «navem cum Jesu», «acciperet, cum defunctus», além do erro de impressão «voluntas cum coegit»); devolver o «mare» minúsculo («ad mare», 4 lugares nos capítulos 1, 3 e 4, que tinham saído «marc») sem tocar no «Marc.» das indicações; numa decisão de palavra, deixar o sinal que o OCR novo vê no começo («(ilii», ««b») ou o «)», «?», «!» do fim («ips)», «s?») só quando outra leitura o traz, porque costuma ser letra mal lida (22 lugares nos capítulos 1 a 6 conferidos na imagem: «(filii», «(tuam», ««ab», «socrum)», «(in marc;.» por «in mare:»...; o parêntese de abrir que o OCR novo não leu em 4 indicações entrou por decisão); tirar o fecho repetido («Capharnaum). ).»); e ler «conc.» como abreviatura («Augustinus | de conc. Evang. (lib. 2, cap. 28).» ficava cortado em «de conc.», com o resto no texto, em 5 lugares dos capítulos 5 e 6). Erros de impressão de Parma mantidos, com nota: «voluntas cum coegit» (capítulo 6), «ad cum Pharisaei» e «violationi» (capítulo 7). No capítulo 8 a ferramenta passou a: manter dentro da indicação o lema citado depois de «sup.» («Gregorius 1 Moral. (cap. 9, sup. «Et filii ejus ibant, et faciebant convivia:» cap. 8, in novis exemp.)», que saía cortado em «sup»); e ler como aspas de linha, e não como recuo de parágrafo, o «*» e o «•» que o OCR novo vê na margem das citações (três parágrafos falsos no meio de citações, nos capítulos 1, 3 e 6, desfeitos). Possíveis erros de impressão de Parma mantidos, com nota: «chistianis», «Chistum», «erubessimus», «gubernatur», «in 13 cap. Marc.» e «Et mos ingressus». No capítulo 9 a ferramenta passou a: medir a altura da linha pelas palavras, sem as aspas e os sinais soltos (a linha curta «« babit. »», do fim de uma citação de 1 Cor. 3, era tomada por ruído e «probabit» se perdia); unir a palavra partida no fim da linha por cima das aspas que Parma repete no começo da linha seguinte; ler «par.» e «aliq.» como abreviaturas («par. ante med.», «aliq. ante medium»: o ponto já não vira vírgula); e abrir a indicação com o número do livro seguido de «de» («Augustinus 21 de Civ. Dei (cap. 9)»), mantendo «Dei» depois de «Civ.» e de «civit.» (no capítulo 1, «Augustinus de civit. Dei (lib. 9, cap. 20 et 21)», que saía cortado em «de civit.», ficou inteiro). Possíveis erros de impressão de Parma mantidos, com nota: «recesisse», «Satuit cum» (o lema é «Statuit eum»), «nominem», «ante fidem» (Turim «finem»), «d ffe-rentiam»; e, iguais em Vivès, «afferit», «deferitur», «accomodatus», «cap. 36» numa sequência de «cap. 37». No capítulo 10: a leitura da linha deixava de fora tudo o que vinha antes da primeira palavra, e com isso as aspas de abrir uma citação no começo da linha; agora elas ficam (as repetidas nas linhas seguintes da citação continuam saindo). Voltaram assim as aspas de abrir em quatro citações dos capítulos já prontos (1, 5 e 7: «Beati pacifici», «quod Jesus plenus», «Lavamini», «Credidit Abraham») e em duas do 10. Também «paul.» e «mul.» passaram a contar como abreviaturas. Num lugar do capítulo 10 («quid igitur dabis nobis prae-mii?»), Vivès põe o nome «Theophylactus» e Parma não: segue-se Parma, e o trecho continua. Possíveis erros de impressão de Parma mantidos, com nota: «ad cum» (o Evangelho diz «ad eum»), «Hierorolymam», «desideris», «lib. 4, cap. 62», «cap. 4»; e «sc ibi» e «offe entibus», em que o «r» não saiu na impressão (ficam «scribi» e «offerentibus»). No capítulo 11 a ferramenta não mudou. Mantidos como Parma imprime, com nota: «Hierosolimae», «Luc. 2» (Turim «1») e «cap. 44» numa sequência de «cap. 41». No capítulo 12 apareceu um defeito da ferramenta que atingia também os capítulos já enviados: quando os dois OCRs de Parma liam a mesma forma desconhecida e Vivès e Turim outra, a votação adotava sem aviso a forma de Vivès e Turim. Com isso (a) as duas palavras que o OCR juntava («sua,et», «Suntautem», «sineretnisi») ficavam reduzidas à única que as outras edições alinhavam, e 13 palavras de Parma sumiam do texto nos capítulos 1 a 12 («animum», «nisi», «Sed», «hoc», «autem», «sunt», «ejus», «quando», «se», «non», «in», «sua», «demonstrat»); (b) os erros de impressão de Parma saíam corrigidos pelas outras edições, contra a D4. Esses casos agora vão sempre para a imagem («mesma forma nos dois OCRs de Parma»): foram 112 nos capítulos 0 a 12, todos conferidos; as palavras perdidas voltaram, e as formas que a imagem mostra em Parma ficam com a nota «erro de impressão de Parma» (ou «possível», quando a letra pode ser de tipo gasto, ou «assim em Parma», quando a forma é grafia ou variante). Onde uma letra de Parma não saiu ou saiu quebrada («-xeunt», «introi it», «si lerio»), fica a palavra inteira, com nota. Também no capítulo 12: (c) o sinal solto de Parma que repete o que a palavra já traz de outra testemunha não se dobra mais («sacrificiis,,»; eram 13 casos nos capítulos 1 a 12, e dois pontos soltos de mancha, «panibus,.» e «venire,.», saíram por decisão); (d) o parêntese que abre a linha depois das aspas de citação («« ( inquit Joan. 8 )») conta como margem, e não abre mais parágrafo falso. Mantidos como Parma imprime, no capítulo 12: «inhabitatore», «3 Reg.» (o 3 de Parma), e o parêntese aberto e não fechado de «Hieronymus ( super Et ait illi scriba.» (Turim fecha; o cabeçalho fecha-o). No capítulo 13 faltava uma linha inteira de Parma («media nocte, an galli cantu, an mane ); ne cum venerit re-»): feita só de palavras curtas sem haste, tinha altura mediana de 22 pontos e passava por ruído. A altura da linha, quando a mediana fica abaixo de 24, passa a ser a das palavras com haste, maiúscula ou algarismo. Com isso voltou também uma linha perdida no capítulo 3 («ne manifestarent eum.», Mc 3,12), e uma leitura falsa do OCR novo sobre «Do-», no capítulo 5, saiu por decisão. Uma busca dos lugares em que Vivès e Turim trazem juntos três palavras ou mais que o texto não tem achou ainda «in templum;» no capítulo 11, que o OCR novo não leu no fim da linha (posto por decisão); os outros lugares eram desencontro de alinhamento. Mantidos como Parma imprime, no capítulo 13: «solicitudo», «contigereut» (possível erro), e o parêntese de fechar sem o de abrir em «Theophylactus super Traditurus est frater fratrem in mortem ).». Em «sequen- / medio» Parma omite «te» na passagem da linha: fica «sequente», com nota. No capítulo 14 apareceram dois defeitos da ferramenta, corrigidos também nos capítulos já feitos. (1) «Petrus» no começo do texto de um trecho («Theophylactus (a med. Comm.). Petrus, etsi pauca dimisit...») virava autor de um trecho novo: dois casos nos capítulos 9 e 10 e três no 14. Na Catena, Pedro só seria autor com o segundo nome («Petrus Chrysologus»); nos cinco casos a imagem mostra o nome em tipo comum, e o texto volta ao trecho a que pertence. Os testes passam a exigir que todo trecho tenha texto e que «Petrus» sozinho não seja autor. (2) O «?» solto de Parma se somava ao «?» que a palavra já trazia de Vivès ou Turim: 30 casos de «??» nos capítulos 1 a 13 viram «?». Mantidos como Parma imprime, no capítulo 14 (com nota): «procidi», «gradium», «petioso», «sacerdotos», «cerimoniis», «negaturuss», «donc», «contristar», «praetcreunt» (possível erro), «in factum est» (Turim «ita»), «sanguinis meus» (Turim «sanguis»), «supra Tristis est» (também em Vivès), «lib. cap. 2» (sem o número do livro) e «(ibidem .» sem o parêntese de fechar. Parma imprime «di cubuisse», com o s em branco: fica «discubuisse». Em «dormitio- / tionis» Parma repete «tio» na passagem da linha: fica «dormitionis», com nota. No capítulo 15, a indicação «Augustinus de consen. Evang. (lib. 2, cap. 17).» parava em «consen.»: «consen.» e «conc.» entram na lista de abreviaturas das indicações (os capítulos já feitos não mudam). Mantidos como Parma imprime (com nota): «At illis magis clamabant» (Turim «illi»), «Ruffi» (Vivès «Rufi»), «outem» (possível erro), «de conc. Evang.» duas vezes (também em Vivès; Turim «cons.»), «princip» sem ponto, «Teophylactus» no nome do autor (o cabeçalho traz a forma normal) e «(super Pontifices concitaverunt turbam.» sem o parêntese de fechar. Letras que não saíram ou saíram fora do lugar ficam na palavra, com nota: «interrogavi» com o t acima da linha, «c nviciabantur», «s'cut» e o «in» de i quebrado. Em «Hie- / rolymam» falta «so» na passagem da linha: fica «Hierosolymam», com nota. No capítulo 16, três vezes o OCR juntou duas palavras («unde addit», «Ecce ego», «positus stantem») e a regra que seguia Vivès e Turim deixava só uma; a imagem devolve as duas. Mantidos como Parma imprime (com nota): «exiernnt» (Vivès e Turim «exierunt») e «Magdalenae....» (a abreviação do Evangelho). Letras que saíram quebradas ficam na palavra, com nota («mul'eres», «audi\\vit»). Com o capítulo 16, as 50 dúvidas restantes ficam resolvidas: nenhuma dúvida pendente em Marcos. Na tarefa 1-04, a varredura dos 17 arquivos achou mais seis pontos, decididos na imagem: três vezes o ponto do nome do autor caíra no começo do texto (capítulos 3, 4 e 5; no 4 a indicação «(ubi supra)» ficava no texto), um ponto solto em «a Domino» (capítulo 3), o «sunt» que Parma repete na passagem da linha (Mc 12,17) e «Simon autem autem obediens» (capítulo 1), que fica, como em Parma e Vivès. Total: 1561 decisões."
+    },
+    {
+     "id": "1-04",
+     "titulo": "Tabela de seções confirmada pelo texto, testes e relatório da Etapa 1",
+     "estado": "concluída",
+     "resultado": "A tabela das seções (marcos/secoes.json) ficou confirmada pelo texto estabelecido, sem mudança de alcance. A conferência da divisão (estrutura_marcos.py, conferir_divisao) passou a ver também o fim do Evangelho de cada seção: acaba pelo último versículo do alcance, salvo os versículos partidos Mc 6,6 e 15,20. Ela achou a linha perdida «mitteretur.» (Mc 9,41): numa linha de uma palavra só com sujeira ao lado, os pontos baixavam a altura da linha e ela passava por ruído; vale agora também a altura das palavras de três letras ou mais (nenhuma outra linha mudou nos 17 arquivos). Em Mc 1,28 Parma acrescenta «quoniam invidia diaboli mors intravit in orbem terrarum contra ipsum», com a nota dos editores de que Nicolai omite e de que não está na Bíblia (Turim traz o mesmo): fica no texto, registrado na decisão e em FIM_DIFERENTE. Nos cabeçalhos das seções, as páginas do Evangelho (no começo do capítulo) e as do comentário vão à parte. Testes novos: a conferência da divisão sem problema (só a exceção conhecida da seção 4 do capítulo 3), as páginas nos cabeçalhos das seções e nenhuma linha de texto começando por sinal; 859 testes passam. Relatório da Etapa 1 em marcos/RELATORIO-ETAPA1.md, com os 86 erros de impressão de Parma mantidos (71 certos e 15 prováveis) para a decisão do responsável; LEIA-ME atualizado."
+    },
+    {
+     "id": "1-05",
+     "titulo": "Correção da divisão em trechos, depois do encerramento",
+     "estado": "concluída",
+     "autorizacao": "«Corrigir os blocos agora», resposta do responsável, em 24/12/2026, à pergunta «Corrijo agora os seis cortes de blocos no latim (sem mudar palavra) ou deixo para a Etapa 3?»",
+     "resultado": "Todas as fronteiras de bloco de Marcos foram comparadas com Vivès, Turim e o OCR do archive.org de Parma. Os seis casos achados na revisão de mc01 eram 15: oito atribuições no meio de um bloco, três ligações que continuavam a frase anterior, três palavras perdidas na fronteira (S01, S13, S14, repostas com a leitura das edições; a preposição «à»/«À» de Parma tinha caído na votação) e uma indicação que ficou no texto. As correções estão em marcos/revisao/segmentacao.json e são aplicadas por colacao_marcos.py gerar; o texto foi gerado de novo, e a diferença é só a delas. Ficaram 1455 trechos e 192 ligações (antes, 1447 e 194). Relatório: marcos/RELATORIO-ETAPA1.md, seção 9. A tradução fechada de mc01 foi ajustada aos blocos novos (tarefa 2-03)."
+    },
+    {
+     "id": "1-06",
+     "titulo": "Palavras perdidas na votação repostas, depois do encerramento",
+     "estado": "concluída",
+     "autorizacao": "«Aprovar os três», resposta do responsável, em 24/12/2026, à pergunta «Aprova o ciclo 1, a correção das 9 palavras no latim (1-06) e o ciclo 2?»",
+     "resultado": "Todo o latim de Marcos foi comparado com as edições, palavra por palavra (palavra que o OCR do archive.org de Parma e ao menos uma das outras edições trazem entre as mesmas vizinhas e que falta no texto de trabalho). Ficaram nove casos, em oito capítulos, todos da mesma causa: o OCR novo de Parma colou a palavra à pontuação, juntou duas palavras ou partiu a palavra no fim da linha, e a votação a deixou cair. Os nove foram vistos na imagem de Parma (a palavra está impressa) e estão em marcos/revisao/palavras-repostas.json (P01 a P09), aplicados por colacao_marcos.py gerar depois de segmentacao.json; o texto foi gerado de novo, e a diferença é só das nove palavras. A mesma comparação, refeita, não acha outra. Relatório: marcos/RELATORIO-ETAPA1.md, seção 10. Das traduções fechadas, mc02 recebeu «mas» (P02) e mc01 não mudou (P01); as duas conferências foram registradas de novo."
+    },
+    {
+     "id": "1-07",
+     "titulo": "Falhas do latim de trabalho vistas na imagem de Parma (palavras perdidas, leituras do OCR, divisão), depois do encerramento",
+     "estado": "concluída",
+     "autorizacao": "«Aprovar os três», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Aprova o ciclo 2, a tarefa 1-07 com a regra permanente e o ciclo 3 (mc07 a mc10)?»",
+     "resultado": "mc03 a mc06: as dezesseis falhas achadas na revisão do ciclo 2 da tradução, cada uma vista na imagem de Parma, foram corrigidas. Leituras dos dois OCRs (que leem a mesma imagem e erraram juntos), em marcos/revisao/decisoes.tsv, no bloco «Tarefa 1-07»: o «!» depois de «tenent.» (mc03), «pari» → «parvi» (mc04), «Hi» → «Et» e «ceret» → «faceret» (mc05), «Ali?» → «Alii» e «die re.» → «dicere» (mc06); e a decisão l385:351:3607, que lia «ihi» e o dava como erro de impressão, foi revista para «ibi» (a imagem, p. 369, mostra «ibi»), com a decisão anterior descrita na nota. Dois erros de impressão que a votação tinha deixado cair entraram no texto e na tabela D5: «protinus de mihi» (Parma «de-» no fim da linha, por «des») e «vel sine» (por «fine»), ambos em mc06. Divisão e palavras perdidas no fim da seção, em marcos/revisao/segmentacao.json, S16 a S22: «evitentur.» (mc03, fim da seção 3), a indicação de Crisóstomo vazia (mc03), a indicação de Agostinho partida e a quebra de parágrafo depois de «dum» (mc05), o «4.» no fim do Evangelho da seção 3, o trecho de Remígio dentro do de Teofilato e «fient.» (mc06, fim da seção 6). O latim foi gerado de novo (colacao_marcos.py gerar); a diferença é só destes pontos (mc03 a mc06). A tabela erros-de-parma.tsv passou de 86 a 87 casos (72 certos e 15 prováveis). As traduções fechadas de mc03 a mc06 foram ajustadas nos blocos atingidos (9 mudanças com o motivo «Tarefa 1-07 (revisor)»; em mc06 a seção 4 ganhou o trecho de Remígio, e os rótulos dos blocos seguintes foram renumerados nas especificações), e as quatro conferências foram registradas de novo (0 erros). Busca das mesmas classes em mc01 a mc16 (24/12/2026, pela regra D6): o revisor comparou o texto com cada edição (palavras que faltam entre as mesmas vizinhas; formas em que Vivès e Turim concordam contra o texto; formas que nenhuma das duas traz; as confusões típicas do OCR) e viu cada candidato na imagem de Parma. Entraram catorze palavras repostas (P10 a P23 em marcos/revisao/palavras-repostas.json: mc01 três, mc02, mc03, mc04, mc07, mc08, mc09, mc11, mc13, mc14, mc15 e mc16 uma cada), 54 decisões de leitura em marcos/revisao/decisoes.tsv, no bloco «Tarefa 1-07, continuação» (letras trocadas, acentos inventados pelo OCR, o «Æ» ligado, letras quebradas lidas «!», «de cet» → «decet»), e oito erros de impressão de Parma na tabela D5 («faciam», «nomina» e «designat» em mc01; «bi» em mc04; «multa» em mc06; «abluit» em mc07; «cumque» em mc14; «purpuram» em mc15). Ficaram como Parma imprime, por fazerem sentido, «sit» (mc03), «fiant» (mc14), «sacrae» (mc15), «Ei autem» (mc16) e «etiam» sem «sed» (mc06). O latim foi gerado de novo; a diferença é só destes pontos. As traduções fechadas mudaram em cinco lugares (mc01 dois, mc02 um, mc04 dois), com o motivo «Tarefa 1-07 (revisor)»; as citações latinas das dúvidas foram atualizadas; as seis conferências foram registradas de novo (0 erros). Relatório: marcos/RELATORIO-ETAPA1.md, seção 11."
+    }
+   ],
+   "relatorio": "marcos/RELATORIO-ETAPA1.md",
+   "pendente_do_responsavel": "A Etapa 2 (tradução) depende de autorização do responsável."
+  },
+  "etapa_2": {
+   "titulo": "Tradução portuguesa de Marcos",
+   "estado": "concluída e aprovada pelo responsável",
+   "aprovacao": "«Autorizar Etapa 2», resposta do responsável, em 24/12/2026 (UTC), à proposta da Etapa 2 (a tradução portuguesa, no fluxo da oficina de Vianney: o tradutor traduz em lotes e o revisor confere e aplica as correções, com diário).",
+   "plano": "marcos/TRADUCAO.md",
+   "metodo": "Tradução do latim de trabalho (Etapa 1), integral e fiel, com os mesmos blocos e linhas; os erros de impressão de Parma seguem a leitura de revisao/erros-de-parma.tsv (D5); as outras formas evidentemente erradas lêem-se pelo sentido, com a evidência das testemunhas, e ficam registradas. Cada capítulo passa pela verificação automática (ferramentas/homilias/catena/traducao.py) e pela segunda leitura com o latim, gravada em marcos/revisao-traducao/mcNN.json; as escolhas ficam em marcos/DIARIO-DA-TRADUCAO.md.",
+   "tarefas": [
+    {
+     "id": "2-01",
+     "titulo": "Critérios, formato, ferramenta de verificação e piloto (mc00 inteiro e mc01, seções 1 a 4)",
+     "estado": "aprovada",
+     "resultado": "marcos/TRADUCAO.md (critérios), marcos/DIARIO-DA-TRADUCAO.md (escolhas do piloto), marcos/portugues/mc00.txt com a conferência em marcos/revisao-traducao/mc00.json (15 blocos, 39 escolhas registradas, 0 erros, 0 avisos), e marcos/oficina/rascunhos/mc01.txt (seções 1 a 4, 56 blocos, 75 escolhas e os 2 erros de Parma do trecho registrados em marcos/oficina/especificacoes/mc01.json). Achado: 19 formas do OCR ficaram no latim de trabalho sem decisão (a Etapa 1 contou as duas leituras de Parma como maioria); a tradução as lê pelo sentido e as registra, e o latim não muda.",
+     "aprovacao": "«Aprovar piloto Catena», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Aprova os critérios e o piloto para eu preparar a oficina do tradutor (2-02)?». Os critérios de marcos/TRADUCAO.md passam a valer para todos os capítulos."
+    },
+    {
+     "id": "2-02",
+     "titulo": "Oficina do tradutor (instruções, diário do tradutor, revisão) e plano dos lotes",
+     "estado": "concluída",
+     "resultado": "Oficina do tradutor em marcos/oficina/: INSTRUCOES-TRADUTOR.md (papéis, regras, método, especificação, diário em partes A a H, commits, lotes), diario-do-tradutor.md (o diário de trabalho do tradutor) e revisao.md (o caderno do revisor: plano dos lotes, lições do piloto, próxima tarefa). A ferramenta ganhou verificar-diario (as citações «LA:» e «PT:» do diário do tradutor conferidas letra por letra). Mesmo fluxo da oficina de Vianney desde o seu ciclo 4: o tradutor traduz o lote e para; o revisor revisa, aplica as correções e fecha cada capítulo."
+    },
+    {
+     "id": "2-03",
+     "titulo": "Lotes de tradução (mc01, seções 5 a 13, a mc16), com revisão e correções aplicadas pelo revisor",
+     "estado": "concluída: ciclos 1 a 5 concluídos e aprovados pelo responsável; os 17 textos de Marcos (mc00 a mc16) traduzidos, revistos e conferidos",
+     "plano": "marcos/oficina/revisao.md, «Plano dos lotes»: ciclo 1, mc01 (seções 5 a 13) e mc02 (calibragem); ciclo 2, mc03 a mc06; ciclo 3, mc07 a mc10; ciclo 4, mc11 a mc14; ciclo 5, mc15 e mc16. Cada lote depende da autorização do responsável.",
+     "ciclos": [
+      {
+       "ciclo": 1,
+       "capitulos": "mc01 (seções 5 a 13) e mc02",
+       "estado": "concluído e aprovado pelo responsável: mc01 (seções 5 a 13) e mc02 entregues, revistos e fechados",
+       "autorizacao": "«Autorizar ciclo 1», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Autoriza o ciclo 1 (mc01, seções 5 a 13, e mc02) e envia o prompt ao tradutor?»",
+       "entregas": [
+        {
+         "capitulo": "mc01, seções 5 a 13",
+         "entregue": "2026-12-24, pelo tradutor da oficina (rascunho, especificação e diário de trabalho em marcos/oficina/)",
+         "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 60 correções (R-mc01-01 a R-mc01-60) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-31 decididas; lições do ciclo 1 para mc02 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-24: marcos/portugues/mc01.txt; conferência em marcos/revisao-traducao/mc01.json (165 blocos, 0 erros, 1 aviso examinado; 61 mudanças, 170 dúvidas, 11 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)",
+         "para_o_responsavel": "Seis defeitos de segmentação achados no latim de trabalho (Etapa 1): duas ligações que continuam o trecho anterior (mc01, seção 9, ligação 1; uma em mc07) e quatro atribuições a outro autor dentro de um trecho (mc01, seção 13, trecho 13; mc02; mc10; mc15). As palavras estão certas; a divisão em blocos, não. A tradução segue os blocos como estão; a correção da estrutura depende de autorização do responsável. Decidido pelo responsável em 24/12/2026 («Corrigir os blocos agora»): corrigidos na tarefa 1-05 (15 casos ao todo, depois da comparação de todas as fronteiras com as edições).",
+         "ajuste_depois_da_1_05": "mc01 ajustado aos blocos novos sem mudar palavra: a ligação 1 da seção 9 juntada ao trecho 2 de Crisóstomo; o trecho 13 da seção 13 dividido, com o novo trecho 14 de Teofilato (os trechos seguintes da seção 13 passam um número adiante). Especificação com os rótulos novos e duas mudanças da tarefa 1-05; conferência registrada de novo (165 blocos, 0 erros)."
+        },
+        {
+         "capitulo": "mc02",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commit 7738cb7: rascunho, especificação e diário de trabalho em marcos/oficina/)",
+         "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 35 correções (R-mc02-01 a R-mc02-35) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-15 decididas; 4 dúvidas novas e 5 notas completadas pelo revisor, das quais 3 corrigem a testemunha citada; lições do mc02 para o ciclo 2 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-24: marcos/portugues/mc02.txt; conferência em marcos/revisao-traducao/mc02.json (66 blocos, 0 erros, 3 avisos examinados; 43 mudanças, 58 dúvidas, 8 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)",
+         "para_o_responsavel": "Nove palavras perdidas no latim de trabalho (Etapa 1), achadas pelo revisor ao conferir a pergunta G-10: palavras coladas à pontuação ou partidas no fim da linha no OCR novo de Parma («peraquam», «peccatores,sed», «per,hane», «semper ora-», «obtulerunt^ori») que a geração do texto deixou cair. Em cada caso o OCR do archive.org da mesma Parma e ao menos uma das outras edições (Vivès, Turim) trazem a palavra: mc01 «docuit per aquam»; mc02 «peccatores, sed ut»; mc05 «posse non credant»; mc10 «quem per hanc occasionem»; mc11 «gloriam ejus agnoscere»; mc13 «quid faceremus, si finem sciremus»; mc14 «illi semper orare»; mc15 «morti addicitur, ex eo jam»; mc15 «obtulerunt ori ejus». Proposta: corrigir o latim antes do ciclo 2 (tarefa 1-06, como a 1-05), com cada caso visto na imagem de Parma; a tradução de mc02 recebe então «mas», e a de mc01 não muda (já diz «pela água»). Depende de autorização do responsável. Decidido pelo responsável em 24/12/2026 («Aprovar os três»): corrigidas na tarefa 1-06.",
+         "ajuste_depois_da_1_06": "mc02 recebeu «mas» no trecho 11 da seção 2 («não, de fato, para que permaneçam pecadores, mas para que se convertam à penitência»), com a mudança registrada na especificação e a dúvida do latim atualizada; mc01 não mudou de palavra (a dúvida do trecho 11 da seção 4 foi atualizada para «docuit per aquam»). As duas conferências foram registradas de novo (mc01: 165 blocos; mc02: 66 blocos; 0 erros)."
+        }
+       ],
+       "aprovacao": "«Aprovar os três», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Aprova o ciclo 1, a correção das 9 palavras no latim (1-06) e o ciclo 2?»"
+      },
+      {
+       "ciclo": 2,
+       "capitulos": "mc03, mc04, mc05 e mc06",
+       "estado": "concluído e aprovado pelo responsável",
+       "autorizacao": "«Aprovar os três», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Aprova o ciclo 1, a correção das 9 palavras no latim (1-06) e o ciclo 2?»; o ciclo começa depois da tarefa 1-06, que repôs uma palavra em mc05",
+       "entregas": [
+        {
+         "capitulo": "mc03",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commit 897c91d: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit 0773246)",
+         "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 17 correções (R-mc03-01 a R-mc03-17) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-16 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org); lições do ciclo 2 para o ciclo 3 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-24: marcos/portugues/mc03.txt; conferência em marcos/revisao-traducao/mc03.json (72 blocos, 0 erros, 0 aviso(s) examinado(s); 19 mudanças, 63 dúvidas, 5 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        },
+        {
+         "capitulo": "mc04",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commit 6d1e8f5: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit 0773246)",
+         "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 23 correções (R-mc04-01 a R-mc04-23) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-24 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org); lições do ciclo 2 para o ciclo 3 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-24: marcos/portugues/mc04.txt; conferência em marcos/revisao-traducao/mc04.json (92 blocos, 0 erros, 0 aviso(s) examinado(s); 28 mudanças, 61 dúvidas, 7 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        },
+        {
+         "capitulo": "mc05",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commit 348ba1b: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit 0773246)",
+         "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 22 correções (R-mc05-01 a R-mc05-22) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-25 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org); lições do ciclo 2 para o ciclo 3 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-24: marcos/portugues/mc05.txt; conferência em marcos/revisao-traducao/mc05.json (87 blocos, 0 erros, 1 aviso(s) examinado(s); 27 mudanças, 54 dúvidas, 7 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        },
+        {
+         "capitulo": "mc06",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commit 22fc784: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit 0773246)",
+         "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 22 correções (R-mc06-01 a R-mc06-22) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-35 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org); lições do ciclo 2 para o ciclo 3 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-24: marcos/portugues/mc06.txt; conferência em marcos/revisao-traducao/mc06.json (127 blocos, 0 erros, 0 aviso(s) examinado(s); 22 mudanças, 36 dúvidas, 8 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        }
+       ],
+       "para_o_responsavel": "Dezesseis falhas do latim de trabalho (Etapa 1) em mc03 a mc06, vistas pelo revisor na imagem de Parma: cinco palavras ou sílabas perdidas (mc03 «evitentur.»; mc05 «fa» de «faceret»; mc06 «de-» por «des», «sine» por «fine», «fient.»), seis leituras do OCR («pari» por «parvi», «Hi» por «Et», «ihi» por «ibi», «Ali?» por «Alii», «die re.» por «dicere», o «!» depois de «tenent.») e cinco defeitos da divisão em trechos (a indicação vazia de mc03 S5 t5, a indicação partida de mc05 S1 t18, a quebra de parágrafo de mc05 S1 t35, o «4.» no Evangelho de mc06 S3, o Remígio dentro de um trecho de Teofilato em mc06 S4 t6). A linha 42 da tabela D5 («ihi», grau «certo») não se confirma na imagem. Proposta de tarefa 1-07: corrigir as dezesseis no latim, rever a linha 42 da D5 e ajustar a tradução; procurar as mesmas classes em mc07 a mc16 antes do ciclo 3; e, daqui em diante, o revisor corrige e registra as falhas destas classes vistas na imagem sem nova pergunta a cada caso, relatando-as na revisão do ciclo. Depende de autorização do responsável; nada foi aplicado (marcos/oficina/revisao.md, revisão do ciclo 2). Decidido pelo responsável em 24/12/2026 («Aprovar os três»): tarefa 1-07 autorizada, com a regra permanente (D6).",
+       "aprovacao": "«Aprovar os três», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Aprova o ciclo 2, a tarefa 1-07 com a regra permanente e o ciclo 3 (mc07 a mc10)?»"
+      },
+      {
+       "ciclo": 3,
+       "capitulos": "mc07, mc08, mc09 e mc10",
+       "estado": "concluído e aprovado pelo responsável: mc07, mc08, mc09 e mc10 entregues, revistos e fechados",
+       "autorizacao": "«Aprovar os três», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Aprova o ciclo 2, a tarefa 1-07 com a regra permanente e o ciclo 3 (mc07 a mc10)?»",
+       "entregas": [
+        {
+         "capitulo": "mc07",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commit c85ca8c: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit 3abe034)",
+         "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 16 correções (R-mc07-01 a R-mc07-16) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-33 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org) e falhas do latim corrigidas pela regra D6; lições do ciclo 3 para o ciclo 4 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-24: marcos/portugues/mc07.txt; conferência em marcos/revisao-traducao/mc07.json (77 blocos, 0 erros, 0 aviso(s) examinado(s); 16 mudanças, 39 dúvidas, 10 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        },
+        {
+         "capitulo": "mc08",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commit 5c968b8: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit 3abe034)",
+         "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 17 correções (R-mc08-01 a R-mc08-17) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-34 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org) e falhas do latim corrigidas pela regra D6; lições do ciclo 3 para o ciclo 4 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-24: marcos/portugues/mc08.txt; conferência em marcos/revisao-traducao/mc08.json (103 blocos, 0 erros, 3 aviso(s) examinado(s); 17 mudanças, 48 dúvidas, 30 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        },
+        {
+         "capitulo": "mc09",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commit 3d7e4e3 (@parcial) e e2b2a6f: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit 3abe034)",
+         "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 9 correções (R-mc09-01 a R-mc09-09) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-46 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org) e falhas do latim corrigidas pela regra D6; lições do ciclo 3 para o ciclo 4 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-24: marcos/portugues/mc09.txt; conferência em marcos/revisao-traducao/mc09.json (146 blocos, 0 erros, 3 aviso(s) examinado(s); 9 mudanças, 56 dúvidas, 16 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        },
+        {
+         "capitulo": "mc10",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commit 026d722 (@parcial) e 0f617d1: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit 3abe034)",
+         "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 14 correções (R-mc10-01 a R-mc10-14) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-54 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org) e falhas do latim corrigidas pela regra D6; lições do ciclo 3 para o ciclo 4 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-24: marcos/portugues/mc10.txt; conferência em marcos/revisao-traducao/mc10.json (125 blocos, 0 erros, 2 aviso(s) examinado(s); 14 mudanças, 89 dúvidas, 18 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        }
+       ],
+       "correcoes_do_latim": "Regra D6, na revisão do ciclo 3 (24/12/2026), cada caso visto na imagem de Parma: 39 decisões de leitura do OCR em marcos/revisao/decisoes.tsv (mc07 6, mc08 8, mc09 12, mc10 13; sete substituem no lugar uma decisão anterior, cuja nota fica dentro da nova), 47 erros de impressão de Parma na tabela D5 e as correções S23 a S25 da divisão (marcos/revisao/segmentacao.json). Relatadas em marcos/oficina/revisao.md, revisão do ciclo 3, e no diário oficial, capítulo a capítulo.",
+       "aprovacao": "«Aprovar e autorizar», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Aprova o ciclo 3 (mc07 a mc10) e autoriza o ciclo 4 (mc11 a mc14)?»"
+      },
+      {
+       "ciclo": 4,
+       "capitulos": "mc11, mc12, mc13 e mc14",
+       "estado": "concluído e aprovado pelo responsável: mc11, mc12, mc13 e mc14 entregues, revistos e fechados",
+       "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Aprova o ciclo 3 (mc07 a mc10) e autoriza o ciclo 4 (mc11 a mc14)?»",
+       "entregas": [
+        {
+         "capitulo": "mc11",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commit 2da2ff4: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit fa99ed9)",
+         "revisao": "2026-12-25, pelo revisor: APROVADO PARA FECHAMENTO com 23 correções (R-mc11-01 a R-mc11-23) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-28 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org) e falhas do latim corrigidas pela regra D6; lições do ciclo 4 para o ciclo 5 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-25: marcos/portugues/mc11.txt; conferência em marcos/revisao-traducao/mc11.json (87 blocos, 0 erros, 1 aviso(s) examinado(s); 23 mudanças, 45 dúvidas, 6 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        },
+        {
+         "capitulo": "mc12",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commits cf56e23 e 8186248, a correção posterior das maiúsculas: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit fa99ed9)",
+         "revisao": "2026-12-25, pelo revisor: APROVADO PARA FECHAMENTO com 22 correções (R-mc12-01 a R-mc12-22) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-26 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org) e falhas do latim corrigidas pela regra D6; lições do ciclo 4 para o ciclo 5 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-25: marcos/portugues/mc12.txt; conferência em marcos/revisao-traducao/mc12.json (90 blocos, 0 erros, 1 aviso(s) examinado(s); 22 mudanças, 8 dúvidas, 3 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        },
+        {
+         "capitulo": "mc13",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commit 72bf248: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit fa99ed9)",
+         "revisao": "2026-12-25, pelo revisor: APROVADO PARA FECHAMENTO com 24 correções (R-mc13-01 a R-mc13-24) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-15 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org) e falhas do latim corrigidas pela regra D6; lições do ciclo 4 para o ciclo 5 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-25: marcos/portugues/mc13.txt; conferência em marcos/revisao-traducao/mc13.json (90 blocos, 0 erros, 1 aviso(s) examinado(s); 24 mudanças, 8 dúvidas, 1 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        },
+        {
+         "capitulo": "mc14",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commits 0236387, 1e300cf e 562998f, parciais, e ba5998e: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit fa99ed9)",
+         "revisao": "2026-12-25, pelo revisor: APROVADO PARA FECHAMENTO com 31 correções (R-mc14-01 a R-mc14-31) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-47 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org) e falhas do latim corrigidas pela regra D6; lições do ciclo 4 para o ciclo 5 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-25: marcos/portugues/mc14.txt; conferência em marcos/revisao-traducao/mc14.json (204 blocos, 0 erros, 5 aviso(s) examinado(s); 31 mudanças, 35 dúvidas, 15 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        }
+       ],
+       "correcoes_do_latim": "Regra D6, na revisão do ciclo 4 (25/12/2026), cada caso visto na imagem de Parma: 46 decisões de leitura do OCR em marcos/revisao/decisoes.tsv (mc11 17, mc12 7, mc13 4, mc14 18), 13 erros de impressão de Parma na tabela D5 (dois substituem no lugar uma decisão anterior, cuja nota fica dentro da nova), a correção S26 da divisão (marcos/revisao/segmentacao.json) e as palavras repostas P24 e P25 (marcos/revisao/palavras-repostas.json). Relatadas em marcos/oficina/revisao.md, revisão do ciclo 4, e no diário oficial, capítulo a capítulo.",
+       "aprovacao": "«Aprovar e autorizar», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova o ciclo 4 (mc11 a mc14) e autoriza o ciclo 5 (mc15 e mc16)?»"
+      },
+      {
+       "ciclo": 5,
+       "capitulos": "mc15 e mc16",
+       "estado": "concluído e aprovado pelo responsável: mc15 e mc16 entregues, revistos e fechados",
+       "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova o ciclo 4 (mc11 a mc14) e autoriza o ciclo 5 (mc15 e mc16)?»",
+       "entregas": [
+        {
+         "capitulo": "mc15",
+         "entregue": "2026-12-25, pelo tradutor da oficina (commits f0e6f3d, bd36273 e 427a6f9, parciais, e 0eb603c: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit da29a23)",
+         "revisao": "2026-12-25, pelo revisor: APROVADO PARA FECHAMENTO com 42 correções (R-mc15-01 a R-mc15-42) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-61 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org) e falhas do latim corrigidas pela regra D6; lições do ciclo 5 para os próximos livros (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-25: marcos/portugues/mc15.txt; conferência em marcos/revisao-traducao/mc15.json (115 blocos, 0 erros, 0 aviso(s) examinado(s); 42 mudanças, 15 dúvidas, 8 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        },
+        {
+         "capitulo": "mc16",
+         "entregue": "2026-12-25, pelo tradutor da oficina (commit 2e75a9d: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit da29a23)",
+         "revisao": "2026-12-25, pelo revisor: APROVADO PARA FECHAMENTO com 22 correções (R-mc16-01 a R-mc16-22) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-33 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org) e falhas do latim corrigidas pela regra D6; lições do ciclo 5 para os próximos livros (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-25: marcos/portugues/mc16.txt; conferência em marcos/revisao-traducao/mc16.json (94 blocos, 0 erros, 2 aviso(s) examinado(s); 22 mudanças, 14 dúvidas, 3 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        }
+       ],
+       "correcoes_do_latim": "Regra D6, na revisão do ciclo 5 (25/12/2026), cada caso visto na imagem de Parma: 9 decisões de leitura do OCR em marcos/revisao/decisoes.tsv (mc15 5, mc16 4), 7 erros de impressão na tabela D5 (mc15 5, mc16 2; um substitui no lugar uma decisão anterior, cuja nota fica dentro da nova; a falta de «non» em mc16 é comum às três edições e entra na tabela com nota própria) e as palavras repostas P26 e P27 (marcos/revisao/palavras-repostas.json). Relatadas em marcos/oficina/revisao.md, revisão do ciclo 5, e no diário oficial, capítulo a capítulo.",
+       "aprovacao": "«Aprovar ciclo 5», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova o ciclo 5 (mc15 e mc16)?»"
+      }
+     ]
+    },
+    {
+     "id": "2-04",
+     "titulo": "Fecho da Etapa 2: uniformização dos 17 textos e relatório",
+     "estado": "concluída e aprovada pelo responsável",
+     "autorizacao": "«Autorizar fecho Etapa 2», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Autoriza o fecho da Etapa 2 de Marcos nesses termos?»: uniformizar os 17 textos só onde a regra já foi decidida (fórmulas fixas, vocabulário fixado, indicações e autores), devolver ao responsável o que não tiver regra, e fechar com relatório, registro, testes e commit.",
+     "resultado": "141 mudanças em 15 capítulos (H-mcNN-NN; mc00 e mc02 sem mudança): 6 «por isso se segue» (as seis do piloto, mc01), 71 «Ou então,» para «Vel», 23 da Lei de Moisés com maiúscula (26 ocorrências), 26 «commemorare» → «mencionar», 7 «dilectio» → «dileção», 7 advérbios do Evangelho («protinus» → «imediatamente», «continuo» → «sem demora») e 1 «denuntiare» → «declarar». Autores e indicações já estavam uniformes. O que tinha motivo registrado no diário ficou, com o porquê. Aplicadas sobre a tradução conferida; a conferência de cada capítulo foi refeita (marcos/revisao-traducao/mcNN.json, com a lista «fecho_da_etapa_2»), e conferir dá 17 capítulos, 0 erros. Registradas no diário oficial (marcos/DIARIO-DA-TRADUCAO.md, «Fecho da Etapa 2») e em marcos/oficina/revisao.md (fecho e lições para os próximos livros). Relatório: marcos/RELATORIO-ETAPA2.md. Nenhum caso sem regra decidida pediu decisão do responsável.",
+     "aprovacao": "«Aprovar e autorizar», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova o fecho da Etapa 2 e autoriza a Etapa 3 (o site) de Marcos?»."
+    }
+   ],
+   "avaliacao_do_fecho": "«Aprovar e autorizar», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova o fecho da Etapa 2 e autoriza a Etapa 3 (o site) de Marcos?»."
+  },
+  "etapa_3": {
+   "titulo": "Integração ao site e distribuição pelos versículos",
+   "estado": "Marcos publicado no site em 25/12/2026, com autorização expressa do responsável",
+   "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova o fecho da Etapa 2 e autoriza a Etapa 3 (o site) de Marcos?». A publicação (merge em main) pede autorização própria.",
+   "decisoes_aplicadas": "D2 (cartão da Catena em todo dia cujo Evangelho seja de Marcos, separado das homilias; página com os trechos das seções correspondentes, na ordem do Evangelho, com o nome do autor; no catálogo, Marcos por capítulo; índice próprio, separado do índice das homilias) e D3 (nomes dos autores como a Catena os dá, com nota geral sobre o método e as atribuições, sem investigar trecho por trecho).",
+   "tarefas": [
+    {
+     "id": "3-01",
+     "titulo": "Marcos no site, em prévia: índice próprio, cartão no dia, página dos trechos, catálogo por capítulo",
+     "estado": "concluída e aprovada pelo responsável",
+     "resultado": [
+      "Índice próprio dados/homilias/catena-aurea/indice.json, gerado por ferramentas/homilias/catena/indice_site.mjs a partir da tradução (marcos/portugues/) e do índice das leituras: as 105 seções (alcance na numeração atual e na da Vulgata, autores, número de trechos, dias em que aparecem) e os 77 Evangelhos de Marcos do índice das leituras, cada um com as suas seções. O índice das homilias não mudou.",
+      "Correspondência pelos versículos, mecânica: uma seção aparece no dia cujo Evangelho lê ao menos um versículo dela, na numeração atual. Nos versículos partidos (Mc 6,6 e 15,20), a seção que começa pela segunda metade não conta esse versículo; assim o Evangelho Mc 6,1-6 (14º domingo do Tempo Comum, Ano B) mostra só a seção de Nazaré, e Mc 6,7-13 só a da missão dos Doze. Em 26 dos 77 Evangelhos as seções, inteiras, vão além do Evangelho do dia, e a página o diz.",
+      "No dia: um cartão «Catena Aurea» separado das homilias, entre as homilias e as leituras, um por Evangelho de Marcos (inclusive o das leituras alternativas), com os autores e as seções; abre a página dos trechos (#/dia/AAAA-MM-DD/catena/REF), com o Evangelho de cada seção (a Vulgata, traduzida pelo projeto, com o aviso de que não é o texto do Lecionário), os trechos com o nome do autor e a indicação da Catena, e as ligações. Como nas homilias, num dia de festa cujas leituras próprias faltam no acervo, a Catena não aparece.",
+      "No catálogo das homilias: Marcos por capítulo, com a carta dedicatória e o prefácio; cada capítulo abre uma página inteira (#/catena/marcos/N), com a numeração da Vulgata quando difere e os dias em que cada seção é lida. Na página Sobre, um parágrafo da Catena. Tudo só com o endereço ?previa, com o selo «prévia · não publicado».",
+      "Nota D3 (método e autoria), na fonte de cada página: o texto é a redação de Santo Tomás; o que ele diz do método nas cartas dedicatórias, como as resume De Rubeis na edição de Turim de 1902, e o que diz a carta de Marcos (as exposições gregas traduzidas para o latim); os nomes como a Catena os dá; algumas atribuições hoje contestadas; nem todos os autores são santos; a autoria não foi investigada trecho por trecho.",
+      "Testes (ferramentas/testes/catena.test.mjs, Etapa 3): o índice em dia; Marcos em prévia, sem nada visível sem ?previa; as 105 seções e os 1456 trechos lidos pelo site sem perda; as seções de nove Evangelhos e os dias de sete datas, escritos à mão; a regra das leituras próprias que faltam; o texto da página igual ao arquivo; a nota D3 e o crédito da tradução. Prévia vista no navegador (sem erros no console)."
+     ],
+     "limites": [
+      "Os dois casos concretos de autoria que o inventário da Etapa 0 anotou (o comentário de «Jerônimo» sobre Marcos, hoje tido como de outro autor; parte do «Crisóstomo» sobre Marcos, da cadeia grega atribuída a Vítor de Antioquia) não entraram na nota do site, porque não foram conferidos numa fonte do projeto, como o inventário exige. A nota fala só de atribuições contestadas em geral.",
+      "A correspondência segue o índice das leituras do site tal como está. Nele, o Domingo de Ramos do Ano B (ramos-B) traz as leituras de Corpus Christi B (Ex 24; Hb 9; Mc 14,12-16.22-26), sem a Paixão nem o Evangelho da procissão, e Ramos A e C estão incompletos; a quinta-feira da 7ª semana do Tempo Comum, Ano II, traz «Mc 9,41-43.45-56.47-50», erro de digitação. A Catena mostra o que o índice indica; a correção do índice das leituras é outra tarefa e cabe ao responsável.",
+      "22 das 105 seções não são lidas em nenhum dia do índice das leituras (quase todas da Paixão, que o índice não traz) e ficam só no catálogo."
+     ],
+     "aprovacao": "«Aprovar e publicar», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova a prévia de Marcos e autoriza publicar (merge em main)?»."
+    },
+    {
+     "id": "3-02",
+     "titulo": "Publicação de Marcos no site (merge em main)",
+     "estado": "concluída",
+     "autorizacao": "«Aprovar e publicar», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova a prévia de Marcos e autoriza publicar (merge em main)?».",
+     "resultado": [
+      "Estado de Marcos mudado de «previa» para «publicada» (ESTADO em ferramentas/homilias/catena/indice_site.mjs; dados/homilias/catena-aurea/indice.json gerado de novo). Nenhum outro dado mudou: as seções, os Evangelhos e os dias são os da prévia aprovada.",
+      "O cartão da Catena, as páginas dos trechos e dos capítulos, a seção do catálogo e o parágrafo da página Sobre passam a aparecer sem o endereço ?previa, sem o selo de prévia.",
+      "Testes ajustados (Marcos publicado: o cartão aparece sem ?previa) e o site visto de novo no navegador. Merge do ramo claude/catena-aurea-etapa0 em main por pull request, como nas publicações anteriores; o GitHub Pages serve main.",
+      "Antes do merge, o CI do GitHub acusou uma falha que vinha desde o fecho do ciclo 5 sem ser notada (os testes locais passavam): com o último rascunho fechado, a pasta marcos/oficina/rascunhos ficou vazia, o git não a guarda, e um teste da Etapa 2 a lia sem conferir se existe. Reproduzida aqui apagando a pasta vazia; o teste passou a tratar a pasta ausente como «nenhum rascunho pendente». Nenhum dado mudou."
+     ],
+     "limites": [
+      "A tradução ainda precisa de revisão humana independente, como diz a fonte de cada página."
+     ]
+    }
+   ],
+   "pendente_do_responsavel": "Decidir se o índice das leituras do site deve ser corrigido no Domingo de Ramos (A, B e C) e na quinta-feira da 7ª semana do Tempo Comum, Ano II (ver os limites da tarefa 3-01; é outra tarefa, fora da Catena). Depois de Marcos, pela D7, João começa pela Etapa 0 (levantamento), com autorização do responsável."
+  }
+ },
+ "observacoes_fora_do_escopo": [
+  {
+   "id": "O1",
+   "assunto": "Leituras do Domingo de Ramos no índice das leituras do site",
+   "observacao": "Em dados/leituras/indice.json, a chave ramos-B traz as leituras de Corpus Christi do ano B (Ex 24,3-8; Hb 9,11-15; Mc 14,12-16.22-26), e as chaves ramos-A e ramos-C trazem só o Evangelho da procissão, o salmo e a segunda leitura, sem a Paixão. Por isso as seções da Paixão de Marcos (Mc 14–15) e Mc 11,1-10 não caem em nenhum dia. Não foi corrigido: fica para decisão do responsável.",
+   "estado": "registrada; não corrigida"
+  },
+  {
+   "id": "O2",
+   "assunto": "Referência de TC-7-quinta-II",
+   "observacao": "Em dados/leituras/indice.json, a chave TC-7-quinta-II traz «Mc 9,41-43.45-56.47-50»; Marcos 9 tem 50 versículos, e a referência parece ser Mc 9,41-50. Não foi corrigido: fica para decisão do responsável.",
+   "estado": "registrada; não corrigida"
+  }
+ ]
+}

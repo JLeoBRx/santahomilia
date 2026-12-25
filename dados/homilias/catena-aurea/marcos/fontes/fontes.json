@@ -1,0 +1,501 @@
+{
+ "_leia": "Procedência das fontes do texto latino de trabalho de Marcos (Etapa 1). Gerado por ferramentas/homilias/catena/fontes_marcos.py; não editar à mão.",
+ "archive": {
+  "parma-archive": {
+   "edicao": "Parma, Fiaccadori, tomo 11 (série de 1852–1873)",
+   "identificador": "sanctithomaeaqui11thom",
+   "origem": "https://archive.org/stream/sanctithomaeaqui11thom/sanctithomaeaqui11thom_djvu.txt",
+   "linhas_no_ocr_completo": [
+    53941,
+    71190
+   ],
+   "sha256_do_ocr_completo": "dd0dda99c29851918e4db489d7df8ace617445891d77490b7301895d423984f2",
+   "arquivo": "fontes/parma-archive.txt",
+   "sha256_do_arquivo": "d1986cafacf888fd176dec34e75f4d8aa5e869f20d7fe7409dd243add4afcd8e",
+   "palavras": 102592
+  },
+  "vives": {
+   "edicao": "Paris, Vivès, 1871, tomo 16",
+   "identificador": "doctorisangelici16thom",
+   "origem": "https://archive.org/stream/doctorisangelici16thom/doctorisangelici16thom_djvu.txt",
+   "linhas_no_ocr_completo": [
+    63200,
+    83346
+   ],
+   "sha256_do_ocr_completo": "99c3fa95c9d0f9df688e5c11462ea46719838e0232b48ecce570b380759557ca",
+   "arquivo": "fontes/vives.txt",
+   "sha256_do_arquivo": "18dce36ac7064ea2103820e04d7effe2a5f3827a4962a0e0325429017ec1ffdb",
+   "palavras": 101551
+  },
+  "turim": {
+   "edicao": "Turim, Marietti, 1902, volume 1",
+   "identificador": "catenaaureainqua0000stho",
+   "origem": "https://archive.org/stream/catenaaureainqua0000stho/catenaaureainqua0000stho_djvu.txt",
+   "linhas_no_ocr_completo": [
+    65807,
+    86365
+   ],
+   "sha256_do_ocr_completo": "426383682350b467d44ea8ac56bb46e110490416e9dfd8d0a811b8c9e07e1cf8",
+   "arquivo": "fontes/turim.txt",
+   "sha256_do_arquivo": "990b6bdbbcf13722ca4e6b4d3657fbd9a4313d1adb1a7fcadcad958212045f70",
+   "palavras": 99321
+  }
+ },
+ "tesseract": {
+  "351": {
+   "pagina_impressa": 335,
+   "sha256": "b038035d9e76fd83ebf73f940660a2363155924a597726c36cd4b7a5ebfe7ce5"
+  },
+  "352": {
+   "pagina_impressa": 336,
+   "sha256": "4f084e4dc7094f62f1558b03807b92e86c15e366164d48c18eaef6af40a2b7b5"
+  },
+  "353": {
+   "pagina_impressa": 337,
+   "sha256": "a572086ea2092bed83da478e9c6428c167a38b51281afec6f6da9ae8a1339056"
+  },
+  "354": {
+   "pagina_impressa": 338,
+   "sha256": "89187a2043d5d26b40fbaa4cc6f412a034ff97d85f30b57cccca3ed94e3974ba"
+  },
+  "355": {
+   "pagina_impressa": 339,
+   "sha256": "625c99dff6df4b06b1fbbf21b8948ceaa2f1b5f5162d902cd20c08c5ee4325c8"
+  },
+  "356": {
+   "pagina_impressa": 340,
+   "sha256": "402fdd36029fa16f4eeafb786472be700dd8d0b21af611bab1ab9ec54134f60f"
+  },
+  "357": {
+   "pagina_impressa": 341,
+   "sha256": "f600415b229de869221db633cbb3ddd76ed147f3d922b92aad36037533182867"
+  },
+  "358": {
+   "pagina_impressa": 342,
+   "sha256": "3a6f87cd9f8ba50f663a902c1a31cdbd97cef9de3130a604fc1264e52e269103"
+  },
+  "359": {
+   "pagina_impressa": 343,
+   "sha256": "2b56cdbcb54587d6ff429e62ef8eea4e7cb937e77dc056243d124a560ac97196"
+  },
+  "360": {
+   "pagina_impressa": 344,
+   "sha256": "fcf6823b70d17ed369757401c37ea2306bd4577053de52b975a2c97bde3882d6"
+  },
+  "361": {
+   "pagina_impressa": 345,
+   "sha256": "bb00ea003ad16dbe6bce0b45713d4f27aff335d0ff5f92e51d71d3c0835fdd49"
+  },
+  "362": {
+   "pagina_impressa": 346,
+   "sha256": "0aa6ba624757b603eacda11d1f350995e60b36db0c6fde188feca1e1a4118478"
+  },
+  "363": {
+   "pagina_impressa": 347,
+   "sha256": "5f44c588fd9f3e7f971ca0806b8e7e227607a4462b6ee7263f8c30e292fa7bc6"
+  },
+  "364": {
+   "pagina_impressa": 348,
+   "sha256": "cbe0d55a8cacb1a0ed5f839525e7a67f1903a8ac103759200a758a1ea795ffcb"
+  },
+  "365": {
+   "pagina_impressa": 349,
+   "sha256": "a5e5923518d227357fee29b831436aa21f1528889d6440d270294904a0ac9aae"
+  },
+  "366": {
+   "pagina_impressa": 350,
+   "sha256": "6e167f70e45567526493db17b67692f6d757191c16612e3fa2dff1028b032586"
+  },
+  "367": {
+   "pagina_impressa": 351,
+   "sha256": "5ec487f92424fd98f2164eafd9756ee3944c1882a01e55605e6b061fb917f0ab"
+  },
+  "368": {
+   "pagina_impressa": 352,
+   "sha256": "5f88e0a56121881ee8320eb06279dda643d52efe22de690e66d5b1ade2e62b41"
+  },
+  "369": {
+   "pagina_impressa": 353,
+   "sha256": "6b7802daf8a7b764b7380946556c7947efa025a74d76ed6a55586aa469b279e9"
+  },
+  "370": {
+   "pagina_impressa": 354,
+   "sha256": "319b805b473c111417d8e8a0f79564a0c93f62409fc5abe5a463aa32dc99ffd6"
+  },
+  "371": {
+   "pagina_impressa": 355,
+   "sha256": "12e0ab35b391c644dd3faa84cef35db3b4fbef3ff4c26ddcc25cac131c5e7a60"
+  },
+  "372": {
+   "pagina_impressa": 356,
+   "sha256": "e3b313c746f3e3995b4e2d5ac1ba65aa097c0b49c3d6a1c08ea290c612cbd499"
+  },
+  "373": {
+   "pagina_impressa": 357,
+   "sha256": "f70557efddc97d2390b5bf896d2f220e99d1d049ba1997ac8da8da05a3c33d59"
+  },
+  "374": {
+   "pagina_impressa": 358,
+   "sha256": "d423e422ffc3944fe6500d44c35a1686aa14aee246686f0fb8556c343e391894"
+  },
+  "375": {
+   "pagina_impressa": 359,
+   "sha256": "7aa38b69d0b1d514f7c0ba59fb0c0713820f44c8a84a31343ad70a0737caa521"
+  },
+  "376": {
+   "pagina_impressa": 360,
+   "sha256": "5d3d6904a16a860c5d2fad9c63d5e16a26bb19f14844936796c33313be2310b9"
+  },
+  "377": {
+   "pagina_impressa": 361,
+   "sha256": "4c7c8b196b77499af06bc1a779cfe49df6160a32c0d7e1c399fe2e571aa32351"
+  },
+  "378": {
+   "pagina_impressa": 362,
+   "sha256": "887b7d2f65f4381cb1d1a3cda0be71d143646ebd35282b2b3dfb8bb258a389b4"
+  },
+  "379": {
+   "pagina_impressa": 363,
+   "sha256": "4bcbd3005aedeafc7732600d738f61a53fecc57f925d6622e0e6f62af8b9def2"
+  },
+  "380": {
+   "pagina_impressa": 364,
+   "sha256": "9bed729b8bed78477b009481b68e78bc948233c19745d306f7d007d804cbc72b"
+  },
+  "381": {
+   "pagina_impressa": 365,
+   "sha256": "ec65c9bda981e24670489ede426d1bdd7e67fa864abb7eda6dfa7892b33a1453"
+  },
+  "382": {
+   "pagina_impressa": 366,
+   "sha256": "4319de7b6910660b02a20c7414272fe92577b57bf038769270733659f6ffa4bb"
+  },
+  "383": {
+   "pagina_impressa": 367,
+   "sha256": "16e3b846d27f673bb90f385b40dc924b6fa4ad5ae30d3d3cb63ff07f322cd611"
+  },
+  "384": {
+   "pagina_impressa": 368,
+   "sha256": "fa9f88bb2a9109b3388e2e517353de0928e5a11ebbcfa35b73b4bf11b1731a7f"
+  },
+  "385": {
+   "pagina_impressa": 369,
+   "sha256": "769d1567553259c75de473910cfeb0bc58c3c1106303d1d82eab437690e544ea"
+  },
+  "386": {
+   "pagina_impressa": 370,
+   "sha256": "9b715208249a3e3fc79576068f14551b41ba7740b0f64a8ca7589f52548bae53"
+  },
+  "387": {
+   "pagina_impressa": 371,
+   "sha256": "1bcbca5a62cb64baf1196dcec4b45d3f27b09c28de19eecb87ea15bdebafcb19"
+  },
+  "388": {
+   "pagina_impressa": 372,
+   "sha256": "8d1d68dc16f61cbaad2046c4e3eb2197e39d4cf13eab29a1222f9f59bf3bc510"
+  },
+  "389": {
+   "pagina_impressa": 373,
+   "sha256": "e0ec856fbf9b02b0f8643f88f8300b7f66adcf63fe3075ece3cc0423ab725a5a"
+  },
+  "390": {
+   "pagina_impressa": 374,
+   "sha256": "432ee4c8d2b4fc2a7df3049173093e1318b02a8ff4146d7987f300bc89c538da"
+  },
+  "391": {
+   "pagina_impressa": 375,
+   "sha256": "7109fca0b1b319bc6691a6c6849c36a1dffd83711ee511850015924015876b07"
+  },
+  "392": {
+   "pagina_impressa": 376,
+   "sha256": "61c4ab23b89865582573171b9eac6272f38d500597bef6d402e1a3353b82da82"
+  },
+  "393": {
+   "pagina_impressa": 377,
+   "sha256": "2610dc0393796761f572f8c31a65996ffa8086f30f1730cc5bc1cc68cc5612dc"
+  },
+  "394": {
+   "pagina_impressa": 378,
+   "sha256": "2b7f3abcd0e5ded03afd629790ad23f915317aa664ef8c76e15632af71f03e22"
+  },
+  "395": {
+   "pagina_impressa": 379,
+   "sha256": "aad17570972ecb112b81e2fc0575f6a7f620aa6a46db54dba03918fa8b34a6e0"
+  },
+  "396": {
+   "pagina_impressa": 380,
+   "sha256": "b56cbc3adb4d73376f808416b0132b25282516e63fec79cd2db82b0ac6e7fef1"
+  },
+  "397": {
+   "pagina_impressa": 381,
+   "sha256": "a7b18a007a8fac9d7d66915cef7bb623b1f533ebc2e22f88954a5bb3759c88e9"
+  },
+  "398": {
+   "pagina_impressa": 382,
+   "sha256": "75e935f00447e08c80ada2e5ac88d6195a2622b36fe94f32222f4e609169b2ca"
+  },
+  "399": {
+   "pagina_impressa": 383,
+   "sha256": "88dbed7ad2dec1b5a2c4a459bb638da12219a8197ae64d9cda7a7171ad918fda"
+  },
+  "400": {
+   "pagina_impressa": 384,
+   "sha256": "6ef08a913a5e8e6526008adcec5204d9c2ee84753f950e58250f535c1e120873"
+  },
+  "401": {
+   "pagina_impressa": 385,
+   "sha256": "b056d8836fec0a7ce010cffe9335ff0b46670967aba7843e1bbae2bdc5fa2ae9"
+  },
+  "402": {
+   "pagina_impressa": 386,
+   "sha256": "8295547f5f6c6eb9ac159abb3d40a9f98b5215723e662c0098bef37b92b8ef86"
+  },
+  "403": {
+   "pagina_impressa": 387,
+   "sha256": "df069be2efa18b8cea28d68a5c882e548035d2f83e48b37ad8ae4248434c5dfd"
+  },
+  "404": {
+   "pagina_impressa": 388,
+   "sha256": "6450a7a75fcc9bacf321bfb8ed8457e8a20d9a0201f9b29282e3f7d157999279"
+  },
+  "405": {
+   "pagina_impressa": 389,
+   "sha256": "933ba23b3cc4e75d85bb438502f1abd237ec69b354f265dda4dc8e16b95d9e4f"
+  },
+  "406": {
+   "pagina_impressa": 390,
+   "sha256": "a8c08977468c8b51375d77803460c7ebd26e6f17d793d60fa96e666cdfdb2137"
+  },
+  "407": {
+   "pagina_impressa": 391,
+   "sha256": "a9eb2be17efd4156a598334f7c3434d5d140101c2d7716601ff71cc07940838b"
+  },
+  "408": {
+   "pagina_impressa": 392,
+   "sha256": "2491c7dc638a37f195b81b0c4be4557ea05a0669633608837c44f61ac38079b7"
+  },
+  "409": {
+   "pagina_impressa": 393,
+   "sha256": "7bc09066266952d0be0d97d921f92a677b832bb413b16a1e6c7b61cfb572e6a5"
+  },
+  "410": {
+   "pagina_impressa": 394,
+   "sha256": "076496ac2aeca2df964dfcb87c17bd00092902c516db8942d12e8568161036d2"
+  },
+  "411": {
+   "pagina_impressa": 395,
+   "sha256": "da73490582b8fab10c008953895d98feb5db4f1e3f11c090d9468c9f0f405cdc"
+  },
+  "412": {
+   "pagina_impressa": 396,
+   "sha256": "168d04dc953602dd453d11a6fb9d20ff741d8cd35853c500a3bbf7dfc0173c6c"
+  },
+  "413": {
+   "pagina_impressa": 397,
+   "sha256": "4e029c3e389aab47a9ac425d87503fdd11a1544d393dfc24faf0f6ff339d5d5d"
+  },
+  "414": {
+   "pagina_impressa": 398,
+   "sha256": "e58f8ec60738824ede46a639ea3f56053c3fca3ad16924ca1a012c28bd77dbb5"
+  },
+  "415": {
+   "pagina_impressa": 399,
+   "sha256": "03d38b6aed4047254c6a925ecb87a8a71a4a46de07d984b996ff380a493aaf08"
+  },
+  "416": {
+   "pagina_impressa": 400,
+   "sha256": "cf7d4d00fa5dac7fea42c20c8bb1dba82c0a6b600d4d9878a6239eba62b7b5de"
+  },
+  "417": {
+   "pagina_impressa": 401,
+   "sha256": "32fe3939c1682d4d41b67082c9f949831864822f8678659884594d6be6a18bdf"
+  },
+  "418": {
+   "pagina_impressa": 402,
+   "sha256": "a5e0c0668683a1b348218c2eb5cbe9642505928e23a29c359204bb5b95724feb"
+  },
+  "419": {
+   "pagina_impressa": 403,
+   "sha256": "934d38937a2a9cbd89c7c0c3f7be5ff66f41fe2e558239b4fcda7db1288e3989"
+  },
+  "420": {
+   "pagina_impressa": 404,
+   "sha256": "881467c42346f471d43599d398a59ac4ae29160f6875bec27db5d0d65f15f6af"
+  },
+  "421": {
+   "pagina_impressa": 405,
+   "sha256": "f8f205e3e3d367b1bef748c35db0036d6899f8c46e00bca99e42f2abb29f9de7"
+  },
+  "422": {
+   "pagina_impressa": 406,
+   "sha256": "931453f76edd400ad0ed75374b20509b82b83a3442c2c77f6e6b83b2bf002cb5"
+  },
+  "423": {
+   "pagina_impressa": 407,
+   "sha256": "a5f3ddee5996b512fd18fad72c4eb3885bbf4e09dd98915fe25678e7474f7940"
+  },
+  "424": {
+   "pagina_impressa": 408,
+   "sha256": "4aad2614bb826b71443f835aa66130ac16f3c5939935abe3d586e9efc7929566"
+  },
+  "425": {
+   "pagina_impressa": 409,
+   "sha256": "c1b3b4b04a1188fc5348d92c5af9f65c622f4923b3130183cb17360d11e820ed"
+  },
+  "426": {
+   "pagina_impressa": 410,
+   "sha256": "d96853df934ca11706471c02d2768950200a05f47f9ff341b85b7fa7536ea8b0"
+  },
+  "427": {
+   "pagina_impressa": 411,
+   "sha256": "b57ac0c92d88e9ac89af12324be4e2cb82f01578d4609dcccfb06822e877ed90"
+  },
+  "428": {
+   "pagina_impressa": 412,
+   "sha256": "03b5b2b9d6069f9ef5ab10900d14b43aacdb04da4b35819994c5c913d078ed2b"
+  },
+  "429": {
+   "pagina_impressa": 413,
+   "sha256": "4f734bcd6ba5cd17b2b2da86fc82eed2080297f301ead38eb66b12e45e38d093"
+  },
+  "430": {
+   "pagina_impressa": 414,
+   "sha256": "26a23b4b9e3ff98d76396ad4d3f019f43d5a2844685f01289aa88685a28a980f"
+  },
+  "431": {
+   "pagina_impressa": 415,
+   "sha256": "fc7ccb2633f1e40c19d5b4578115d8a0f02175651b8f345bea281a82e686f85a"
+  },
+  "432": {
+   "pagina_impressa": 416,
+   "sha256": "a978c56a1dd34eb22763d7f8be8731c468695c30350f509e74829acdae2b0dcf"
+  },
+  "433": {
+   "pagina_impressa": 417,
+   "sha256": "e30460ad84072bc72eb0738c629fb1b0319782a52362094b2aa88399c89eb17c"
+  },
+  "434": {
+   "pagina_impressa": 418,
+   "sha256": "4f0f61f09a3983076a77849df094a0fafd4fe8c7130560a8f80e3bc862727008"
+  },
+  "435": {
+   "pagina_impressa": 419,
+   "sha256": "85c91af68390464e08c139de255ff1f26994b4374ca1d9096ec657f2e17df24b"
+  },
+  "436": {
+   "pagina_impressa": 420,
+   "sha256": "b78599e22ab62cb05c9a933c0179b615a8c19de30ee051badd25df55cb2d2527"
+  },
+  "437": {
+   "pagina_impressa": 421,
+   "sha256": "d420d272163a4ed80385f614f38e59eb8df563709c290003ceab57e541df1cc6"
+  },
+  "438": {
+   "pagina_impressa": 422,
+   "sha256": "c9154ef6e0d1c8f1708c9474a694a4fc494d43c120a017887477274ecc0034b1"
+  },
+  "439": {
+   "pagina_impressa": 423,
+   "sha256": "ff7e5651be669751407f5f68bc2b73cc5f02dbb0365cfd8a27b2c5de9a43f4e2"
+  },
+  "440": {
+   "pagina_impressa": 424,
+   "sha256": "873334b60e8396cc21d8ee478eb325d0cf797209baadbfe3c97a251233d44700"
+  },
+  "441": {
+   "pagina_impressa": 425,
+   "sha256": "0f9c3db5a5ef34108861e506af20b370b61cd81965e70585fc4433af309285b7"
+  },
+  "442": {
+   "pagina_impressa": 426,
+   "sha256": "de9f07daacf1a814f07faad5b9ac54143f1a527e7d31ec910542c4bc7afccda6"
+  },
+  "443": {
+   "pagina_impressa": 427,
+   "sha256": "d0bc5a3dd1c32d6b357f9deaffe381ed3301f33f644f9c2848a7b38921161347"
+  },
+  "444": {
+   "pagina_impressa": 428,
+   "sha256": "237688aa32e21bf43b19f0287c8cb8f5a23613129222d43d80d47af8a1b42aed"
+  },
+  "445": {
+   "pagina_impressa": 429,
+   "sha256": "bb1ad74c43996690e0c6bc07d1a8c021c5e0d85b550cc273a58725984258ffed"
+  },
+  "446": {
+   "pagina_impressa": 430,
+   "sha256": "f246603d8549a3c616cf4d376b13851fa480b9d54618d1660caf13c5abe85cf4"
+  },
+  "447": {
+   "pagina_impressa": 431,
+   "sha256": "ac36971ad62abb9eab71013a935bfb4e0137523eb458b3ed4b6f2943c5183205"
+  },
+  "448": {
+   "pagina_impressa": 432,
+   "sha256": "3f582a6bbfb3b3711f9aec409d38b4bbefe8a926f6445b72e2f9ea428504cee5"
+  },
+  "449": {
+   "pagina_impressa": 433,
+   "sha256": "2d0fff4e2af191b5d2e4c07ee08d8098efe2deaaea31cc6936cb71b16fe09c6f"
+  },
+  "450": {
+   "pagina_impressa": 434,
+   "sha256": "020e77550b9221a02cd9fe094d66c926dce7460ccc1bf7aadef48f8ef1910294"
+  },
+  "451": {
+   "pagina_impressa": 435,
+   "sha256": "08125e6f4e2237aa0374867c6810b719c8a1dda5ce9dca2910bc9b10a22e6bd1"
+  },
+  "452": {
+   "pagina_impressa": 436,
+   "sha256": "244df600639a327c379c18ee398a687b65d89b0a4262d7360e0f0ec274e67d66"
+  },
+  "453": {
+   "pagina_impressa": 437,
+   "sha256": "6c779fdf99d38eb625637bf6e13023a7b9c426683d0577d6414f3ce9d4ee8ce8"
+  },
+  "454": {
+   "pagina_impressa": 438,
+   "sha256": "944d9489c60c138d535fa051a51e68412dbadceca3a8b8331f771da9110d7c0e"
+  },
+  "455": {
+   "pagina_impressa": 439,
+   "sha256": "edf9cac54757e28dae570b22beba1acf576ef86c3991ba60aff51a35d6da12e4"
+  },
+  "456": {
+   "pagina_impressa": 440,
+   "sha256": "d3c8a265bd5f852daeb3515be89b4ee7691ed276f205d4197f4a75fda87b78f3"
+  },
+  "457": {
+   "pagina_impressa": 441,
+   "sha256": "2f32a2ce7711b8c0caa09273f6b4f61a9fa0de46b6d9d6775cd1c947e7b19f46"
+  },
+  "458": {
+   "pagina_impressa": 442,
+   "sha256": "cbeaa2daad073b78dee7701683c5398ab5e3b2122f425a82019c49f1b3251528"
+  },
+  "459": {
+   "pagina_impressa": 443,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "460": {
+   "pagina_impressa": 444,
+   "sha256": "b6cff925668191e1c5212cb173e64fcd0661f3882f178f7ef941d4816c6653f8"
+  }
+ },
+ "tesseract_info": {
+  "programa": "tesseract 5.3.4",
+  "idioma": "lat",
+  "modo": "--psm 3",
+  "imagens": "351–460",
+  "origem": "https://iiif.archive.org/iiif/sanctithomaeaqui11thom$N/full/full/0/default.jpg",
+  "deslocamento": "imagem n = página impressa n − 16"
+ },
+ "vulgata": {
+  "origem": "https://raw.githubusercontent.com/BibleGet-I-O/Clementine-Vulgate/master/src/utf8/Mc.lat",
+  "texto": "Vulgata Clementina, Marcos (Clementine Vulgate Project)",
+  "uso": "léxico da colação e começo das seções do Evangelho; não entra no texto da Catena",
+  "guardada": "só no cache, não no repositório",
+  "sha256": "361eb3ae3ffa800d654db8767649fb07296c777bae3ccb4f8381544c1d056df9"
+ }
+}

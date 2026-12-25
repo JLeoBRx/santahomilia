@@ -1,0 +1,251 @@
+{
+ "mudancas": [
+  {
+   "bloco": "secao 1 trecho 3",
+   "antes": "ou aqueles lagares de cujo título três Salmos vêm assinalados.",
+   "depois": "ou aqueles lagares cujo nome três Salmos trazem no título.",
+   "motivo": "R-mc12-01 (revisor): «aut illa torcularia quorum tres Psalmi praenotantur titulo»: os três Salmos levam no título o nome dos lagares; «de cujo título … vêm assinalados» não diz isso (decide mc12-G-04: fica «lagar ou prensa» para «lacus sive torcular»)."
+  },
+  {
+   "bloco": "secao 1 trecho 18",
+   "antes": "Isto, porém, que foi assim divinamente providenciado, afirmou-o",
+   "depois": "Que isto, porém, foi assim divinamente providenciado, afirmou-o",
+   "motivo": "R-mc12-02 (revisor): «Hoc autem ita divinitus fuisse procuratum … affirmavit»: acusativo com infinitivo; o que se afirma é que isto foi providenciado."
+  },
+  {
+   "bloco": "secao 1 trecho 18",
+   "antes": "de construir e ornar, como casa, este mesmo povo digno de Deus como habitante.",
+   "depois": "de construir e ornar este povo como casa digna de ter a Deus por habitante.",
+   "motivo": "R-mc12-03 (revisor): «hanc Deo inhabitatore dignam quasi domum construere atque ornare»: «dignam» concorda com «domum», e «Deo inhabitatore» é o habitante de que a casa é digna."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "antes": "Mas em verdade ensinas o caminho de Deus. É lícito",
+   "depois": "Mas em verdade ensinas o caminho de Deus: É lícito",
+   "motivo": "R-mc12-04 (revisor): Latim corrigido na imagem (revisão do ciclo 4, regra D6): Parma imprime «doces : Licet» neste trecho (decide mc12-G-08a). No Evangelho da seção, Parma imprime «doces. Licet», e o ponto fica."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "antes": "provoquem contra ele o povo",
+   "depois": "provocassem contra ele o povo",
+   "motivo": "R-mc12-05 (revisor): «provocent … accusarent»: o presente latino quebra a sequência dos tempos; em português os dois verbos ficam no imperfeito do subjuntivo, como «acusassem» (decide mc12-G-08c)."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "antes": "Dai o que tem a imagem ao que é figurado",
+   "depois": "Dai o que tem a imagem àquele de quem é a imagem",
+   "motivo": "R-mc12-06 (revisor): «Date quod imaginem habet imaginato»: o «imaginatus» é quem a imagem representa, César (decide mc12-G-09)."
+  },
+  {
+   "bloco": "secao 3 trecho 2",
+   "antes": "dolosamente inquiriram uma certa narração",
+   "depois": "dolosamente buscaram uma certa narração",
+   "motivo": "R-mc12-07 (revisor): «dolose narrationem quamdam inquisierunt»: «inquirere» é buscar, procurar; «inquirir uma narração» não é português."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "antes": "foi dado, a qual mulher estava morta para Cristo",
+   "depois": "foi dado, e essa mulher estava morta para Cristo",
+   "motivo": "R-mc12-08 (revisor): «quae mulier mortua erat Christo»: relativo de ligação; «e essa mulher» guarda a referência do latim sem decidir entre a sinagoga e a Igreja (decide mc12-G-12)."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "antes": "castiga, quando o adoram com uma só fé",
+   "depois": "castiga, o adoram com uma só fé",
+   "motivo": "R-mc12-09 (revisor): «septem Ecclesiae, quas Dominus amat, arguit et castigat, eum una fide adorant»: Parma imprime «eum» (visto na imagem; Turim e o Tesseract também), e «adorant» é o verbo principal; o «quando» lia «cum» além de «eum»."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "antes": "que a restauração dos corpos será de tais como agora são",
+   "depois": "que a restauração será de corpos tais quais agora são",
+   "motivo": "R-mc12-10 (revisor): «quod restauratio corporum talium sit futura qualia nunc sunt»: «talium» concorda com «corporum»."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "antes": "Nesta sentença este escriba declara que esteve.",
+   "depois": "Este escriba declara que era desta sentença.",
+   "motivo": "R-mc12-11 (revisor): «In hac sententia scriba iste se fuisse declarat»: o escriba declara que era desta opinião; «declara que esteve» não diz onde."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "antes": "como de inimigo que quer enganar, mas antes como cautelosa, como de um desconhecido que é capaz de experimentar mais.",
+   "depois": "como de quem quer enganar um inimigo, mas antes como cautelosa, como de quem é capaz de pôr mais à prova um desconhecido.",
+   "motivo": "R-mc12-12 (revisor): «tamquam decipere volentis inimicum … tamquam experiri amplius valentis ignotum»: as duas orações são paralelas, e «inimicum» e «ignotum» são objetos de «decipere» e de «experiri». Parma imprime «valentis» (visto na imagem; Vivès também); fica «é capaz de», sem conjectura (decide mc12-G-20)."
+  },
+  {
+   "bloco": "secao 4 trecho 10",
+   "antes": "a ignorância é mais longa do reino de Deus",
+   "depois": "a ignorância está mais longe do reino de Deus",
+   "motivo": "R-mc12-13 (revisor): «longior namque est ignorantia a regno Dei quam scientia»: «longior … a» é distância («mais longe de»)."
+  },
+  {
+   "bloco": "secao 4 trecho 10",
+   "antes": "dificilmente aquietam-se",
+   "depois": "dificilmente se aquietam",
+   "motivo": "R-mc12-14 (revisor): Colocação: o advérbio «dificilmente» atrai o pronome."
+  },
+  {
+   "bloco": "secao 6 trecho 1",
+   "antes": "como o fogo incendeia",
+   "depois": "como fogo, incendeia",
+   "motivo": "R-mc12-15 (revisor): «ut ignis eorum arida exempla incendit»: o sujeito de «incendit» é o Senhor, que incendeia «como fogo» (decide mc12-G-22)."
+  },
+  {
+   "bloco": "secao 6 trecho 6",
+   "antes": "os que, simulando-se justos, perturbados pela consciência dos seus pecados, como futuros patronos delas em juízo, não duvidam em receber dinheiro",
+   "depois": "os que, simulando-se justos, não duvidam em receber dinheiro dos que estão perturbados pela consciência dos seus pecados, como se houvessem de ser os patronos deles em juízo",
+   "motivo": "R-mc12-16 (revisor): Latim corrigido na imagem (revisão do ciclo 4, regra D6): Parma imprime «a peccatorum suorum conscientia turbatis» («tur-batis (2)»), e não «turbati»; o dinheiro é recebido dos que estão perturbados, e «pro eis» são estes."
+  },
+  {
+   "bloco": "secao 7 trecho 1",
+   "antes": "no livro dos Reis 4, cap. 12",
+   "depois": "no 4º livro dos Reis, cap. 12",
+   "motivo": "R-mc12-17 (revisor): «in libro Regum 4, cap. 12»: o «4» é o número do livro (4Rs 12,9 na Vulgata)."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "antes": "de os que tinham e queriam pôr alguma coisa no gazofilácio",
+   "depois": "que os que tinham e queriam pusessem alguma coisa no gazofilácio",
+   "motivo": "R-mc12-18 (revisor): «ut scilicet habentes et volentes aliquid in gazophylacio ponerent»: o sujeito de «ponerent» é «habentes et volentes»."
+  },
+  {
+   "bloco": "secao 7 trecho 4",
+   "antes": "Pois não quanto vós ouvistes, mas de quanto Deus considera.",
+   "depois": "Pois Deus considera não quanto vós ouvistes, mas de quanto.",
+   "motivo": "R-mc12-19 (revisor): «Nam non quantum vos audistis, sed ex quanto considerat Deus»: «Deus» é o sujeito das duas orações; em português o verbo vai antes."
+  },
+  {
+   "bloco": "secao 7 trecho 5",
+   "antes": "e fez sagrado",
+   "depois": "e o fez sagrado",
+   "motivo": "R-mc12-20 (revisor): «et sacrum fecit»: o objeto (o sustento) fica expresso em português."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "antes": "@trecho Teofilato | Mc 12, pouco antes do fim do Comentário\nHavia, porém,",
+   "depois": "@trecho Teofilato | pouco antes do fim do Comentário\nHavia, porém,",
+   "motivo": "R-mc12-21 (revisor): Indicação: o latim imprime «(paulo ante finem Comment.)», sem «Marc. 12»; o rascunho acrescentou «Mc 12» (o mesmo rótulo da seção 3, trecho 5, que tem «Marc. 12»)."
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "antes": "@trecho Teofilato | Mc 12, a partir do meio do mesmo",
+   "depois": "@trecho Teofilato | Mc 12, a partir do meio dele",
+   "motivo": "R-mc12-22 (revisor): Indicação: «a med. illius» é «a partir do meio dele» na tabela das indicações (TRADUCAO.md) e em mc08 («Mc 8, a partir do meio dele»)."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "antes": "máximo da lei divina",
+   "depois": "máximo da Lei divina",
+   "motivo": "H-mc12-01 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
+  },
+  {
+   "bloco": "secao 1 trecho 15",
+   "antes": "Marcos aqui não relata como respondido",
+   "depois": "Marcos aqui não menciona como respondido",
+   "motivo": "H-mc12-02 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "antes": "no amor de Deus e do próximo",
+   "depois": "na dileção de Deus e do próximo",
+   "motivo": "H-mc12-03 (revisor): Fecho da Etapa 2 (2-04): «dilectio» → «dileção» (glossário)."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "antes": "obras da fé e do amor",
+   "depois": "obras da fé e da dileção",
+   "motivo": "H-mc12-04 (revisor): Fecho da Etapa 2 (2-04): «dilectio» → «dileção» (glossário)."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "antes": "que opera pelo amor",
+   "depois": "que opera pela dileção",
+   "motivo": "H-mc12-05 (revisor): Fecho da Etapa 2 (2-04): «dilectio» → «dileção» (glossário)."
+  },
+  {
+   "bloco": "secao 3 trecho 11",
+   "antes": "\nOu porque, quando provou",
+   "depois": "\nOu então, porque, quando provou",
+   "motivo": "H-mc12-06 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "fructus vinea obedientia est",
+   "traducao": "o fruto da vinha é a obediência",
+   "nota": "«vinea» lido «vineae» (genitivo): o Vivès traz «fructus vineae» e o Tesseract «vinea»; Arquivo e Turim: não achado; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 12",
+   "latim": "Hanc occisione ejus mali coloni praeripere moliebantur",
+   "traducao": "Esta, pela morte dele, os maus colonos pretendiam arrebatar",
+   "nota": "«occisione» (ablativo) traduzido como está, «pela morte dele»; o aparelho de Parma e do Vivès traz a variante «occisionem»; ver G."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "doces: Licet tributum dari Caesari",
+   "traducao": "Mas em verdade ensinas o caminho de Deus: É lícito dar tributo a César",
+   "nota": "falta um ponto antes de «Licet» (maiúscula); entra o ponto; ver G. Revisão (ciclo 4, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «doces Licet» → «doces: Licet» (revisao/decisoes.tsv)."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "Quid me tentatis? Afferte",
+   "traducao": "Por que me tentais? Trazei-me",
+   "nota": "o ponto depois de «?» sai; Vivès, Turim e Tesseract trazem «tentatis? Afferte» sem ponto; ver G. Revisão (ciclo 4, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «tentatis?. Afferte» → «tentatis? Afferte» (revisao/decisoes.tsv)."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "latim": "neque nubent neque nubentur",
+   "traducao": "nem se casarão nem se darão em casamento",
+   "nota": "«nvbent» lido «nubent»; Vivès e Turim trazem «nubent» no Evangelho, e o Tesseract traz «nvbent» aqui; Arquivo: não achado nesta forma; ver G. Revisão (ciclo 4, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «neque nvbent» → «neque nubent» (revisao/decisoes.tsv)."
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "latim": "et ex tota virtute tua: hoc est primum mandatum",
+   "traducao": "e de toda a tua virtude: este é o primeiro mandamento",
+   "nota": "«virtute» → «virtude» (capacidade; G:virtus), igual no trecho de Jerônimo e no de Teofilato."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "latim": "Est enim virtus animae animalis, quam expedit in dicendo, Ex tota anima tua",
+   "traducao": "Há, com efeito, a virtude da alma animal, que ele expõe ao dizer: De toda a tua alma",
+   "nota": "«virtus» → «virtude» (G:virtus); «expedit» → «expõe» (verbo expedire, não «convém»); ver G."
+  },
+  {
+   "bloco": "secao 5 trecho 5",
+   "latim": "in Spiritu sancte",
+   "traducao": "no Espírito Santo",
+   "nota": "«sancte» → «sancto» (D5, provável; Vivès e Turim «sancto»)."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l428:1420:2149",
+   "bloco": "secao 5 trecho 5",
+   "parma": "sancte",
+   "le": "sancto",
+   "traducao": "no Espírito Santo",
+   "nota": "«sancte» → «sancto» (D5, provável; Vivès «sancto», Turim «saneto», Tesseract «sanete»): «no Espírito Santo»."
+  },
+  {
+   "chave": "l424:2611:3045",
+   "bloco": "secao 1 trecho 6",
+   "parma": "vinea",
+   "le": "vineae",
+   "traducao": "o fruto da vinha é a obediência",
+   "nota": "Revisão (ciclo 4, regra D6): Parma imprime «vinea» (visto na imagem, p. 408); a tradução segue «vineae» (tabela D5, certo)."
+  },
+  {
+   "chave": "l428:1018:1128",
+   "bloco": "secao 5 trecho 3",
+   "parma": "erat",
+   "le": "erant",
+   "traducao": "Eram, com efeito, seus inimigos",
+   "nota": "Revisão (ciclo 4, regra D6): Parma imprime «erat» (visto na imagem, p. 412); a tradução segue «erant» (tabela D5, certo)."
+  }
+ ],
+ "exames": {
+  "secao 2 trecho 7: razao": "O trecho é curto (20 palavras latinas): a tradução traz a mesma frase, e o português precisa de preposições, artigos e do relativo («Date quod imaginem habet imaginato» → «Dai o que tem a imagem ao que é figurado»; «Deo propria offerre» → «oferecer a Deus o que lhe é próprio»); nada foi acrescentado além do que a construção exige, e o trecho foi relido ao lado do latim."
+ }
+}

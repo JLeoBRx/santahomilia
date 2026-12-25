@@ -1,0 +1,399 @@
+@capitulo 6 | Parma p. 368–375
+@lingua pt-BR
+@original latim/mc06.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 2, 2026-12-24); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/mc06.json
+
+@secao 1 | Vulgata Mc 6,1-6 | atual Mc 6,1-6 | Parma p. 368 (Evangelho), p. 368–369 (comentário)
+@evangelho
+E, saindo dali, foi para a sua pátria: e seguiam-no os seus discípulos. E, chegado o sábado, começou a ensinar na sinagoga: e muitos, ouvindo-o, admiravam-se da sua doutrina, dizendo: De onde lhe vêm todas estas coisas; e que sabedoria é esta que lhe foi dada, e tais poderes que se fazem por suas mãos? Não é este o carpinteiro, filho de Maria, irmão de Tiago, e de José, e de Judas, e de Simão? E não estão também aqui conosco as suas irmãs? E escandalizavam-se nele. E dizia-lhes Jesus que não há profeta sem honra, senão na sua pátria, e na sua casa, e entre os seus parentes. E não podia ali fazer nenhum milagre; senão que curou poucos enfermos, impondo as mãos; e admirava-se por causa da incredulidade deles.
+
+@trecho Teofilato | Mc 6, no início do Comentário
+Depois dos milagres mencionados antes, o Senhor volta à sua pátria, não ignorando que o desprezariam; mas para que não tivessem ocasião de dizer depois, Se tivesses vindo, teríamos crido em ti: por isso se diz: E, saindo dali, foi para a sua pátria; e seguiam-no os seus discípulos.
+
+@trecho Beda | cap. 23 sobre Marcos, no início
+Chama pátria dele a Nazaré, em que fora criado. Mas quanta cegueira a dos nazarenos, que desprezam, só por causa do conhecimento da sua gente, aquele que podiam reconhecer como Cristo pelas palavras, e pelos feitos dele? Segue-se: E, chegado o sábado, começou a ensinar na sinagoga: e muitos, ouvindo-o, admiravam-se da sua doutrina, dizendo: De onde lhe vêm todas estas coisas; e que sabedoria é esta que lhe foi dada, e tais poderes que se fazem por suas mãos? Referem a sabedoria à doutrina, e os poderes às curas e aos milagres que fazia.
+
+@ligacao
+Segue-se: Não é este o carpinteiro, filho de Maria?
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 24
+Mateus, de fato, diz que ele foi dito filho de carpinteiro; e não é de admirar, pois ambas as coisas puderam ser ditas: com efeito, julgavam-no carpinteiro pelo mesmo motivo por que o julgavam filho de carpinteiro.
+
+@trecho Jerônimo | no início do Comentário ao cap. 6 de Marcos
+Chama-se, de fato, Jesus filho do carpinteiro, mas do carpinteiro que fabricou a aurora e o sol, isto é, a primeira Igreja, e a seguinte; em figura das quais são curadas a mulher, e a menina.
+
+@trecho Beda
+Pois, ainda que as coisas humanas não devam ser comparadas às divinas, a figura contudo é íntegra: porque o Pai de Cristo opera com fogo e com espírito. Segue-se: Irmão de Tiago, e de José, e de Judas, e de Simão: não estão também aqui conosco as suas irmãs? Atestam estar com eles os irmãos, e as irmãs dele: os quais contudo não devem ser tidos, segundo os hereges, por filhos de José, ou de Maria; mas antes, segundo o costume da sagrada Escritura, devem ser entendidos como parentes; como Abraão, e Ló são chamados irmãos, embora Ló fosse filho do irmão de Abraão. E escandalizavam-se nele. O escândalo, e o erro dos judeus é a nossa salvação, e a condenação dos hereges. Tanto, com efeito, desprezavam o Senhor Jesus Cristo que o chamavam carpinteiro, e filho de carpinteiro. Segue-se: E dizia-lhes Jesus que não há profeta sem honra senão na sua pátria, e na sua casa, e entre os seus parentes. Que o Senhor Jesus é chamado profeta nas Escrituras, também Moisés é testemunha, o qual, predizendo aos filhos de Israel a sua futura encarnação, diz em Dt 18: “O Senhor vosso Deus vos suscitará um profeta dentre os vossos irmãos.” Não só, porém, ele mesmo, que é o Senhor dos profetas, mas também Elias, e Jeremias e os demais profetas foram tidos por menores na sua pátria do que nas cidades estrangeiras: porque é quase natural que os cidadãos sempre invejem os cidadãos: com efeito, não consideram as obras presentes do homem, mas recordam a frágil infância.
+
+@trecho Jerônimo | perto do início do Comentário ao cap. 6 de Marcos
+Também a vileza acompanha muitas vezes a origem, como é aquilo de 1Rs 25: “Quem é o filho de Jessé?” porque “o Senhor olha para as coisas humildes, e conhece de longe as altas:” Sl 137.
+
+@trecho Teofilato | Mc 6, sobre: Não há profeta
+Ou também, se o profeta tiver parentes ilustres, os cidadãos os odeiam, e por isso desonram o profeta. Segue-se: E não podia ali fazer nenhum milagre; senão que curou poucos enfermos, impondo as mãos. O que, porém, diz, Não podia, convém entender, não queria: porque não era ele impotente, mas aqueles eram infiéis: portanto, ali não opera milagres, poupando-os, para que não fossem dignos de maior repreensão, não crendo mesmo depois de feitos os milagres. Ou de outro modo. Ao fazerem-se milagres é necessário o poder de quem opera, e a fé dos que recebem, a qual ali faltava: por isso Jesus não queria ali fazer sinais.
+
+@ligacao
+Segue-se: E admirava-se por causa da incredulidade deles.
+
+@trecho Beda | cap. 23, a partir do meio
+Não se admira como de coisas inopinadas e imprevistas aquele que conhece tudo antes que aconteça; mas quem conhece o que está oculto no coração, aquilo que quer dar a entender aos homens como digno de admiração, mostra admirar-se diante dos homens: com efeito, nota-se que é admirável a cegueira dos judeus, os quais nem quiseram crer a respeito de Cristo nos seus profetas, nem crer em Cristo nascido entre eles mesmos. Misticamente, porém, Jesus é desprezado na casa, e na sua pátria, isto é, no povo dos judeus; e por isso fez ali poucos sinais, para que não se tornassem ali totalmente escusáveis. Maiores sinais, porém, faz cada dia no povo dos gentios, não tanto na saúde dos corpos quanto na salvação das almas.
+
+@secao 2 | Vulgata Mc 6,6-13 | atual Mc 6,6-13 | Parma p. 368 (Evangelho), p. 369–370 (comentário)
+@evangelho
+E percorria os povoados à roda, ensinando. E chamou os doze, e começou a enviá-los de dois em dois, e dava-lhes poder sobre os espíritos imundos. E mandou-lhes que nada levassem no caminho, senão somente um bastão, nem alforje, nem pão, nem dinheiro na cinta, mas calçados com sandálias, e que não se vestissem com duas túnicas. E dizia-lhes: Onde quer que entreis numa casa, ficai ali até que saiais dali. E quantos não vos receberem, nem vos ouvirem; saindo dali, sacudi o pó dos vossos pés em testemunho para eles. E, saindo, pregavam que fizessem penitência, e expulsavam muitos demônios, e ungiam com óleo muitos enfermos e eram curados.
+
+@trecho Teofilato | Mc 6, sobre: Percorria as aldeias
+Não só nas cidades pregava o Senhor, mas também nos povoados, para que aprendamos a não desprezar as coisas pequenas; nem a buscar sempre as grandes cidades, mas a semear a palavra de Deus nas aldeias humildes e vis: por isso se diz: E percorria os povoados à roda, ensinando.
+
+@trecho Beda | cap. 24 sobre Marcos, no início
+O Senhor, porém, benigno e clemente, e Mestre, não inveja aos servos e discípulos os seus poderes; e assim como ele mesmo curara toda doença, e toda enfermidade, deu também aos apóstolos o poder: por isso se segue: E convocou os doze, e começou a enviá-los de dois em dois, e dava-lhes poder sobre os espíritos imundos. Mas há muita distância entre dar e receber: este tudo o que faz faz com o poder do Senhor, aqueles, se fazem algo, confessam a sua fraqueza, e os poderes do Senhor, dizendo: At 3: “Em nome de Jesus levanta-te e anda.”
+
+@trecho Teofilato | Mt 6, sobre: Começou a enviá-los de dois em dois
+Envia, porém, os apóstolos de dois em dois, para que se tornassem mais prontos: porque, como diz o Eclesiastes, cap. 4, “é melhor serem dois juntos do que um.” Se, porém, tivesse enviado mais que dois, não seria suficiente o número para serem enviados a mais povoados.
+
+@trecho Gregório | hom. 17 sobre os Evangelhos
+Envia, porém, os discípulos à pregação de dois em dois, porque são dois os preceitos da caridade, a saber, o amor de Deus, e o do próximo, e a caridade não pode ter-se entre menos que dois. Por isto, portanto, dá-nos a entender que quem não tem caridade para com o outro não deve de modo algum assumir o ofício da pregação.
+
+@ligacao
+Segue-se: E mandou-lhes que nada levassem no caminho, senão somente um bastão, nem alforje, nem pão, nem dinheiro na cinta; mas calçados com sandálias, e que não se vestissem com duas túnicas.
+
+@trecho Beda | cap. 24 sobre Marcos, não longe do início
+Tanta, com efeito, deve ser no pregador a confiança em Deus que, ainda que não providencie os gastos da vida presente, saiba contudo com certeza firmíssima que eles não lhe faltam, para que, enquanto a sua mente se ocupa com as coisas temporais, não providencie menos as eternas aos outros.
+
+@trecho Crisóstomo
+Isto também o Senhor lhes mandou, para que mostrassem pelo hábito quanto estavam distantes do desejo das riquezas.
+
+@trecho Teofilato | Mc 6, sobre: E mandou-lhes
+Instruindo-os também com isto a não serem amantes de presentes, e para que, vendo-os pregar a pobreza, aquiesçam, já que os apóstolos nada têm.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 30
+Ou então, porque, tendo o Senhor acrescentado logo, segundo Mateus, no cap. 10: “Digno é, com efeito, o operário do seu alimento,” mostra bastante por que não quis que eles possuíssem ou levassem estas coisas: não porque não fossem necessárias à necessidade desta vida, mas porque os enviava de modo a mostrar que isto lhes era devido por aqueles a quem, crentes, anunciassem o Evangelho: por onde se vê que o Senhor não mandou isto como se os evangelistas não devessem viver de outro modo senão pelo que lhes fornecessem aqueles a quem anunciam o Evangelho; de outro modo o apóstolo, que ganhava o sustento com o trabalho das suas mãos, teria agido contra este preceito; mas que lhes deu o poder, no qual soubessem que isto lhes era devido. Costuma-se também perguntar como Mateus, e Lucas mencionaram que o Senhor disse aos discípulos que não levassem bastão, quando diz Marcos? E mandou-lhes que nada levassem no caminho, senão somente um bastão. O que se resolve assim, para que entendamos que, num sentido, se diz o bastão que segundo Marcos deve ser levado, e noutro, aquele que segundo Mateus e Lucas não deve ser levado. Podia, com efeito, dizer-se assim brevemente: Nada de necessário leveis convosco, senão somente um bastão, de modo que aquilo que foi dito, “Nem bastão,” se entenda: nem mesmo as coisas mínimas; o que, porém, foi acrescentado, Senão somente um bastão, se entenda: porque pelo poder recebido do Senhor, que foi significado com o nome de bastão, também as coisas que não se levam não faltarão. Ambas as coisas, portanto, disse o Senhor; mas porque um só evangelista não mencionou ambas, julga-se que aquele que disse que o bastão, posto noutro sentido, devia ser levado, é contrário àquele que disse que o bastão, significando de novo outra coisa, não devia ser levado; mas, dada já a razão, não se julgue. Assim também, quando Mateus diz que os calçados não devem ser levados no caminho, proíbe a preocupação: porque se pensa que devem ser levados para que não faltem. Isto também se deve entender quanto às duas túnicas, para que nenhum deles cuidasse de levar outra além daquela de que estivesse vestido, solícito de que não houvesse necessidade, quando podia recebê-la daquele poder. Por isso Marcos, ao dizer que se calcem com sandálias ou solas, adverte que este calçado tem algo de significação mística, para que o pé não esteja nem coberto por cima, nem nu rente à terra; isto é, nem se oculte o Evangelho, nem se apoie em comodidades terrenas. E o fato de proibir que se tenham ou levem duas túnicas, mas, mais expressamente, que se vistam, que outra coisa lhes adverte senão que não andem duplamente, mas simplesmente? Quem, porém, julga que o Senhor não pôde, num só discurso, pôr umas expressões em figura, outras em sentido próprio, inspecione o resto do que ele disse, e verá que julga isto temerariamente, e sem erudição.
+
+@trecho Beda | cap. 24, a partir do meio
+Nas duas túnicas, porém, parece-me que se mostra um duplo vestuário: não que, nos lugares da Cítia endurecidos pela neve glacial, alguém deva contentar-se com uma só túnica; mas entendamos na túnica o vestuário, para que, vestidos de um, não se reserve outro para nós por temor do futuro.
+
+@trecho Crisóstomo
+Ou de outro modo. Mateus e Lucas não permitem que se levem calçados nem bastão, o que mostra ser isto perfeitíssimo; Marcos, porém, manda tomar o bastão e calçar-se com sandálias; o que foi dito de modo permissivo.
+
+@trecho Beda | no mesmo lugar
+Alegoricamente, porém, pelo alforje designam-se os fardos do século, pelo pão as delícias temporais, pelo dinheiro na cinta a ocultação da sabedoria: porque quem recebe o ofício de doutor não deve ser deprimido pelos fardos dos negócios seculares, nem enfraquecido por desejos carnais, nem esconder o talento da palavra a ele confiado sob o ócio de lento torpor. Segue-se: E dizia-lhes: Onde quer que entreis numa casa, ficai ali até que saiais dali: onde dá à constância um mandato geral, para que guardem os direitos da relação hospitaleira, afirmando ser alheio ao pregador do reino celeste correr de casa em casa.
+
+@trecho Teofilato | Mc 6, sobre: Em qualquer casa
+Para que, a saber, não acontecesse serem repreendidos por gula, passando de uns para outros. Segue-se: E quantos não vos receberem, nem vos ouvirem; saindo dali, sacudi o pó dos vossos pés em testemunho para eles. O Senhor mandou isto para mostrar que andaram por causa deles um longo caminho, e nada lhes aproveitou: ou porque nada receberam deles, nem sequer o pó: mas até este sacodem, para que isto seja em testemunho para eles, isto é, em repreensão para eles.
+
+@trecho Crisóstomo
+Ou então, para que seja em testemunho do trabalho do caminho que suportavam por eles, ou como o pó dos pecados dos pregadores se converta sobre ele mesmo. Segue-se: E, saindo, pregavam que fizessem penitência; e expulsavam muitos demônios, e ungiam com óleo muitos enfermos; e eram curados. O fato de ungirem com óleo, só Marcos o narra; Tiago, porém, na sua Epístola canônica diz coisas semelhantes. O óleo, com efeito, cura as fadigas, e é causa de luz e de alegria. Significa, porém, o óleo da unção a misericórdia de Deus, o remédio da enfermidade e a iluminação do coração; o que tudo a oração opera.
+
+@trecho Teofilato | Mc 6, sobre: Ungiam os enfermos
+Significa também a graça do Espírito Santo, pela qual somos mudados das fadigas, e recebemos a luz e a alegria espiritual.
+
+@trecho Beda | cap. 24, no fim
+Donde se vê que pelos próprios apóstolos foi transmitido este costume da santa Igreja, de que os energúmenos, ou quaisquer outros enfermos, sejam ungidos com óleo consagrado com a bênção pontifical.
+
+@secao 3 | Vulgata Mc 6,14-16 | atual Mc 6,14-16 | Parma p. 368 (Evangelho), p. 370–371 (comentário)
+@evangelho
+E ouviu o rei Herodes: pois o seu nome se tornara manifesto: e diziam que João Batista ressuscitou dos mortos, e por isso operam-se nele poderes; outros, porém, diziam que é Elias; outros, porém, diziam que é profeta, como um dos profetas. Ouvindo isto, Herodes disse: Aquele João que eu decapitei, este ressuscitou dos mortos.
+
+@trecho Glosa
+Depois da pregação dos discípulos de Cristo e da operação dos milagres, o evangelista acrescenta convenientemente a respeito da fama que surgia no povo: por isso diz: E ouviu o rei Herodes.
+
+@trecho Crisóstomo
+Este Herodes era filho do primeiro Herodes, sob o qual José levara Jesus ao Egito. Mateus, porém, nomeia a este tetrarca, e também Lucas, como quem governava a quarta parte do reino de seu pai. Os romanos, com efeito, depois da morte do pai, dividiram o reino em quatro partes. Marcos, porém, chama-o rei, ou pelo costume do pai, ou porque neste lugar lhe era conveniente.
+
+@trecho Jerônimo | Mc 6, sobre: E ouviu o rei Herodes
+Segue-se: Pois o seu nome se tornara manifesto: com efeito, não é lícito esconder a lâmpada debaixo do alqueire. E diziam, a saber, alguns da multidão, que João Batista ressuscitou dos mortos, e por isso operam-se nele poderes.
+
+@trecho Beda | cap. 25, no início
+Quanta foi, com efeito, a inveja dos judeus, somos ensinados: eis que, com efeito, acreditavam, sem ninguém atestar, que João, de quem foi dito em Jo 10 que “não fez nenhum sinal” pôde ressurgir dos mortos; Jesus, porém, aprovado por Deus com poderes e sinais, cuja ressurreição anjos, apóstolos, homens e mulheres pregavam, preferiram crer que não ressuscitou, mas foi levado furtivamente: os quais, ao dizerem que João ressuscitou dos mortos, e por isso nele foram operados poderes, sentiram bem a respeito do poder da ressurreição, a saber, que os santos serão de maior poder quando tiverem ressuscitado dos mortos do que foram quando ainda estavam agravados pela fraqueza da carne.
+
+@ligacao
+Segue-se: Outros, porém, diziam que é Elias.
+
+@trecho Teofilato | Mc 6, sobre: Outros diziam, É Elias
+João, com efeito, refutava muitos homens, quando dizia Mt 3: “Raça de víboras.”
+
+Segue-se: Outros, porém, diziam que é profeta, como um dos profetas,
+
+@trecho Crisóstomo
+A mim, de fato, parece que se referem a este profeta de quem Moisés disse em Dt 18: “Deus vos suscitará um profeta dentre os vossos irmãos.”. Com razão, de fato; mas porque temiam dizer manifestamente, Este é o Cristo, usavam a voz de Moisés, velando a sua própria suspeita, pelo temor dos seus superiores. Segue-se: Ouvindo isto, Herodes disse: Aquele João que eu decapitei, este ressuscitou dos mortos. Por ironia Herodes pronuncia isto expressamente.
+
+@trecho Teofilato | Mc 6, sobre: Que João Batista ressuscitou
+Ou de outro modo. Sabendo Herodes que matara sem causa João, que era justo, acreditava que ele ressuscitara dos mortos, e que da ressurreição recebera a operação de milagres.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 34
+Nestas palavras, porém, Lucas dá testemunho a Marcos apenas quanto a isto: que outros disseram, e não Herodes, que João ressuscitou; mas Lucas, no cap. 9, mencionou Herodes hesitante, e pôs as suas palavras assim, dizendo: “Eu decapitei João. Quem é, porém, este, de quem ouço tais coisas?” Deve-se entender, porém, que depois desta hesitação confirmou no seu ânimo o que era dito por outros, quando disse aos seus servos, como narra Mateus no cap. 14: “Este é João Batista, ele ressuscitou dos mortos.” Ou estas palavras devem ser pronunciadas de modo que indiquem ainda um hesitante; sobretudo porque também Marcos, que acima dissera que fora dito por outros que João ressuscitara dos mortos; no fim, contudo, não cala que o próprio Herodes disse: Aquele João que eu decapitei, este ressuscitou dos mortos. Palavras que também podem ser pronunciadas de dois modos, de maneira que se entendam ou de quem afirma, ou de quem duvida.
+
+@secao 4 | Vulgata Mc 6,17-29 | atual Mc 6,17-29 | Parma p. 368 (Evangelho), p. 371–372 (comentário)
+@evangelho
+Pois o próprio Herodes enviou, e prendeu João, e o acorrentou no cárcere por causa de Herodíades, mulher de seu irmão Filipe, porque a tinha tomado por esposa: dizia, com efeito, João a Herodes: Não te é lícito ter a mulher de teu irmão. Herodíades, porém, armava-lhe ciladas, e queria matá-lo, e não podia. Herodes, porém, temia a João, sabendo que era varão justo, e santo, e guardava-o, e, ouvido ele, fazia muitas coisas, e de bom grado o ouvia. E, chegado um dia oportuno, Herodes fez no seu aniversário um banquete aos príncipes e tribunos, e aos principais da Galileia. E, tendo entrado a filha da mesma Herodíades, e dançado, e agradado a Herodes, e aos que estavam à mesa juntamente, o rei disse à menina: Pede-me o que quiseres, e eu te darei: e jurou-lhe: Que tudo o que pedires eu te darei, ainda que seja metade do meu reino. Ela, tendo saído, disse à sua mãe: Que hei de pedir? Mas ela disse, A cabeça de João Batista. E, tendo entrado logo com pressa ao rei, pediu dizendo: Quero que imediatamente me dês num prato a cabeça de João Batista. E o rei entristeceu-se, por causa do juramento, e por causa dos que estavam juntamente à mesa não quis contristá-la; mas, enviado um carrasco, mandou trazer a cabeça de João num prato, e o decapitou no cárcere. E trouxe a cabeça dele num prato, e deu-a à menina, e a menina deu-a à sua mãe. Ouvindo isto, os seus discípulos vieram e levaram o corpo e o puseram num sepulcro.
+
+@trecho Teofilato | Mc 6, pouco antes do meio do Comentário
+Marcos evangelista, tomando ocasião do que foi dito antes, menciona aqui a morte do Precursor, dizendo: Pois o próprio Herodes enviou, e prendeu João, e o acorrentou no cárcere, por causa de Herodíades, mulher de seu irmão, porque a tinha tomado por esposa.
+
+@trecho Beda | cap. 25, sobre: Herodes enviou
+Narra uma história antiga que Filipe, filho do Herodes maior, sob o qual o Senhor fugiu para o Egito, irmão deste Herodes, sob o qual Cristo padeceu, tomou por esposa Herodíades, filha do rei Aretas, e que depois o sogro dele, surgidas certas inimizades contra o genro, levou a sua filha, e, para dor do marido anterior, uniu-a em núpcias a Herodes, inimigo dele. Portanto, João Batista repreende Herodes e Herodíades, porque contraíram núpcias ilícitas, e não é lícito, estando vivo o irmão germano, tomar a mulher dele.
+
+@trecho Teofilato | Mc 6, antes do meio do Comentário
+Outros, porém, dizem que Filipe, já morto, deixou uma filha: por isso Herodes não devia tomar a mulher do irmão, embora falecido. A Lei, com efeito, mandava que o irmão tomasse a mulher do irmão, quando o falecido não tivesse prole; aquele, porém, tinha uma filha, por isso as núpcias eram criminosas.
+
+@ligacao
+Segue-se: Herodíades, porém, armava-lhe ciladas, e queria matá-lo, e não podia.
+
+@trecho Beda | cap. 25, pouco antes do meio
+Herodíades, com efeito, temia que Herodes algum dia se arrependesse, ou se tornasse amigo de Filipe, seu irmão; e que as núpcias ilícitas fossem dissolvidas pelo repúdio.
+
+@ligacao
+Segue-se: Herodes, porém, temia a João, porque sabia que era varão justo e santo.
+
+@trecho Glosa
+Temia-o, digo, com reverência; sabia, com efeito, que era justo, quanto aos homens, e santo, quanto a Deus: e guardava-o, a saber, para que não fosse morto por Herodíades: e, ouvido ele, fazia muitas coisas: porque julgou que ele falava pelo Espírito de Deus; e de bom grado o ouvia: porque considerava úteis as coisas que ele dizia.
+
+@trecho Teofilato | Mc 6, pouco antes do meio do Comentário
+Vê, porém, quanto opera a raiva da concupiscência: porque, tendo Herodes tanta reverência e temor a João, esquece-se disto, para atender à sua fornicação,
+
+@trecho Remígio | sobre Mateus
+A vontade libidinosa, com efeito, o obrigou a lançar mão contra aquele que sabia justo e santo. E por isso se dá a entender que o pecado menor lhe foi feito causa de pecado maior: segundo aquilo de Ap 22: “Quem está nas imundícies, torne-se ainda mais imundo.”
+
+@ligacao
+Segue-se: E, chegado um dia oportuno, Herodes fez no seu aniversário um banquete aos príncipes, e aos tribunos, e aos principais da Galileia.
+
+@trecho Beda | cap. 25, antes do meio
+De todos os mortais, só de Herodes e do Faraó se lê que celebraram com alegrias festivas o dia do seu natalício; mas ambos os reis, com auspício infausto, mancharam a sua festa com sangue: porém Herodes com tanto maior impiedade, quanto matou o santo e inocente doutor da verdade; e isto pelo voto e pedido de uma dançarina: segue-se, com efeito: E, tendo entrado a filha da mesma Herodíades, e dançado, e agradado a Herodes, e aos que estavam à mesa juntamente, o rei disse: Pede-me o que quiseres, e eu te darei.
+
+@trecho Teofilato | Mc 6, perto do meio do Comentário
+Enquanto, com efeito, se faz o banquete, satanás dança pela menina, e cumpre-se o juramento criminoso: segue-se, com efeito: E jurou-lhe: Que tudo o que pedires eu te darei, ainda que seja metade do meu reino.
+
+@trecho Beda | cap. 25, pouco antes do meio
+Não se escusa do homicídio pelo juramento: com efeito, talvez tenha jurado por isso, para encontrar ocasião de matar; e se tivesse pedido a morte do pai, ou da mãe, Herodes certamente não a teria concedido. Segue-se: Ela, tendo saído, disse à sua mãe, Que hei de pedir? Mas ela disse, A cabeça de João Batista. À digna obra da dança, pede-se digno prêmio de sangue.
+
+@ligacao
+Segue-se: E, tendo entrado logo com pressa ao rei, pediu dizendo: Quero que imediatamente me dês num prato a cabeça de João Batista.
+
+@trecho Teofilato | Mc 6, no meio do Comentário
+A mulher maligna pede que lhe seja dada imediatamente a cabeça de João, isto é, logo naquela hora: temia, com efeito, que Herodes se arrependesse.
+
+@ligacao
+Segue-se: E o rei entristeceu-se.
+
+@trecho Beda | cap. 25
+É costume das Escrituras que o historiador narre a opinião de muitos como era então crida por todos: assim como também José é chamado pai de Jesus pela própria Maria; assim também agora se diz que Herodes se entristeceu, porque os que estavam à mesa o julgavam: o dissimulador, com efeito, mostrava tristeza no rosto, quando tinha alegria na mente; e escusa o crime com o juramento, para que, sob ocasião de piedade, se tornasse ímpio, por isso se segue: Por causa do juramento, e por causa dos que estavam juntamente à mesa não quis contristá-la.
+
+@trecho Teofilato | Mc 6, no meio do Comentário
+Herodes, de fato, não senhor de si, mas voluptuoso, cumpriu o juramento, e matou o justo. Convinha, porém, antes perjurar nisto, e não operar tamanho crime.
+
+@trecho Beda | cap. 25, no meio
+O que, porém, acrescenta, E por causa dos que estavam à mesa juntamente, quer fazer todos partícipes do seu crime, para que, num banquete luxurioso e impuro, fossem trazidas iguarias cruentas: por isso se segue: Mas, enviado um carrasco, mandou trazer a cabeça de João num prato.
+
+@trecho Teofilato | cap. 6, no meio do Comentário
+O espiculador diz-se carrasco, aquele que é posto para matar homens.
+
+@trecho Beda | cap. 25 sobre Marcos, antes do meio
+Herodes, porém, não se envergonhou de levar a cabeça do homem morto diante dos convivas. Do Faraó, porém, não se lê que tenha cometido nada de tal loucura. Contudo, por um e outro exemplo prova-se que nos é mais útil recordar mais vezes o dia da morte futura, temendo, e agindo castamente, do que celebrar luxuriando o dia do nascimento. O homem, com efeito, nasce para o trabalho no mundo, e os eleitos, pela morte, passam do mundo ao repouso.
+
+@ligacao
+Segue-se: E o decapitou no cárcere, e trouxe a cabeça dele num prato, e deu-a à menina, e a menina deu-a à sua mãe.
+
+@trecho Gregório | Morais, liv. 3 (cap. 4, e nos exemplares novos 5, sobre o passo: “Aquele que com um caco raspava a podridão”)
+Não sem gravíssima admiração considero que aquele que foi cheio do espírito de profecia dentro do útero da mãe, e do qual entre os nascidos de mulheres ninguém maior se levantou, é lançado em cárcere pelos iníquos, e pela dança de uma menina é decapitado, e o varão de tamanha severidade morre por causa de usos torpes. Acaso julgamos que houvesse algo na vida dele que aquela morte, assim desprezada, limpasse? Mas quando pecou ele, ainda que no alimento, ele que só come gafanhotos e mel silvestre? Quando pôde ofender pelo seu modo de vida, ele que não saiu do deserto? Que é isto, que Deus onipotente despreza tão veementemente neste século aquele que tão sublimemente elegeu antes dos séculos? senão isto, que é patente à piedade dos fiéis: porque por isso os oprime assim nas coisas ínfimas, porque vê como os há de remunerar nas supremas; e lança-os para fora até as coisas desprezadas, porque por dentro os conduz até as incompreensíveis. Daqui, portanto, colija cada um o que hão de sofrer lá aqueles que reprova, se aqui assim atormenta aqueles que ama.
+
+@ligacao
+Segue-se: Ouvindo isto, os seus discípulos vieram, e levaram o corpo dele, e o puseram num sepulcro.
+
+@trecho Beda | cap. 25, no meio
+Conta Josefo que João, acorrentado, foi levado para o castelo de Maqueronte, e ali decapitado; a História eclesiástica, porém, narra que ele foi sepultado em Sebaste, cidade da Palestina, que outrora se chamou Samaria. A decapitação de João, porém, insinua a diminuição daquela fama pela qual Cristo era crido pelo povo, assim como a exaltação do Salvador na cruz designava o progresso da fé: porque também ele, que antes era tido pelas multidões como profeta, foi reconhecido por todos os fiéis como Filho de Deus: por isso João, que convinha que diminuísse, nasceu quando a luz do dia começa a decrescer; o Senhor, porém, naquele tempo do ano em que o dia começa a crescer.
+
+@trecho Teofilato | Mc 6, no meio do Comentário
+Misticamente, porém, Herodes, que se interpreta de pele, é o povo dos judeus; o qual tinha uma esposa, a saber, a vanglória, cuja filha dança, e agita-se ainda agora entre os judeus, a saber, o falso entendimento das Escrituras: decapitaram, com efeito, João, isto é, a palavra profética, e o têm sem a cabeça, que é Cristo.
+
+@trecho Jerônimo | Mc 6, sobre: Ouvindo isto, Herodes disse
+Ou de outro modo. A cabeça da Lei, que é Cristo, é cortada do seu próprio corpo, isto é, do povo judaico, e é dada à menina gentia, isto é, à Igreja romana, e a menina a dá à sua mãe adúltera, isto é, à sinagoga que há de crer no fim. O corpo de João é sepultado, a cabeça é posta num prato: a letra humana é coberta, o espírito é honrado e tomado no altar.
+
+@secao 5 | Vulgata Mc 6,30-34 | atual Mc 6,30-34 | Parma p. 368 (Evangelho), p. 372–373 (comentário)
+@evangelho
+E, reunindo-se os apóstolos junto a Jesus, contaram-lhe tudo o que tinham feito e ensinado. E disse-lhes: Vinde à parte para um lugar deserto, e repousai um pouco: pois eram muitos os que vinham, e voltavam, e nem tempo para comer tinham. E, subindo à barca, foram para um lugar deserto, à parte. E viram-nos partir, e muitos os reconheceram; e a pé, de todas as cidades, correram para lá, e chegaram antes deles. E, saindo, viu Jesus uma grande multidão, e compadeceu-se deles, porque eram como ovelhas sem pastor, e começou a ensinar-lhes muitas coisas.
+
+@trecho Glosa
+Depois de narrar o evangelista a morte de João, narra o que Cristo fez com os seus discípulos depois da morte de João, dizendo: E, reunindo-se os apóstolos junto a Jesus, contaram-lhe tudo o que tinham feito e ensinado.
+
+@trecho Jerônimo | Mc 6, sobre: Reunindo-se os apóstolos junto a Jesus
+Voltam, com efeito, ao lugar de onde saem os rios. Os enviados sempre rendem graças a Deus por aquelas coisas que tinham recebido.
+
+@trecho Teofilato | Mc 6, a partir do meio
+Aprendamos também nós, quando somos enviados a algum ministério, a não nos afastar, e a não nos exceder além do ofício confiado; mas a visitar quem nos envia e a lhe contar tudo o que fizemos e ensinamos.
+
+@trecho Beda | cap. 25, a partir do meio
+Não só é preciso ensinar, mas fazer. Não só, porém, o que eles mesmos tinham feito e ensinado, os apóstolos contam ao Senhor; mas também o que João, enquanto eles estavam ocupados em ensinar, sofreu, os seus discípulos e os de João contam ao Senhor, como descreve Mateus.
+
+@ligacao
+Segue-se: E disse-lhes: Vinde à parte para um lugar deserto, e repousai um pouco.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 45
+Menciona que isto foi feito logo depois da paixão de João: por onde, depois disto, foram feitas aquelas coisas que se narraram primeiro, movido pelas quais Herodes disse: Este é João Batista, a quem eu decapitei.
+
+@trecho Teofilato | Mc 6, a partir do meio do Comentário
+Retira-se, porém, para um lugar deserto por humildade. Cristo faz, porém, repousar os seus discípulos, para que os superiores aprendam que os que trabalham na obra e no discurso merecem repouso, e que não devem trabalhar continuamente.
+
+@trecho Beda | cap. 25, perto do fim
+Que necessidade, porém, houvesse de conceder repouso aos discípulos, mostra-o ao acrescentar: Pois eram muitos os que vinham e voltavam: e nem tempo para comer tinham: onde se demonstra a felicidade daquele tempo, pelo trabalho dos que ensinavam e ao mesmo tempo pelo zelo dos que aprendiam. Segue-se: E, subindo à barca, foram para um lugar deserto, à parte. Não os discípulos sós, mas, tomado consigo o Senhor, subindo à barca, buscaram um lugar deserto, como Mateus demonstra. Põe à prova, porém, a fé das multidões: buscando, com efeito, a solidão, investiga se cuidam de segui-lo: eles, seguindo-o, e não em animais de carga ou em veículos diversos, mas pelo próprio esforço dos pés, mostram quanto cuidado têm da sua salvação. Segue-se: E viram-nos partir, e muitos os reconheceram, e a pé, de todas as cidades, correram para lá, e chegaram antes deles. Ao dizer-se que eles chegaram antes a pé, mostra-se que os discípulos com o Senhor não chegaram de barco à outra margem do mar, ou do Jordão, mas foram aos lugares próximos da mesma região, aonde também os nativos a pé podiam chegar antes.
+
+@trecho Teofilato | Mc 6, a partir do meio
+Assim também tu, não esperando que o próprio Cristo te chame de volta, mas correndo à frente dele, chega antes dele. Segue-se: E, saindo, viu Jesus uma grande multidão, e compadeceu-se deles, porque eram como ovelhas sem pastor. Os fariseus, sendo lobos rapaces, não apascentavam o povo, mas devoravam-no: por isso se congregam junto a Cristo, verdadeiro pastor; o qual lhes entregou alimento espiritual, a saber, da palavra de Deus: por isso se segue: E começou a ensinar-lhes muitas coisas. Vendo, com efeito, os que o seguiam pela ocasião dos milagres cansados pela extensão do caminho, compadecido deles, quis satisfazer a sua vontade, ensinando-os.
+
+@trecho Beda | cap. 26 sobre Marcos, no início
+Mateus diz que curou os seus enfermos: isto é, com efeito, compadecer-se verdadeiramente dos pobres, abrir-lhes, ensinando, o caminho da verdade, e afastar as moléstias corporais.
+
+@trecho Jerônimo | Mc 6, sobre: Vinde à parte
+Misticamente, porém, o Senhor conduz à parte aqueles que elegeu, para que, vivendo entre os maus, não se apliquem aos males, como Ló em Sodoma, e Jó na terra de Hus, e Abdias na casa de Acab.
+
+@trecho Beda | cap. 25 sobre Marcos
+Deixada também a Judeia, no deserto da Igreja os santos pregadores, que entre os judeus eram oprimidos pelo fardo das tribulações, alcançaram repouso pela graça da fé conferida aos gentios.
+
+@trecho Jerônimo | Mc 6, sobre o passo: E repousai
+Pequeno, contudo, é aqui o repouso para os santos, longo o trabalho; mas depois lhes é dito que descansem dos seus trabalhos. Assim como, porém, na arca de Noé os animais que estavam dentro eram mandados para fora, e os que estavam fora irrompiam para dentro; assim se faz na Igreja: Judas afastou-se, o ladrão aproximou-se. Mas enquanto se recua da fé na Igreja, não há repouso sem tristeza: Raquel, com efeito, chorando os seus filhos não quis ser consolada. Também não é este o banquete em que se bebe o vinho novo, quando se cantará o cântico novo pelos homens novos, quando este mortal se tiver revestido da imortalidade.
+
+@trecho Beda | cap. 26
+Muitas multidões de fiéis, porém, deixadas as muralhas do antigo modo de vida, seguem Cristo, que busca os desertos dos gentios.
+
+@secao 6 | Vulgata Mc 6,35-44 | atual Mc 6,35-44 | Parma p. 368 (Evangelho), p. 373–374 (comentário)
+@evangelho
+E, fazendo-se já muita hora, aproximaram-se os seus discípulos dizendo: Este lugar é deserto, e a hora já passou: despede-os, para que, indo às granjas e aldeias vizinhas, comprem para si alimentos que comam. E, respondendo, disse-lhes: Dai-lhes vós de comer. E disseram-lhe: Indo, compremos com duzentos denários pães, e daremos a eles de comer. E diz-lhes: Quantos pães tendes? Ide, e vede. E, tendo-o sabido, dizem Cinco, e dois peixes. E mandou-lhes que fizessem sentar a todos por grupos sobre a erva verde. E sentaram-se em partes, de cem em cem e de cinquenta em cinquenta. E, tomados os cinco pães e os dois peixes, olhando para o céu, abençoou, e partiu os pães, e deu-os aos seus discípulos, para que os pusessem diante deles, e repartiu os dois peixes por todos: e comeram todos e ficaram saciados. E levantaram as sobras dos pedaços, doze cestos cheios, e dos peixes. Eram, porém, os que comeram cinco mil homens.
+
+@trecho Teofilato | Mc 6, sobre: E, saindo, viu a multidão
+Antepondo o Senhor o que é mais útil, a saber, o alimento do discurso de Deus, deu depois também alimento corporal à multidão; o evangelista passa à narração disto, dizendo: E, fazendo-se já muita hora, aproximaram-se os seus discípulos dizendo: Este lugar é deserto.
+
+@trecho Beda | cap. 26, al., a partir do início
+Chama muita hora ao tempo vespertino: por isso diz Lucas no cap. 9: “O dia, porém, começara a declinar.”
+
+@trecho Teofilato | Mc 6, a partir do meio do Comentário
+Vê, porém, como os discípulos de Cristo progridem no amor dos homens: compadecidos, com efeito, das multidões, aproximam-se de Cristo e intercedem por elas. O Senhor, porém, os pôs à prova, para saber se tinham reconhecido que o poder dele era tão grande que podia alimentar as multidões: por isso se segue: E, respondendo, disse-lhes: Dai-lhes de comer.
+
+@trecho Beda | cap. 26, sobre: Dai-lhes de comer
+Provoca também os apóstolos, dizendo isto, à fração do pão, para que, atestando eles não ter, a grandeza do sinal se tornasse mais notória.
+
+@trecho Teofilato | Mc 6, a partir do meio do Comentário
+Os discípulos, porém, o repreendiam como se ignorasse o que lhes era necessário para alimentar tamanha multidão: por isso, perturbados, respondem: segue-se, com efeito: E disseram-lhe: Indo, compremos com duzentos denários pães, e daremos a eles de comer.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 46
+Isto responde Filipe em João; mas Marcos menciona que foi uma resposta dos discípulos; querendo que se entenda que Filipe respondeu isto pela boca dos demais: embora também possa pôr o número plural pelo singular, muito usualmente. Segue-se: E diz-lhes: Quantos pães tendes?. Ide, e vede. Que isto foi feito pelo Senhor, os demais evangelistas omitiram. Segue-se; E, tendo-o sabido, dizem: Cinco, e dois peixes. O que André sugerira em João sobre os cinco pães e os dois peixes, isto os demais evangelistas, pondo o número plural pelo singular, relataram pela pessoa dos discípulos. Segue-se: E mandou-lhes que fizessem sentar a todos por grupos sobre a erva verde. E sentaram-se em partes de cem em cem e de cinquenta em cinquenta. O que, porém, diz Lucas, que foram mandados sentar-se de cinquenta em cinquenta. Marcos, porém, de cinquenta em cinquenta e de cem em cem; isto não perturba, porque um diz a parte, o outro o todo: quem, com efeito, relatou das centenas, relatou o que aquele omitiu.
+
+@trecho Teofilato | depois do meio do Comentário ao cap. 6
+Por isto, porém, se dá a entender que se sentaram separadamente por partes e partes: o que aqui, com efeito, se diz por grupos, diz-se em grego duplicado, συμποσία συμποσία, Symposia symposia; isto é, por banquetes distribuídos.
+
+@ligacao
+Segue-se: E, tomados os cinco pães e os dois peixes, olhando para o céu, abençoou, e partiu os pães, e deu aos discípulos, para que os pusessem diante deles; e repartiu os dois peixes por todos.
+
+@trecho Crisóstomo | hom. 30 sobre Mateus
+Convenientemente, porém, olhou para o céu: porque, no deserto, os judeus, recebendo o maná, atreveram-se a dizer de Deus: “Acaso poderá dar pão?” Sl 77. Para que isto não acontecesse, antes de fazer, referiu ao Pai o que estava para fazer.
+
+@trecho Teofilato
+Olha também para o céu, para nos instruir a pedir o alimento a Deus, e não ao diabo, como fazem aqueles que se nutrem injustamente de trabalhos alheios. Com isto também deu a entender então às multidões que não era contrário a Deus, mas invocava a Deus. Dá, porém, o pão aos discípulos para ser posto diante das multidões, para que, ao manejar-se o pão, se visse não uma dúvida, mas um milagre. Segue-se: E comeram todos, e ficaram saciados. E levantaram as sobras dos pedaços, doze cestos. Doze cestos superabundam de pedaços, para que, levando cada um dos apóstolos um cesto sobre o ombro, se visse um milagre inefável. Era, com efeito, de poder superabundante não só alimentar tantos homens, mas também deixar tamanha superabundância de pedaços: Moisés, com efeito, embora desse o maná, distribuía-o segundo a necessidade de cada um, o supérfluo, porém, fervilhava de vermes; Elias também, alimentando a viúva, dava quanto lhe era suficiente; Jesus, porém, como Senhor, operava superabundantemente.
+
+@trecho Beda | cap. 26 sobre Marcos, entre o início e o meio
+Misticamente, porém, declinando o dia, o Salvador reanima as multidões famintas: porque, ou aproximando-se o fim dos séculos, ou quando o sol de justiça se pôs por nós, fomos salvos da podridão da fome espiritual. Provoca os apóstolos à fração do pão, insinuando que por eles devem ser apascentados diariamente os nossos corações jejuns, a saber, com as suas letras e exemplos: pelos cinco pães, os cinco livros da Lei mosaica; pelos dois peixes, são figurados os Salmos e os profetas.
+
+@trecho Teofilato | Mc 6, entre o meio e o fim do Comentário
+Ou então, os dois peixes são os discursos dos pescadores, a saber, as Epístolas e o Evangelho.
+
+@trecho Beda | cap. 26, perto do fim
+Porque, porém, são cinco os sentidos do homem exterior, os cinco mil homens que seguiram o Senhor designam aqueles que, postos ainda em hábito secular, souberam usar bem das coisas exteriores.
+
+@trecho Gregório | Morais, liv. 16, cap. 26
+Os diversos assentos dos convivas designam as distinções das Igrejas, que fazem uma só católica. O repouso do Jubileu, porém, está contido no mistério do número cinquenta; e o cinquenta é duplicado, para chegar-se ao cem. Porque, pois, primeiro se repousa da obra má, para que depois a alma repouse mais plenamente no conhecimento, uns sentam-se de cinquenta em cinquenta, outros de cem em cem.
+
+@trecho Beda | cap. 26 sobre Marcos, perto do fim
+Os que, porém, se assentam sobre a erva são alimentados com os alimentos do Senhor, os quais, pela continência, calcadas as concupiscências, dedicam esforço a ouvir e a cumprir as palavras de Deus. O Salvador, porém, não cria alimentos novos: porque, vindo na carne, não prega outra coisa além do que foi pregado; mas demonstra quão grávidos de mistérios da graça são os escritos da Lei e dos profetas. Olha para o céu, para ensinar que ali se deve buscar a luz. Parte, e distribui aos discípulos o que deve ser posto diante das multidões: porque revelou os sacramentos da profecia aos santos doutores, que os preguem por todo o mundo. O que sobra às multidões é recolhido pelos discípulos: porque os mistérios mais secretos, que não podem ser captados pelos rudes, não devem ser omitidos negligentemente, mas devem ser investigados pelos perfeitos. Pois pelos doze cestos são figurados os apóstolos e os doutores seguintes, por fora, de fato, desprezados pelos homens, mas por dentro cumulados com as sobras do alimento salutar. Consta, com efeito, que nos cestos costumam fazer-se obras servis.
+
+@trecho Jerônimo | pouco antes do fim do Comentário ao cap. 6 de Marcos
+Ou então, doze cestos cheios de pedaços são recolhidos, quando se sentam sobre tronos julgando as doze tribos de Israel, os quais são os pedaços de Abraão, Isaac e Jacó, quando os remanescentes de Israel forem salvos.
+
+@secao 7 | Vulgata Mc 6,45-52 | atual Mc 6,45-52 | Parma p. 368 (Evangelho), p. 374–375 (comentário)
+@evangelho
+E logo obrigou os seus discípulos a subir à barca, para que o precedessem para o outro lado do estreito a Betsaida, enquanto ele despedia o povo. E, tendo-os despedido, foi ao monte orar. E, sendo já tarde, estava a barca no meio do mar, e ele só em terra, e, vendo-os fatigados no remar: pois o vento lhes era contrário: e cerca da quarta vigília da noite, vem a eles andando sobre o mar, e queria passar adiante deles. Mas eles, quando o viram andando sobre o mar, pensaram que era um fantasma, e exclamaram: pois todos o viram, e ficaram perturbados. E logo falou com eles, e disse-lhes: Tende confiança: sou eu: não temais. E subiu para junto deles na barca, e cessou o vento. E ainda mais se estupefaziam dentro de si: pois não tinham compreendido a respeito dos pães: pois o coração deles estava cego.
+
+@trecho Glosa
+O Senhor, de fato, no milagre dos pães mostrou que era o criador das coisas; agora, porém, andando sobre as ondas, ensinou que tinha um corpo livre do peso de todos os pecados; e, ao acalmar os ventos e aplacar a fúria das ondas, mostrou que dominava os elementos: por isso se diz: E logo obrigou os seus discípulos a subir à barca; para que o precedessem para o outro lado do estreito, a Betsaida, enquanto ele despedia o povo.
+
+@trecho Crisóstomo
+Despede, de fato, o povo com bênção, e algumas curas. Obrigou, porém, os discípulos, porque não podiam facilmente separar-se dele: e isto, de fato, tanto pelo excessivo afeto que lhe tinham, quanto porque estavam inquietos de como ele viria até eles.
+
+@trecho Beda | cap. 27 sobre Marcos, a partir do meio
+Move, porém, com razão a questão de como Marcos diz que, realizado o milagre dos pães, os discípulos foram para o outro lado do estreito a Betsaida, quando Lucas parece dizer que nos lugares de Betsaida foi feito aquele milagre; a não ser que porventura entendamos que o que Lucas diz, para um lugar deserto, que está em Betsaida, designa não o interior da própria cidade, mas os lugares do deserto pertencente a ela. Marcos, porém, diz: Para que o precedessem a Betsaida: onde se nota a própria cidade.
+
+@ligacao
+Segue-se: E, tendo-os despedido, foi ao monte orar.
+
+@trecho Crisóstomo
+O que convém entender de Cristo enquanto é homem: isto também fez, instruindo-nos a sermos assíduos na oração.
+
+@trecho Teofilato | Mc 6, antes do fim do Comentário
+Despedida a multidão, subiu a orar: a oração, com efeito, exige repouso e silêncio.
+
+@trecho Beda | cap. 28, no início
+Nem todo aquele que ora, porém, sobe ao monte: mas quem ora bem, quem busca a Deus orando: o que, porém, suplica por riquezas ou honra do século, ou pela morte do inimigo, esse, jazendo nas coisas ínfimas, dirige a Deus preces vis. Por que, porém, o Senhor, despedido o povo, foi ao monte para orar, João declara no cap. 6, dizendo: “Jesus, pois, tendo conhecido que viriam para o arrebatar e o fazer rei, fugiu de novo para o monte, ele só.”
+
+@ligacao
+Segue-se: E, sendo já tarde, estava a barca no meio do mar, e ele só em terra.
+
+@trecho Teofilato | antes do fim do Comentário ao cap. 6 de Marcos
+O Senhor, porém, permitiu que os discípulos fossem postos em perigo, para que se tornassem pacientes: por isso não os assistiu logo, mas permitiu que fossem postos em perigo por toda a noite, para ensiná-los a esperar pacientemente, e a não esperar desde o princípio socorro nas tribulações: segue-se, com efeito: E, vendo-os fatigados no remar: pois o vento lhes era contrário, e cerca da quarta vigília da noite vem a eles andando sobre o mar.
+
+@trecho Crisóstomo
+A sagrada Escritura diz quatro vigílias da noite, dividindo cada uma em três horas: por isso chama quarta vigília a que é depois da hora nona, a saber, na décima hora, ou na hora posterior.
+
+@ligacao
+Segue-se: E queria passar adiante deles.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 47
+Como, porém, puderam entender isto, a não ser porque ia em direção diversa, querendo passar adiante deles como de estranhos, por quem não era reconhecido a ponto de ser tido por fantasma? segue-se, com efeito: Mas eles, quando o viram andando sobre o mar, pensaram que era um fantasma e exclamaram: pois todos o viram, e ficaram perturbados.
+
+@trecho Teofilato | Mc 6, antes do fim do Comentário
+Vê, porém, que quando Cristo devia refrear os perigos deles, então lhes incute maior temor; mas logo os confortou com a voz: segue-se, com efeito: E logo falou com eles, e disse-lhes: Tende confiança: sou eu: não temais.
+
+@trecho Crisóstomo
+Logo, porém, na voz o reconheceram, e o temor foi dissipado.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 47
+Como, pois, queria passar adiante daqueles a quem, atemorizados, assim confirma, a não ser porque aquela vontade de passar adiante valia para provocar aquele clamor, ao qual convinha acudir?
+
+@trecho Beda | cap. 28
+Escreveu, porém, Teódoto, outrora bispo de Faran, que o Senhor não teve peso corporal segundo a carne, mas andou sobre o mar sem peso; mas a fé católica proclama que ele tem peso segundo a carne. Pois Dionísio, egrégio entre os escritores eclesiásticos, no Opúsculo sobre os Nomes Divinos fala deste modo. Ignoramos como, sem se submergirem os pés que tinham peso corporal e carga material, caminhava sobre uma substância úmida e instável?
+
+@trecho Teofilato | antes do fim do Comentário ao cap. 6
+Depois, pela entrada na barquinha, o Senhor refreou a tempestade: segue-se, com efeito: E subiu para junto deles na barca, e cessou o vento. Grande milagre é, de fato, que o Senhor ande sobre o mar; mas a tempestade e a contrariedade dos ventos foram postas em vista de um milagre maior. Os apóstolos, com efeito, não tendo entendido o poder de Cristo pelo milagre dos cinco pães, agora o conheceram mais plenamente pelo milagre do mar: por isso se segue: E ainda mais se estupefaziam dentro de si: pois não tinham compreendido a respeito dos pães.
+
+@trecho Beda | cap. 28
+Estupefaziam-se, de fato, os discípulos ainda carnais com a grandeza dos milagres, mas ainda não podiam conhecer nele a verdade da majestade divina: por isso se segue: Pois o coração deles estava cego. Misticamente, porém, o trabalho dos discípulos no remar e o vento contrário designam os trabalhos da santa Igreja, que, entre as ondas adversas do século e os sopros dos espíritos imundos, procura chegar ao repouso da pátria celeste. Bem se diz, porém, que a barca estava no meio do mar, e ele só em terra: porque às vezes a Igreja foi afligida por tantas pressões dos gentios, que o seu Redentor parecia tê-la abandonado totalmente. Mas o Senhor vê os seus fatigados no mar: porque, para que não desfaleçam nas tribulações, os fortalece com o olhar da sua piedade, e às vezes os liberta com manifesto auxílio. Na quarta vigília vem a eles, aproximando-se a alvorada: porque quando o homem tiver erguido a mente à luz do auxílio do alto, estará presente o Senhor, e os perigos das tentações serão aquietados.
+
+@trecho Crisóstomo
+Ou então, a primeira vigília é até o dilúvio, a segunda até Moisés, a terceira até a vinda do Senhor, na quarta vem o Senhor e falou aos discípulos.
+
+@trecho Beda | cap. 28
+Muitas vezes, porém, a piedade do alto pareceu abandonar os fiéis postos em tribulação, de modo que se julgasse que Jesus quisera como que passar adiante dos discípulos fatigados no mar. Ainda hoje, porém, os hereges julgam que o Senhor foi um fantasma, e que não assumiu verdadeira carne da Virgem.
+
+@trecho Jerônimo | no fim do Comentário ao cap. 6 de Marcos
+Diz-lhes, porém: Tende confiança: sou eu: porque o veremos como ele é. Cessou, porém, o vento e a procela, estando Jesus sentado, isto é, reinando, na barca, que é toda a Igreja.
+
+@trecho Beda | cap. 28, entre o meio e o fim
+Em qualquer coração em que também esteja presente, pela graça, o seu amor, logo todas as guerras dos vícios e do mundo adverso, ou dos espíritos malignos, reprimidas, aquietam-se.
+
+@secao 8 | Vulgata Mc 6,53-56 | atual Mc 6,53-56 | Parma p. 368 (Evangelho), p. 375 (comentário)
+@evangelho
+E, tendo atravessado, vieram à terra de Genesaré, e aportaram. E, tendo saído da barca, sem demora o reconheceram, e percorrendo toda aquela região, começaram a levar em leitos os que estavam mal, aonde ouviam que ele estava. E onde quer que entrava em aldeias, ou em granjas, ou em cidades, punham nas praças os enfermos, e rogavam-lhe que ao menos tocassem a orla da sua veste. E todos quantos o tocavam eram salvos.
+
+@trecho Glosa
+Porque o evangelista expusera o perigo que os discípulos tinham suportado ao navegar, e como foram libertados, mostra agora aonde chegou navegando, dizendo: E, tendo atravessado, chegaram à terra de Genesaré, e aportaram.
+
+@trecho Teofilato | pouco antes do fim do Comentário ao cap. 6 de Marcos
+Depois de grande espaço de tempo atravessou o Senhor ao lugar mencionado; e por isso o evangelista acrescenta: E, tendo saído da barca, sem demora o reconheceram, a saber, os habitantes.
+
+@trecho Beda | cap. 28, pouco antes do fim
+Reconheceram-no, porém, pela fama, não pelo rosto: ou era conhecido de muitíssimos pela grandeza dos sinais precedentes, e pelo semblante. Vê, porém, quão grande é a fé dos homens da terra de Genesaré, que não se contentam só com a salvação dos presentes, mas enviam a outras cidades em volta, para que todos corram ao médico: por isso se segue: E percorrendo toda aquela região, começaram a levar em leitos aqueles que estavam mal, aonde ouviam que ele estava.
+
+@trecho Teofilato | no fim do Comentário
+Não o convidavam, com efeito, às casas para que curasse, mas antes os próprios levavam os doentes a ele: por isso também se segue: E onde quer que entrava em aldeias, ou em granjas, ou em cidades, punham nas praças os enfermos, e rogavam-lhe que ao menos tocassem a orla da sua veste. O milagre, com efeito, que acontecera com a mulher hemorroíssa, chegara aos ouvidos de muitos, e lhes dava muita fé, pela qual eram curados: segue-se, com efeito: E todos quantos o tocavam eram salvos.
+
+@trecho Beda | cap. 28, no fim
+Misticamente, porém, entende a orla da sua veste como o menor mandamento; o qual todo aquele que o tiver transgredido será chamado o menor no reino dos céus: ou a assunção da carne, pela qual chegamos ao Verbo de Deus, e depois gozamos da sua majestade.
+
+@trecho Jerônimo | no fim do Comentário
+O que, porém, se diz, E todos quantos o tocavam eram salvos, cumprir-se-á quando fugir a dor, e o gemido.
