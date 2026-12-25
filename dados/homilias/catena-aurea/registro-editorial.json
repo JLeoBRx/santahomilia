@@ -164,7 +164,7 @@
   },
   "etapa_2": {
    "titulo": "Tradução portuguesa de Marcos",
-   "estado": "em andamento",
+   "estado": "em andamento: lotes de tradução concluídos (2-03); falta o fecho da Etapa 2",
    "aprovacao": "«Autorizar Etapa 2», resposta do responsável, em 24/12/2026 (UTC), à proposta da Etapa 2 (a tradução portuguesa, no fluxo da oficina de Vianney: o tradutor traduz em lotes e o revisor confere e aplica as correções, com diário).",
    "plano": "marcos/TRADUCAO.md",
    "metodo": "Tradução do latim de trabalho (Etapa 1), integral e fiel, com os mesmos blocos e linhas; os erros de impressão de Parma seguem a leitura de revisao/erros-de-parma.tsv (D5); as outras formas evidentemente erradas lêem-se pelo sentido, com a evidência das testemunhas, e ficam registradas. Cada capítulo passa pela verificação automática (ferramentas/homilias/catena/traducao.py) e pela segunda leitura com o latim, gravada em marcos/revisao-traducao/mcNN.json; as escolhas ficam em marcos/DIARIO-DA-TRADUCAO.md.",
@@ -185,7 +185,7 @@
     {
      "id": "2-03",
      "titulo": "Lotes de tradução (mc01, seções 5 a 13, a mc16), com revisão e correções aplicadas pelo revisor",
-     "estado": "ciclos 1, 2, 3 e 4 concluídos e aprovados; ciclo 5 (mc15 e mc16), o último de Marcos, revisto e fechado, aguarda a aprovação do responsável",
+     "estado": "concluída: ciclos 1 a 5 concluídos e aprovados pelo responsável; os 17 textos de Marcos (mc00 a mc16) traduzidos, revistos e conferidos",
      "plano": "marcos/oficina/revisao.md, «Plano dos lotes»: ciclo 1, mc01 (seções 5 a 13) e mc02 (calibragem); ciclo 2, mc03 a mc06; ciclo 3, mc07 a mc10; ciclo 4, mc11 a mc14; ciclo 5, mc15 e mc16. Cada lote depende da autorização do responsável.",
      "ciclos": [
       {
@@ -318,7 +318,7 @@
       {
        "ciclo": 5,
        "capitulos": "mc15 e mc16",
-       "estado": "concluído: mc15 e mc16 entregues, revistos e fechados; aguarda a aprovação do responsável",
+       "estado": "concluído e aprovado pelo responsável: mc15 e mc16 entregues, revistos e fechados",
        "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova o ciclo 4 (mc11 a mc14) e autoriza o ciclo 5 (mc15 e mc16)?»",
        "entregas": [
         {
@@ -334,12 +334,13 @@
          "fechamento": "2026-12-25: marcos/portugues/mc16.txt; conferência em marcos/revisao-traducao/mc16.json (94 blocos, 0 erros, 2 aviso(s) examinado(s); 22 mudanças, 14 dúvidas, 3 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
         }
        ],
-       "correcoes_do_latim": "Regra D6, na revisão do ciclo 5 (25/12/2026), cada caso visto na imagem de Parma: 9 decisões de leitura do OCR em marcos/revisao/decisoes.tsv (mc15 5, mc16 4), 7 erros de impressão na tabela D5 (mc15 5, mc16 2; um substitui no lugar uma decisão anterior, cuja nota fica dentro da nova; a falta de «non» em mc16 é comum às três edições e entra na tabela com nota própria) e as palavras repostas P26 e P27 (marcos/revisao/palavras-repostas.json). Relatadas em marcos/oficina/revisao.md, revisão do ciclo 5, e no diário oficial, capítulo a capítulo."
+       "correcoes_do_latim": "Regra D6, na revisão do ciclo 5 (25/12/2026), cada caso visto na imagem de Parma: 9 decisões de leitura do OCR em marcos/revisao/decisoes.tsv (mc15 5, mc16 4), 7 erros de impressão na tabela D5 (mc15 5, mc16 2; um substitui no lugar uma decisão anterior, cuja nota fica dentro da nova; a falta de «non» em mc16 é comum às três edições e entra na tabela com nota própria) e as palavras repostas P26 e P27 (marcos/revisao/palavras-repostas.json). Relatadas em marcos/oficina/revisao.md, revisão do ciclo 5, e no diário oficial, capítulo a capítulo.",
+       "aprovacao": "«Aprovar ciclo 5», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova o ciclo 5 (mc15 e mc16)?»"
       }
      ]
     }
    ],
-   "pendente_do_responsavel": "Avaliar a revisão do ciclo 5 (mc15 e mc16), o último de Marcos (marcos/oficina/revisao.md, revisão do ciclo 5). O fecho da Etapa 2 (a harmonização dos 17 textos) e a Etapa 3 (o site) pedem autorização própria."
+   "pendente_do_responsavel": "Autorizar o fecho da Etapa 2 de Marcos (a harmonização dos 17 textos e o relatório da etapa). A Etapa 3 (o site) e a publicação pedem autorização própria."
   },
   "etapa_3": {
    "titulo": "Integração ao site e distribuição pelos versículos",

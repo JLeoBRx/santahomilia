@@ -112,7 +112,7 @@ responsável. As palavras são as do latim de trabalho (sem o cabeçalho).
 
 ## Próxima tarefa
 
-**Fecho da Etapa 2 de Marcos: aguarda a autorização do responsável.** Os cinco ciclos de tradução estão revistos e fechados: os 17 textos de Marcos (o prólogo, `mc00`, e os 16 capítulos) estão em `portugues/`, com conferência em `revisao-traducao/` (0 erros) e entrada no diário oficial. Pelo plano aprovado (D7), o fecho da Etapa 2 harmoniza os 17 textos (fórmulas fixas, vocabulário e indicações; por exemplo, as seis de «por isso segue-se» nas seções 1 a 4 do piloto, mc01, que ficaram como foram aprovadas), e depois vêm a Etapa 3 (o cartão da Catena no site, D2) e a publicação; cada passo pede autorização própria. Depois de Marcos, João, pelo mesmo processo (D7).
+**Fecho da Etapa 2 de Marcos: aguarda a autorização do responsável.** Os cinco ciclos de tradução estão revistos, fechados e aprovados (o ciclo 5 em 25/12/2026, «Aprovar ciclo 5»): os 17 textos de Marcos (o prólogo, `mc00`, e os 16 capítulos) estão em `portugues/`, com conferência em `revisao-traducao/` (0 erros) e entrada no diário oficial. Pelo plano aprovado (D7), o fecho da Etapa 2 harmoniza os 17 textos (fórmulas fixas, vocabulário e indicações; por exemplo, as seis de «por isso segue-se» nas seções 1 a 4 do piloto, mc01, que ficaram como foram aprovadas), e depois vêm a Etapa 3 (o cartão da Catena no site, D2) e a publicação; cada passo pede autorização própria. Depois de Marcos, João, pelo mesmo processo (D7).
 
 ## Revisões
 
