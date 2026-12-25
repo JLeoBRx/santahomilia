@@ -109,6 +109,41 @@ describe('Catena Aurea, Marcos, Etapa 1: fontes', { skip: !fs.existsSync(path.jo
   });
 });
 
+describe('Catena Aurea, João, Etapa 1: fontes', { skip: !fs.existsSync(path.join(C, 'joao/fontes/fontes.json')) }, () => {
+  const F = ler('joao/fontes/fontes.json');
+  const sha = (arq) => crypto.createHash('sha256').update(fs.readFileSync(arq, 'utf8'), 'utf8').digest('hex');
+
+  test('os OCRs de Parma (tomo 12) e de Vivès (tomo 17) estão guardados sem mudança (sha256 conferido)', () => {
+    assert.deepEqual(Object.keys(F.archive).sort(), ['parma-archive', 'vives']);
+    assert.equal(F.archive['parma-archive'].identificador, 'sanctithomaeaqui12thom');
+    assert.equal(F.archive.vives.identificador, 'doctorisangelici17thom');
+    for (const [k, a] of Object.entries(F.archive)) {
+      assert.equal(sha(path.join(C, 'joao', a.arquivo)), a.sha256_do_arquivo, k);
+      assert.match(a.origem, /^https:\/\/archive\.org\/stream\//, k);
+    }
+  });
+
+  test('o OCR novo de Parma cobre as imagens 268 a 479, com a página impressa n − 12', () => {
+    const ns = Object.keys(F.tesseract).map(Number).sort((a, b) => a - b);
+    assert.equal(ns.length, 212);
+    assert.equal(ns[0], 268);
+    assert.equal(ns.at(-1), 479);
+    for (const n of ns) {
+      assert.equal(F.tesseract[n].pagina_impressa, n - 12, String(n));
+      assert.equal(sha(path.join(C, 'joao/fontes/parma-tesseract', `l${n}.txt`)), F.tesseract[n].sha256, String(n));
+    }
+  });
+
+  test('a Vulgata de João e a Vulgata inteira ficam só no cache e não entram no texto da Catena', () => {
+    for (const k of ['vulgata', 'vulgata_inteira']) {
+      assert.match(F[k].guardada, /só no cache/, k);
+      assert.match(F[k].uso, /não entra no texto da Catena/, k);
+      assert.match(F[k].sha256, /^[0-9a-f]{64}$/, k);
+    }
+    assert.equal(F.vulgata_inteira.livros.split(' ').length, 73);
+  });
+});
+
 describe('Catena Aurea, Marcos, Etapa 1: texto latino', { skip: !fs.existsSync(path.join(C, 'marcos/latim')) }, () => {
   const LAT = path.join(C, 'marcos/latim');
   const caps = fs.readdirSync(LAT).filter((a) => /^mc\d\d\.txt$/.test(a)).map((a) => Number(a.slice(2, 4)));

@@ -18,6 +18,8 @@ Formato de latim/mcNN.txt (uma marca por linha, texto nas linhas seguintes; par�
   @trecho Autor | indicação
   @ligacao
 No capítulo 0: @parte Epistola dedicatoria, @parte Praefatio, @epigrafe.
+
+Em João (livros.py), os arquivos são latim/joNN.txt, com «Jo» nas referências; o capítulo 0 é o prefácio.
 """
 import collections
 import difflib
@@ -27,9 +29,11 @@ import re
 
 import colacao_marcos as C
 import leitura as L
+from livros import LIVRO, NOME
 
 SECOES = os.path.join(L.M, 'secoes.json')
-DESLOCAMENTO = 16
+DESLOCAMENTO = LIVRO['deslocamento']
+SIGLA = LIVRO['sigla']
 VALOR = str.maketrans({'I': '1', 'i': '1', 'l': '1', 'L': '1', 't': '1', 'T': '1', 'S': '5', 's': '5', 'O': '0',
                        'o': '0', 'Z': '2', 'À': '4', 'A': '4', '&': '4'})
 CONFUSOES = {3: {5, 9, 8}, 5: {3, 9, 6}, 9: {3, 5}, 6: {5, 8}, 8: {3, 6}, 13: {15, 18, 12}, 15: {13, 16}, 1: {4}, 12: {19, 15, 13},
@@ -151,7 +155,8 @@ def paginas(ts):
 
 ORDINAIS = ['PRIMUM', 'SECUNDUM', 'TERTIUM', 'QUARTUM', 'QUINTUM', 'SEXTUM', 'SEPTIMUM', 'OCTAVUM', 'NONUM',
             'DECIMUM', 'UNDECIMUM', 'DUODECIMUM', 'DECIMUMTERTIUM', 'DECIMUMQUARTUM', 'DECIMUMQUINTUM',
-            'DECIMUMSEXTUM']
+            'DECIMUMSEXTUM', 'DECIMUMSEPTIMUM', 'DECIMUMOCTAVUM', 'DECIMUMNONUM', 'VIGESIMUM',
+            'VIGESIMUMPRIMUM'][:LIVRO['capitulos']]
 
 
 def linhas_de_titulo(texto):
@@ -173,7 +178,7 @@ def titulos_de_capitulo(texto):
     caps = []
     for i, j, s in linhas_de_titulo(texto):
         u = re.sub(r'[^A-Z]', '', s.upper())
-        if 'EVANGEL' in u or 'MARC' in u:
+        if any(x in u for x in LIVRO['titulo_do_livro']):
             continue
         if 'CAPUT' in u or any(difflib.SequenceMatcher(None, o, u.replace('CAPUT', '')).ratio() > 0.8
                                for o in ORDINAIS):
@@ -292,15 +297,15 @@ def dividir_capitulo(ts, n, secoes=None):
     if len(ev) != n and secoes is not None:
         achados = []
         for k, sec in enumerate(secoes):
-            c, a = map(int, re.match(r'Mc (\d+),(\d+)', sec['vulgata']).groups())
+            c, a = map(int, re.match(SIGLA + r' (\d+),(\d+)', sec['vulgata']).groups())
             perto = [i for i in ev if casa_incipit(bloco, i, c, a)]
             if perto:
                 achados.append(perto[0])
-            elif not sec.get('versiculo_inicial_partido'):
+            elif not partido(sec):
                 x = procurar_incipit(bloco, c, a, achados[-1] if achados else 0)
                 if x is not None:
                     achados.append(x)
-                    avisos.append(f'seção {k + 1}: começo achado pelo texto da Vulgata (Mc {c},{a}), sem recuo')
+                    avisos.append(f'seção {k + 1}: começo achado pelo texto da Vulgata ({SIGLA} {c},{a}), sem recuo')
         if len(achados) == n and achados == sorted(set(achados)):
             ev = achados
     if len(ev) != n:
@@ -583,9 +588,17 @@ def escrever_capitulo(c, ts, partes, tab):
 
 # seções cujo Evangelho, em Parma, não acaba como o último versículo da Vulgata (conferido na imagem)
 FIM_DIFERENTE = {
-    (1, 9): 'Parma acrescenta a Mc 1,28 «quoniam invidia diaboli mors intravit in orbem terrarum contra ipsum», '
-            'com a nota dos editores de que Nicolai omite e de que não está na Bíblia (p. 337)',
-}
+    'marcos': {
+        (1, 9): 'Parma acrescenta a Mc 1,28 «quoniam invidia diaboli mors intravit in orbem terrarum contra ipsum», '
+                'com a nota dos editores de que Nicolai omite e de que não está na Bíblia (p. 337)',
+    },
+    'joao': {},
+}[NOME]
+
+
+def partido(sec):
+    """a seção começa no meio do versículo (o nome do campo é um em Marcos e outro na tabela da Etapa 0 de João)"""
+    return sec.get('versiculo_inicial_partido') or sec.get('comeca_no_meio_do_versiculo')
 
 
 def acaba_como(bloco, c, v, k=3):
@@ -602,20 +615,20 @@ def conferir_divisao(c, partes, secoes, outras):
     corresponde, em Vivès e em Turim, a um número de seção igual ao esperado"""
     problemas = []
     for k, sec in enumerate(secoes):
-        cc, a, b = map(int, re.match(r'Mc (\d+),(\d+)-(\d+)', sec['vulgata']).groups())
+        cc, a, b = map(int, re.match(SIGLA + r' (\d+),(\d+)-(\d+)', sec['vulgata']).groups())
         ev = partes['evangelho'][k]
-        if not sec.get('versiculo_inicial_partido') and not casa_incipit(ev, 0, cc, a):
-            problemas.append(f'seção {k + 1}: o Evangelho não começa por Mc {cc},{a} ({" ".join(t["txt"] for t in ev[:5])})')
-        partido = k + 1 < len(secoes) and secoes[k + 1].get('versiculo_inicial_partido')
-        if not partido and (c, k + 1) not in FIM_DIFERENTE and not acaba_como(ev, cc, b):
-            problemas.append(f'seção {k + 1}: o Evangelho não acaba como Mc {cc},{b} '
+        if not partido(sec) and not casa_incipit(ev, 0, cc, a):
+            problemas.append(f'seção {k + 1}: o Evangelho não começa por {SIGLA} {cc},{a} ({" ".join(t["txt"] for t in ev[:5])})')
+        seguinte_partida = k + 1 < len(secoes) and partido(secoes[k + 1])
+        if not seguinte_partida and (c, k + 1) not in FIM_DIFERENTE and not acaba_como(ev, cc, b):
+            problemas.append(f'seção {k + 1}: o Evangelho não acaba como {SIGLA} {cc},{b} '
                              f'(«… {" ".join(t["txt"] for t in ev[-5:])}»)')
         com = partes['comentario'][k]
         if not com:
             problemas.append(f'seção {k + 1}: comentário vazio')
             continue
         votos = []
-        for nome in ('vives', 'turim'):
+        for nome in C.OUTRAS:
             # a primeira das palavras do começo que se alinhou nesta testemunha (o nome do autor, deformado, às
             # vezes não se alinha), e o número logo antes dela
             d, j = next(((d, t['alinh'][nome]) for d, t in enumerate(com[:8]) if nome in t.get('alinh', {})),
@@ -639,12 +652,16 @@ def conferir_divisao(c, partes, secoes, outras):
 
 # ---------- o livro inteiro ----------
 
-FIM_DE_MARCOS = 457  # a última imagem de Marcos: o capítulo 16 acaba com «Amen.»; as seguintes não são de Marcos
+# a última imagem do livro (Marcos: 457, o capítulo 16 acaba com «Amen.»; as seguintes não são de Marcos)
+ULTIMA_IMAGEM = LIVRO['ultima_imagem'] or LIVRO['imagens'][-1]
 
 
 def capitulo_zero(ts):
     """a epístola dedicatória (depois do título «EPISTOLA DEDICATORIA») e o prefácio (depois do título «PRAEFATIO»,
-    até o título do Evangelho), com a epígrafe (Isa. 49) em letra menor no começo do prefácio"""
+    até o título do Evangelho), com a epígrafe (Isa. 49) em letra menor no começo do prefácio. João não tem epístola:
+    o prefácio vem depois do título «PRAEFATIO», com a epígrafe de Isa. 6"""
+    if NOME == 'joao':
+        return prefacio_sem_epistola(ts)
     ini = next(k for k, t in enumerate(ts) if L.normalizar(t['nucleo']).startswith('dedicator')) + 1
     pref = next(k for k, t in enumerate(ts) if k > ini and t.get('titulo'))
     carta = [t for t in ts[ini:pref] if not t.get('titulo')]
@@ -667,23 +684,42 @@ def capitulo_zero(ts):
                                                      'prefacio': len(prefacio)}
 
 
+def prefacio_sem_epistola(ts):
+    """o prefácio de João: depois da linha de título «PRAEFATIO» (as linhas de título de antes, «Sancti Thomae
+    Aquinatis Catena super Joannis Evangelium», ficam fora), com a epígrafe em letra menor no começo"""
+    pref = max(k for k, t in enumerate(ts) if t.get('titulo') and L.normalizar(t['nucleo']).startswith(('praefat', 'prefat')))
+    resto = sem_vazias([t for t in ts[pref:] if not t.get('titulo')])
+    k = 0
+    while k < len(resto) and (resto[k].get('altura') or 40) < 36:
+        k += 1
+    epigrafe, prefacio = resto[:k], resto[k:]
+    linhas = [f'@capitulo 0 | Parma {paginas(resto)}', '',
+              f'@parte Praefatio | Parma {paginas(resto)}', '@epigrafe', frase([dict(t, recuo=0) for t in epigrafe]), '']
+    for tipo, autor, ind, ws in trechos(list(prefacio)):
+        parenteses_do_texto(ws)
+        linhas.append(f'@trecho {autor}' + (f' | {ind}' if ind else '') if tipo == 'trecho' else '@ligacao')
+        linhas += [frase(ws), '']
+    return '\n'.join(linhas).rstrip('\n') + '\n', {'carta': 0, 'epigrafe': len(epigrafe), 'prefacio': len(prefacio)}
+
+
 def gerar_textos(texto, outras):
     """{capítulo: (texto do arquivo latim/mcNN.txt, avisos da divisão, problemas da conferência da divisão)} e, para
     cada palavra do texto votado, o capítulo em que ficou"""
     tab = ler_secoes()
-    texto = [t for t in texto if t['img'] <= FIM_DE_MARCOS]
+    texto = [t for t in texto if t['img'] <= ULTIMA_IMAGEM]
     caps = titulos_de_capitulo(texto)
-    if len(caps) != 16:
-        raise SystemExit(f'achados {len(caps)} títulos de capítulo, e não 16')
+    ncap = LIVRO['capitulos']
+    if len(caps) != ncap:
+        raise SystemExit(f'achados {len(caps)} títulos de capítulo, e não {ncap}')
     del PROVAVEIS[:], avisos_indicacao[:], SUSPEITAS[:]
     out, cap_de = {}, {}
     zero, info = capitulo_zero(texto[:caps[0][0]])
     out[0] = (zero, [f'epístola: {info["carta"]} palavras; epígrafe: {info["epigrafe"]}; prefácio: {info["prefacio"]}'], [])
     for t in texto[:caps[0][0]]:
         cap_de[t.get('chave') or f"+{t['img']}:{t['caixa'][0]}:{t['caixa'][1]}"] = 0
-    for c in range(1, 17):
+    for c in range(1, ncap + 1):
         i, j, s = caps[c - 1]
-        fim = caps[c][0] if c < 16 else len(texto)
+        fim = caps[c][0] if c < ncap else len(texto)
         for t in texto[i:fim]:
             cap_de[t.get('chave') or f"+{t['img']}:{t['caixa'][0]}:{t['caixa'][1]}"] = c
         ts = sem_vazias([t for t in texto[j:fim] if not t.get('titulo')])

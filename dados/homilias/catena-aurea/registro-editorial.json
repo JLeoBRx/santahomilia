@@ -442,7 +442,8 @@
      {
       "id": "1-01",
       "titulo": "Fontes: a parte de João dos OCRs de Parma e Vivès e o OCR novo das imagens de Parma",
-      "estado": "pendente"
+      "estado": "concluída",
+      "resultado": "joao/fontes/: a parte de João do OCR do archive.org de Parma (tomo 12, linhas 42019 a 75246 do OCR completo, do título «SUPER JOANNIS EVANGELIUM» até antes do explicit do volume) e de Vivès (tomo 17, linhas 48432 a 88190, até antes de «FINIS VOLUMINIS»), guardadas sem mudança; o OCR novo das 212 imagens de Parma 268 a 479 (Tesseract 5.3.4, latim, --psm 3; a imagem n é a página impressa n − 12; João vai da imagem 269, o título e o prefácio, à 476, o fim do capítulo 21; a 268 é o verso em branco e as 477 a 479 já são as dissertações de De Rubeis, guardadas mas fora da colação). A Vulgata Clementina de João e, porque Turim não tem João, a Vulgata inteira (73 livros) entram só no léxico da colação e ficam só no cache, com o sha256 em fontes.json. As ferramentas de Marcos passaram a ler o livro de livros.py (fontes_joao.py e colacao_joao.py rodam as mesmas ferramentas com o livro João); Marcos foi gerado de novo com elas, sem nenhuma diferença nos arquivos. fontes_joao.py conferir: erros 0."
      },
      {
       "id": "1-02",

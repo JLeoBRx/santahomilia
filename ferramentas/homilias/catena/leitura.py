@@ -4,6 +4,8 @@ ornamentos e notas de rodapé (Etapa 1, tarefa 1-02).
 Cada palavra é um dicionário: 'txt' (como está na fonte, com a pontuação), 'nucleo' (só letras e algarismos),
 'n' (forma normalizada para comparar) e, no OCR novo de Parma, 'img' (número da imagem), 'caixa' (left, top, width,
 height na imagem em tamanho cheio) e 'linha' (índice da linha na ordem de leitura).
+
+O livro (Marcos ou João) vem de livros.py; em João as fontes são três, sem Turim.
 """
 import csv
 import os
@@ -11,20 +13,24 @@ import re
 import statistics
 import tempfile
 
+from livros import LIVRO
+
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.abspath(os.path.join(AQUI, '..', '..', '..'))
-M = os.path.join(RAIZ, 'dados', 'homilias', 'catena-aurea', 'marcos')
+M = os.path.join(RAIZ, 'dados', 'homilias', 'catena-aurea', LIVRO['pasta'])
 F = os.path.join(M, 'fontes')
 CACHE = os.environ.get('CATENA_CACHE') or os.path.join(tempfile.gettempdir(), 'catena-aurea')
+# as imagens de Parma e o OCR novo delas: na pasta do cache (Marcos) ou numa subpasta do livro (João)
+CACHE_DO_LIVRO = os.path.join(CACHE, LIVRO['pasta_do_cache'])
 
-# o texto de Marcos da Vulgata Clementina (Clementine Vulgate Project), para o léxico e para achar os começos de seção
-VULGATA_URL = 'https://raw.githubusercontent.com/BibleGet-I-O/Clementine-Vulgate/master/src/utf8/Mc.lat'
+# o texto do livro na Vulgata Clementina (Clementine Vulgate Project), para o léxico e para achar os começos de seção
+VULGATA_URL = 'https://raw.githubusercontent.com/BibleGet-I-O/Clementine-Vulgate/master/src/utf8/' + LIVRO['vulgata']
 
 
 def vulgata():
-    """o texto da Vulgata de Marcos, como baixado (fica no cache), e o mesmo texto com as ligaduras æ e œ reparadas:
+    """o texto do livro na Vulgata, como baixado (fica no cache), e o mesmo texto com as ligaduras æ e œ reparadas:
     o arquivo traz «œ» como o caractere de controle U+009C (e «Œ» como U+008C), herança de uma conversão de código"""
-    arq = os.path.join(CACHE, 'vulgata-Mc.lat')
+    arq = os.path.join(CACHE, 'vulgata-' + LIVRO['vulgata'])
     if not os.path.exists(arq):
         import urllib.request
         os.makedirs(CACHE, exist_ok=True)
@@ -35,6 +41,37 @@ def vulgata():
     with open(arq, encoding='utf-8') as f:
         bruto = f.read()
     return bruto, bruto.replace('\x9c', 'œ').replace('\x8c', 'Œ')
+
+# os livros da Vulgata Clementina, como estão no Clementine Vulgate Project: em João, a Vulgata inteira entra no
+# léxico da colação (é texto limpo, sem erros de OCR, e cobre o vocabulário bíblico citado pelos Padres)
+LIVROS_DA_VULGATA = ['Gn', 'Ex', 'Lv', 'Nm', 'Dt', 'Jos', 'Jdc', 'Rt', '1Rg', '2Rg', '3Rg', '4Rg', '1Par', '2Par', 'Esr',
+                     'Neh', 'Tob', 'Jdt', 'Est', 'Job', 'Ps', 'Pr', 'Ecl', 'Ct', 'Sap', 'Sir', 'Is', 'Jr', 'Lam', 'Bar',
+                     'Ez', 'Dn', 'Os', 'Joel', 'Am', 'Abd', 'Jon', 'Mch', 'Nah', 'Hab', 'Soph', 'Agg', 'Zach', 'Mal',
+                     '1Mcc', '2Mcc', 'Mt', 'Mc', 'Lc', 'Jo', 'Act', 'Rom', '1Cor', '2Cor', 'Gal', 'Eph', 'Phlp', 'Col',
+                     '1Thes', '2Thes', '1Tim', '2Tim', 'Tit', 'Phlm', 'Hbr', 'Jac', '1Ptr', '2Ptr', '1Jo', '2Jo', '3Jo',
+                     'Jud', 'Apc']
+
+
+def vulgata_inteira():
+    """o texto dos 73 livros da Vulgata Clementina, um depois do outro (cada livro fica no cache), com as ligaduras
+    reparadas"""
+    import urllib.request
+    pasta = os.path.join(CACHE, 'vulgata')
+    os.makedirs(pasta, exist_ok=True)
+    partes = []
+    for livro in LIVROS_DA_VULGATA:
+        arq = os.path.join(pasta, livro + '.lat')
+        if not os.path.exists(arq):
+            url = 'https://raw.githubusercontent.com/BibleGet-I-O/Clementine-Vulgate/master/src/utf8/' + livro + '.lat'
+            with urllib.request.urlopen(url, timeout=120) as r:
+                dados = r.read().decode('utf-8')
+            with open(arq, 'w', encoding='utf-8') as f:
+                f.write(dados)
+        with open(arq, encoding='utf-8') as f:
+            partes.append(f.read())
+    bruto = ''.join(partes)
+    return bruto, bruto.replace('\x9c', 'œ').replace('\x8c', 'Œ')
+
 
 NOTA = re.compile(r'^\W{0,2}\(\s*[\w&]{1,2}\s*[\)\]j]')          # «(1) Al. ...», com as variantes do OCR
 CHAMADA = re.compile(r'^\(\s*[\w&]{1,2}\s*\)([\.,:;»?!]*)$')       # «(1)» dentro do texto
@@ -150,7 +187,7 @@ def tirar_chamadas(palavras):
 # ---------- OCR novo de Parma (TSV do Tesseract, com a posição das palavras) ----------
 
 def linhas_da_imagem(n):
-    arq = os.path.join(CACHE, 'parma-tsv', f'l{n}.tsv')
+    arq = os.path.join(CACHE_DO_LIVRO, 'parma-tsv', f'l{n}.tsv')
     with open(arq, encoding='utf-8') as f:
         rows = list(csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE))
     W, H = int(rows[0]['width']), int(rows[0]['height'])
@@ -348,7 +385,7 @@ def parma_tesseract(imagens):
     palavras = []
     nlin = 0
     for n in imagens:
-        arq = os.path.join(CACHE, 'parma-tsv', f'l{n}.tsv')
+        arq = os.path.join(CACHE_DO_LIVRO, 'parma-tsv', f'l{n}.tsv')
         if not os.path.exists(arq):
             continue
         W, H, linhas = linhas_da_imagem(n)

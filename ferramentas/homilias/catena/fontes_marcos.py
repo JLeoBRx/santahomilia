@@ -14,9 +14,14 @@ cache, porque servem só para recortar as imagens na conferência das dúvidas.
 
 Uso:
   python3 fontes_marcos.py baixar        # os três OCRs do archive.org (parte de Marcos) e a Vulgata (só no cache)
-  python3 fontes_marcos.py tesseract     # o OCR novo das imagens 351 a 460 de Parma
+  python3 fontes_marcos.py tesseract     # o OCR novo das imagens de Parma (351 a 460, em Marcos)
+  python3 fontes_marcos.py vulgata       # registra a Vulgata do livro (em João, também a Vulgata inteira)
   python3 fontes_marcos.py conferir      # confere os arquivos guardados com fontes.json
 O cache fica em $CATENA_CACHE ou, sem ela, numa pasta catena-aurea dentro da pasta temporária do sistema.
+
+Os mesmos comandos servem a João (fontes_joao.py), com os dados de livros.py: duas leituras do archive.org (Parma,
+tomo 12, e Vivès, tomo 17), a parte de João (do título «Super Joannis Evangelium» ao fim do capítulo 21) e o OCR
+novo das imagens de João em Parma; o cache das imagens de João fica numa subpasta joao.
 """
 import hashlib
 import html
@@ -28,21 +33,19 @@ import sys
 import tempfile
 import urllib.request
 
+from livros import LIVRO, NOME
+
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.abspath(os.path.join(AQUI, '..', '..', '..'))
-M = os.path.join(RAIZ, 'dados', 'homilias', 'catena-aurea', 'marcos')
+M = os.path.join(RAIZ, 'dados', 'homilias', 'catena-aurea', LIVRO['pasta'])
 F = os.path.join(M, 'fontes')
 CACHE = os.environ.get('CATENA_CACHE') or os.path.join(tempfile.gettempdir(), 'catena-aurea')
+CACHE_DO_LIVRO = os.path.join(CACHE, LIVRO['pasta_do_cache'])
 REGISTRO = os.path.join(F, 'fontes.json')
 
-ARCHIVE = {
-    'parma-archive': {'id': 'sanctithomaeaqui11thom', 'edicao': 'Parma, Fiaccadori, tomo 11 (série de 1852–1873)'},
-    'vives': {'id': 'doctorisangelici16thom', 'edicao': 'Paris, Vivès, 1871, tomo 16'},
-    'turim': {'id': 'catenaaureainqua0000stho', 'edicao': 'Turim, Marietti, 1902, volume 1'},
-}
-# Imagens de Parma com Marcos: 352 (prefácio, p. 336) a 455 (Mc 16, p. 439); com margem dos dois lados.
-IMAGENS = range(351, 461)
-DESLOCAMENTO_PARMA = 16  # imagem n = página impressa n - 16 (conferido nas imagens 300, 356, 357, 362 e 368)
+ARCHIVE = LIVRO['archive']
+IMAGENS = LIVRO['imagens']
+DESLOCAMENTO_PARMA = LIVRO['deslocamento']
 
 
 def sha(texto):
@@ -54,8 +57,7 @@ def baixar_ocr(ident):
     arq = os.path.join(CACHE, ident + '_djvu.txt')
     if not os.path.exists(arq):
         url = f'https://archive.org/stream/{ident}/{ident}_djvu.txt'
-        with urllib.request.urlopen(url, timeout=300) as r:
-            s = r.read().decode('utf-8', 'replace')
+        s = baixar_url(url).decode('utf-8', 'replace')
         m = re.search(r'<pre[^>]*>(.*?)</pre>', s, re.S)
         if not m:
             raise SystemExit(f'sem o texto do OCR em {url}')
@@ -65,21 +67,38 @@ def baixar_ocr(ident):
         return f.read()
 
 
+def baixar_url(url, destino=None, tentativas=7):
+    """o conteúdo da URL (ou gravado em destino); a conexão às vezes cai no meio da transferência: tenta de novo"""
+    import time
+    for k in range(tentativas):
+        try:
+            if destino:
+                urllib.request.urlretrieve(url, destino)
+                return None
+            with urllib.request.urlopen(url, timeout=300) as r:
+                return r.read()
+        except OSError:
+            if k == tentativas - 1:
+                raise
+            time.sleep(min(2 ** (k + 1), 60))
+
+
 def limites(chave, linhas):
-    """(primeira, última) linha (base 0, inclusive) da parte de Marcos: da epístola dedicatória a Aníbal até o fim
-    do capítulo 16, antes do que vem depois no volume (explicit, índice)."""
+    """(primeira, última) linha (base 0, inclusive) da parte do livro. Marcos: da epístola dedicatória a Aníbal até o
+    fim do capítulo 16; João: do título «Super Joannis Evangelium» até o fim do capítulo 21; nos dois, antes do que
+    vem depois no volume (explicit, índice)."""
     n = len(linhas)
-    saud = [i for i, l in enumerate(linhas) if i > n * 0.5 and re.search(r'Hannibald', l)]
+    saud = [i for i, l in enumerate(linhas) if i > n * 0.5 and re.search(LIVRO['inicio_no_ocr'], l)]
     if not saud:
-        raise SystemExit(f'{chave}: saudação a Aníbal não encontrada')
+        raise SystemExit(f'{chave}: começo de {LIVRO["nome"]} não encontrado')
     ini = saud[0]
     for j in range(ini, max(ini - 40, 0), -1):
-        if re.search(r'EPISTOLA\s+DEDICATORIA', linhas[j]):
+        if LIVRO['titulo_antes_do_inicio'] and re.search(LIVRO['titulo_antes_do_inicio'], linhas[j]):
             ini = j
             break
     fim = n - 1
     for j in range(ini, n):
-        if re.search(r'EXPLICIT\s+VOLUMEN|^\s*INDEX\s*$', linhas[j]):
+        if re.search(LIVRO['fim_no_ocr'], linhas[j]):
             fim = j - 1
             break
     return ini, fim
@@ -108,7 +127,7 @@ def baixar():
 def tesseract():
     pasta = os.path.join(F, 'parma-tesseract')
     os.makedirs(pasta, exist_ok=True)
-    tsv = os.path.join(CACHE, 'parma-tsv')
+    tsv = os.path.join(CACHE_DO_LIVRO, 'parma-tsv')
     os.makedirs(tsv, exist_ok=True)
     reg = ler_registro()
     versao = subprocess.run(['tesseract', '--version'], capture_output=True, text=True).stdout.split('\n')[0]
@@ -117,7 +136,7 @@ def tesseract():
         if not os.path.exists(base + '.tsv'):
             img = base + '.jpg'
             url = f"https://iiif.archive.org/iiif/{ARCHIVE['parma-archive']['id']}${n}/full/full/0/default.jpg"
-            urllib.request.urlretrieve(url, img)
+            baixar_url(url, img)
             subprocess.run(['tesseract', img, base, '-l', 'lat', '--psm', '3', 'txt', 'tsv'], capture_output=True)
             os.remove(img)
         with open(base + '.txt', encoding='utf-8') as f:
@@ -138,8 +157,9 @@ def ler_registro():
     if os.path.exists(REGISTRO):
         with open(REGISTRO, encoding='utf-8') as f:
             return json.load(f)
-    return {'_leia': 'Procedência das fontes do texto latino de trabalho de Marcos (Etapa 1). Gerado por '
-                     'ferramentas/homilias/catena/fontes_marcos.py; não editar à mão.',
+    comando = 'fontes_marcos.py' if NOME == 'marcos' else f'fontes_{NOME}.py (com fontes_marcos.py)'
+    return {'_leia': f'Procedência das fontes do texto latino de trabalho de {LIVRO["nome"]} (Etapa 1). Gerado por '
+                     f'ferramentas/homilias/catena/{comando}; não editar à mão.',
             'archive': {}, 'tesseract': {}}
 
 
@@ -153,9 +173,18 @@ def registrar_vulgata():
     import leitura as L
     bruto, _ = L.vulgata()
     reg = ler_registro()
-    reg['vulgata'] = {'origem': L.VULGATA_URL, 'texto': 'Vulgata Clementina, Marcos (Clementine Vulgate Project)',
+    reg['vulgata'] = {'origem': L.VULGATA_URL, 'texto': f'Vulgata Clementina, {LIVRO["nome"]} (Clementine Vulgate Project)',
                       'uso': 'léxico da colação e começo das seções do Evangelho; não entra no texto da Catena',
                       'guardada': 'só no cache, não no repositório', 'sha256': sha(bruto)}
+    if LIVRO['outras_edicoes'] == ('vives',):
+        # João: a Vulgata inteira entra no léxico da colação (Turim não tem João)
+        inteira, _ = L.vulgata_inteira()
+        reg['vulgata_inteira'] = {
+            'origem': 'https://raw.githubusercontent.com/BibleGet-I-O/Clementine-Vulgate/master/src/utf8/',
+            'livros': ' '.join(L.LIVROS_DA_VULGATA),
+            'texto': 'Vulgata Clementina, os 73 livros (Clementine Vulgate Project)',
+            'uso': 'léxico da colação de João (formas latinas sem erros de OCR); não entra no texto da Catena',
+            'guardada': 'só no cache, não no repositório', 'sha256': sha(inteira)}
     gravar_registro(reg)
 
 
@@ -166,6 +195,10 @@ def conferir():
         import leitura as L
         if sha(L.vulgata()[0]) != reg['vulgata']['sha256']:
             print('diferente: a Vulgata do cache'); erros += 1
+    if 'vulgata_inteira' in reg:
+        import leitura as L
+        if sha(L.vulgata_inteira()[0]) != reg['vulgata_inteira']['sha256']:
+            print('diferente: a Vulgata inteira do cache'); erros += 1
     for chave, a in reg['archive'].items():
         with open(os.path.join(M, a['arquivo']), encoding='utf-8') as f:
             if sha(f.read()) != a['sha256_do_arquivo']:
@@ -185,6 +218,8 @@ if __name__ == '__main__':
         registrar_vulgata()
     elif cmd == 'tesseract':
         tesseract()
+    elif cmd == 'vulgata':
+        registrar_vulgata()
     elif cmd == 'conferir':
         sys.exit(1 if conferir() else 0)
     else:
