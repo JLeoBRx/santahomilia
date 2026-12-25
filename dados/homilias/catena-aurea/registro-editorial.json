@@ -395,6 +395,26 @@
    "pendente_do_responsavel": "Depois de Marcos, pela D7, João começa pela Etapa 0 (levantamento), com autorização do responsável."
   }
  },
+ "joao": {
+  "_leia": "Registro da Catena sobre João, o segundo livro (decisão D7). As etapas de Marcos ficam em «etapas», acima, como foram registradas; as de João ficam aqui, com o mesmo processo.",
+  "titulo": "Catena sobre o Evangelho segundo João",
+  "pasta": "joao/",
+  "etapas": {
+   "etapa_0": {
+    "titulo": "Inventário de João e plano da Etapa 1",
+    "estado": "em andamento",
+    "autorizacao": "«Autorizar João Etapa 0», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Autoriza começar a Etapa 0 (levantamento) da Catena de João?», depois da publicação de Marcos e da correção do índice das leituras.",
+    "tarefas": [
+     {
+      "id": "0-01",
+      "titulo": "Registrar a autorização e abrir os registros de João",
+      "estado": "concluída",
+      "resultado": "Autorização registrada; chave «joao» criada neste registro, sem mudar os registros de Marcos; pasta joao/ prevista no LEIA-ME."
+     }
+    ]
+   }
+  }
+ },
  "observacoes_fora_do_escopo": [
   {
    "id": "O1",

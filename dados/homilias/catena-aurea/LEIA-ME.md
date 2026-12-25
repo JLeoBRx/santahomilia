@@ -4,6 +4,8 @@ Comentário contínuo aos quatro Evangelhos, feito de trechos dos Padres,
 compilado por Santo Tomás de Aquino. **Marcos está publicado no site** desde
 25/12/2026, com autorização expressa do responsável. O trabalho começou por
 Marcos, como piloto, com aprovação do responsável em 23/12/2026.
+O segundo livro é João (decisão D7): a Etapa 0 (levantamento) foi autorizada
+pelo responsável em 25/12/2026, e os arquivos ficam em `joao/`.
 
 | Arquivo | O que é |
 |---|---|
