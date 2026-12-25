@@ -202,6 +202,20 @@ incompleto («Marc. 4, cap.») fica incompleto.
 | non mul. remote a fine | não muito longe do fim |
 | a medio illius | a partir do meio dele |
 | in fine Comm. | no fim do Comentário |
+| aliq. a princ. | um tanto depois do início |
+| paulo post princ. | pouco depois do início |
+| non procul a princ., non remote a princ. | não longe do início |
+| non mul. remote a princ. | não muito longe do início |
+| parum ante finem, paulo ante finem | pouco antes do fim |
+| med. Comm. | no meio do Comentário |
+| circ. med., cir. med. | perto do meio |
+| Comment. in cap. N; Comment. ad N cap. Marc. | Comentário ao cap. N; Comentário ao cap. N de Marcos |
+| super iisdem verbis | sobre as mesmas palavras |
+| in serm. Pass., in ser. de Pass. | no sermão da Paixão |
+| ser. N de Passione Domini | sermão N sobre a Paixão do Senhor |
+| tract. N | tratado N |
+| ad plebem Hippon. | ao povo de Hipona |
+| ad Hesychium (epist. N) | a Hesíquio (carta N) |
 
 O lema citado na indicação traduz-se como no Evangelho, mas fica como a edição
 o dá, ainda quando o abrevia ou o altera («super Cujus sum dignus» → «sobre: Do

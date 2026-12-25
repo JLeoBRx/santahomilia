@@ -1,6 +1,6 @@
 {
  "segmentacao": {
-  "registradas": 25,
+  "registradas": 26,
   "aplicadas": [
    "S01",
    "S02",
@@ -26,11 +26,12 @@
    "S22",
    "S23",
    "S24",
-   "S25"
+   "S25",
+   "S26"
   ]
  },
  "palavras_repostas": {
-  "registradas": 23,
+  "registradas": 25,
   "aplicadas": [
    "P01",
    "P02",
@@ -54,18 +55,20 @@
    "P20",
    "P21",
    "P22",
-   "P23"
+   "P23",
+   "P24",
+   "P25"
   ]
  },
  "estatisticas": {
   "so_a_base": 840,
-  "decisao": 1711,
-  "pontuacao": 2771,
-  "unanime": 75485,
-  "maioria": 15548,
-  "lexico": 251,
+  "decisao": 1768,
+  "pontuacao": 2762,
+  "unanime": 75471,
+  "maioria": 15519,
+  "lexico": 247,
   "autor": 1408,
-  "parma_no_empate": 39,
+  "parma_no_empate": 38,
   "acrescentada": 6,
   "duvida": 34,
   "virgula": 114,
@@ -78,8 +81,8 @@
   "tirada": 478
  },
  "decisoes": {
-  "registradas": 1711,
-  "aplicadas": 1711,
+  "registradas": 1768,
+  "aplicadas": 1768,
   "sem_lugar": []
  },
  "duvidas_pendentes": 0,
@@ -410,17 +413,6 @@
    "regra": "parma_no_empate",
    "capitulo": 10,
    "pagina": 402
-  },
-  {
-   "chave": "l421:417:2557",
-   "texto": "eum",
-   "outras": {
-    "vives": "eam,",
-    "turim": "eam,"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 11,
-   "pagina": 405
   },
   {
    "chave": "l436:1183:2746",

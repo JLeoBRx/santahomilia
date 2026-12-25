@@ -78,14 +78,14 @@ Sequitur: Quod habuit, idest quod potuit, hoc fecit: praevenit ungere corpus meu
 Quasi diceret: Vos putatis perditionem esse unguenti officium sepulturae est.
 
 @trecho Theophylactus | (ibid.)
-Praevenit enim, quasi a Deo ducta, ungere corpus meum, in signum sepulturae; in quo proditorem confundit, ac si ei diceret: Qua conscientia mulierem confundis, quae in sepulturam corpus meum ungit; teipsum vero non confundis, qui me in mortem trades? Prophetizat autem Dominus consequenter duas prophetias: scilicet quod Evangehum praedicabitur in universo mundo, et quod opus mulieris laudabitur: unde sequitur: Amen dico vobis: ubicumque praedicatum fuerit etc.
+Praevenit enim, quasi a Deo ducta, ungere corpus meum, in signum sepulturae; in quo proditorem confundit, ac si ei diceret: Qua conscientia mulierem confundis, quae in sepulturam corpus meum ungit; teipsum vero non confundis, qui me in mortem trades? Prophetizat autem Dominus consequenter duas prophetias: scilicet quod Evangelium praedicabitur in universo mundo, et quod opus mulieris laudabitur: unde sequitur: Amen dico vobis: ubicumque praedicatum fuerit etc.
 
 @trecho Beda | (super Ubicumque fuerit praedicatum Evangelium).
 Notandum autem, quod sicut Maria gloriam adepta est in toto orbe de obsequio quod Domino exhibuit: ita e converso ille qui obsequio ejus detrahere non timuit, longe lateque infamatus est: sed Dominus bonum laude digna remunerans, futuras impii contumelias tacendo praeteriit.
 
 @secao 3 | Vulgata Mc 14,10-11 | atual Mc 14,10-11 | Parma p. 419 (Evangelho), p. 421–422 (comentário)
 @evangelho
-kt Judas Iscariotes unus de duodecim abiit ad summos sacerdotes, ut proderet eum illis: qui audientes gavisi sunt, et promiserunt ei pecuniam se daturos. Et quaerebat quomodo illum opportune traderet. 4
+Et Judas Iscariotes unus de duodecim abiit ad summos sacerdotes, ut proderet eum illis: qui audientes gavisi sunt, et promiserunt ei pecuniam se daturos. Et quaerebat quomodo illum opportune traderet.
 
 @trecho Beda | (super Judas Iscariotes).
 Infelix Judas damnum quod ex effusione unguenti fecisse credebat, vult magistri pretio compensare: unde dicitur: Et Judas Iscariotes unus de duodecim abiit ad summos sacerdotos, ut proderet eum illis.
@@ -97,7 +97,7 @@ Quid mihi ejus patriam dicis? Utinam ipsum quoque nescire licuisset. Sed alter e
 Unus tamen erat de duodecim numero, non unus merito; unus corpore, non unus animo. Abiit autem ad principes postquam exiit, et intravit in eum satanas: unumquodque animal ad simile sibi jungitur.
 
 @trecho Beda | (super Judas Iscariotes).
-Quod autem dixit, Abiit?, ostendit eum non a principibus invitatum, non ulla necessitate constrictum; sed sponte propria sceleratae mentis inisse consilium.
+Quod autem dixit, Abiit, ostendit eum non a principibus invitatum, non ulla necessitate constrictum; sed sponte propria sceleratae mentis inisse consilium.
 
 @trecho Theophylactus | (super Ut traderet illum eis).
 Dicit autem, Ut proderet eum illis; idest, ut annuntiaret illis quando solus existeret. Timebant autem in eum irruere quando docebat propter turbam.
@@ -109,7 +109,7 @@ Promittit autem se tradere, ut magister ejus diabolus ante dicebat Luc. 4, «Tib
 O dementiam, immo cupiditatem proditoris! Cuncta enim mala cupiditas procreavit: nam cupiditas animas retinet, et omnibus nodis alligatas constringit, et rerum oblivionem imponit, et alienationem mentis ostendit. Ab hac Judas cupiditatis insania, conversationis, mensae, discipulatus, admonitionis, suasionis oblitus est: nam sequitur: Et quaerebat quomodo eum opportune traderet.
 
 @trecho Hieronymus
-Sed opportunitas doli nunquam invenitur, ut non vindicetur hic aut illie.
+Sed opportunitas doli nunquam invenitur, ut non vindicetur hic aut illic.
 
 @trecho Beda | (super Qui audientes gavisi sunt).
 Multi hodie scelus Judae, quod Dominum ac Magistrum Deumque suum pecunia vendiderit, velut immane et nefarium exhorrent, nec tamen cavent: nam cum pro muneribus, caritatis et veritatis jura spernunt, Deum, qui est caritas et veritas, produnt.
@@ -143,7 +143,7 @@ Marcus lagenam dicit, quam Lucas amphoram: ille vasis genus, iste modum signific
 Indicium autem praesentiae divinitatis est quod cum discipulis loquens, quid alibi futurum sit novit: unde sequitur: Et abierunt discipuli ejus, et venerunt in civitatem, et invenerunt sicut dixit illis, et paraverunt pascha.
 
 @trecho Chrysostomus | in serm. de Pass.
-Non illud quod nostrum, sed interim Judaeorum; illud autem quod nostrum est non solum constituit, sed ipse factus est pascha. Sed et cur illud manducavit? Quia «factus est sub lege, ut eos qui sub lege erant redimeret» (Galat. 4), et ipse legi requiem daret: et ut nemo dicat quod ideo eam evacuaverit quia eam implere, ut molestam et arduam, non valuit, jpse prius eam complevit, et sic fecit eum requiescere.
+Non illud quod nostrum, sed interim Judaeorum; illud autem quod nostrum est non solum constituit, sed ipse factus est pascha. Sed et cur illud manducavit? Quia «factus est sub lege, ut eos qui sub lege erant redimeret» (Galat. 4), et ipse legi requiem daret: et ut nemo dicat quod ideo eam evacuaverit quia eam implere, ut molestam et arduam, non valuit, ipse prius eam complevit, et sic fecit eum requiescere.
 
 @trecho Hieronymus
 Mystice autem civitas Ecclesia est, quae muro fidei cingitur: homo occurrens populus primitivus est; amphora aquae lex litterae.
@@ -177,7 +177,7 @@ Ubi patet quod non aperte eum omnibus publicabat, ne impudentiorem eum faceret: 
 Sed quomodo discumbentes coenabant, cum lex praeciperet quod stantes electi deberent pascha comedere? Probabile autem est prius eos adimplesse pascha legale, deinde discubuisse, incipiente eo proprium tradere pascha.
 
 @trecho Hieronymus | (super Vespere autem).
-Vespera autem diei, vesperam indicat mundi: circa undecimam namque horam veniunt novissimi, qui primi denarium aeternae vitae accipiunt. Omnes igitur discipuli tanguntur a Domino; ut fiat harmonia citharae, omnes nervi bene suspensi consona voce respondent; nam sequitur: At illi coeperunt contristrari, et dicere ei singillatim: Numquid ego? Unus autem remissus, et pecuniae amore madefactus, dixit. «Numquid ego sum, Rabbi?» sicut in Matthaeo legitur cap. 27.
+Vespera autem diei, vesperam indicat mundi: circa undecimam namque horam veniunt novissimi, qui primi denarium aeternae vitae accipiunt. Omnes igitur discipuli tanguntur a Domino; ut fiat harmonia citharae, omnes nervi bene suspensi consona voce respondent; nam sequitur: At illi coeperunt contristari, et dicere ei singillatim: Numquid ego? Unus autem remissus, et pecuniae amore madefactus, dixit. «Numquid ego sum, Rabbi?» sicut in Matthaeo legitur cap. 27.
 
 @trecho Theophylactus | (super Coeperunt esse moesti)
 Coeperunt autem alii discipuli contristari propter Domini verbum: nam etsi extra hanc existerent passionem, magis tamen credunt illi qui omnium novit corda, quam sibi.
@@ -332,7 +332,7 @@ In quo vera promittitur resurrectio, ut spes non extinguatur. Sequitur: Petrus a
 Et Petrus ergo de ardore fidei promittebat, et Salvator quasi Deus futura noverat: unde sequitur: Et ait illi Jesus: Amen dico tibi, quia tu hodie in nocte hac, priusquam gallus vocem bis dederit, ter me es negaturus.
 
 @trecho Augustinus | de cons. Evang. (lib. cap. 2).
-Cum omnes Evangelistae dicant praedixisse Dominum quod eum Petrus esset negaturus antequam gallus cantaret; Marcus hoc solum narravit expressius: unde nonnullis videtur non congruere ceteris, quia parum attendunt. Tota enim Petri negatio trina est: quae si tota post primum galli cantum inciperet, falsum dixisse viderentur tres alii Evangelistae: quod scilicet antequam gallus cantaret, ter eum esset negaturus. Rursus si totam trinam negationem ante peregisset quam cantare gallus inciperet, superfluo dixisset Marcus ex persona Domini: Priusquam gallus bis vocem dederit, ter me negaturuss es. Sed quia ante primum galli cantum coepta est illa trina negatio, attenderunt illi tres non quando eam completurus esset Petrus, sed quanta futura esset, Idest trina, et quando coeptura, idest ante galli cantum: quamquam in animo ejus et ante primum galli cantum tota concepta est. Marcus autem de ipsarum vocum intervallo planius elocutus est.
+Cum omnes Evangelistae dicant praedixisse Dominum quod eum Petrus esset negaturus antequam gallus cantaret; Marcus hoc solum narravit expressius: unde nonnullis videtur non congruere ceteris, quia parum attendunt. Tota enim Petri negatio trina est: quae si tota post primum galli cantum inciperet, falsum dixisse viderentur tres alii Evangelistae: quod scilicet antequam gallus cantaret, ter eum esset negaturus. Rursus si totam trinam negationem ante peregisset quam cantare gallus inciperet, superfluo dixisset Marcus ex persona Domini: Priusquam gallus bis vocem dederit, ter me negaturuss es. Sed quia ante primum galli cantum coepta est illa trina negatio, attenderunt illi tres non quando eam completurus esset Petrus, sed quanta futura esset, idest trina, et quando coeptura, idest ante galli cantum: quamquam in animo ejus et ante primum galli cantum tota concepta est. Marcus autem de ipsarum vocum intervallo planius elocutus est.
 
 @trecho Theophylactus | (Marc. 14, cir. med. Comment.).
 Quod sic intelligitur. Petrus semel negavit; deinde gallus cantavit; negante vero eo duabus aliis negationibus, tunc gallus secundo vocem emisit.
@@ -341,14 +341,14 @@ Quod sic intelligitur. Petrus semel negavit; deinde gallus cantavit; negante ver
 Gallus lucis nuntius quis est nisi Spiritus sanctus? cujus voce in prophetia et in Apostolis nos de trina negatione excitamur ad amarissimos post lapsum fletus, qui male cogitavimus de Deo, et male locuti sumus ad proximos, et male fecimus ad nosmetipsos.
 
 @trecho Beda | (super Et si omnes scandalizati fuerint).
-Fides autem Apostoli Petri et ardens affectus ad Dominum consequenter ostenditur: sequitur enim: At ille amplius. loquebatur: Et si oportuoerit me simul commori tibi, non te negabo.
+Fides autem Apostoli Petri et ardens affectus ad Dominum consequenter ostenditur: sequitur enim: At ille amplius loquebatur: Et si oportuerit me simul commori tibi, non te negabo.
 
 @trecho Theophylactus | (ubi supra).
 Fervorem etiam intrepidum et alii discipuli ostenderunt: nam sequitur: Similiter autem et omnes dicebant: sed tamen resistebant veritati, quam Christus praedixerat.
 
 @secao 8 | Vulgata Mc 14,32-42 | atual Mc 14,32-42 | Parma p. 419 (Evangelho), p. 425–426 (comentário)
 @evangelho
-Et veniunt in praedium, cui nomen Gethsemani; et ait discipulis suis: Sedete hic donec orem. Et assumit Petrum et Jacobum et Joannem secum; et coepit pavere et laederet Et ait illis: Tristis est anima mea usque ad mortem. Sustinete hic et vigilate. Et cum processisset paululum, procidi super terram, et orabat, ut si fieri posset, transiret ab eo hora: et dixit: Abba Pater, omnia tibi possibilia sunt: transfer calicem hunc a me. Sed non quod ego volo, sed quod tu. Et venit, et invenit eos dormientes; et ait Petro: Simon, dormis? Non potuistis una hora vigilare mecum? Vigilate et orate, ut non intretis in tentationem. Spiritus quidem promptus est, caro autem infirma. Et iterum abiens oravit, eumdem sermonem dicens. Et reversus denuo, invenit eos dormientes: erant enim oculi eorum gravati, et ignorabant quid responderent ei. Et venit tertio, et ait illis: Dormite jam et requiescite. Sufficit. Venit hora, ecce Filius hominis tradetur in manus peccatorum. Surgite, eamus. Ecce qui me tradet prope est.
+Et veniunt in praedium, cui nomen Gethsemani; et ait discipulis suis: Sedete hic donec orem. Et assumit Petrum et Jacobum et Joannem secum; et coepit pavere et taederet Et ait illis: Tristis est anima mea usque ad mortem. Sustinete hic et vigilate. Et cum processisset paululum, procidi super terram, et orabat, ut si fieri posset, transiret ab eo hora: et dixit: Abba Pater, omnia tibi possibilia sunt: transfer calicem hunc a me. Sed non quod ego volo, sed quod tu. Et venit, et invenit eos dormientes; et ait Petro: Simon, dormis? Non potuistis una hora vigilare mecum? Vigilate et orate, ut non intretis in tentationem. Spiritus quidem promptus est, caro autem infirma. Et iterum abiens oravit, eumdem sermonem dicens. Et reversus denuo, invenit eos dormientes: erant enim oculi eorum gravati, et ignorabant quid responderent ei. Et venit tertio, et ait illis: Dormite jam et requiescite. Sufficit. Venit hora, ecce Filius hominis tradetur in manus peccatorum. Surgite, eamus. Ecce qui me tradet prope est.
 
 @trecho Glossa
 Postquam Dominus scandalum discipulorum praedixerat, nunc Evangelista narrat de oratione ipsius, in qua pro discipulis creditur orasse: et primo describens locum orationis, dicit: Et veniunt in praedium cui nomen Gethsemani.
@@ -378,19 +378,19 @@ Sequitur: Sustinete hic, et vigilate.
 Non a somno dormitionis prohibet, cujus tempus non erat imminente discrimine, sed a somno infidelitatis et torpore mentis. Paulum autem procedens ruit in faciem suam, et humilitatem mentis habitu carnis ostendit: unde sequitur: Et cum processisset paululum, procidit super terram, et orabat ut, si fieri posset, transiret ab eo hora.
 
 @trecho Augustinus | de cons. Evang. (lib. 3, cap. 4, a med.)
-Non dixit, Si facere posset, sed Si fieri posset; fieri enim potest quod ille voluerit. Sic itaque dictum est, Si fieri potest, ac si diceretur. Si vellet. Et ne quis putaret eum Patris minuisse potestatem, manifestavit quo intellectu accipiendum sit quod dictum est: nam sequitur: Et dixit: Abba Pater, omnia tibi possibilia sunt: in quo salis ostendit non ex impossibilitate, sed ex voluntate Patris dictum esse, Si fieri potest. Quod autem Marcus non solum Pater, sed Abba Pater eum dixisse commemorat; hoc est Abba hebraice, quod latine Pater. Et fortasse Dominus propter aliquod sacramentum utrumque dixit, volens ostendere se illam tristis personam in persona sui corporis, idest Ecclesiae, suscepisse, cui factus est angularis lapis, venientibus ad eum partim ex Hebraeis, ad quos pertinet quod ait Abba, partim ex Gentibus, ad quos pertinet quod ait Pater.
+Non dixit, Si facere posset, sed Si fieri posset; fieri enim potest quod ille voluerit. Sic itaque dictum est, Si fieri potest, ac si diceretur. Si vellet. Et ne quis putaret eum Patris minuisse potestatem, manifestavit quo intellectu accipiendum sit quod dictum est: nam sequitur: Et dixit: Abba Pater, omnia tibi possibilia sunt: in quo satis ostendit non ex impossibilitate, sed ex voluntate Patris dictum esse, Si fieri potest. Quod autem Marcus non solum Pater, sed Abba Pater eum dixisse commemorat; hoc est Abba hebraice, quod latine Pater. Et fortasse Dominus propter aliquod sacramentum utrumque dixit, volens ostendere se illam tristis personam in persona sui corporis, idest Ecclesiae, suscepisse, cui factus est angularis lapis, venientibus ad eum partim ex Hebraeis, ad quos pertinet quod ait Abba, partim ex Gentibus, ad quos pertinet quod ait Pater.
 
 @trecho Beda | (super Non sicut ego volo).
-Orat autem transire calicem, ut ostendat vere quod homo erat: unde subdit: Transfer calicem hunc a me. Reminiscens autem et propter quid missus est, perficit dispensationem ad quam missus est, et clamat: Sed non quod ego volo, sed quod tu; quasi dicat: SI moritur mors me non moriente secundum carnem, transeat calix; verum, quia non aliter hoc fiet, non quod ego volo, sed quod tu. Multi adhuc contristantur futura morte, sed habeant rectum cor, vitent mortem quam possunt; sed si non possunt, dicant id quod propter nos Dominus dixit.
+Orat autem transire calicem, ut ostendat vere quod homo erat: unde subdit: Transfer calicem hunc a me. Reminiscens autem et propter quid missus est, perficit dispensationem ad quam missus est, et clamat: Sed non quod ego volo, sed quod tu; quasi dicat: Si moritur mors me non moriente secundum carnem, transeat calix; verum, quia non aliter hoc fiet, non quod ego volo, sed quod tu. Multi adhuc contristantur futura morte, sed habeant rectum cor, vitent mortem quam possunt; sed si non possunt, dicant id quod propter nos Dominus dixit.
 
 @trecho Hieronymus | (Marc. 14, super illud Si possibile est).
-Ex quo etiam usque in finem non cessat nos docere patribus obedire et voluntatem eorum voluntati nostrae praeponere. Sequitur: Et venit, et invenit eos dormientes. Sicut enim dormiunt mente, sic et corpore. Post orationem autem Dominus veniens, et videns discipulos dormientes, Petrum solum increpat: unde sequitur: Et ait Petro Simon, dormis? Non potuisti una hora vigilare mecum? quasi dicat: Qui una hora non potuisti mecum vigilare, quomodo mortem spernes tu qui spondes mori mecum?
+Ex quo etiam usque in finem non cessat nos docere patribus obedire et voluntatem eorum voluntati nostrae praeponere. Sequitur: Et venit, et invenit eos dormientes. Sicut enim dormiunt mente, sic et corpore. Post orationem autem Dominus veniens, et videns discipulos dormientes, Petrum solum increpat: unde sequitur: Et ait Petro: Simon, dormis? Non potuisti una hora vigilare mecum? quasi dicat: Qui una hora non potuisti mecum vigilare, quomodo mortem spernes tu qui spondes mori mecum?
 
 @ligacao
 Sequitur: Vigilate et orate, ut non intretis in tentationem, scilicet negandi me.
 
 @trecho Beda | (super Orate ut non intretis in tentationem).
-Non ait, Orate ne tentemini, quia impossibile est humanam animam. non tentari; sed ne intretis in tentationem; hoc est, ne vos tentatio superet.
+Non ait, Orate ne tentemini, quia impossibile est humanam animam non tentari; sed ne intretis in tentationem; hoc est, ne vos tentatio superet.
 
 @trecho Hieronymus | (super Vigilate et orate).
 In tentationem autem intrare dicitur qui orare negligit.
@@ -485,13 +485,13 @@ Vel hoc de Joanne dicitur, qui, etsi post, ut verba Redemptoris audiret, ad cruc
 Et adduxerunt Jesum ad summum sacerdotem, et convenerunt omnes sacerdotes et scribae et seniores. Petrus autem a longe secutus est eum usque intro in atrium summi sacerdotis, et sedebat cum ministris ad ignem, et calefaciebat se. Summi vero sacerdotes et omne concilium quaerebant adversus Jesum testimonium, ut eum morti traderent; nec inveniebant. Multi autem testimonium falsum dicebant adversus eum, et convenientia testimonia non erant. Et quidam surgentes, falsum testimonium ferebant adversus eum, dicentes: Quoniam nos audivimus eum dicentem: Ego dissolvam templum hoc manufactum, et post triduum aliud non manufactum aedificabo. Et non erat conveniens testimonium illorum.
 
 @trecho Glossa
-Narraverat Evangelista superius, quomodo Dominus a ministris sacerdotum fuerat captus; nunc narrare incipit quomodo in domo principis sacerdotum morti adjudicatus fuit: unde dicitur: Et adduxerunt Jesum ad. summum sacerdotem.
+Narraverat Evangelista superius, quomodo Dominus a ministris sacerdotum fuerat captus; nunc narrare incipit quomodo in domo principis sacerdotum morti adjudicatus fuit: unde dicitur: Et adduxerunt Jesum ad summum sacerdotem.
 
 @trecho Beda | (super Et adduxerunt Jesum).
 Summum sacerdotem significat Caipham, qui, sicut Joannes scribit, erat pontifex anni illius; de quo testatur Josephus, quod pontificatum sibi emerit a Principe Romano.
 
 @ligacao
-Sequitur: Et convenerunt in unum omnes sacerdotes et scribae et. seniores.
+Sequitur: Et convenerunt in unum omnes sacerdotes et scribae et seniores.
 
 @trecho Hieronymus | (super Adolescens quidam).
 Tunc facta est congregatio taurorum in vaccis populorum. Sequitur: Petrus autem a longe sequebatur eum usque intro in atrium summi sacerdotis. Timor eum retrahit, sed caritas trahit.
@@ -534,7 +534,7 @@ Quanto Jesus tacebat ad indignos responsione sua falsos testes et sacerdotes imp
 Sed ipse Deus et Salvator noster, qui mundo salutem contulit, et humano generi sua pietate subvenit, sicut ovis ad occisionem sine voce ducitur, et obmutuit, et siluit a bonis: unde sequitur: Ille autem tacebat, et nihil respondit. Taciturnitas Christi apologiam idest excusationem Adae absolvit.
 
 @trecho Theophylactus | (super Ille tacebat).
-Tacebat autem, sciens quod non attenderent verbis ejus: unde secundum Lucam cap. 22, respondit: «Si dixero vobis, non credetis mihi:» unde sequitur: Rursus summus sacerdos interrogavit eum, et dixit ei Tu es Christus Filius Dei benedicti? Interrogat quidem hoc summus sacerdos, non ut addiscens crederet, sed ut ex hoc aliquam occasionem captaret. Quaerit autem: Tu es Christus Filius Dei benedicti? Multi namque erant Christi, idest uncti, sicut reges, et summi Sacerdotes; sed nullus eorum dicebatur Filius Dei benedicti, quasi semper collaudati.
+Tacebat autem, sciens quod non attenderent verbis ejus: unde secundum Lucam cap. 22, respondit: «Si dixero vobis, non credetis mihi:» unde sequitur: Rursus summus sacerdos interrogavit eum, et dixit ei: Tu es Christus Filius Dei benedicti? Interrogat quidem hoc summus sacerdos, non ut addiscens crederet, sed ut ex hoc aliquam occasionem captaret. Quaerit autem: Tu es Christus Filius Dei benedicti? Multi namque erant Christi, idest uncti, sicut reges, et summi Sacerdotes; sed nullus eorum dicebatur Filius Dei benedicti, quasi semper collaudati.
 
 @trecho Hieronymus | (super Tu es Christus?).
 Hunc autem expectabant de longe, quem prope non vident; sicut Isaac caligantibus oculis Jacob sub manibus non agnoscit; sed longe de eo futura canit. Sequitur: Jesus autem dixit illis, Ego sum; ut scilicet inexcusabiles fiant.
@@ -555,7 +555,7 @@ Ac si dicat: Videbitis me tamquam Filium hominis a dextris Patris sedentem. Virt
 Si ergo tibi in Christo, o Judaee, o Pagane et Haeretice, contemptus, infirmitas et crux contumelia est; vide quia per hoc Filius hominis ad dexteram Dei Patris sessurus, et in sua cum nubibus caeli est majestate futurus.
 
 @trecho Hieronymus | (ubi supra).
-Et quidem sacerdos interrogat Filium Dei, Jesus autem respondet Filium hominis: ut hinc intelligamus Dei Filium idem esse et Filium hominis; et ne quaternitatem faciamus in Trinitate; sed homo. in Deo, et Deus in homine sit. Dicit autem, A dextris virtutis sedentem; idest, in vita regnantem sempiterna, et virtute divina. Et venientem cum nubibus caeli. in nube ascendit, cum nube veniet; idest, in corpore suo solo, quod sumpsit a Virgine, ascendit, et cum multiformi Ecclesia, quae corpus ipsius et plenitudo ejus, ad judicium venturus est.
+Et quidem sacerdos interrogat Filium Dei, Jesus autem respondet Filium hominis: ut hinc intelligamus Dei Filium idem esse et Filium hominis; et ne quaternitatem faciamus in Trinitate; sed homo in Deo, et Deus in homine sit. Dicit autem, A dextris virtutis sedentem; idest, in vita regnantem sempiterna, et virtute divina. Et venientem cum nubibus caeli. In nube ascendit, cum nube veniet; idest, in corpore suo solo, quod sumpsit a Virgine, ascendit, et cum multiformi Ecclesia, quae corpus ipsius et plenitudo ejus, ad judicium venturus est.
 
 @trecho Leo Papa | (ser. 6 de Passione Domini).
 Caiphas autem ad exaggerandam auditi sermonis invidiam, scidit vestimenta sua; et nesciens quid haec significaret insania, sacerdotali se honore privavit: oblitus praecepti illius quod legitur de principe sacerdotum Lev. 21, «De capite suo cidarim non deponet, et vestimenta sua non disrumpet.» Nam sequitur: Summus autem sacerdos scindens vestimenta sua, ait: Quid adhuc desideramus testes? Audistis blasphemiam: quid vobis videtur?
@@ -567,7 +567,7 @@ Adimplet quidem sacerdos consuetudinem Judaicam: cum enim aliquid intolerabile e
 Altiori autem mysterio factum est ut in passione Domini pontifex Judaeorum sua ipse vestimenta discinderet, hoc est ephod; cum tunica Domini nec ab ipsis qui eum crucifixere militibus scindi potuerit. Figurabatur enim quia sacerdotium Judaeorum pro sceleribus ipsorum pontificum esset scindendum; soliditas vero Ecclesiae, quae vestis sui Redemptoris solet appellari, nunquam valet disrumpi.
 
 @trecho Theophylactus | (ibidem).
-Ex autem sacerdotium Judaeorum scindendum erat quod condemnaverunt Christum esse reum mortis: unde sequitur: Qui omnes condemnaverunt eum esse reum mortis.
+Ex eo autem sacerdotium Judaeorum scindendum erat quod condemnaverunt Christum esse reum mortis: unde sequitur: Qui omnes condemnaverunt eum esse reum mortis.
 
 @trecho Hieronymus | (ibidem).
 Condemnant quidem eum esse reum mortis, ut reatu suo reatum nostrum solveret. Sequitur: Et coeperunt quidam conspuere eum: ut scilicet sputaminibus susceptis, faciem animae nostrae lavaret; et velamine faciei suae velamen cordium nostrorum auferret; et colaphis, quibus in capite percussus est, caput humani generis quod est Adam, sanaret; et alapis quibus expalmatus est, maxima laus ejus nostris manibus labiisque plauderet: ut dicitur Psal. 46. «Omnes gentes plaudite manibus.»

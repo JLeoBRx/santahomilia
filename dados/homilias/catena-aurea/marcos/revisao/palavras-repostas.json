@@ -184,6 +184,22 @@
    "antes": "annos: ergo credite",
    "depois": "annos: sic ergo credite",
    "evidencia": "Parma, p. 441 (imagem 457 do archive.org), vista na imagem: «sic» está impresso. Tarefa 1-07 (regra D6): a votação deixou cair «sic»; Turim traz «annos: sic ergo credite»."
+  },
+  {
+   "id": "P24",
+   "capitulo": 11,
+   "tipo": "palavra",
+   "antes": "vestimenta sua straverunt via;",
+   "depois": "vestimenta sua straverunt in via;",
+   "evidencia": "Parma, p. 403 (imagem 419 do archive.org), vista na imagem: «in» está impresso («straverunt in via»); a votação deixou cair a palavra. Vivès e Turim também «straverunt in via». Revisão do ciclo 4 da tradução (regra D6)."
+  },
+  {
+   "id": "P25",
+   "capitulo": 14,
+   "tipo": "palavra",
+   "antes": "Ex autem sacerdotium",
+   "depois": "Ex eo autem sacerdotium",
+   "evidencia": "Parma, p. 428 (imagem 444 do archive.org), vista na imagem: «eo» está impresso («Ex eo autem sacerdotium»); a votação deixou cair a palavra. Vivès também «Ex eo autem sacerdotium», e o OCR do archive.org também lê «eo». Revisão do ciclo 4 da tradução (regra D6)."
   }
  ]
 }

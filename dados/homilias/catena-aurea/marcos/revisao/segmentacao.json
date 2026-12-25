@@ -200,6 +200,14 @@
    "antes": "Hoc enim ridiculum\n\n@secao 4",
    "depois": "Hoc enim ridiculum est.\n\n@secao 4",
    "evidencia": "Parma, p. 399 (imagem 415 do archive.org), vista na imagem: a seção 3 termina em «Hoc enim ridiculum est.». A votação tem a palavra, e a divisão a perdeu no fim da seção; o OCR do archive.org da mesma Parma, Vivès e Turim «ridiculum est». Revisão do ciclo 3 da tradução (regra D6)."
+  },
+  {
+   "id": "S26",
+   "capitulo": 14,
+   "tipo": "número da seção",
+   "antes": "opportune traderet. 4",
+   "depois": "opportune traderet.",
+   "evidencia": "Parma, p. 419 (imagem 435 do archive.org), vista na imagem: o «4» é o número do lema seguinte («4. Et primo die azymorum»), que a divisão deixou no fim do Evangelho da seção 3. Revisão do ciclo 4 da tradução (regra D6)."
   }
  ]
 }

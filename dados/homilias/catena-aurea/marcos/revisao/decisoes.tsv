@@ -985,7 +985,7 @@ l422:2830:439	∅	imagem	começo de «se-cundo», já unido a «secundo»
 l422:1804:539	∅	imagem	chamada de nota «(1)» dos editores
 l422:2537:989	∅	imagem	começo de «ad-mirabatur», já unido a «admirabatur»
 l422:1804:1216	4.	imagem	
-l422:2021:1683	eum	imagem	
+l422:2021:1683	=eum	imagem	erro de impressão de Parma (o Evangelho da seção «Et cum mane transirent»; o OCR do archive.org também «eum»); revisão do ciclo 4, visto na imagem (p. 406); a decisão anterior, «eum» (sem nota), passa a erro de impressão
 l422:1719:651	=subdit:	imagem	Parma imprime os dois-pontos
 l422:2314:706	=perderent:	imagem	Parma imprime os dois-pontos
 l422:2394:988	turba	imagem	
@@ -1292,7 +1292,7 @@ l441:424:1995	cogitavimus	imagem
 l441:198:3250	cum	imagem	
 l441:197:2896	Beda	imagem	
 l441:451:3635	donc	imagem	erro de impressão de Parma (Vivès «donec»)
-l441:2447:636	contristar,	imagem	assim em Parma (Vivès e Turim «contristari»)
+l441:2447:636	=contristar,	imagem	erro de impressão de Parma (Vivès «contristari»; os infinitivos «pavere et taedere»); revisão do ciclo 4, visto na imagem (p. 425); a decisão anterior, «contristar,» (assim em Parma (Vivès e Turim «contristari»)), passa a erro de impressão
 l441:2585:807	Tristis	imagem	
 l441:1491:865	∅	imagem	fim de «Tri-stis», já na palavra anterior
 l441:2464:1769	=dormitionis	imagem	Parma imprime «dormitio-» no fim da linha e «tionis» no começo da seguinte (repete «tio»)
@@ -1721,3 +1721,62 @@ l412:1231:2143	=retactus	imagem	erro de impressão de Parma, provável (Turim «
 l399:2382:3138	=mitti	imagem	erro de impressão de Parma, provável (Turim «mittit»; Vivès também «mitti»); revisão do ciclo 3, visto na imagem (p. 383)
 l402:1343:3528	=ergo	imagem	erro de impressão de Parma (Jerônimo, no trecho 30 da seção, «ego praecipio»); revisão do ciclo 3, visto na imagem (p. 386)
 l408:755:3061	=faciebat;	imagem	erro de impressão de Parma, provável (o sujeito é «illi» (Simão, Menandro e Cerinto); conjectura pelo sentido; Vivès e o OCR do archive.org também «faciebat»); revisão do ciclo 3, visto na imagem (p. 392)
+
+# Revisão do ciclo 4 da tradução (mc11 a mc14, 25/12/2026), pela regra permanente D6 (o responsável, «Aprovar os três»): leituras do OCR que a votação errou e erros de impressão de Parma, achados na leitura ao lado da tradução e vistos na imagem de Parma (archive.org). Os erros de impressão ficam no latim, como Parma os imprime, e entram na tabela erros-de-parma.tsv (D5). Duas decisões anteriores, que davam a forma de Parma como certa sem a marcar como erro, foram trocadas no lugar (a nota guarda a decisão anterior). Nas indicações, «in factum est» e «sanguinis meus» ficam como a Etapa 1 as decidiu («assim em Parma»): a tradução das indicações segue o sentido, como em «supra» por «super» (mc10).
+l419:149:506	=sternebant	imagem	revisão do ciclo 4: a votação ficou com «sternebaut»; a imagem mostra «sternebant» (p. 403)
+l420:804:901	=Hierosolymam:	imagem	revisão do ciclo 4: a votação ficou com «Jerosolymam:»; a imagem mostra «Hierosolymam:» (p. 404)
+l420:1324:1372	=hanc	imagem	revisão do ciclo 4: a votação ficou com «hane»; a imagem mostra «hanc» (p. 404)
+l420:1193:2291	=et	imagem	revisão do ciclo 4: a votação ficou com «et.»; a imagem mostra «et scientiae», sem ponto (p. 404)
+l420:2724:1260	=(	imagem	revisão do ciclo 4: a votação ficou com «(.»; a imagem mostra «( Luc. 7 ):«», sem ponto (p. 404)
+l420:1727:1316	=):	imagem	revisão do ciclo 4: a votação ficou com ««):»; a imagem mostra «7 ):« Quis», com as aspas antes de «Quis» (p. 404)
+l420:1805:1316	=«Quis	imagem	revisão do ciclo 4: as aspas que a votação pôs antes de «):» abrem a citação de «Quis potest dimittere peccata?»; a imagem mostra «7 ):« Quis» (p. 404)
+l420:1879:3077	=caedunt	imagem	revisão do ciclo 4: a votação ficou com «cedunt»; a imagem mostra «caedunt» (p. 404)
+l421:417:2557	=eam,	imagem	revisão do ciclo 4: a votação ficou com «eum,»; a imagem mostra «ad eam» (p. 405)
+l421:2093:2719	=veniunt	imagem	revisão do ciclo 4: a votação ficou com «veniunt.»; a imagem mostra «veniunt Hierosolymam», sem ponto (p. 405)
+l421:2281:2718	=Hierosolymam:	imagem	revisão do ciclo 4: a votação ficou com «Jerosolymam:»; a imagem mostra «Hierosolymam:» (p. 405)
+l421:1853:2831	=in	imagem	revisão do ciclo 4: a votação ficou com «in.»; a imagem mostra «in templo», sem ponto (p. 405)
+l422:1349:1324	∅	imagem	revisão do ciclo 4: a votação ficou com um ponto depois de «interturbandam»; a imagem mostra «interturbandam Ecclesiam», sem ponto (p. 406)
+l422:740:1613	=Et	imagem	revisão do ciclo 4: a votação ficou com «EI»; a imagem mostra «Et docebat» (p. 406)
+l422:1511:2857	∅	imagem	revisão do ciclo 4: a votação ficou com um ponto depois de «longe»; a imagem mostra «longe di-verso», sem ponto (p. 406)
+l423:2435:308	=ut	imagem	revisão do ciclo 4: a votação ficou com «ut:»; a imagem mostra «ut per-severet», sem dois-pontos (p. 407)
+l424:2691:441	∅	imagem	revisão do ciclo 4: a votação ficou com «;» depois de «quaerit.»; a imagem mostra «quaerit.», sem ponto e vírgula (p. 408)
+l421:761:2730	=ego	imagem	erro de impressão de Parma (o verbo é da terceira pessoa («Maledicit»); Vivès e o OCR do archive.org também «ego»); revisão do ciclo 4, visto na imagem (p. 405)
+l423:981:1096	=Antististis,	imagem	erro de impressão de Parma (Vivès também «Antististis»); revisão do ciclo 4, visto na imagem (p. 407)
+l423:2537:2228	=ita	imagem	erro de impressão de Parma, provável (o par de «In potestate mea», duas linhas acima; conjectura pelo sentido; Vivès e o OCR do archive.org também «ita»); revisão do ciclo 4, visto na imagem (p. 407)
+l425:62:503	=Vel	imagem	revisão do ciclo 4: a votação ficou com «Vel!»; a imagem mostra «Vel aliter» (p. 409)
+l426:338:1332	=doces:	imagem	revisão do ciclo 4: a votação ficou com «doces»; a imagem mostra «doces : Licet» (p. 410)
+l426:345:1843	=?	imagem	revisão do ciclo 4: a votação ficou com «?.»; a imagem mostra «tentatis? Afferte», sem ponto (p. 410)
+l424:2019:1135	=caelis.	imagem	revisão do ciclo 4: a votação ficou com «caelis,»; a imagem mostra «in caelis. De mortuis» (p. 408)
+l426:2194:2635	=nubent	imagem	revisão do ciclo 4: a votação ficou com «nvbent»; a imagem mostra «nubent» (p. 410)
+l427:497:2048	=multum	imagem	revisão do ciclo 4: a votação ficou com «multvm»; a imagem mostra «multum» (p. 411)
+l428:2793:849	=turbatis,	imagem	revisão do ciclo 4: a votação ficou com «turbati,»; a imagem mostra «tur-batis (2),» (p. 412)
+l424:2611:3045	=vinea	imagem	erro de impressão de Parma (Vivès «vineae»); revisão do ciclo 4, visto na imagem (p. 408)
+l428:1018:1128	=erat	imagem	erro de impressão de Parma (o sujeito é plural («Ipsi … inimici»); o OCR do archive.org também «erat»); revisão do ciclo 4, visto na imagem (p. 412)
+l432:2260:448	=indistincte.	imagem	revisão do ciclo 4: a votação ficou com «indistinete.»; a imagem mostra «indistincte» (p. 416)
+l433:937:1656	=caelum	imagem	revisão do ciclo 4: a votação ficou com «caelum;» antes de «»;»; a imagem mostra «caelum »;», sem o primeiro ponto e vírgula (p. 417)
+l433:936:2223	=quod	imagem	revisão do ciclo 4: a votação ficou com «qvod»; a imagem mostra «quod» (p. 417)
+l434:872:948	=Nunc	imagem	revisão do ciclo 4: a votação ficou com «Nune»; a imagem mostra «Nunc vero» (p. 418)
+l437:2061:998	=Evangelium	imagem	revisão do ciclo 4: a votação ficou com «Evangehum»; a imagem mostra «Evangelium» (p. 421)
+l435:313:1424	=Et	imagem	revisão do ciclo 4: a votação ficou com «kt»; a imagem mostra «Et Judas» (p. 419)
+l437:1879:2920	=Abiit,	imagem	revisão do ciclo 4: a votação ficou com «Abiit?,»; a imagem mostra «Abiit,» (p. 421)
+l438:1506:808	=illic.	imagem	revisão do ciclo 4: a votação ficou com «illie.»; a imagem mostra «illic» (p. 422)
+l438:2678:415	=ipse	imagem	revisão do ciclo 4: a votação ficou com «jpse»; a imagem mostra «ipse» (p. 422)
+l438:2248:3588	=contristari,	imagem	revisão do ciclo 4: a votação ficou com «contristrari,»; a imagem mostra «contristari» (p. 422)
+l441:338:1315	=idest	imagem	revisão do ciclo 4: a votação ficou com «Idest»; a imagem mostra «idest», em minúscula (p. 425)
+l441:565:2273	∅	imagem	revisão do ciclo 4: a votação ficou com um ponto depois de «amplius»; a imagem mostra «amplius loquebatur», sem ponto (p. 425)
+l441:1046:2282	=oportuerit	imagem	revisão do ciclo 4: a votação ficou com «oportuoerit»; a imagem mostra «oportuerit» (p. 425)
+l435:1211:3234	=taederet	imagem	erro de impressão de Parma (Turim «tedere.»; Teofilato, na mesma seção, cita «pavere et taedere», e a Vulgata (Mc 14,33) «coepit pavere et taedere»); revisão do ciclo 4, visto na imagem (p. 419): a votação ficou com «laederet», e a imagem mostra «taederet»
+l441:1674:2621	=satis	imagem	revisão do ciclo 4: a votação ficou com «salis»; a imagem mostra «satis» (p. 425)
+l441:2104:3526	=Si	imagem	revisão do ciclo 4: a votação ficou com «SI»; a imagem mostra «Si moritur» (p. 425)
+l442:553:678	=Petro:	imagem	revisão do ciclo 4: a votação ficou com «Petro»; a imagem mostra «Petro: Simon» (p. 426)
+l442:1580:1104	∅	imagem	revisão do ciclo 4: a votação ficou com um ponto depois de «animam»; a imagem mostra «animam non tentari», sem ponto (p. 426)
+l443:823:3096	=ad	imagem	revisão do ciclo 4: a votação ficou com «ad.»; a imagem mostra «ad summum», sem ponto (p. 427)
+l443:657:3495	=et	imagem	revisão do ciclo 4: a votação ficou com «et.»; a imagem mostra «et seniores», sem ponto (p. 427)
+l444:810:641	=ei:	imagem	revisão do ciclo 4: a votação ficou com «ei»; a imagem mostra «ei: Tu es» (p. 428)
+l444:1558:2853	∅	imagem	revisão do ciclo 4: a votação ficou com um ponto depois de «homo»; a imagem mostra «homo in Deo», sem ponto (p. 428)
+l444:515:3086	=In	imagem	revisão do ciclo 4: a votação ficou com «in»; a imagem mostra «caeli. In nube», com maiúscula (p. 428)
+l437:1113:2197	=eum;	imagem	erro de impressão de Parma (a mulher («mulierem arguentem»); Beda, na mesma seção, «Et fremuerunt in eam»; o Evangelho «fremebant in eam»); revisão do ciclo 4, visto na imagem (p. 421)
+l438:2363:483	=eum	imagem	erro de impressão de Parma (o objeto é a lei («eam complevit»); Turim «eam»); revisão do ciclo 4, visto na imagem (p. 422)
+l439:124:1714	=Judaeis	imagem	erro de impressão de Parma (Turim «Jude» (Judae); «non quidem Judaeis peccatoribus» vem logo depois); revisão do ciclo 4, visto na imagem (p. 423)
+l440:1145:612	=spiritualibus	imagem	erro de impressão de Parma (Turim «spiritualis»; o paralelo «corporalis cibus»); revisão do ciclo 4, visto na imagem (p. 424)
+l445:781:1925	=unaquaequae	imagem	erro de impressão de Parma (a forma latina é «unaquaeque»); revisão do ciclo 4, visto na imagem (p. 429)

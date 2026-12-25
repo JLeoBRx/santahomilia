@@ -1,5 +1,150 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "secao 3 evangelho",
+   "antes": "Entregará, porém, o irmão ao irmão à morte, e o pai ao filho;",
+   "depois": "O irmão, porém, entregará à morte o irmão, e o pai o filho;",
+   "motivo": "R-mc13-01 (revisor): «Tradet autem frater fratrem in mortem, et pater filium»: «frater» e «pater» são sujeitos, «fratrem» e «filium» objetos; o rascunho fazia do irmão e do filho os que recebem."
+  },
+  {
+   "bloco": "secao 3 trecho 7",
+   "antes": "Entregará, porém, o irmão ao irmão à morte, e o pai ao filho;",
+   "depois": "O irmão, porém, entregará à morte o irmão, e o pai o filho;",
+   "motivo": "R-mc13-02 (revisor): Como R-mc13-01 (a mesma citação do Evangelho)."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "antes": "no coração dos discípulos, porque tinham ouvido, com efeito, que seriam levados diante de reis e governadores; para que não duvidassem",
+   "depois": "no coração dos discípulos. Porque, com efeito, tinham ouvido que seriam levados diante de reis e governadores, para que não duvidassem",
+   "motivo": "R-mc13-03 (revisor): «oriri. quia enim audierant …, ne dubitarent …, Dominus eos consolatur»: o «quia enim» abre a frase do consolo (Parma imprime o ponto antes dele, visto na imagem); o rascunho o ligava à frase anterior (decide mc13-G-13)."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "antes": "tenha sido posto um ídolo",
+   "depois": "foi posto um ídolo",
+   "motivo": "R-mc13-04 (revisor): «quod in desolato templo, atque deserto idolum positum sit»: o subjuntivo é o da causa referida; em português basta o indicativo."
+  },
+  {
+   "bloco": "secao 4 trecho 4",
+   "antes": "a abominação da desolação diz a entrada",
+   "depois": "chama abominação da desolação à entrada",
+   "motivo": "R-mc13-05 (revisor): «abominationem desolationis dicit ingressum hostium»: «dicere» com dois acusativos é chamar."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "antes": "impeçam não minimamente",
+   "depois": "impeçam não pouco",
+   "motivo": "R-mc13-06 (revisor): «non minime impediant»: litote, «não pouco», isto é, muito (decide mc13-G-12)."
+  },
+  {
+   "bloco": "secao 4 trecho 10",
+   "antes": "parece que mostra o comer os filhos nestes",
+   "depois": "parece que nisto mostra o comer dos filhos",
+   "motivo": "R-mc13-07 (revisor): «quod filiorum esum in his ostendat»: «filiorum» é genitivo de «esum», e «in his» são as palavras do Senhor."
+  },
+  {
+   "bloco": "secao 4 trecho 16",
+   "antes": "Foram, pois, ditos abreviar-se",
+   "depois": "Diz-se, pois, que esses mesmos males se abreviam",
+   "motivo": "R-mc13-08 (revisor): «Ipsa ergo dicta sunt breviari»: «ipsa» são os males («mala ipsa») da frase anterior; «foram ditos abreviar-se» não é português."
+  },
+  {
+   "bloco": "secao 5 trecho 13",
+   "antes": "E porque o Filho de Deus, segundo o que está na forma de Deus, igual ao Pai, os iníquos não podem vê-lo; convém, porém, que o juiz dos vivos e dos mortos, diante do qual serão julgados, tanto os justos como os iníquos vejam;",
+   "depois": "E porque os iníquos não podem ver o Filho de Deus segundo aquilo em que, na forma de Deus, é igual ao Pai; convém, porém, que tanto os justos como os iníquos vejam o juiz dos vivos e dos mortos, diante do qual serão julgados;",
+   "motivo": "R-mc13-09 (revisor): «quia Filium Dei, secundum id quod in forma Dei, aequalis est Patri, iniqui videre non possunt; oportet autem ut judicem vivorum et mortuorum … et justi videant et iniqui»: «Filium» e «judicem» são objetos, e «aequalis est» pertence à oração de «id quod»."
+  },
+  {
+   "bloco": "secao 6 trecho 3",
+   "antes": "acham-se talvez pertencer a que ele vem",
+   "depois": "talvez se ache que pertencem a isto: que ele vem",
+   "motivo": "R-mc13-10 (revisor): «fortasse inveniuntur ad hoc pertinere quod quotidie venit»: «ad hoc … quod» (a isto: que)."
+  },
+  {
+   "bloco": "secao 6 trecho 3",
+   "antes": "Ele próprio, com efeito, será o fim, não então estará próximo.",
+   "depois": "Esse, com efeito, será o próprio fim; não estará então próximo.",
+   "motivo": "R-mc13-11 (revisor): «Ipse quippe finis erit, non tunc proximus erit»: o sujeito é a vinda («adventus»), que será o próprio fim."
+  },
+  {
+   "bloco": "secao 6 trecho 3",
+   "antes": "Entende-se, pois, o que foi dito acima assim. E enviará",
+   "depois": "Entende-se, pois, assim o que foi dito acima: E enviará",
+   "motivo": "R-mc13-12 (revisor): «Intelligitur ergo quod supra dictum est, sic. Et mittet»: o «sic» anuncia a citação que segue."
+  },
+  {
+   "bloco": "secao 6 trecho 3",
+   "antes": "o que faz toda a hora última",
+   "depois": "o que faz durante toda a última hora",
+   "motivo": "R-mc13-13 (revisor): «quae tota hora novissima facit»: ablativo de tempo."
+  },
+  {
+   "bloco": "secao 6 trecho 4",
+   "antes": "O qual quando se tiver dado",
+   "depois": "Quando isto se tiver dado",
+   "motivo": "R-mc13-14 (revisor): «Quod ubi factum fuerit»: relativo de ligação, «isto»."
+  },
+  {
+   "bloco": "secao 6 trecho 5",
+   "antes": "teve dentro, seca para queimar",
+   "depois": "teve dentro: se seca para queimar",
+   "motivo": "R-mc13-15 (revisor): «manifestabit quae intus habuit, aridum ad comburendum, an viride ad plantandum»: o «an» é a alternativa indireta (se … ou)."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "antes": "Da natureza humana, o que determinam fazer, preveem-no, quanto está neles,",
+   "depois": "As naturezas humanas, quanto está nelas, preveem o que determinam fazer,",
+   "motivo": "R-mc13-16 (revisor): «Humanae naturae quod agere definiunt, quantum in se est, praesciunt»: «humanae naturae» é nominativo plural, sujeito de «definiunt» e de «praesciunt»."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "antes": "é tido por natureza imperfeita",
+   "depois": "é tido como de natureza imperfeita",
+   "motivo": "R-mc13-17 (revisor): «naturae esse imperfectae creditur»: genitivo de qualidade."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "antes": "se tirar a ele o conhecimento da bem-aventurança, a quem tiver introduzido a presciência da morte?",
+   "depois": "se ele tirar o conhecimento da bem-aventurança àquele em quem tiver introduzido a presciência da morte?",
+   "motivo": "R-mc13-18 (revisor): «si ei ademerit beatitudinis cognitionem, cui mortis induxerit praescientiam»: o sujeito é Deus Pai, e «ei … cui» é o Filho."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "antes": "que também o Pai se diga saber o dia por isso, porque",
+   "depois": "que também se diga que o Pai sabe o dia por isso: porque",
+   "motivo": "R-mc13-19 (revisor): «ut et Pater ob id diem scire dicatur, quia»: construção pessoal de «dicitur»; em português, «diga-se que o Pai sabe»."
+  },
+  {
+   "bloco": "secao 7 trecho 6",
+   "antes": "a terra, a qual foi como que levada a peregrinar",
+   "depois": "a terra; e a carne foi como que levada a peregrinar",
+   "motivo": "R-mc13-20 (revisor): «Carnis etenim locus proprie terra est, quae velut ad peregrinandum ducta est, cum … est in caelis collocata»: o relativo retoma a carne, e não a terra (foi a carne que se colocou nos céus)."
+  },
+  {
+   "bloco": "secao 7 trecho 7",
+   "antes": "e vela vazio",
+   "depois": "e desperta vazio",
+   "motivo": "R-mc13-21 (revisor): «vacuus vigilat de his quae viderat»: quem dormia acorda vazio do que sonhara; «vela» perde o contraste com «dorme»."
+  },
+  {
+   "bloco": "secao 7 trecho 8",
+   "antes": "também ao menino se deve evitar que passe sem batismo",
+   "depois": "também quanto ao menino se deve cuidar que não passe sem batismo",
+   "motivo": "R-mc13-22 (revisor): «nam et puero cavendum ne imbaptizatus pertranseat»: «cavere ne» é cuidar que não; o «puero» é aquele por quem se cuida."
+  },
+  {
+   "bloco": "secao 7 trecho 9",
+   "antes": "para que o preceito comum a todos os últimos ouçam por meio dos primeiros",
+   "depois": "para que os últimos ouçam, por meio dos primeiros, o preceito comum a todos",
+   "motivo": "R-mc13-23 (revisor): «ut commune omnium praeceptum novissimi per primos audiant»: ordem do português (sujeito, verbo, objeto)."
+  },
+  {
+   "bloco": "secao 7 trecho 10",
+   "antes": "àqueles a quem então falava ouvindo",
+   "depois": "àqueles a quem então falava, e que o ouviam",
+   "motivo": "R-mc13-24 (revisor): «illis … quibus tunc audientibus loquebatur»: «audientibus» concorda com «quibus»."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "secao 2 trecho 4",
@@ -16,7 +161,7 @@
   {
    "bloco": "secao 3 trecho 5",
    "latim": "oriri. quia enim audierant",
-   "traducao": "porque tinham ouvido, com efeito",
+   "traducao": "no coração dos discípulos. Porque, com efeito, tinham ouvido que seriam levados diante de reis e governadores, para que não duvidassem",
    "nota": "o ponto antes de «quia» (minúscula) sai; o Arquivo e o Tesseract trazem a mesma pontuação; ver G."
   },
   {
@@ -27,26 +172,26 @@
   },
   {
    "bloco": "secao 5 trecho 1",
-   "latim": "indeterminate vel indistinete",
+   "latim": "indeterminate vel indistincte",
    "traducao": "indeterminado ou indistinto",
-   "nota": "«indistinete» lido «indistincte»; o Turim e o Tesseract trazem «indistinete»; Arquivo e Vivès: não achado; ver G."
+   "nota": "«indistinete» lido «indistincte»; o Turim e o Tesseract trazem «indistinete»; Arquivo e Vivès: não achado; ver G. Revisão (ciclo 4, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «indistinete» → «indistincte» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 5 trecho 13",
-   "latim": "secundum id qvod in forma Dei",
-   "traducao": "segundo o que está na forma de Deus",
-   "nota": "«qvod» lido «quod»; nenhuma testemunha foi achada com esta frase; ver G."
+   "latim": "secundum id quod in forma Dei",
+   "traducao": "E porque os iníquos não podem ver o Filho de Deus segundo aquilo em que, na forma de Deus, é igual ao Pai; convém, porém, que tanto os justos como os iníquos vejam o juiz dos vivos e dos mortos, diante do qual serão julgados;",
+   "nota": "«qvod» lido «quod»; nenhuma testemunha foi achada com esta frase; ver G. Revisão (ciclo 4, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «id qvod» → «id quod» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 7 trecho 1",
-   "latim": "Nune vero sapientius egit",
+   "latim": "Nunc vero sapientius egit",
    "traducao": "Agora, porém, agiu mais sabiamente",
-   "nota": "«Nune» lido «Nunc»; só o Tesseract traz esta frase; ver G."
+   "nota": "«Nune» lido «Nunc»; só o Tesseract traz esta frase; ver G. Revisão (ciclo 4, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «Nune vero» → «Nunc vero» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 7 trecho 2",
    "latim": "Humanae naturae quod agere definiunt",
-   "traducao": "Da natureza humana, o que determinam fazer",
+   "traducao": "As naturezas humanas, quanto está nelas, preveem o que determinam fazer,",
    "nota": "a frase é elíptica; o Arquivo e o Tesseract trazem esta forma; ver G."
   }
  ],
