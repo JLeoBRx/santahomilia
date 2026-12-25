@@ -383,7 +383,8 @@
      "resultado": [
       "Estado de Marcos mudado de «previa» para «publicada» (ESTADO em ferramentas/homilias/catena/indice_site.mjs; dados/homilias/catena-aurea/indice.json gerado de novo). Nenhum outro dado mudou: as seções, os Evangelhos e os dias são os da prévia aprovada.",
       "O cartão da Catena, as páginas dos trechos e dos capítulos, a seção do catálogo e o parágrafo da página Sobre passam a aparecer sem o endereço ?previa, sem o selo de prévia.",
-      "Testes ajustados (Marcos publicado: o cartão aparece sem ?previa) e o site visto de novo no navegador. Merge do ramo claude/catena-aurea-etapa0 em main por pull request, como nas publicações anteriores; o GitHub Pages serve main."
+      "Testes ajustados (Marcos publicado: o cartão aparece sem ?previa) e o site visto de novo no navegador. Merge do ramo claude/catena-aurea-etapa0 em main por pull request, como nas publicações anteriores; o GitHub Pages serve main.",
+      "Antes do merge, o CI do GitHub acusou uma falha que vinha desde o fecho do ciclo 5 sem ser notada (os testes locais passavam): com o último rascunho fechado, a pasta marcos/oficina/rascunhos ficou vazia, o git não a guarda, e um teste da Etapa 2 a lia sem conferir se existe. Reproduzida aqui apagando a pasta vazia; o teste passou a tratar a pasta ausente como «nenhum rascunho pendente». Nenhum dado mudou."
      ],
      "limites": [
       "A tradução ainda precisa de revisão humana independente, como diz a fonte de cada página."

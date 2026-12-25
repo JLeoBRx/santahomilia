@@ -318,7 +318,9 @@ describe('Catena Aurea, Marcos, Etapa 2 (tradução)', { skip: !fs.existsSync(pa
 
   test('cada rascunho da oficina tem especificação; completo, registra todos os erros de Parma do capítulo; o piloto de mc01 continua lá', () => {
     const RD = path.join(M, 'oficina', 'rascunhos');
-    for (const f of fs.readdirSync(RD).filter((x) => /^mc\d\d\.txt$/.test(x))) {
+    // sem rascunho pendente a pasta fica vazia, e o git não guarda pasta vazia: no clone ela não existe
+    const rascunhos = fs.existsSync(RD) ? fs.readdirSync(RD).filter((x) => /^mc\d\d\.txt$/.test(x)) : [];
+    for (const f of rascunhos) {
       const c = f.slice(0, 4);
       const r = fs.readFileSync(path.join(RD, f), 'utf8');
       assert.ok(!fs.existsSync(path.join(M, 'portugues', f)), `${c}: está no rascunho e na tradução conferida`);
