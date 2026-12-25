@@ -48,9 +48,35 @@
    "latim": "et ibi decalvatur",
    "traducao": "e ali é descalvado",
    "nota": "o sujeito de «decalvatur» não está no latim de Parma; o Turim traz «decalvatur Christus»; ver G."
+  },
+  {
+   "bloco": "secao 6 trecho 5",
+   "latim": "eum formam servi scias",
+   "traducao": "quando sabes a forma de servo",
+   "nota": "«eum» lido «cum»; Arquivo e Vivès trazem «eum formam servi scias»; Turim e Tesseract: não achado; não conferi na imagem; ver G."
+  },
+  {
+   "bloco": "secao 6 trecho 1",
+   "latim": "unde dicitur. Et facta hora sexta",
+   "traducao": "por isso se diz: E, feita a hora sexta",
+   "nota": "o ponto antes do lema («Et facta») passa a dois-pontos; nenhuma testemunha foi achada com esta frase; ver G."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "latim": "Currens outem unus",
+   "traducao": "Correndo, porém, um",
+   "nota": "D5, provável: «outem» → «autem»; Tesseract traz «outem», Vivès traz «autem»; Arquivo e Turim: não achado; não conferi na imagem."
   }
  ],
  "erros_de_parma": [
+  {
+   "chave": "l450:2562:2841",
+   "bloco": "secao 6 trecho 7",
+   "parma": "outem",
+   "le": "autem",
+   "traducao": "Segue-se: Correndo, porém, um",
+   "nota": "«outem» → «autem» (D5, provável; Tesseract «outem», Vivès «autem»): «Segue-se: Correndo, porém, um, e enchendo uma esponja de vinagre etc.»."
+  },
   {
    "chave": "l445:425:3573",
    "bloco": "secao 2 evangelho",

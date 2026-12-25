@@ -1,5 +1,5 @@
 @capitulo 15 | Parma p. 429–436
-@parcial secoes 1-4
+@parcial secoes 1-6
 @lingua pt-BR
 @original latim/mc15.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 5, 2026-12-25); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
@@ -205,4 +205,72 @@ A Verdade, contada com os iníquos, deixou um à esquerda, assume outro à direi
 Misticamente, porém, os ladrões que foram crucificados com o Senhor significam os que, sob a fé e a confissão de Cristo, ou sofrem o combate do martírio ou quaisquer instituições de mais estreita disciplina. Mas os que fazem isto pela glória eterna, são designados pela fé do ladrão da direita; os que, porém, pelo olhar do louvor humano, imitam a mente e os atos do ladrão da esquerda.
 
 @trecho Teofilato | perto do meio do Comentário
-Ou de outro modo. Eram os dois ladrões indício de dois povos, a saber, o judaico e o gentílico: ambos, com efeito, iníquos: o gentílico, de fato, como transgredindo a lei natural; o judaico, porém, a lei escrita que lhe tinha dado o Senhor; mas o gentílico penitente, o judaico blasfemo até o fim: no meio deles é crucificado o Senhor: ele mesmo, com efeito, é a pedra angular que nos une.
+Ou de outro modo. Eram os dois ladrões indício de dois povos, a saber, o judaico e o gentio: ambos, com efeito, iníquos: o gentio, de fato, como transgredindo a lei natural; o judaico, porém, a lei escrita que lhe tinha dado o Senhor; mas o gentio penitente, o judaico blasfemo até o fim: no meio deles é crucificado o Senhor: ele mesmo, com efeito, é a pedra angular que nos une.
+
+@secao 5 | Vulgata Mc 15,29-32 | atual Mc 15,29-32 | Parma p. 429 (Evangelho), p. 433–434 (comentário)
+@evangelho
+E os que passavam blasfemavam dele, movendo as suas cabeças, e dizendo: Ah, tu que destróis o templo de Deus, e em três dias o reedificas. Salva-te a ti mesmo, descendo da cruz. Semelhantemente também os sumos sacerdotes, zombando, diziam uns aos outros com os escribas: Salvou os outros, a si mesmo não pode salvar. O Cristo, rei de Israel, desça agora da cruz, para que vejamos e creiamos. E os que com ele estavam crucificados insultavam-no.
+
+@trecho Jerônimo | no lugar citado
+Atado o potro da Judeia à vinha, e o seu manto mergulhado no sangue da uva, dilaceram os cabritos a vinha, blasfemando contra Cristo, e movendo as suas cabeças: por isso se diz: E os que passavam blasfemavam dele, movendo as suas cabeças, e dizendo: Ah, tu que destróis o templo de Deus.
+
+@trecho Teofilato | sobre: Ah, tu que destróis o templo
+Os que passavam, com efeito, blasfemavam de Cristo, exprobrando-lhe como a um sedutor. O diabo, porém, os movia a dizer que descesse da cruz: porque, com efeito, sabia que a salvação se fazia pela cruz, de novo se introduzia para tentar Cristo, para que, se descesse da cruz, se tornasse certo que não é verdadeiramente o Filho de Deus, e assim a salvação que é pela cruz fosse destruída. Mas ele, sendo verdadeiro Filho de Deus, não desceu: se, com efeito, devesse descer, não teria subido ali desde o princípio; mas porque via que por este modo convinha que se fizesse a salvação, suportou ser crucificado e padecer muitas outras coisas, e levar a termo a sua obra. Segue-se: Semelhantemente também os sumos sacerdotes, zombando, diziam uns aos outros com os escribas: Salvou os outros, a si mesmo não pode salvar. Diziam isto abolindo os milagres dele, como se por ele tivessem sido realizados segundo a aparência: operando milagres, com efeito, salvava a muitos.
+
+@trecho Beda | sobre: Semelhantemente também os sumos sacerdotes diziam
+Assim também, sem querer, confessam que salvou os outros. Por isso vos condena a vossa sentença: aquele, com efeito, que salvou os outros, podia salvar-se a si mesmo.
+
+@ligacao
+Segue-se: O Cristo, rei de Israel, desça agora da cruz, para que vejamos e creiamos.
+
+@trecho Jerônimo | sobre: Desça agora da cruz
+E viram depois que ressuscitava do sepulcro aquele que não acreditavam poder descer do patíbulo da cruz. Onde está, ó judeus, a vossa infidelidade? A vós mesmos consulto, a vós mesmos peço por juízes. Quanto é mais admirável que um morto possa ressuscitar, do que que um ainda vivo queira descer da cruz? Pouco pedistes, quando maiores coisas aconteceram; mas a vossa infidelidade não pôde ser sanada por sinais muito mais fortes aquele que pedistes. Aqui “todos se desviaram, juntamente se tornaram inúteis:” Sl 13: por isso se segue: E os que com ele estavam crucificados insultavam-no.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 16
+Como é verdadeiro isto, visto que um deles insultou, segundo o testemunho de Lucas, e o outro também o repreendeu e creu em Deus; a não ser que entendamos que Mateus e Marcos, tocando brevemente este lugar, puseram o plural pelo singular?
+
+@trecho Teofilato | sobre: Semelhantemente também os que com ele estavam crucificados
+Ou então, os dois no princípio o insultavam; depois um, reconhecendo-o inocente, repreende o outro, que blasfemava.
+
+@secao 6 | Vulgata Mc 15,33-37 | atual Mc 15,33-37 | Parma p. 429 (Evangelho), p. 434–435 (comentário)
+@evangelho
+E, feita a hora sexta, fizeram-se trevas sobre toda a terra até a hora nona. E à hora nona exclamou Jesus em voz alta, dizendo: Eli, Eli, lammasabactani: que se interpreta: Deus meu, Deus meu, para que me abandonaste? E alguns dos circunstantes diziam: Eis que chama Elias. Correndo, porém, um, e enchendo uma esponja de vinagre, e pondo-a em volta de um caniço, dava-lhe de beber, dizendo: Deixai, vejamos se vem Elias para o tirar. Jesus, porém, emitida uma grande voz, expirou
+
+@trecho Beda | sobre: À hora sexta fizeram-se trevas
+A luz claríssima retraiu do mundo os seus raios, para que nem visse o Senhor pendente, nem os ímpios blasfemadores gozassem da sua luz: por isso se diz: E, feita a hora sexta, fizeram-se trevas por toda a terra até a hora nona.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 17
+Acrescenta, porém, Lucas por que se fizeram as trevas, isto é, o sol escurecido.
+
+@trecho Teofilato | sobre: Fizeram-se trevas até a hora nona
+Se o tempo fosse de eclipse, poderia alguém dizer que esta paixão tinha sido natural; mas então era a lua décima quarta, quando o eclipse natural não pode acontecer.
+
+@ligacao
+Segue-se: E à hora nona exclamou Jesus em voz alta, dizendo, Eli, Eli
+
+@trecho Jerônimo | sobre: E à hora nona
+À hora nona acha-se, posta abaixo a casa, a décima dracma que se perdera.
+
+@trecho Beda
+Pois também quando Adão pecou, está escrito que ouviu a voz do Senhor Deus que passeava no paraíso à brisa depois do meio-dia; e à hora em que o primeiro Adão, pecando, introduziu a morte neste mundo, na mesma hora o segundo Adão, morrendo, destruiu a morte. E deve-se notar que, afastando-se do centro do mundo o sol, foi crucificado o Senhor; nascendo, porém, o sol, celebrou os mistérios da sua ressurreição: porque “morreu por causa dos nossos pecados, e ressuscitou para a nossa justificação:” Rm 4. Não te admires da humildade das palavras, das queixas do abandonado, quando sabes a forma de servo, e vês o escândalo da cruz. Assim como, com efeito, ter fome e sede e fadiga não eram próprios da divindade, mas paixões corporais; assim o que se diz, Para que me abandonaste? era próprio de voz corporal: porque o corpo costuma, segundo a natureza, de modo nenhum querer ser privado da vida que lhe está unida. Embora, com efeito, o próprio Salvador dissesse isto; mas mostrava propriamente a fragilidade do corpo: como homem, pois, fala, trazendo consigo os movimentos neles, de modo que, postos em perigos, julguemos ser abandonados pelo Senhor.
+
+@trecho Teofilato | sobre: Deus meu, por que me abandonaste?
+Ou então, isto fala a Deus o homem crucificado por mim: nós, com efeito, homens, fomos abandonados, ele nunca foi abandonado pelo Pai: ouve, com efeito, o que diz Jo 16: “Não estou só, mas o Pai está comigo.” E ainda que também tenha dito isto pelos judeus, como que sendo ele mesmo também judeu segundo a carne; como se dissesse: Para que abandonaste o povo hebreu, para que crucificassem o teu Filho? Assim como, com efeito, às vezes costumamos dizer, Deus me revestiu, isto é, a minha natureza, a saber, a humana; assim também aqui, abandonaste-me, convém entender a natureza humana, ou o povo judaico.
+
+@ligacao
+Segue-se: E alguns dos circunstantes, ouvindo, diziam: Eis que chama Elias.
+
+@trecho Beda | sobre: Alguns diziam, Chama Elias
+Mas julgo que estes foram soldados romanos, que não entendiam a propriedade da língua hebraica; mas, do que disse, Eli, Eli, julgando que por ele foi chamado Elias. Se, porém, quiseres entender os judeus que disseram isto; fazem isto para o infamarem de fraqueza, porque implora o auxílio de Elias. Segue-se: Correndo, porém, um, e enchendo uma esponja de vinagre etc. Por que causa o vinagre foi dado ao Senhor para beber, João mostra mais plenamente cap. 19, dizendo que “Jesus, para que se cumprisse a Escritura, disse: Tenho sede. Eles, porém, tendo enchido de vinagre uma esponja, a aplicaram à sua boca.”
+
+@trecho Jerônimo | no lugar citado
+Dá a entender, porém, aqui a semelhança dos judeus: enchem de vinagre, isto é, de malícia e dolo, a esponja sobre uma cana fraca, seca, apta para o fogo.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 17
+De Elias, porém, Mateus narrou que não o próprio que ofereceu a esponja com vinagre, mas os outros disseram: por isso entendemos que tanto aquele como os outros disseram isto.
+
+@trecho Jerônimo | sobre: Jesus enviada uma grande voz
+Enfraquecida a carne, a voz divina prevaleceu, que diz: “Abri-me as portas da justiça:” Sl 117: por isso se segue: Jesus, porém, emitida uma grande voz, expirou. Com voz baixa, ou sem voz, morremos nós, que somos da terra; aquele, porém, expirou com a voz exaltada, que desceu do céu.
+
+@trecho Teofilato | no mesmo lugar
+E o que domina a morte e lhe ordena, como Senhor expira com poder. Qual, porém, tenha sido esta voz, Lucas declara cap. 23: “Pai (diz) nas tuas mãos encomendo o meu Espírito.” Cristo, com efeito, quis desde então declarar-nos por isto que as almas dos santos sobem às mãos de Deus: pois antes as almas de todos eram retidas pelos infernos, até que veio aquele que pregou aos cativos a remissão.
