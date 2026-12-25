@@ -6582,3 +6582,33 @@ Pontuação: as vírgulas entre sujeito e verbo ficaram fora; «Magdalenae....»
 - Só escrevi em `oficina/` (rascunhos/mc16.txt, especificacoes/mc16.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
 - Commit de entrega: ver a mensagem do commit «Catena 2-03 (oficina): mc16 entregue (ciclo 5)».
 Entregue para revisão.
+
+## Fecho do lote mc15 e mc16 (tarefa 2-03, ciclo 5)
+
+### Commits de entrega
+
+| Capítulo | Commit |
+|---|---|
+| mc15 | `f0e6f3d` (parcial, seções 1 a 3), `bd36273` (parcial, seções 1 a 4), `427a6f9` (parcial, seções 1 a 6) e `0eb603c` (inteiro) |
+| mc16 | `2e75a9d` (inteiro) |
+| fecho do lote | commit «Catena 2-03 (oficina): lote mc15 e mc16 entregue para revisão (ciclo 5)» |
+
+No meio do mc15 o remoto avançou com commits do revisor (`registro-editorial.json` e `catena.test.mjs`); fiz `git merge` do ramo, sem rebase (`c7b7d15`), reexecutei os testes e enviei.
+
+### Verificação final
+
+| Capítulo | medir-rascunho | verificar-espec | verificar-diario |
+|---|---|---|---|
+| mc15 | 0 erros, 0 avisos (115 blocos, 8 seções) | 0 problemas (3 erros de Parma do D5 registrados) | 0 citações fora dos textos |
+| mc16 | 0 erros, 2 avisos de razão com exame (94 blocos, 4 seções) | 0 problemas (1 erro de Parma do D5 registrado) | 0 citações fora dos textos |
+
+Testes: `node --test "ferramentas/testes/*.test.mjs"` → 880 aprovados, 0 falhas.
+
+### Limitações do lote
+
+- As referências bíblicas das notas e das citações não foram conferidas contra um texto bíblico.
+- As testemunhas de `fontes/` foram comparadas só por texto, sem as imagens; «nenhuma testemunha foi achada» quer dizer que a busca por texto não achou a frase; nada foi conferido na imagem.
+- Não consultei o Oxford nem tradução moderna.
+- Muitas linhas do log dizem «grep específico não feito; ver E»; os greps de precedente que rodei de fato estão na parte E de cada capítulo.
+- Os nomes e termos sem precedente em `portugues/` estão marcados «NÃO achei precedente» na parte E.
+- Só escrevi em `oficina/`; não apliquei revisão nem fechei capítulo.
