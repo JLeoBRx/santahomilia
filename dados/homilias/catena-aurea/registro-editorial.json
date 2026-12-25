@@ -164,7 +164,7 @@
   },
   "etapa_2": {
    "titulo": "Tradução portuguesa de Marcos",
-   "estado": "em andamento: lotes de tradução concluídos (2-03); falta o fecho da Etapa 2",
+   "estado": "em andamento",
    "aprovacao": "«Autorizar Etapa 2», resposta do responsável, em 24/12/2026 (UTC), à proposta da Etapa 2 (a tradução portuguesa, no fluxo da oficina de Vianney: o tradutor traduz em lotes e o revisor confere e aplica as correções, com diário).",
    "plano": "marcos/TRADUCAO.md",
    "metodo": "Tradução do latim de trabalho (Etapa 1), integral e fiel, com os mesmos blocos e linhas; os erros de impressão de Parma seguem a leitura de revisao/erros-de-parma.tsv (D5); as outras formas evidentemente erradas lêem-se pelo sentido, com a evidência das testemunhas, e ficam registradas. Cada capítulo passa pela verificação automática (ferramentas/homilias/catena/traducao.py) e pela segunda leitura com o latim, gravada em marcos/revisao-traducao/mcNN.json; as escolhas ficam em marcos/DIARIO-DA-TRADUCAO.md.",
