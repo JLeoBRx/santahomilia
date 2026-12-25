@@ -104,7 +104,7 @@ responsável. As palavras são as do latim de trabalho (sem o cabeçalho).
 
 ## Próxima tarefa
 
-**Ciclo 5 (tarefa 2-03): mc15 e mc16**, cerca de 11.600 palavras latinas, os dois últimos capítulos de Marcos. **Aguarda a autorização do responsável.** O latim de mc11 a mc16 foi conferido na tarefa 1-07 (`RELATORIO-ETAPA1.md`, seção 11).
+**Ciclo 5 (tarefa 2-03): mc15 e mc16**, cerca de 11.600 palavras latinas, os dois últimos capítulos de Marcos. **Autorizado pelo responsável** em 25/12/2026 («Aprovar e autorizar», com a aprovação do ciclo 4). O latim de mc11 a mc16 foi conferido na tarefa 1-07 (`RELATORIO-ETAPA1.md`, seção 11).
 
 1. Leia as lições acima (piloto, ciclo 1, mc02, ciclo 2, ciclo 3 e ciclo 4); valem para todo o lote.
 2. Use o latim como está em `latim/`. Os erros de impressão de Parma destes capítulos estão em `revisao/erros-de-parma.tsv` (D5), e `verificar-espec` exige cada um na especificação. Se faltar uma palavra no latim, ou se uma forma não der sentido, não a acrescente nem a invente na tradução: registre a dúvida com o que cada testemunha traz (lições 2 e 3 do ciclo 3; lição 5 do ciclo 4).

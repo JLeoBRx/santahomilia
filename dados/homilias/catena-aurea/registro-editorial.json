@@ -175,7 +175,7 @@
     {
      "id": "2-03",
      "titulo": "Lotes de tradução (mc01, seções 5 a 13, a mc16), com revisão e correções aplicadas pelo revisor",
-     "estado": "ciclos 1, 2 e 3 concluídos e aprovados; ciclo 4 (mc11 a mc14) traduzido, revisto e fechado pelo revisor, aguarda a aprovação do responsável",
+     "estado": "ciclos 1, 2, 3 e 4 concluídos e aprovados; ciclo 5 (mc15 e mc16) autorizado",
      "plano": "marcos/oficina/revisao.md, «Plano dos lotes»: ciclo 1, mc01 (seções 5 a 13) e mc02 (calibragem); ciclo 2, mc03 a mc06; ciclo 3, mc07 a mc10; ciclo 4, mc11 a mc14; ciclo 5, mc15 e mc16. Cada lote depende da autorização do responsável.",
      "ciclos": [
       {
@@ -274,7 +274,7 @@
       {
        "ciclo": 4,
        "capitulos": "mc11, mc12, mc13 e mc14",
-       "estado": "mc11, mc12, mc13 e mc14 entregues, revistos e fechados; aguarda a aprovação do responsável",
+       "estado": "concluído e aprovado pelo responsável: mc11, mc12, mc13 e mc14 entregues, revistos e fechados",
        "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Aprova o ciclo 3 (mc07 a mc10) e autoriza o ciclo 4 (mc11 a mc14)?»",
        "entregas": [
         {
@@ -302,12 +302,20 @@
          "fechamento": "2026-12-25: marcos/portugues/mc14.txt; conferência em marcos/revisao-traducao/mc14.json (204 blocos, 0 erros, 5 aviso(s) examinado(s); 31 mudanças, 35 dúvidas, 15 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
         }
        ],
-       "correcoes_do_latim": "Regra D6, na revisão do ciclo 4 (25/12/2026), cada caso visto na imagem de Parma: 46 decisões de leitura do OCR em marcos/revisao/decisoes.tsv (mc11 17, mc12 7, mc13 4, mc14 18), 13 erros de impressão de Parma na tabela D5 (dois substituem no lugar uma decisão anterior, cuja nota fica dentro da nova), a correção S26 da divisão (marcos/revisao/segmentacao.json) e as palavras repostas P24 e P25 (marcos/revisao/palavras-repostas.json). Relatadas em marcos/oficina/revisao.md, revisão do ciclo 4, e no diário oficial, capítulo a capítulo."
+       "correcoes_do_latim": "Regra D6, na revisão do ciclo 4 (25/12/2026), cada caso visto na imagem de Parma: 46 decisões de leitura do OCR em marcos/revisao/decisoes.tsv (mc11 17, mc12 7, mc13 4, mc14 18), 13 erros de impressão de Parma na tabela D5 (dois substituem no lugar uma decisão anterior, cuja nota fica dentro da nova), a correção S26 da divisão (marcos/revisao/segmentacao.json) e as palavras repostas P24 e P25 (marcos/revisao/palavras-repostas.json). Relatadas em marcos/oficina/revisao.md, revisão do ciclo 4, e no diário oficial, capítulo a capítulo.",
+       "aprovacao": "«Aprovar e autorizar», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova o ciclo 4 (mc11 a mc14) e autoriza o ciclo 5 (mc15 e mc16)?»"
+      },
+      {
+       "ciclo": 5,
+       "capitulos": "mc15 e mc16",
+       "estado": "autorizado; com o tradutor",
+       "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova o ciclo 4 (mc11 a mc14) e autoriza o ciclo 5 (mc15 e mc16)?»",
+       "entregas": []
       }
      ]
     }
    ],
-   "pendente_do_responsavel": "Avaliar a revisão do ciclo 4 (mc11 a mc14, marcos/oficina/revisao.md) e, se aprovada, autorizar o ciclo 5 (mc15 e mc16)."
+   "pendente_do_responsavel": "Enviar ao tradutor o pedido do ciclo 5 (mc15 e mc16); depois da entrega, avaliar a revisão desse ciclo, o último de Marcos. O fecho da Etapa 2 e a Etapa 3 (o site) pedem autorização própria."
   },
   "etapa_3": {
    "titulo": "Integração ao site e distribuição pelos versículos",
