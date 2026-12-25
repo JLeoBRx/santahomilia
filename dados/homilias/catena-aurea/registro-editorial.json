@@ -164,7 +164,7 @@
   },
   "etapa_2": {
    "titulo": "Tradução portuguesa de Marcos",
-   "estado": "concluída; aguarda a avaliação do responsável",
+   "estado": "concluída e aprovada pelo responsável",
    "aprovacao": "«Autorizar Etapa 2», resposta do responsável, em 24/12/2026 (UTC), à proposta da Etapa 2 (a tradução portuguesa, no fluxo da oficina de Vianney: o tradutor traduz em lotes e o revisor confere e aplica as correções, com diário).",
    "plano": "marcos/TRADUCAO.md",
    "metodo": "Tradução do latim de trabalho (Etapa 1), integral e fiel, com os mesmos blocos e linhas; os erros de impressão de Parma seguem a leitura de revisao/erros-de-parma.tsv (D5); as outras formas evidentemente erradas lêem-se pelo sentido, com a evidência das testemunhas, e ficam registradas. Cada capítulo passa pela verificação automática (ferramentas/homilias/catena/traducao.py) e pela segunda leitura com o latim, gravada em marcos/revisao-traducao/mcNN.json; as escolhas ficam em marcos/DIARIO-DA-TRADUCAO.md.",
@@ -342,16 +342,40 @@
     {
      "id": "2-04",
      "titulo": "Fecho da Etapa 2: uniformização dos 17 textos e relatório",
-     "estado": "concluída; aguarda a avaliação do responsável",
+     "estado": "concluída e aprovada pelo responsável",
      "autorizacao": "«Autorizar fecho Etapa 2», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Autoriza o fecho da Etapa 2 de Marcos nesses termos?»: uniformizar os 17 textos só onde a regra já foi decidida (fórmulas fixas, vocabulário fixado, indicações e autores), devolver ao responsável o que não tiver regra, e fechar com relatório, registro, testes e commit.",
-     "resultado": "141 mudanças em 15 capítulos (H-mcNN-NN; mc00 e mc02 sem mudança): 6 «por isso se segue» (as seis do piloto, mc01), 71 «Ou então,» para «Vel», 23 da Lei de Moisés com maiúscula (26 ocorrências), 26 «commemorare» → «mencionar», 7 «dilectio» → «dileção», 7 advérbios do Evangelho («protinus» → «imediatamente», «continuo» → «sem demora») e 1 «denuntiare» → «declarar». Autores e indicações já estavam uniformes. O que tinha motivo registrado no diário ficou, com o porquê. Aplicadas sobre a tradução conferida; a conferência de cada capítulo foi refeita (marcos/revisao-traducao/mcNN.json, com a lista «fecho_da_etapa_2»), e conferir dá 17 capítulos, 0 erros. Registradas no diário oficial (marcos/DIARIO-DA-TRADUCAO.md, «Fecho da Etapa 2») e em marcos/oficina/revisao.md (fecho e lições para os próximos livros). Relatório: marcos/RELATORIO-ETAPA2.md. Nenhum caso sem regra decidida pediu decisão do responsável."
+     "resultado": "141 mudanças em 15 capítulos (H-mcNN-NN; mc00 e mc02 sem mudança): 6 «por isso se segue» (as seis do piloto, mc01), 71 «Ou então,» para «Vel», 23 da Lei de Moisés com maiúscula (26 ocorrências), 26 «commemorare» → «mencionar», 7 «dilectio» → «dileção», 7 advérbios do Evangelho («protinus» → «imediatamente», «continuo» → «sem demora») e 1 «denuntiare» → «declarar». Autores e indicações já estavam uniformes. O que tinha motivo registrado no diário ficou, com o porquê. Aplicadas sobre a tradução conferida; a conferência de cada capítulo foi refeita (marcos/revisao-traducao/mcNN.json, com a lista «fecho_da_etapa_2»), e conferir dá 17 capítulos, 0 erros. Registradas no diário oficial (marcos/DIARIO-DA-TRADUCAO.md, «Fecho da Etapa 2») e em marcos/oficina/revisao.md (fecho e lições para os próximos livros). Relatório: marcos/RELATORIO-ETAPA2.md. Nenhum caso sem regra decidida pediu decisão do responsável.",
+     "aprovacao": "«Aprovar e autorizar», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova o fecho da Etapa 2 e autoriza a Etapa 3 (o site) de Marcos?»."
     }
    ],
-   "pendente_do_responsavel": "Avaliar o fecho da Etapa 2 (marcos/RELATORIO-ETAPA2.md) e autorizar a Etapa 3 de Marcos (o site, D2). A publicação pede autorização própria."
+   "avaliacao_do_fecho": "«Aprovar e autorizar», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova o fecho da Etapa 2 e autoriza a Etapa 3 (o site) de Marcos?»."
   },
   "etapa_3": {
    "titulo": "Integração ao site e distribuição pelos versículos",
-   "estado": "não iniciada"
+   "estado": "em andamento: Marcos no site em prévia; aguarda a avaliação do responsável",
+   "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova o fecho da Etapa 2 e autoriza a Etapa 3 (o site) de Marcos?». A publicação (merge em main) pede autorização própria.",
+   "decisoes_aplicadas": "D2 (cartão da Catena em todo dia cujo Evangelho seja de Marcos, separado das homilias; página com os trechos das seções correspondentes, na ordem do Evangelho, com o nome do autor; no catálogo, Marcos por capítulo; índice próprio, separado do índice das homilias) e D3 (nomes dos autores como a Catena os dá, com nota geral sobre o método e as atribuições, sem investigar trecho por trecho).",
+   "tarefas": [
+    {
+     "id": "3-01",
+     "titulo": "Marcos no site, em prévia: índice próprio, cartão no dia, página dos trechos, catálogo por capítulo",
+     "estado": "concluída; aguarda a avaliação do responsável",
+     "resultado": [
+      "Índice próprio dados/homilias/catena-aurea/indice.json, gerado por ferramentas/homilias/catena/indice_site.mjs a partir da tradução (marcos/portugues/) e do índice das leituras: as 105 seções (alcance na numeração atual e na da Vulgata, autores, número de trechos, dias em que aparecem) e os 77 Evangelhos de Marcos do índice das leituras, cada um com as suas seções. O índice das homilias não mudou.",
+      "Correspondência pelos versículos, mecânica: uma seção aparece no dia cujo Evangelho lê ao menos um versículo dela, na numeração atual. Nos versículos partidos (Mc 6,6 e 15,20), a seção que começa pela segunda metade não conta esse versículo; assim o Evangelho Mc 6,1-6 (14º domingo do Tempo Comum, Ano B) mostra só a seção de Nazaré, e Mc 6,7-13 só a da missão dos Doze. Em 26 dos 77 Evangelhos as seções, inteiras, vão além do Evangelho do dia, e a página o diz.",
+      "No dia: um cartão «Catena Aurea» separado das homilias, entre as homilias e as leituras, um por Evangelho de Marcos (inclusive o das leituras alternativas), com os autores e as seções; abre a página dos trechos (#/dia/AAAA-MM-DD/catena/REF), com o Evangelho de cada seção (a Vulgata, traduzida pelo projeto, com o aviso de que não é o texto do Lecionário), os trechos com o nome do autor e a indicação da Catena, e as ligações. Como nas homilias, num dia de festa cujas leituras próprias faltam no acervo, a Catena não aparece.",
+      "No catálogo das homilias: Marcos por capítulo, com a carta dedicatória e o prefácio; cada capítulo abre uma página inteira (#/catena/marcos/N), com a numeração da Vulgata quando difere e os dias em que cada seção é lida. Na página Sobre, um parágrafo da Catena. Tudo só com o endereço ?previa, com o selo «prévia · não publicado».",
+      "Nota D3 (método e autoria), na fonte de cada página: o texto é a redação de Santo Tomás; o que ele diz do método nas cartas dedicatórias, como as resume De Rubeis na edição de Turim de 1902, e o que diz a carta de Marcos (as exposições gregas traduzidas para o latim); os nomes como a Catena os dá; algumas atribuições hoje contestadas; nem todos os autores são santos; a autoria não foi investigada trecho por trecho.",
+      "Testes (ferramentas/testes/catena.test.mjs, Etapa 3): o índice em dia; Marcos em prévia, sem nada visível sem ?previa; as 105 seções e os 1456 trechos lidos pelo site sem perda; as seções de nove Evangelhos e os dias de sete datas, escritos à mão; a regra das leituras próprias que faltam; o texto da página igual ao arquivo; a nota D3 e o crédito da tradução. Prévia vista no navegador (sem erros no console)."
+     ],
+     "limites": [
+      "Os dois casos concretos de autoria que o inventário da Etapa 0 anotou (o comentário de «Jerônimo» sobre Marcos, hoje tido como de outro autor; parte do «Crisóstomo» sobre Marcos, da cadeia grega atribuída a Vítor de Antioquia) não entraram na nota do site, porque não foram conferidos numa fonte do projeto, como o inventário exige. A nota fala só de atribuições contestadas em geral.",
+      "A correspondência segue o índice das leituras do site tal como está. Nele, o Domingo de Ramos do Ano B (ramos-B) traz as leituras de Corpus Christi B (Ex 24; Hb 9; Mc 14,12-16.22-26), sem a Paixão nem o Evangelho da procissão, e Ramos A e C estão incompletos; a quinta-feira da 7ª semana do Tempo Comum, Ano II, traz «Mc 9,41-43.45-56.47-50», erro de digitação. A Catena mostra o que o índice indica; a correção do índice das leituras é outra tarefa e cabe ao responsável.",
+      "22 das 105 seções não são lidas em nenhum dia do índice das leituras (quase todas da Paixão, que o índice não traz) e ficam só no catálogo."
+     ]
+    }
+   ],
+   "pendente_do_responsavel": "Avaliar a prévia de Marcos (tarefa 3-01) e autorizar, à parte, a publicação (merge em main). Decidir se o índice das leituras deve ser corrigido no Domingo de Ramos (A, B e C) e na quinta-feira da 7ª semana do Tempo Comum, Ano II."
   }
  },
  "observacoes_fora_do_escopo": [

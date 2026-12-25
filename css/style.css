@@ -549,3 +549,21 @@ h4.subsecao .ref { color: var(--texto-3); font-weight: 500; margin-left: .4em; }
 .link-cnbb a svg { vertical-align: -2px; }
 .sem-homilia { font-family: var(--fonte-ui); margin: 4px 0 10px; }
 .catalogo-preparacao p { margin: 0; color: var(--texto-2); }
+
+/* ---------------------------------------------------------- Catena Aurea */
+.bloco-catena > h3.secao { margin-top: 1.6em; }
+.texto-catena .catena-secao { margin: 0 0 2.2em; }
+.texto-catena .catena-secao + .catena-secao { padding-top: 1.4em; border-top: 1px solid var(--linha); }
+.catena-ref { font-family: var(--fonte-titulo); font-weight: 600; font-size: 1.25rem; margin: 0 0 .5em; }
+.catena-ref small { font-family: var(--fonte-ui); font-weight: 400; font-size: .78rem; color: var(--texto-3); margin-left: 6px; }
+.catena-dias { margin: -.2em 0 .9em !important; font-family: var(--fonte-ui); font-size: .8rem; line-height: 1.45; color: var(--texto-3); text-align: left !important; }
+.catena-evangelho { margin: 0 0 1.4em; padding: 10px 14px; border-left: 3px solid var(--cor-dia); background: var(--cor-dia-suave); border-radius: 0 var(--raio-p) var(--raio-p) 0; }
+.catena-evangelho p { margin: 0; font-style: italic; }
+.catena-trecho { margin: 0 0 1.1em; }
+.catena-trecho p { margin: 0 0 .5em; }
+.catena-autor { margin: 0 0 .25em !important; font-family: var(--fonte-ui); font-size: .78rem !important; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--rubrica); text-align: left !important; }
+.catena-autor span { font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--texto-3); margin-left: 4px; }
+.catena-ligacao { margin: 0 0 1.1em; font-style: italic; color: var(--texto-2); }
+.catalogo-catena .catalogo-intro { font-size: .86rem; }
+.catalogo-catena .selo-previa { margin-left: 8px; }
+.catalogo-salto a { color: var(--cor-dia); font-weight: 600; }

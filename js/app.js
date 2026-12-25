@@ -6,6 +6,8 @@
  *   #/dia/AAAA-MM-DD/homilia/ID       homilia de um santo ligada ao dia
  *   #/homilias                        catálogo geral das homilias
  *   #/homilias/ID                     uma homilia, fora de um dia do calendário
+ *   #/dia/AAAA-MM-DD/catena/REF       Catena Aurea: os trechos sobre o Evangelho REF do dia
+ *   #/catena/LIVRO/N                  Catena Aurea: um capítulo inteiro (N = 0: carta e prefácio)
  *   #/calendario/AAAA-MM?dia=...      calendário
  *   #/sobre                           créditos e procedência
  * Endereços antigos (#/liturgia-diaria/…, #/horas/…) são redirecionados.
@@ -16,6 +18,7 @@ import {
 } from './liturgical-calendar.js';
 import * as LT from './leituras.js';
 import * as HM from './homilias.js';
+import * as CT from './catena.js';
 import { esc, ICONE_INFO } from './render.js';
 import { desenharMes, detalheDia, seletorAno, seletorMes, corHex } from './calendar.js';
 
@@ -142,7 +145,7 @@ function blocoLeituras(res, chaveAtual) {
 
 // ------------------------------------------------------------- homilias dos santos
 /** Faixa mostrada só na prévia (endereço com ?previa) e só se houver algo em prévia: o que vem marcado como prévia não está publicado. */
-const faixaPrevia = () => (HM.emPrevia() && HM.temPrevia()
+const faixaPrevia = () => (HM.emPrevia() && (HM.temPrevia() || CT.temPrevia())
   ? `<div class="faixa-previa" role="note">${ICONE_INFO}<span><strong>Prévia.</strong> Os textos marcados como prévia ainda não estão publicados; esta visualização serve só para conferência.</span></div>`
   : '');
 /** Título histórico + identificação quando o título se repete na obra (ex.: “Prólogo — Parte II, n.º 27”); o título não muda. */
@@ -175,6 +178,152 @@ function blocoHomilias(res, iso, op) {
   </section>`;
 }
 
+// ------------------------------------------------------------- Catena Aurea
+const seloPreviaLivro = (l) => (l?.estado === 'previa' ? '<span class="selo-previa">prévia · não publicado</span>' : '');
+const listaAutores = (as) => (as.length > 1 ? `${as.slice(0, -1).join(', ')} e ${as.at(-1)}` : as[0] || '');
+/** Cartão da Catena no dia, separado das homilias (decisão D2): um por Evangelho de um livro já no site. */
+function blocoCatena(res, iso, op) {
+  const lista = CT.catenaDoDia(res);
+  if (!lista.length) return '';
+  const ob = CT.obra() || {};
+  const q = op ? '?op=' + encodeURIComponent(op) : '';
+  return `<section class="bloco-leitura bloco-catena" id="catena">
+    <h3 class="secao">Catena Aurea</h3>
+    ${lista.map((e) => {
+      const l = CT.livro(e.livro);
+      const n = e.secoes.reduce((s, x) => s + x.trechos, 0);
+      return `<div class="homilia-cartao catena-cartao">
+        <p class="homilia-autor">${esc(ob.compilador || '')}<span>${esc(ob.compilador_titulo || '')}</span>${seloPreviaLivro(l)}</p>
+        <p class="homilia-titulo">Os Padres sobre o Evangelho do dia (${esc(e.ref)}) · <em>${esc(ob.titulo || '')}</em></p>
+        <ul class="homilia-motivos">
+          ${e.rotulo ? `<li><strong>${esc(e.rotulo)}.</strong></li>` : ''}
+          <li>${n} ${n === 1 ? 'trecho' : 'trechos'} de ${esc(listaAutores(CT.autoresDe(e.secoes)))}, reunidos por Santo Tomás versículo a versículo${e.secoes.length > 1 ? ` (${e.secoes.length} seções: ${esc(e.secoes.map((x) => CT.mostrarRef(x.atual)).join('; '))})` : ` (seção ${esc(CT.mostrarRef(e.secoes[0].atual))})`}.</li>
+        </ul>
+        <a class="botao" href="#/dia/${iso}/catena/${encodeURIComponent(e.ref)}${q}">${svg('livro')} Ler a Catena</a>
+      </div>`;
+    }).join('')}
+  </section>`;
+}
+
+/** Uma seção da Catena: o Evangelho comentado e os trechos, cada um com o nome do autor como a Catena o dá. */
+function htmlSecaoCatena(s, info, comDias, id = `secao-${s.n}`) {
+  const outra = s.vulgata && s.vulgata !== s.atual ? ` <small>na Vulgata, ${esc(CT.mostrarRef(s.vulgata))}</small>` : '';
+  const dias = comDias && info?.dias?.length ? `<p class="catena-dias">Lida em: ${esc(HM.juntarRotulos(info.dias).join('; '))}.</p>` : '';
+  return `<section class="catena-secao" id="${id}">
+    <h2 class="catena-ref">${s.titulo ? esc(s.titulo) : `${esc(CT.mostrarRef(s.atual))}${outra}`}</h2>
+    ${dias}
+    ${s.evangelho ? `<blockquote class="catena-evangelho">${s.evangelho.split('\n').map((l) => `<p>${esc(l)}</p>`).join('')}</blockquote>` : ''}
+    ${s.epigrafe ? `<blockquote class="epigrafe-sermao catena-epigrafe"><p>${esc(s.epigrafe)}</p></blockquote>` : ''}
+    ${s.texto ? s.texto.split('\n').map((l) => `<p>${esc(l)}</p>`).join('') : ''}
+    ${s.blocos.map((b) => (b.tipo === 'ligacao'
+      ? `<p class="catena-ligacao">${esc(b.texto)}</p>`
+      : `<div class="catena-trecho"><p class="catena-autor">${esc(b.autor)}${b.indicacao ? ` <span>${esc(b.indicacao)}</span>` : ''}</p>${b.texto.split('\n').map((l) => `<p>${esc(l)}</p>`).join('')}</div>`)).join('')}
+  </section>`;
+}
+const partesVozCatena = (secoes) => secoes.flatMap((s) => [s.titulo ? `${s.titulo}.` : `${CT.mostrarRef(s.atual).replace(/^Mc /, 'Marcos, capítulo ').replace(/,(.*)$/, (m, v) => `, ${/-/.test(v) ? 'versículos' : 'versículo'} ${v}`)}.`, s.evangelho, s.epigrafe, s.texto,
+  ...s.blocos.flatMap((b) => (b.tipo === 'ligacao' ? [b.texto] : [`${b.autor}.`, b.texto]))]).filter(Boolean);
+function fonteCatena(l, arquivos) {
+  const ob = CT.obra() || {};
+  const tr = ob.traducao || {};
+  return `<section class="homilia-fonte">
+    <h3>Fonte</h3>
+    <p><strong>A obra:</strong> ${esc(ob.descricao || '')}</p>
+    <p><strong>Método e autoria:</strong> ${esc(ob.metodo || '')} ${esc(ob.autoria || '')}</p>
+    <p><strong>O Evangelho:</strong> ${esc(ob.evangelho || '')}</p>
+    <p><strong>Texto latino:</strong> ${esc(l.edicao || '')}</p>
+    <p><strong>Tradução:</strong> ${esc(tr.credito || '')} ${esc(tr.erros_de_parma || '')} ${esc(l.criterios || '')}</p>
+    ${tr.revisao_humana ? `<p><strong>Revisão:</strong> ${esc(tr.revisao_humana)}</p>` : ''}
+    <p class="homilia-arquivo">${arquivos.length > 1 ? 'Arquivos do texto' : 'Arquivo do texto'}: ${arquivos.map((a) => `<code>dados/${esc(a)}.txt</code>`).join(', ')}</p>
+  </section>`;
+}
+const controleVoz = (rotulo) => ('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window ? `<div class="controle-voz" role="group" aria-label="${rotulo}">
+      <button class="botao fino" data-voz="ouvir">${svg('som')} Ouvir</button>
+      <button class="botao fino" data-voz="pausar" hidden>Pausar</button>
+      <button class="botao fino" data-voz="continuar" hidden>Continuar</button>
+      <button class="botao fino" data-voz="parar" hidden>Parar</button>
+      <small>Leitura pela voz sintetizada do seu aparelho (não é uma gravação).</small>
+    </div>` : '');
+
+/** A Catena sobre o Evangelho de um dia: as seções que leem ao menos um versículo dele, na ordem do Evangelho. */
+async function telaCatenaDoDia(iso, refCod, op) {
+  const ref = decodeURIComponent(refCod);
+  const q = op ? '?op=' + encodeURIComponent(op) : '';
+  const voltar = `#/dia/${iso}${q}`;
+  marcarNav('dia');
+  const d = cal.dia(iso);
+  if (op === undefined) op = escolhaDoDia(iso);
+  const cel = LT.celebracaoEscolhida(d, op);
+  definirCor(cel.cor || d.cor);
+  const e = CT.catenaDoDia(LT.resolver(d, op)).find((x) => x.ref === ref);
+  if (!e) { location.hash = voltar; return; }
+  const l = CT.livro(e.livro);
+  carregando();
+  const caps = [...new Set(e.secoes.map((s) => s.capitulo))];
+  const textos = await Promise.all(caps.map((n) => CT.carregarCapitulo(l, n)));
+  const secoes = e.secoes.map((s) => ({ ...textos[caps.indexOf(s.capitulo)]?.secoes.find((x) => x.n === s.n), capitulo: s.capitulo })).filter((s) => s.blocos);
+  if (secoes.length !== e.secoes.length) { app.innerHTML = `<div class="pagina"><div class="lacuna" style="margin-top:30px">${ICONE_INFO}<span>O texto da Catena não foi encontrado.</span></div></div>`; return; }
+  const ob = CT.obra() || {};
+  app.innerHTML = `<div class="pagina leitura">
+    ${faixaPrevia()}
+    <a class="voltar" href="${voltar}">${svg('esq')} Leituras e homilias · ${esc(dataPorExtenso(iso))}</a>
+    <header class="cab-oficio cab-homilia">
+      <span class="rotulo-tempo" style="display:flex"><span class="ponto-cor"></span>${esc(ob.titulo || '')}${seloPreviaLivro(l)}</span>
+      <h1>${esc(ob.compilador || '')}</h1>
+      <div class="sub">${esc(ob.compilador_titulo || '')}${ob.compilador_datas ? ` · ${esc(ob.compilador_datas)}` : ''}<br><strong>Os Padres sobre o Evangelho do dia</strong> — <em>${esc(ob.titulo_latino || '')}</em>, ${esc(l.titulo)}</div>
+    </header>
+    <dl class="homilia-meta">
+      <div><dt>Evangelho do dia</dt><dd>${esc(ref)}${e.rotulo ? ` <small>(${esc(e.rotulo)})</small>` : ''}</dd></div>
+      <div><dt>Seções da Catena</dt><dd>${esc(e.secoes.map((s) => CT.mostrarRef(s.atual)).join('; '))}${e.alem ? '<br><small>Cada seção comenta um trecho do Evangelho e aparece inteira; por isso esta página vai além do Evangelho do dia.</small>' : ''}</dd></div>
+    </dl>
+    ${controleVoz('Ouvir a Catena')}
+    <article class="texto-liturgico texto-homilia texto-catena">
+      ${secoes.map((s) => htmlSecaoCatena(s, null, false)).join('')}
+    </article>
+    ${fonteCatena(l, caps.map((n) => CT.capitulo(l, n).arquivo))}
+    <div class="seguinte"><a href="${voltar}"><small>Voltar para</small><strong>Leituras e homilias</strong></a><a class="dir" href="#/catena/${e.livro}/${caps[0]}"><small>Ver o capítulo inteiro</small><strong>${esc(l.sigla)} ${caps[0]}</strong></a></div>
+  </div>`;
+  ligarVozSeHouver(partesVozCatena(secoes));
+  window.scrollTo({ top: 0 });
+}
+
+/** Um capítulo inteiro da Catena (catálogo); o capítulo 0 é a carta dedicatória e o prefácio. */
+async function telaCatenaCapitulo(idLivro, n) {
+  marcarNav('homilias');
+  definirCor('verde');
+  const l = CT.livro(idLivro);
+  const c = l && CT.capitulo(l, n);
+  if (!c) { location.hash = '#/homilias'; return; }
+  carregando();
+  const t = await CT.carregarCapitulo(l, n);
+  if (!t) { app.innerHTML = `<div class="pagina"><div class="lacuna" style="margin-top:30px">${ICONE_INFO}<span>O texto da Catena não foi encontrado.</span></div></div>`; return; }
+  const ob = CT.obra() || {};
+  const nomeCap = (k) => (k === 0 ? 'Carta dedicatória e prefácio' : `Capítulo ${k}`);
+  const i = l.capitulos.indexOf(c);
+  const ant = l.capitulos[i - 1], prox = l.capitulos[i + 1];
+  const blocos = [...t.partes, ...t.secoes];
+  app.innerHTML = `<div class="pagina leitura">
+    ${faixaPrevia()}
+    <a class="voltar" href="#/homilias">${svg('esq')} Homilias dos santos</a>
+    <header class="cab-oficio cab-homilia">
+      <span class="rotulo-tempo" style="display:flex"><span class="ponto-cor"></span>${esc(ob.titulo || '')}${seloPreviaLivro(l)}</span>
+      <h1>${esc(ob.compilador || '')}</h1>
+      <div class="sub">${esc(ob.compilador_titulo || '')}${ob.compilador_datas ? ` · ${esc(ob.compilador_datas)}` : ''}<br><strong>${esc(l.titulo)} — ${esc(nomeCap(n))}</strong> — <em>${esc(ob.titulo_latino || '')}</em></div>
+    </header>
+    ${n > 0 ? `<dl class="homilia-meta"><div><dt>Seções</dt><dd>${c.secoes.map((s) => `<a href="#/catena/${idLivro}/${n}" data-secao="${s.n}">${esc(CT.mostrarRef(s.atual))}</a>`).join('; ')}</dd></div></dl>` : ''}
+    ${controleVoz('Ouvir a Catena')}
+    <article class="texto-liturgico texto-homilia texto-catena">
+      ${t.partes.map((p, k) => htmlSecaoCatena(p, null, false, `parte-${k + 1}`)).join('')}
+      ${t.secoes.map((s) => htmlSecaoCatena(s, c.secoes.find((x) => x.n === s.n), true)).join('')}
+    </article>
+    ${fonteCatena(l, [c.arquivo])}
+    <div class="seguinte">${ant ? `<a href="#/catena/${idLivro}/${ant.n}"><small>Anterior</small><strong>${esc(nomeCap(ant.n))}</strong></a>` : '<span></span>'}${prox ? `<a class="dir" href="#/catena/${idLivro}/${prox.n}"><small>Seguinte</small><strong>${esc(nomeCap(prox.n))}</strong></a>` : ''}</div>
+  </div>`;
+  app.querySelectorAll('[data-secao]').forEach((a) => a.addEventListener('click', (ev) => { ev.preventDefault(); document.getElementById(`secao-${a.dataset.secao}`)?.scrollIntoView({ behavior: 'smooth' }); }));
+  ligarVozSeHouver(partesVozCatena(blocos));
+  window.scrollTo({ top: 0 });
+}
+function ligarVozSeHouver(partes) { if (app.querySelector('[data-voz="ouvir"]')) ligarVoz(partes); }
+
 // ------------------------------------------------------------- telas
 /** Um dia (ou o início, que é o dia de hoje com saudação). */
 async function telaDia(iso, op, alt, inicio = false) {
@@ -193,6 +342,7 @@ async function telaDia(iso, op, alt, inicio = false) {
     ${blocoEscolha(d, op)}
     <article class="texto-liturgico">
       ${blocoHomilias(res, iso, op)}
+      ${blocoCatena(res, iso, op)}
       ${blocoLeituras(res, alt)}
     </article>
     ${inicio ? `<div class="atalhos">
@@ -425,6 +575,7 @@ function telaCatalogoHomilias() {
     ${faixaPrevia()}
     <h1 class="titulo-pagina" style="margin-top:22px">Homilias dos santos</h1>
     <p class="catalogo-intro">Todas as homilias publicadas no site. A maior parte aparece também nos dias do calendário em que se lê o Evangelho que comentam ou na celebração para a qual foram pregadas. ${semData ? `Destas, ${semData === 1 ? 'uma não tem' : `${semData} não têm`} correspondência suficiente com o calendário atual e ${semData === 1 ? 'fica' : 'ficam'} só aqui, sem data litúrgica.` : ''}</p>
+    ${CT.livros().map((l) => `<p class="catalogo-intro catalogo-salto"><a href="#/homilias" data-ir="catena-${l.id}">${esc(CT.obra()?.titulo || '')} de Santo Tomás de Aquino: ${esc(l.titulo)}, por capítulo</a>${seloPreviaLivro(l)}</p>`).join('')}
     ${[...porObra].map(([idObra, hs]) => {
       const ob = HM.obra(idObra) || {};
       const a = HM.autor(ob.autor) || {};
@@ -439,6 +590,15 @@ function telaCatalogoHomilias() {
         }).join('')}</ul>
       </section>`;
     }).join('')}
+    ${CT.livros().map((l) => {
+      const ob = CT.obra() || {};
+      return `<section class="catalogo-obra catalogo-catena" id="catena-${l.id}">
+        <h2>${esc(ob.compilador || '')}</h2>
+        <p class="catalogo-obra-titulo">${esc(ob.titulo || '')} · <em>${esc(ob.titulo_latino || '')}</em> — ${esc(l.titulo)}${seloPreviaLivro(l)}</p>
+        <p class="catalogo-intro">Os Padres sobre o Evangelho, versículo a versículo. Cada seção aparece também nos dias em que se lê o Evangelho que ela comenta.</p>
+        <ul class="catalogo-lista">${l.capitulos.map((c) => `<li><a href="#/catena/${l.id}/${c.n}"><strong>${c.n === 0 ? 'Carta dedicatória e prefácio' : `${esc(l.sigla)} ${c.n}`}</strong><span>${c.n === 0 ? '' : `${c.secoes.length} ${c.secoes.length === 1 ? 'seção' : 'seções'}: ${esc(c.secoes.map((s) => CT.mostrarRef(s.atual).replace(/^Mc /, '')).join('; '))}`}</span></a></li>`).join('')}</ul>
+      </section>`;
+    }).join('')}
     ${lista.some((h) => HM.ehSermaoVianney(h)) ? '' : `<section class="catalogo-obra">
       <h2>Em preparação</h2>
       <ul class="catalogo-lista catalogo-preparacao">
@@ -446,6 +606,7 @@ function telaCatalogoHomilias() {
       </ul>
     </section>`}
   </div>`;
+  app.querySelectorAll('[data-ir]').forEach((a) => a.addEventListener('click', (ev) => { ev.preventDefault(); document.getElementById(a.dataset.ir)?.scrollIntoView({ behavior: 'smooth' }); }));
   window.scrollTo({ top: 0 });
 }
 
@@ -532,6 +693,7 @@ function telaSobre() {
     <p><strong>Homilias de São Gregório Magno</strong><br>A tradução portuguesa das <em>Homilias sobre os Evangelhos</em> foi obtida no portal OpenSaints, que indica como base o texto latino da edição de Migne (<em>Patrologia Latina</em>, vol. 76). O tradutor não é identificado. O projeto conferiu essa tradução, homilia por homilia, com o latim de Migne e com a edição crítica de R. Étaix (<em>Corpus Christianorum, Series Latina</em> 141, Brepols, 1999), e corrigiu os erros encontrados. Dois trechos que faltavam na tradução recebida foram traduzidos do latim pelo projeto. Cada correção e cada trecho traduzido estão registrados com o texto latino e a justificativa; a tradução recebida é conservada, sem alteração, nos arquivos do projeto.</p>
     <p><strong>Sermões de Santo Antônio de Pádua</strong><br>A tradução de base é a do Lírio Católico (liriocatolico.com.br), creditada a ele, conferida com o latim da edição crítica (Centro Studi Antoniani, Pádua, 1979) e revisada pelo projeto. Os trechos traduzidos diretamente do latim pelo projeto são identificados um a um.</p>
     <p><strong>Sermões de São João Maria Vianney</strong><br>Tradução portuguesa do projeto, feita do francês com inteligência artificial e conferida com o texto francês, parágrafo a parágrafo; ainda precisa de revisão humana independente. O francês foi revisto pela edição em quatro tomos (Paris: Victor Lecoffre; Lyon: Librairie chrétienne, 1883), na cópia digitalizada pela Bibliothèque Saint Libère; os oito sermões que só aparecem na edição de 1893 foram conferidos com a transcrição dessa edição. Cada sermão aparece no dia para o qual foi pregado, segundo o título da edição; os pregados para domingos que o calendário atual não tem aparecem nos dias em que se lê o Evangelho daquele domingo, com essa indicação.</p>
+    ${CT.livros().length ? `<p><strong>Catena Aurea de Santo Tomás de Aquino</strong><br>Tradução portuguesa do projeto, feita do latim com inteligência artificial e conferida com o latim, trecho a trecho; ainda precisa de revisão humana independente. O latim é o da edição de Parma (Fiaccadori, <em>Opera omnia</em>, tomo 11), conferido com as edições de Vivès (1871) e de Turim (1902). ${esc(CT.livros().map((l) => l.titulo).join(', '))}: cada seção aparece nos dias em que se lê, na Missa, ao menos um versículo do Evangelho que ela comenta. Os nomes dos autores estão como a Catena os dá; o texto é a redação de Santo Tomás, que abreviou e reordenou os trechos.</p>` : ''}
     <p><strong>Calendário e referências das leituras</strong><br>O calendário é calculado pelo próprio site. As referências bíblicas das leituras são só a indicação de qual é cada leitura; nenhum texto litúrgico (leituras, refrões, orações) é reproduzido.</p>
     <p><strong>Uso de inteligência artificial</strong><br>O projeto usa inteligência artificial na organização dos textos, no cálculo do calendário, na conferência das traduções com o latim e nas traduções feitas pelo projeto. Os critérios e as decisões editoriais são do responsável pelo projeto. O conteúdo do site ainda precisa de revisão humana independente.</p>
     <p><strong>Compromisso editorial</strong><br>Procuramos distinguir com clareza o texto original e sua edição de referência, a tradução recebida de outra fonte, as correções feitas pelo projeto, os trechos traduzidos pelo projeto e as dúvidas, variantes e limitações que permanecem em aberto. Não reivindicamos autoria de textos recebidos de terceiros.</p>
@@ -583,6 +745,7 @@ async function rotear() {
     if (p[0] === 'dia') {
       const iso = isoValido(p[1]) ? p[1] : hojeIso();
       if (p[2] === 'homilia' && p[3]) return await telaHomilia(iso, p[3], op);
+      if (p[2] === 'catena' && p[3]) return await telaCatenaDoDia(iso, p[3], op);
       return await telaDia(iso, op, qs.get('l') || null);
     }
     if (p[0] === 'calendario') {
@@ -595,6 +758,7 @@ async function rotear() {
       if (p[1]) return await telaHomilia(null, p[1]);
       return telaCatalogoHomilias();
     }
+    if (p[0] === 'catena' && p[1] && /^\d+$/.test(p[2] || '')) return await telaCatenaCapitulo(p[1], Number(p[2]));
     if (p[0] === 'sobre') return telaSobre();
     location.hash = '#/';
   } catch (e) {
@@ -609,7 +773,7 @@ async function iniciar() {
   HM.definirPrevia(new URLSearchParams(location.search).has('previa'));
   const santoral = await dados.json('calendario/santoral.json');
   cal = new CalendarioLiturgico(santoral);
-  await Promise.all([LT.iniciar(), HM.iniciar()]);
+  await Promise.all([LT.iniciar(), HM.iniciar(), CT.iniciar()]);
   $('#bt-ajustes').addEventListener('click', abrirAjustes);
   window.addEventListener('hashchange', rotear);
   const topo = $('.topo');

@@ -1,7 +1,8 @@
 /**
- * Catena Aurea de Santo Tomás de Aquino, piloto de Marcos (Etapas 0 e 1).
+ * Catena Aurea de Santo Tomás de Aquino, piloto de Marcos (Etapas 0 a 3).
  * Confere o registro das decisões do responsável, a tabela das seções (cobertura de
- * todos os versículos, na Vulgata e na numeração atual) e que nada da Catena entrou no site.
+ * todos os versículos, na Vulgata e na numeração atual), o texto latino, a tradução e,
+ * na Etapa 3, o índice próprio do site e o que o site mostra (em prévia até a publicação).
  */
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
@@ -75,12 +76,12 @@ describe('Catena Aurea, Marcos, Etapa 0', { skip: !fs.existsSync(C) }, () => {
     }
   });
 
-  test('nada da Catena entrou no site nem no índice das homilias', () => {
+  test('a Catena fica fora do índice das homilias: tem índice próprio (D2)', () => {
     const indice = fs.readFileSync(path.join(RAIZ, 'dados', 'homilias', 'indice.json'), 'utf8');
     assert.doesNotMatch(indice, /catena/i);
-    for (const f of fs.readdirSync(path.join(RAIZ, 'js'))) {
-      assert.doesNotMatch(fs.readFileSync(path.join(RAIZ, 'js', f), 'utf8'), /catena/i, f);
-    }
+    // só o módulo da Catena, a interface e o leitor de textos a conhecem
+    const conhecem = fs.readdirSync(path.join(RAIZ, 'js')).filter((f) => /catena/i.test(fs.readFileSync(path.join(RAIZ, 'js', f), 'utf8')));
+    assert.deepEqual(conhecem.sort(), ['app.js', 'catena.js']);
   });
 });
 
@@ -250,11 +251,13 @@ describe('Catena Aurea, Marcos, Etapa 2 (tradução)', { skip: !fs.existsSync(pa
 
   test('a Etapa 2 está registrada como autorizada pelo responsável, com o piloto aprovado e a oficina do tradutor montada', () => {
     const e = R.etapas.etapa_2;
-    assert.equal(e.estado, 'concluída; aguarda a avaliação do responsável');
+    assert.equal(e.estado, 'concluída e aprovada pelo responsável');
     assert.match(e.aprovacao, /«Autorizar Etapa 2», resposta do responsável/);
     assert.equal(e.plano, 'marcos/TRADUCAO.md');
     assert.deepEqual(e.tarefas.map((t) => t.id), ['2-01', '2-02', '2-03', '2-04']);
     assert.match(e.tarefas[3].autorizacao, /«Autorizar fecho Etapa 2», resposta do responsável/);
+    assert.match(e.tarefas[3].aprovacao, /«Aprovar e autorizar», resposta do responsável/);
+    assert.match(e.avaliacao_do_fecho, /«Aprovar e autorizar», resposta do responsável/);
     assert.equal(e.tarefas[0].estado, 'aprovada');
     assert.match(e.tarefas[0].aprovacao, /«Aprovar piloto Catena», resposta do responsável/);
     for (const f of ['INSTRUCOES-TRADUTOR.md', 'diario-do-tradutor.md', 'revisao.md']) assert.ok(fs.existsSync(path.join(M, 'oficina', f)), f);
@@ -336,5 +339,135 @@ describe('Catena Aurea, Marcos, Etapa 2 (tradução)', { skip: !fs.existsSync(pa
     for (const d of E1.duvidas.filter((x) => /^secao [1-4] /.test(x.bloco))) {
       for (const t of d.traducao.split(' … ')) assert.ok(r1.includes(t), t);
     }
+  });
+});
+
+describe('Catena Aurea, Marcos, Etapa 3: o site (índice próprio, cartão no dia, páginas)', { skip: !fs.existsSync(path.join(C, 'indice.json')) }, async () => {
+  const { montar } = await import('../homilias/catena/indice_site.mjs');
+  const dados = await import('../../js/dados.js');
+  const { CalendarioLiturgico } = await import('../../js/liturgical-calendar.js');
+  const LD = await import('../../js/leituras.js');
+  const HM = await import('../../js/homilias.js');
+  const CT = await import('../../js/catena.js');
+  const I = ler('indice.json');
+  const R = ler('registro-editorial.json');
+  const M = montar();
+  dados.definirCarregador(async (c) => { try { return fs.readFileSync(path.join(RAIZ, c), 'utf8'); } catch { return null; } });
+  await LD.iniciar();
+  await CT.iniciar();
+  const cal = new CalendarioLiturgico(JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados', 'calendario', 'santoral.json'), 'utf8')));
+  const doDia = (iso, previa = true, op = null) => {
+    HM.definirPrevia(previa);
+    const r = CT.catenaDoDia(LD.resolver(cal.dia(iso), op)).map((e) => [e.ref, e.secoes.map((x) => [x.capitulo, x.n])]);
+    HM.definirPrevia(false);
+    return r;
+  };
+
+  test('a Etapa 3 está registrada como autorizada pelo responsável, e a publicação ainda não', () => {
+    const e = R.etapas.etapa_3;
+    assert.match(e.autorizacao, /^«Aprovar e autorizar», resposta do responsável, em 25\/12\/2026 \(UTC\)/);
+    assert.match(e.autorizacao, /A publicação \(merge em main\) pede autorização própria/);
+    assert.deepEqual(e.tarefas.map((t) => t.id), ['3-01']);
+    assert.equal(e.tarefas[0].estado, 'concluída; aguarda a avaliação do responsável');
+    assert.match(e.pendente_do_responsavel, /autorizar, à parte, a publicação/);
+  });
+
+  test('o índice está em dia com a tradução e o índice das leituras (indice_site.mjs)', () => {
+    assert.deepEqual(M.erros, []);
+    assert.equal(fs.readFileSync(path.join(C, 'indice.json'), 'utf8'), M.json, 'rode: node ferramentas/homilias/catena/indice_site.mjs gerar');
+  });
+
+  test('Marcos está em prévia: sem ?previa, o site não mostra a Catena', () => {
+    assert.equal(I.livros.marcos.estado, 'previa');
+    assert.deepEqual(doDia('2027-01-24', false), []);
+    assert.deepEqual(CT.livros(), []);
+  });
+
+  test('as 105 seções, com os autores e os trechos contados da tradução', () => {
+    const caps = I.livros.marcos.capitulos;
+    assert.deepEqual(caps.map((c) => c.n), [...Array(17).keys()]);
+    assert.equal(caps.reduce((s, c) => s + c.secoes.length, 0), 105);
+    assert.deepEqual(caps[0].partes, ['Carta dedicatória', 'Prefácio']);
+    let trechos = 0;
+    for (const c of caps) {
+      const txt = fs.readFileSync(path.join(RAIZ, 'dados', `${c.arquivo}.txt`), 'utf8');
+      const t = CT.lerCapitulo(txt);
+      assert.deepEqual(t.secoes.map((s) => s.atual), c.secoes.map((s) => s.atual), `mc${c.n}`);
+      for (const s of c.secoes) {
+        const lido = t.secoes.find((x) => x.n === s.n);
+        assert.equal(lido.blocos.filter((b) => b.tipo === 'trecho').length, s.trechos, `mc${c.n} s${s.n}`);
+        assert.ok(lido.evangelho.length > 10, `mc${c.n} s${s.n}: Evangelho`);
+      }
+      // o leitor do site não perde nenhum trecho do arquivo
+      const lidos = [...t.partes, ...t.secoes].flatMap((s) => s.blocos).filter((b) => b.tipo === 'trecho');
+      assert.equal(lidos.length, (txt.match(/^@trecho /gm) || []).length, `mc${c.n}`);
+      trechos += lidos.length;
+    }
+    assert.equal(trechos, 1456);
+  });
+
+  test('cada Evangelho de Marcos do índice das leituras tem as suas seções (escritas à mão)', () => {
+    const leit = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados', 'leituras', 'indice.json'), 'utf8'));
+    const refs = new Set(Object.values(leit.conjuntos).flat(2).filter(([sec, ref]) => sec === 'Evangelho' && /^Mc /.test(ref || '')).map(([, ref]) => ref));
+    assert.equal(refs.size, 77);
+    assert.deepEqual(Object.keys(I.evangelhos).sort(), [...refs].sort());
+    const E = (r) => I.evangelhos[r].secoes;
+    assert.deepEqual(E('Mc 1,14-20'), [[1, 6], [1, 7]]);
+    assert.deepEqual(E('Mc 1,12-15'), [[1, 5], [1, 6]]);
+    // versículo partido: Mc 6,6b abre a seção 2, que não entra no Evangelho que acaba em 6,6
+    assert.deepEqual(E('Mc 6,1-6'), [[6, 1]]);
+    assert.deepEqual(E('Mc 6,7-13'), [[6, 2]]);
+    // numeração: a Vulgata põe Mc 9,1 no capítulo 8 e numera o capítulo 9 um a menos
+    assert.deepEqual(E('Mc 8,34-9,1'), [[8, 5]]);
+    assert.deepEqual(E('Mc 9,2-10'), [[9, 1], [9, 2]]);
+    assert.deepEqual(E('Mc 2,23-3,6'), [[2, 4], [3, 1], [3, 2]]);
+    assert.deepEqual(E('Mc 7,1-8.14-15.21-23'), [[7, 1], [7, 2]]);
+    assert.deepEqual(E('Mc 16,15-20'), [[16, 3], [16, 4]]);
+    assert.equal(I.evangelhos['Mc 1,14-20'].alem, false);
+    assert.equal(I.evangelhos['Mc 6,1-6'].alem, false);
+    assert.equal(I.evangelhos['Mc 9,2-10'].alem, true);
+    assert.deepEqual(I.evangelhos['Mc 1,14-20'].dias.sort(), ['3º Domingo do Tempo Comum, Ano B', 'Segunda-feira da 1ª semana do Tempo Comum, Ano I', 'Segunda-feira da 1ª semana do Tempo Comum, Ano II']);
+  });
+
+  test('o cartão aparece nos dias com Evangelho de Marcos, em prévia (dias escritos à mão)', () => {
+    assert.deepEqual(doDia('2027-01-24'), [['Mc 1,14-20', [[1, 6], [1, 7]]]]); // 3º domingo do Tempo Comum, Ano B
+    assert.deepEqual(doDia('2027-01-11'), [['Mc 1,14-20', [[1, 6], [1, 7]]]]); // segunda-feira da 1ª semana
+    assert.deepEqual(doDia('2027-02-14'), [['Mc 1,12-15', [[1, 5], [1, 6]]]]); // 1º domingo da Quaresma, Ano B
+    assert.deepEqual(doDia('2027-02-21'), [['Mc 9,2-10', [[9, 1], [9, 2]]]]); // 2º domingo da Quaresma, Ano B (a Transfiguração)
+    assert.deepEqual(doDia('2026-11-29'), [['Mc 13,33-37', [[13, 7]]]]); // 1º domingo do Advento, Ano B
+    assert.deepEqual(doDia('2027-02-10'), []); // Quarta-feira de Cinzas: Mateus
+    assert.deepEqual(doDia('2026-12-25'), []); // Natal: João e Lucas
+    assert.deepEqual(doDia('2028-04-25'), [['Mc 16,15-20', [[16, 3], [16, 4]]]]); // São Marcos (festa, numa terça-feira do Tempo Pascal)
+  });
+
+  test('num dia cujas leituras próprias faltam no acervo, a Catena não aparece (como as homilias)', () => {
+    HM.definirPrevia(true);
+    assert.deepEqual(CT.catenaDoDia({ chave: 'TC-3-domingo-B', alternativas: [], substitutas: true }), []);
+    assert.equal(CT.catenaDoDia({ chave: 'TC-3-domingo-B', alternativas: [], substitutas: false }).length, 1);
+    HM.definirPrevia(false);
+  });
+
+  test('a página: o texto de cada seção vem do arquivo sem mudança', async () => {
+    HM.definirPrevia(true);
+    const l = CT.livro('marcos');
+    const t = await CT.carregarCapitulo(l, 6);
+    HM.definirPrevia(false);
+    const txt = fs.readFileSync(path.join(C, 'marcos', 'portugues', 'mc06.txt'), 'utf8');
+    for (const s of t.secoes) {
+      assert.ok(txt.includes(`@evangelho\n${s.evangelho}\n`), `s${s.n}`);
+      for (const b of s.blocos) assert.ok(txt.includes(`\n${b.texto}\n`), `s${s.n}: ${b.texto.slice(0, 40)}`);
+    }
+    assert.deepEqual(t.secoes.map((s) => s.atual), ['Mc 6,1-6', 'Mc 6,6-13', 'Mc 6,14-16', 'Mc 6,17-29', 'Mc 6,30-34', 'Mc 6,35-44', 'Mc 6,45-52', 'Mc 6,53-56']);
+    assert.equal(t.secoes[0].blocos[0].autor, 'Teofilato');
+    assert.equal(t.secoes[0].blocos[0].indicacao, 'Mc 6, no início do Comentário');
+  });
+
+  test('a nota sobre o método e a autoria (D3) e o crédito da tradução', () => {
+    assert.match(I.obra.metodo, /redação de Santo Tomás/);
+    assert.match(I.obra.autoria, /como a Catena os dá/);
+    assert.match(I.obra.autoria, /não investigou a autoria trecho por trecho/);
+    assert.match(I.obra.evangelho, /Não é o texto do Lecionário/);
+    assert.match(I.obra.traducao.credito, /inteligência artificial/);
+    assert.match(I.obra.traducao.revisao_humana, /revisão humana independente/);
   });
 });
