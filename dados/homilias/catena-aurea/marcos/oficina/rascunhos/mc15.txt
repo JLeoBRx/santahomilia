@@ -1,0 +1,276 @@
+@capitulo 15 | Parma p. 429–436
+@parcial secoes 1-6
+@lingua pt-BR
+@original latim/mc15.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 5, 2026-12-25); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/mc15.json
+
+@secao 1 | Vulgata Mc 15,1-5 | atual Mc 15,1-5 | Parma p. 429 (Evangelho), p. 430 (comentário)
+@evangelho
+E logo de manhã, tendo feito conselho os sumos sacerdotes com os anciãos, os escribas e todo o conselho, atando Jesus, levaram-no e entregaram-no a Pilatos. E Pilatos o interrogou: Tu és o rei dos judeus? Ele, porém, respondendo, disse-lhe: Tu o dizes. E os sumos sacerdotes o acusavam em muitas coisas. Pilatos, porém, de novo o interrogou, dizendo: Não respondes nada? Vês de quantas coisas te acusam? Jesus, porém, nada mais respondeu, de modo que Pilatos se admirava.
+
+@trecho Beda | Mc 15, perto do início do Comentário
+Os judeus tinham este costume: o que tivessem condenado à morte, entregavam atado ao juiz: por isso, depois da condenação de Cristo, o evangelista acrescenta: E logo de manhã, tendo feito conselho os sumos sacerdotes com os anciãos, os escribas e todo o conselho, atando Jesus, levaram-no e entregaram-no a Pilatos. Deve-se notar, porém, que não o ataram então pela primeira vez; mas, logo que foi preso de noite no horto, como declara João, o ataram.
+
+@trecho Teofilato | no mesmo lugar
+Entregaram, pois, Jesus aos romanos; mas também eles mesmos foram entregues por Deus nas mãos dos romanos, para que se cumprissem as Escrituras que dizem no Sl 27: “Segundo as obras das suas mãos retribui-lhes.”
+
+@ligacao
+Segue-se: E Pilatos o interrogou: Tu és o rei dos judeus?
+
+@trecho Beda | sobre: Tu és o rei dos judeus?
+Não interrogando Pilatos nenhum outro crime senão se é rei dos judeus, os judeus são acusados de impiedade, porque nem sequer falsamente puderam achar o que objetar ao Salvador. Segue-se: Ele, porém, respondendo, disse-lhe: Tu o dizes. Assim responde, para dizer a verdade, e para que o seu discurso não ficasse exposto à calúnia.
+
+@trecho Teofilato | pouco depois do início do Comentário ao cap. 15
+Emitiu, com efeito, uma resposta duvidosa: pois Tu o dizes pode entender-se assim: Tu dizes isto, mas eu não digo. E nota que a Pilatos, que contra a vontade profere a sentença, respondeu em alguma parte; aos sacerdotes e príncipes, porém, não quis responder, e julgou-os indignos do seu discurso.
+
+@ligacao
+Segue-se: E os sumos sacerdotes o acusaram em muitas coisas.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 8, a partir do meio
+Lucas também revelou aqueles crimes que falsamente objetaram: assim, com efeito, narra no cap. 23: “Começaram a acusá-lo, dizendo: Achamos este subvertendo a nossa gente, e proibindo que se dê tributo a César, e dizendo-se ser Cristo rei.”
+
+@ligacao
+Segue-se: Pilatos, porém, de novo o interrogava, dizendo: Não respondes nada? Vês de quantas coisas te acusam?
+
+@trecho Beda | sobre: De novo, Pilatos
+É pagão, de fato, quem condena Jesus; mas refere a causa ao povo dos judeus. Segue-se: Jesus, porém, nada mais respondeu, de modo que Pilatos se admirava. Nada, de fato, quis responder, para que, desfazendo o crime, não fosse dispensado pelo governador, e se adiasse a utilidade da cruz.
+
+@trecho Teofilato | não longe do início do Comentário
+Admirava-se, porém, Pilatos: porque, sendo doutor da lei e eloquente, e podendo desfazer com a sua resposta as acusações deles, não respondia nada, mas antes suportava virilmente as acusações.
+
+@secao 2 | Vulgata Mc 15,6-15 | atual Mc 15,6-15 | Parma p. 429 (Evangelho), p. 430–431 (comentário)
+@evangelho
+Em dia de festa, porém, costumava soltar-lhes um dos presos, qualquer que pedissem. Havia, porém, um que se chamava Barrabás, que estava preso com os sediciosos, o qual na sedição cometera homicídio. E, tendo subido a multidão, começou a pedir, como sempre fazia por eles. Pilatos, porém, respondeu-lhes, e disse: Quereis que vos solte o rei dos judeus? Sabia, com efeito, que por inveja os sumos sacerdotes o tinham entregado. Os pontífices, porém, incitaram a multidão, para que antes lhes soltasse Barrabás. Pilatos, porém, respondendo de novo, disse-lhes: Que quereis, pois, que faça ao rei dos judeus? Eles, porém, de novo gritaram: Crucifica-o. Pilatos, porém, dizia-lhes: Que mal, com efeito, fez? Eles, porém, gritavam ainda mais: Crucifica-o. Pilatos, porém, querendo satisfazer o povo, soltou-lhes Barrabás, e entregou Jesus, flagelado, para ser crucificado.
+
+@trecho Beda | sobre: Que quereis que eu faça?
+Muitas ocasiões de libertar o Salvador deu Pilatos; primeiro, comparando um ladrão com o justo: por isso se diz: Em dia de festa, porém, costumava soltar-lhes um dos presos, qualquer que pedissem.
+
+@trecho Glosa
+O que, de fato, costumava fazer para captar o favor do povo, e principalmente em dia de festa, quando de toda a província o povo dos judeus afluía a Jerusalém. E para que apareça maior a improbidade dos judeus, descreve-se em seguida a enormidade da culpa do ladrão, a quem os judeus preferiram a Cristo: por isso se segue: Havia, porém, um que se chamava Barrabás, que estava preso com os sediciosos, o qual na sedição cometera homicídio: no que se mostra, tanto pela gravidade da culpa notável, que cometera homicídio; como pelo modo de fazê-lo, porque o fizera com perturbação da cidade, incitando a sedição; e também porque a culpa dele era manifesta, pois estava preso com os sediciosos.
+
+@ligacao
+Segue-se: E, tendo subido a multidão, começou a pedir, como sempre fazia por eles.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 8
+Não há dúvida de que Mateus cala que eles mesmos pediram que se lhes soltasse alguém, o que Marcos aqui diz. Nada importa, com efeito, se um cala outra coisa que outro menciona. Segue-se: Pilatos, pois, respondeu e disse: Quereis que vos solte o rei dos judeus? Sabia, com efeito, que por inveja os sumos sacerdotes o tinham entregado. Pode-se perguntar que palavras Pilatos disse, se as que são referidas por Mateus, ou as que por Marcos? Parece, com efeito, uma coisa: “A quem quereis que vos solte: Barrabás, ou Jesus, que se chama Cristo?” como refere Mateus, cap. 27; outra, Quereis que vos solte o rei dos judeus? como aqui se diz. Mas, porque chamavam reis aos cristos, e quem disse, Este ou aquele, é manifesto que perguntou se queriam que se soltasse o rei dos judeus, isto é, Cristo; interessa, porém, ao sentido que aqui Marcos tenha calado sobre Barrabás, querendo dizer só o que pertencia ao Senhor; visto que na resposta deles ele mesmo mostra bastante a quem queriam que se lhes soltasse: pois se segue: Os pontífices, porém, incitaram a multidão, para que antes lhes soltasse Barrabás.
+
+@trecho Beda | sobre: Os pontífices incitaram a multidão
+Aos judeus fica até hoje o seu pedido, que com tanto trabalho obtiveram: porque, com efeito, dada a opção, escolheram um ladrão em lugar de Jesus, um assassino em lugar do Salvador, perderam merecidamente a salvação e a vida, e submeteram-se tanto a latrocínios e sedições que perderam a pátria e o seu reino, que amaram mais que a Cristo; e nunca recuperaram a liberdade, o corpo e a alma. Depois dá Pilatos outra ocasião de libertar o Salvador, quando se segue: Pilatos, porém, respondendo, disse-lhes: Que quereis, pois, que faça ao rei dos judeus?
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 8
+Já aparece bastante que Marcos quer mostrar, dizendo Rei dos judeus, o mesmo que Mateus dizendo Cristo: não se chamavam, com efeito, cristos os reis, senão dos judeus. Neste lugar, com efeito, segundo Mateus diz-se: “Que farei, pois, de Jesus, que se chama Cristo?”
+
+@ligacao
+Segue-se: Eles, porém, gritavam: Crucifica-o.
+
+@trecho Teofilato | não longe do início do Comentário
+Vê, porém, a perversidade dos judeus, e a moderação de Pilatos; embora também ele seja digno de condenação por não resistir ao povo. Aqueles, com efeito, gritavam, Crucifica; este tenta com humildade livrar Jesus daquele pré-julgamento; e por isso de novo pergunta: por isso se segue: Pilatos, porém, dizia-lhes: Que mal, com efeito, fez? Quis, pois, tomar daí ocasião para libertar Cristo inocente.
+
+@trecho Beda | sobre: Eles, porém, gritavam ainda mais
+Os judeus, porém, satisfazendo a sua insânia, não respondem à interrogação do governador: por isso se segue: Eles, porém, gritavam ainda mais: Crucifica-o: para que se cumprisse aquilo de Jr 12: “Tornou-se-me a minha herança como um leão na selva; deram contra mim a sua voz.”
+
+@ligacao
+Segue-se: Pilatos, porém, querendo satisfazer o povo, soltou-lhe Barrabás, e entregou Jesus, flagelado, para ser crucificado.
+
+@trecho Teofilato | sobre: Querendo satisfazer a multidão
+Queria, de fato, satisfazer o povo, isto é, fazer a vontade deles, e não o que era agradável à justiça e a Deus.
+
+@trecho Jerônimo
+Aqui há dois bodes: um apompaeos, isto é, emissário, com o pecado do povo é solto e despedido ao deserto do inferno; o outro é imolado como cordeiro pelos pecados dos absolvidos. A parte do Senhor é sempre imolada; a parte do diabo, que é o mestre deles, o que soa Barrabás, desenfreada é precipitada no tártaro.
+
+@trecho Beda | sobre: Pilatos entregou Jesus flagelado
+Que Jesus foi flagelado, deve-se entender, porém, não por outro senão pelo próprio Pilatos: escreve, com efeito, João, cap. 19: “Pilatos tomou Jesus e flagelou-o:” o que, de fato, deve-se crer que fez para que, saciados com as penas e opróbrios dele, os judeus deixassem de ter sede da morte.
+
+@secao 3 | Vulgata Mc 15,16-20 | atual Mc 15,16-20 | Parma p. 429 (Evangelho), p. 431 (comentário)
+@evangelho
+Os soldados, porém, levaram-no ao átrio do pretório, e convocam toda a coorte, vestem-no de púrpura, e põem-lhe, entrelaçando, uma coroa de espinhos, e começaram a saudá-lo: Salve, rei dos judeus. E feriam-lhe a cabeça com uma cana, e cuspiam nele, e, pondo os joelhos em terra, adoravam-no. E, depois que zombaram dele, despiram-lhe a púrpura, e vestiram-no com as suas vestes.
+
+@trecho Teofilato | sobre: Os soldados o introduziram
+A vanglória militar, que sempre se alegra com coisas desordenadas e com opróbrios, mostrava as coisas que lhe eram próprias: por isso se diz: Os soldados, porém, levaram-no ao átrio do pretório, e convocam toda a coorte, isto é, toda a ordem da milícia; e vestem-no de púrpura, como a um rei.
+
+@trecho Beda | sobre: Convocam a coorte
+Porque, com efeito, fora chamado rei dos judeus, e os escribas e sacerdotes lhe tinham objetado este crime, de que usurpava para si o império no povo israelita; fazem isto zombando, e, despido das vestes anteriores, vestem-no de púrpura, de que usavam os reis antigos.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 9
+Entende-se, porém, que o que Mateus diz: “Puseram-lhe em volta uma clâmide escarlate,” Marcos diz aqui vestido de púrpura: em lugar da púrpura régia, com efeito, aquela clâmide escarlate fora aplicada pelos que zombavam; e é uma certa púrpura vermelha muito semelhante ao escarlate. Pode também acontecer que Marcos tenha mencionado também a púrpura que a clâmide tinha, embora fosse escarlate.
+
+@trecho Beda | sobre: Vestem-no de púrpura
+Em lugar de diadema põem-lhe uma coroa de espinhos: por isso se segue: E põem-lhe, entrelaçando, uma coroa de espinhos. Em lugar de cetro régio dão um caniço, como escreve Mateus: e adoram-no como rei: por isso se segue: E começaram a saudá-lo: Salve, rei dos judeus. E que os soldados o adoravam zombando, como a quem tivesse falsamente dito ser Deus, vê-se disto que se acrescenta: E feriam-lhe a cabeça com uma cana, e cuspiam nele, e, pondo os joelhos em terra, adoravam-no: como se falsamente se tivesse dito Deus.
+
+@trecho Jerônimo | sobre: Põem-lhe uma coroa de espinhos
+Os opróbrios dele, porém, tiraram o nosso opróbrio; os seus vínculos fizeram-nos livres; pela coroa de espinhos da sua cabeça, alcançamos o diadema do reino; pelas suas feridas fomos sanados.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 9
+Aparece, porém, que Mateus e Marcos puseram isto recapitulando, não que tenha sido feito então, quando Pilatos já o tinha entregue para ser crucificado. João, com efeito, diz que isto se fez junto de Pilatos. Isto, porém, que se segue, E, depois que zombaram dele, despiram-lhe a púrpura, e vestiram-no com as suas vestes; entende-se feito no fim, quando já era conduzido para ser crucificado.
+
+@trecho Jerônimo | sobre: Vestem-no de púrpura
+Misticamente, porém, Jesus é despido das suas vestes, isto é, dos judeus: é vestido de púrpura, isto é, da Igreja gentia, que foi colhida dos rochedos. Do mesmo modo, despido dela no fim, escandalizando-se ela, veste-se de novo do povo judeu: “quando, com efeito, tiver entrado a plenitude dos gentios, então todo o Israel será salvo:” Rm 11.
+
+@trecho Beda | no mesmo lugar
+Ou então, na púrpura de que foi vestido o Senhor, insinua-se a sua própria carne, que expôs às paixões: na coroa, porém, de espinhos que levava, a assunção dos nossos pecados.
+
+@trecho Teofilato | no mesmo lugar
+Vistamos também nós a púrpura, estola régia: porque como reis devemos andar, calcando serpentes e escorpiões, e pisando o pecado: cristãos, com efeito, nos chamamos, isto é, ungidos, como também então os reis se diziam ungidos. Tomemos também a coroa de espinhos, isto é, apressemo-nos a ser coroados com a vida estreita, as abstinências e a pureza.
+
+@trecho Beda | sobre: Feriam-lhe a cabeça
+Ferem a cabeça de Cristo os que negam que ele é verdadeiro Deus. E porque a escritura costuma fazer-se com cana; como que com a cana ferem a cabeça de Cristo os que, contradizendo a divindade dele, procuram confirmar o seu erro com a autoridade da Sagrada Escritura. Cospem no rosto dele os que repelem com palavras execrandas a presença da graça. Há também hoje os que o adoram com fé certa como Deus verdadeiro; mas com atos perversos desprezam as palavras dele como fabulosas, e pospõem as promessas da sua palavra a atrativos temporais. Assim como Caifás, sem saber, disse em Jo 11: “Convém que um homem morra pelo povo;” assim os soldados fazem sem saber.
+
+@secao 4 | Vulgata Mc 15,20-28 | atual Mc 15,20-28 | Parma p. 429 (Evangelho), p. 431–433 (comentário)
+@evangelho
+E levam-no para o crucificarem. E obrigaram um transeunte, certo Simão Cireneu, que vinha da aldeia, pai de Alexandre e de Rufo, a levar a cruz dele. E conduzem-no ao lugar Gólgota, que se interpreta lugar do Calvário. E davam-lhe a beber vinho com mirra, e não o aceitou. E, crucificando-o, repartiram as suas vestes, lançando sorte sobre elas, quem levaria o quê. Era, porém, a hora terceira, e o crucificaram. E estava escrito o título da sua causa: rei dos judeus. E com ele crucificam dois ladrões: um à direita e outro à esquerda dele. E cumpriu-se a Escritura que diz: E com os iníquos foi contado.
+
+@trecho Glosa
+Depois da condenação de Cristo e das afrontas feitas ao condenado, o evangelista passa a narrar a crucifixão dele, dizendo: E levam-no para o crucificarem.
+
+@trecho Jerônimo | sobre: Quereis que vos solte?
+Aqui é levado Abel ao campo pelo irmão para ser morto; aqui está Isaac com a lenha, e Abraão com o carneiro preso nos espinhos; aqui também José com o feixe sonhado, e a túnica talar tinta de sangue; aqui está Moisés com a vara e a serpente suspensa no lenho; aqui está o cacho levado no lenho aqui está Eliseu com o lenho para procurar o machado, que afundou no fundo, e nadou até o lenho isto é, o gênero humano, que do lenho vedado caiu no inferno, pelo lenho da cruz de Cristo e pelo batismo da água nadou até o paraíso; aqui está Jonas, do lenho forte, lançado ao mar e ao ventre do cetáceo por três dias.
+
+@ligacao
+Segue-se: E obrigaram um que passava, certo Simão Cireneu, que vinha da aldeia, pai de Alexandre e de Rufo, a levar a cruz dele.
+
+@trecho Teofilato | sobre: Forçaram um homem
+João, porém, diz que ele mesmo levava para si a cruz: de fato, houve uma e outra coisa: ele mesmo, com efeito, primeiro levou para si a cruz, até que passou um, a quem obrigaram, e então aquele a levava. Disse, porém, de quais filhos era pai, para maior fé e afirmação: pois aquele homem ainda vivia, que podia narrar todas as coisas que se fizeram em torno da cruz.
+
+@trecho Jerônimo | sobre: Pai de Alexandre e de Rufo
+Como uns são mencionados pelos méritos de seus pais, outros pelos méritos de seus filhos; este Simão, que leva a cruz por obrigação, é mencionado pelos méritos de seus filhos, que eram discípulos. Disto somos advertidos na vida presente: que os pais são ajudados pela sabedoria ou méritos de seus filhos: como o povo judaico é sempre mencionado por causa dos méritos dos patriarcas, dos profetas e dos apóstolos; este Simão, porém, que leva a cruz por obrigação, ele mesmo é o que trabalha pelo louvor humano: os homens, com efeito, obrigam a trabalhar este, a quem não obriga o temor e o amor de Deus.
+
+@trecho Beda | sobre: Obrigaram Simão
+Ou então, porque se diz que este Simão não era hierosolimita, mas cireneu (Cirene, com efeito, é cidade da Líbia); com razão são designados por ele os povos dos gentios, que outrora estrangeiros e hóspedes dos testamentos, agora, obedecendo, são herdeiros de Deus, e coerdeiros de Cristo. Por isso, com propriedade, Simão se interpreta obediente, e Cirene herdeira. Refere-se, porém, que veio da aldeia: aldeia, com efeito, em grego se diz pagus: donde chamamos pagãos aos que vemos alheios à cidade de Deus. Saindo, pois, da aldeia, Simão leva a cruz depois de Jesus, quando o povo das nações, deixados os ritos pagãos, abraça obedientemente as pegadas da paixão do Senhor. Segue-se: E levaram-no ao lugar Gólgota, que se interpreta lugar do Calvário. Fora da cidade e além da porta há lugares em que se cortam as cabeças dos condenados; e tomaram o nome de Calvário, isto é, dos decapitados. Por isso, porém, foi crucificado ali o Senhor, para que, onde antes era a eira dos condenados, ali se erguessem as bandeiras do martírio.
+
+@trecho Jerônimo | sobre: Crucificaram
+Os judeus, porém, contam que neste lugar do monte foi imolado o carneiro por Isaac; e ali é descalvado; isto é, é separado da sua carne, a saber, da Judeia carnal.
+
+@ligacao
+Segue-se: E davam-lhe a beber vinho com mirra.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 11
+Deve-se entender que Mateus disse isto: misturado com fel: mas, com efeito, pôs pela amargura, e o vinho com mirra é amaríssimo: embora possa acontecer que o fel e a mirra tornassem o vinho amaríssimo.
+
+@trecho Teofilato | sobre: Davam-lhe a beber vinho com mirra
+Ou então, havendo certa ordem, uns traziam uma coisa, outros outra; alguns vinagre e fel; alguns vinho com mirra.
+
+@trecho Jerônimo
+Ou então vinho com mirra, isto é, vinagre: por isto é limpo o suco mortífero do fruto.
+
+@trecho Beda | no mesmo lugar
+A vinha amarga fez vinho amargo, do qual dá de beber ao Senhor Jesus, para que se cumpra o que está escrito no Sl 68: “Deram-me fel por comida, e na minha sede me deram a beber vinagre.”
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 11
+O que, porém, se acrescenta, E não o aceitou, entende-se: não o aceitou para beber; provou-o, porém, como Mateus é testemunha; e como o mesmo Mateus diz: “Não quis beber,” isto Marcos disse, E não o aceitou: calou, porém, que provou.
+
+@trecho Jerônimo
+Não aceitou também aquilo por que padece: por isso se diz dele no Sl 68: “O que não roubei, então pagava.” Segue-se: E, crucificando-o, repartiram as suas vestes, lançando sorte sobre elas, o que cada um levaria. Neste lugar figura-se a salvação pelo lenho. O primeiro lenho foi o da ciência do bem e do mal; o segundo lenho é para nós só do bem, e é o lenho da vida. A extensão da primeira mão ao lenho apreendeu a morte; a extensão, porém, da segunda, achou a vida que perecera. Neste lenho somos levados pelo mar ondoso à terra dos viventes: com a sua cruz, com efeito, Cristo absolveu o nosso tormento, e com a sua morte matou a nossa morte. Com a forma da serpente mata a serpente porque, feita uma serpente da vara, as outras serpentes são absorvidas. A própria figura da cruz, porém, que é senão a forma quadrada do mundo? O oriente resplandece do alto; o norte a direita tem; o austro assenta à esquerda; o ocidente firma-se sob os pés. Por isso o Apóstolo, Ef 3: “Para que saibamos qual é a altura e a largura e o comprimento e a profundidade.” As aves, quando voam ao éter, tomam a forma da cruz; o homem nadando pelas águas é levado em forma de cruz; a nau pelos mares, com a antena semelhante à cruz, é impelida; a letra Tau descreve-se como sinal da salvação e da cruz.
+
+@trecho Beda | sobre: Crucificando-o repartiram as vestes
+Ou então, no lenho transversal da cruz, onde se fixam as mãos, significa-se a alegria da esperança: pelas mãos, com efeito, entendemos as obras; pela largura, a alegria de quem opera, porque a tristeza produz angústias; pela altura, à qual se junta a cabeça, a expectativa da retribuição da sublime justiça de Deus; pelo comprimento, pelo qual se estende todo o corpo, a tolerância, donde se dizem longânimes; pela profundidade, que está cravada na terra, o próprio sacramento secreto. Enquanto, pois, aqui agem os nossos corpos para que seja destruído o corpo do pecado, é-nos tempo de cruz.
+
+@trecho Teofilato | sobre: Lançando sorte
+Quanto a lançarem sorte sobre as suas vestes, também isto fizeram zombando, como que repartindo as vestes de um rei: eram, com efeito, vis, não muito preciosas. Isto, porém, João evangelista expõe mais plenamente: porque os soldados, repartindo o resto em quatro partes segundo o seu número, lançaram sorte sobre a túnica, que era sem costura, tecida de cima por inteiro.
+
+@trecho Jerônimo | sobre: Repartiram as vestes
+As vestes do Senhor, porém, são os seus mandamentos, com que se cobre o seu corpo, isto é, a Igreja: as quais repartem entre si os soldados dos gentios, para que haja quatro ordens com uma só fé, isto é, os casados e os viúvos, os prepostos e os separados. Obtiveram por sorte a túnica indivisa, que é a paz e a unidade. Segue-se: Era, porém, a hora terceira, e o crucificaram. Isto Marcos acrescentou verdadeira e propriamente: pois à hora sexta as trevas cobriram a terra, de modo que ninguém pudesse mover a cabeça.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 13
+Se à hora quase sexta, estando Pilatos sentado no tribunal, Jesus foi entregue aos judeus para ser crucificado, como João refere; como foi crucificado à hora terceira, como alguns julgaram por não entenderem as palavras de Marcos? Vejamos, pois, primeiro a que hora pôde ser crucificado: depois veremos por que Marcos disse que foi crucificado à hora terceira. Era a hora quase sexta quando foi entregue por Pilatos, sentado no tribunal, para ser crucificado, como foi dito: não era ainda, com efeito, a sexta plena, mas quase sexta, isto é, passada a quinta, e já algo da sexta tinha começado, de modo que, passada a quinta e começada a sexta, se fizessem estas coisas que foram narradas na crucifixão de Nosso Senhor, até que, completa a sexta, estando ele pendente, se fizessem aquelas que se chamam trevas. Perguntemos, porém, já por que Marcos disse: Era, porém, a hora terceira, e o crucificaram. Já certamente tinha dito: E, crucificando-o, repartiram as suas vestes: assim também os outros atestam que, crucificado ele, as vestes foram repartidas. Se, com efeito, Marcos quis mencionar o tempo do fato acontecido, bastaria dizer: Era, porém, a hora terceira: para que acrescentou, E o crucificaram? Senão porque quis significar algo por recapitulação, que se achasse, ao ser pesquisado, quando a própria Escritura fosse lida naqueles tempos, em que era notório a toda a Igreja a que hora o Senhor foi suspenso no lenho: donde se pudesse tirar ou o erro desse gênero, ou refutar a mentira. Mas porque sabia que o Senhor foi suspenso pelos soldados, e não pelos judeus, como João diz claríssimamente; quis mostrar ocultamente que eles o crucificaram mais, porque clamaram que fosse crucificado, do que aqueles que prestaram o serviço ao seu chefe segundo o seu ofício. Entende-se, pois, que era a hora terceira quando os judeus clamaram que o Senhor fosse crucificado; e demonstra-se verdadeiríssimamente que então o crucificaram, quando clamaram. Entendemos, porém, que nos esforços de Pilatos para arrebatar o Senhor, e no tumulto dos judeus que contradiziam, foi consumido o tempo de duas horas, e que era perto da hora sexta, sem ainda terminada a qual se fizeram as coisas que se narram desde o tempo em que Pilatos entregou o Senhor até as trevas feitas. Verá facilmente, porém, quem, sem dureza de impiedade, quiser atentar, em que lugar oportuno Marcos pôs isto da hora terceira, a saber, onde se mencionou o feito dos soldados ministros. Portanto, para que ninguém, desviando-se dos judeus, volvesse o pensamento de tão grande crime para aqueles soldados, diz: Era a hora terceira, e o crucificaram: para que se ache que o crucificaram antes aqueles que o diligente investigador achará que puderam clamar à hora terceira que fosse crucificado, quando tiver advertido que isto que foi feito pelos soldados foi feito à hora sexta.
+
+@trecho Agostinho | Questões do Antigo e do Novo Testamento, cap. 65
+Quer, pois, que se entenda a sentença dos judeus sobre a crucifixão de Cristo dada à hora terceira. Todo aquele, com efeito, que é adjudicado à morte, conta-se já como morto desde que recebeu a sentença. Manifestou, pois, Marcos que não foi por sentença do juiz que o Salvador foi crucificado: é difícil, com efeito, provar inocente aquele que é punido por sentença do juiz.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 13
+Embora não faltem os que queiram que a parasceve, que João menciona dizendo cap. 19: “Era, porém, a parasceve, quase a hora sexta,” se entenda a hora terceira do dia: dizem, com efeito, que naquele dia, ao qual seguia o dia do sábado, era a parasceve da páscoa dos judeus, porque do mesmo sábado já começariam os ázimos; mas, contudo, que a verdadeira páscoa, que já se celebra na paixão do Senhor, não dos judeus, mas dos cristãos, começou a ser preparada, isto é, a ter parasceve, desde aquela hora nona da noite, naquilo em que o Senhor era preparado para ser morto pelos judeus: parasceve, com efeito, se interpreta preparação. Desde aquela hora, pois, da noite até a sua crucifixão ocorre a hora sexta da parasceve segundo João, e a hora terceira do dia segundo Marcos. Que fiel não favoreceria esta solução da questão? Se ao menos se puder conjeturar algum ponto, pelo qual entendamos convenientemente que desde a hora nona da noite começou a parasceve da nossa páscoa, isto é, a preparação da morte de Cristo. Se, com efeito, dissermos que começou quando o Senhor foi apreendido pelos judeus, ainda eram as primeiras partes da noite; mas quando foi conduzido à casa do sogro Caifás, onde foi também ouvido pelos príncipes, ainda o galo não tinha cantado. Se, porém, quando foi entregue a Pilatos já era manhã, está escrito claríssimamente; resta, pois, que entendamos que a preparação da morte do Senhor começou então quando todos os príncipes dos sacerdotes disseram (Mt 26): “É réu de morte.” Não conjeturam, com efeito, absurdamente que naquele tempo pôde ser a hora nona da noite, de modo que, por recapitulação, se entenda que da negação de Pedro se disse depois o que tinha acontecido antes.
+
+@ligacao
+Segue-se: E estava escrito o título da sua causa, rei dos judeus.
+
+@trecho Teofilato
+Escreveram, porém, este título, a saber, a causa por que foi crucificado, como que vituperando a opinião daquele que se fazia rei, para que assim os que passavam não pudessem ter compaixão, mas antes o injuriassem como a um tirano.
+
+@trecho Jerônimo | sobre: E estava escrito o título da sua causa
+Escreveram, porém, isto em três línguas: em hebraico Melech Jeudim, em grego Basileus exomologyton, em latim rei dos confessores. Estas três línguas foram consagradas para o principado no título da cruz, para que toda língua recordasse a perfídia dos judeus.
+
+@trecho Beda | no mesmo lugar
+Este título, porém, posto sobre a cruz, mostra isto: que nem matando puderam conseguir não ter como rei aquele que lhes há de retribuir segundo as suas obras.
+
+@ligacao
+Segue-se: E com ele crucificam dois ladrões, um à direita e um à esquerda dele.
+
+@trecho Teofilato | pouco antes do meio do Comentário
+Para que, a saber, os homens concebessem má opinião contra ele, de que ele era ladrão e malfeitor. Isto, porém, foi feito por dispensação para cumprir a Escritura: por isso se segue: E cumpriu-se a Escritura que diz: E com os iníquos foi contado.
+
+@trecho Jerônimo | sobre: E com ele dois ladrões
+A Verdade, contada com os iníquos, deixou um à esquerda, assume outro à direita, como fará no dia do juízo: de crime semelhante, tão dessemelhantes fins alcançam: um precede Pedro no paraíso, o outro Judas no inferno. A breve confissão adquiriu longa vida: e, terminada a blasfêmia, é punido com pena eterna.
+
+@trecho Beda | no mesmo lugar
+Misticamente, porém, os ladrões que foram crucificados com o Senhor significam os que, sob a fé e a confissão de Cristo, ou sofrem o combate do martírio ou quaisquer instituições de mais estreita disciplina. Mas os que fazem isto pela glória eterna, são designados pela fé do ladrão da direita; os que, porém, pelo olhar do louvor humano, imitam a mente e os atos do ladrão da esquerda.
+
+@trecho Teofilato | perto do meio do Comentário
+Ou de outro modo. Eram os dois ladrões indício de dois povos, a saber, o judaico e o gentio: ambos, com efeito, iníquos: o gentio, de fato, como transgredindo a lei natural; o judaico, porém, a lei escrita que lhe tinha dado o Senhor; mas o gentio penitente, o judaico blasfemo até o fim: no meio deles é crucificado o Senhor: ele mesmo, com efeito, é a pedra angular que nos une.
+
+@secao 5 | Vulgata Mc 15,29-32 | atual Mc 15,29-32 | Parma p. 429 (Evangelho), p. 433–434 (comentário)
+@evangelho
+E os que passavam blasfemavam dele, movendo as suas cabeças, e dizendo: Ah, tu que destróis o templo de Deus, e em três dias o reedificas. Salva-te a ti mesmo, descendo da cruz. Semelhantemente também os sumos sacerdotes, zombando, diziam uns aos outros com os escribas: Salvou os outros, a si mesmo não pode salvar. O Cristo, rei de Israel, desça agora da cruz, para que vejamos e creiamos. E os que com ele estavam crucificados insultavam-no.
+
+@trecho Jerônimo | no lugar citado
+Atado o potro da Judeia à vinha, e o seu manto mergulhado no sangue da uva, dilaceram os cabritos a vinha, blasfemando contra Cristo, e movendo as suas cabeças: por isso se diz: E os que passavam blasfemavam dele, movendo as suas cabeças, e dizendo: Ah, tu que destróis o templo de Deus.
+
+@trecho Teofilato | sobre: Ah, tu que destróis o templo
+Os que passavam, com efeito, blasfemavam de Cristo, exprobrando-lhe como a um sedutor. O diabo, porém, os movia a dizer que descesse da cruz: porque, com efeito, sabia que a salvação se fazia pela cruz, de novo se introduzia para tentar Cristo, para que, se descesse da cruz, se tornasse certo que não é verdadeiramente o Filho de Deus, e assim a salvação que é pela cruz fosse destruída. Mas ele, sendo verdadeiro Filho de Deus, não desceu: se, com efeito, devesse descer, não teria subido ali desde o princípio; mas porque via que por este modo convinha que se fizesse a salvação, suportou ser crucificado e padecer muitas outras coisas, e levar a termo a sua obra. Segue-se: Semelhantemente também os sumos sacerdotes, zombando, diziam uns aos outros com os escribas: Salvou os outros, a si mesmo não pode salvar. Diziam isto abolindo os milagres dele, como se por ele tivessem sido realizados segundo a aparência: operando milagres, com efeito, salvava a muitos.
+
+@trecho Beda | sobre: Semelhantemente também os sumos sacerdotes diziam
+Assim também, sem querer, confessam que salvou os outros. Por isso vos condena a vossa sentença: aquele, com efeito, que salvou os outros, podia salvar-se a si mesmo.
+
+@ligacao
+Segue-se: O Cristo, rei de Israel, desça agora da cruz, para que vejamos e creiamos.
+
+@trecho Jerônimo | sobre: Desça agora da cruz
+E viram depois que ressuscitava do sepulcro aquele que não acreditavam poder descer do patíbulo da cruz. Onde está, ó judeus, a vossa infidelidade? A vós mesmos consulto, a vós mesmos peço por juízes. Quanto é mais admirável que um morto possa ressuscitar, do que que um ainda vivo queira descer da cruz? Pouco pedistes, quando maiores coisas aconteceram; mas a vossa infidelidade não pôde ser sanada por sinais muito mais fortes aquele que pedistes. Aqui “todos se desviaram, juntamente se tornaram inúteis:” Sl 13: por isso se segue: E os que com ele estavam crucificados insultavam-no.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 16
+Como é verdadeiro isto, visto que um deles insultou, segundo o testemunho de Lucas, e o outro também o repreendeu e creu em Deus; a não ser que entendamos que Mateus e Marcos, tocando brevemente este lugar, puseram o plural pelo singular?
+
+@trecho Teofilato | sobre: Semelhantemente também os que com ele estavam crucificados
+Ou então, os dois no princípio o insultavam; depois um, reconhecendo-o inocente, repreende o outro, que blasfemava.
+
+@secao 6 | Vulgata Mc 15,33-37 | atual Mc 15,33-37 | Parma p. 429 (Evangelho), p. 434–435 (comentário)
+@evangelho
+E, feita a hora sexta, fizeram-se trevas sobre toda a terra até a hora nona. E à hora nona exclamou Jesus em voz alta, dizendo: Eli, Eli, lammasabactani: que se interpreta: Deus meu, Deus meu, para que me abandonaste? E alguns dos circunstantes diziam: Eis que chama Elias. Correndo, porém, um, e enchendo uma esponja de vinagre, e pondo-a em volta de um caniço, dava-lhe de beber, dizendo: Deixai, vejamos se vem Elias para o tirar. Jesus, porém, emitida uma grande voz, expirou
+
+@trecho Beda | sobre: À hora sexta fizeram-se trevas
+A luz claríssima retraiu do mundo os seus raios, para que nem visse o Senhor pendente, nem os ímpios blasfemadores gozassem da sua luz: por isso se diz: E, feita a hora sexta, fizeram-se trevas por toda a terra até a hora nona.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 17
+Acrescenta, porém, Lucas por que se fizeram as trevas, isto é, o sol escurecido.
+
+@trecho Teofilato | sobre: Fizeram-se trevas até a hora nona
+Se o tempo fosse de eclipse, poderia alguém dizer que esta paixão tinha sido natural; mas então era a lua décima quarta, quando o eclipse natural não pode acontecer.
+
+@ligacao
+Segue-se: E à hora nona exclamou Jesus em voz alta, dizendo, Eli, Eli
+
+@trecho Jerônimo | sobre: E à hora nona
+À hora nona acha-se, posta abaixo a casa, a décima dracma que se perdera.
+
+@trecho Beda
+Pois também quando Adão pecou, está escrito que ouviu a voz do Senhor Deus que passeava no paraíso à brisa depois do meio-dia; e à hora em que o primeiro Adão, pecando, introduziu a morte neste mundo, na mesma hora o segundo Adão, morrendo, destruiu a morte. E deve-se notar que, afastando-se do centro do mundo o sol, foi crucificado o Senhor; nascendo, porém, o sol, celebrou os mistérios da sua ressurreição: porque “morreu por causa dos nossos pecados, e ressuscitou para a nossa justificação:” Rm 4. Não te admires da humildade das palavras, das queixas do abandonado, quando sabes a forma de servo, e vês o escândalo da cruz. Assim como, com efeito, ter fome e sede e fadiga não eram próprios da divindade, mas paixões corporais; assim o que se diz, Para que me abandonaste? era próprio de voz corporal: porque o corpo costuma, segundo a natureza, de modo nenhum querer ser privado da vida que lhe está unida. Embora, com efeito, o próprio Salvador dissesse isto; mas mostrava propriamente a fragilidade do corpo: como homem, pois, fala, trazendo consigo os movimentos neles, de modo que, postos em perigos, julguemos ser abandonados pelo Senhor.
+
+@trecho Teofilato | sobre: Deus meu, por que me abandonaste?
+Ou então, isto fala a Deus o homem crucificado por mim: nós, com efeito, homens, fomos abandonados, ele nunca foi abandonado pelo Pai: ouve, com efeito, o que diz Jo 16: “Não estou só, mas o Pai está comigo.” E ainda que também tenha dito isto pelos judeus, como que sendo ele mesmo também judeu segundo a carne; como se dissesse: Para que abandonaste o povo hebreu, para que crucificassem o teu Filho? Assim como, com efeito, às vezes costumamos dizer, Deus me revestiu, isto é, a minha natureza, a saber, a humana; assim também aqui, abandonaste-me, convém entender a natureza humana, ou o povo judaico.
+
+@ligacao
+Segue-se: E alguns dos circunstantes, ouvindo, diziam: Eis que chama Elias.
+
+@trecho Beda | sobre: Alguns diziam, Chama Elias
+Mas julgo que estes foram soldados romanos, que não entendiam a propriedade da língua hebraica; mas, do que disse, Eli, Eli, julgando que por ele foi chamado Elias. Se, porém, quiseres entender os judeus que disseram isto; fazem isto para o infamarem de fraqueza, porque implora o auxílio de Elias. Segue-se: Correndo, porém, um, e enchendo uma esponja de vinagre etc. Por que causa o vinagre foi dado ao Senhor para beber, João mostra mais plenamente cap. 19, dizendo que “Jesus, para que se cumprisse a Escritura, disse: Tenho sede. Eles, porém, tendo enchido de vinagre uma esponja, a aplicaram à sua boca.”
+
+@trecho Jerônimo | no lugar citado
+Dá a entender, porém, aqui a semelhança dos judeus: enchem de vinagre, isto é, de malícia e dolo, a esponja sobre uma cana fraca, seca, apta para o fogo.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 17
+De Elias, porém, Mateus narrou que não o próprio que ofereceu a esponja com vinagre, mas os outros disseram: por isso entendemos que tanto aquele como os outros disseram isto.
+
+@trecho Jerônimo | sobre: Jesus enviada uma grande voz
+Enfraquecida a carne, a voz divina prevaleceu, que diz: “Abri-me as portas da justiça:” Sl 117: por isso se segue: Jesus, porém, emitida uma grande voz, expirou. Com voz baixa, ou sem voz, morremos nós, que somos da terra; aquele, porém, expirou com a voz exaltada, que desceu do céu.
+
+@trecho Teofilato | no mesmo lugar
+E o que domina a morte e lhe ordena, como Senhor expira com poder. Qual, porém, tenha sido esta voz, Lucas declara cap. 23: “Pai (diz) nas tuas mãos encomendo o meu Espírito.” Cristo, com efeito, quis desde então declarar-nos por isto que as almas dos santos sobem às mãos de Deus: pois antes as almas de todos eram retidas pelos infernos, até que veio aquele que pregou aos cativos a remissão.
