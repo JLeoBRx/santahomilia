@@ -3830,7 +3830,7 @@ l366:1356:3446	persica	imagem
 l366:869:3489	=(φυλάτειν)	imagem	Parma imprime «φυλάτειν»; a leitura é «φυλάττειν»
 l366:1099:3502	servare	imagem	
 l366:2427:414	quia	imagem	
-l366:1778:583	inteuexerunt	imagem	
+l366:1778:583	=intellexerunt,	imagem	como na imagem; o OCR leu «inteuexerunt»; achado na conferência com o Corpus Thomisticum
 l366:803:3263	21	imagem	
 l366:2688:1205	∅	imagem	começo de «invenies», dividida no fim da linha («in-»)
 l366:1985:1549	=Ecclesiae,	imagem	como na imagem
@@ -3937,7 +3937,7 @@ l370:893:3895	=huic	imagem	como na imagem; a imagem não tem sinal aqui
 l370:1728:324	nov	imagem	
 l370:2544:434	=tract.	imagem	como na imagem
 l370:1755:537	=sui	imagem	como na imagem
-l370:1711:664	=quocunque	imagem	como na imagem; Vivès lê «quocumque»
+l370:1711:664	=quocumque	imagem	como na imagem: «quocumque», com «m» (o traço do «m» tem uma mancha); a decisão anterior lia «quocunque»; Vivès lê «quocumque»; achado na conferência com o Corpus Thomisticum
 l370:1023:3668	=si	imagem	como na imagem
 l370:1932:764	delectabat	imagem	
 l370:1059:4007	=resistimus;	imagem	como na imagem
@@ -4030,7 +4030,7 @@ l373:446:870	in	imagem
 l373:963:1722	pia	imagem	
 l373:1013:1777	affectans	imagem	
 l373:428:1168	=).	imagem	como na imagem
-l373:597:2752	nequent	imagem	
+l373:597:2752	=nequent,	imagem	Parma imprime «nequent»; a leitura é «nequeunt» («si aliter convenientius intelligi nequeunt»); achado na conferência com o Corpus Thomisticum
 l373:997:2752	ut	imagem	
 l373:359:2170	in	imagem	
 l373:574:3192	=multiforme,	imagem	como na imagem
@@ -10392,3 +10392,37 @@ l361:1984:2193	=principium	imagem	Parma imprime «principium»; a leitura é «p
 l354:1629:2063	=(hom.	imagem	como na imagem: «( hom. eadem ).»; o parêntese que abre, no começo da linha, se perdia; achado na conferência com o Corpus Thomisticum
 l354:1728:1386	=tua	imagem	como na imagem: «opera tua quae facis», sem parêntese; o «(» veio da leitura do Tesseract («(ua.»); achado na conferência com o Corpus Thomisticum
 l380:1097:3718	=tract.	imagem	como na imagem: «( tract. 44 ).», com ponto; o OCR leu vírgula; achado na conferência com o Corpus Thomisticum
+l362:1697:3561	=die in	imagem	como na imagem; o OCR juntou as duas palavras («diein»), e «in» se perdia; achado na conferência com o Corpus Thomisticum
+l363:1273:2411	=In	imagem	como na imagem; o «I» itálico de «In lege», que o OCR não leu; achado na conferência com o Corpus Thomisticum
+l363:2306:309	=scripsit in	imagem	como na imagem; «in» («in ter-|ra»), que o OCR juntara a «terra», se perdia; achado na conferência com o Corpus Thomisticum
+l364:841:1888	=negabatur	imagem	Parma imprime «negabatur»; a leitura é «nugabatur» («non, sicut nugabatur Nestorius»); achado na conferência com o Corpus Thomisticum
+l364:886:2399	=aliud	imagem	como na imagem; o OCR leu «Eliud»; achado na conferência com o Corpus Thomisticum
+l365:862:2079	=casta	imagem	como na imagem; o OCR leu «casia»; achado na conferência com o Corpus Thomisticum
+l366:790:3435	=templum.	imagem	Parma imprime «in templum»; a leitura é «in templo» («docens in templo», Jo 8,20); achado na conferência com o Corpus Thomisticum
+l367:1448:875	=loquitur: unde	imagem	como na imagem; «unde», que o OCR juntara a «subditur:», se perdia; achado na conferência com o Corpus Thomisticum
+l368:1581:481	=ei	imagem	Parma imprime «ei» (o «t» sai sem o traço); a leitura é «et» («Pater tamen et Filius et Spiritus sanctus»); achado na conferência com o Corpus Thomisticum
+l371:736:1896	=et approbatam.	imagem	como na imagem; o OCR juntou as duas palavras («etapprobatam.»), e «et» se perdia; a decisão anterior lia «approbatum»; achado na conferência com o Corpus Thomisticum
+l371:540:2691	=Patrem,	imagem	como na imagem; o OCR leu «Parem»; achado na conferência com o Corpus Thomisticum
+l371:153:3552	=eo,	imagem	Parma imprime «eo»; a leitura é «est» («qui multarum gentium pater est, fatentur»); achado na conferência com o Corpus Thomisticum
+l371:1458:2133	=accesserant	imagem	como na imagem; o OCR leu «acccsserant»; achado na conferência com o Corpus Thomisticum
+l371:1771:2636	=eis	imagem	Parma imprime «eis»; a leitura é «est» («et reputatum est illi ad justitiam», Rm 4,3); achado na conferência com o Corpus Thomisticum
+l372:2060:1498	=ego	imagem	Parma imprime «ego»; a leitura é «ergo» («Si ergo verum est quod hic»); achado na conferência com o Corpus Thomisticum
+l373:1277:191	=Et	imagem	como na imagem; o «Et» itálico, que o OCR leu «Ae»; achado na conferência com o Corpus Thomisticum
+l373:254:2792	=In	imagem	como na imagem; o «I» itálico de «In veritate», que o OCR não leu; achado na conferência com o Corpus Thomisticum
+l373:1454:2346	=111:	imagem	Parma imprime «111»; a leitura é «115» (a citação «Omnis homo mendax» é do Salmo 115,11 da Vulgata); achado na conferência com o Corpus Thomisticum
+l374:728:2398	=redunt;	imagem	Parma imprime «redunt»; a leitura é «redeunt» («post lacrymarum tempus ad iniquitatem redeunt»); achado na conferência com o Corpus Thomisticum
+l374:2486:1030	=corruptionis	imagem	Parma imprime «corruptionis»; a leitura é «correptionis» («ne ministerium justae correptionis in arma vertatur furoris»); achado na conferência com o Corpus Thomisticum
+l374:1662:2225	=Jesus	imagem	Parma imprime «Jesus»; a leitura é «Jesu» («Aestimo autem solius Jesu fore vocem»); achado na conferência com o Corpus Thomisticum
+l375:1173:882	=Est	imagem	como na imagem; o «Est» itálico, que o OCR leu «Es»; achado na conferência com o Corpus Thomisticum
+l375:995:1679	=In	imagem	como na imagem; o «I» itálico de «In principio», que o OCR não leu; achado na conferência com o Corpus Thomisticum
+l375:909:3154	=Jesus	imagem	Parma imprime «Jesus»; a leitura é «Jesu» («quousque Jesu verbum custodit»); achado na conferência com o Corpus Thomisticum
+l375:1855:995	=falsus	imagem	Parma imprime «falsus»; a leitura é «fassus» («hoc fassus est»); achado na conferência com o Corpus Thomisticum
+l375:2183:3492	=Beda.	imagem	como na imagem: «BEDA.», em versalete, começo de um trecho; o OCR leu «Brpa.»; achado na conferência com o Corpus Thomisticum
+l376:249:362	=5.	imagem	como na imagem: «supra 5.», em algarismo; o OCR leu «V.»; achado na conferência com o Corpus Thomisticum
+l377:153:742	=se	imagem	Parma imprime «se» duas vezes, no fim de uma linha e no começo da seguinte («insidiantibus, se | se constituens»); a leitura tem um só; achado na conferência com o Corpus Thomisticum
+l377:1640:896	=quam non	imagem	como na imagem; «non», que o OCR juntara a «quam» («quam*non»), se perdia; achado na conferência com o Corpus Thomisticum
+l362:1899:3675	=in	imagem	como na imagem: «perrexit in montem», sem ponto; achado na conferência com o Corpus Thomisticum
+l364:484:1261	=enim	imagem	como na imagem: «est enim Dominus», sem ponto; achado na conferência com o Corpus Thomisticum
+l364:743:1497	=ut	imagem	como na imagem: «sed ut temperetur», sem ponto; achado na conferência com o Corpus Thomisticum
+l364:1294:3313	=in	imagem	como na imagem: «ambulat in tenebris», sem ponto; achado na conferência com o Corpus Thomisticum
+l375:2587:940	=delinquentes.	imagem	Parma imprime «delinquentes.» com ponto; a leitura é «delinquentes,» («qua pereunt delinquentes, hoc fassus est»); achado na conferência com o Corpus Thomisticum
