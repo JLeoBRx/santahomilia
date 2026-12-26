@@ -45,17 +45,19 @@
    "S41",
    "S42",
    "S43",
-   "S44",
    "S45",
    "S46",
    "S47",
-   "S48",
    "S49",
    "S50",
    "S51",
    "S52",
    "S53",
    "S54"
+  ],
+  "cobertas_pela_ferramenta": [
+   "S44",
+   "S48"
   ]
  },
  "palavras_repostas": {
@@ -64,14 +66,14 @@
  },
  "estatisticas": {
   "so_a_base": 902,
-  "unanime": 145192,
-  "decisao": 10239,
-  "maioria": 31160,
-  "consenso_das_tres": 337,
-  "consenso_de_letras": 371,
-  "lexico": 5401,
+  "unanime": 145173,
+  "decisao": 10277,
+  "maioria": 31152,
+  "consenso_das_tres": 333,
+  "consenso_de_letras": 367,
+  "lexico": 5395,
   "autor": 2476,
-  "pontuacao": 5437,
+  "pontuacao": 5436,
   "frequencia": 74,
   "duvida": 4,
   "acrescentada": 4,
@@ -84,8 +86,8 @@
   "tirada": 252
  },
  "decisoes": {
-  "registradas": 10239,
-  "aplicadas": 10239,
+  "registradas": 10277,
+  "aplicadas": 10277,
   "sem_lugar": []
  },
  "duvidas_pendentes": 3,
@@ -967,16 +969,6 @@
    "regra": "maioria",
    "capitulo": 1,
    "pagina": 263
-  },
-  {
-   "chave": "l276:429:2261",
-   "texto": "es",
-   "outras": {
-    "vives": "est"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 264
   },
   {
    "chave": "l276:1136:3400",

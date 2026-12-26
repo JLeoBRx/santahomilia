@@ -1229,14 +1229,26 @@ def aplicar_correcoes(textos, arquivo, nome):
     with open(arquivo, encoding='utf-8') as f:
         correcoes = json.load(f)['correcoes']
     feitas = []
+    cobertas = []
     for c in correcoes:
         txt, av, pr = textos[c['capitulo']]
+        if c.get('coberta_pela_ferramenta'):
+            # a correção que uma regra da ferramenta, posta depois do registro, já faz sozinha: fica registrada e não
+            # se aplica de novo; o texto tem de trazer o «depois» dela
+            if txt.count(c['depois']) != 1:
+                raise SystemExit('%s %s: coberta pela ferramenta, mas o «depois» aparece %d vez(es) no capítulo %d'
+                                 % (nome, c['id'], txt.count(c['depois']), c['capitulo']))
+            cobertas.append(c['id'])
+            continue
         if txt.count(c['antes']) != 1:
             raise SystemExit('%s %s: «antes» aparece %d vez(es) no capítulo %d'
                              % (nome, c['id'], txt.count(c['antes']), c['capitulo']))
         textos[c['capitulo']] = (txt.replace(c['antes'], c['depois']), av, pr)
         feitas.append(c['id'])
-    return {'registradas': len(correcoes), 'aplicadas': feitas}
+    r = {'registradas': len(correcoes), 'aplicadas': feitas}
+    if cobertas:
+        r['cobertas_pela_ferramenta'] = cobertas
+    return r
 
 
 def aplicar_segmentacao(textos):

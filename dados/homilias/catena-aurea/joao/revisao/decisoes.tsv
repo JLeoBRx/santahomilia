@@ -65,7 +65,7 @@ l274:333:2877	5	imagem
 l274:1689:2881	101	imagem	
 l275:802:1523	97	imagem	
 l275:1868:1410	1	imagem	
-l275:1475:2205	192	imagem	
+l275:1475:2205	=192:	imagem	Parma imprime «192»; a leitura é «103» (a citação «Omnia in sapientia fecisti» é do Salmo 103,24 da Vulgata); o Corpus Thomisticum fez ver que é erro de Parma
 l276:743:2135	4	imagem	
 l276:368:2660	cum	imagem	
 l276:2211:768	5	imagem	
@@ -640,7 +640,7 @@ l287:1495:3624	effluxit	imagem
 l288:799:189	principale	imagem	
 l288:370:306	in	imagem	
 l288:901:312	autem	imagem	
-l288:322:529	exprobando	imagem	
+l288:322:529	=exprobando	imagem	Parma imprime «exprobando»; a leitura é «exprobrando»; o Corpus Thomisticum fez ver que é erro de Parma
 l288:1350:543	nescitis	imagem	palavra dividida no fim da linha («ne-»)
 l288:368:755	Stetit	imagem	
 l288:900:756	invariabilis	imagem	
@@ -920,7 +920,7 @@ l288:1545:2293	=mundari	imagem	lido «mundarj»
 l288:2083:2520	=Aegyptiaco	imagem	Parma imprime «Ægyptiaco»
 l288:1920:3318	=secundariam	imagem	lido «sccundariam»
 l288:2563:3764	=oculate	imagem	lido «oculatc»
-l289:1273:3233	=vivens,	imagem	palavra dividida no fim da linha («vi-»)
+l289:1273:3233	=vigens,	imagem	primeira parte de «vigens» («vi-»), dividida no fim da linha; a palavra fica inteira aqui, com a vírgula da linha seguinte; a chamada «(2)» da nota do editor sai do texto (a decisão anterior lia «vivens»); achado na conferência com o Corpus Thomisticum
 l290:570:2253	=ut	imagem	lido «u/»
 l290:1572:1277	=fallaciter	imagem	lido «fallacitcr»
 l291:2249:396	=Hoc	imagem	lido «IIoc»
@@ -10244,3 +10244,41 @@ l473:1605:3094	=(tract.	imagem	como na imagem; o OCR leu dois pontos
 l472:2300:2969	=122	imagem	como na imagem; a imagem não tem sinal aqui
 l471:1699:1568	=84	imagem	Parma imprime «84» (Vivès também, «LXXXIV»); a leitura é «24»: a homilia de Gregório sobre Jo 21 é a 24 das homilias sobre os Evangelhos, citada assim nas outras rubricas deste capítulo («hom. 24 in Evang.»)
 l474:1012:749	=37	imagem	Parma imprime «37» (Vivès também, «XXXVII»); a leitura é «87»: o trecho é da homilia de Crisóstomo sobre Jo 21,15, que Parma numera 87 (a numeração de Parma fica uma abaixo da corrente), citada assim na rubrica seguinte da mesma seção («hom. 87»)
+l273:185:3282	=etiam	imagem	como na imagem; achado na conferência com o Corpus Thomisticum
+l273:1670:3173	=21:	imagem	Parma imprime «21»; a leitura é «2» (a citação «Magni Dei et Salvatoris nostri» é de Tt 2,13); achado na conferência com o Corpus Thomisticum
+l274:2441:321	=satis	imagem	como na imagem; achado na conferência com o Corpus Thomisticum
+l276:624:823	=Verbis	imagem	Parma imprime «Verbis»; a leitura é «Verbi» («arcana Verbi», os segredos do Verbo); achado na conferência com o Corpus Thomisticum
+l276:429:2261	=es	imagem	Parma imprime «es»; a leitura é «est» («factum est nihil», Jo 1,3); achado na conferência com o Corpus Thomisticum
+l277:452:624	=aliquorum,	imagem	como na imagem; achado na conferência com o Corpus Thomisticum
+l277:633:808	=eo	imagem	como na imagem; achado na conferência com o Corpus Thomisticum
+l277:1930:3855	=etiam	imagem	como na imagem; achado na conferência com o Corpus Thomisticum
+l278:1345:323	=et e	imagem	como na imagem; o OCR juntou as duas palavras («et e contrario»); achado na conferência com o Corpus Thomisticum
+l278:1114:314	=scientiae:	imagem	como na imagem; o sinal é dois-pontos; achado na conferência com o Corpus Thomisticum
+l278:2673:1068	=venit?	imagem	primeira parte de «venit» («ve-»), dividida no fim da linha; a palavra fica inteira aqui, com o ponto de interrogação da linha seguinte; achado na conferência com o Corpus Thomisticum
+l278:1837:2189	=post longa	imagem	como na imagem; o OCR juntou as duas palavras («postlonga»), e «longa» se perdia; achado na conferência com o Corpus Thomisticum
+l279:1721:2485	=factum	imagem	Parma imprime «factum»; a leitura é «factus» («Et mundus per ipsum factus est», Jo 1,10); achado na conferência com o Corpus Thomisticum
+l280:244:1041	=mundum	imagem	Parma imprime «mundum»; a leitura é «mundus» («et si eum mundus non cognovit»; Jo 1,10); achado na conferência com o Corpus Thomisticum
+l280:2364:2804	=Beda.	imagem	como na imagem; nome em versalete; achado na conferência com o Corpus Thomisticum
+l281:1713:1413	=factum	imagem	como na imagem; achado na conferência com o Corpus Thomisticum
+l284:1238:632	=lux	imagem	Parma imprime «lux»; a leitura é «lex» («Quia lex per Moysen data est», Jo 1,17); achado na conferência com o Corpus Thomisticum
+l284:2436:3613	=2	imagem	Parma imprime «2 ad Tim.»; a leitura é «1 ad Tim.» (a citação «Quem nemo hominum vidit» é de 1Tm 6,16); achado na conferência com o Corpus Thomisticum
+l284:1613:3674	=Quam	imagem	Parma imprime «Quam»; a leitura é «Quem» («Quem nemo hominum vidit», 1Tm 6,16); achado na conferência com o Corpus Thomisticum
+l285:205:1695	=sinu	imagem	como na imagem; achado na conferência com o Corpus Thomisticum
+l285:812:3563	=finibus	imagem	Parma imprime «finibus»; a leitura é «sinibus» («in sinibus paternalibus», no seio do Pai, como em «in sinu Patris», Jo 1,18); achado na conferência com o Corpus Thomisticum
+l285:1748:390	=factus	imagem	como na imagem; achado na conferência com o Corpus Thomisticum
+l285:2539:2091	=Baptistae	imagem	primeira parte de «Baptistae» («Bapti-»), dividida no fim da linha; a palavra fica inteira aqui; achado na conferência com o Corpus Thomisticum
+l286:1355:938	=exprobabant	imagem	Parma imprime «ex-|probabant»; a leitura é «exprobrabant»; achado na conferência com o Corpus Thomisticum
+l286:681:1039	=dieta	imagem	como na imagem; achado na conferência com o Corpus Thomisticum
+l287:723:3016	=eum	imagem	Parma imprime «eum»; a leitura é «cum» («cum veritatis sermo humiliter auditur»); achado na conferência com o Corpus Thomisticum
+l287:1093:3803	=vocas	imagem	Parma imprime «vocas»; a leitura é «voces» («contumeliosas voces»); achado na conferência com o Corpus Thomisticum
+l288:1352:2071	=factus	imagem	primeira parte de «factus» («fa-»), dividida no fim da linha; a palavra fica inteira aqui; achado na conferência com o Corpus Thomisticum
+l289:1064:1641	=tollit	imagem	como na imagem; achado na conferência com o Corpus Thomisticum
+l289:738:3629	=ei	imagem	Parma imprime «ei»; a leitura é «et» («et quodammodo vespere pertingemus»); achado na conferência com o Corpus Thomisticum
+l290:967:3330	=puta quod	imagem	como na imagem; o OCR juntou as duas palavras («puta.quod»), e «quod» se perdia; achado na conferência com o Corpus Thomisticum
+l290:1277:3616	=Et	imagem	como na imagem; o OCR leu «/» no «Et» itálico, e a palavra se perdia; achado na conferência com o Corpus Thomisticum
+l291:2058:1871	=columbae	imagem	como na imagem; achado na conferência com o Corpus Thomisticum
+l293:1165:1746	=tam doctores	imagem	como na imagem; «tam» se perdia, e «doctores» vem dividida no fim da linha («do-»); achado na conferência com o Corpus Thomisticum
+l293:251:2419	=etiam	imagem	como na imagem; achado na conferência com o Corpus Thomisticum
+l294:2640:942	=cum	imagem	como na imagem; achado na conferência com o Corpus Thomisticum
+l295:2110:455	=subvinctoria	imagem	Parma imprime «subvinctoria»; a leitura é «subcinctoria» (as cintas de folhas de figueira de Gn 3,7); achado na conferência com o Corpus Thomisticum
+l295:2416:625	=O	imagem	como na imagem; o OCR leu «0»; achado na conferência com o Corpus Thomisticum

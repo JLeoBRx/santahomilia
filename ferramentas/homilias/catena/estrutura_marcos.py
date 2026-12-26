@@ -427,6 +427,15 @@ def indicacao(ts, i):
                 numero(ts[k + 1]) is None and not ts[k + 1]['txt'].endswith('.') and \
                 not (ts[k]['nucleo'].lower() in ('civ', 'civit') and ts[k + 1]['nucleo'] == 'Dei'):
             return ' '.join(partes), k + 1  # («de Civ. Dei» segue)
+        # em João, as obras citadas com abreviaturas que Marcos não traz («de ver. Dom. (serm. 38)», «de Verb.
+        # Domini. (serm. 40)», «de con. Evang. (lib. 4...)», «contra ser. Arian. (cap. 9)», «in praef. Moral. (cap. 5)»,
+        # «lib. 83. Quaest. (quaest. 65)»): a abreviatura maiúscula com ponto logo antes do parêntese ainda é da indicação
+        # (a abreviatura e o parêntese podem vir numa palavra só da decisão: «Dom. (serm.»)
+        if NOME == 'joao' and ts[k]['txt'].endswith('.') and k + 2 < len(ts) and (
+                (re.fullmatch(r'[A-Z][a-z]+\.', ts[k + 1]['txt']) and ts[k + 2]['txt'].startswith('(')) or
+                re.fullmatch(r'[A-Z][a-z]+\. \(\S+', ts[k + 1]['txt'])):
+            k += 1
+            continue
         if ts[k]['txt'].endswith('.') and not ABREV.match(ts[k]['txt']) and \
                 not (k + 1 < len(ts) and ts[k + 1]['nucleo'][:1].islower()) and \
                 not (any(')' in x['txt'] for x in adiante) and not any('(' in x['txt'] for x in adiante)):

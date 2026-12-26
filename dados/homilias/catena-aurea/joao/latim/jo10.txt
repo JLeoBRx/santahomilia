@@ -13,8 +13,8 @@ Vel aliter. Multi sunt qui secundum quamdam vitae hujus consuetudinem dicuntur b
 @trecho Chrysostomus | (hom. 58).
 Vidisti qualiter descripsit latronem: intuere et pastoris definitionem: sequitur enim: Qui autem intrat per ostium, pastor est ovium.
 
-@trecho Augustinus | de verb.
-Dom. (serm. 49). Intrat per ostium qui intrat per Christum, qui imitatur passionem Christi, qui cognoscit humilitatem Christi; ut cum Deus factus sit homo pro nobis, cognoscat se homo non esse Deum, sed hominem. Qui enim vult Deus videri cum sit homo, non imitatur illum qui cum Deus esset, homo factus est. Tibi autem non dicitur, Esto aliquid minus quam es; sed, Agnosce quid es.
+@trecho Augustinus | de verb. Dom. (serm. 49).
+Intrat per ostium qui intrat per Christum, qui imitatur passionem Christi, qui cognoscit humilitatem Christi; ut cum Deus factus sit homo pro nobis, cognoscat se homo non esse Deum, sed hominem. Qui enim vult Deus videri cum sit homo, non imitatur illum qui cum Deus esset, homo factus est. Tibi autem non dicitur, Esto aliquid minus quam es; sed, Agnosce quid es.
 
 @ligacao
 Sequitur: Huic ostiarius aperit.
@@ -144,14 +144,14 @@ Sic igitur de cetero Dominus de passione sua disputabat, ostendens quoniam pro s
 @trecho Gregorius | (ut supra).
 Sunt enim nonnulli qui dum plus terrenam substantiam quam oves diligant, merito nomen pastoris perdunt: non enim pastor, sed mercenarius vocatur qui non pro amore intimo oves dominicas, sed ad temporales mercedes pascit Mercenarius quippe est qui pastoris locum tenet, sed lucrum animarum non quaerit, terrenis commodis inhiat, honore praelationis gaudet.
 
-@trecho Augustinus | de verb.
-Dom. (serm. 49). Aliud ergo quaerit in Ecclesia, non Deum quaerit: si Deum quaereret, castus esset, quia legitimum maritum anima Deum habet: quisquis a Deo praeter Deum aliquid quaerit, non caste Deum quaerit.
+@trecho Augustinus | de verb. Dom. (serm. 49).
+Aliud ergo quaerit in Ecclesia, non Deum quaerit: si Deum quaereret, castus esset, quia legitimum maritum anima Deum habet: quisquis a Deo praeter Deum aliquid quaerit, non caste Deum quaerit.
 
 @trecho Gregorius | in hom. (ut supra).
 Utrum vero pastor sit, vel mercenarius, cognosci veraciter non potest, si occasio necessitatis deest: tranquillitatis enim tempore plerumque ad gregis custodiam sicut verus pastor, sic etiam mercenarius stat; sed lupus veniens indicat quo quisque animo super gregis custodiam stabat.
 
-@trecho Augustinus | de verb.
-Dom. (serm. 69). Lupus autem diabolus est, et qui illum sequuntur nam dictum est, Matth. 7, quod induti quidam pellibus ovium, intus sunt lupi rapaces.
+@trecho Augustinus | de verb. Dom. (serm. 69).
+Lupus autem diabolus est, et qui illum sequuntur nam dictum est, Matth. 7, quod induti quidam pellibus ovium, intus sunt lupi rapaces.
 
 @trecho Augustinus | super Joan. (tractat. 46).
 Ecce lupus ovis guttur apprehendit, diabolus fideli adulterium persuasit, excommunicandus est; sed excommunicatus inimicus erit, insidiabitur, nocebit cum potuerit: unde taces, non increpas: lupum venientem vidisti, et fugisti: corpore stetisti, animo fugisti: affectiones enim nostrae motus animorum sunt: laetitia animi diffusio est, tristitia autem contractio, cupiditas animi progressio, timor animi fuga est.
@@ -168,8 +168,8 @@ Fugiant ergo omnino de civitate in civitatem servi Christi, ministri verbi et sa
 @trecho Augustinus | super Joan. (tract. 46).
 In bonis ergo nominantur ostium, ostiarius, pastor et oves; in malis fures et latrones, mercenarii, lupus.
 
-@trecho Augustinus | de verb.
-Dom. (ser. 49). Diligendus est pastor, cavendus latro, tolerandus mercenarius. Tamdiu enim est utilis mercenarius, quamdiu non videt lupum, furem vel latronem; cum autem viderit, fugit.
+@trecho Augustinus | de verb. Dom. (ser. 49).
+Diligendus est pastor, cavendus latro, tolerandus mercenarius. Tamdiu enim est utilis mercenarius, quamdiu non videt lupum, furem vel latronem; cum autem viderit, fugit.
 
 @trecho Augustinus | super Joan. (tractat. 46).
 Nec enim mercenarius diceretur, nisi acciperet a conducente mercedem. Filii aeternam hereditatem patris patienter expectant, mercenarius temporalem mercedem conducentis festinanter exoptat; et tamen per linguas utrorumque divina Christi gloria diffamatur. Inde ergo laedit unde mala facit, non unde bona dicit: botrum carpe, spinam cave: quia botrus aliquando de radice vitis exortus, pendet in spinis: multi quippe in Ecclesia commoda terrena sectantes, Christum praedicant, et per eos vox Christi auditur; et sequuntur oves, non mercenarium, sed vocem pastoris per mercenarium.
@@ -202,8 +202,8 @@ Seductores enim non exposuerunt animam suam pro ovibus, sed sicut mercenarii des
 @trecho Gregorius | (homilia 14 ut supra).
 Quia vero non solum Judaeam, sed etiam Gentilitatem redimere venerat, adiungit: Et alias oves habeo quae non sunt ex hoc ovili.
 
-@trecho Augustinus | de verb.
-Dom. (serm. 50). Loquebatur enim primo de ovili de genere carnis Israel; erant autem alii de genere fidei ipsius Israel: extra erant, adhuc in Gentibus erant, praedestinati, nondum congregati. Non ergo sunt de hoc ovili, quia non sunt de genere carnis Israel; sed erunt de hoc ovili: nam sequitur: Et illas oportet me adducere.
+@trecho Augustinus | de verb. Dom. (serm. 50).
+Loquebatur enim primo de ovili de genere carnis Israel; erant autem alii de genere fidei ipsius Israel: extra erant, adhuc in Gentibus erant, praedestinati, nondum congregati. Non ergo sunt de hoc ovili, quia non sunt de genere carnis Israel; sed erunt de hoc ovili: nam sequitur: Et illas oportet me adducere.
 
 @trecho Chrysostomus | (homilia 59).
 Ostendit utrosque dispersos, et pastores non habentes. Sequitur: Et vocem meam audient; ac si dicat: Quid miramini si hi me sunt secuturi et vocem meam audituri, quando alios videbitis me sequentes, et vocem meam audientes? Deinde et futuram eorum praenuntiat unionem: unde subdit: Et fiet unum ovile et unus pastor.

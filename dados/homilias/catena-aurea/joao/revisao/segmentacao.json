@@ -351,7 +351,8 @@
    "tipo": "juntar",
    "antes": "@trecho Augustinus | de concor.\nEvang. (lib. 3, cap. 5). Facta est",
    "depois": "@trecho Augustinus | de concor. Evang. (lib. 3, cap. 5).\nFacta est",
-   "evidencia": "Parma p. 436, imagem 448: «AUGUSTINUS de concor. Evang. ( lib. 3, cap. 5 ).» numa linha só; a abreviatura «concor.» cortava a indicação e deixava «Evang. (lib. 3, cap. 5).» no começo do texto."
+   "evidencia": "Parma p. 436, imagem 448: «AUGUSTINUS de concor. Evang. ( lib. 3, cap. 5 ).» numa linha só; a abreviatura «concor.» cortava a indicação e deixava «Evang. (lib. 3, cap. 5).» no começo do texto.",
+   "coberta_pela_ferramenta": "Na tarefa 1-04, a ferramenta passou a manter na rubrica a abreviatura maiúscula com ponto que vem logo antes do parêntese da indicação («de ver. Dom. (serm. 38)», «de con. Evang. (lib. 4, cap. 10)»), regra que faz sozinha esta junção; a correção fica registrada e não se aplica de novo."
   },
   {
    "id": "S45",
@@ -383,7 +384,8 @@
    "tipo": "juntar",
    "antes": "@trecho Augustinus | de con.\nEvangelist. (lib. 3, cap 24). Jam ergo",
    "depois": "@trecho Augustinus | de con. Evangelist. (lib. 3, cap 24).\nJam ergo",
-   "evidencia": "Indicação partida entre a rubrica e o texto: Parma imprime «AUGUSTINUS de con. Evangelist. (lib. 3, cap 24).» na mesma linha (p. 452, imagem 464), e a ferramenta tomou «Evangelist.» pelo começo do texto. A indicação volta inteira para a rubrica; «cap» sem ponto, como na imagem."
+   "evidencia": "Indicação partida entre a rubrica e o texto: Parma imprime «AUGUSTINUS de con. Evangelist. (lib. 3, cap 24).» na mesma linha (p. 452, imagem 464), e a ferramenta tomou «Evangelist.» pelo começo do texto. A indicação volta inteira para a rubrica; «cap» sem ponto, como na imagem.",
+   "coberta_pela_ferramenta": "Na tarefa 1-04, a ferramenta passou a manter na rubrica a abreviatura maiúscula com ponto que vem logo antes do parêntese da indicação («de ver. Dom. (serm. 38)», «de con. Evang. (lib. 4, cap. 10)»), regra que faz sozinha esta junção; a correção fica registrada e não se aplica de novo."
   },
   {
    "id": "S49",

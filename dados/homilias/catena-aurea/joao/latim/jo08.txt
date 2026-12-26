@@ -308,8 +308,8 @@ Dicebat ergo Jesus ad eos qui crediderunt ei, Judaeos: Si vos manseritis in serm
 @trecho Augustinus | (tract. eodem).
 Voluit Dominus in profundum fundare fidem eorum qui crediderant, ut non superficie tenus crederent; et ideo dicitur: Dicebat ergo Jesus ad eos qui crediderunt ei Judaeos: Si vos manseritis in sermone meo, vere discipuli mei eritis. Per hoc quod dicit, Si manseritis, ostendit ea quae in eorum corde erant: sciebat enim quoniam crediderunt quidam, sed non manserunt: et magnum quid eis promittit, scilicet vere discipulos ejus fieri: in quo occulte tangit quosdam qui prius ab ipso recesserunt et illi eum audierunt et crediderunt, et recesserunt, quia non permanserunt.
 
-@trecho Alcuinus | de Verb.
-Dom. (serm. 48). Omnes autem nos unum magistrum habemus, et sub illo condiscipuli sumus. Nec ideo magistri sumus, quia de loco superiore loquitur: sed magister est omnium qui habitat in omnibus nobis. Ad discipulum autem parum est accedere; sed oportet manere nos in illo; et si in illo non manserimus, cademus. Breve opus, breve verbo, magnum opere, si manseritis. Quid enim est in verbis Dei manere, nisi nullis tentationibus cedere? Si labor non est, gratis accipis praemium; si labor est, attende magnum praemium.
+@trecho Alcuinus | de Verb. Dom. (serm. 48).
+Omnes autem nos unum magistrum habemus, et sub illo condiscipuli sumus. Nec ideo magistri sumus, quia de loco superiore loquitur: sed magister est omnium qui habitat in omnibus nobis. Ad discipulum autem parum est accedere; sed oportet manere nos in illo; et si in illo non manserimus, cademus. Breve opus, breve verbo, magnum opere, si manseritis. Quid enim est in verbis Dei manere, nisi nullis tentationibus cedere? Si labor non est, gratis accipis praemium; si labor est, attende magnum praemium.
 
 @ligacao
 Et cognoscetis veritatem.
@@ -320,8 +320,8 @@ Quasi dicat: Quia nunc credentes estis; manendo, videntes eritis. Non enim quia 
 @trecho Chrysostomus | (hom. 53).
 Vel cognoscetis veritatem, hoc est me: ego enim sum veritas. Judaica quidem omnia typus erant, veritatem autem a me scietis.
 
-@trecho Augustinus | de Verb.
-Dom. (serm. 48). Forte aliquis dicet: Et quid mihi prodest cognoscere veritatem? Et ideo subjungit: Et veritas liberabit vos; quasi dicat: Si non delectat veritas, delectet libertas. Liberari enim proprie dicitur liberum fieri, quomodo sanari sanum fieri. Hoc in verbo graeco planius est: nam in consuetudine latina maxime in eo censuevimus audire hoc verbum, ut quicumque liberatur intelligatur pericula evadere, molestiis carere.
+@trecho Augustinus | de Verb. Dom. (serm. 48).
+Forte aliquis dicet: Et quid mihi prodest cognoscere veritatem? Et ideo subjungit: Et veritas liberabit vos; quasi dicat: Si non delectat veritas, delectet libertas. Liberari enim proprie dicitur liberum fieri, quomodo sanari sanum fieri. Hoc in verbo graeco planius est: nam in consuetudine latina maxime in eo censuevimus audire hoc verbum, ut quicumque liberatur intelligatur pericula evadere, molestiis carere.
 
 @trecho Theophylactus
 Sicut autem supra infidelibus ait, In peccatis vestris moriemini; sic manentibus in fide, absolutionem annuntiat peccatorum.
@@ -350,8 +350,8 @@ Quanto autem aliqui liberius peragunt perversa quae volunt, tanto ejus servitio 
 @trecho Augustinus | (tract. eodem).
 O miserabilis servitus! Servus hominis aliquando sui domini duris imperiis fatigatus, fugiendo requiescit: servus peccati quo fugit? Secum trahit quocunque fugerit: peccatum enim quod facit intus est: voluptas transit, peccatum non transit: praeteriit quod delectabat, remansit quod pungat. Solus de peccato liberare potest qui venit sine peccato, et factus est sacrificium pro peccato: nam sequitur: Servus autem non manet in domo in aeternum. Ecclesiae est domus, servus peccator est: multi intrant in Ecclesiam peccatores. Non ergo dixit, Servus non est in domo sed non manet in domo in aeternum. Si ergo nullus ibi servus erit, quis ibi erit? Quis gloriabitur mundum se esse a peccato? Multum nos terruit; sed adjungit: Filius autem manet in aeternum. Ergo solus in domo sua erit Christus. An forte in hoc quod dicit Filius, caput et corpus est? Non enim sine causa terruit et spem dedit, terruit, ne peccatum amaremus spem dedit, ne de peccati absolutione diffideremus. Haec est ergo spes nostra ut a libero liberemur: ipse enim pretium dedit, non argentum, sed sanguinem suum; et propter hoc subditur: Si ergo Filius vos liberavit; vere liberi eritis.
 
-@trecho Augustinus | de verb.
-Dom. (ser. 47). Non a barbaris, sed a diabolo; non a corporis captivitate, sed ab animae iniquitate.
+@trecho Augustinus | de verb. Dom. (ser. 47).
+Non a barbaris, sed a diabolo; non a corporis captivitate, sed ab animae iniquitate.
 
 @trecho Augustinus | super Joan. (tract. 41).
 Prima libertas est carere criminibus; sed ista inchoata est, non perfecta libertas: quia caro concupiscit adversus spiritum, ut non ea quae vultis faciatis. Libertas autem plena atque perfecta est quando nullae erunt inimicitiae, quando novissima inimica mors destruetur.

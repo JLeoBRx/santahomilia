@@ -236,8 +236,8 @@ Vel non dixit: Qui audit sermones meos, et credit mihi: aestimassent enim hoc es
 @trecho Augustinus | (tract. 22)
 Sed quis est hic? Erit quisquam Paulo Apostolo melior, qui ait, 2 Corinth. 6: «Oportet nos exhiberi omnes ante tribunal Christi? Aliquando ergo judicium poena dicitur, aliquando judicium discretio dicitur. Ergo secundum judicium discretionis oportet nos omnes exhiberi ante tribunal Christi; secundum judicium damnationis hic dicitur, In judicium non venit!; idest, non venit in damnationem. Sequitur: Sed transit a morte in vitam. Non nunc transit, sed jam transiit a morte infidelitatis ad vitam fidei, a morte iniquitatis ad vitam justitiae. Vel aliter Ne putares credendo te non moriturum secundum carnem, scias te mortem quam debes supplicio Adam, persoluturum. Accepit enim ille, in quo tunc omnes fuimus: «Morte morieris:» Gen. 2: nec potes evadere divinam sententiam. Sed cum persolveris mortem veteris hominis, suscipies vitam novi hominis, et transitum facies de morte ad vitam: «Ad quam vitam? Ad aeternam: resurrecturi enim in fine saeculi, mortui in vitam aeternam transibunt: vita enim ista nec vita nominanda est, quia non est vera vita nisi quae est aeterna.
 
-@trecho Augustinus | de verb.
-Dom. (serm. 64). Videmus autem homines amatores praesentis vitae temporalis ac finiendae, sic pro illa laborare ut quando veniat mortis metus, quidquid possunt faciant non ut auferant, sed ut differant mortem Si ergo tanto labore, tanta cura agitur ut aliquantulum plus vivatur; quomodo agendum est ut semper vivatur? Et si prudentes dicuntur qui omnibus modis agunt ut differant mortem et vivant paucos dies; quam stulti sunt qui sic vivunt ut perdant aeternum diem?
+@trecho Augustinus | de verb. Dom. (serm. 64).
+Videmus autem homines amatores praesentis vitae temporalis ac finiendae, sic pro illa laborare ut quando veniat mortis metus, quidquid possunt faciant non ut auferant, sed ut differant mortem Si ergo tanto labore, tanta cura agitur ut aliquantulum plus vivatur; quomodo agendum est ut semper vivatur? Et si prudentes dicuntur qui omnibus modis agunt ut differant mortem et vivant paucos dies; quam stulti sunt qui sic vivunt ut perdant aeternum diem?
 
 @secao 6 | Vulgata Jo 5,25-26 | atual Jo 5,25-26 | Parma p. 314 (Evangelho), p. 321–322 (comentário)
 @evangelho
@@ -255,8 +255,8 @@ Hoc enim dixit pro his quos a mortuis suscitaturus fuit, scilicet filia Archisyn
 @trecho Augustinus | (tract. 22).
 Vel aliter. Ne forte quia dixit, Transit de morte ad vitam, intelligamus hoc in futura resurrectione, ostendere volens quomodo transit qui credit, subjungit: Amen amen dico vobis, quia venit hora. Quae hora? Et nunc est, quando mortui audient vocem Filii Dei, et qui audierint vivent. Non inquit, Quia vivunt, audiunt, sed audiendo reviviscunt. Quid est enim, audient, nisi, obedient? Qui enim credunt, et secundum veram fidem agunt, vivunt, et mortui non sunt; qui autem vel non credunt, vel credunt male viventes et caritatem non habentes, mortui potius deputandi sunt. Et tamen adhuc agitur hora ista, et usque ad finem saeculi ipsa hora una agitur, ut Joannes dicit, Epist. 1, cap. 2: «Novissima hora est.»
 
-@trecho Augustinus | de Ver.
-Dom. (serm. 64). Quando mortui, idest infideles, audient vocem Filii Dei, idest Evangelium; et qui audierint, idest qui obedierint, vivent; idest, justificabuntur, et infideles jam non erunt.
+@trecho Augustinus | de Ver. Dom. (serm. 64).
+Quando mortui, idest infideles, audient vocem Filii Dei, idest Evangelium; et qui audierint, idest qui obedierint, vivent; idest, justificabuntur, et infideles jam non erunt.
 
 @trecho Augustinus | super Joannem (tract. 22).
 Sed quaeret aliquis: Habet Filius vitam unde vivant credentes? Audi ipsum dicentem: Sicut enim habet Pater vitam in semetipso, sic dedit et Filio habere vitam in semetipso. Vivere quippe suum in illo est, non aliunde, non alienum est; non quasi particeps sit vitae, quae non est quod ipse; sed habet vitam in semetipso, ut ipsa vita sibi sit ipse. Quid tu? Anima mortua erat. Audi Patrem per Filium: surge, ut in eo recipias vitam, quam non habes in te, qui habet vitam in semetipso; et sic agitur prima resurrectio. Haec enim vita, quod Pater et Filius est, ad animam pertinet. Non enim vitam illam sapientiae sentit corpus, sed mens rationalis.
@@ -292,14 +292,14 @@ Cujus autem gratia circa hoc continue vertitur judicium, dico et resurrectionem 
 @trecho Augustinus | (tract. 22 in Joannem).
 Vel aliter. Inquantum erat Verbum in principio apud Deum, dedit ei vitam habere in semetipso; sed quia Verbum caro factum est ex Virgine Maria, homo factus Filius hominis est; et quia Filius hominis est, accepit potestatem judicium facere, quod scilicet erit in fine saeculi et ibi erit resurrectio corporum mortuorum. Animas ergo suscitat Deus per Christum Filium Dei, corpora suscitat per eumdem Filium hominis: unde additur: Quia Filius hominis est nam secundum quod Dei Filius est, semper habuit.
 
-@trecho Augustinus | de ver.
-Dom. (ser. 64). Ad judicium enim forma hominis ventura est; forma illa judicabit quae judicata est: sedebit judex qui stabat sub judice, damnabit vero reos qui actus est falso reus. Rectum enim erat ut judicandi viderent judicem: judicandi autem erant boni et mali: restabat ut in judicio forma servi et bonis et malis ostenderetur, forma Dei solis bonis servaretur. «Beati enim mundo corde, quoniam ipsi Deum videbunt:» Matth. 5.
+@trecho Augustinus | de ver. Dom. (ser. 64).
+Ad judicium enim forma hominis ventura est; forma illa judicabit quae judicata est: sedebit judex qui stabat sub judice, damnabit vero reos qui actus est falso reus. Rectum enim erat ut judicandi viderent judicem: judicandi autem erant boni et mali: restabat ut in judicio forma servi et bonis et malis ostenderetur, forma Dei solis bonis servaretur. «Beati enim mundo corde, quoniam ipsi Deum videbunt:» Matth. 5.
 
 @trecho Augustinus | (tract. 22 super Joannem).
 Omnes autem qui instituerunt alicujus etiam falsae religionis sectam, negare resurrectionem mentium non potuerunt; sed multi carnis resurrectionem negaverunt; et nisi tu Domine Jesu dixeris eam, quid opponemus contradictoribus? Ad ipsam ostendendam subdit: Nolite mirari hoc, scilicet quod dedit potestatem Filio hominis judicium faciendi, quia venit hora.
 
-@trecho Augustinus | de ver.
-Dom. (ser. 64). Hic non addit, Et nunc est, quia ista hora in fine saeculi erit. Nolite, inquam, mirari, quia dixit: Oportet homines ab homine judicari; sed quos homines? Non solum quos inveniet vivos: unde sequitur: Quia venit hora in qua omnes qui in monumentis sunt.
+@trecho Augustinus | de ver. Dom. (ser. 64).
+Hic non addit, Et nunc est, quia ista hora in fine saeculi erit. Nolite, inquam, mirari, quia dixit: Oportet homines ab homine judicari; sed quos homines? Non solum quos inveniet vivos: unde sequitur: Quia venit hora in qua omnes qui in monumentis sunt.
 
 @trecho Augustinus | super Joan. (tract. 22).
 Quid evidentius? Corpora sunt in monumentis, non animae. Superius etiam eum diceret, Venit hora, et adderet, Et nunc est, subjecit, Quando mortui audient vocem Filii Dei. Non dixit, Omnes mortui: mortuos enim iniquos voluit intelligi; sed non omnes iniqui obediunt Evangelio; at vero in fine omnes qui sunt in monumentis audient vocem ejus, et procedent. Noluit dicere, Et vivent, quod supra dixit, ubi vitam aeternam intelligi voluit et beatam, quam non omnes habebunt qui de monumentis procedent. Accepisti certe potestatem judicandi, quia Filius hominis es. Resurgent corpora: de ipso judicio dic aliquid, et hoc audite: Qui bona fecerunt, in resurrectionem vitae, vivere scilicet cum Angelis Dei; qui male egerunt, in resurrectionem judicii. Hic judicium pro poena posuit.
@@ -406,8 +406,8 @@ Quasi dicat: Ideo hoc dixi, ut convincam vos quoniam propter amorem Dei me non p
 @trecho Alcuinus
 Ac si dicat: Ideo veni in mundum ut per me glorificetur nomen Patris, quia Patri omnia attribuo. Dilectionem ergo Dei non habebant, quia nolebant eum recipere qui Patris venerat facere voluntatem. Antichristus autem veniet in nomine non Patris, sed suo, ut non gloriam Patris, sed suam quaerat. Quia enim Judaei noluerunt recipere Christum, poena peccati hujus congruet ut recipiant Antichristum; ut qui nolunt credere veritati, credant mendacio.
 
-@trecho Augustinus | de verb.
-Dom. (serm. 45 a med.). Sed audiamus et Joannem. «Audistis quia Antichristus venit, et nunc antichristi multi facti sunt.» 1 Joan. 2. Quid autem expavescis in Antichristo, nisi quia nomen suum honoraturus est, et nomen Domini contempturus? Quid aliud facit qui dicit, Ego justifico, nisi boni fuerimus, peristis? Ergo vita mea ex te pendebit, et salus mea ex te religabitur Ita ne oblitus sim fundamentum meum? Nonne petra erat Christus?
+@trecho Augustinus | de verb. Dom. (serm. 45 a med.).
+Sed audiamus et Joannem. «Audistis quia Antichristus venit, et nunc antichristi multi facti sunt.» 1 Joan. 2. Quid autem expavescis in Antichristo, nisi quia nomen suum honoraturus est, et nomen Domini contempturus? Quid aliud facit qui dicit, Ego justifico, nisi boni fuerimus, peristis? Ergo vita mea ex te pendebit, et salus mea ex te religabitur Ita ne oblitus sim fundamentum meum? Nonne petra erat Christus?
 
 @trecho Chrysostomus | (hom. 40).
 Sic igitur irrefragabilem indevotionis eorum ponit demonstrationem: quasi dicat: Si ut amantes Deum me persequeremini, multo magis in Antichristo hoc vos facere oporteret: ille enim non dicit se a Patre missum, neque secundum voluntatem illius venire; sed e contrario ea quae sibi non congruunt rapiens, super omnia Deum se esse dicet. Manifestum est igitur quod livoris persecutio erat qua Christum persequebantur, et odii in Deum. Deinde causam eorum infidelitatis ponit, dicens: Quomodo vos potestis credere qui gloriam ab invicem accipitis; et gloriam quae a solo Deo est non quaeritis? Hinc enim rursus ostendit quoniam non quae Dei sunt intendebant, sed propriam volebant passionem defendere.

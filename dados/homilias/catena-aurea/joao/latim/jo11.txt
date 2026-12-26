@@ -16,8 +16,8 @@ Et quia plures feminae hujus nominis erant, ne erraremus in nomine, ostenditur e
 @trecho Chrysostomus | (hom. 61).
 Igitur primum quidem illud necessarium discere, quoniam haec non fuit illa meretrix quae in Luca legitur: haec enim honesta fuit, et studiosa circa Christi susceptionem.
 
-@trecho Augustinus | de con.
-Evang. (lib. 2, cap. 79). Vel aliter. Hoc dicens Joannes attestatur Lucae, qui hoc in domo pharisaei cujusdam Simonis factum esse narravit jam itaque hoc Maria fecerat. Quod autem in Bethania rursus fecit, aliud est, quod ad Lucae narrationem non pertinet, sed pariter narratur a tribus.
+@trecho Augustinus | de con. Evang. (lib. 2, cap. 79).
+Vel aliter. Hoc dicens Joannes attestatur Lucae, qui hoc in domo pharisaei cujusdam Simonis factum esse narravit jam itaque hoc Maria fecerat. Quod autem in Bethania rursus fecit, aliud est, quod ad Lucae narrationem non pertinet, sed pariter narratur a tribus.
 
 @trecho Augustinus | de Verb.
 Domini (serm. 52). Invaserat igitur Lazarum pernicies inimica languoris; miserandi hominis corpus quotidie edax febris incendium consumebat. Aderant autem duae sorores languenti, et casum dolentes, juvenis aegrotantis lectulo jugiter inhaerebant: unde de eis mox subditur: Miserunt ergo sorores ejus ad eum, dicentes: Domine, ecce quem amas infirmatur.
@@ -233,8 +233,8 @@ Quamvis etiam se diminute videbatur habere, dicens: Domine, si fuisses hic, frat
 @trecho Alcuinus
 Quasi dicat: Dum nobiscum praesens fuisti, non morbus, non infirmitas aliqua apparere ansa est apud quas vita noverat habitare sive hospitari.
 
-@trecho Augustinus | de ver.
-Dom. (serm. 52). O infidelis conventio! Te adhuc posito in saeculo Lazarus amicus moritur. Si amicus moritur, inimicus quid patietur.? Parum est si non tibi soli superi serviunt; ecce tuum dilectum inferi rapuerunt.
+@trecho Augustinus | de ver. Dom. (serm. 52).
+O infidelis conventio! Te adhuc posito in saeculo Lazarus amicus moritur. Si amicus moritur, inimicus quid patietur.? Parum est si non tibi soli superi serviunt; ecce tuum dilectum inferi rapuerunt.
 
 @trecho Beda
 Non autem omnia dixit Maria quae Martha protulerat: quia consueto hominum more lacrymis non omnia quae voluit et in animo habuit, proferre potuit.
@@ -255,14 +255,14 @@ Ad approbandam enim conditionem humanam jubet ei quod suum est prosequi, nec non
 @ligacao
 Sequitur: Et dixit: Ubi posuistis eum?
 
-@trecho Augustinus | de ver.
-Dom. (serm. 52). Non locum sepulti ignorare credi debuerat; sed fidem populi approbare volebat.
+@trecho Augustinus | de ver. Dom. (serm. 52).
+Non locum sepulti ignorare credi debuerat; sed fidem populi approbare volebat.
 
 @trecho Chrysostomus | (hom. 62).
 Non enim vult ipse se injicere, sed omnia ab aliis discere, et rogatus facere, ut ab omni suspicione eripiat signum.
 
-@trecho Augustinus | lib. 83.
-Quaest. (quaest. 65) Quod et interrogat, vocationem nostram, quae fit in occulto, arbitror significare. Praedestinatio enim nostrae vocationis occulta est, cujus secreti signum est interrogatio Domini quasi nescientis, cum ipsi nesciamus: vel quod ignorare se peccatores alio loco Dominus ostendit, dicens Matth. 7: «Non novi vos:» quia in disciplina et praeceptis ejus non sunt peccata.
+@trecho Augustinus | lib. 83. Quaest. (quaest. 65)
+Quod et interrogat, vocationem nostram, quae fit in occulto, arbitror significare. Praedestinatio enim nostrae vocationis occulta est, cujus secreti signum est interrogatio Domini quasi nescientis, cum ipsi nesciamus: vel quod ignorare se peccatores alio loco Dominus ostendit, dicens Matth. 7: «Non novi vos:» quia in disciplina et praeceptis ejus non sunt peccata.
 
 @ligacao
 Sequitur: Dicunt ei: Domine, veni et vide.
@@ -309,8 +309,8 @@ Mystice autem dicit: Removete lapidem, removete legis pondus, gratiam praedicate
 @trecho Augustinus | lib. 83 Quaest. (qu. 61).
 In quo puto illos significari qui venientibus ad Ecclesiam ex Gentibus, opus circumcisionis imponere volebant; vel eos qui in Ecclesia corruptae vivunt, et offensioni sunt credere volentibus.
 
-@trecho Augustinus | de ver.
-Dom. (serm. 52). Jam autem Maria et Martha sorores Lazari, quae Christum frequenter mortuos resuscitasse viderant, fratrem posse resuscitare penitus non credebant: nam sequitur: Dicit ei Martha soror ejus qui mortuus fuerat: Domine, jam foetet, quatriduanus enim est.
+@trecho Augustinus | de ver. Dom. (serm. 52).
+Jam autem Maria et Martha sorores Lazari, quae Christum frequenter mortuos resuscitasse viderant, fratrem posse resuscitare penitus non credebant: nam sequitur: Dicit ei Martha soror ejus qui mortuus fuerat: Domine, jam foetet, quatriduanus enim est.
 
 @trecho Theophylactus
 Hoc autem Martha tamquam diffidens dicit, veluti impossibile credens posse fratrem suscitari, ob dierum diuturnitatem.
@@ -355,8 +355,8 @@ Non igitur prece eguit: nobis oravit, ne Filius ignoretur: unde subditur: Sed pr
 @trecho Chrysostomus | (hom. 63).
 Non autem dixit, Ut credant quoniam minor sum, quoniam sine oratione non possum facere; sed quoniam tu me misisti. Non dixit, Misisti me imbecillem. servitutem recognoscentem, a meipso nihil facientem; sed me misisti, ut non Deo contrarium aestiment, nec dicant, Non est ex Deo: et ut ostendam, secundum tuam voluntatem opus hoc fieri.
 
-@trecho Augustinus | de verb.
-Dom. (serm. 52). Venit autem Christus ad monumentum in quo Lazarus dormiebat, et non tamquam mortuum, sed tamquam sanum, tamquam audire paratum, de sepulcro protinus vocavit: unde sequitur: Haec cum dixisset, voce magna clamavit: Lazare, veni foras. Ideo dicit nomen, ne omnes mortui cogerentur exire.
+@trecho Augustinus | de verb. Dom. (serm. 52).
+Venit autem Christus ad monumentum in quo Lazarus dormiebat, et non tamquam mortuum, sed tamquam sanum, tamquam audire paratum, de sepulcro protinus vocavit: unde sequitur: Haec cum dixisset, voce magna clamavit: Lazare, veni foras. Ideo dicit nomen, ne omnes mortui cogerentur exire.
 
 @trecho Chrysostomus | (hom. 63).
 Non autem dixit, Surge tu; sed veni foras, ut viventi loquens ei qui mortuus fuerat: propter quod non dixit, In nomine Patris mei veni foras: aut, Resuscita eum, Pater; sed haec omnia dimittens, postquam orantis formam acceperat, per res auctoritatem ostendit: quoniam et hoc sapientiae suae est, per verba quidem condescensionem, per res vero ostendere potestatem.

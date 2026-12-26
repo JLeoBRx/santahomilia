@@ -56,8 +56,8 @@ Si Judaei volentes a Christo separari, quaerebant quo iturus esset; multo magis 
 @trecho Augustinus | (tract. 69).
 Utrumque illos Dominus dixerat scire; utrumque dicit iste nescire; sed nescit ille mentiri: ergo isti sciebant, et se scire nesciebant. Convincit ergo eos hoc scire: unde subditur Dicit ei Jesus: Ego sum via, veritas et vita.
 
-@trecho Augustinus | de verb.
-Dom. (ser. 54). Quasi dicat: Qua vis ire, ego sum via; quo vis ire, ego sum veritas; ubi vis permanere, ego sum vita. Veritatem et vitam omnis homo capit; sed viam non omnis invenit. Deum esse quamdam vitam aeternam, veritatem scibilem, etiam hujus saeculi philosophi viderunt. Verbum ergo Dei, quod apud Patrem est veritas et vita, assumendo hominem, factum est via. Ambula per hominem, et pervenies ad Deum. Melius enim est in via claudicare, quam praeter viam fortiter ambulare.
+@trecho Augustinus | de verb. Dom. (ser. 54).
+Quasi dicat: Qua vis ire, ego sum via; quo vis ire, ego sum veritas; ubi vis permanere, ego sum vita. Veritatem et vitam omnis homo capit; sed viam non omnis invenit. Deum esse quamdam vitam aeternam, veritatem scibilem, etiam hujus saeculi philosophi viderunt. Verbum ergo Dei, quod apud Patrem est veritas et vita, assumendo hominem, factum est via. Ambula per hominem, et pervenies ad Deum. Melius enim est in via claudicare, quam praeter viam fortiter ambulare.
 
 @trecho Hilarius | 7 de Trin. (ante fin.).
 Non enim nos in erratica atque in invia deducit ille qui via est neque illudit per falsa qui veritas est; neque in mortis relinquit errore qui vita est.
@@ -360,8 +360,8 @@ Pacem nobis reliquit in hoc saeculo, in qua manentes hostem vincimus, et ut etia
 @trecho Chrysostomus | (hom. eadem).
 Pax etiam exterior ad malum fit multoties, et eis qui habent eam nihil prodest.
 
-@trecho Augustinus | de ver.
-Dom. (serm. 59). Est autem pax serenitas mentis, tranquillitas animi, simplicitas cordis, amoris vinculum, consortium caritatis. Nec poterit ad hereditatem Domini pervenire qui testamentum pacis noluerit observare; nec potest concordiam habere cum Christo qui discors voluerit esse cum Christiano.
+@trecho Augustinus | de ver. Dom. (serm. 59).
+Est autem pax serenitas mentis, tranquillitas animi, simplicitas cordis, amoris vinculum, consortium caritatis. Nec poterit ad hereditatem Domini pervenire qui testamentum pacis noluerit observare; nec potest concordiam habere cum Christo qui discors voluerit esse cum Christiano.
 
 @secao 8 | Vulgata Jo 14,27-31 | atual Jo 14,27-31 | Parma p. 404 (Evangelho), p. 412–413 (comentário)
 @evangelho

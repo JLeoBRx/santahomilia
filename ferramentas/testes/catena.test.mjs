@@ -110,6 +110,24 @@ describe('Catena Aurea, Marcos, Etapa 1: fontes', { skip: !fs.existsSync(path.jo
   });
 });
 
+describe('Catena Aurea, João, Etapa 1: rubricas com a obra abreviada (1-04)', { skip: !fs.existsSync(path.join(C, 'joao/latim/jo21.txt')) }, () => {
+  test('a abreviatura maiúscula com ponto antes do parêntese fica na rubrica, e S44 e S48 ficam cobertas pela ferramenta', () => {
+    const arqs = fs.readdirSync(path.join(C, 'joao/latim')).filter((f) => /^jo\d\d\.txt$/.test(f));
+    assert.equal(arqs.length, 22);
+    for (const f of arqs) {
+      const linhas = fs.readFileSync(path.join(C, 'joao/latim', f), 'utf8').split('\n');
+      for (const l of linhas) assert.doesNotMatch(l, /^(Dom|Domini|Evang|Evangelist|Arian|Moral|Quaest)\. \(/, f);
+    }
+    const jo05 = fs.readFileSync(path.join(C, 'joao/latim/jo05.txt'), 'utf8');
+    assert.match(jo05, /^@trecho Augustinus \| de Ver\. Dom\. \(serm\. 64\)\.$/m);
+    const seg = ler('joao/revisao/segmentacao.json').correcoes;
+    assert.deepEqual(seg.filter((c) => c.coberta_pela_ferramenta).map((c) => c.id), ['S44', 'S48']);
+    const K = ler('joao/revisao/colacao.json');
+    assert.deepEqual(K.segmentacao.cobertas_pela_ferramenta, ['S44', 'S48']);
+    assert.deepEqual(K.segmentacao.aplicadas, seg.filter((c) => !c.coberta_pela_ferramenta).map((c) => c.id));
+  });
+});
+
 describe('Catena Aurea, João, Etapa 1: colação e divisão (1-02)', { skip: !fs.existsSync(path.join(C, 'joao/revisao/colacao.json')) }, () => {
   const S = ler('joao/secoes.json');
   const P = ler('joao/revisao/secoes-provisorias-etapa0.json');

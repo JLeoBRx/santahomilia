@@ -473,8 +473,8 @@ Regulus autem dicitur, aut quasi generis existens regalis, aut dignitatem aliqua
 @trecho Augustinus | (tract. 16 in Joan.).
 Qui rogabat, nonne credebat? Quid a me expectas audire? Dominum interroga quid de illo senserit: sequitur enim: Dixit ergo Jesus ad eum: Nisi signa et prodigia videritis, non creditis. Arguit hominem in fide tepidum, aut frigidum, aut omnino nullius fidei; sed tentare cupientem de sanitate filii sui; qualis esset Christus, quid esset, quantum posset. Prodigium quidem appellatum est, quasi porrodicium, quod porro dicat, porro significet, et futurum aliquid portendat.
 
-@trecho Augustinus | de con.
-Evang. (lib. 4, cap. 10). Adeo autem Dominus supra omnia mutabilia vult mentem credentis attollere, ut nec ipsa miracula, quae quamvis divinitus, de mutabilitate corporum fiunt, a fidelibus quaeri velit.
+@trecho Augustinus | de con. Evang. (lib. 4, cap. 10).
+Adeo autem Dominus supra omnia mutabilia vult mentem credentis attollere, ut nec ipsa miracula, quae quamvis divinitus, de mutabilitate corporum fiunt, a fidelibus quaeri velit.
 
 @trecho Gregorius | (homil. 28 in Evang.).
 Sed mementote etiam quae petiit; et aperte agnoscetis quia in fide dubitavit. Poposcit namque ut descenderet, et sanaret filium ejus: unde sequitur: Dicit ad eum Regulus: Domine, descende priusquam moriatur filius meus. Minus itaque in illum credidit quem non putavit posse salutem dare, nisi praesens esset et corpore.
