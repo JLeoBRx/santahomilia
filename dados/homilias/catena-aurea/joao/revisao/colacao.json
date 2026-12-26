@@ -1,6 +1,6 @@
 {
  "segmentacao": {
-  "registradas": 29,
+  "registradas": 33,
   "aplicadas": [
    "S01",
    "S02",
@@ -30,7 +30,11 @@
    "S26",
    "S27",
    "S28",
-   "S29"
+   "S29",
+   "S30",
+   "S31",
+   "S32",
+   "S33"
   ]
  },
  "palavras_repostas": {
@@ -38,20 +42,20 @@
   "aplicadas": []
  },
  "estatisticas": {
-  "so_a_base": 1161,
-  "unanime": 146378,
-  "decisao": 6397,
-  "maioria": 31635,
-  "consenso_das_tres": 560,
-  "consenso_de_letras": 670,
-  "lexico": 5530,
-  "autor": 2495,
-  "pontuacao": 5516,
+  "so_a_base": 1124,
+  "unanime": 146243,
+  "decisao": 6882,
+  "maioria": 31571,
+  "consenso_das_tres": 534,
+  "consenso_de_letras": 634,
+  "lexico": 5519,
+  "autor": 2494,
+  "pontuacao": 5503,
   "frequencia": 76,
-  "duvida": 1367,
+  "duvida": 1192,
   "acrescentada": 4,
-  "erro_comum_de_parma": 107,
-  "virgula": 269,
+  "erro_comum_de_parma": 84,
+  "virgula": 267,
   "ponto_tirado": 12,
   "ponto_da_abreviatura": 6,
   "caixa_no_meio": 13,
@@ -61,11 +65,11 @@
   "tirada": 252
  },
  "decisoes": {
-  "registradas": 6397,
-  "aplicadas": 6397,
+  "registradas": 6882,
+  "aplicadas": 6882,
   "sem_lugar": []
  },
- "duvidas_pendentes": 2882,
+ "duvidas_pendentes": 2485,
  "divisao": {
   "0": {
    "avisos": [
@@ -290,13 +294,12 @@
   "14": {
    "avisos": [
     "seção 3: no Evangelho o OCR lê «5.»",
-    "seção 3: no comentário o OCR lê «9.»",
     "seção 7: no comentário o OCR lê «6.»",
     "seção 8: no comentário o OCR lê «7.»"
    ],
    "conferencia": [
     "seção 1: o Evangelho não começa por Jo 14,1 (Et ait discipulis suis. Non)",
-    "seção 3: o Evangelho não acaba como Jo 14,11 («… Alioquin propter opera ipsa «redite.»)",
+    "seção 3: o Evangelho não acaba como Jo 14,11 («… Alioquin propter opera ipsa credite.»)",
     "seção 4: o Evangelho não começa por Jo 14,12 (Amen amen dico vobis: qui)",
     "seção 4: sem número correspondente em Vivès ou Turim",
     "seção 5: sem número correspondente em Vivès ou Turim",
@@ -6761,16 +6764,6 @@
    "pagina": 411
   },
   {
-   "chave": "l423:740:2268",
-   "texto": "tr",
-   "outras": {
-    "vives": "tract."
-   },
-   "regra": "maioria",
-   "capitulo": 14,
-   "pagina": 411
-  },
-  {
    "chave": "l423:400:3105",
    "texto": "haec",
    "outras": {
@@ -6795,16 +6788,6 @@
    "texto": "caelo",
    "outras": {
     "vives": "co^lo,"
-   },
-   "regra": "maioria",
-   "capitulo": 14,
-   "pagina": 412
-  },
-  {
-   "chave": "l424:2567:2244",
-   "texto": "E",
-   "outras": {
-    "vives": "Et"
    },
    "regra": "maioria",
    "capitulo": 14,

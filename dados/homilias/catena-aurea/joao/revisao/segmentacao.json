@@ -232,6 +232,38 @@
    "antes": "in eum satanas Chrysostomus (ut supra). Subdit autem",
    "depois": "in eum satanas\n\n@trecho Chrysostomus | (ut supra).\nSubdit autem",
    "evidencia": "Parma p. 401, imagem 413: «… ut post panem intraret in eum satanas CHRYSOSTOMUS ( ut supra ). Subdit autem», o nome em versalete; Parma não imprime ponto depois de «satanas», e por isso a ferramenta não abriu o trecho."
+  },
+  {
+   "id": "S30",
+   "capitulo": 14,
+   "tipo": "juntar",
+   "antes": "ab illa domo ubi mansionem pro suo\n\nquisque accepturus",
+   "depois": "ab illa domo ubi mansionem pro suo quisque accepturus",
+   "evidencia": "Parma p. 404, imagem 416: «nullus alienabitur ab illa domo ubi mansionem» no fim da linha e «pro suo quisque accepturus est merito. Denarius» na seguinte, sem recuo; a ferramenta pôs «pro suo» depois de «Denarius» (reposto na ordem da imagem pela decisão) e tomou a linha por parágrafo novo."
+  },
+  {
+   "id": "S31",
+   "capitulo": 14,
+   "tipo": "dividir",
+   "antes": "ut amplius habeatur Chrysostomus (homilia 74). Quando igitur",
+   "depois": "ut amplius habeatur\n\n@trecho Chrysostomus | (homilia 74).\nQuando igitur",
+   "evidencia": "Parma p. 409, imagem 421: «… habenti autem, ut amplius habeatur CHRYSOSTOMUS ( homilia 74 ). Quando igitur», o nome em versalete; Parma não imprime ponto depois de «habeatur», e por isso a ferramenta não abriu o trecho."
+  },
+  {
+   "id": "S32",
+   "capitulo": 14,
+   "tipo": "dividir",
+   "antes": "cui unum esse donatur, Chrysostomus (ut supra). Vel aliter",
+   "depois": "cui unum esse donatur,\n\n@trecho Chrysostomus | (ut supra).\nVel aliter",
+   "evidencia": "Parma p. 412, imagem 424: «… sed minor jam non est cui unum esse donatur, CHRYSOSTOMUS ( ut supra ). Vel aliter», o nome em versalete; Parma imprime vírgula, não ponto, depois de «donatur», e por isso a ferramenta não abriu o trecho."
+  },
+  {
+   "id": "S33",
+   "capitulo": 14,
+   "tipo": "juntar",
+   "antes": "@trecho Hilarius\n7 de Trin (ante fin.). Commovit",
+   "depois": "@trecho Hilarius | 7 de Trin (ante fin.).\nCommovit",
+   "evidencia": "Parma p. 406, imagem 418: «3. HILARIUS, 7 de Trin ( ante fin. ). Commovit Apostolum», o nome em versalete; Parma imprime vírgula depois do nome e «Trin» sem ponto, e por isso a ferramenta deixou a indicação fora da rubrica."
   }
  ]
 }
