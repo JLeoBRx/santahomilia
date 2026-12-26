@@ -145,6 +145,65 @@ describe('Catena Aurea, João, Etapa 1: rubricas com a obra abreviada (1-04)', {
   });
 });
 
+describe('Catena Aurea, João, Etapa 1: tabela conferida e erros de Parma (1-04)', { skip: !fs.existsSync(path.join(C, 'joao/revisao/erros-de-parma.tsv')) }, () => {
+  const S = ler('joao/secoes.json');
+  const K = ler('joao/revisao/colacao.json');
+  const LAT = path.join(C, 'joao/latim');
+  const latim = (c) => fs.readFileSync(path.join(LAT, `jo${String(c).padStart(2, '0')}.txt`), 'utf8');
+
+  test('a tabela foi conferida na imagem: sete seções mudaram, nas quatro passagens em que Parma parte o versículo', () => {
+    assert.match(S.situacao, /conferida na imagem com o texto estabelecido na tarefa 1-04/);
+    const mudadas = S.capitulos.flatMap((c) => c.secoes.filter((s) => s.conferencia_1_04).map((s) => [c.capitulo, s.secao, s.vulgata, !!s.comeca_no_meio_do_versiculo]));
+    assert.deepEqual(mudadas, [
+      [11, 6, 'Jo 11,33-41', false], [11, 7, 'Jo 11,41-46', true],
+      [19, 3, 'Jo 19,9-12', false], [19, 4, 'Jo 19,12-16', true], [19, 5, 'Jo 19,16-18', true],
+      [19, 7, 'Jo 19,23-24', false], [19, 8, 'Jo 19,24-27', true],
+    ]);
+    // nas sete, a numeração atual parte o versículo no mesmo lugar
+    for (const c of [11, 19]) for (const s of S.capitulos[c - 1].secoes) if (s.conferencia_1_04) assert.equal(s.referencia_atual, s.vulgata);
+    assert.match(latim(19), /^@secao 8 \| Vulgata Jo 19,24-27 \| atual Jo 19,24-27 \|[^\n]*\n@evangelho\nEt milites quidem haec fecerunt\./m);
+  });
+
+  test('a divisão confere com a Vulgata em todas as seções; o número de Vivès falta em 103 e só lê errado em uma', () => {
+    const outros = [];
+    let sem = 0;
+    for (const [c, d] of Object.entries(K.divisao)) {
+      for (const p of d.conferencia) {
+        if (/^seção \d+: sem número correspondente em Vivès$/.test(p)) sem++;
+        else outros.push(`${c}: ${p}`);
+      }
+    }
+    assert.equal(sem, 103);
+    // o OCR de Vivès lê «42.» antes do comentário de Jo 1,10; o lema, logo antes, traz «12.»
+    assert.deepEqual(outros, ['1: seção 12: no começo do comentário, vives traz o número 42']);
+    // «suam.», sozinho na última linha do bloco do Evangelho de Jo 7, voltou ao texto
+    assert.match(latim(7), /unusquisque in domum suam\.\n/);
+  });
+
+  test('os erros de impressão de Parma (D5): ficam no texto como Parma os imprime, cada um com a leitura que a tradução segue', () => {
+    const erros = fs.readFileSync(path.join(C, 'joao/revisao/erros-de-parma.tsv'), 'utf8').split('\n').filter((l) => l);
+    assert.equal(erros[0], 'chave\tcapitulo\tpagina\tgrau\tparma\ta_traducao_le\tcontexto\tnota_da_decisao\tobservacao');
+    const linhas = erros.slice(1).map((l) => l.split('\t'));
+    assert.equal(linhas.length, 209);
+    const dec = new Map(fs.readFileSync(path.join(C, 'joao/revisao/decisoes.tsv'), 'utf8').split('\n')
+      .filter((l) => l && !l.startsWith('#')).slice(1).map((l) => l.split('\t')).map((c) => [c[0], c[3]]));
+    const so = (t) => t.replace(/\s+/g, ' ');
+    for (const c of linhas) {
+      assert.equal(c.length, 9, c[0]);
+      assert.equal(c[3], 'certo', c[0]);
+      assert.equal(c[7], dec.get(c[0]), `${c[0]}: a nota é a da decisão`);
+      assert.ok(c[5] && c[5] !== c[4], `${c[0]}: falta a leitura que a tradução segue`);
+      assert.equal(Number(c[2]), Number(c[0].slice(1, 4)) - 12, c[0]);
+      assert.ok(so(latim(Number(c[1]))).includes(so(c[4])), `${c[0]}: «${c[4]}» não está em jo${c[1]}`);
+    }
+    // toda decisão anotada com «a leitura é» entra na tabela, salvo as que já põem no texto a leitura certa
+    const fora = [...dec].filter(([k, n]) => /a leitura é/.test(n || '') && !linhas.some((c) => c[0] === k)).map(([k]) => k).sort();
+    assert.deepEqual(fora, ['l402:782:3485', 'l405:203:3731', 'l447:1267:822']);
+    // as omissões e repetições de Parma, com a leitura escrita à mão
+    assert.equal(linhas.filter((c) => /^(omissão|repetição)/.test(c[8])).length, 9);
+  });
+});
+
 describe('Catena Aurea, João, Etapa 1: colação e divisão (1-02)', { skip: !fs.existsSync(path.join(C, 'joao/revisao/colacao.json')) }, () => {
   const S = ler('joao/secoes.json');
   const P = ler('joao/revisao/secoes-provisorias-etapa0.json');
@@ -157,7 +216,8 @@ describe('Catena Aurea, João, Etapa 1: colação e divisão (1-02)', { skip: !f
       [27, 6, 11, 11, 10, 11, 8, 14, 5, 7, 9, 7, 7, 8, 7, 6, 6, 11, 11, 4, 6]);
     assert.equal(S.total_de_secoes_achadas, 192);
     // os capítulos sem mudança ficam como na tabela provisória
-    for (const c of [1, 9, 13, 19]) assert.deepEqual(S.capitulos[c - 1].secoes, P.capitulos[c - 1].secoes);
+    // (o capítulo 19, sem mudança na 1-02, mudou na conferência da 1-04, com o campo conferencia_1_04)
+    for (const c of [1, 9, 13]) assert.deepEqual(S.capitulos[c - 1].secoes, P.capitulos[c - 1].secoes);
   });
 
   test('a divisão achou o prefácio e os 21 capítulos, e cada dúvida tem lugar na imagem de Parma', () => {

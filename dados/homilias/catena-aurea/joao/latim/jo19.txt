@@ -50,7 +50,7 @@ Deinde Pilatus quidem timet ab ipsis auditis, et formidavit ne forte verum esset
 @trecho Chrysostomus | (hom. ead.).
 Illi vero hoc dicentes non horruerunt; sed interficiunt eum pro quibus oportuerat adorare.
 
-@secao 3 | Vulgata Jo 19,9-11 | atual Jo 19,9-11 | Parma p. 443 (Evangelho), p. 445 (comentário)
+@secao 3 | Vulgata Jo 19,9-12 | atual Jo 19,9-12 | Parma p. 443 (Evangelho), p. 445 (comentário)
 @evangelho
 Et ingressus est praetorium iterum, et dicit ad Jesum: Unde es tu? Jesus autem responsum non dedit ei Dicit ergo ei Pilatus: Mihi non loqueris? Nescis quia potestatem habeo crucifigere te, et potestatem habeo dimittere te? Respondit Jesus: Non haberes potestatem adversum me ullam, nisi tibi datum esset desuper. Propterea qui me tradidit tibi, majus peccatum habet. Et exinde quaerebat Pilatus dimittere eum.
 
@@ -72,7 +72,7 @@ Dicit autem, Qui tradidit me tibi, idest Judas, vel etiam turba. Cum ergo patens
 @trecho Augustinus | (ut supra).
 Lege superiora, et invenies jam dudum eum quaerere dimittere Jesum. Exinde itaque intelligendum est, propter hoc, idest ex hac causa, ne haberet peccatum occidendo innocentem sibi traditum.
 
-@secao 4 | Vulgata Jo 19,12-15 | atual Jo 19,12-15 | Parma p. 443 (Evangelho), p. 445–446 (comentário)
+@secao 4 | Vulgata Jo 19,12-16 | atual Jo 19,12-16 | Parma p. 443 (Evangelho), p. 445–446 (comentário)
 @evangelho
 Judaei autem clamabant dicentes: Si hunc dimittis, non es amicus Caesaris. Omnis enim qui se regem facit, contradicit Caesari. Pilatus autem, cum audisset hos sermones, adduxit foras Jesum, et sedit pro tribunali in loco qui dicitur Lithostratos, hebraice autem Gabbatha. Erat autem parasceve paschae, hora quasi sexta: et dicit Judaeis, Ecce rex vester. Illi autem clamabant: Tolle, tolle, crucifige eum. Dicit eis Pilatus: regem vestrum crucifigam? Responderunt pontifices: Non habemus regem nisi Caesarem. Tunc ergo tradidit eis illum, ut crucifigeretur.
 
@@ -192,7 +192,7 @@ Significat autem superscriptio triplici sermone figurata, Dominum esse regem pra
 @trecho Chrysostomus | (ut supra).
 Judaei autem crucifixo invidebant unde sequitur: Dicebant ergo Pilato pontifices Judaeorum: Noli scribere, rex Judaeorum; sed Quia ipse dixit, rex sum Judaeorum. Nam haec quidem enuntiatio est, et communis sententia. Si vero adjiciatur, Quoniam ipse dixit, ipsius petulantiae et extollentiae ostenderetur crimen esse. Sed. Pilatus in priori stetit mente: unde sequitur: Respondit Pilatus: Quod scripsi scripsi. O ineffabilem vim divinae operationis etiam in cordibus ignorantium! Nonne occulta vox quaedam Pilato intus quodam, si dici potest, clamoso silentio personabat quod tanto ante in Psalmorum litteris prophetatum est: «Ne corrumpas tituli inscriptionem?» Sed quid loquimini insani pontifices? Numquid enim propterea non erit verum, quia Jesus ait, rex sum Judaeorum? Si corrumpi non potest quod Pilatus scripsit; corrumpi potest quod veritas dixit? Ideo enim Pilatus quod scripsit scripsit, quia Dominus quod dixit dixit.
 
-@secao 7 | Vulgata Jo 19,23-23 | atual Jo 19,23-23 | Parma p. 443 (Evangelho), p. 447–448 (comentário)
+@secao 7 | Vulgata Jo 19,23-24 | atual Jo 19,23-24 | Parma p. 443 (Evangelho), p. 447–448 (comentário)
 @evangelho
 Milites ergo cum crucifixissent eum, acceperunt vestimenta ejus, et fecerunt quatuor partes, unicuique militi partem, et tunicam. Erat autem tunica inconsutilis, desuper contexta per totum. Dixerunt ergo ad invicem: Non scindamus eam, sed sortiamur de illa cujus sit. Ut Scriptura impleretur dicens: Partiti sunt vestimenta mea sibi, et in vestem meam miserunt sortem.
 

@@ -645,8 +645,31 @@ FIM_DIFERENTE = {
         (1, 9): 'Parma acrescenta a Mc 1,28 «quoniam invidia diaboli mors intravit in orbem terrarum contra ipsum», '
                 'com a nota dos editores de que Nicolai omite e de que não está na Bíblia (p. 337)',
     },
-    'joao': {},
+    'joao': {
+        (5, 2): 'a Vulgata Clementina põe «Respondit itaque Jesus, et dixit eis» no fim de Jo 5,18; na numeração atual '
+                'é o começo de 5,19, e é onde Parma começa a seção 3 (p. 314, imagem 326)',
+        (5, 8): 'Parma acrescenta «Patris» no fim de Jo 5,30 («voluntatem ejus qui misit me Patris», p. 314, imagem 326), '
+                'que a Vulgata Clementina não traz',
+        (14, 3): 'a Vulgata Clementina põe «alioquin propter opera ipsa credite» no começo de Jo 14,12; na numeração atual '
+                 'é o fim de 14,11, e é onde Parma acaba a seção 3 (p. 404, imagem 416)',
+        (16, 1): 'a Vulgata Clementina põe «Haec autem vobis ab initio non dixi, quia vobiscum eram» no começo de Jo 16,5; '
+                 'na numeração atual é o fim de 16,4, e é onde Parma acaba a seção 1 (p. 420, imagem 432)',
+    },
 }[NOME]
+
+# seções cujo Evangelho, em Parma, não começa como o primeiro versículo da Vulgata (conferido na imagem)
+INICIO_DIFERENTE = {
+    'marcos': {},
+    'joao': {
+        (5, 3): FIM_DIFERENTE.get((5, 2)),
+        (14, 1): 'Parma começa Jo 14,1 por «Et ait discipulis suis.» (p. 404, imagem 416), que a Vulgata Clementina não traz',
+        (14, 4): FIM_DIFERENTE.get((14, 3)),
+        (16, 2): FIM_DIFERENTE.get((16, 1)),
+    },
+}[NOME]
+
+# onde a conferência procura o número de cada seção do comentário (João não tem a edição de Turim)
+TESTEMUNHAS_DO_NUMERO = {'marcos': 'Vivès ou Turim'}.get(NOME, 'Vivès')
 
 
 def partido(sec):
@@ -657,7 +680,9 @@ def partido(sec):
 def acaba_como(bloco, c, v, k=3):
     """o texto acaba como o versículo c,v? Pelo menos uma das k últimas palavras igual à do versículo, na mesma
     posição a contar do fim (a Catena às vezes muda a ordem ou um verbo no fim)"""
-    fim = [L.normalizar(t['nucleo']) for t in bloco if t['nucleo'] and numero(t) is None][-k:]
+    # a palavra decidida que junta duas («unum sumus.», que o OCR lera colada) conta como duas
+    fim = [L.normalizar(w) for t in bloco if t['nucleo'] and numero(t) is None
+           for w in (t['txt'].split() if NOME == 'joao' and ' ' in t['txt'].strip() else [t['nucleo']])][-k:]
     alvo = [L.normalizar(w) for w in re.findall(r'[A-Za-zæœÆŒ]+', versiculo(c, v))][-k:]
     return any(difflib.SequenceMatcher(None, x, y).ratio() >= 0.75 for x, y in zip(fim[::-1], alvo[::-1]))
 
@@ -670,7 +695,7 @@ def conferir_divisao(c, partes, secoes, outras):
     for k, sec in enumerate(secoes):
         cc, a, b = map(int, re.match(SIGLA + r' (\d+),(\d+)-(\d+)', sec['vulgata']).groups())
         ev = partes['evangelho'][k]
-        if not partido(sec) and not casa_incipit(ev, 0, cc, a):
+        if not partido(sec) and (c, k + 1) not in INICIO_DIFERENTE and not casa_incipit(ev, 0, cc, a):
             problemas.append(f'seção {k + 1}: o Evangelho não começa por {SIGLA} {cc},{a} ({" ".join(t["txt"] for t in ev[:5])})')
         seguinte_partida = k + 1 < len(secoes) and partido(secoes[k + 1])
         if not seguinte_partida and (c, k + 1) not in FIM_DIFERENTE and not acaba_como(ev, cc, b):
@@ -699,7 +724,7 @@ def conferir_divisao(c, partes, secoes, outras):
             problemas.append(f'seção {k + 1}: no começo do comentário, ' +
                              ', '.join(f'{n} traz o número {v}' for n, v in votos))
         if not votos:
-            problemas.append(f'seção {k + 1}: sem número correspondente em Vivès ou Turim')
+            problemas.append(f'seção {k + 1}: sem número correspondente em {TESTEMUNHAS_DO_NUMERO}')
     return problemas
 
 

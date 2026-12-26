@@ -1,7 +1,7 @@
 {
- "_leia": "Tabela PROVISÓRIA das seções da Catena Aurea sobre João, feita na Etapa 0: o começo de cada seção em versículos da Vulgata Clementina e na numeração atual das leituras do site. Achada pelo alinhamento automático com a Vulgata das linhas numeradas do bloco do Evangelho de Parma (OCR novo das páginas de abertura dos capítulos e OCR do archive.org) e dos lemas de Vivès; o capítulo 1 foi lido no bloco de Parma. Os números do OCR não são de confiança, e em vários capítulos faltam seções ou sobram começos vizinhos; a tabela será conferida e completada na Etapa 1 pelo texto latino estabelecido, como a de Marcos (tarefa 1-04). Serve, por ora, só para a estimativa das leituras do site.",
+ "_leia": "Tabela das seções da Catena Aurea sobre João: o alcance de cada seção em versículos da Vulgata Clementina e na numeração atual das leituras do site. Feita na Etapa 0 como tabela provisória (guardada sem mudança em revisao/secoes-provisorias-etapa0.json, com a descrição de como foi achada), revista na Etapa 1 pelos parágrafos numerados do bloco do Evangelho de Parma (tarefa 1-02) e conferida na imagem com o texto estabelecido (tarefa 1-04); o estado está em «situacao».",
  "numeracao": "A Vulgata Clementina numera Jo 6,51-52 o que hoje é Jo 6,51, e por isso Jo 6,53-72 o que hoje é Jo 6,52-71; e numera Jo 11,56 o que hoje é Jo 11,56-57. Nos outros capítulos a numeração é a mesma (conferido pelo número de versículos de cada capítulo e, nos dois casos, no texto do lecionário do acervo).",
- "situacao": "revista na Etapa 1 (tarefa 1-02) pelos parágrafos numerados do bloco do Evangelho de Parma no texto votado, conferidos com o número de seções do comentário; a conferir na imagem com o texto estabelecido (tarefa 1-04). A tabela provisória da Etapa 0 fica guardada, sem mudança, em revisao/secoes-provisorias-etapa0.json",
+ "situacao": "revista na Etapa 1 (tarefa 1-02) pelos parágrafos numerados do bloco do Evangelho de Parma no texto votado, conferidos com o número de seções do comentário; conferida na imagem com o texto estabelecido na tarefa 1-04, que mudou o alcance de sete seções, nas quatro passagens em que Parma parte o versículo (Jo 11,41; 19,12; 19,16; 19,24), cada uma com o campo conferencia_1_04. A tabela provisória da Etapa 0 fica guardada, sem mudança, em revisao/secoes-provisorias-etapa0.json",
  "total_de_secoes_achadas": 192,
  "capitulos": [
   {
@@ -791,15 +791,18 @@
     },
     {
      "secao": 6,
-     "vulgata": "Jo 11,33-40",
-     "referencia_atual": "Jo 11,33-40",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
+     "vulgata": "Jo 11,33-41",
+     "referencia_atual": "Jo 11,33-41",
+     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma",
+     "conferencia_1_04": "alcance antes Jo 11,33-40; na tarefa 1-04, visto na imagem de Parma (p. 378, imagem 390): acaba em «Tulerunt ergo lapidem.», a primeira frase de Jo 11,41; a numeração atual parte o versículo no mesmo lugar"
     },
     {
      "secao": 7,
      "vulgata": "Jo 11,41-46",
      "referencia_atual": "Jo 11,41-46",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
+     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma",
+     "comeca_no_meio_do_versiculo": true,
+     "conferencia_1_04": "alcance antes Jo 11,41-46; na tarefa 1-04, visto na imagem de Parma (p. 378, imagem 390): o parágrafo «7.» do bloco do Evangelho começa em «Jesus autem elevatis sursum oculis», no meio de Jo 11,41; a numeração atual parte o versículo no mesmo lugar"
     },
     {
      "secao": 8,
@@ -1205,21 +1208,26 @@
     },
     {
      "secao": 3,
-     "vulgata": "Jo 19,9-11",
-     "referencia_atual": "Jo 19,9-11",
-     "fonte_do_alcance": "OCR de Vivès, OCR novo de Parma"
+     "vulgata": "Jo 19,9-12",
+     "referencia_atual": "Jo 19,9-12",
+     "fonte_do_alcance": "OCR de Vivès, OCR novo de Parma",
+     "conferencia_1_04": "alcance antes Jo 19,9-11; na tarefa 1-04, visto na imagem de Parma (p. 443, imagem 455 (o parágrafo 8 na p. 444, imagem 456)): acaba em «Et exinde quaerebat Pilatus dimittere eum.», a primeira frase de Jo 19,12; a numeração atual parte o versículo no mesmo lugar"
     },
     {
      "secao": 4,
-     "vulgata": "Jo 19,12-15",
-     "referencia_atual": "Jo 19,12-15",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès"
+     "vulgata": "Jo 19,12-16",
+     "referencia_atual": "Jo 19,12-16",
+     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès",
+     "comeca_no_meio_do_versiculo": true,
+     "conferencia_1_04": "alcance antes Jo 19,12-15; na tarefa 1-04, visto na imagem de Parma (p. 443, imagem 455 (o parágrafo 8 na p. 444, imagem 456)): o parágrafo «4.» começa em «Judaei autem clamabant», no meio de Jo 19,12, e acaba em «ut crucifigeretur.», a primeira frase de Jo 19,16; a numeração atual parte o versículo no mesmo lugar"
     },
     {
      "secao": 5,
      "vulgata": "Jo 19,16-18",
      "referencia_atual": "Jo 19,16-18",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
+     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma",
+     "comeca_no_meio_do_versiculo": true,
+     "conferencia_1_04": "alcance antes Jo 19,16-18; na tarefa 1-04, visto na imagem de Parma (p. 443, imagem 455 (o parágrafo 8 na p. 444, imagem 456)): o parágrafo «5.» começa em «Susceperunt autem Jesum», no meio de Jo 19,16; a numeração atual parte o versículo no mesmo lugar"
     },
     {
      "secao": 6,
@@ -1229,15 +1237,18 @@
     },
     {
      "secao": 7,
-     "vulgata": "Jo 19,23-23",
-     "referencia_atual": "Jo 19,23-23",
-     "fonte_do_alcance": "OCR de Vivès, OCR novo de Parma"
+     "vulgata": "Jo 19,23-24",
+     "referencia_atual": "Jo 19,23-24",
+     "fonte_do_alcance": "OCR de Vivès, OCR novo de Parma",
+     "conferencia_1_04": "alcance antes Jo 19,23-23; na tarefa 1-04, visto na imagem de Parma (p. 443, imagem 455 (o parágrafo 8 na p. 444, imagem 456)): acaba em «miserunt sortem.», antes da última frase de Jo 19,24; a numeração atual parte o versículo no mesmo lugar"
     },
     {
      "secao": 8,
      "vulgata": "Jo 19,24-27",
      "referencia_atual": "Jo 19,24-27",
-     "fonte_do_alcance": "OCR de Vivès, OCR novo de Parma"
+     "fonte_do_alcance": "OCR de Vivès, OCR novo de Parma",
+     "comeca_no_meio_do_versiculo": true,
+     "conferencia_1_04": "alcance antes Jo 19,24-27; na tarefa 1-04, visto na imagem de Parma (p. 443, imagem 455 (o parágrafo 8 na p. 444, imagem 456)): o parágrafo «8.» começa em «Et milites quidem haec fecerunt.», a última frase de Jo 19,24; a numeração atual parte o versículo no mesmo lugar"
     },
     {
      "secao": 9,
