@@ -336,6 +336,30 @@
    "antes": "ante constitutionem mundi. Theophylactus. Postquam ergo",
    "depois": "ante constitutionem mundi.\n\n@trecho Theophylactus\nPostquam ergo",
    "evidencia": "Parma p. 435, imagem 447: «… et nos dilexit ante constitutionem mundi. THEOPHYLACTUS. Postquam ergo pro fidelibus oravit», o nome em versalete; o OCR juntou o nome à palavra seguinte («TheophylactusPostquam»), e a ferramenta não abriu o trecho."
+  },
+  {
+   "id": "S43",
+   "capitulo": 18,
+   "tipo": "juntar",
+   "antes": "intermedium noctis\n\n@ligacao\nCaipha interrogatus",
+   "depois": "intermedium noctis Caipha interrogatus",
+   "evidencia": "Parma p. 441, imagem 453: «per totum intermedium noctis» fecha a coluna e a frase continua na coluna seguinte com «Caipha interrogatus in nullo redarguitur»; não há ligação do compilador aqui."
+  },
+  {
+   "id": "S44",
+   "capitulo": 18,
+   "tipo": "juntar",
+   "antes": "@trecho Augustinus | de concor.\nEvang. (lib. 3, cap. 5). Facta est",
+   "depois": "@trecho Augustinus | de concor. Evang. (lib. 3, cap. 5).\nFacta est",
+   "evidencia": "Parma p. 436, imagem 448: «AUGUSTINUS de concor. Evang. ( lib. 3, cap. 5 ).» numa linha só; a abreviatura «concor.» cortava a indicação e deixava «Evang. (lib. 3, cap. 5).» no começo do texto."
+  },
+  {
+   "id": "S45",
+   "capitulo": 18,
+   "tipo": "dividir",
+   "antes": "de qua quid esset interrogavit. Theophylactus. Pulchre autem",
+   "depois": "de qua quid esset interrogavit.\n\n@trecho Theophylactus\nPulchre autem",
+   "evidencia": "Parma p. 443, imagem 455: «… ipsa veritas fixerit de qua quid esset interrogavit. THEOPHYLACTUS. Pulchre autem Pilatus respondet», o nome em versalete; o OCR juntou o nome à palavra seguinte («THEOPHYLACTUS.Pulchre»), e a ferramenta não abriu o trecho."
   }
  ]
 }

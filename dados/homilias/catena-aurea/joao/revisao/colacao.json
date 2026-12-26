@@ -1,6 +1,6 @@
 {
  "segmentacao": {
-  "registradas": 42,
+  "registradas": 45,
   "aplicadas": [
    "S01",
    "S02",
@@ -43,7 +43,10 @@
    "S39",
    "S40",
    "S41",
-   "S42"
+   "S42",
+   "S43",
+   "S44",
+   "S45"
   ]
  },
  "palavras_repostas": {
@@ -51,34 +54,34 @@
   "aplicadas": []
  },
  "estatisticas": {
-  "so_a_base": 1051,
-  "unanime": 145888,
-  "decisao": 8029,
-  "maioria": 31437,
-  "consenso_das_tres": 463,
-  "consenso_de_letras": 542,
-  "lexico": 5487,
-  "autor": 2484,
-  "pontuacao": 5481,
+  "so_a_base": 1027,
+  "unanime": 145769,
+  "decisao": 8435,
+  "maioria": 31393,
+  "consenso_das_tres": 436,
+  "consenso_de_letras": 508,
+  "lexico": 5473,
+  "autor": 2482,
+  "pontuacao": 5471,
   "frequencia": 75,
-  "duvida": 775,
+  "duvida": 619,
   "acrescentada": 4,
-  "erro_comum_de_parma": 52,
+  "erro_comum_de_parma": 42,
   "virgula": 267,
-  "ponto_tirado": 12,
+  "ponto_tirado": 11,
   "ponto_da_abreviatura": 6,
   "caixa_no_meio": 12,
-  "fecho_repetido": 1,
+  "fecho_repetido": 3,
   "mare_marc": 1,
   "metade_tirada": 24,
   "tirada": 252
  },
  "decisoes": {
-  "registradas": 8029,
-  "aplicadas": 8029,
+  "registradas": 8435,
+  "aplicadas": 8435,
   "sem_lugar": []
  },
- "duvidas_pendentes": 1575,
+ "duvidas_pendentes": 1245,
  "divisao": {
   "0": {
    "avisos": [
@@ -351,11 +354,9 @@
   },
   "18": {
    "avisos": [
-    "seção 3: no comentário o OCR lê «5.»",
     "seção 4: no comentário o OCR lê «»»",
     "seção 5: no Evangelho o OCR lê «9.»",
-    "seção 7: no comentário o OCR lê «frustrarentur.»",
-    "seção 8: no comentário o OCR lê «9.»"
+    "seção 7: no comentário o OCR lê «frustrarentur.»"
    ],
    "conferencia": [
     "seção 2: sem número correspondente em Vivès ou Turim",
