@@ -6415,7 +6415,7 @@ l416:1755:3362	=67	imagem	como na imagem
 l417:579:3206	68	imagem	
 l417:1313:3834	1	imagem	
 l417:1611:333	cum	imagem	
-l417:369:3886	=5:	imagem	o 5 de Parma tem a haste
+l417:369:3886	=3:	imagem	como na imagem: «1 Corinth. 3»; o texto votado lia «5»; achado na conferência com o Corpus Thomisticum
 l418:625:3555	7	imagem	
 l418:1840:474	1	imagem	
 l418:2041:548	cum	imagem	
@@ -6436,7 +6436,7 @@ l420:2219:1954	1	imagem
 l420:2455:1951	1	imagem	
 l420:2065:3150	74	imagem	
 l421:831:752	74	imagem	
-l421:370:819	=cum	imagem	como na imagem
+l421:370:819	=eum	imagem	como na imagem: «Spiritum autem veritatis eum vocat» (assim Vivès); a decisão anterior («cum», «como na imagem») estava errada, vista de novo na imagem ampliada; achado na conferência com o Corpus Thomisticum
 l421:301:1045	cum	imagem	
 l421:551:1315	29	imagem	
 l421:1233:1317	19	imagem	
@@ -6647,7 +6647,7 @@ l421:2120:1201	diffundatur	imagem
 l421:2583:1726	=solum	imagem	primeira parte de «solum» («so-»), dividida no fim da linha; a palavra fica inteira aqui
 l421:2409:1952	=purgaverat	imagem	como na imagem
 l421:2560:2850	=hoc;	imagem	como na imagem
-l421:1858:1655	=dandas	imagem	como na imagem
+l421:1858:1655	=dandus	imagem	como na imagem: «sed dandus eis erat amplius» (assim Vivès); a decisão anterior («dandas», «como na imagem») estava errada, vista de novo na imagem ampliada; achado na conferência com o Corpus Thomisticum
 l421:2040:3135	=jam	imagem	como na imagem
 l421:1466:1769	∅	imagem	resto de «solum», dividida no fim da linha
 l421:2218:1769	=habenti	imagem	como na imagem
@@ -10533,3 +10533,28 @@ l414:2459:3044	=cum	imagem	como na imagem; o OCR leu «eum»; achado na conferê
 l415:1912:209	=In	imagem	como na imagem; o «I» itálico de «In hoc cognoscent», que o OCR não leu; achado na conferência com o Corpus Thomisticum
 l415:2583:2095	=non	imagem	como na imagem; Parma imprime «Dicit ei Petrus: non possum te modo sequi», sem o «Quare» que a Vulgata traz em Jo 13,37; assim Vivès; achado na conferência com o Corpus Thomisticum
 l416:676:637	=si in	imagem	como na imagem; o OCR juntou «si in» numa palavra («siin»), e o «in» se perdia; achado na conferência com o Corpus Thomisticum
+l417:343:1283	=non sentiunt:	imagem	como na imagem; o OCR juntou «non» a «sentiunt» («nou.sentiunt:»), e o «non» se perdia; achado na conferência com o Corpus Thomisticum
+l417:165:2526	=satis	imagem	como na imagem; o OCR leu «salis»; achado na conferência com o Corpus Thomisticum
+l417:840:3888	=factum	imagem	Parma imprime «factum»; a leitura é «sanctum» («Templum Dei sanctum est, quod estis vos», 1 Cor 3,17); assim Vivès («factum»); achado na conferência com o Corpus Thomisticum
+l419:2170:3689	=quem	imagem	Parma imprime «quem»; a leitura é «quam» («qui non fecerit opera majora quam Christus»); achado na conferência com o Corpus Thomisticum
+l420:1272:2072	=facturus	imagem	como na imagem; o OCR leu «faeturus»; achado na conferência com o Corpus Thomisticum
+l420:838:3495	=In	imagem	como na imagem; o «I» itálico de «In nomine meo», que o OCR não leu; achado na conferência com o Corpus Thomisticum
+l421:1250:3755	=substantiae	imagem	como na imagem; palavra dividida no fim da linha («sub-|stantiae»); achado na conferência com o Corpus Thomisticum
+l421:2573:819	=nobis,	imagem	como na imagem; palavra dividida no fim da linha («no-|bis,»), que o OCR leu em dois pedaços; achado na conferência com o Corpus Thomisticum
+l421:1522:862	∅	imagem	resto de «nobis,», juntado na palavra anterior; achado na conferência com o Corpus Thomisticum
+l421:1683:861	=Rom.	imagem	como na imagem; o OCR leu «nom.»; achado na conferência com o Corpus Thomisticum
+l421:1918:2452	=Non	imagem	como na imagem; o «N» itálico, que o OCR leu «ISon»; achado na conferência com o Corpus Thomisticum
+l422:1685:685	=tunc	imagem	como na imagem; o OCR leu «lune»; achado na conferência com o Corpus Thomisticum
+l422:2278:1756	=factum	imagem	como na imagem; o OCR leu «faetum»; achado na conferência com o Corpus Thomisticum
+l422:2437:2110	=me,	imagem	como na imagem; o «me» itálico, que o OCR leu «mt,»; achado na conferência com o Corpus Thomisticum
+l422:2246:2894	=hoc ad	imagem	como na imagem; o OCR juntou «hoc» a «ad» («hoead»), e o «hoc» se perdia; achado na conferência com o Corpus Thomisticum
+l422:2298:3704	=ac	imagem	como na imagem; o OCR leu «ae»; achado na conferência com o Corpus Thomisticum
+l423:1223:444	=Spiritus	imagem	como na imagem; palavra dividida no fim da linha («Spiri-|tus»), que o OCR leu em dois pedaços; achado na conferência com o Corpus Thomisticum
+l423:166:514	∅	imagem	resto de «Spiritus», juntado na palavra anterior; achado na conferência com o Corpus Thomisticum
+l423:2530:2545	=ut dicente	imagem	como na imagem; o OCR juntou «ut» a «dicente» («ucdicente»), e o «ut» se perdia; achado na conferência com o Corpus Thomisticum
+l424:1210:2932	=eis	imagem	como na imagem; o OCR leu «cis»; achado na conferência com o Corpus Thomisticum
+l424:1251:3102	=venio	imagem	como na imagem; o «venio» itálico, que o OCR leu «vento»; achado na conferência com o Corpus Thomisticum
+l424:2048:1286	=ut suam	imagem	como na imagem; o OCR juntou «ut» a «suam» («utsuam»), e o «ut» se perdia; achado na conferência com o Corpus Thomisticum
+l424:1670:3613	=Venit	imagem	como na imagem; o «Venit» itálico, que o OCR leu «Veni»; achado na conferência com o Corpus Thomisticum
+l424:2188:3608	=mundi	imagem	como na imagem; o OCR leu «undi»; achado na conferência com o Corpus Thomisticum
+l425:1137:896	=Discumbens	imagem	como na imagem: «Discum-|bens enim discumbentibus loquebatur»; o texto votado repetia «discumbentibus»; achado na conferência com o Corpus Thomisticum

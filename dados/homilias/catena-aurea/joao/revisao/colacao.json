@@ -67,12 +67,12 @@
  },
  "estatisticas": {
   "so_a_base": 901,
-  "unanime": 145061,
-  "decisao": 10528,
-  "maioria": 31097,
-  "consenso_das_tres": 305,
-  "consenso_de_letras": 339,
-  "lexico": 5344,
+  "unanime": 145054,
+  "decisao": 10553,
+  "maioria": 31088,
+  "consenso_das_tres": 301,
+  "consenso_de_letras": 335,
+  "lexico": 5339,
   "autor": 2476,
   "pontuacao": 5432,
   "frequencia": 74,
@@ -87,8 +87,8 @@
   "tirada": 252
  },
  "decisoes": {
-  "registradas": 10528,
-  "aplicadas": 10528,
+  "registradas": 10553,
+  "aplicadas": 10553,
   "sem_lugar": []
  },
  "duvidas_pendentes": 0,
@@ -6710,16 +6710,6 @@
    "regra": "maioria",
    "capitulo": 14,
    "pagina": 410
-  },
-  {
-   "chave": "l423:1223:444",
-   "texto": "Spiri",
-   "outras": {
-    "vives": "Spiritus"
-   },
-   "regra": "maioria",
-   "capitulo": 14,
-   "pagina": 411
   },
   {
    "chave": "l423:716:1184",
