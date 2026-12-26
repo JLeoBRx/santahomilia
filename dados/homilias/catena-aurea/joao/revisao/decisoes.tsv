@@ -5345,12 +5345,12 @@ l398:1622:3917	=5.	imagem	o 5 de Parma tem a haste
 l399:994:1380	1	imagem	
 l399:2412:1323	=79).	imagem	como na imagem
 l400:555:1535	=23:	imagem	o 3 de Parma tem o alto reto e nenhuma haste
-l400:1990:911	2	imagem	
+l400:1990:911	=2.	imagem	Parma imprime «Roman. 2.»; a citação «Justus ex fide vivit» é de Rm 1,17 (que a toma de Hab 2,4); achado na conferência com o Corpus Thomisticum
 l400:2175:3584	5	imagem	
 l401:356:2187	=65	imagem	o 5 de Parma tem a haste
 l401:181:2537	eum	imagem	
 l401:982:3145	=(2)	imagem	chamada de nota dos editores, como na imagem
-l401:1910:890	=cum	imagem	como na imagem
+l401:1910:890	=cum	imagem	Parma imprime «cum»; a leitura é «eum» («ecce mundus totus post eum abiit», Jo 12,19); a decisão anterior só dizia «como na imagem»; achado na conferência com o Corpus Thomisticum
 l401:2559:885	51	imagem	
 l401:2427:1052	=65).	imagem	o 5 de Parma tem a haste
 l401:1571:1502	3	imagem	
@@ -5475,7 +5475,7 @@ l401:829:2653	=tuus	imagem	como na imagem
 l401:2542:271	=putassent.	imagem	palavra dividida no fim da linha; o OCR juntou as duas partes
 l401:960:2985	=65).	imagem	o 5 de Parma tem a haste
 l401:2426:892	=tract.	imagem	como na imagem
-l401:356:3262	=Vade	imagem	como na imagem
+l401:356:3262	=Vade	imagem	Parma imprime «Vade»; a leitura é «Vide» («Vide autem Evangelistae sapientiam»); a decisão anterior só dizia «como na imagem»; achado na conferência com o Corpus Thomisticum
 l401:402:3377	=Haec	imagem	como na imagem
 l401:2055:1274	=inconsummabilia	imagem	como na imagem
 l401:2187:1448	=tantis insidiis?	imagem	como na imagem
@@ -10475,3 +10475,25 @@ l401:648:3718	=Hoc autem	imagem	como na imagem: «Hoc autem ignorabant», no com
 l409:508:2359	=Impossibile	imagem	como na imagem: «Impossibile», com maiúscula, no começo do trecho; achado na varredura dos trechos que começam por minúscula
 l417:2573:1224	=Hoc	imagem	como na imagem: «Hoc», no começo do trecho; o OCR leu «lloc»; achado na varredura dos trechos que começam por minúscula
 l464:2119:2693	=Surrexit	imagem	como na imagem: «Surrexit», com maiúscula, no começo do trecho; achado na varredura dos trechos que começam por minúscula
+l399:535:3421	=profusum	imagem	Parma imprime «profusum»; a leitura é «perfusum» («caput Domini unguento illo perfusum dicunt»); achado na conferência com o Corpus Thomisticum
+l400:413:1194	=ult.:	imagem	como na imagem: «Matth. ult.:», com ponto; achado na conferência com o Corpus Thomisticum
+l400:912:2506	=O	imagem	como na imagem; o OCR leu o «O» como algarismo; achado na conferência com o Corpus Thomisticum
+l400:465:2905	=quatridanum	imagem	Parma imprime «quatridanum»; a leitura é «quatriduanum» («mortuum quatriduanum videre ambulantem»); achado na conferência com o Corpus Thomisticum
+l400:1246:3248	=quidam	imagem	Parma imprime «quidam»; a leitura é «quidem» («Ille quidem ignobilis erat»); achado na conferência com o Corpus Thomisticum
+l400:2489:2784	=Et	imagem	como na imagem; o «Et» itálico, que o OCR leu «Ae»; achado na conferência com o Corpus Thomisticum
+l400:1723:3131	=Beda.	imagem	como na imagem: «BEDA.», em versalete, começo de um trecho; o OCR leu «Bed.»; achado na conferência com o Corpus Thomisticum
+l401:1001:202	=credere	imagem	como na imagem; o OCR leu «aere»; achado na conferência com o Corpus Thomisticum
+l401:1102:2645	=tibi	imagem	como na imagem; o «tibi» itálico, que o OCR leu «bi»; achado na conferência com o Corpus Thomisticum
+l402:670:480	=cum	imagem	como na imagem: «ut moriendo cum multiplicatione resurgeret»; o OCR leu «eum»; achado na conferência com o Corpus Thomisticum
+l402:1155:2576	=In	imagem	como na imagem; o «I» itálico de «In hoc mundo», que o OCR não leu; achado na conferência com o Corpus Thomisticum
+l402:865:2746	=In	imagem	como na imagem; o «I» itálico de «In vitam aeternam», que o OCR não leu; achado na conferência com o Corpus Thomisticum
+l402:2269:582	=quis	imagem	como na imagem; Parma imprime «Si quis ministrat», sem o «mihi» que a Vulgata traz em Jo 12,26; achado na conferência com o Corpus Thomisticum
+l403:2244:609	=mundi	imagem	como na imagem; o OCR leu «undi»; achado na conferência com o Corpus Thomisticum
+l404:1131:3268	=agunt; sed	imagem	como na imagem; «sed», que o OCR juntara a «agunt;», se perdia; achado na conferência com o Corpus Thomisticum
+l405:792:669	=ei	imagem	Parma imprime «ei»; a leitura é «et» («et induravit cor eorum», Jo 12,40); achado na conferência com o Corpus Thomisticum
+l405:1278:1235	=attendunt	imagem	como na imagem; palavra dividida no fim da linha («at-|tendunt»), que o OCR leu em dois pedaços; achado na conferência com o Corpus Thomisticum
+l405:164:1282	∅	imagem	resto de «at-|tendunt», juntado na palavra anterior; achado na conferência com o Corpus Thomisticum
+l405:1620:394	=ac	imagem	como na imagem; o OCR leu «ae»; achado na conferência com o Corpus Thomisticum
+l405:1681:1924	=me	imagem	como na imagem; o «me» itálico, que o OCR leu «m»»; achado na conferência com o Corpus Thomisticum
+l405:2608:3041	=Et	imagem	como na imagem; o «Et» itálico, que o OCR leu «t»; achado na conferência com o Corpus Thomisticum
+l406:2550:245	=mandata	imagem	como na imagem; o OCR leu «mandat?»; achado na conferência com o Corpus Thomisticum

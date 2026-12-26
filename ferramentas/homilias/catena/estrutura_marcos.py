@@ -343,7 +343,7 @@ def dividir_capitulo(ts, n, secoes=None):
             pass  # «9.-Et»: o número colado já saiu na votação
         evangelho.append(parte)
     # seções do comentário
-    cands, vals = [], []
+    cands, vals, fica_antes = [], [], set()
     for i in range(len(com) - 2):
         t = com[i]
         if numero(t) is None:
@@ -351,6 +351,10 @@ def dividir_capitulo(ts, n, secoes=None):
             if t.get('recuo', 0) > 35 and eh_autor(t, True, com[i + 1]):
                 cands.append((i - 1, True, None))
                 vals.append(None)
+                # em João, se a palavra de antes está noutra linha, ela não é o número perdido, é a última palavra
+                # da seção anterior, e fica nela («qua morte esset moriturus.», no capítulo 12; tarefa 1-04)
+                if NOME == 'joao' and i > 0 and (com[i - 1]['img'], com[i - 1]['linha']) != (t['img'], t['linha']):
+                    fica_antes.add(i - 1)
             # em João, o número lido como letra («A.» pelo 4, no capítulo 1), com recuo grande e o autor depois
             elif NOME == 'joao' and t.get('recuo', 0) > 35 and re.fullmatch(r'\W?\w{1,2}[.,]', t['txt']) and \
                     eh_autor(com[i + 1], True, com[i + 2]):
@@ -378,7 +382,8 @@ def dividir_capitulo(ts, n, secoes=None):
     pos = [cands[e][0] for e in esc]
     if pos[0] != 0:
         avisos.append('a primeira seção do comentário não está no começo')
-    comentario = [com[pos[k] + 1:(pos[k + 1] if k + 1 < n else len(com))] for k in range(n)]
+    comentario = [com[pos[k] + 1:(pos[k + 1] + (1 if pos[k + 1] in fica_antes else 0) if k + 1 < n else len(com))]
+                  for k in range(n)]
     nums_com = [com[p]['txt'] for p in pos]
     for k in range(n):
         for nome, nums in (('Evangelho', nums_ev), ('comentário', nums_com)):

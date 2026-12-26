@@ -126,6 +126,23 @@ describe('Catena Aurea, João, Etapa 1: rubricas com a obra abreviada (1-04)', {
     assert.deepEqual(K.segmentacao.cobertas_pela_ferramenta, ['S44', 'S48']);
     assert.deepEqual(K.segmentacao.aplicadas, seg.filter((c) => !c.coberta_pela_ferramenta).map((c) => c.id));
   });
+
+  test('a última palavra da seção fica nela quando o número da seção seguinte se perdeu no OCR', () => {
+    const ler_jo = (n) => fs.readFileSync(path.join(C, `joao/latim/jo${n}.txt`), 'utf8');
+    assert.match(ler_jo('12'), /Hoc autem dixit significans qua morte esset moriturus\.\n/);
+    assert.match(ler_jo('11'), /ex tunc noctem possidebitis angustiarum\.\n/);
+    assert.match(ler_jo('18'), /et calumniae eorum frustrarentur\.\n/);
+  });
+
+  test('nenhum trecho fica vazio e nenhuma rubrica leva a primeira frase do trecho', () => {
+    for (let n = 0; n <= 21; n++) {
+      const t = fs.readFileSync(path.join(C, `joao/latim/jo${String(n).padStart(2, '0')}.txt`), 'utf8');
+      assert.doesNotMatch(t, /^@trecho [^\n]*\n\s*\n@/m, `jo${n}`);
+      assert.doesNotMatch(t, /^@trecho [^\n]*\(\(/m, `jo${n}`);
+    }
+    const jo20 = fs.readFileSync(path.join(C, 'joao/latim/jo20.txt'), 'utf8');
+    assert.match(jo20, /^@trecho Alcuinus\nDidymus graece latine geminus/m);
+  });
 });
 
 describe('Catena Aurea, João, Etapa 1: colação e divisão (1-02)', { skip: !fs.existsSync(path.join(C, 'joao/revisao/colacao.json')) }, () => {
