@@ -35,7 +35,7 @@ Ac si dicant: Tu signa facis, et pauci ea vident: transi ergo ad regiam urbem, u
 Idest, turbae quae sequuntur te: non enim de duodecim dicunt discipulis, sed de aliis qui conversabantur cum illo.
 
 @trecho Augustinus | (tract. 28).
-Cum autem auditis fratres Domini, Mariae cogitate consanguinitatem, non iterum parientis ullam propaginem. Sicut enim in sepulcro, ubi positum est corpus Domini nec ante, nec postea mortuus jacuit; sic uterus Mariae nec ante nec postea quidquam mortale concepit. Opera quidem Domini discipulos non latebant; sed istos latebant, et ideo dicebant: Ut discipuli tui videant opera (tua quae facis. Loquebantur autem prudentiam carnis, Verbo quod caro factum est: unde et subdunt: Nemo quippe in occulto aliquid facit, et quaerit ipse in palam esse. Si hoc facis, manifesta teipsum mundo; quasi dicant: Facis miracula: appare hominibus, ut laudari possis ab hominibus: nam qui eum videntur monere, gloriae ipsius consulunt: et quia humanam gloriam requirebant, in eum non credebant: unde sequitur: Neque enim fratres ejus credebant in eum. Christum enim consanguineum potuerunt habere; credere autem in eum ipsa propinquitate fastidierunt.
+Cum autem auditis fratres Domini, Mariae cogitate consanguinitatem, non iterum parientis ullam propaginem. Sicut enim in sepulcro, ubi positum est corpus Domini nec ante, nec postea mortuus jacuit; sic uterus Mariae nec ante nec postea quidquam mortale concepit. Opera quidem Domini discipulos non latebant; sed istos latebant, et ideo dicebant: Ut discipuli tui videant opera tua quae facis. Loquebantur autem prudentiam carnis, Verbo quod caro factum est: unde et subdunt: Nemo quippe in occulto aliquid facit, et quaerit ipse in palam esse. Si hoc facis, manifesta teipsum mundo; quasi dicant: Facis miracula: appare hominibus, ut laudari possis ab hominibus: nam qui eum videntur monere, gloriae ipsius consulunt: et quia humanam gloriam requirebant, in eum non credebant: unde sequitur: Neque enim fratres ejus credebant in eum. Christum enim consanguineum potuerunt habere; credere autem in eum ipsa propinquitate fastidierunt.
 
 @trecho Chrysostomus | (hom. eadem).
 Dignum est autem mirari Evangelistarum morem veritatis amicum, qualiter non verecundantur dicere ea quae Magistro videntur inferre injuriam, sed hoc maxime studuerunt enuntiare. Non enim parvam habet detractionem quod fratres ejus discredebant. Et videtur initium verborum quasi amicorum esse; multae autem amaritudinis erant quae dicebuntur: quia de formidine et de amore gloriae eum notant: nam dicunt: Nemo in occulto aliquid facit: quod erat formidinem incusantium, et simul suspicantium quae fiebant non vere facta esse. Per hoc autem quod dicunt, Et quaerit ipse in palam esse, amorem gloriae in eo notant. Christus autem mansuete eis respondit, docens nos non indigne ferre, si aliqui etiam viles nobis consilientur: sequitur enim; Dicit eis Jesus: Tempus meum nondum advenit; tempus autem vestrum semper est paratum.
@@ -84,10 +84,10 @@ Vel ascendit, non ut patiatur, sed ut alios erudiat. Latenter autem ascendit: po
 Vel occulte ascendit, quia favorem hominum non quaerit, non pompis stipantium se turbarum delectatur.
 
 @trecho Beda
-Mystice autem designatur quia singulis quibusque carnalibus humanam gloriam quaerentibus, Dominus manet in Galilaea, quae interpretatur transmigratio sancta, idest membris suis, qui transmigrant de vitiis ad virtutes, et in eis proficiunt. Postmodum vero Dominus ascendit, quid membra Christi non hujus vitae, sed aeternae gloriam quaerunt. Occulte autem Dominus ascendit, quia omnis gloria ejus est ab intus, idest «de corde puro et conscientia bona, et fide non ficta:» 1 ad Timoth. 1.
+Mystice autem designatur quia singulis quibusque carnalibus humanam gloriam quaerentibus, Dominus manet in Galilaea, quae interpretatur transmigratio sancta, idest in membris suis, qui transmigrant de vitiis ad virtutes, et in eis proficiunt. Postmodum vero Dominus ascendit, quid membra Christi non hujus vitae, sed aeternae gloriam quaerunt. Occulte autem Dominus ascendit, quia omnis gloria ejus est ab intus, idest «de corde puro et conscientia bona, et fide non ficta:» 1 ad Timoth. 1.
 
 @trecho Augustinus | (ut supra).
-Vel quod quasi latenter ascendit, aliquid significare voluit: omnia enim quae dicta sunt antiquo populo Israel, umbrae fuerunt futurorum, et scenopegia umbra erat futurorum. Omnia ergo quae fiebant in figura, manifestantur in nobis. Ascendit ergo in occulto; figura enim erat ipsum esse in occulto. In ipso die festo Christus latebat, quia ipse dies festus Christi membra peregrinatura significabat. Ille enim est in tabernaculis qui se mundo esse intelligit peregrinum: scenopegia autem erat celebratio tabernaculorum.
+Vel quod quasi latenter ascendit, aliquid significare voluit: omnia enim quae dicta sunt antiquo populo Israel, umbrae fuerunt futurorum, et scenopegia umbra erat futurorum. Omnia ergo quae fiebant in figura, manifestantur in nobis. Ascendit ergo in occulto; figura enim erat ipsum esse in occulto. In ipso die festo Christus latebat, quia ipse dies festus Christi membra peregrinatura significabat. Ille enim est in tabernaculis qui se in mundo esse intelligit peregrinum: scenopegia autem erat celebratio tabernaculorum.
 
 @ligacao
 Sequitur: Judaei autem quaerebant eum in die festo et dicebant, Ubi est ille?
@@ -246,7 +246,7 @@ Ab ipso, inquit, sum, quia Filius de Patre: quod autem videtis me in carne, ipse
 Irritaverunt autem Judaeos ea quae dicebantur, propter hoc quod dixerat, Quem vos nescitis, quia profitebantur se scire: unde sequitur Quaerebant ergo eum apprehendere, et nemo misit in eum manus. Vide furorem eorum invisibiliter refrenatum. Evangelista vero humanius et humilius loqui volens, ut ex hoc Christus homo putaretur, non dixit quod eos invisibiliter detinuit; sed subjecit: Quia nondum venerat hora ejus.
 
 @trecho Augustinus | (tract. 31).
-Hoc est, quia nolebat: non enim Dominus sub fato natus est. Hoc nec de te credendum est: quanto minus de illo per quem faetus es? Si tua hora voluntas est illius, illius hora quae est nisi voluntas sua? Non ergo horam dixit qua cogeretur mori, sed qua dignaretur occidi.
+Hoc est, quia nolebat: non enim Dominus sub fato natus est. Hoc nec de te credendum est: quanto minus de illo per quem factus es? Si tua hora voluntas est illius, illius hora quae est nisi voluntas sua? Non ergo horam dixit qua cogeretur mori, sed qua dignaretur occidi.
 
 @secao 6 | Vulgata Jo 7,31-36 | atual Jo 7,31-36 | Parma p. 341 (Evangelho), p. 346–347 (comentário)
 @evangelho
@@ -256,10 +256,10 @@ De turba autem multi crediderunt in eum; et dicebant: Christus cum venerit, numq
 Humiles et pauperes salvos faciebat Dominus: unde dicitur: De turba autem multi crediderunt in eum Turba enim, quae suam aegritudinem cito vidit, etiam illius medicinam sine dilatione cognovit.
 
 @trecho Chrysostomus | (hom. 49 in Joan.).
-Verumtamen neque in his erat sana fides; sed more multitudinis vulgaria loquebantur: sequitur enim: Et dicebant: Christus cum venerit, numquid signa plura faciet quam quae hic facit? Dicere enim, Christus cum venerit, erat non firmiter credentium hunc esse Christum. Vel etiam hoc dicere, est ostendere eum non esse Christum; ac si dicant: Nonne ille cum venerit melior erit et signa plura faciet? Grossiores enim non a doctrina, sed signis inducuntur.
+Verumtamen neque in his erat sana fides; sed more multitudinis vulgaria loquebantur: sequitur enim: Et dicebant: Christus cum venerit, numquid signa plura faciet quam quae hic facit? Dicere enim, Christus cum venerit, erat non firmiter credentium hunc esse Christum. Vel etiam hoc dicere, est ostendere eum non esse Christum; ac si dicant: Nonne ille cum venerit melior erit et signa plura faciet? Grossiores enim non a doctrina, sed a signis inducuntur.
 
 @trecho Augustinus | (tract. 31).
-Vel intelligunt: Si duo non erunt, hic est Christus. Principes autem insaniebant: et ideo medicum non solum non agnoscebant, sed etiam occidere cupiebant: unde sequitur: Audierunt Pharisaei turbam murmurantem de illo haec, et miserunt principes et Pharisxi ministros ut apprehenderent eum.
+Vel intelligunt: Si duo non erunt, hic est Christus. Principes autem insaniebant: et ideo medicum non solum non agnoscebant, sed etiam occidere cupiebant: unde sequitur: Audierunt Pharisaei turbam murmurantem de illo haec, et miserunt principes et Pharisaei ministros ut apprehenderent eum.
 
 @trecho Chrysostomus | (hom. eadem).
 Multa quidem locutus est supra, sed nihil tale fecerunt; quod maxime enim eos mordebat, hoc erat, quod turbae scilicet Christum glorificabant. Sabbati autem solutio, apparens causa erat, quam scilicet praetendebant. Et ipsi quidem non audebant Christum capere, periculum timentes; ministros autem mittunt tamquam periculis expositos.
@@ -274,7 +274,7 @@ Verba loquitur humilitatis plena; ac si diceret: Quid festinatis me interficere?
 Quod ergo vultis facere, facturi estis, sed non modo, quia modo nolo: implere enim debeo dispensationem meam, et sic pervenire ad passionem.
 
 @trecho Chrysostomus | (homil. ut supra).
-Per hoc igitur audaciorem turbam terruit, studiosiorem vero magis avidam faciebat ad audiendum, quasi pravo tempore derelicto, in quo possent hac doctrina potiri. Non autem dixit simpliciter. Hic sum, sed vobiscum sum; quasi dicat. Et si persequamini me, non tamen cessabo, quae pro vobis dispensans, et ea quae sunt ad salutem docens et monens vos. Quod autem subdit, Et vado ad eum qui me misit, sufficiens erat eos terrere.
+Per hoc igitur audaciorem turbam terruit, studiosiorem vero magis avidam faciebat ad audiendum, quasi pravo tempore derelicto, in quo possent hac doctrina potiri. Non autem dixit simpliciter. Hic sum, sed vobiscum sum; quasi dicat. Et si persequamini me, non tamen cessabo, quae sunt pro vobis dispensans, et ea quae sunt ad salutem docens et monens vos. Quod autem subdit, Et vado ad eum qui me misit, sufficiens erat eos terrere.
 
 @trecho Theophylactus
 Tamquam Patri sit de ipsis conquesturus: quia si missum opprobriis affecerunt, non est dubium quod et mittenti fecerunt injuriam.
@@ -289,13 +289,13 @@ Quod vero eo indigebant, manifestat per hoc quod dicit: Quaeretis me, et non inv
 Vel hic jam resurrectionem suam praedixit: quia quaesituri illum erant post resurrectionem compuncti. Noluerunt enim eum agnoscere praesentem, et postea quaesierunt cum viderent in eum multitudinem credentem: unde multi compuncti dixerunt, Quid faciemus? Viderunt enim Christum suo scelere morientem, et crediderunt in Christum suis sceleribus ignoscentem, et quousque biberent sanguinem quem fuderunt, de sua salute desperaverunt.
 
 @trecho Chrysostomus | (hom. 49).
-Deinde ne quis eum per mortem communi modo abire aestimet, subjungit: Et ubi ego sum, vos non potestis venire. Si vero morte maneret, possent ad eum ire: illuc enim omnes abimus.
+Deinde ne quis eum per mortem communi modo abire aestimet, subjungit: Et ubi ego sum, vos non potestis venire. Si vero in morte maneret, possent ad eum ire: illuc enim omnes abimus.
 
 @trecho Augustinus | (tract. eodem).
 Non autem dixit, Ubi ero, sed Ubi sum: semper enim ibi erat Christus, quo fuerat rediturus; sic rediit, ut nos non derelinqueret. Erat enim Christus secundum visibilem carnem in terra, secundum invisibilem majestatem in caelo et in terra. Non autem dixit, Non poteritis, sed non potestis venire: tales enim tunc erant qui non possent. Nam ut sciatis non hoc ad desperationem dictum, et discipulis suis dixit tale aliquid: Quo ego vado, vos non potestis venire. Denique hoc Petro exposuit, dicens, infra 13: Quo ego vado, non potes me sequi modo, sequeris autem postea.
 
 @trecho Chrysostomus | (hom. eadem).
-Haec autem omnia induxit volens eos attrahere: etenim modicum tempus quod relinquebatur, et post recessum ipsum desiderabilem esse, et eum non posse de cetero inveniri, sufficientia erant ad suadendum ut ad eum accederent. Per hoc autem quod dicit, Vado ad eum qui misit me, ostendit nullam sibi fieri laesionem ab insidiis eorum, et passionem suam voluntariam sibi esse. Passi sunt autem aliquid ipsi Judaei ad ea quae dicta sunt, et quaerunt ad seipsos quo debeat ire; quod non erat eorum qui desiderarent ab eo liberari. Sequitur enim: Dixerunt ergo Judaei ad semetipsos: Quo hic iturus est, quia non inveniemus eum? Numquid in dispersionem Gentium iturus est, et docturus Gentes? Sic enim Gentes vocabant quasi exprobrantes et magna in semetipsis gloriantes: quia Gentes ubique disseminatae erant, et imperfecte ad invicem permixtae. Sed hoc opprobrium postea ipsi sustinuerunt, quia ubique dispersi sunt. Antiquitus autem tota Gens in unum collecta erat; sed cum Judaei ubique terrarum jam Gentibus permixti essent, non diceret: Quo ego vado, vos non potestis ventre: si per hoc Gentes intellexisset.
+Haec autem omnia induxit volens eos attrahere: etenim modicum tempus quod relinquebatur, et post recessum ipsum desiderabilem esse, et eum non posse de cetero inveniri, sufficientia erant ad suadendum ut ad eum accederent. Per hoc autem quod dicit, Vado ad eum qui misit me, ostendit nullam sibi fieri laesionem ab insidiis eorum, et passionem suam voluntariam sibi esse. Passi sunt autem aliquid ipsi Judaei ad ea quae dicta sunt, et quaerunt ad seipsos quo debeat ire; quod non erat eorum qui desiderarent ab eo liberari. Sequitur enim: Dixerunt ergo Judaei ad semetipsos: Quo hic iturus est, quia non inveniemus eum? Numquid in dispersionem Gentium iturus est, et docturus Gentes? Sic enim Gentes vocabant quasi exprobrantes et magna in semetipsis gloriantes: quia Gentes ubique disseminatae erant, et imperfecte ad invicem permixtae. Sed hoc opprobrium postea ipsi sustinuerunt, quia ubique dispersi sunt. Antiquitus autem tota Gens in unum collecta erat; sed cum Judaei ubique terrarum jam Gentibus permixti essent, non diceret: Quo ego vado, vos non potestis venire: si per hoc Gentes intellexisset.
 
 @trecho Augustinus | (tract. 31).
 Dixerat autem Dominus, Quo ego vado, de sinu Patris. Hoc ergo illi nullo modo intellexerunt; et tamen ex hac occasione salutem nostram praedixerunt, quod Dominus iturus esset ad Gentes, non praesentia corporis, sed tamen pedibus suis; misit enim ad nos membra sua, et fecit nos membra sua.
@@ -359,10 +359,10 @@ Sed quomodo et de Joanne Baptista dictum est Luc. 1, «Spiritu sancto replebitur
 Cum ergo et modo accipiatur Spiritus sanctus; quare nemo loquitur linguis omnium gentium? Quia jam ipsa Ecclesia linguis gentium loquitur: in hac qui non est, nec modo accipit Spiritum sanctum. Si amas unitatem, etiam tibi habet quisquis in illa aliquid habet. Tolle invidiam, et tuum est quod habeo. Livor separat, caritas jungit: ipsam habeto, et cuncta habebis: quia sine ipsa nihil proderit quidquid habere potueris. «Caritas autem Dei diffusa est in cordibus nostris per Spiritum sanctum, qui datus est nobis:» Rom. 5. Quare ergo Dominus post resurrectionem suam Spiritum sanctum dare voluit? Ut scilicet in resurrectionem nostram caritas flagraret, ab amore saeculi separaretur, et tota curreret in Deum. Qui enim dixit: Qui credit in me, veniat et bibat, et flumina de ventre ejus fluent aquae vivae, vitam aeternam promisit, ubi nihil timeamus, ubi non moriamur. Quia ergo tale est quod promisit Spiritus sancti caritate ferventibus; ideo ipsum Spiritum noluit dare nisi cum esset glorificatus, ut in suo corpore ostenderet vitam, quam modo non habemus, sed in resurrectione speramus.
 
 @trecho Augustinus
-Contra Faustum (lib. 32, cap. 17). Si itaque haec causa erat ut nondum daretur Spiritus sanctus, qui» nondum erat Jesus glorificatus; proculdubio clarificato Jesu jam causa erat ut statim daretur. Cataphryges autem se promissum Paraclitum suscepisse dixerunt, et hinc a fide catholica deviarunt. Manichaei etiam quae de promissione Spiritus sancti dicuntur, de Manichaeo asserunt esse praedicta, tamquam scilicet antea non fuerit Spiritus datus.
+Contra Faustum (lib. 32, cap. 17). Si itaque haec causa erat ut nondum daretur Spiritus sanctus, quia nondum erat Jesus glorificatus; proculdubio clarificato Jesu jam causa erat ut statim daretur. Cataphryges autem se promissum Paraclitum suscepisse dixerunt, et hinc a fide catholica deviarunt. Manichaei etiam quae de promissione Spiritus sancti dicuntur, de Manichaeo asserunt esse praedicta, tamquam scilicet antea non fuerit Spiritus datus.
 
-@trecho Chrysostomus | (hom. 50). Vel
-aliter. Gloriam Christi crucem vocat: quia enim inimici eramus, donum autem non inimicis, sed amicis datur; oportebat prius offerri hostiam, et inimicitiam in carne dissolvi, et tunc factos Dei amicos suscipere donum.
+@trecho Chrysostomus | (hom. 50).
+Vel aliter. Gloriam Christi crucem vocat: quia enim inimici eramus, donum autem non inimicis, sed amicis datur; oportebat prius offerri hostiam, et inimicitiam in carne dissolvi, et tunc factos Dei amicos suscipere donum.
 
 @secao 8 | Vulgata Jo 7,40-53 | atual Jo 7,40-53 | Parma p. 341–342 (Evangelho), p. 348–350 (comentário)
 @evangelho
@@ -414,7 +414,7 @@ Ille autem sic locutus est, quia Deus erat et homo.
 Non est autem solum eorum prudentia admiranda, quia signis non eguerunt, sed a sola doctrina sunt capti: non enim dixerunt: Nunquam talia miracula fecit homo; sed nunquam sic locutus est homo: sed etiam admiranda est eorum securitas: quoniam ad Pharisaeos, qui contra Christum adversabantur, venerunt, et eis talia locuti sunt. Nec tamen longum sermonem audierant, sed brevem: cum enim mens fuerit incorrupta, non longis sermonibus opus est.
 
 @trecho Augustinus | (ubi supra).
-Pharisaei tamen eorum testimonium repulerunt: nam sequitur: Responderunt ergo eis Pharisaei: Numquid et vos seducti estis? quas! dicant: Videmus vos delectatos esse in sermonibus suis.
+Pharisaei tamen eorum testimonium repulerunt: nam sequitur: Responderunt ergo eis Pharisaei: Numquid et vos seducti estis? quasi dicant: Videmus vos delectatos esse in sermonibus suis.
 
 @trecho Alcuinus
 Et revera laudabiliter seducti erant, quia dimisso malo infidelitatis, transierunt ad fidem.

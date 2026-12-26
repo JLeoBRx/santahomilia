@@ -135,7 +135,7 @@ Quasi dicant: Juste cogeremur loqui pro infante, quia ipse pro se loqui non poss
 @trecho Chrysostomus | (hom. 57).
 Qualiter ergo grati fuerint parentes, qui eorum quae sciebant quaedam tacuerunt propter timorem Judaeorum? Sequitur enim, Haec dicebant parentes ejus, quia timebant Judaeos. Rursus et hic opinionem Judaeorum et mentem Evangelista inducit: unde sequitur: Jam enim conspiraverant Judaei ut si quis eum confiteretur esse Christum, extra synagogam fieret.
 
-@trecho Augustinus | (tract, 44).
+@trecho Augustinus | (tract. 44).
 Jam non erat malum fieri extra synagogam: illi expellebant, Christus suscipiebat.
 
 @ligacao
