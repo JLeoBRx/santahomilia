@@ -80,6 +80,22 @@
    "antes": "dilectionem Dei non habetis in vobis Chrysostomus (hom. 40). Quasi dicat",
    "depois": "dilectionem Dei non habetis in vobis\n\n@trecho Chrysostomus | (hom. 40).\nQuasi dicat",
    "evidencia": "Parma p. 325, imagem 337: «… non habetis in vobis CHRYSOSTOMUS ( hom. 40 ). Quasi dicat», o nome em versalete; Parma não imprime ponto depois de «vobis», e por isso a ferramenta não abriu o trecho. O texto fica como Parma o imprime, sem o ponto."
+  },
+  {
+   "id": "S11",
+   "capitulo": 6,
+   "tipo": "dividir",
+   "antes": "ne crederent quod esset Deo contrarius Hilarius, 3 de Trinitate. Quinque igitur",
+   "depois": "ne crederent quod esset Deo contrarius\n\n@trecho Hilarius\n3 de Trinitate. Quinque igitur",
+   "evidencia": "Parma p. 328, imagem 340: «… quod esset Deo contrarius HILARIUS, 3 de Trinitate. Quinque igitur», o nome em versalete no meio da linha; Parma não imprime ponto depois de «contrarius», e por isso a ferramenta não abriu o trecho. O texto fica como Parma o imprime, sem o ponto; a indicação segue a forma dos outros trechos de Hilário («@trecho Hilarius» e «3 de Trinitate.» na linha do texto)."
+  },
+  {
+   "id": "S12",
+   "capitulo": 6,
+   "tipo": "dividir",
+   "antes": "Hoc est velle rapere et facere eum regem Chrysostomus (hom. 41). Vide autem",
+   "depois": "Hoc est velle rapere et facere eum regem\n\n@trecho Chrysostomus | (hom. 41).\nVide autem",
+   "evidencia": "Parma p. 330, imagem 342: «… rapere et facere eum regem (1) CHRYSOSTOMUS ( hom. 41 ). Vide autem», o nome em versalete depois da chamada de nota dos editores; Parma não imprime ponto depois de «regem», e por isso a ferramenta não abriu o trecho. O texto fica sem o ponto, como na imagem."
   }
  ]
 }

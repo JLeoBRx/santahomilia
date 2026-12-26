@@ -334,7 +334,7 @@ Hominum salutem hic cibum vocavit, ostendens quantum desiderium habet nostrae sa
 @trecho Theophylactus
 Dicit autem, Quem vos nescitis; idest nescitis quod cibum voco salutem hominum; vel nescitis quia Samaritani credituri sunt, et salvi fient. Discipuli autem adhuc dubitabant: unde sequitur: Dicebant ergo discipuli ad invicem: Numquid aliquis attulit ei manducare?
 
-@trecho Augustinus | (tract. xv).
+@trecho Augustinus | (tract. 15).
 Quid mirum si mulier illa non intelligebat aquam? Ecce discipuli non intelligunt escam.
 
 @trecho Chrysostomus | (hom. 33).
