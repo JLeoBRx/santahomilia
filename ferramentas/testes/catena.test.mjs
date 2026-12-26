@@ -25,13 +25,14 @@ describe('Catena Aurea, Marcos, Etapa 0', { skip: !fs.existsSync(C) }, () => {
   const S = ler('marcos/secoes.json');
 
   test('as quatro decisões do piloto estão registradas como aprovadas, com a resposta do responsável', () => {
-    assert.deepEqual(R.decisoes.map((d) => d.id), ['D1', 'D2', 'D3', 'D4', 'D5', 'D6', 'D7']);
+    assert.deepEqual(R.decisoes.map((d) => d.id), ['D1', 'D2', 'D3', 'D4', 'D5', 'D6', 'D7', 'D8']);
     for (const d of R.decisoes) {
       assert.equal(d.estado, 'aprovada', d.id);
       // D1 a D4 vieram da aprovação do piloto; D5 (os erros de impressão de Parma), da avaliação da Etapa 1;
       // D6 (as falhas do latim vistas na imagem), da avaliação do ciclo 2 da tradução (tarefa 1-07);
-      // D7 (João depois de Marcos), da conversa depois da autorização do ciclo 5
-      const resposta = { D5: /«Podemos seguir A,/, D6: /«Aprovar os três», resposta do responsável, em 24\/12\/2026 \(UTC\), à pergunta «Aprova o ciclo 2/, D7: /«Certo, vamos manter o plano, .* E depois Joao em levantamento/ };
+      // D7 (João depois de Marcos), da conversa depois da autorização do ciclo 5;
+      // D8 (o Corpus Thomisticum só para conferir), da conversa durante o capítulo 20 de João
+      const resposta = { D5: /«Podemos seguir A,/, D6: /«Aprovar os três», resposta do responsável, em 24\/12\/2026 \(UTC\), à pergunta «Aprova o ciclo 2/, D7: /«Certo, vamos manter o plano, .* E depois Joao em levantamento/, D8: /«Corpus Thomisticum -- funciona para revisão» e «.*se for para rever, não copiar deles, me parece prudente»/ };
       assert.match(d.aprovacao, resposta[d.id] || /«Aprovar piloto Marcos»/, d.id);
     }
     assert.match(R.etapas.etapa_1.estado, /em andamento|concluída/);

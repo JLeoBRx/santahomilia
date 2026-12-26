@@ -376,6 +376,30 @@
    "antes": "quam concutere petras. Augustinus. Tamen et ipsa crux",
    "depois": "quam concutere petras.\n\n@trecho Augustinus\nTamen et ipsa crux",
    "evidencia": "Parma p. 447, imagem 459: «… non minus fuit quam concutere petras (1). AUGUSTINUS (2). Tamen et ipsa crux, si attendas», o nome em versalete, sem indicação de lugar; as chamadas das notas do editor saem do texto, e a ferramenta não abriu o trecho porque o nome vem só com o ponto."
+  },
+  {
+   "id": "S48",
+   "capitulo": 20,
+   "tipo": "juntar",
+   "antes": "@trecho Augustinus | de con.\nEvangelist. (lib. 3, cap 24). Jam ergo",
+   "depois": "@trecho Augustinus | de con. Evangelist. (lib. 3, cap 24).\nJam ergo",
+   "evidencia": "Indicação partida entre a rubrica e o texto: Parma imprime «AUGUSTINUS de con. Evangelist. (lib. 3, cap 24).» na mesma linha (p. 452, imagem 464), e a ferramenta tomou «Evangelist.» pelo começo do texto. A indicação volta inteira para a rubrica; «cap» sem ponto, como na imagem."
+  },
+  {
+   "id": "S49",
+   "capitulo": 20,
+   "tipo": "dividir",
+   "antes": "non invenimus Chrysostomus (hom. 84). Evangelista vero",
+   "depois": "non invenimus\n\n@trecho Chrysostomus | (hom. 84).\nEvangelista vero",
+   "evidencia": "Trecho de Crisóstomo colado ao de Agostinho: Parma imprime «non inveni-|mus (2) CHRYSOSTOMUS (hom. 84). Evangelista vero» (p. 453, imagem 465). A chamada «(2)» da nota do editor sai do texto e não há sinal antes do nome, por isso a ferramenta não abriu o trecho."
+  },
+  {
+   "id": "S50",
+   "capitulo": 20,
+   "tipo": "juntar",
+   "antes": "dicente Domino, Gen. «\n\n@ligacao\nIn dolore paries.»",
+   "depois": "dicente Domino, Gen. «In dolore paries.»",
+   "evidencia": "Quebra no meio da citação do Gênesis: Parma imprime «dicente Domino, Gen. «In dolore paries.» Quia ergo» (p. 456, imagem 468). A citação em itálico no começo da linha foi tomada por um lema do Evangelho que liga dois trechos."
   }
  ]
 }
