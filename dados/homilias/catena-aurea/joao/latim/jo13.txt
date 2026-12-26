@@ -319,8 +319,8 @@ Subdit autem, Erat autem nox, ut discas Judae temeritatem, quoniam neque tempus 
 @trecho Origenes | (tract. 32).
 Nox etiam sensibilis instar extitit obductae noctis in anima Judae.
 
-@trecho Gregorius
-2 Moral. (cap. 2). A qualitate enim temporis, finis exprimitur actionis: dum non rediturus ad veniam, ad traditionis perfidiam nocte Judas exisse perhibetur.
+@trecho Gregorius | 2 Moral. (cap. 2).
+A qualitate enim temporis, finis exprimitur actionis: dum non rediturus ad veniam, ad traditionis perfidiam nocte Judas exisse perhibetur.
 
 @secao 5 | Vulgata Jo 13,31-32 | atual Jo 13,31-32 | Parma p. 394 (Evangelho), p. 401–402 (comentário)
 @evangelho

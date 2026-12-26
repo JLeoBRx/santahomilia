@@ -296,6 +296,46 @@
    "antes": "Spiritum sanctum\n\na Filio accipere",
    "depois": "Spiritum sanctum a Filio accipere",
    "evidencia": "Parma p. 424, imagem 436: «Sic igitur Spiritum sanctum | a Filio accipere id quod suae naturae fuerat», a mesma frase de uma linha para a seguinte; o OCR não leu o «a» no começo da linha, e a ferramenta tomou a linha por um parágrafo novo."
+  },
+  {
+   "id": "S38",
+   "capitulo": 17,
+   "tipo": "juntar",
+   "antes": "eorum in\n\n@ligacao\nme.",
+   "depois": "eorum in me.",
+   "evidencia": "Parma p. 433, imagem 445: «… qui credituri sunt per verbum eorum in | me. CHRYSOSTOMUS ( hom. 81 )», a mesma frase de uma linha para a seguinte; a última palavra da citação, «me.», ficou sozinha no começo da linha, e a ferramenta a tomou por um parágrafo novo."
+  },
+  {
+   "id": "S39",
+   "capitulo": 17,
+   "tipo": "dividir",
+   "antes": "maxime in Psal. 108, prophetatur Chrysostomus (hom. 80). Et nimirum",
+   "depois": "maxime in Psal. 108, prophetatur\n\n@trecho Chrysostomus | (hom. 80).\nEt nimirum",
+   "evidencia": "Parma p. 432, imagem 444: «… maxime in Psal. 108, prophetatur CHRYSOSTOMUS ( hom. 80 ). Et nimirum solus ille», o nome em versalete; Parma não imprime ponto depois de «prophetatur», e por isso a ferramenta não abriu o trecho."
+  },
+  {
+   "id": "S40",
+   "capitulo": 17,
+   "tipo": "dividir",
+   "antes": "solus redit in nobis, Augustinus (tract. 111). Quod vero",
+   "depois": "solus redit in nobis,\n\n@trecho Augustinus | (tract. 111).\nQuod vero",
+   "evidencia": "Parma p. 435, imagem 447: «… illuc etiam solus redit in nobis, AUGUSTINUS ( tract. 111 ). Quod vero attinet», o nome em versalete; Parma imprime vírgula, e não ponto, antes do nome, e por isso a ferramenta não abriu o trecho."
+  },
+  {
+   "id": "S41",
+   "capitulo": 17,
+   "tipo": "juntar",
+   "antes": "@trecho Gregorius\n27 Moralium (cap. 1). Ubi est",
+   "depois": "@trecho Gregorius | 27 Moralium (cap. 1).\nUbi est",
+   "evidencia": "Parma p. 435, imagem 447: «GREGORIUS, 27 Moralium ( cap. 1 ). Ubi est ergo quod rursus», o nome em versalete; Parma imprime vírgula depois do nome, e por isso a ferramenta deixou a indicação fora da rubrica."
+  },
+  {
+   "id": "S42",
+   "capitulo": 17,
+   "tipo": "dividir",
+   "antes": "ante constitutionem mundi. Theophylactus. Postquam ergo",
+   "depois": "ante constitutionem mundi.\n\n@trecho Theophylactus\nPostquam ergo",
+   "evidencia": "Parma p. 435, imagem 447: «… et nos dilexit ante constitutionem mundi. THEOPHYLACTUS. Postquam ergo pro fidelibus oravit», o nome em versalete; o OCR juntou o nome à palavra seguinte («TheophylactusPostquam»), e a ferramenta não abriu o trecho."
   }
  ]
 }

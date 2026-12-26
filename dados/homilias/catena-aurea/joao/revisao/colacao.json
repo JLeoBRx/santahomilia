@@ -1,6 +1,6 @@
 {
  "segmentacao": {
-  "registradas": 37,
+  "registradas": 42,
   "aplicadas": [
    "S01",
    "S02",
@@ -38,7 +38,12 @@
    "S34",
    "S35",
    "S36",
-   "S37"
+   "S37",
+   "S38",
+   "S39",
+   "S40",
+   "S41",
+   "S42"
   ]
  },
  "palavras_repostas": {
@@ -46,19 +51,19 @@
   "aplicadas": []
  },
  "estatisticas": {
-  "so_a_base": 1103,
-  "unanime": 146043,
-  "decisao": 7534,
-  "maioria": 31487,
-  "consenso_das_tres": 493,
-  "consenso_de_letras": 582,
-  "lexico": 5502,
-  "autor": 2490,
-  "pontuacao": 5490,
-  "frequencia": 76,
-  "duvida": 940,
+  "so_a_base": 1051,
+  "unanime": 145888,
+  "decisao": 8029,
+  "maioria": 31437,
+  "consenso_das_tres": 463,
+  "consenso_de_letras": 542,
+  "lexico": 5487,
+  "autor": 2484,
+  "pontuacao": 5481,
+  "frequencia": 75,
+  "duvida": 775,
   "acrescentada": 4,
-  "erro_comum_de_parma": 64,
+  "erro_comum_de_parma": 52,
   "virgula": 267,
   "ponto_tirado": 12,
   "ponto_da_abreviatura": 6,
@@ -69,11 +74,11 @@
   "tirada": 252
  },
  "decisoes": {
-  "registradas": 7534,
-  "aplicadas": 7534,
+  "registradas": 8029,
+  "aplicadas": 8029,
   "sem_lugar": []
  },
- "duvidas_pendentes": 1945,
+ "duvidas_pendentes": 1575,
  "divisao": {
   "0": {
    "avisos": [
@@ -335,9 +340,7 @@
   "17": {
    "avisos": [
     "seção 3: no Evangelho o OCR lê «9.»",
-    "seção 3: no comentário o OCR lê «9.»",
-    "seção 5: no Evangelho o OCR lê «9.»",
-    "seção 5: no comentário o OCR lê «9.»"
+    "seção 5: no Evangelho o OCR lê «9.»"
    ],
    "conferencia": [
     "seção 1: sem número correspondente em Vivès ou Turim",
