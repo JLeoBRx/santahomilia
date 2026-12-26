@@ -1,10 +1,16 @@
 {
  "segmentacao": {
-  "registradas": 3,
+  "registradas": 9,
   "aplicadas": [
    "S01",
    "S02",
-   "S03"
+   "S03",
+   "S04",
+   "S05",
+   "S06",
+   "S07",
+   "S08",
+   "S09"
   ]
  },
  "palavras_repostas": {
@@ -12,14 +18,14 @@
   "aplicadas": []
  },
  "estatisticas": {
-  "so_a_base": 1416,
-  "unanime": 147831,
-  "decisao": 1540,
-  "maioria": 32232,
+  "so_a_base": 1415,
+  "unanime": 147790,
+  "decisao": 1592,
+  "maioria": 32227,
   "consenso_das_tres": 854,
   "consenso_de_letras": 1053,
-  "lexico": 5663,
-  "autor": 2502,
+  "lexico": 5661,
+  "autor": 2499,
   "pontuacao": 5614,
   "frequencia": 78,
   "duvida": 3200,
@@ -35,8 +41,8 @@
   "tirada": 251
  },
  "decisoes": {
-  "registradas": 1540,
-  "aplicadas": 1540,
+  "registradas": 1592,
+  "aplicadas": 1592,
   "sem_lugar": []
  },
  "duvidas_pendentes": 6966,

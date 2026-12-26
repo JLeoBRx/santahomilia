@@ -24,6 +24,54 @@
    "antes": "nisi signum Jonae\n\nProphetae.» Sed",
    "depois": "nisi signum Jonae Prophetae.» Sed",
    "evidencia": "Quebra de parágrafo no meio da citação («signum non dabitur ei, nisi signum Jonae Prophetae.»», Parma p. 290, imagem 302): a linha abre com as aspas de continuação («« Prophetae. »»), que a ferramenta tomou por recuo de parágrafo."
+  },
+  {
+   "id": "S04",
+   "capitulo": 2,
+   "tipo": "juntar",
+   "antes": "ut quot anni\n\n@ligacao\nfuerint in fabricatione",
+   "depois": "ut quot anni fuerint in fabricatione",
+   "evidencia": "Ligação aberta no meio da frase de Agostinho («ut quot anni fuerint in fabricatione templi, tot dies fuerint in corporis dominici perfectione», Parma p. 290–291, imagens 302–303): a frase passa de página, e o resto da nota de rodapé dos editores («Nicolai legit qui»), que o OCR leu no pé da página 290, ficava entre as duas partes."
+  },
+  {
+   "id": "S05",
+   "capitulo": 3,
+   "tipo": "mover para a indicação",
+   "antes": "@trecho Hieronymus | in epist. (126)\nad Evagrium. Nec refert",
+   "depois": "@trecho Hieronymus | in epist. (126) ad Evagrium.\nNec refert",
+   "evidencia": "A indicação de Jerônimo continua depois do parêntese dos editores: Parma imprime «HIERONYMUS in epist. (126) ad Evagrium. Nec refert» (p. 298, imagem 310); a ferramenta fechou a indicação no parêntese e deixou «ad Evagrium.» no começo do trecho."
+  },
+  {
+   "id": "S06",
+   "capitulo": 1,
+   "tipo": "dividir",
+   "antes": "poteris pervenire. Alcuinus. Ergo illi",
+   "depois": "poteris pervenire.\n\n@trecho Alcuinus\nErgo illi",
+   "evidencia": "Atribuição a Alcuíno no meio do texto (Parma p. 280, imagem 292: «ALCUINUS. Ergo», nome em versalete): a ferramenta não abre trecho quando a palavra seguinte ao nome é das que vêm depois de um sujeito («ergo»), como em «Petrus vero»."
+  },
+  {
+   "id": "S07",
+   "capitulo": 3,
+   "tipo": "dividir",
+   "antes": "ut nascamur. Alcuinus. Ergo nescis",
+   "depois": "ut nascamur.\n\n@trecho Alcuinus\nErgo nescis",
+   "evidencia": "Atribuição a Alcuíno no meio do texto (Parma p. 294, imagem 306: «ALCUINUS. Ergo», nome em versalete): a ferramenta não abre trecho quando a palavra seguinte ao nome é das que vêm depois de um sujeito («ergo»), como em «Petrus vero»."
+  },
+  {
+   "id": "S08",
+   "capitulo": 1,
+   "tipo": "dividir",
+   "antes": "majorem me esse illo existimetis Theophylactus (super Ante me factus est). Ariani",
+   "depois": "majorem me esse illo existimetis\n\n@trecho Theophylactus | (super Ante me factus est).\nAriani",
+   "evidencia": "Parma p. 271, imagem 283: «existimetis THEOPHYLACTUS (super Ante me factus est).», o nome em versalete; Parma não imprime ponto depois de «existimetis», e por isso a ferramenta não abriu o trecho. O texto fica como Parma o imprime, sem o ponto."
+  },
+  {
+   "id": "S09",
+   "capitulo": 3,
+   "tipo": "dividir",
+   "antes": "ab utroque indivisibilis procedat Alcuinus. Vel dicit",
+   "depois": "ab utroque indivisibilis procedat\n\n@trecho Alcuinus\nVel dicit",
+   "evidencia": "Parma p. 294, imagem 306: «indivisibilis procedat ALCUINUS. Vel dicit pluraliter», o nome em versalete; Parma não imprime ponto depois de «procedat», e por isso a ferramenta não abriu o trecho. O texto fica como Parma o imprime, sem o ponto."
   }
  ]
 }

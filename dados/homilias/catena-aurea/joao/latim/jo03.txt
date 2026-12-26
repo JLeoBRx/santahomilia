@@ -72,7 +72,10 @@ Sed quis nostrum non videat verbi gratia austrum euntem a meridie ad aquilonem, 
 Spiritus igitur sanctus est qui ubi vult spirat, quia ipse in potestate habet cujus cor gratia suae visitationis illustret. Et vocem ejus audis, cum te praesente loquitur is qui Spiritu sancto repletus est.
 
 @trecho Augustinus | (tract. 12).
-Sonat Psalmus, sonat Evangelium, sonat sermo divinus, vox spiritus est. Hoc igitur dicit, quia verbo et sacramento invisibiliter adest Spiritus sanctus, ut nascamur. Alcuinus. Ergo nescis unde veniat aut quo vadat: quia etsi te praesente Spiritus ad horam quempiam repleverit, non potest videri quomodo in eum intraverit, vel quomodo redierit; quia natura est invisibilis.
+Sonat Psalmus, sonat Evangelium, sonat sermo divinus, vox spiritus est. Hoc igitur dicit, quia verbo et sacramento invisibiliter adest Spiritus sanctus, ut nascamur.
+
+@trecho Alcuinus
+Ergo nescis unde veniat aut quo vadat: quia etsi te praesente Spiritus ad horam quempiam repleverit, non potest videri quomodo in eum intraverit, vel quomodo redierit; quia natura est invisibilis.
 
 @trecho Haymo | (homil. in octav. Pentecost.).
 Sive nescis unde veniat: quia quomodo credentes ad fidem introducat ignoras: vel quo vadat, quia quomodo fideles ad spem perducat nescis: et sic est omnis qui natus est ex Spiritu; ac si dicat: Spiritus sanctus spiritus invisibilis est; ita et quisquis ex Spiritu nascitur, invisibiliter nascitur.
@@ -100,13 +103,19 @@ Quid putamus? Dominum huic magistro Judaeorum quasi insultare voluisse? Volebat 
 Nequaquam tamen nequitiam accusat viri, sed insipientiam et ruditatem solum. Sed dicet aliquis: Quid commune habet haec nativitas, de qua scilicet Christus locutus est, ad Judaica dogmata? Habet quidem commune: nam qui primus homo factus est, et quae de costa facta est mulier, et quae steriles genuerunt, et quae per aquam miracula perfecta sunt: dico autem, quod Eliseus de aqua ferrum eduxit, et quod Judaei mare rubrum transierunt, et quod Naaman Syrus in Jordane purgatus est: haec omnia nativitatem spiritualem et purgamentum in ea futurum figuraliter personabant; et ea quae a Prophetis sunt dicta, occulte ostendunt hunc nativitatis modum; ut puta illud Psal. 102: «Renovabitur ut aquilae juventus tua;» et Psal. 31: «Beati quorum remissae sunt iniquitates.» Sed et Isaac figura hujus nativitatis erat. Haec igitur rememorans dixit: Tu es magister in Israel, et haec ignoras? Rursus autem aliunde suum sermonem ei credibilem facit, ad imbecillitatem ejus condescendens, cum subdit: Amen amen dico tibi, quia quod scimus loquimur, et quod vidimus testamur, et testimonium nostrum non accipitis. Apud nos visus aliis sensibus certior est; et si volumus aliquem facere credere, ita dicimus, quoniam oculis nostris vidimus. Propterea Christus humano loquens ad eum sermone, non visum sensibilem inducit; sed manifestum est quod de certissima cognitione et non aliter se habente loquitur. Igitur hoc quidem, idest quod scimus, ait de seipso solo.
 
 @trecho Haymo | (homil. In octav. Pentec.).
-Quaeritur autem quare pluraliter dicat, Quod scimus loquimur. Ad quod dicendum, quod Unigenitus Dei Filius erat qui hoc loquebatur; ostendens qualiter Pater est in Filio, et Filius in Patre, et Spiritus sanctus ab utroque indivisibilis procedat Alcuinus. Vel dicit pluraliter, ac si dicat: Ego et illi qui modo Spiritu sunt renati, intelligimus illud quod loquitur; et quod vidimus apud Patrem in abscondito, hoc testamur foris in mundo; et vos, qui carnales estis et superbi, non accipitis testimonium nostrum.
+Quaeritur autem quare pluraliter dicat, Quod scimus loquimur. Ad quod dicendum, quod Unigenitus Dei Filius erat qui hoc loquebatur; ostendens qualiter Pater est in Filio, et Filius in Patre, et Spiritus sanctus ab utroque indivisibilis procedat
+
+@trecho Alcuinus
+Vel dicit pluraliter, ac si dicat: Ego et illi qui modo Spiritu sunt renati, intelligimus illud quod loquitur; et quod vidimus apud Patrem in abscondito, hoc testamur foris in mundo; et vos, qui carnales estis et superbi, non accipitis testimonium nostrum.
 
 @trecho Theophylactus
 Quod nequaquam de Nicodemo dicit, sed de genere Judaeorum, qui usque ad finem in perfidia permanserunt.
 
 @trecho Chrysostomus | (hom. 25 et 26).
-Quod quidem non turbati verbum est, sed mansuetudinem ostendentis. Hinc enim erudit nos, cum ad aliquos locuti fuerimus et non persuaserimus, non tristari neque irasci, sed nostrum sermonem credibilem facere, non solum non irascendo, sed etiam non clamando: materia enim irae clamor est. Jesus autem dogmata excelsa tangere debens, propter audientium infirmitatem se detinet multoties; et non continue dignis sua magnitudine dogmatibus immoratur, sed magis his quae condescensionem habent: unde hic subditur: Si terrena dixi vobis, et non creditis; quomodo si dixero vobis caelestia, credetis Augustinus (tract. 12 In Joan.). Hoc est, si non creditis quia templum possum suscitare dejectum a vobis, quomodo credetis quia per Spiritum sanctum possunt homines regenerari?
+Quod quidem non turbati verbum est, sed mansuetudinem ostendentis. Hinc enim erudit nos, cum ad aliquos locuti fuerimus et non persuaserimus, non tristari neque irasci, sed nostrum sermonem credibilem facere, non solum non irascendo, sed etiam non clamando: materia enim irae clamor est. Jesus autem dogmata excelsa tangere debens, propter audientium infirmitatem se detinet multoties; et non continue dignis sua magnitudine dogmatibus immoratur, sed magis his quae condescensionem habent: unde hic subditur: Si terrena dixi vobis, et non creditis; quomodo si dixero vobis caelestia, credetis?
+
+@trecho Augustinus | (tract. 12 In Joan.).
+Hoc est, si non creditis quia templum possum suscitare dejectum a vobis, quomodo credetis quia per Spiritum sanctum possunt homines regenerari?
 
 @trecho Chrysostomus | (homil. 26)
 Vel aliter. Si baptismum terrenum dicat, non mireris, quia in terra perficitur, et comparatione illius nativitatis stupendae quae est ex substantia Patris, terrena est gratiae nativitas. Et bene non dixit, Non intelligitis; sed non creditis: nam cum quis aliqua per intellectum suscipere non valet, amentiae vel ignorantiae imputatur; cum autem hoc non suscipiat aliquis quod solum fide oportet suscipere, non amentiae sed infidelitatis est accusatio. Dicebantur autem haec, etsi non credebantur, quia posteri erant ea suscepturi.
@@ -275,8 +284,8 @@ Baptizatus autem Dominus baptizabat non eo baptismate quo baptizatus est: baptiz
 @trecho Beda
 Christo autem jam baptizante, adhuc baptizat Joannes: quia adhuc permanet umbra, nec debet praecursor cessare donec veritas manifestetur: unde sequitur: Erat autem Joannes baptizans in Ennon juxta Salim. Aennon hebraice aqua: unde quasi nominis interpretationem aperiens subdit: Quia aquae multae erant illic. Salim oppidum est juxta Jordanem situm, ubi olim Melchisedech regnavit.
 
-@trecho Hieronymus | in epist. (126)
-ad Evagrium. Nec refert utrum Salem aut Salim nominetur, cum vocalibus in medio literis perraro utantur Hebraei, et pro voluntate lectorum ae regionum varietate, eadem verba diversis sonis atque accentibus proferantur.
+@trecho Hieronymus | in epist. (126) ad Evagrium.
+Nec refert utrum Salem aut Salim nominetur, cum vocalibus in medio literis perraro utantur Hebraei, et pro voluntate lectorum ae regionum varietate, eadem verba diversis sonis atque accentibus proferantur.
 
 @ligacao
 Sequitur: Et veniebant, et baptizabantur.

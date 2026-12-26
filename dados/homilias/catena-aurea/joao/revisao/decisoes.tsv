@@ -242,7 +242,6 @@ l272:1548:2523	coaevitatem	imagem
 l272:1549:2807	alicubi	imagem	
 l272:2158:2809	nominat	imagem	
 l273:336:449	consubstantialitatem	imagem	
-l273:631:1130	2	imagem	
 l273:940:1127	loc	imagem	
 l273:175:1470	Hilarius	imagem	nome em versalete
 l273:175:1697	quod	imagem	
@@ -656,7 +655,6 @@ l288:684:2188	=).	imagem	Parma imprime «ut supra )»
 l288:498:2249	ac	imagem	
 l288:794:2465	incomparabilitatem	imagem	
 l288:659:2579	calceamenti	imagem	
-l288:691:2693	sim	imagem	o «i» quase apagado na impressão
 l288:1324:3166	sanctae	imagem	palavra dividida no fim da linha («san-»)
 l288:2637:486	nou	imagem	erro de impressão de Parma (o «n» virado); Vivès «non»
 l288:1863:872	Haec	imagem	
@@ -1016,7 +1014,6 @@ l297:244:3615	)?	imagem
 l297:1797:394	).	imagem	
 l297:2237:2378	Mathematici	imagem	
 l297:1899:2718	dictum	imagem	
-l297:2510:3058	mea	imagem	
 l297:1953:3625	hom.	imagem	
 l297:2269:3625	Joan	imagem	
 l298:752:207	finaliter	imagem	
@@ -1352,7 +1349,6 @@ l306:2535:3597	credibilem	imagem
 l306:1593:3717	clamando	imagem	
 l307:1236:347	dejectum	imagem	palavra dividida no fim da linha («de-»)
 l307:856:461	regenerari	imagem	
-l307:132:292	credetis	imagem	
 l307:1126:290	Hoc	imagem	
 l307:935:629	stupendae	imagem	
 l307:507:517	26	imagem	
@@ -1545,3 +1541,59 @@ l306:1193:1511	=ex	imagem	sinal que só o OCR novo lê; a imagem não o tem
 l313:1845:2223	=eum.	imagem	lido «cum»
 l305:1118:2164	∅	imagem	mancha lida como dois-pontos; a imagem não tem sinal
 l305:2527:3802	=cap. 1	imagem	Parma imprime «Supra enim, cap. 1 dixit»; o OCR perdeu o «1» do começo da linha
+l296:972:2471	=et	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l296:1557:2424	=dixit	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l297:2057:340	=Augustinus	imagem	nome em versalete; sinal que só o OCR novo lê; a imagem não o tem
+l297:2127:2605	=Potestatem	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l299:1112:566	=his	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l299:464:689	=tunc	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l299:1573:743	=et	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l301:2070:2180	=a	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l302:2546:1510	=in	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l303:1974:3574	=ut	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l303:2300:3540	=de	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l297:472:2548	=conversabatur:	imagem	chamada de nota dos editores, «(4)»; Parma imprime «conversabatur (4):»
+l299:652:1245	=Illa	imagem	Parma imprime «erant. Illa»
+l299:2527:1076	=Inde	imagem	Parma imprime «discipulos. Inde»
+l301:546:2746	=vacemus,	imagem	Parma imprime «vacemus, ne»
+l302:1948:4018	∅	imagem	resto da nota de rodapé dos editores, «(2) Nicolai legit qui.»
+l275:168:1803	=Vel aliter.	imagem	o OCR junta as duas palavras («Velaliter.»)
+l270:2506:2779	=decima.	imagem	Parma imprime «decima. Erat»
+l274:1186:428	=forte	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l274:885:1339	=Omnia	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l274:1190:1512	=in	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l275:1118:511	=est	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l275:776:1420	=est	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l278:1904:1108	=in	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l278:1561:2822	=dicens:	imagem	Parma imprime «dicens: Ut»
+l279:1058:388	=Si	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l279:939:613	=Sed	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l279:1857:835	=Theophylactus.	imagem	nome em versalete; Parma imprime «THEOPHYLACTUS.»
+l280:537:3381	=receperunt	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l281:2555:1359	=Verbum	imagem	palavra dividida no fim da linha («Ver-»); sinal que só o OCR novo lê; a imagem não o tem
+l283:2113:2268	=hic	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l286:2003:1723	=quaestionis	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l287:1144:3173	=Facta	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l287:1053:3285	=Et	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l287:991:3849	=Et	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l287:1683:676	=dixerunt:	imagem	Parma imprime «dixerunt: Quid»
+l289:2368:1582	=in	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l290:994:266	=aperte	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l290:1342:257	=Inde	imagem	lido «lude»
+l293:530:1009	=videte	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l293:2179:2313	=dixit:	imagem	Parma imprime «dixit: Tu»
+l294:2283:3715	=in	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l295:1875:3176	=ei:	imagem	Parma imprime «ei: Amen»
+l272:1741:2816	=autem	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l276:710:3102	=Ideo	imagem	Parma imprime «Filius. Ideo»
+l278:2506:501	=me	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l278:2297:2016	=Illud	imagem	Parma imprime «hujusmodi. Illud»
+l280:1680:263	=unus:	imagem	Parma imprime «unus: non»
+l283:473:2492	=Ita	imagem	Parma imprime «noceret. Ita»
+l287:649:509	=miserunt	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l296:2312:208	=autem	imagem	sinal que só o OCR novo lê; a imagem não o tem
+l273:631:1130	=2,	imagem	Parma imprime «( 2, in divers. loc.»
+l288:691:2693	=sim:	imagem	o «i» quase apagado na impressão; Parma imprime «sim:»
+l297:2510:3058	=mea?	imagem	Parma imprime «mea?»
+l307:132:292	=credetis?	imagem	Parma imprime «credetis? AUGUSTINUS»
+l292:1767:1169	=Christus.	imagem	Parma imprime «sancto Christus. Et vide», em letra comum; o OCR leu «Chrisius.» e a ferramenta o tomou pelo nome de Cirilo
