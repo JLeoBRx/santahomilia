@@ -1,6 +1,6 @@
 {
  "segmentacao": {
-  "registradas": 54,
+  "registradas": 55,
   "aplicadas": [
    "S01",
    "S02",
@@ -53,7 +53,8 @@
    "S51",
    "S52",
    "S53",
-   "S54"
+   "S54",
+   "S55"
   ],
   "cobertas_pela_ferramenta": [
    "S44",
@@ -67,11 +68,11 @@
  "estatisticas": {
   "so_a_base": 901,
   "unanime": 145081,
-  "decisao": 10466,
-  "maioria": 31116,
+  "decisao": 10470,
+  "maioria": 31113,
   "consenso_das_tres": 315,
   "consenso_de_letras": 349,
-  "lexico": 5355,
+  "lexico": 5354,
   "autor": 2476,
   "pontuacao": 5434,
   "frequencia": 74,
@@ -86,8 +87,8 @@
   "tirada": 252
  },
  "decisoes": {
-  "registradas": 10466,
-  "aplicadas": 10466,
+  "registradas": 10470,
+  "aplicadas": 10470,
   "sem_lugar": []
  },
  "duvidas_pendentes": 0,

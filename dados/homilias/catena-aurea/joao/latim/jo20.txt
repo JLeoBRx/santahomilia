@@ -32,7 +32,7 @@ Sequitur: Et vidit lapidem revolutum a monumento.
 Jam ergo factum erat quod solus Matthaeus commemorat de terraemotu et lapide revoluto, conterritisque custodibus.
 
 @trecho Chrysostomus | (hom. 84).
-surrexit quidem Dominus, lapide et signaculis sepulcro injacentibus; Quia vero oportebat et alios certificari, aperitur monumentum post resurrectionem, et ita creditur quod factum est. Hoc denique et Mariam movit: videns enim lapidem sublatum, non intravit neque prospexit, sed ad discipulos ex multo amore cum velocitate cucurrit. Nondum autem de resurrectione noverat aliquid manifestum, sed putabat translationem corporis esse factam.
+Surrexit quidem Dominus, lapide et signaculis sepulcro injacentibus; Quia vero oportebat et alios certificari, aperitur monumentum post resurrectionem, et ita creditur quod factum est. Hoc denique et Mariam movit: videns enim lapidem sublatum, non intravit neque prospexit, sed ad discipulos ex multo amore cum velocitate cucurrit. Nondum autem de resurrectione noverat aliquid manifestum, sed putabat translationem corporis esse factam.
 
 @trecho Glossa
 Et ideo cucurrit nuntiare discipulis, ut aut secum quaererent, aut secum dolerent; et hoc est quod sequitur: Cucurrit ergo, et venit ad Simonem Petrum, et ad alium discipulum quem diligebat Jesus.
@@ -262,10 +262,7 @@ Sciendum vero est, quod hi qui prius Spiritum sanctum habuerunt, ut et ipsi inno
 Sacerdos enim etsi propriam bene dispensaverit vitam, aliorum vero non cum diligentia curam habuerit, cum perniciosis in gehennam vadit. Scientes igitur periculi magnitudinem, multam tribuite eis devotionem, etiam si non valde nobiles fuerint. Non autem justum est ab his qui in principatu subjiciuntur judicari. Et si vita eorum fuerit valde detrectabilis, in nullo laederis in his quae sunt eis commissa a Deo: non enim sacerdos, sed neque Angelus aut Archangelus operari aliquid potest in his quae sunt data a Deo: sed Pater et Filius et Spiritus sanctus omnia dispensant; sacerdos autem suam linguam et manum tribuit: non enim justum esset, propter alterius malitiam circa symbola nostrae salutis laedi eos qui ad fidem veniunt. Omnibus autem discipulis congregatis, solus Thomas deficiebat a dispersione quae jam facta erat: unde dicitur: Thomas autem unus ex duodecim, qui dicitur Didymus, non erat eum eis, quando venit Jesus.
 
 @trecho Alcuinus
-
-
-@trecho Didymus
-graece latine geminus vel dubius propter dubium cor in credendo: Thomas abyssus quia altitudinem divinitatis certa fide penetravit.
+Didymus graece latine geminus vel dubius propter dubium cor in credendo: Thomas abyssus quia altitudinem divinitatis certa fide penetravit.
 
 @trecho Gregorius | (ut supra).
 Non autem casu gestum est ut electus ille discipulus tunc deesset: egit namque miro modo superna clementia ut discipulus dubitans, dum in magistro suo vulnera palparet carnis, in nobis vulnera sanaret infidelitatis. Plus enim nobis infidelitas Thomae ad fidem quam fides credentium discipulorum profuit: quia dum ille ad fidem palpando reducitur. nostra mens omni dubitatione postposita in fide solidatur.

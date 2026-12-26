@@ -434,6 +434,14 @@
    "antes": "@trecho Augustinus | in ser.\nPass. Extiterunt",
    "depois": "@trecho Augustinus | in ser. Pass.\nExtiterunt",
    "evidencia": "A indicação «in ser. Pass.» ficou partida entre a rubrica e o texto: Parma imprime «AUGUSTINUS in ser. Pass. Extiterunt autem quidam servi» (p. 462, imagem 474). A ferramenta fechou a indicação no ponto de «ser.»; «Pass.» volta para a rubrica."
+  },
+  {
+   "id": "S55",
+   "capitulo": 20,
+   "tipo": "juntar",
+   "antes": "@trecho Alcuinus\n\n\n@trecho Didymus\ngraece latine",
+   "depois": "@trecho Alcuinus\nDidymus graece latine",
+   "evidencia": "Parma p. 457, imagem 469: «ALCUINUS. Didymus graece latine geminus vel dubius (1)», o nome de Alcuíno em versalete e «Didymus» em redondo, como palavra do texto (o sobrenome de Tomé que Alcuíno explica). A ferramenta tomou «Didymus» por rubrica de autor e deixou vazio o trecho de Alcuíno. Achado na tarefa 1-04, na varredura dos trechos que começam por minúscula."
   }
  ]
 }
