@@ -4403,7 +4403,7 @@ l381:1241:3328	44	imagem
 l381:269:3494	=dicunt,	imagem	como na imagem
 l381:455:3496	=Totus;	imagem	como na imagem
 l381:1161:3675	=expectabant	imagem	palavra dividida no fim da linha («expecta-»); o OCR juntou as duas partes
-l381:1476:1524	=cumque	imagem	como na imagem
+l381:1476:1524	∅	imagem	resto de «qualis-|cumque», juntado na palavra anterior; a decisão anterior guardava «cumque» («como na imagem») e o deixava repetido; achado na conferência com o Corpus Thomisticum
 l381:2141:548	58	imagem	
 l381:1693:2478	curavi	imagem	
 l381:2450:1691	negarent	imagem	
@@ -10426,3 +10426,15 @@ l364:484:1261	=enim	imagem	como na imagem: «est enim Dominus», sem ponto; acha
 l364:743:1497	=ut	imagem	como na imagem: «sed ut temperetur», sem ponto; achado na conferência com o Corpus Thomisticum
 l364:1294:3313	=in	imagem	como na imagem: «ambulat in tenebris», sem ponto; achado na conferência com o Corpus Thomisticum
 l375:2587:940	=delinquentes.	imagem	Parma imprime «delinquentes.» com ponto; a leitura é «delinquentes,» («qua pereunt delinquentes, hoc fassus est»); achado na conferência com o Corpus Thomisticum
+l378:269:2976	=et	imagem	como na imagem; o OCR leu «e!»; achado na conferência com o Corpus Thomisticum
+l378:2191:916	=fonti; sed	imagem	como na imagem; «sed», que o OCR juntara a «fonti;», se perdia; achado na conferência com o Corpus Thomisticum
+l379:811:3952	=existunt.	imagem	como na imagem; o OCR leu «existant»; achado na conferência com o Corpus Thomisticum
+l379:2550:735	=eum	imagem	como na imagem; o OCR leu «aevi»; achado na conferência com o Corpus Thomisticum
+l379:1590:1344	=super oculos	imagem	como na imagem; «oculos», que o OCR juntara a «super», se perdia; achado na conferência com o Corpus Thomisticum
+l379:1805:2765	=A	imagem	como na imagem: «A signis», com o «A» maiúsculo, que o OCR não leu; achado na conferência com o Corpus Thomisticum
+l379:1776:3161	=improbilitatem.	imagem	Parma imprime «improbilitatem.», com ponto, numa forma que não existe; o Corpus Thomisticum lê «improbabilitatem»; o sentido pede vírgula («hi quidem propter …, alii vero propter amorem»); achado na conferência com o Corpus Thomisticum
+l380:1417:1892	=O	imagem	como na imagem; o OCR leu o «O» como algarismo; achado na conferência com o Corpus Thomisticum
+l381:172:435	=crederetis et	imagem	como na imagem; «et», que o OCR juntara a «crederetis», se perdia; achado na conferência com o Corpus Thomisticum
+l381:2507:1456	=qualiscumque	imagem	como na imagem; palavra dividida no fim da coluna («qualis-|cumque»); achado na conferência com o Corpus Thomisticum
+l382:262:1000	=vos	imagem	Parma imprime «vos»; a leitura é «vero» («Nunc vero quia dicitis, Videmus», Jo 9,41); achado na conferência com o Corpus Thomisticum
+l382:1829:1727	=incumberet,	imagem	como na imagem: «incumberet», com o «t» quebrado, que parece «!»; achado na conferência com o Corpus Thomisticum
