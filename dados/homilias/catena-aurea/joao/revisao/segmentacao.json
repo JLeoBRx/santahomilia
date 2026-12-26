@@ -280,6 +280,22 @@
    "antes": "pariter acceperunt Gregorius (ut supra). Qui vero",
    "depois": "pariter acceperunt\n\n@trecho Gregorius | (ut supra).\nQui vero",
    "evidencia": "Parma p. 416, imagem 428: «… qualia de Domini mensa pariter acceperunt GREGORIUS ( ut supra ). Qui vero tranquillitatis», o nome em versalete; Parma não imprime ponto depois de «acceperunt», e por isso a ferramenta não abriu o trecho."
+  },
+  {
+   "id": "S36",
+   "capitulo": 16,
+   "tipo": "dividir",
+   "antes": "ut in me pacem habeatis, Chrysostomus (ut supra). Idest",
+   "depois": "ut in me pacem habeatis,\n\n@trecho Chrysostomus | (ut supra).\nIdest",
+   "evidencia": "Parma p. 427–428, imagens 439–440: «… ut in me pacem habeatis, CHRYSOSTOMUS ( ut supra ). Idest, ut non abjiciatis», o nome em versalete; Parma imprime vírgula, e não ponto, no fim da citação do Evangelho, e por isso a ferramenta não abriu o trecho."
+  },
+  {
+   "id": "S37",
+   "capitulo": 16,
+   "tipo": "juntar",
+   "antes": "Spiritum sanctum\n\na Filio accipere",
+   "depois": "Spiritum sanctum a Filio accipere",
+   "evidencia": "Parma p. 424, imagem 436: «Sic igitur Spiritum sanctum | a Filio accipere id quod suae naturae fuerat», a mesma frase de uma linha para a seguinte; o OCR não leu o «a» no começo da linha, e a ferramenta tomou a linha por um parágrafo novo."
   }
  ]
 }
