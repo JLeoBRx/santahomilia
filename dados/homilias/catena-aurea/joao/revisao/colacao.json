@@ -1,25 +1,29 @@
 {
  "segmentacao": {
-  "registradas": 0,
-  "aplicadas": []
+  "registradas": 3,
+  "aplicadas": [
+   "S01",
+   "S02",
+   "S03"
+  ]
  },
  "palavras_repostas": {
   "registradas": 0,
   "aplicadas": []
  },
  "estatisticas": {
-  "so_a_base": 1432,
-  "unanime": 147932,
-  "decisao": 1189,
-  "maioria": 32284,
-  "consenso_das_tres": 873,
-  "consenso_de_letras": 1076,
-  "lexico": 5669,
+  "so_a_base": 1416,
+  "unanime": 147831,
+  "decisao": 1540,
+  "maioria": 32232,
+  "consenso_das_tres": 854,
+  "consenso_de_letras": 1053,
+  "lexico": 5663,
   "autor": 2502,
-  "pontuacao": 5622,
+  "pontuacao": 5614,
   "frequencia": 78,
-  "duvida": 3332,
-  "erro_comum_de_parma": 309,
+  "duvida": 3200,
+  "erro_comum_de_parma": 292,
   "acrescentada": 4,
   "virgula": 277,
   "ponto_tirado": 12,
@@ -31,11 +35,11 @@
   "tirada": 251
  },
  "decisoes": {
-  "registradas": 1189,
-  "aplicadas": 1189,
+  "registradas": 1540,
+  "aplicadas": 1540,
   "sem_lugar": []
  },
- "duvidas_pendentes": 7278,
+ "duvidas_pendentes": 6966,
  "divisao": {
   "0": {
    "avisos": [
@@ -92,7 +96,6 @@
     "seção 3: no Evangelho o OCR lê «9.»",
     "seção 4: no Evangelho o OCR lê «Et»",
     "seção 5: no Evangelho o OCR lê «3.»",
-    "seção 5: no comentário o OCR lê «9.»",
     "seção 11: no comentário o OCR lê «12.»"
    ],
    "conferencia": [

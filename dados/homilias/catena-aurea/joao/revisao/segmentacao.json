@@ -1,0 +1,29 @@
+{
+ "_leia": "Correções da divisão em parágrafos e trechos do texto latino de trabalho de João que a decisão por palavra não alcança, vistas na imagem de Parma durante a conferência da Etapa 1 (tarefa 1-03). colacao_joao.py gerar aplica cada uma ao texto gerado (o «antes» tem de estar uma vez só no capítulo) antes de gravar latim/joNN.txt. Nenhuma muda palavra do texto.",
+ "correcoes": [
+  {
+   "id": "S01",
+   "capitulo": 3,
+   "tipo": "juntar",
+   "antes": "Supra enim, cap. 1\n\ndixit, quoniam",
+   "depois": "Supra enim, cap. 1 dixit, quoniam",
+   "evidencia": "Quebra de parágrafo no meio da frase de Crisóstomo («Supra enim, cap. 1 dixit, quoniam ex Deo nati sunt», Parma p. 293, imagem 305). O OCR perdeu o «1» do começo da linha, e a ferramenta tomou o recuo deixado pelo algarismo por recuo de parágrafo."
+  },
+  {
+   "id": "S02",
+   "capitulo": 1,
+   "tipo": "juntar",
+   "antes": "Cum autem\n\naudieris quoniam",
+   "depois": "Cum autem audieris quoniam",
+   "evidencia": "Quebra de parágrafo no meio da frase («Cum autem audieris quoniam Verbum caro factum est, ne turberis», Parma p. 269, imagem 281): «audieris» abre a coluna sem recuo na imagem; a ferramenta tomou por recuo o lugar de sinais soltos que a votação descartou."
+  },
+  {
+   "id": "S03",
+   "capitulo": 2,
+   "tipo": "juntar",
+   "antes": "nisi signum Jonae\n\nProphetae.» Sed",
+   "depois": "nisi signum Jonae Prophetae.» Sed",
+   "evidencia": "Quebra de parágrafo no meio da citação («signum non dabitur ei, nisi signum Jonae Prophetae.»», Parma p. 290, imagem 302): a linha abre com as aspas de continuação («« Prophetae. »»), que a ferramenta tomou por recuo de parágrafo."
+  }
+ ]
+}
