@@ -281,8 +281,8 @@ Qui habet in memoria et servat in vita; qui habet in sermonibus et servat in ope
 @trecho Theophylactus
 Ac si dicat: Vos putatis quod ex affectione quadam tristamini de morte mea; sed ego signum dilectionis reputo mandata mea servari. Qualem autem praerogativam obtineat qui diligit, ostendit subdens: Qui autem diligit me, diligetur a Patre meo, et ego diligam eum.
 
-@trecho Augustinus
-s (tract. 75). Sed quid est diligam, tamquam nunc non diligat? Exponit per id quod sequitur: Et manifestabo ei meipsum; idest, ad hoc diligam ut manifestem, et ipsam visionem mercedem fidei capiamus. Nunc enim ad hoc nos dilexit ut credamus; tunc ad hoc ut videamus: quia et nos nunc diligimus credendo quod videbimus; lune autem diligemus videndo quod credidimus.
+@trecho Augustinus | (tract. 75).
+Sed quid est diligam, tamquam nunc non diligat? Exponit per id quod sequitur: Et manifestabo ei meipsum; idest, ad hoc diligam ut manifestem, et ipsam visionem mercedem fidei capiamus. Nunc enim ad hoc nos dilexit ut credamus; tunc ad hoc ut videamus: quia et nos nunc diligimus credendo quod videbimus; lune autem diligemus videndo quod credidimus.
 
 @trecho Augustinus | ad Paulinam de videndo Deo (capit. 1 in fin.).
 Sic autem promisit ostensurum seipsum dilectoribus suis cum Patre Deum unum, non quomodo in hoc saeculo visus est in corpore et malis.
