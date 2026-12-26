@@ -67,14 +67,14 @@
  },
  "estatisticas": {
   "so_a_base": 901,
-  "unanime": 145074,
-  "decisao": 10492,
-  "maioria": 31108,
-  "consenso_das_tres": 309,
-  "consenso_de_letras": 343,
-  "lexico": 5350,
+  "unanime": 145061,
+  "decisao": 10528,
+  "maioria": 31097,
+  "consenso_das_tres": 305,
+  "consenso_de_letras": 339,
+  "lexico": 5344,
   "autor": 2476,
-  "pontuacao": 5434,
+  "pontuacao": 5432,
   "frequencia": 74,
   "duvida": 4,
   "acrescentada": 4,
@@ -87,8 +87,8 @@
   "tirada": 252
  },
  "decisoes": {
-  "registradas": 10492,
-  "aplicadas": 10492,
+  "registradas": 10528,
+  "aplicadas": 10528,
   "sem_lugar": []
  },
  "duvidas_pendentes": 0,

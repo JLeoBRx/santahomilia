@@ -5762,13 +5762,13 @@ l407:2181:3390	=32).	imagem	o 3 de Parma tem o alto reto e nenhuma haste
 l407:1698:3910	cum	imagem	
 l408:803:1607	=32	imagem	o 3 de Parma tem o alto reto e nenhuma haste
 l408:899:2477	eum	imagem	
-l408:832:2534	=eum	imagem	como na imagem
+l408:832:2534	=eum	imagem	Parma imprime «eum»; a leitura é «cum» («quod Evangelista significavit cum dixit, Coepit lavare»); a decisão anterior só dizia «como na imagem»; achado na conferência com o Corpus Thomisticum
 l408:756:2748	69	imagem	
 l408:428:3203	=32	imagem	o 3 de Parma tem o alto reto e nenhuma haste
 l408:473:2177	=56	imagem	como na imagem
 l408:2395:941	=eum	imagem	como na imagem
 l408:2157:2874	eum	imagem	
-l408:1571:2933	eum	imagem	
+l408:1571:2933	=eum	imagem	Parma imprime «eum»; a leitura é «cum» («ad habendum partem cum Jesu»); achado na conferência com o Corpus Thomisticum
 l408:2299:3555	=eum	imagem	como na imagem
 l408:1685:2463	=32).	imagem	o 3 de Parma tem o alto reto e nenhuma haste
 l408:1896:3898	cum	imagem	
@@ -6099,7 +6099,7 @@ l411:1481:1290	voluerant	imagem
 l411:913:2947	=tomo	imagem	como na imagem
 l411:746:3222	=praemiatore	imagem	o «i» saiu quase apagado na impressão; lê-se «praemiatore» pela forma da palavra
 l411:2545:1578	=cujus	imagem	como na imagem
-l411:2508:1862	dcperit	imagem	
+l411:2508:1862	=deperit	imagem	como na imagem; o OCR leu «dcperit»; achado na conferência com o Corpus Thomisticum
 l411:1847:895	=credibiliorem	imagem	como na imagem
 l411:1662:952	=61)	imagem	como na imagem
 l411:1478:1020	=suum	imagem	como na imagem
@@ -10497,3 +10497,39 @@ l405:1620:394	=ac	imagem	como na imagem; o OCR leu «ae»; achado na conferênci
 l405:1681:1924	=me	imagem	como na imagem; o «me» itálico, que o OCR leu «m»»; achado na conferência com o Corpus Thomisticum
 l405:2608:3041	=Et	imagem	como na imagem; o «Et» itálico, que o OCR leu «t»; achado na conferência com o Corpus Thomisticum
 l406:2550:245	=mandata	imagem	como na imagem; o OCR leu «mandat?»; achado na conferência com o Corpus Thomisticum
+l407:654:2539	=In	imagem	como na imagem; o «I» itálico de «In finem», que o OCR não leu; achado na conferência com o Corpus Thomisticum
+l407:712:2709	=In	imagem	como na imagem; o «I» itálico de «In finem», que o OCR não leu; achado na conferência com o Corpus Thomisticum
+l407:1138:3727	=diabolicae	imagem	como na imagem; o OCR leu «diabolica»; achado na conferência com o Corpus Thomisticum
+l407:1705:902	=etiam	imagem	como na imagem; o OCR leu «eliam»; achado na conferência com o Corpus Thomisticum
+l407:2109:3278	=jussit;	imagem	como na imagem; o OCR leu «jussi;»; achado na conferência com o Corpus Thomisticum
+l408:502:927	=lavaret	imagem	como na imagem; o OCR leu «lavare!»; achado na conferência com o Corpus Thomisticum
+l408:1370:2349	=Vel	imagem	como na imagem; o OCR leu «Yel»; achado na conferência com o Corpus Thomisticum
+l408:2173:3727	=eo,	imagem	como na imagem; o OCR leu «co»; achado na conferência com o Corpus Thomisticum
+l409:2581:448	=saeculo	imagem	como na imagem; palavra dividida no fim da linha («sae-|culo»), que o OCR leu «sacculo»; achado na conferência com o Corpus Thomisticum
+l409:1982:3042	=nobis	imagem	como na imagem; o OCR leu «uobis»; achado na conferência com o Corpus Thomisticum
+l410:240:412	=Patre,	imagem	Parma imprime «Patre»; a leitura é «Petre» («Hoc est, beate Petre, quod nesciebas», vocativo dirigido a Pedro); assim Vivès («Patre»); achado na conferência com o Corpus Thomisticum
+l410:1684:418	=dico,	imagem	como na imagem: o «dico» itálico, que o OCR leu em dois pedaços («d eo,»); achado na conferência com o Corpus Thomisticum
+l410:1729:431	∅	imagem	resto de «dico,», lido em dois pedaços pelo OCR; achado na conferência com o Corpus Thomisticum
+l410:1554:1839	=bus	imagem	Parma imprime «aliquis» no fim da linha, sem hífen, e «bus» no começo da seguinte; a leitura é «aliquibus» («aut aliquibus vilioribus»); achado na conferência com o Corpus Thomisticum
+l410:1680:3389	=eum	imagem	como na imagem: «accipit eum qui me misit» (Jo 13,20); o OCR leu «cum»; achado na conferência com o Corpus Thomisticum
+l411:558:1861	=Judaeos,	imagem	como na imagem; o OCR leu «Judaos»; achado na conferência com o Corpus Thomisticum
+l411:1481:1915	=veritatis,	imagem	Parma imprime «veritatis»; a leitura é «veritati» («Quid enim deperit veritati»); achado na conferência com o Corpus Thomisticum
+l411:2199:3394	=Dic	imagem	como na imagem; o «Dic» itálico, que o OCR leu «Die»; achado na conferência com o Corpus Thomisticum
+l409:2041:339	=»	imagem	Parma imprime, no fim da citação («mundus mundificetur adhuc.», Ap 22,11), as aspas de abrir («); a frase pede as de fechar (»), e com as de abrir a ferramenta não achava a rubrica de Agostinho, que ficava no meio do trecho anterior; achado na conferência com o Corpus Thomisticum
+l411:2069:3726	=superascendit,	imagem	como na imagem; o OCR leu «superascciidit»; achado na conferência com o Corpus Thomisticum
+l412:368:647	=emitteret.	imagem	como na imagem; o OCR leu «emittere.»; achado na conferência com o Corpus Thomisticum
+l412:437:3170	∅	imagem	o «e» de «enim», quebrado, que o OCR leu como dois-pontos; achado na conferência com o Corpus Thomisticum
+l412:462:3151	=enim,	imagem	como na imagem: «Decebat enim, ut aestimo», com o «e» quebrado, que o OCR não leu; achado na conferência com o Corpus Thomisticum
+l412:2644:3549	=loco	imagem	como na imagem; o OCR leu «loeo»; achado na conferência com o Corpus Thomisticum
+l413:164:3602	=1	imagem	como na imagem; o OCR leu «I»; achado na conferência com o Corpus Thomisticum
+l413:297:3831	=clarificetur	imagem	como na imagem: «ut Deus clarificetur in eo»; o texto votado lia «glorificetur»; achado na conferência com o Corpus Thomisticum
+l413:2092:943	=factum	imagem	como na imagem; o OCR leu «faetum»; achado na conferência com o Corpus Thomisticum
+l414:639:3214	=praeponentem	imagem	Parma imprime «praeponentem»; a leitura é «praepotentem» («et decebat praepotentem majorem rependere gloriam»); assim Vivès («praeponentem»); achado na conferência com o Corpus Thomisticum
+l414:1017:3432	=Cum	imagem	como na imagem; o OCR leu «Gum»; achado na conferência com o Corpus Thomisticum
+l414:2463:1266	=ult.:	imagem	como na imagem; o OCR leu «ult:»; achado na conferência com o Corpus Thomisticum
+l414:2685:2119	=ista	imagem	como na imagem; Parma imprime «scandalizabimini in me ista nocte», sem o segundo «in» («in ista nocte») que o Corpus traz; achado na conferência com o Corpus Thomisticum
+l414:2651:2873	=nunc	imagem	como na imagem; o OCR leu «nune»; achado na conferência com o Corpus Thomisticum
+l414:2459:3044	=cum	imagem	como na imagem; o OCR leu «eum»; achado na conferência com o Corpus Thomisticum
+l415:1912:209	=In	imagem	como na imagem; o «I» itálico de «In hoc cognoscent», que o OCR não leu; achado na conferência com o Corpus Thomisticum
+l415:2583:2095	=non	imagem	como na imagem; Parma imprime «Dicit ei Petrus: non possum te modo sequi», sem o «Quare» que a Vulgata traz em Jo 13,37; assim Vivès; achado na conferência com o Corpus Thomisticum
+l416:676:637	=si in	imagem	como na imagem; o OCR juntou «si in» numa palavra («siin»), e o «in» se perdia; achado na conferência com o Corpus Thomisticum
