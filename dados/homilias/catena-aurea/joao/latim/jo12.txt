@@ -260,8 +260,8 @@ Sed si exaltatus, inquit, fuero a terra; hoc est, cum exaltatus fuero; non enim 
 @evangelho
 Respondit ei turba: Nos audivimus ex lege quia Christus manet in aeternum: et quomodo tu dicis: Oportet exaltari Filium hominis? Et quis est iste Filius hominis? Dicit ergo eis Jesus: Adhuc modicum lumen in vobis est. Ambulate dum lucem habetis, ut non vos tenebrae comprehendant: et qui ambulat in tenebris, nescit quo vadat. Dum lucem habetis, credite in lucem, ut filii lucis sitis. Haec locutus est Jesus, et abiit, et abscondit se ab eis.
 
-@trecho Augustinus | ((tract. 62). Cum intellexissent Judaei quod Dominus de sua morte dixisset, proponunt ei quaestionem,)
-quomodo se diceret moriturum: unde dicitur: Respondit ei turba: Nos audivimus ex lege quia Christus manet in aeternum: quomodo tu dicis, Oportet exaltari Filium hominis? Memoriter tenuerunt quod Dominus assidue dicebat se esse Filium hominis; nam hoc loco dixit, Si exaltatus fuerit Filius hominis; sed superius dixerat: Venit hora ut clarificetur Filius hominis. Hoc ergo in animis retinentes, inquiunt: Si Christus manet in aeternum, quomodo exaltabitur a terra; idest, quomodo crucis passione morietur?
+@trecho Augustinus | (tract. 62).
+Cum intellexissent Judaei quod Dominus de sua morte dixisset, proponunt ei quaestionem, quomodo se diceret moriturum: unde dicitur: Respondit ei turba: Nos audivimus ex lege quia Christus manet in aeternum: quomodo tu dicis, Oportet exaltari Filium hominis? Memoriter tenuerunt quod Dominus assidue dicebat se esse Filium hominis; nam hoc loco dixit, Si exaltatus fuerit Filius hominis; sed superius dixerat: Venit hora ut clarificetur Filius hominis. Hoc ergo in animis retinentes, inquiunt: Si Christus manet in aeternum, quomodo exaltabitur a terra; idest, quomodo crucis passione morietur?
 
 @trecho Chrysostomus | (hom. 67).
 Hinc est videre quoniam multa eorum quae parabolice dicebantur, intelligebant: quia enim praevenit de morte disputans, audientes hic exaltationem, suspicati sunt hoc.
