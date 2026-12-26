@@ -1198,7 +1198,7 @@ l304:710:2867	12	imagem
 l304:883:3038	11	imagem	
 l304:427:3945	11	imagem	
 l304:1554:2884	cum	imagem	
-l305:826:1478	cum	imagem	
+l305:826:1478	=cum	imagem	Parma imprime «cum»; a leitura é «eum» («Dicit ad eum Nicodemus», Jo 3,4); achado na conferência com o Corpus Thomisticum
 l305:1696:2091	30	imagem	o 3 de Parma tem o alto reto e nenhuma haste
 l305:1613:2708	=?	imagem	o OCR leu o ponto de interrogação como «2»
 l306:2156:422	12	imagem	
@@ -1216,7 +1216,7 @@ l307:2190:1252	3	imagem	o 3 de Parma tem o alto reto e nenhuma haste
 l307:2086:1763	26	imagem	
 l307:1517:1762	5	imagem	o 5 de Parma tem a haste
 l307:2515:2217	32	imagem	
-l308:1229:1080	cum	imagem	
+l308:1229:1080	=cum,	imagem	Parma imprime «cum»; a leitura é «eum» («omnis qui credit in eum», Jo 3,15); achado na conferência com o Corpus Thomisticum
 l308:998:3117	6	imagem	
 l308:2074:1976	27	imagem	
 l308:1963:2831	3	imagem	o 3 de Parma tem o alto reto e nenhuma haste
@@ -1718,7 +1718,7 @@ l315:2304:1083	Hora	imagem
 l315:2491:1142	incusaret	imagem	
 l315:1866:1253	prohibuerit	imagem	
 l315:1419:1366	fessus	imagem	
-l315:1784:1422	fidelitatem	imagem	
+l315:1784:1422	=fidelitatem	imagem	Parma imprime «fidelitatem»; a leitura é «infidelitatem» («reliquit Judaeam, idest infidelitatem eorum qui eum reprobaverunt»); achado na conferência com o Corpus Thomisticum
 l315:2404:1992	15	imagem	o 5 de Parma tem a haste
 l315:1432:2788	Admoneor	imagem	
 l315:1432:2674	65	imagem	o 5 de Parma tem a haste
@@ -1912,7 +1912,7 @@ l324:866:3208	Galilaeum	imagem
 l324:755:3777	attrahat	imagem	
 l324:572:3890	initiatam	imagem	
 l324:985:3606	34	imagem	o 3 de Parma tem o alto reto e nenhuma haste
-l324:1751:373	convitantium	imagem	
+l324:1751:373	=convitantium,	imagem	Parma imprime «convitantium»; a leitura é «convivantium» («plena domus erat turbis convivantium»); achado na conferência com o Corpus Thomisticum
 l324:2138:719	augeret	imagem	
 l324:1595:1570	aut	imagem	
 l324:1691:1561	quia	imagem	
@@ -10294,3 +10294,36 @@ l302:2554:2646	=Ecclesiae	imagem	como na imagem; o OCR perdeu o «e» final; ach
 l303:1227:967	=quadragintasex	imagem	Parma imprime «quadragintasex», junto («qua-|dragintasex»); a leitura é «quadraginta sex»; achado na conferência com o Corpus Thomisticum
 l303:960:1410	=sui.	imagem	como na imagem; o OCR leu «su.»; achado na conferência com o Corpus Thomisticum
 l299:2093:3017	=cum	imagem	Parma imprime «cum»; a leitura é «eum» («et tentationem Christi dicit eum iisse in Galilaeam»); achado na conferência com o Corpus Thomisticum
+l305:228:1691	=verba ista	imagem	como na imagem; o OCR juntou as duas palavras («verbaista»), e «ista» se perdia; achado na conferência com o Corpus Thomisticum
+l307:132:3301	=in	imagem	como na imagem; o «in» itálico, que o OCR leu «im»; achado na conferência com o Corpus Thomisticum
+l307:845:3869	=mente	imagem	Parma imprime «mente»; a leitura é «monte» («homo nudus de monte ad convallia descendat»); achado na conferência com o Corpus Thomisticum
+l307:2071:1366	=caeli,	imagem	Parma imprime «in caeli»; a leitura é «in caelis» («conversabatur in caelis», como na citação de Fl 3,20 logo antes); o OCR lera «coeli»; achado na conferência com o Corpus Thomisticum
+l308:1179:2321	=vitam;	imagem	como na imagem; Parma imprime «habeat vitam;», sem o «aeternam» que a Vulgata traz em Jo 3,15; achado na conferência com o Corpus Thomisticum
+l309:1902:3559	=tua: si	imagem	como na imagem; o OCR juntou as duas palavras («tua:si»), e «si» se perdia; achado na conferência com o Corpus Thomisticum
+l310:900:3681	=ae	imagem	Parma imprime «ae»; a leitura é «ac» («pro voluntate lectorum ac regionum varietate»); achado na conferência com o Corpus Thomisticum
+l311:459:1641	=Cui	imagem	como na imagem; o OCR leu «Cu?»; achado na conferência com o Corpus Thomisticum
+l313:357:232	=praeparatus	imagem	como na imagem; o OCR leu «praeparatas»; achado na conferência com o Corpus Thomisticum
+l305:1879:331	=enim.	imagem	Parma imprime «enim.» (o sinal sai como ponto, sem cauda); a leitura é «enim,» («aqua enim, quae visibilis est»); achado na conferência com o Corpus Thomisticum
+l315:2429:2790	=infirmas	imagem	Parma imprime «infirmas»; a leitura é «infimas» («mundi hujus infimas partes, idest terrenas»); achado na conferência com o Corpus Thomisticum
+l316:2719:322	=et	imagem	como na imagem; o «et» itálico, que o OCR leu «ei»; achado na conferência com o Corpus Thomisticum
+l316:1675:432	=mihi,	imagem	como na imagem; Parma imprime «Da mihi, tu forsitan», sem o «bibere» que a Vulgata traz em Jo 4,10; achado na conferência com o Corpus Thomisticum
+l316:1581:489	=tibi	imagem	como na imagem; palavra dividida no fim da linha («ti-|bi»), cuja primeira parte o OCR leu «&-»; achado na conferência com o Corpus Thomisticum
+l316:2475:3835	=filii	imagem	como na imagem; o OCR leu «fili»; achado na conferência com o Corpus Thomisticum
+l318:481:2537	=aut a	imagem	como na imagem; o OCR juntou as duas palavras («aut.a»), e «a» se perdia; achado na conferência com o Corpus Thomisticum
+l320:1693:3038	=Discant	imagem	como na imagem; o OCR leu «Dicunt»; achado na conferência com o Corpus Thomisticum
+l321:1069:620	=Ille	imagem	como na imagem; o «Ille» itálico, que o OCR leu «e»; achado na conferência com o Corpus Thomisticum
+l321:559:3519	=cum	imagem	como na imagem; o OCR leu «cur»; achado na conferência com o Corpus Thomisticum
+l322:2408:2757	=ferens	imagem	Parma imprime «ferens»; a leitura é «serens» («simul serens et metens», de Jo 4,36); achado na conferência com o Corpus Thomisticum
+l323:124:1374	=ut a	imagem	como na imagem; o OCR juntou as duas palavras («uta»), e «a» se perdia; achado na conferência com o Corpus Thomisticum
+l324:527:3264	=festare	imagem	Parma imprime «festare»; a leitura é «restare» («transmigrantem, restare Hierosolymis»); achado na conferência com o Corpus Thomisticum
+l324:2657:2125	=adveniret	imagem	como na imagem; palavra dividida no fim da linha («adve-|niret»), que o OCR leu «advenire»; achado na conferência com o Corpus Thomisticum
+l325:1054:1165	=ei	imagem	Parma imprime «ei»; a leitura é «et» («adhuc imperfectus erat, et nondum noverat»); achado na conferência com o Corpus Thomisticum
+l325:1252:1270	=addicis:	imagem	Parma imprime «addicis» («ad-|dicis»); a leitura é «addiscit» («hoc addiscit: sequitur enim»); achado na conferência com o Corpus Thomisticum
+l325:1129:1327	=sermonis	imagem	Parma imprime «sermonis»; a leitura é «sermoni» («Credidit homo sermoni», Jo 4,50); achado na conferência com o Corpus Thomisticum
+l325:149:1382	=quem dixit	imagem	como na imagem; o OCR juntou as duas palavras («quem.dixit»), e «dixit» se perdia; achado na conferência com o Corpus Thomisticum
+l325:153:2583	=ei	imagem	como na imagem; o «ei» itálico, que o OCR leu «et»; achado na conferência com o Corpus Thomisticum
+l325:1452:2237	=descendentem; sic	imagem	como na imagem; o OCR juntou as duas palavras («descendentem;sie»), e «sic» se perdia; achado na conferência com o Corpus Thomisticum
+l325:2518:2231	=Christi in	imagem	como na imagem; o OCR juntou as duas palavras («Christiin»), e «in» se perdia; achado na conferência com o Corpus Thomisticum
+l314:2167:1435	=Jesus.	imagem	Parma imprime «Jesus.» com ponto; a leitura é «Jesus,» («quem dixit ei Jesus, et ibat», Jo 4,50); achado na conferência com o Corpus Thomisticum
+l316:2323:669	=poscere.	imagem	Parma imprime «poscere.» com ponto; a leitura é «poscere,» («jubet Pater poscere, ut det illi»); achado na conferência com o Corpus Thomisticum
+l317:2580:339	=ut.	imagem	Parma imprime «ut.» com ponto; a leitura é «ut» («servo suo Eliae ut per dies quadraginta»); achado na conferência com o Corpus Thomisticum
