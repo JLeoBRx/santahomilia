@@ -5,7 +5,7 @@
 Haec cum dixisset Jesus, egressus est cum discipulis suis trans torrentem Cedron, ubi erat hortus, in quem introivit ipse et discipuli ejus. Sciebat autem et Judas, qui tradebat eum, locum: quia frequenter Jesus convenerat illuc cum discipulis suis.
 
 @trecho Augustinus | (tr. 112).
-Terminato sermone quem post coenam Dominus ad discipulos habuit, adjuncta oratione quam dixerat ad Patrem, ejus passionem Joannes Evangelista sic exorsus est: Hiec cum dixisset Jesus, egressus est cum discipulis suis trans torrentem Cedron, ubi? erat hortus, in quem introivit ipse, et discipuli ejus. Non autem continuo hoc factum est cum ejus illa finita esset oratio; sed alia quaedam sunt interposita, quae ab isto praetermissa, apud alios Evangelistas leguntur.
+Terminato sermone quem post coenam Dominus ad discipulos habuit, adjuncta oratione quam dixerat ad Patrem, ejus passionem Joannes Evangelista sic exorsus est: Haec cum dixisset Jesus, egressus est cum discipulis suis trans torrentem Cedron, ubi? erat hortus, in quem introivit ipse, et discipuli ejus. Non autem continuo hoc factum est cum ejus illa finita esset oratio; sed alia quaedam sunt interposita, quae ab isto praetermissa, apud alios Evangelistas leguntur.
 
 @trecho Augustinus | de concor. Evang. (lib. 3, cap. 5).
 Facta est enim contentio inter eos, quis eorum videretur esse major, sicut Lucas commemorat, cap. 23. Dixit etiam ipse Petro, sicut ipse Lucas subjungit ibid.: «Ecce satanas expetivit vos, ut cribraret sicut triticum,» et cetera quae ibi sequuntur. Et hymno dicto (sicut Matthaeus cap. 26 et Marcus «cap. 14 commemorant) exierunt in montem Oliveti.» Contexit ergo narrationem Matthaeus, et dixit: «Tunc venit Jesus cum illis in villam quae dicitur Gethsemani.» Iste locus est quem commemorat hic Joannes: ubi erat hortus, in quem introivit ipse, et discipuli ejus.
@@ -36,7 +36,7 @@ Noverat etiam Judas Dominum festo tempore consuevisse semper docere discipulos a
 Judas ergo cum accepisset cohortem, et a pontificibus et Pharisaeis ministros, venit illuc cum laternis et facibus et armis. Jesus itaque sciens omnia quae ventura erant super eum, processit, et dixit ad eos, Quem quaeritis? Responderunt ei, Jesum Nazarenum. Dicit eis Jesus, Ego sum. Stabat autem et Judas, qui tradebat eum, cum ipsis Ut ergo dixit eis, Ego sum, abierunt retrorsum, et ceciderunt in terram. Iterum ergo interrogavit eos, Quem quaeritis? Illi autem dixerunt, Jesum Nazarenum. Respondit Jesus: Dixi vobis quia ego sum. Si ergo me quaeritis, sinite hos abire. Ut impleretur sermo quem dixit: Quia quos dedisti mihi, non perdidi ex eis quemquam.
 
 @trecho Glossa
-Ostenderat Evangelista quomodo Judas ad locum ubi Christum erat, pervenire potuerit, nunc ostendit quomodo illuc pervenit, dicens: Judas ergo cum accepisse! cohortes, et a pontificibus et pharisaeis ministros, venit illuc cum laternis et facibus et armis.
+Ostenderat Evangelista quomodo Judas ad locum ubi Christum erat, pervenire potuerit, nunc ostendit quomodo illuc pervenit, dicens: Judas ergo cum accepisset cohortem, et a pontificibus et pharisaeis ministros, venit illuc cum laternis et facibus et armis.
 
 @trecho Augustinus | (tract. 112).
 Cohors non Judaeorum, sed militum fuit. A praeside itaque intelligatur accepta, tamquam ad tenendum reum servato ordine legitimae potestatis, ut nullus tenentibus auderet obsistere; quamquam et manus tanta fuerat congregata, et sic armata veniebat, ut vel terreret, vel etiam repugnaret, si quisquam Christum defendere auderet.
@@ -94,7 +94,7 @@ Sed qualiter qui jussus erat non alapam dare, homicida fit? Quia maxime non se u
 Solus autem hic Evangelista etiam nomen servi hujus expressit, cum dixit: Erat autem nomen servo Malchus: sicut Lucas solus quod ejus auriculam Dominus tetigerit, et sanaverit eum.
 
 @trecho Chrysostomus | (ut supra).
-Tunc enim miraculum fecit, et erudiens nos, quoniam eis qui male faciunt benefacere oportet, et virtutem revelans suam. Nomen autem propterea posuit Evangelista, ut his qui tunc legerent, liceret quaerere si vere factum sit. Servum autem eum summi pontificis dicit: quia magnum est quod factum est, non solum quia curavit, sed quia curavit qui super eum venerat, et paulo post alapam daturus erat.
+Tunc enim miraculum fecit, et erudiens nos, quoniam eis qui male faciunt benefacere oportet, et virtutem revelans suam. Nomen autem propterea posuit Evangelista, ut his qui tunc legerent, liceret quaerere si vere factum sit. Servum autem eum summi pontificis dicit: quia magnum est quod factum est, non solum quia curavit, sed quia curavit eum qui super eum venerat, et paulo post alapam daturus erat.
 
 @trecho Augustinus | (tract. eodem).
 Malchus autem interpretatur regnaturus Quid ergo auris pro Domino amputata et a Domino sanata significat, nisi auditum amputata vetustate renovatum, ut sit in novitate spiritus, et non in vetustate litterae quod cui praestitum fuerit a Christo, quis dubitet regnaturum esse cum Christo? Quod autem servus inventus est, et hoc ad illam pertinet vetustatem, quae in servitutem generat; sed cum accessit sanitas, figurata est et libertas.
@@ -103,7 +103,7 @@ Malchus autem interpretatur regnaturus Quid ergo auris pro Domino amputata et a 
 Vel caesio auris dexterae servi principis sacerdotum signum erat surditatis eorum, quae praecipue in principibus sacerdotum inoleverat; quod autem denuo restituta sit auris, significat ultimam reparationem intellectus in Israeliticis veniente Elia.
 
 @trecho Augustinus | (ubi supra)
-Faetum autem Petri Dominus improbavit, et progredi ultra prohibuit: unde sequitur: Dixit ergo Jesus Petro: Mitte gladium tuum in vaginam. Etenim ille ad patientiam commonendus fuit, et hoc ad intelligentiam conscribendum.
+Factum autem Petri Dominus improbavit, et progredi ultra prohibuit: unde sequitur: Dixit ergo Jesus Petro: Mitte gladium tuum in vaginam. Etenim ille ad patientiam commonendus fuit, et hoc ad intelligentiam conscribendum.
 
 @trecho Chrysostomus | (hom. 82).
 Non solum autem minis eum cohibuit, ut Matthaeus refert; sed et aliter consolatur eum, dicens: Calicem quem dedit mihi Pater, non vis ut bibam illum? ostendens quoniam non illorum virtutis quae fiebant erant, sed suae concessionis; et quod non est Deo contrarius, sed obediens usque ad mortem.
@@ -122,9 +122,9 @@ Cohors autem et tribunus et ministri Judaeorum comprehenderunt Jesum, et ligaver
 Peractis cunctis quae sufficienter se habebant ad prohibendum Judaeos, cum illi hoc nequaquam discernerent, tunc duci se permisit: unde dicitur: Cohors ergo et tribunus et ministri Judaeorum comprehenderunt Jesum.
 
 @trecho Augustinus | (tract. 112).
-Comprehenderunt ad quem non accesserunt: nec audierunt illud, «Accedite ad eum et illuminamini:» Psal. 33. Si enim sic accederent, non eum manibus occidendum, sed recipiendum corde comprehenderent. Nunc autem quando eum illo modo comprehenderunt, ab eo longius recesserunt. Sequitur: Et ligaverunt cum;
+Comprehenderunt ad quem non accesserunt: nec audierunt illud, «Accedite ad eum et illuminamini:» Psal. 33. Si enim sic accederent, non eum manibus occidendum, sed recipiendum corde comprehenderent. Nunc autem quando eum illo modo comprehenderunt, ab eo longius recesserunt. Sequitur: Et ligaverunt eum;
 
-quo solvi potius velle debuerunt: et erant forte in eis qui postea liberati ab eo, dixerunt: «Dirupisti vincula mea:» Psalm. 115. Postea vero quam persecutores tradente Juda Dominum ligaverunt, ut intelligatur Judas non laudabilis utilitate traditionis hujus, sed sceleris voluntate damnabilis, subditur: Et adduxerunt eum ad Annam primum.
+a quo solvi potius velle debuerunt: et erant forte in eis qui postea liberati ab eo, dixerunt: «Dirupisti vincula mea:» Psalm. 115. Postea vero quam persecutores tradente Juda Dominum ligaverunt, ut intelligatur Judas non laudabilis utilitate traditionis hujus, sed sceleris voluntate damnabilis, subditur: Et adduxerunt eum ad Annam primum.
 
 @trecho Chrysostomus | (hom. 82).
 Prae delectatione enim gloriabantur in his quae fiebant, quasi trophaeum statuentes.
@@ -164,7 +164,7 @@ Foris stabat qui negaturus erat Dominum, nec erat in Christo qui Christum confit
 Sed quoniam et Petrus intrasset utique domum, si ei concessum esset, indicavit subdens: Exivit ergo discipulus alius, qui erat notus pontifici, et dixit ostiariae, et introduxit Petrum. Ideo autem ipse eum non introduxit, quia Christo adhaerebat, et sequebatur eum. Sequitur: Dixit ergo ancilla ostiaria: Numquid et tu ex discipulis es hominis istius? Dicit ille, Non sum. Quid dicis o Petre? Nonne prius dixisti, Matth. 26: «Et si oportuerit, animam meam pro te ponam?» Quid ergo factum est, quoniam nec ostiariae fers interrogationem? Non erat miles qui interrogabat, sed ostiaria vilis; neque dixit, Seductoris discipulus es, sed hominis illius; quod miserentis erat. Dicit autem, Numquid et tu? quia Joannes intus erat.
 
 @trecho Augustinus | (tract. 113).
-Sed quid mirum si Deus vera praedixit, homo autem falsa praesumpsit? Sane in ista quae jam coepta est negatione Petri debemus advertere, non solum ab eo negari Christum qui dicit eum non esse Christum, sed ab illo etiam qui negat se esse Christianum. Dominus enim non ait Petro, Discipulum meum te negabis; «sed me negabis:» Luc. 22. Negavit ergo ipsum cum se negavit esse discipulum. Quid autem aliud isto modo quam se negavit esse Christianum? Quam multi postea, etiam pueri et puellae, potuerunt mortem pro Christi confessione contemnere, et regnum caelorum fortiter introire! quod tunc iste non potuit, qui claves regni ejus accepit. Ecce unde dictum est: Sinite hos abire: quia quos dedisti mihi, non perdidi ex cis quemquam. Utique enim Petrus, si negato Christo hinc iret, quid aliud quam periret?
+Sed quid mirum si Deus vera praedixit, homo autem falsa praesumpsit? Sane in ista quae jam coepta est negatione Petri debemus advertere, non solum ab eo negari Christum qui dicit eum non esse Christum, sed ab illo etiam qui negat se esse Christianum. Dominus enim non ait Petro, Discipulum meum te negabis; «sed me negabis:» Luc. 22. Negavit ergo ipsum cum se negavit esse discipulum. Quid autem aliud isto modo quam se negavit esse Christianum? Quam multi postea, etiam pueri et puellae, potuerunt mortem pro Christi confessione contemnere, et regnum caelorum fortiter introire! quod tunc iste non potuit, qui claves regni ejus accepit. Ecce unde dictum est: Sinite hos abire: quia quos dedisti mihi, non perdidi ex eis quemquam. Utique enim Petrus, si negato Christo hinc iret, quid aliud quam periret?
 
 @trecho Chrysostomus | in sermone de Petro et Elia.
 Idcirco autem divinae providentiae secretum permisit ut primus ipse laberetur Petrus, quo erga peccantes duriorem sententiam proprii casus intuitu temperaret. Petrus enim orbis terrarum doctor et magister peccavit, et veniam impetravit, ut haec indulgentiae norma et regula judicantibus praeberetur. Idcirco enim non Angelis arbitror commissam sacerdotii potestatem, ne cum ipsi minime peccarent, in peccatoribus sine misericordia vindicarent. Homo passibilis supra homines ordinatur, ut dum ipse in aliis suas recolit passiones, mitem apud eos se praebeat et benignum.
@@ -273,13 +273,13 @@ Praetorium enim dicitur sedes praetoris; praetores vero dicuntur praefecti, sive
 Aut igitur aliqua urgente causa de domo Annae, quo ad audiendum ambo convenerant, Caiphas perrexerat ad praetorium Praesidis, et socero suo Jesum reliquerat audiendum; aut in domo Caiphae praetorium Pilatus acceperat, et tanta domus erat ut seorsum habitantem dominum suum, seorsum judicem ferret.
 
 @trecho Augustinus | de cons. Evang. (lib. 3 cap. 7).
-Tamen ad ipsum Caipham ab initio ducebatur, ad quem in extremo perductus est, sed quia jam tamquam convicium reum adducebant, Caiphae autem antea visum fuerat ut Jesus moreretur, nulla mora interposita est quin occidendus Pilato traderetur.
+Tamen ad ipsum Caipham ab initio ducebatur, ad quem in extremo perductus est, sed quia jam tamquam convictum reum adducebant, Caiphae autem antea visum fuerat ut Jesus moreretur, nulla mora interposita est quin occidendus Pilato traderetur.
 
 @ligacao
 Sequitur: Erat autem mane.
 
 @trecho Chrysostomus | (hom. 82).
-Antequam gallus cantaret, ad Caipham ducitur; mane vero ad Pilatum: per quae demonstrat Evangelista quoniam per totum intermedium noctis Caipha interrogatus in nullo redarguitur: et idcirco misit eum Pilato. Sed illa aliis dimittens enarranda, ipse quaesivit quod deinceps est: sequitur enim: Et ipsi non introierunt in praetorium.
+Antequam gallus cantaret, ad Caipham ducitur; mane vero ad Pilatum: per quae demonstrat Evangelista quoniam per totum intermedium noctis a Caipha interrogatus in nullo redarguitur: et idcirco misit eum Pilato. Sed illa aliis dimittens enarranda, ipse quaesivit quod deinceps est: sequitur enim: Et ipsi non introierunt in praetorium.
 
 @trecho Augustinus | (tract. 114).
 Hoc est in eam partem domus quam Pilatus tenebat, si ipsa erat domus Caiphae. Cur autem non introierunt, exponit subdens: Ut non contaminarentur, sed manducarent pascha.
@@ -321,13 +321,13 @@ Vel hoc dicit, quasi dicat: Vos qui legem habetis, scitis quid lex de talibus ju
 Sequitur: Dixerunt ergo Judaei: Nobis non licet interficere quemquam.
 
 @trecho Augustinus | (tract. 114).
-Sed nonne lex praecepit, ne malefactoribus, praesertim seductoribus adeo qualem istum putabant, parcant? Sed intelligendum est eos dixisse non sibi licere interficere quemquam propter festi dici sanctitatem quam celebrare jam coeperant. Ita ne omnem sensum nimia malitia perdidistis, ut ideo vos a sanguine innocentis impollutos esse credatis quia eum fundendum alteri traditis?
+Sed nonne lex praecepit, ne malefactoribus, praesertim seductoribus adeo qualem istum putabant, parcant? Sed intelligendum est eos dixisse non sibi licere interficere quemquam propter festi diei sanctitatem quam celebrare jam coeperant. Ita ne omnem sensum nimia malitia perdidistis, ut ideo vos a sanguine innocentis impollutos esse credatis quia eum fundendum alteri traditis?
 
 @trecho Chrysostomus | (homil. 82).
 Vel ideo ipsi eum non interfecerunt, quia multum de potestate eorum abscissum erat eis Romanis Regibus subjacentibus. Vel aliter. Quia dixerat eis, Secundum legem vestram interficite eum, volentes ostendere quod peccatum ejus non est Judaicum, dicunt, Non licet nobis: non enim secundum legem nostram peccavit; sed crimen ejus est publicum quia se regem dixit. Vel quia eum crucifigi cupiebant, ut etiam modo mortis eum diffament. Non autem licebat eis crucifigere. Sed quod alio modo interficiebant, monstrat Stephanus ab eis lapidatus: et ideo subditur: Ut sermo Jesu impleretur quem dixit significans qua morte esset moriturus: quoniam scilicet Judaeis crucifigere non licebat. Aut dicit hoc Evangelista, quoniam non ab eis solum, sed et a Gentibus debebat interfici.
 
 @trecho Augustinus | (tract. 114).
-Sic enim legimus apud Marcum, cap. 10, ubi ait: «Ecce ascendimus Hierosolymam, et Filius hominis tradetur principibus sacerdotum et scribis, et tradent eum Gentibus.» Pilatus autem Romanus erat, eumque in Judaeam Romani praesidem miserant. Ut ergo iste sermo Jesu impleretur, idest ut eum sibi traditum Gentes interficerent, noluerunt eum accipere, dicentes: Vobis non licet interficere quemquam.
+Sic enim legimus apud Marcum, cap. 10, ubi ait: «Ecce ascendimus Hierosolymam, et Filius hominis tradetur principibus sacerdotum et scribis, et tradent eum Gentibus.» Pilatus autem Romanus erat, eumque in Judaeam Romani praesidem miserant. Ut ergo iste sermo Jesu impleretur, idest ut eum sibi traditum Gentes interficerent, noluerunt eum accipere, dicentes: Nobis non licet interficere quemquam.
 
 @secao 10 | Vulgata Jo 18,33-38 | atual Jo 18,33-38 | Parma p. 436 (Evangelho), p. 442–443 (comentário)
 @evangelho
@@ -364,7 +364,7 @@ Abstulit a se suspicionem qua posset putari a semetipso dixisse, id se a Judaeis
 Reducit autem Pilatum non valde malum existentem, et vult ostendere quod non est homo nudus, sed Deus et Dei Filius: et quod formidaverat Pilatus, dissolvit tyrannidis suspicionem: unde sequitur: Respondit Jesus: Regnum meum non est de hoc mundo.
 
 @trecho Augustinus | (tract. 115).
-Hoc est quod bonus magister scire nos voluit. Sed prius nobis demonstranda fuerat vana hominum de regno ejus opinio, sive Gentium, sive Judaeorum, a quibus id Pilatus audierat; quasi propterea fuisset morte plectendus, quod illicitum affectaverit regnum: vel quoniam solent regnaturi invidere regnanti: et videlicet cavendum erat ne hujus regnum sive Romanis sive Judaeis esset adversum. Quod si interrogante Pilato continue respondisset, non etiam Judaeis, sed solis Gentibus hoc de se opinantibus respondisse videretur. Sed post responsionem Pilati, jam Judaeis et Gentibus opportunius aptiusque respondit; quasi dicat: Audite Judaei et Gentes, non impedio dominationem vestram in hoc mundo. Quid vultis amplius? Venite credendo ad regnum quod non est de hoc mundo. Quid est enim ejus regnum, nisi credentes in eum? quibus dicit: De hoc mundo non est quamvis eos esse vellet in mundo. Unde et hic non ait: Regnum meum non est in hoc mundo: sed non est de hoc mundo. De mundo enim est quidquid hominum a Deo quidem creatum, sed ex Adam vitiata stirpe generatum est factum est autem regnum non jam de mundo quidquid inde in Christo regeneratum est. Sic enim nos Deus eruit de potestate tenebrarum, et transtulit in regnum Filii caritatis suae.
+Hoc est quod bonus magister scire nos voluit. Sed prius nobis demonstranda fuerat vana hominum de regno ejus opinio, sive Gentium, sive Judaeorum, a quibus id Pilatus audierat; quasi propterea fuisset morte plectendus, quod illicitum affectaverit regnum: vel quoniam solent regnaturi invidere regnanti: et videlicet cavendum erat ne hujus regnum sive Romanis sive Judaeis esset adversum. Quod si interrogante Pilato continue respondisset, non etiam Judaeis, sed solis Gentibus hoc de se opinantibus respondisse videretur. Sed post responsionem Pilati, jam Judaeis et Gentibus opportunius aptiusque respondit; quasi dicat: Audite Judaei et Gentes, non impedio dominationem vestram in hoc mundo. Quid vultis amplius? Venite credendo ad regnum quod non est de hoc mundo. Quid est enim ejus regnum, nisi credentes in eum? quibus dicit: De hoc mundo non est; quamvis eos esse vellet in mundo. Unde et hic non ait: Regnum meum non est in hoc mundo: sed non est de hoc mundo. De mundo enim est quidquid hominum a Deo quidem creatum, sed ex Adam vitiata stirpe generatum est factum est autem regnum non jam de mundo quidquid inde in Christo regeneratum est. Sic enim nos Deus eruit de potestate tenebrarum, et transtulit in regnum Filii caritatis suae.
 
 @trecho Chrysostomus | (hom. 82).
 Vel hoc dicit, quoniam non tenet regnum ut hic reges tenent; sed quoniam desuper habet principatum, qui non est humanus, sed multo major et clarior: unde subdit: Si ex hoc mundo esset regnum meum, ministri mei utique decertarent ut non traderer Judaeis. Ostendit hic regni ejus quod apud nos est imbecillitatem, quoniam a ministris habet fortitudinem; superius vero regnum sufficiens est sibi ipsi, nullo indigens. Si igitur majus est illud regnum, volens captus est, seipsum tradens.

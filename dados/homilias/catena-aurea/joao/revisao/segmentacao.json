@@ -341,9 +341,9 @@
    "id": "S43",
    "capitulo": 18,
    "tipo": "juntar",
-   "antes": "intermedium noctis\n\n@ligacao\nCaipha interrogatus",
-   "depois": "intermedium noctis Caipha interrogatus",
-   "evidencia": "Parma p. 441, imagem 453: «per totum intermedium noctis» fecha a coluna e a frase continua na coluna seguinte com «Caipha interrogatus in nullo redarguitur»; não há ligação do compilador aqui."
+   "antes": "intermedium noctis\n\n@ligacao\na Caipha interrogatus",
+   "depois": "intermedium noctis a Caipha interrogatus",
+   "evidencia": "Parma p. 441, imagem 453: «per totum intermedium noctis» fecha a coluna e a frase continua na coluna seguinte com «Caipha interrogatus in nullo redarguitur»; não há ligação do compilador aqui. Na tarefa 1-04 o «a» de «a Caipha», que o OCR perdera no começo da coluna, voltou ao texto (vista na imagem), e «antes» e «depois» foram refeitos com ele."
   },
   {
    "id": "S44",
