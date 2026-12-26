@@ -96,6 +96,22 @@
    "antes": "Hoc est velle rapere et facere eum regem Chrysostomus (hom. 41). Vide autem",
    "depois": "Hoc est velle rapere et facere eum regem\n\n@trecho Chrysostomus | (hom. 41).\nVide autem",
    "evidencia": "Parma p. 330, imagem 342: «… rapere et facere eum regem (1) CHRYSOSTOMUS ( hom. 41 ). Vide autem», o nome em versalete depois da chamada de nota dos editores; Parma não imprime ponto depois de «regem», e por isso a ferramenta não abriu o trecho. O texto fica sem o ponto, como na imagem."
+  },
+  {
+   "id": "S13",
+   "capitulo": 7,
+   "tipo": "juntar",
+   "antes": "propter turbae\n\n@ligacao\nmultitudinem.",
+   "depois": "propter turbae multitudinem.",
+   "evidencia": "Parma p. 348, imagem 360: «Clamabat autem propter turbae multitu-» no fim da linha e «dinem. Theophylactus.» na linha seguinte; a palavra dividida abriu, na ferramenta, um parágrafo falso no meio da frase."
+  },
+  {
+   "id": "S14",
+   "capitulo": 7,
+   "tipo": "dividir",
+   "antes": "sabbato vacare a salute. Alcuinus. Propter tres enim",
+   "depois": "sabbato vacare a salute.\n\n@trecho Alcuinus\nPropter tres enim",
+   "evidencia": "Parma p. 345, imagem 357: «…sabbato vacare a salute. ALCUINUS.», o nome em versalete no meio da linha, colado ao ponto; o OCR juntou as duas palavras («salute.Alcuinus.»), e a ferramenta não abriu o trecho."
   }
  ]
 }

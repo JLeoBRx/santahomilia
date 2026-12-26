@@ -1,6 +1,6 @@
 {
  "segmentacao": {
-  "registradas": 12,
+  "registradas": 14,
   "aplicadas": [
    "S01",
    "S02",
@@ -13,7 +13,9 @@
    "S09",
    "S10",
    "S11",
-   "S12"
+   "S12",
+   "S13",
+   "S14"
   ]
  },
  "palavras_repostas": {
@@ -21,34 +23,34 @@
   "aplicadas": []
  },
  "estatisticas": {
-  "so_a_base": 1356,
-  "unanime": 147329,
-  "decisao": 3038,
-  "maioria": 32050,
-  "consenso_das_tres": 760,
-  "consenso_de_letras": 935,
-  "lexico": 5641,
+  "so_a_base": 1312,
+  "unanime": 147173,
+  "decisao": 3550,
+  "maioria": 32015,
+  "consenso_das_tres": 741,
+  "consenso_de_letras": 907,
+  "lexico": 5623,
   "autor": 2497,
-  "pontuacao": 5581,
+  "pontuacao": 5563,
   "frequencia": 78,
-  "duvida": 2665,
+  "duvida": 2452,
   "acrescentada": 4,
-  "erro_comum_de_parma": 227,
-  "virgula": 276,
+  "erro_comum_de_parma": 218,
+  "virgula": 274,
   "ponto_tirado": 12,
-  "ponto_da_abreviatura": 7,
-  "caixa_no_meio": 16,
+  "ponto_da_abreviatura": 6,
+  "caixa_no_meio": 15,
   "fecho_repetido": 2,
   "mare_marc": 1,
   "metade_tirada": 24,
   "tirada": 252
  },
  "decisoes": {
-  "registradas": 3038,
-  "aplicadas": 3038,
+  "registradas": 3550,
+  "aplicadas": 3550,
   "sem_lugar": []
  },
- "duvidas_pendentes": 5679,
+ "duvidas_pendentes": 5267,
  "divisao": {
   "0": {
    "avisos": [
@@ -165,7 +167,6 @@
   },
   "7": {
    "avisos": [
-    "seção 3: no comentário o OCR lê «9.»",
     "seção 4: no comentário o OCR lê «humile.»",
     "seção 5: no Evangelho o OCR lê «Dicebant»"
    ],

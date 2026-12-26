@@ -185,7 +185,7 @@ Sed ecce quem diximus Patri coaeternum, videntem Patrem, et videndo existentem, 
 
 @secao 4 | Vulgata Jo 5,21-23 | atual Jo 5,21-23 | Parma p. 314 (Evangelho), p. 320–321 (comentário)
 @evangelho
-Sicut enim Pater suscitat mortuos et vivificat, sic et Filius quos vult. vivificat. Neque enim Pater judicat quemquam; sed omne judicium dedit Filio, ut omnes honorificent Filium sicut honorificant Patrem. Qui non honorificat Filium, non honorificat Patrem qui misit illum.
+Sicut enim Pater suscitat mortuos et vivificat, sic et Filius quos vult vivificat. Neque enim Pater judicat quemquam; sed omne judicium dedit Filio, ut omnes honorificent Filium sicut honorificant Patrem. Qui non honorificat Filium, non honorificat Patrem qui misit illum.
 
 @trecho Augustinus | (tract. 21).
 Quia dixerat quod majora his opera Pater demonstraturus est Filio, quae sint majora prosequitur, et dicit: Sicut enim Pater suscitat mortuos et vivificat, sic et Filius quos vult vivificat. Plane majora sunt ista: valde enim plus est ut resurgat mortuus quam ut convalescat aegrotus. Non autem sic hoc intelligamus ut alios a Patre suscitari, alios Filio aestimemus; sed eosdem quos Pater suscitat et vivificat, ipsos et Filius suscitat et vivificat. Et ne quis diceret, Suscitat Pater mortuos per Filium, ille tamquam potens, iste tamquam ex aliena potestate, tamquam minister facit aliquid; potestatem Filii signavit dicens: Filius quos vult vivificat. Tenete hic non solum potestatem Filii, verum etiam et voluntatem. Eadem enim Patris et Filii potestas est, et voluntas: non enim vult Pater aliud quam Filius; sed sicut illis una substantia, sic una voluntas est.
@@ -247,7 +247,7 @@ Amen dico vobis, quia venit hora, et nunc est, quando mortui audient vocem Filii
 Posset aliquis dicere: Ex Patre aliquis vivificatur cui credit. Quid tu? Non vivificas? Vide quia et Filius quos vult vivificat: unde dicit: Amen amen dico vobis, quia venit hora, et nunc est, quando mortui audient vocem Filii Dei, et qui audierint vivent.
 
 @trecho Chrysostomus | (homil. 38).
-Cum autem dicat, Venit hora. ne forte longum suspiceris tempus, addidit, Et nunc est. Sicut enim in resurrectione futura vocem audientes praecipientem suscitabimur, ita et nunc fit.
+Cum autem dicat, Venit hora, ne forte longum suspiceris tempus, addidit, Et nunc est. Sicut enim in resurrectione futura vocem audientes praecipientem suscitabimur, ita et nunc fit.
 
 @trecho Theophylactus
 Hoc enim dixit pro his quos a mortuis suscitaturus fuit, scilicet filia Archisynagogi, filio viduae et Lazaro.
@@ -343,7 +343,7 @@ Noverat enim ipse verum esse de se testimonium suum; sed propter infirmos et pro
 Vel aliter. Quia Christus Deus erat et homo, utriusque naturae proprietatem ostendit: aliquando loquens secundum hoc quod ex hominibus assumpsit: aliquando secundum majestatem divinitatis. Quod ergo ait, Si testimonium perhibeo de me ipso, testimonium meum non est verum, ex parte humanitatis est accipiendum: et est sensus: ego homo de me perhibeo testimonium, scilicet absque Deo, testimonium meum non est verum: unde sequitur: Alius est qui testimonium perhibet de me. Pater enim testimonium perhibet de Christo, quia in baptismo vox Patris audita est, et in monte transfigurato Christo. Sequitur: Et scio quia verum est testimonium ejus. Deus enim veritas est: ergo testimonium veritatis quid aliud potest esse quam verum?
 
 @trecho Chrysostomus | (hom. 39).
-Sed secundum priorem intellectum. possent illi dicere: Si non est verum testimonium tuum, quomodo dicis, Quoniam novi quod est verum testimonium Joannis? unde ad eorum suspicionem respondet dicens: Vos misistis ad Joannem, et testimonium perhibuit veritati quasi dicat: Non misissetis ad Joannem, si eum dignum fide non opinaremini. Et, quod utique majus est, non miserunt ad eum interrogandum de Christo, sed de seipso. Qui enim missi sunt, non dixerunt: Quid dicis de Christo; sed Tu quis es?.... Quid dicis de teipso? supra 1. Ita magnam de homine admirationem habebant.
+Sed secundum priorem intellectum possent illi dicere: Si non est verum testimonium tuum, quomodo dicis, Quoniam novi quod est verum testimonium Joannis? unde ad eorum suspicionem respondet dicens: Vos misistis ad Joannem, et testimonium perhibuit veritati quasi dicat: Non misissetis ad Joannem, si eum dignum fide non opinaremini. Et, quod utique majus est, non miserunt ad eum interrogandum de Christo, sed de seipso. Qui enim missi sunt, non dixerunt: Quid dicis de Christo; sed Tu quis es?.... Quid dicis de teipso? supra 1. Ita magnam de homine admirationem habebant.
 
 @trecho Alcuinus
 Ille autem testimonium perhibuit, non sibi, sed veritati; sicut amicus veritatis veritati Christo testimonium perhibuit. Non autem Dominus refellit testimonium Joannis, quod vere necessarium fuit; sed ostendit non ita debere homines in Joannem intendere ut jam non putent solum Christum sibi esse necessarium: unde subdit: Ego autem non ab homine testimonium accepi.
