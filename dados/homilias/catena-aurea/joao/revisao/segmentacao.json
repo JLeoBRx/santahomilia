@@ -144,6 +144,30 @@
    "antes": "in his qui\n\nse Dei filios",
    "depois": "in his qui se Dei filios",
    "evidencia": "Parma p. 360, imagem 372: «… Dei Filius in his qui» no fim da linha e «se Dei filios confitentes» na seguinte, sem recuo; o OCR perdeu o «se» do começo da linha (reposto pela decisão na imagem), e a ferramenta tomou a linha por parágrafo novo."
+  },
+  {
+   "id": "S19",
+   "capitulo": 10,
+   "tipo": "juntar",
+   "antes": "nisi qui «surgens\n\na mortuis",
+   "depois": "nisi qui «surgens a mortuis",
+   "evidencia": "Parma p. 371, imagem 383: «… nisi qui « surgens» no fim da linha e «« a mortuis jam non moritur » Rom. 6» na seguinte, sem recuo (as aspas do começo da linha só continuam a citação); o OCR perdeu o «a» do começo da linha (reposto pela decisão na imagem), e a ferramenta tomou a linha por parágrafo novo."
+  },
+  {
+   "id": "S20",
+   "capitulo": 10,
+   "tipo": "juntar",
+   "antes": "criminis, quod\n\nse Deum,",
+   "depois": "criminis, quod se Deum,",
+   "evidencia": "Parma p. 377, imagem 389: «… jam ergo non est criminis, quod» no fim da linha e «se Deum, cum homo sit, faciat» na seguinte, sem recuo; o OCR perdeu o «se» do começo da linha (reposto pela decisão na imagem), e a ferramenta tomou a linha por parágrafo novo."
+  },
+  {
+   "id": "S21",
+   "capitulo": 10,
+   "tipo": "dividir",
+   "antes": "et vocem ejus audivit Augustinus (ubi supra). Sed et quis",
+   "depois": "et vocem ejus audivit\n\n@trecho Augustinus | (ubi supra).\nSed et quis",
+   "evidencia": "Parma p. 371, imagem 383: «… et vocem ejus audivit» no fim da linha e «AUGUSTINUS ( ubi supra ). Sed et quis alius» no começo da seguinte, o nome em versalete; Parma não imprime ponto depois de «audivit», e por isso a ferramenta não abriu o trecho."
   }
  ]
 }
