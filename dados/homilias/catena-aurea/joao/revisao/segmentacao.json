@@ -112,6 +112,38 @@
    "antes": "sabbato vacare a salute. Alcuinus. Propter tres enim",
    "depois": "sabbato vacare a salute.\n\n@trecho Alcuinus\nPropter tres enim",
    "evidencia": "Parma p. 345, imagem 357: «…sabbato vacare a salute. ALCUINUS.», o nome em versalete no meio da linha, colado ao ponto; o OCR juntou as duas palavras («salute.Alcuinus.»), e a ferramenta não abriu o trecho."
+  },
+  {
+   "id": "S15",
+   "capitulo": 8,
+   "tipo": "juntar",
+   "antes": "esse Filium, nisi\n\n@ligacao\nPatris testimonium assumpsisset.",
+   "depois": "esse Filium, nisi Patris testimonium assumpsisset.",
+   "evidencia": "Parma p. 353, imagem 365: «aestimabant dignum fide esse Filium, nisi Patris» numa linha só; a ferramenta abriu, no meio da frase, um parágrafo de ligação falso."
+  },
+  {
+   "id": "S16",
+   "capitulo": 8,
+   "tipo": "juntar",
+   "antes": "eris liber,\n\nsi fueris servus justitiae.",
+   "depois": "eris liber, si fueris servus justitiae.",
+   "evidencia": "Parma p. 358, imagem 370: «… eris liber,» no fim da linha e «si fueris servus justitiae.» na linha seguinte, sem recuo; o OCR perdeu o «si» do começo da linha (reposto pela decisão na imagem), e a ferramenta tomou a linha por parágrafo novo."
+  },
+  {
+   "id": "S17",
+   "capitulo": 8,
+   "tipo": "juntar",
+   "antes": "qui nihil facit ex\n\n@ligacao\nse, producit eos",
+   "depois": "qui nihil facit ex se, producit eos",
+   "evidencia": "Parma p. 360, imagem 372: «… daemon, qui nihil facit ex» no fim da linha e «se, producit eos qui carnalibus usi (2) inhaerent» na seguinte, sem recuo; o OCR perdeu o «se,» do começo da linha (reposto pela decisão na imagem), e a ferramenta abriu um parágrafo de ligação falso."
+  },
+  {
+   "id": "S18",
+   "capitulo": 8,
+   "tipo": "juntar",
+   "antes": "in his qui\n\nse Dei filios",
+   "depois": "in his qui se Dei filios",
+   "evidencia": "Parma p. 360, imagem 372: «… Dei Filius in his qui» no fim da linha e «se Dei filios confitentes» na seguinte, sem recuo; o OCR perdeu o «se» do começo da linha (reposto pela decisão na imagem), e a ferramenta tomou a linha por parágrafo novo."
   }
  ]
 }

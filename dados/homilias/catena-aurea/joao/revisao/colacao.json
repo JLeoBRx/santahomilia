@@ -1,6 +1,6 @@
 {
  "segmentacao": {
-  "registradas": 14,
+  "registradas": 18,
   "aplicadas": [
    "S01",
    "S02",
@@ -15,7 +15,11 @@
    "S11",
    "S12",
    "S13",
-   "S14"
+   "S14",
+   "S15",
+   "S16",
+   "S17",
+   "S18"
   ]
  },
  "palavras_repostas": {
@@ -23,19 +27,19 @@
   "aplicadas": []
  },
  "estatisticas": {
-  "so_a_base": 1312,
-  "unanime": 147173,
-  "decisao": 3550,
-  "maioria": 32015,
-  "consenso_das_tres": 741,
-  "consenso_de_letras": 907,
-  "lexico": 5623,
-  "autor": 2497,
-  "pontuacao": 5563,
+  "so_a_base": 1267,
+  "unanime": 146998,
+  "decisao": 4230,
+  "maioria": 31934,
+  "consenso_das_tres": 703,
+  "consenso_de_letras": 852,
+  "lexico": 5604,
+  "autor": 2496,
+  "pontuacao": 5551,
   "frequencia": 78,
-  "duvida": 2452,
+  "duvida": 2171,
   "acrescentada": 4,
-  "erro_comum_de_parma": 218,
+  "erro_comum_de_parma": 190,
   "virgula": 274,
   "ponto_tirado": 12,
   "ponto_da_abreviatura": 6,
@@ -46,11 +50,11 @@
   "tirada": 252
  },
  "decisoes": {
-  "registradas": 3550,
-  "aplicadas": 3550,
+  "registradas": 4230,
+  "aplicadas": 4230,
   "sem_lugar": []
  },
- "duvidas_pendentes": 5267,
+ "duvidas_pendentes": 4654,
  "divisao": {
   "0": {
    "avisos": [
@@ -186,11 +190,9 @@
     "seção 4: no comentário o OCR lê «?»",
     "seção 6: no Evangelho o OCR lê «0.»",
     "seção 13: no Evangelho o OCR lê «15.»",
-    "seção 13: no comentário o OCR lê «15.»",
     "seção 14: no comentário o OCR lê «12.»"
    ],
    "conferencia": [
-    "seção 3: o Evangelho não acaba como Jo 8,18 («… qui misit me Pater. d»)",
     "seção 3: sem número correspondente em Vivès ou Turim",
     "seção 4: sem número correspondente em Vivès ou Turim",
     "seção 6: sem número correspondente em Vivès ou Turim",
