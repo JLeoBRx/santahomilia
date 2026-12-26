@@ -360,6 +360,22 @@
    "antes": "de qua quid esset interrogavit. Theophylactus. Pulchre autem",
    "depois": "de qua quid esset interrogavit.\n\n@trecho Theophylactus\nPulchre autem",
    "evidencia": "Parma p. 443, imagem 455: «… ipsa veritas fixerit de qua quid esset interrogavit. THEOPHYLACTUS. Pulchre autem Pilatus respondet», o nome em versalete; o OCR juntou o nome à palavra seguinte («THEOPHYLACTUS.Pulchre»), e a ferramenta não abriu o trecho."
+  },
+  {
+   "id": "S46",
+   "capitulo": 19,
+   "tipo": "dividir",
+   "antes": "rerum divinarum agnitio Chrysostomus (ut supra). Judaei autem",
+   "depois": "rerum divinarum agnitio\n\n@trecho Chrysostomus | (ut supra).\nJudaei autem",
+   "evidencia": "Parma p. 447, imagem 459: «… dum Judaeis est credita rerum divinarum agnitio CHRYSOSTOMUS (ut supra). Judaei autem crucifixo invidebant», o nome em versalete; Parma não imprime sinal antes do nome, e por isso a ferramenta não abriu o trecho."
+  },
+  {
+   "id": "S47",
+   "capitulo": 19,
+   "tipo": "dividir",
+   "antes": "quam concutere petras. Augustinus. Tamen et ipsa crux",
+   "depois": "quam concutere petras.\n\n@trecho Augustinus\nTamen et ipsa crux",
+   "evidencia": "Parma p. 447, imagem 459: «… non minus fuit quam concutere petras (1). AUGUSTINUS (2). Tamen et ipsa crux, si attendas», o nome em versalete, sem indicação de lugar; as chamadas das notas do editor saem do texto, e a ferramenta não abriu o trecho porque o nome vem só com o ponto."
   }
  ]
 }
