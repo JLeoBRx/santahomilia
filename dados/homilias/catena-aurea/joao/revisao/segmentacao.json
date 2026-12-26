@@ -264,6 +264,22 @@
    "antes": "@trecho Hilarius\n7 de Trin (ante fin.). Commovit",
    "depois": "@trecho Hilarius | 7 de Trin (ante fin.).\nCommovit",
    "evidencia": "Parma p. 406, imagem 418: «3. HILARIUS, 7 de Trin ( ante fin. ). Commovit Apostolum», o nome em versalete; Parma imprime vírgula depois do nome e «Trin» sem ponto, e por isso a ferramenta deixou a indicação fora da rubrica."
+  },
+  {
+   "id": "S34",
+   "capitulo": 15,
+   "tipo": "juntar",
+   "antes": "@trecho Augustinus\n8 de Trinit. (cap. 8 in finem). Ex una",
+   "depois": "@trecho Augustinus | 8 de Trinit. (cap. 8 in finem).\nEx una",
+   "evidencia": "Parma p. 416, imagem 428: «AUGUSTINUS, 8 de Trinit. ( cap. 8 in finem ). Ex una autem eademque caritate», o nome em versalete; Parma imprime vírgula depois do nome, e por isso a ferramenta deixou a indicação fora da rubrica."
+  },
+  {
+   "id": "S35",
+   "capitulo": 15,
+   "tipo": "dividir",
+   "antes": "pariter acceperunt Gregorius (ut supra). Qui vero",
+   "depois": "pariter acceperunt\n\n@trecho Gregorius | (ut supra).\nQui vero",
+   "evidencia": "Parma p. 416, imagem 428: «… qualia de Domini mensa pariter acceperunt GREGORIUS ( ut supra ). Qui vero tranquillitatis», o nome em versalete; Parma não imprime ponto depois de «acceperunt», e por isso a ferramenta não abriu o trecho."
   }
  ]
 }
