@@ -10636,3 +10636,11 @@ l462:1761:1377	=O	imagem	como na imagem; o OCR leu o «O» como algarismo; achad
 l462:2593:3315	=futurus.	imagem	como na imagem; o texto votado lia «venturus.»; achado na conferência com o Corpus Thomisticum
 l463:1525:828	=sericis	imagem	como na imagem: «in sericis et auro textis», com o segundo «i» apagado na impressão; o OCR leu «series»; achado na conferência com o Corpus Thomisticum
 l463:1784:2076	=Ibi	imagem	como na imagem; o «I» itálico de «Ibi ergo», que o OCR não leu; achado na conferência com o Corpus Thomisticum
+l429:2414:3667	=persecutionem	imagem	palavra dividida no fim da linha («persecutio-», com hífen) e acabada na seguinte («nem»); o texto as deixava separadas; achado na conferência das palavras partidas ou juntadas, com o Corpus Thomisticum
+l429:1473:3734	∅	imagem	o «nem» de «persecutio-nem», que passa para a palavra da linha anterior; achado na conferência das palavras partidas ou juntadas, com o Corpus Thomisticum
+l442:2727:2288	=sine	imagem	palavra dividida no fim da linha («si-», com hífen) e acabada na seguinte («ne»); o texto as deixava separadas, «si ne»; achado na conferência das palavras partidas ou juntadas, com o Corpus Thomisticum
+l442:1595:2361	∅	imagem	o «ne» de «si-ne», que passa para a palavra da linha anterior; achado na conferência das palavras partidas ou juntadas, com o Corpus Thomisticum
+l463:1272:1062	=utcumque	imagem	palavra dividida no fim da linha («ut-», com hífen pequeno, visto na imagem ampliada duas vezes) e acabada na seguinte («cumque»); achado na conferência das palavras partidas ou juntadas, com o Corpus Thomisticum
+l463:148:1119	∅	imagem	o «cumque» de «ut-cumque», que passa para a palavra da linha anterior; achado na conferência das palavras partidas ou juntadas, com o Corpus Thomisticum
+l386:1039:3433	=Ac si	imagem	como na imagem: Parma imprime «Ac si», em duas palavras; o OCR as juntara; achado na conferência das palavras partidas ou juntadas, com o Corpus Thomisticum
+l456:2446:1825	=sit	imagem	Parma imprime «sit irent:», com um espaço no meio da palavra; a leitura é «sitirent» («et ulterius sanguinem non sitirent»); achado na conferência das palavras partidas ou juntadas, com o Corpus Thomisticum

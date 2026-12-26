@@ -184,7 +184,7 @@ describe('Catena Aurea, João, Etapa 1: tabela conferida e erros de Parma (1-04)
     const erros = fs.readFileSync(path.join(C, 'joao/revisao/erros-de-parma.tsv'), 'utf8').split('\n').filter((l) => l);
     assert.equal(erros[0], 'chave\tcapitulo\tpagina\tgrau\tparma\ta_traducao_le\tcontexto\tnota_da_decisao\tobservacao');
     const linhas = erros.slice(1).map((l) => l.split('\t'));
-    assert.equal(linhas.length, 209);
+    assert.equal(linhas.length, 210);
     const dec = new Map(fs.readFileSync(path.join(C, 'joao/revisao/decisoes.tsv'), 'utf8').split('\n')
       .filter((l) => l && !l.startsWith('#')).slice(1).map((l) => l.split('\t')).map((c) => [c[0], c[3]]));
     const so = (t) => t.replace(/\s+/g, ' ');
@@ -201,6 +201,22 @@ describe('Catena Aurea, João, Etapa 1: tabela conferida e erros de Parma (1-04)
     assert.deepEqual(fora, ['l402:782:3485', 'l405:203:3731', 'l447:1267:822']);
     // as omissões e repetições de Parma, com a leitura escrita à mão
     assert.equal(linhas.filter((c) => /^(omissão|repetição)/.test(c[8])).length, 9);
+  });
+
+  test('a conferência com o Corpus Thomisticum fica no projeto só como programa: as páginas e a saída ficam fora (D8)', () => {
+    const prog = fs.readFileSync(path.join(RAIZ, 'ferramentas/homilias/catena/conferir_corpus.py'), 'utf8');
+    assert.match(prog, /SAIDA = os\.path\.join\(L\.CACHE, 'corpus-saida'\)/);
+    assert.match(prog, /não podem ficar dentro do projeto \(D8\)/);
+    const achadas = [];
+    const andar = (d) => {
+      for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+        const p = path.join(d, e.name);
+        if (e.isDirectory()) andar(p);
+        else if (/^c(jo|mt|lc|mc)\d\d[a-z]?\.html$/.test(e.name) || /^ct\d\d\.json$/.test(e.name)) achadas.push(p);
+      }
+    };
+    for (const d of ['dados', 'ferramentas']) andar(path.join(RAIZ, d));
+    assert.deepEqual(achadas, []);
   });
 });
 

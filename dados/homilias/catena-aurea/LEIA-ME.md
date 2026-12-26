@@ -7,13 +7,14 @@ Marcos, como piloto, com aprovação do responsável em 23/12/2026.
 O segundo livro é João (decisão D7): a Etapa 0 (levantamento) foi autorizada
 pelo responsável em 25/12/2026 e está feita. Ele a avaliou e autorizou, no
 mesmo dia, a Etapa 1 (o texto latino), com o OCR novo de Parma no lugar de
-Turim, que não tem o volume de João; ela está em andamento. Os arquivos ficam
-em `joao/`.
+Turim, que não tem o volume de João. A Etapa 1 está feita e aguarda a
+avaliação do responsável; a Etapa 2 (tradução) depende de autorização. Os
+arquivos ficam em `joao/`.
 
 | Arquivo | O que é |
 |---|---|
 | [`ESTUDO-PRELIMINAR.md`](ESTUDO-PRELIMINAR.md) | o levantamento inicial: a obra, as fontes de domínio público, o tamanho, como entraria no site e as decisões propostas |
-| [`registro-editorial.json`](registro-editorial.json) | as decisões do responsável (D1 a D4), as etapas, as tarefas e as observações fora do escopo |
+| [`registro-editorial.json`](registro-editorial.json) | as decisões do responsável (D1 a D8), as etapas, as tarefas e as observações fora do escopo |
 | [`marcos/INVENTARIO-ETAPA0.md`](marcos/INVENTARIO-ETAPA0.md) | o inventário de Marcos (Etapa 0) e o plano proposto para a Etapa 1 |
 | [`marcos/secoes.json`](marcos/secoes.json) | a tabela das 105 seções de Marcos, com os versículos na Vulgata e na numeração atual; feita na Etapa 0 e confirmada pelo texto na Etapa 1 |
 | [`marcos/fontes/`](marcos/fontes/) | as fontes do texto latino (Etapa 1): a parte de Marcos dos OCRs do archive.org de Parma, Vivès e Turim, sem mudança, e o OCR novo das imagens de Parma, página por página; procedência e sha256 em `fontes.json` |
@@ -26,7 +27,11 @@ em `joao/`.
 | [`marcos/RELATORIO-ETAPA1.md`](marcos/RELATORIO-ETAPA1.md) | o relatório da Etapa 1: como o texto foi feito, o que o garante, os limites e a lista dos erros de impressão de Parma para a decisão do responsável |
 | [`marcos/RELATORIO-ETAPA2.md`](marcos/RELATORIO-ETAPA2.md) | o relatório da Etapa 2: como a tradução foi feita, o que a garante, o latim corrigido durante a tradução, a uniformização do fecho e os limites |
 | [`joao/INVENTARIO-ETAPA0.md`](joao/INVENTARIO-ETAPA0.md) | o inventário de João (Etapa 0) e o plano proposto para a Etapa 1 |
-| [`joao/secoes.json`](joao/secoes.json) | a tabela provisória das seções de João, com os versículos na Vulgata e na numeração atual; feita na Etapa 0, a conferir na Etapa 1 |
+| [`joao/secoes.json`](joao/secoes.json) | a tabela das 192 seções de João, com os versículos na Vulgata e na numeração atual; feita na Etapa 0, revista e conferida na imagem na Etapa 1 (a provisória fica em `joao/revisao/secoes-provisorias-etapa0.json`) |
+| [`joao/fontes/`](joao/fontes/) | as fontes do texto latino (Etapa 1): a parte de João dos OCRs do archive.org de Parma e Vivès, sem mudança, e o OCR novo das imagens de Parma, página por página; procedência e sha256 em `fontes.json` |
+| [`joao/latim/`](joao/latim/) | o texto latino de trabalho (Etapa 1): `jo00.txt` (prefácio) e `jo01.txt` a `jo21.txt`, com as seções, o Evangelho e os trechos com autor e indicação |
+| [`joao/revisao/`](joao/revisao/) | a revisão do texto latino: as decisões tomadas na imagem de Parma (`decisoes.tsv`), os 210 erros de impressão de Parma mantidos no texto, com a leitura que a tradução segue (`erros-de-parma.tsv`, decisão D5), as notas dos editores tiradas (`notas-tiradas.tsv`), as correções da divisão em trechos (`segmentacao.json`) e o relatório da colação (`colacao.json`) |
+| [`joao/RELATORIO-ETAPA1.md`](joao/RELATORIO-ETAPA1.md) | o relatório da Etapa 1 de João: como o texto foi feito, a conferência com o Corpus Thomisticum (D8), o que o garante, a tabela das seções, os erros de Parma e os limites |
 | [`indice.json`](indice.json) | o índice próprio que o site lê (Etapa 3, decisão D2), separado do índice das homilias: as seções com os autores e os dias, e os Evangelhos de Marcos do índice das leituras com as seções que leem ao menos um versículo deles. **Gerado:** não edite à mão; rode `node ferramentas/homilias/catena/indice_site.mjs gerar` (os testes falham se estiver desatualizado). O estado de cada livro (`previa` ou `publicada`) fica em `ESTADO`, no começo da ferramenta; Marcos está `publicada` |
 
 Situação: Etapas 0 e 1 concluídas. Os erros de impressão de Parma ficam no

@@ -67,12 +67,12 @@
  },
  "estatisticas": {
   "so_a_base": 901,
-  "unanime": 145027,
-  "decisao": 10631,
-  "maioria": 31074,
-  "consenso_das_tres": 291,
-  "consenso_de_letras": 325,
-  "lexico": 5315,
+  "unanime": 145023,
+  "decisao": 10639,
+  "maioria": 31073,
+  "consenso_das_tres": 289,
+  "consenso_de_letras": 323,
+  "lexico": 5314,
   "autor": 2476,
   "pontuacao": 5429,
   "frequencia": 74,
@@ -87,8 +87,8 @@
   "tirada": 252
  },
  "decisoes": {
-  "registradas": 10631,
-  "aplicadas": 10631,
+  "registradas": 10639,
+  "aplicadas": 10639,
   "sem_lugar": []
  },
  "duvidas_pendentes": 0,
@@ -7587,16 +7587,6 @@
    "texto": "suae",
    "outras": {
     "vives": "suse"
-   },
-   "regra": "maioria",
-   "capitulo": 17,
-   "pagina": 430
-  },
-  {
-   "chave": "l442:2727:2288",
-   "texto": "si",
-   "outras": {
-    "vives": "sine"
    },
    "regra": "maioria",
    "capitulo": 17,
