@@ -523,8 +523,8 @@ Vel aliter. Cum cibo et potu id appetant homines ut non esuriant neque sitiant; 
 @trecho Chrysostomus | (homil. 46).
 Vel aliter continuatur. Quia promiserat se manducantibus vitam aeternam; ut hoc confirmet, induxit: Qui manducat meam carnem et bibit meum sanguinem, in me manet et ego in illo.
 
-@trecho Augustinus | de verb.
-Domini (serm. 11). Multi quidem, qui vel corde ficto carnem illam manducant et sanguinem bibunt, vel cum manducaverint apostatae fiunt, numquid manent in Christo et Christus in eis? Sed est profecto quidam modus manducandi illam carnem et bibendi illum sanguinem, quo modo qui manducaverit et biberit, in Christo manet, et Christus in eo.
+@trecho Augustinus | de verb. Domini (serm. 11).
+Multi quidem, qui vel corde ficto carnem illam manducant et sanguinem bibunt, vel cum manducaverint apostatae fiunt, numquid manent in Christo et Christus in eis? Sed est profecto quidam modus manducandi illam carnem et bibendi illum sanguinem, quo modo qui manducaverit et biberit, in Christo manet, et Christus in eo.
 
 @trecho Augustinus | 21 de civit. Dei (capit. 27).
 Hoc est, illi qui non sacramento tenus tantum, sed revera corpus Christi manducant, et sanguinem bibunt.

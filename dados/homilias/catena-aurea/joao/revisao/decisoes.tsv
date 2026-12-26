@@ -1038,7 +1038,7 @@ l298:2516:3215	Hoc	imagem
 l298:2424:3613	excitaret	imagem	
 l299:504:285	mutabat	imagem	
 l299:995:905	Apostolus	imagem	
-l299:296:2274	aestas	imagem	
+l299:296:2274	=aestas	imagem	Parma imprime «aestas»; a leitura é «aetas» («nam prima aetas computatur ab Adam»); achado na conferência com o Corpus Thomisticum
 l299:736:2265	ab	imagem	
 l299:510:3011	sanctus	imagem	
 l299:211:3278	Graecis	imagem	
@@ -10282,3 +10282,15 @@ l293:251:2419	=etiam	imagem	como na imagem; achado na conferência com o Corpus 
 l294:2640:942	=cum	imagem	como na imagem; achado na conferência com o Corpus Thomisticum
 l295:2110:455	=subvinctoria	imagem	Parma imprime «subvinctoria»; a leitura é «subcinctoria» (as cintas de folhas de figueira de Gn 3,7); achado na conferência com o Corpus Thomisticum
 l295:2416:625	=O	imagem	como na imagem; o OCR leu «0»; achado na conferência com o Corpus Thomisticum
+l296:933:3596	=Jesus	imagem	Parma imprime «Jesus»; a leitura é «Jesu» («Et erat mater Jesu ibi», Jo 2,1); achado na conferência com o Corpus Thomisticum
+l298:1053:3047	=unde sequitur:	imagem	como na imagem; o OCR juntou as duas palavras («undesequitur:»), e «unde» se perdia; achado na conferência com o Corpus Thomisticum
+l300:2010:3555	=vero, in	imagem	como na imagem; o OCR juntou as duas palavras («vero,in»), e «in» se perdia; achado na conferência com o Corpus Thomisticum
+l301:1278:2068	=emendare;	imagem	primeira parte de «emendare» («e-»), dividida no fim da linha; a palavra fica inteira aqui, com o ponto e vírgula da linha seguinte; achado na conferência com o Corpus Thomisticum
+l301:141:2107	∅	imagem	resto de «emendare», dividida no fim da linha; achado na conferência com o Corpus Thomisticum
+l302:2568:263	=domum	imagem	como na imagem; o OCR leu «domui»; achado na conferência com o Corpus Thomisticum
+l302:2698:2205	=ae	imagem	Parma imprime «ae»; a leitura é «ac» («quatuor elementa mundi, ac senarium»); achado na conferência com o Corpus Thomisticum
+l302:2590:2257	=creatus est.	imagem	como na imagem; «est.», no começo da linha seguinte, antes de «Augustinus», se perdia; achado na conferência com o Corpus Thomisticum
+l302:2554:2646	=Ecclesiae	imagem	como na imagem; o OCR perdeu o «e» final; achado na conferência com o Corpus Thomisticum
+l303:1227:967	=quadragintasex	imagem	Parma imprime «quadragintasex», junto («qua-|dragintasex»); a leitura é «quadraginta sex»; achado na conferência com o Corpus Thomisticum
+l303:960:1410	=sui.	imagem	como na imagem; o OCR leu «su.»; achado na conferência com o Corpus Thomisticum
+l299:2093:3017	=cum	imagem	Parma imprime «cum»; a leitura é «eum» («et tentationem Christi dicit eum iisse in Galilaeam»); achado na conferência com o Corpus Thomisticum

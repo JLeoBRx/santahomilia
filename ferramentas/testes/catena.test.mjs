@@ -116,7 +116,7 @@ describe('Catena Aurea, João, Etapa 1: rubricas com a obra abreviada (1-04)', {
     assert.equal(arqs.length, 22);
     for (const f of arqs) {
       const linhas = fs.readFileSync(path.join(C, 'joao/latim', f), 'utf8').split('\n');
-      for (const l of linhas) assert.doesNotMatch(l, /^(Dom|Domini|Evang|Evangelist|Arian|Moral|Quaest)\. \(/, f);
+      for (const l of linhas) assert.doesNotMatch(l, /^(Dom|Domini|Evang|Evangelist|Arian|Moral|Quaest)\.? \(/, f);
     }
     const jo05 = fs.readFileSync(path.join(C, 'joao/latim/jo05.txt'), 'utf8');
     assert.match(jo05, /^@trecho Augustinus \| de Ver\. Dom\. \(serm\. 64\)\.$/m);
