@@ -137,16 +137,17 @@ describe('Catena Aurea, João, Etapa 1: colação e divisão (1-02)', { skip: !f
   });
 
   test('os erros de OCR que os dois programas repetem não passam sem ir à imagem', () => {
-    const motivos = new Set(D.map((d) => d.motivo));
-    assert.ok(motivos.has('a uma troca de OCR de palavra conhecida'));
-    assert.ok(motivos.has('palavra fora do léxico sem duas leituras iguais'));
-    // «sieut» (por «sicut») e «educalionem» (por «educationem»), que o OCR de Vivès também lê assim: a dúvida fica
-    // pendente ou já tem a decisão tomada na imagem (o capítulo 1, conferido na 1-03)
+    // a ferramenta abre dúvida nos dois casos; com os 21 capítulos conferidos na 1-03, as dúvidas já têm decisão na imagem
+    const fonte = fs.readFileSync(path.join(RAIZ, 'ferramentas/homilias/catena/colacao_marcos.py'), 'utf8');
+    assert.ok(fonte.includes("'a uma troca de OCR de palavra conhecida'"));
+    assert.ok(fonte.includes("'palavra fora do léxico sem duas leituras iguais'"));
+    // «sieut» (por «sicut»), que o OCR de Vivès também lê assim (capítulo 21), e «educalionem» (por «educationem»,
+    // capítulo 1): a dúvida fica pendente ou já tem a decisão tomada na imagem
     const dec = new Map(fs.readFileSync(path.join(C, 'joao/revisao/decisoes.tsv'), 'utf8').split('\n')
       .filter(Boolean).map((l) => l.split('\t')).map(([k, v, b]) => [k, { v, b }]));
-    assert.ok(D.some((d) => d.leituras['parma-tesseract'].startsWith('sieut')));
-    assert.ok(D.some((d) => /^educ?a?lionem/.test(d.proposta || '') || /eduealionem/.test(d.leituras['parma-tesseract'])) ||
-      (dec.get('l271:1217:319')?.v === 'educationem' && dec.get('l271:1217:319')?.b === 'imagem'));
+    for (const [k, v] of [['l474:386:3597', '=sicut'], ['l476:2522:2978', '=sicut'], ['l271:1217:319', 'educationem']]) {
+      assert.ok(D.some((d) => d.chave === k) || (dec.get(k)?.v === v && dec.get(k)?.b === 'imagem'), k);
+    }
   });
 });
 

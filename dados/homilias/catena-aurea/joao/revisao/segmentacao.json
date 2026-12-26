@@ -400,6 +400,38 @@
    "antes": "dicente Domino, Gen. «\n\n@ligacao\nIn dolore paries.»",
    "depois": "dicente Domino, Gen. «In dolore paries.»",
    "evidencia": "Quebra no meio da citação do Gênesis: Parma imprime «dicente Domino, Gen. «In dolore paries.» Quia ergo» (p. 456, imagem 468). A citação em itálico no começo da linha foi tomada por um lema do Evangelho que liga dois trechos."
+  },
+  {
+   "id": "S51",
+   "capitulo": 21,
+   "tipo": "dividir",
+   "antes": "ascendit in caelum, Augustinus de conc. Evang. (lib. 3, cap. 26). Invenimus",
+   "depois": "ascendit in caelum,\n\n@trecho Augustinus | de conc. Evang. (lib. 3, cap. 26).\nInvenimus",
+   "evidencia": "Trecho de Agostinho colado ao anterior: Parma imprime «quo ascendit in caelum,» no fim da linha e «AUGUSTINUS de conc. Evang. (lib. 3, cap. 26). Invenimus» na linha seguinte (p. 461, imagem 473). Antes do nome há uma vírgula, não um ponto, por isso a ferramenta não abriu o trecho; a vírgula fica como Parma imprime."
+  },
+  {
+   "id": "S52",
+   "capitulo": 21,
+   "tipo": "dividir",
+   "antes": "divinis litteris invenitur Chrysostomus (hom. eadem). Vel hoc",
+   "depois": "divinis litteris invenitur\n\n@trecho Chrysostomus | (hom. eadem).\nVel hoc",
+   "evidencia": "Trecho de Crisóstomo colado ao de Agostinho: Parma imprime «ita in nonnullis aliis divinis litteris invenitur CHRYSOSTO-|MUS (hom. eadem). Vel hoc» (p. 464, imagem 476), sem sinal antes do nome, por isso a ferramenta não abriu o trecho."
+  },
+  {
+   "id": "S53",
+   "capitulo": 21,
+   "tipo": "juntar",
+   "antes": "@trecho Augustinus | de Verb.\nDom. Inde ergo",
+   "depois": "@trecho Augustinus | de Verb. Dom.\nInde ergo",
+   "evidencia": "A indicação «de Verb. Dom.» ficou partida entre a rubrica e o texto: Parma imprime «AUGUSTINUS de Verb. Dom. (2). Inde ergo contristatus» (p. 462, imagem 474). A ferramenta fechou a indicação no ponto de «Verb.»; «Dom.» volta para a rubrica. A chamada «(2)» da nota do editor sai do texto."
+  },
+  {
+   "id": "S54",
+   "capitulo": 21,
+   "tipo": "juntar",
+   "antes": "@trecho Augustinus | in ser.\nPass. Extiterunt",
+   "depois": "@trecho Augustinus | in ser. Pass.\nExtiterunt",
+   "evidencia": "A indicação «in ser. Pass.» ficou partida entre a rubrica e o texto: Parma imprime «AUGUSTINUS in ser. Pass. Extiterunt autem quidam servi» (p. 462, imagem 474). A ferramenta fechou a indicação no ponto de «ser.»; «Pass.» volta para a rubrica."
   }
  ]
 }
