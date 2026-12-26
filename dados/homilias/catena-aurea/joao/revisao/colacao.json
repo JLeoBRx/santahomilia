@@ -18,34 +18,34 @@
   "aplicadas": []
  },
  "estatisticas": {
-  "so_a_base": 1415,
-  "unanime": 147790,
-  "decisao": 1592,
-  "maioria": 32227,
-  "consenso_das_tres": 854,
-  "consenso_de_letras": 1053,
-  "lexico": 5661,
-  "autor": 2499,
-  "pontuacao": 5614,
+  "so_a_base": 1386,
+  "unanime": 147658,
+  "decisao": 2011,
+  "maioria": 32178,
+  "consenso_das_tres": 825,
+  "consenso_de_letras": 1017,
+  "lexico": 5658,
+  "autor": 2498,
+  "pontuacao": 5609,
   "frequencia": 78,
-  "duvida": 3200,
-  "erro_comum_de_parma": 292,
+  "duvida": 3041,
+  "erro_comum_de_parma": 280,
   "acrescentada": 4,
-  "virgula": 277,
+  "virgula": 276,
   "ponto_tirado": 12,
   "ponto_da_abreviatura": 7,
   "caixa_no_meio": 17,
   "fecho_repetido": 1,
   "mare_marc": 3,
-  "metade_tirada": 23,
-  "tirada": 251
+  "metade_tirada": 24,
+  "tirada": 252
  },
  "decisoes": {
-  "registradas": 1592,
-  "aplicadas": 1592,
+  "registradas": 2011,
+  "aplicadas": 2011,
   "sem_lugar": []
  },
- "duvidas_pendentes": 6966,
+ "duvidas_pendentes": 6586,
  "divisao": {
   "0": {
    "avisos": [
@@ -114,9 +114,7 @@
   },
   "4": {
    "avisos": [
-    "seção 3: no Evangelho o OCR lê «9.»",
-    "seção 3: no comentário o OCR lê «9.»",
-    "seção 5: no comentário o OCR lê «9.»"
+    "seção 3: no Evangelho o OCR lê «9.»"
    ],
    "conferencia": [
     "seção 1: sem número correspondente em Vivès ou Turim",
@@ -416,13 +414,6 @@
   }
  },
  "nomes_pela_posicao": [
-  {
-   "chave": "l323:272:233",
-   "lido": "OnicEevEs",
-   "autor": "Origenes",
-   "capitulo": 4,
-   "pagina": 311
-  },
   {
    "chave": "l334:1738:308",
    "lido": "TuzgornvrAcrus.",
@@ -10000,6 +9991,12 @@
    "texto": "vitas.",
    "capitulo": null,
    "pagina": 295
+  },
+  {
+   "chave": "l315:127:2842",
+   "texto": "ditur:",
+   "capitulo": null,
+   "pagina": 303
   },
   {
    "chave": "l316:1590:2321",
