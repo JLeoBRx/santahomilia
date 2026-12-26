@@ -30,34 +30,34 @@
   "aplicadas": []
  },
  "estatisticas": {
-  "so_a_base": 1240,
-  "unanime": 146820,
-  "decisao": 4816,
-  "maioria": 31869,
-  "consenso_das_tres": 671,
-  "consenso_de_letras": 814,
-  "lexico": 5592,
+  "so_a_base": 1214,
+  "unanime": 146666,
+  "decisao": 5331,
+  "maioria": 31805,
+  "consenso_das_tres": 633,
+  "consenso_de_letras": 764,
+  "lexico": 5574,
   "autor": 2496,
-  "pontuacao": 5540,
-  "frequencia": 78,
-  "duvida": 1932,
+  "pontuacao": 5535,
+  "frequencia": 77,
+  "duvida": 1741,
   "acrescentada": 4,
-  "erro_comum_de_parma": 168,
-  "virgula": 274,
+  "erro_comum_de_parma": 150,
+  "virgula": 273,
   "ponto_tirado": 12,
   "ponto_da_abreviatura": 6,
   "caixa_no_meio": 14,
-  "fecho_repetido": 2,
+  "fecho_repetido": 1,
   "mare_marc": 1,
   "metade_tirada": 24,
   "tirada": 252
  },
  "decisoes": {
-  "registradas": 4816,
-  "aplicadas": 4816,
+  "registradas": 5331,
+  "aplicadas": 5331,
   "sem_lugar": []
  },
- "duvidas_pendentes": 4170,
+ "duvidas_pendentes": 3739,
  "divisao": {
   "0": {
    "avisos": [
@@ -244,9 +244,8 @@
     "seção 6: o Evangelho não acaba como Jo 11,40 («… gloriam Dei? Tulerunt ergo lapidem.»)",
     "seção 6: sem número correspondente em Vivès ou Turim",
     "seção 7: o Evangelho não começa por Jo 11,41 (Jesus autem elevatis sursum oculis,)",
-    "seção 7: o Evangelho não acaba como Jo 11,46 («… eis quae fecit Jesus. UM»)",
     "seção 7: sem número correspondente em Vivès ou Turim",
-    "seção 9: o Evangelho não acaba como Jo 11,56 («… ubi sit, indicet, ut apprehendant»)",
+    "seção 9: o Evangelho não acaba como Jo 11,56 («… ubi sit, indicet, ut apprehendant eum.»)",
     "seção 9: sem número correspondente em Vivès ou Turim"
    ]
   },
@@ -416,20 +415,6 @@
   }
  },
  "nomes_pela_posicao": [
-  {
-   "chave": "l391:351:182",
-   "lido": "Brzpa.",
-   "autor": "Beda",
-   "capitulo": 11,
-   "pagina": 379
-  },
-  {
-   "chave": "l391:351:182",
-   "lido": "Brzpa.",
-   "autor": "Beda",
-   "capitulo": 11,
-   "pagina": 379
-  },
   {
    "chave": "l408:401:1607",
    "lido": "OnrxEs.",
