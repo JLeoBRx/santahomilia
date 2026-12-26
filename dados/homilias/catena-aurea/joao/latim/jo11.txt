@@ -22,7 +22,7 @@ Evang. (lib. 2, cap. 79). Vel aliter. Hoc dicens Joannes attestatur Lucae, qui h
 @trecho Augustinus | de Verb.
 Domini (serm. 52). Invaserat igitur Lazarum pernicies inimica languoris; miserandi hominis corpus quotidie edax febris incendium consumebat. Aderant autem duae sorores languenti, et casum dolentes, juvenis aegrotantis lectulo jugiter inhaerebant: unde de eis mox subditur: Miserunt ergo sorores ejus ad eum, dicentes: Domine, ecce quem amas infirmatur.
 
-@trecho Augustinus | super Joannem (trac. 49).
+@trecho Augustinus | super Joannem (tract. 49).
 Non dixerunt, Veni et sana; non ausae sunt dicere, Ibi jube, et hic fiet; sed tantummodo, Ecce quem amas infirmatur.
 
 @trecho Chrysostomus | (hom. 61).

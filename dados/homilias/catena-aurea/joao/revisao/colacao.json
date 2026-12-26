@@ -1,6 +1,6 @@
 {
  "segmentacao": {
-  "registradas": 21,
+  "registradas": 29,
   "aplicadas": [
    "S01",
    "S02",
@@ -22,7 +22,15 @@
    "S18",
    "S19",
    "S20",
-   "S21"
+   "S21",
+   "S22",
+   "S23",
+   "S24",
+   "S25",
+   "S26",
+   "S27",
+   "S28",
+   "S29"
   ]
  },
  "palavras_repostas": {
@@ -30,34 +38,34 @@
   "aplicadas": []
  },
  "estatisticas": {
-  "so_a_base": 1205,
-  "unanime": 146563,
-  "decisao": 5739,
-  "maioria": 31736,
-  "consenso_das_tres": 610,
-  "consenso_de_letras": 733,
-  "lexico": 5549,
+  "so_a_base": 1161,
+  "unanime": 146378,
+  "decisao": 6397,
+  "maioria": 31635,
+  "consenso_das_tres": 560,
+  "consenso_de_letras": 670,
+  "lexico": 5530,
   "autor": 2495,
-  "pontuacao": 5529,
+  "pontuacao": 5516,
   "frequencia": 76,
-  "duvida": 1587,
+  "duvida": 1367,
   "acrescentada": 4,
-  "erro_comum_de_parma": 133,
-  "virgula": 271,
+  "erro_comum_de_parma": 107,
+  "virgula": 269,
   "ponto_tirado": 12,
   "ponto_da_abreviatura": 6,
-  "caixa_no_meio": 14,
+  "caixa_no_meio": 13,
   "fecho_repetido": 1,
   "mare_marc": 1,
   "metade_tirada": 24,
   "tirada": 252
  },
  "decisoes": {
-  "registradas": 5739,
-  "aplicadas": 5739,
+  "registradas": 6397,
+  "aplicadas": 6397,
   "sem_lugar": []
  },
- "duvidas_pendentes": 3424,
+ "duvidas_pendentes": 2882,
  "divisao": {
   "0": {
    "avisos": [
@@ -269,9 +277,7 @@
   "13": {
    "avisos": [
     "seção 3: no Evangelho o OCR lê «9.»",
-    "seção 3: no comentário o OCR lê «9.»",
-    "seção 5: no Evangelho o OCR lê «8.»",
-    "seção 5: no comentário o OCR lê «9.»"
+    "seção 5: no Evangelho o OCR lê «8.»"
    ],
    "conferencia": [
     "seção 2: sem número correspondente em Vivès ou Turim",
@@ -414,20 +420,6 @@
   }
  },
  "nomes_pela_posicao": [
-  {
-   "chave": "l408:401:1607",
-   "lido": "OnrxEs.",
-   "autor": "Leontius",
-   "capitulo": 13,
-   "pagina": 396
-  },
-  {
-   "chave": "l413:312:1170",
-   "lido": "OmcENis",
-   "autor": "Alcuinus",
-   "capitulo": 13,
-   "pagina": 401
-  },
   {
    "chave": "l426:1727:3568",
    "lido": "QCunvsosrowcs",

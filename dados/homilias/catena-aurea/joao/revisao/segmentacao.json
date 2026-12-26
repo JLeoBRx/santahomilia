@@ -168,6 +168,70 @@
    "antes": "et vocem ejus audivit Augustinus (ubi supra). Sed et quis",
    "depois": "et vocem ejus audivit\n\n@trecho Augustinus | (ubi supra).\nSed et quis",
    "evidencia": "Parma p. 371, imagem 383: «… et vocem ejus audivit» no fim da linha e «AUGUSTINUS ( ubi supra ). Sed et quis alius» no começo da seguinte, o nome em versalete; Parma não imprime ponto depois de «audivit», e por isso a ferramenta não abriu o trecho."
+  },
+  {
+   "id": "S22",
+   "capitulo": 13,
+   "tipo": "juntar",
+   "antes": "prohibuit,\n\nsed solus Petrus;",
+   "depois": "prohibuit, sed solus Petrus;",
+   "evidencia": "Parma p. 396, imagem 408: «… quis quare nullus eum aliorum prohibuit, sed solus» na mesma linha, e «Petrus; quod non parvi amoris» na seguinte, sem recuo; o OCR juntou «solus» e «Petrus;» (decisão na imagem), e a ferramenta abriu um parágrafo antes de «sed»."
+  },
+  {
+   "id": "S23",
+   "capitulo": 13,
+   "tipo": "juntar",
+   "antes": "«Discedite\n\na me qui",
+   "depois": "«Discedite a me qui",
+   "evidencia": "Parma p. 397, imagem 409: «… quibus dicetur Matth. 7: « Discedite» no fim da linha e «« a me qui operamini iniquitatem;» na seguinte, sem recuo (as aspas do começo da linha só continuam a citação); o OCR perdeu o «a» do começo da linha (reposto pela decisão na imagem), e a ferramenta tomou a linha por parágrafo novo."
+  },
+  {
+   "id": "S24",
+   "capitulo": 13,
+   "tipo": "juntar",
+   "antes": "multo magis\n\n@ligacao\na vobis oportet",
+   "depois": "multo magis a vobis oportet",
+   "evidencia": "Parma p. 398, imagem 410: «… Si ergo haec a me facta sunt, multo magis» no fim da linha e «a vobis oportet haec fieri.» na seguinte, sem recuo; o OCR perdeu o «a» do começo da linha (reposto pela decisão na imagem), e a ferramenta tomou a linha por ligação nova."
+  },
+  {
+   "id": "S25",
+   "capitulo": 13,
+   "tipo": "juntar",
+   "antes": "tantum Filius\n\na Patre.",
+   "depois": "tantum Filius a Patre.",
+   "evidencia": "Parma p. 399, imagem 411: «… Quantum Apostolus distat a Domino, tantum Filius» no fim da linha e «a Patre. Sed ut Dominus dixit» na seguinte, sem recuo; o OCR perdeu o «a» do começo da linha (reposto pela decisão na imagem), e a ferramenta tomou a linha por parágrafo novo."
+  },
+  {
+   "id": "S26",
+   "capitulo": 13,
+   "tipo": "juntar",
+   "antes": "Joannes, cujus\n\nest hoc Evangelium",
+   "depois": "Joannes, cujus est hoc Evangelium",
+   "evidencia": "Parma p. 399, imagem 411: «… Ipse est Joannes, cujus» no fim da linha e «est hoc Evangelium, sicut postea manifestat.» na seguinte, sem recuo; o OCR perdeu o «est» do começo da linha (reposto pela decisão na imagem), e a ferramenta tomou a linha por parágrafo novo."
+  },
+  {
+   "id": "S27",
+   "capitulo": 13,
+   "tipo": "juntar",
+   "antes": "pecuniae servetur\n\n@ligacao\na sanctis:",
+   "depois": "pecuniae servetur a sanctis:",
+   "evidencia": "Parma p. 400, imagem 412: «… ut nihil pecuniae servetur» no fim da linha e «a sanctis: sed ne Deo propter ista serviatur» na seguinte, sem recuo; o OCR perdeu o «a» do começo da linha (reposto pela decisão na imagem), e a ferramenta tomou a linha por ligação nova."
+  },
+  {
+   "id": "S28",
+   "capitulo": 13,
+   "tipo": "juntar",
+   "antes": "Hebr. 1: «\n\nQui cum sit",
+   "depois": "Hebr. 1: «Qui cum sit",
+   "evidencia": "Parma p. 402, imagem 414: «… dicente Paulo Hebr.» no fim da linha e «1: « Qui cum sit splendor gloriae» na seguinte, sem recuo; o OCR perdeu o «1:» do começo da linha (reposto pela decisão na imagem), e a ferramenta tomou a linha por parágrafo novo."
+  },
+  {
+   "id": "S29",
+   "capitulo": 13,
+   "tipo": "dividir",
+   "antes": "in eum satanas Chrysostomus (ut supra). Subdit autem",
+   "depois": "in eum satanas\n\n@trecho Chrysostomus | (ut supra).\nSubdit autem",
+   "evidencia": "Parma p. 401, imagem 413: «… ut post panem intraret in eum satanas CHRYSOSTOMUS ( ut supra ). Subdit autem», o nome em versalete; Parma não imprime ponto depois de «satanas», e por isso a ferramenta não abriu o trecho."
   }
  ]
 }
