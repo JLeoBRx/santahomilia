@@ -4867,10 +4867,10 @@ l395:2358:3502	=29	imagem	como na imagem
 l396:409:1445	=cum	imagem	como na imagem
 l396:815:1891	9	imagem	
 l396:1392:1836	13	imagem	
-l396:265:3832	cum	imagem	
+l396:265:3832	=cum	imagem	Parma imprime «cum»; a leitura é «eum» («Decebat admirari ac extollere eum qui talia peragebat miracula»); achado na conferência com o Corpus Thomisticum
 l396:1962:581	6	imagem	
 l396:2089:693	28	imagem	
-l396:2426:933	=cum	imagem	como na imagem
+l396:2426:933	=cum	imagem	Parma imprime «cum»; a leitura é «eum» («aestimabant se posse adversus eum aemulari»); a decisão anterior só dizia «como na imagem»; achado na conferência com o Corpus Thomisticum
 l396:1736:2690	28	imagem	
 l396:1727:3443	=cum	imagem	como na imagem
 l396:1883:3941	=30	imagem	o 3 de Parma tem o alto reto e nenhuma haste
@@ -10453,3 +10453,21 @@ l386:1890:2464	=major	imagem	Parma imprime «cum major enim pondere»; o sentido
 l387:703:891	=est intelligendum	imagem	como na imagem; «est», que o OCR juntara a «intelligendum», se perdia; achado na conferência com o Corpus Thomisticum
 l387:587:3397	=eum	imagem	Parma imprime «eum»; a leitura é «non» («Sed quod daemonium non habebat ostendunt alii», como diz o versículo seguinte, Jo 10,21); achado na conferência com o Corpus Thomisticum
 l388:1345:3064	=mea:	imagem	como na imagem; o «mea» itálico, que o OCR leu «men»; achado na conferência com o Corpus Thomisticum
+l391:1024:3263	=quam	imagem	Parma imprime «quam»; a leitura é «quem» («Ecce quem amas infirmatur», Jo 11,3); achado na conferência com o Corpus Thomisticum
+l391:310:3641	=homines in	imagem	como na imagem; o OCR juntou as duas palavras («hominesin»), e «in» se perdia; achado na conferência com o Corpus Thomisticum
+l392:1079:3432	∅	imagem	resto de «THEOPHYLACTUS.», que o OCR leu em dois pedaços; a primeira metade já foi decidida como o nome inteiro; achado na conferência com o Corpus Thomisticum
+l392:541:3659	=curassem,	imagem	como na imagem; o OCR leu «curasscm»; achado na conferência com o Corpus Thomisticum
+l392:1750:3535	=Jesus	imagem	Parma imprime «Jesus»; a leitura é «Jesu» («quibus notum fore adventum Jesu Martha nolebat»); achado na conferência com o Corpus Thomisticum
+l392:2163:3872	=fuisset	imagem	como na imagem; o «fuisset» itálico, que o OCR leu «fuisse»; achado na conferência com o Corpus Thomisticum
+l393:186:2317	=eam et	imagem	como na imagem; «et», que o OCR juntara a «qui» («elqui»), se perdia; achado na conferência com o Corpus Thomisticum
+l393:505:2586	=Et	imagem	como na imagem; o «Et» itálico, que o OCR leu «Ei»; achado na conferência com o Corpus Thomisticum
+l392:648:2394	=cis	imagem	Parma imprime «cis»; a leitura é «eis» («Tunc ergo dixit eis Jesus manifeste», Jo 11,14); achado na conferência com o Corpus Thomisticum
+l393:1629:1902	=seculi	imagem	Parma imprime «seculi»; a leitura é «secuti» («secuti sunt eam», Jo 11,31); achado na conferência com o Corpus Thomisticum
+l393:1716:2999	=ausa	imagem	como na imagem; o OCR leu «ansa»; achado na conferência com o Corpus Thomisticum
+l394:826:252	=venerat	imagem	Parma imprime «venerat»; a leitura é «venerant» («Judaeos qui venerant cum ea plorantes», Jo 11,33); achado na conferência com o Corpus Thomisticum
+l394:2617:816	=super	imagem	Parma imprime «super»; a leitura é «rupes» («Est autem spelunca rupes cavata»); achado na conferência com o Corpus Thomisticum
+l394:2648:1666	=opus	imagem	Parma imprime «opus»; a leitura é «onus» («onus circumcisionis imponere volebant»); achado na conferência com o Corpus Thomisticum
+l394:1569:2009	=fratrem suum	imagem	como na imagem; o OCR juntou as duas palavras («fratremsuum»), e «suum» se perdia; achado na conferência com o Corpus Thomisticum
+l395:1950:3783	=publicae	imagem	como na imagem; o OCR leu «publica»; achado na conferência com o Corpus Thomisticum
+l397:872:776	=Hoc	imagem	como na imagem; o «H» itálico de «Hoc», que o OCR não leu; achado na conferência com o Corpus Thomisticum
+l395:607:2765	=imbecillem.	imagem	Parma imprime «imbecillem.» com ponto; a leitura é «imbecillem,» («Non dixit, Misisti me imbecillem, servitutem recognoscentem»); achado na conferência com o Corpus Thomisticum
