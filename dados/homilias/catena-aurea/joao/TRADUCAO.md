@@ -39,7 +39,8 @@ a tradução diz «era» e não «estava» (abaixo, «Nota de tradução»).
 
 - **«erat» é «era» nas quatro frases**, também com «apud Deum»: «No princípio era o Verbo,
   e o Verbo era junto de Deus, e Deus era o Verbo. Este era no princípio junto de Deus.»
-  A alternativa considerada foi «estava junto de Deus», mas os trechos comentam o próprio verbo:
+  A alternativa considerada foi «estava junto de Deus» (o texto litúrgico da CNBB diz «e a
+  Palavra estava com Deus»), mas os trechos comentam o próprio verbo:
   Orígenes chama-o «verbo substantivo», que designa a substância sem movimento temporal;
   Crisóstomo opõe «era» a «fez»; Alcuíno pergunta por que o evangelista «põe o verbo
   substantivo era». Com «estava», o comentário deixaria de falar do texto que está acima
@@ -63,8 +64,9 @@ os lugares, os da Catena.
 
 > **Nota de tradução.** Em Jo 1,1-2 a tradução diz «era» nas quatro frases: «No princípio
 > era o Verbo, e o Verbo era junto de Deus, e Deus era o Verbo. Este era no princípio junto
-> de Deus». Não diz «estava junto de Deus», porque os Padres reunidos pela Catena comentam o
-> próprio verbo, e o português tem de conservar a palavra que eles comentam:
+> de Deus». Não diz «estava junto de Deus», nem segue o texto litúrgico da CNBB («e a Palavra
+> estava com Deus»; «No princípio estava ela com Deus»), porque os Padres reunidos pela Catena
+> comentam o próprio verbo, e o português tem de conservar a palavra que eles comentam:
 >
 > 1. Crisóstomo, hom. 2 sobre João (Jo 1,1, seção 1): «Mas que tem de comum o era com o
 >    fez?»
@@ -73,12 +75,18 @@ os lugares, os da Catena.
 > 3. Alcuíno (Jo 1,2, seção 4): «De que modo, porém, põe o verbo substantivo era?»
 >
 > Com «estava», esses comentários deixariam de falar do texto do Evangelho que está acima
-> deles. (Texto latino: Catena aurea, edição de Parma, tomo 12, p. 258–262. Critério
-> aprovado pelo responsável em 27/12/2026.)
+> deles. Pela mesma razão, «Verbum» é «Verbo», e não «Palavra»: os trechos comparam o Verbo
+> com o verbo humano, o verbo interior e o verbo que soa fora. (Texto latino: Catena aurea,
+> edição de Parma, tomo 12, p. 258–262. Critério aprovado pelo responsável em 27/12/2026.)
 
-Limitação: o texto do Lecionário em uso no Brasil não foi conferido para esta nota (a
-Liturgia Diária da CNBB não respondeu em 27/12/2026); por isso a nota não diz qual forma o
-Lecionário usa.
+Limitação da primeira versão da nota (resolvida no mesmo dia, abaixo): o texto do Lecionário
+em uso no Brasil não foi conferido para esta nota (a Liturgia Diária da CNBB não respondeu em
+27/12/2026); por isso a nota não dizia qual forma o Lecionário usa.
+
+Conferência do texto litúrgico (27/12/2026, depois da limitação acima): o responsável
+trouxe o texto da CNBB para a proclamação do Evangelho de Jo 1,1-18, que diz «e a Palavra
+estava com Deus» (v. 1) e «No princípio estava ela com Deus» (v. 2). A nota passou a
+dizê-lo, com essas duas citações curtas; o texto da CNBB não é copiado para o projeto.
 
 ## Verbum e verbum em João
 

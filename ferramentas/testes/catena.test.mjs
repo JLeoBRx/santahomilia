@@ -570,8 +570,13 @@ describe('Catena Aurea, João, Etapa 2 (tradução)', { skip: !fs.existsSync(pat
       const bloco = fs.readFileSync(path.join(J, 'oficina', 'rascunhos', 'jo01.txt'), 'utf8').split(/\n\n+/).filter((b) => b.split('\n')[0] === a && b.replace(/\s+/g, ' ').includes(c));
       assert.equal(bloco.length, 1, a);
     }
-    // a limitação fica escrita: o Lecionário não foi conferido
-    assert.match(T, /Limitação: o texto do Lecionário em uso no Brasil não foi conferido para esta nota/);
+    // a limitação da primeira versão fica escrita, com a conferência que a resolveu: a nota cita o texto litúrgico da CNBB
+    assert.match(T, /Limitação da primeira versão da nota \(resolvida no mesmo dia, abaixo\)/);
+    assert.match(T, /Conferência do texto litúrgico \(27\/12\/2026, depois da limitação acima\)/);
+    assert.match(nota, /nem segue o texto litúrgico da CNBB \(«e a Palavra estava com Deus»; «No princípio estava ela com Deus»\)/);
+    assert.match(nota, /«Verbum» é «Verbo», e não «Palavra»/);
+    for (const c of ['verbo humano', 'verbo interior', 'verbo que soa fora']) assert.ok(pt.includes(c), c);
+    assert.match(e.nota_de_traducao_jo01.limitacao_resolvida, /«e a Palavra estava com Deus» \(v\. 1\)/);
   });
 
   test('a oficina de João (2-02): instruções, diário do tradutor, caderno do revisor e plano dos lotes na ordem do calendário', () => {
