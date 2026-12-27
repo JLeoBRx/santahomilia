@@ -692,11 +692,15 @@ describe('Catena Aurea, João, Etapa 0', { skip: !fs.existsSync(path.join(C, 'jo
     assert.ok(e0.tarefas.every((t) => t.estado === 'concluída' && t.resultado));
     assert.equal(e0.estado, 'concluída; avaliada pelo responsável, que autorizou a Etapa 1');
     assert.ok(fs.existsSync(path.join(C, e0.relatorio)));
-    // a Etapa 1 foi autorizada depois; a Etapa 2 continua dependendo de autorização
+    // a Etapa 1 foi autorizada depois, e a Etapa 2 com a avaliação dela; a 1-05 corrigiu o latim depois do encerramento
     const e1 = R.joao.etapas.etapa_1;
     assert.match(e1.aprovacao, /«Autorizar Etapa 1 João»/);
-    assert.deepEqual(e1.tarefas.map((t) => t.id), ['1-01', '1-02', '1-03', '1-04']);
-    assert.ok(!R.joao.etapas.etapa_2, 'a Etapa 2 de João depende de autorização');
+    assert.deepEqual(e1.tarefas.map((t) => t.id), ['1-01', '1-02', '1-03', '1-04', '1-05']);
+    assert.match(e1.avaliacao, /«Autorizar Etapa 2 João»/);
+    const e2 = R.joao.etapas.etapa_2;
+    assert.match(e2.aprovacao, /«Autorizar Etapa 2 João»/);
+    assert.equal(e2.plano, 'joao/TRADUCAO.md');
+    assert.deepEqual(e2.tarefas.map((t) => t.id), ['2-01', '2-02', '2-03', '2-04']);
     assert.equal(R.etapas.etapa_0.relatorio, 'marcos/INVENTARIO-ETAPA0.md');
   });
 

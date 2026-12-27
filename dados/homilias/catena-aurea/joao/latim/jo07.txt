@@ -20,7 +20,7 @@ Sed et illud est dicere, quoniam quae deitatis erant ostendebat, et quae humanit
 Secessit etiam nunc in Galilaeam, quia nondum passionis aderat tempus: unde vanum reputabat in medio inimicorum manere, et magis ipsos ad odium incitare; unde et consequenter tempus describitur cum subditur: Erat autem in proximo dies festus Judaeorum scenopegia.
 
 @trecho Augustinus | (tract. 28).
-Quid sit scenopegia, qui Scripturas legerunt noverunt. Faciebant tabernacula in die festo ad similitudinem tabernaculorum, in quibus habitaverunt, cum ex Aegypto educti peregrinarentur in eremo. Celebrabant ex hoc diem festum, reminiscentes beneficiorum Domini, qui tamen occisuri erant. Dominum. Appellabatur autem apud Judaeos dies festus, cum tamen non esset unus sed plures.
+Quid sit scenopegia, qui Scripturas legerunt noverunt. Faciebant tabernacula in die festo ad similitudinem tabernaculorum, in quibus habitaverunt, cum ex Aegypto educti peregrinarentur in eremo. Celebrabant ex hoc diem festum, reminiscentes beneficiorum Domini, qui tamen occisuri erant Dominum. Appellabatur autem apud Judaeos dies festus, cum tamen non esset unus sed plures.
 
 @trecho Chrysostomus | (hom. eodem).
 Ostendit igitur per hoc Evangelista, quoniam multum tempus praetermisit. Cum enim Dominus sedit in monte, erat prope dies festus paschae. Hic autem scenopegiae meminit, et in quinque intermediis mensibus nihil aliud nobis enarravit, nisi miraculum panum et allocutionem factam ad eos qui comederunt. Quia enim indeficienter signa faciebat et disputabat, non poterant Evangelistae omnia enumerare; sed ista praecipue studuerunt dicere pro quibus aut querela aut contradictio quaedam a Judaeis subsequebatur; quod et hic apparet.
@@ -121,7 +121,7 @@ Jam autem die festo mediante ascendit Jesus in templum et docebat. Et mirabantur
 Dominus traditione sua auditores attentiores facere volens, non in primis diebus ascendit, sed circa solemnitatis medium unde dicitur: Jam autem die festo mediante ascendit Jesus in templum et docebat. Qui enim primis diebus eum quaesierunt, repente eum praesentem videntes, magis intendebant docenti, et qui bonum eum dicebant et qui malum: illi quidem, ut aliquid lucrarentur et admirarentur; hi vero ut comprehenderent.
 
 @trecho Theophylactus
-Nam in principio festi his quae festi erant magis attendebant: unde postea. Christum attentius audierunt.
+Nam in principio festi his quae festi erant magis attendebant: unde postea Christum attentius audierunt.
 
 @trecho Augustinus | (tract. 28).
 Quantum enim datur intelligi, ipsam festivitatem diebus pluribus celebrabant; et ideo dicit, Jam die festo mediante; idest, cum illius dici festi tot dies remansissent quot praeterissent; ut etiam hoc impleretur quod ait, Non ascendam ad diem festum hunc, idest ad quem vos vultis, primum vel secundum diem; ascendit autem postea die festo mediante.
@@ -213,13 +213,13 @@ Supra dictum est, quod Dominus ideo velut occulte ascendit ad diem festum, non q
 Addit autem Evangelista, Ex Hierosolymis: quoniam qui magis potiti erant signis, hi omnibus erant miserabiliores; qui deitatis ejus signum videntes maximum, omnia judicio corruptorum principum permittebant. An non magnum, insanientes et quaerentes interficere, habere eum in manibus, et repente quiescere?
 
 @trecho Augustinus | (tract. 31).
-Igitur non plene intelligentes Christi potentiam, putaverunt esse principum scientiam, quod ei pepercerunt: unde subdunt: Numquid vere cognoverunt principes quia hic est. Christus?
+Igitur non plene intelligentes Christi potentiam, putaverunt esse principum scientiam, quod ei pepercerunt: unde subdunt: Numquid vere cognoverunt principes quia hic est Christus?
 
 @trecho Chrysostomus | (hom. ead.).
 Sed ipsi neque principum sequuntur sententiam: sed aliam proferunt corruptam et propria amentia dignam; unde subditur: Sed hunc scimus unde sit: Christus autem cum venerit, nemo scit unde sit:
 
 @trecho Augustinus | (tract. 31).
-Haec opinio apud Judaeos non inaniter nata est. Invenimus tamen quod scripturae dixerunt de Christo, quoniam «Nazaraeus vocabitur:» Matth. 2: ergo praedixerunt unde sit. Judaei etiam dixerunt. Herodi quaerenti, quod Christus in Bethlehem Judae nasceretur, et testimonium etiam propheticum attulerunt. Unde ergo nata est haec opinio apud Judaeos, quod Christum cum venerit, nemo sciat unde sit, nisi quia utrumque pronuntiaverunt Scripturae? Secundum hominem praedixerunt unde esset; secundum Deum latebat impios, et quaerebat pios. Hanc igitur opinionem in eis generaverat quod per Isaiam dictum est cap. 53: «Generationem ejus quis enarrabit?» Denique Dominus ad utrumque respondit, et quia noverant eum unde esset, et quia non noverant: unde sequitur. Clamabat ergo Jesus docens in templo, et dicens: Et me scitis, et unde sim scitis; hoc est dicere: Et unde sim scitis, et unde sim nescitis: unde sim scitis, Jesus a Nazareth, cujus etiam parentes nostis. Solus enim in hac causa latebat Virginis partus, quo excepto, totum noverunt in Jesu quod ad hominem pertinet. Recte ergo dixit: Et me nostis, et unde sim scitis, secundum carnem et effigiem hominis quam gerebat secundum divinitatem autem a meipso non veni; sed est verus qui misit me.
+Haec opinio apud Judaeos non inaniter nata est. Invenimus tamen quod scripturae dixerunt de Christo, quoniam «Nazaraeus vocabitur:» Matth. 2: ergo praedixerunt unde sit. Judaei etiam dixerunt Herodi quaerenti, quod Christus in Bethlehem Judae nasceretur, et testimonium etiam propheticum attulerunt. Unde ergo nata est haec opinio apud Judaeos, quod Christum cum venerit, nemo sciat unde sit, nisi quia utrumque pronuntiaverunt Scripturae? Secundum hominem praedixerunt unde esset; secundum Deum latebat impios, et quaerebat pios. Hanc igitur opinionem in eis generaverat quod per Isaiam dictum est cap. 53: «Generationem ejus quis enarrabit?» Denique Dominus ad utrumque respondit, et quia noverant eum unde esset, et quia non noverant: unde sequitur. Clamabat ergo Jesus docens in templo, et dicens: Et me scitis, et unde sim scitis; hoc est dicere: Et unde sim scitis, et unde sim nescitis: unde sim scitis, Jesus a Nazareth, cujus etiam parentes nostis. Solus enim in hac causa latebat Virginis partus, quo excepto, totum noverunt in Jesu quod ad hominem pertinet. Recte ergo dixit: Et me nostis, et unde sim scitis, secundum carnem et effigiem hominis quam gerebat secundum divinitatem autem a meipso non veni; sed est verus qui misit me.
 
 @trecho Chrysostomus | (hom. ead.).
 Per quod ea quae in mente habebant revelat; ac si diceret: Non sum de numero eorum qui sine causa venerunt; sed est verax qui misit me; et si verax est, in veritate misit; et qui missus est, congruum est veracem esse. Rursus autem ex propriis sermonibus eos capit; quia enim dicebant: Cum venerit Christus, nullus cognoscet unde sit: ostendit etiam inde se Christum esse; quoniam a Patre venit, quem ipsi nesciebant: et ideo subdit, Quem vos nescitis.
@@ -375,10 +375,10 @@ Cum Dominus invitasset credentes in se ad potandum Spiritum sanctum, nata est de
 Qui scilicet expectabatur. Alii. scilicet populis, dicebant, hic est Christus.
 
 @trecho Alcuinus
-Jam isti sitim illam spiritualiter haurire coeperant, jam sitim infidelitatis deposuerant: alii in suae infidelitatis ariditate permanebant; de quibus subditur: Quidam autem dicebant: Numquid a Galilaea venit. Christus? Nonne Scriptura dicit quia ex semine David, et de Bethlehem castello, ubi erat David, venit. Christus? Noverant enim quid de Christo praedixissent Prophetae; sed ignorabant omnia in ipso impleta fuisse; et qui noverant in Nazareth, nutritum, nativitatis locum non attendebant, nec prophetiam, quam legerant, in eo completam credebant.
+Jam isti sitim illam spiritualiter haurire coeperant, jam sitim infidelitatis deposuerant: alii in suae infidelitatis ariditate permanebant; de quibus subditur: Quidam autem dicebant: Numquid a Galilaea venit Christus? Nonne Scriptura dicit quia ex semine David, et de Bethlehem castello, ubi erat David, venit Christus? Noverant enim quid de Christo praedixissent Prophetae; sed ignorabant omnia in ipso impleta fuisse; et qui noverant in Nazareth, nutritum, nativitatis locum non attendebant, nec prophetiam, quam legerant, in eo completam credebant.
 
 @trecho Chrysostomus | (homil. 51).
-Sed esto, locum nativitatis ignorabant: num etiam genus ignorabant? Quoniam ex domo et familia David natus erat. Quare igitur dicebant: Nonne ex semine David venit. Christus? Sed et hoc obumbrare volebant per educationem in Nazareth, omnia malitiose loquentes: unde non accedunt ad Christum quaerentes, quomodo Scripturae dicunt, quod a Bethlehem oportet venire Christum; tu autem ex Galilaea venisti: sed omnia malitiose loquuntur. Et quia non diligenter non attendebant his quae dicebantur, neque discendi gratia; propter hoc nihil eis Christus respondit. Nathanaelem autem dicentem supra 1: A Nazareth potest aliquid boni esse? laudavit ut vere Israelitam, quia veritatis erat inquisitor, et omnia vetera diligenter edoctus.
+Sed esto, locum nativitatis ignorabant: num etiam genus ignorabant? Quoniam ex domo et familia David natus erat. Quare igitur dicebant: Nonne ex semine David venit Christus? Sed et hoc obumbrare volebant per educationem in Nazareth, omnia malitiose loquentes: unde non accedunt ad Christum quaerentes, quomodo Scripturae dicunt, quod a Bethlehem oportet venire Christum; tu autem ex Galilaea venisti: sed omnia malitiose loquuntur. Et quia non diligenter non attendebant his quae dicebantur, neque discendi gratia; propter hoc nihil eis Christus respondit. Nathanaelem autem dicentem supra 1: A Nazareth potest aliquid boni esse? laudavit ut vere Israelitam, quia veritatis erat inquisitor, et omnia vetera diligenter edoctus.
 
 @ligacao
 Sequitur: Dissensio itaque facta est propter eum in turba.
@@ -441,7 +441,7 @@ Ipse non quidem incredulus, sed timidus: nam ideo nocte venerat ad lucem, quia i
 22 de Civitate Dei (cap. 1 in fin.). Dicit autem, Lex nostra, de lege quae Dei est, eo quod est ab illo data hominibus.
 
 @trecho Chrysostomus | (hom. eadem).
-Ostendit autem Nicodemus eos neque cognoscentes legem, neque facientes quae sunt legis. Cum autem congruum esset ostendere quod non indiscrete miserunt vocaturi eum, rudius et iracundius utuntur contradictione: nam sequitur: Responderunt, et dixerunt ei: Numquid et tu. Galilaeus es?
+Ostendit autem Nicodemus eos neque cognoscentes legem, neque facientes quae sunt legis. Cum autem congruum esset ostendere quod non indiscrete miserunt vocaturi eum, rudius et iracundius utuntur contradictione: nam sequitur: Responderunt, et dixerunt ei: Numquid et tu Galilaeus es?
 
 @trecho Augustinus | (tractat. eodem).
 Idest, quasi a Galilaeo seductus. Dominus enim Galilaeus dicebatur, quoniam de Nazareth civitate erant parentes ejus: secundum Mariam dixi parentes, non secundum virile semen.

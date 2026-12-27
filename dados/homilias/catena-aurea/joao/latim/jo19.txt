@@ -45,7 +45,7 @@ Ad invicem enim ipsis disputantibus silebat, implens propheticum illud (Isai. 53
 Hoc autem potest congruere ei quod Lucas commemorat. cap. 22. in accusatione Judaeorum dictum: «Hunc invenimus subvertentem gentem nostram:» ut adjungatur: Quia Filium. Dei se fecit.
 
 @trecho Chrysostomus | (hom. 83).
-Deinde Pilatus quidem timet ab ipsis auditis, et formidavit ne forte verum esset quod dicebatur, et videretur inique agere: unde sequitur: Cum ergo audisset. Pilatus hunc sermonem, magis timuit. Non timuit quia legem audivit, quia alienigena erat; sed magis timuit, ne Filium Dei occideret.
+Deinde Pilatus quidem timet ab ipsis auditis, et formidavit ne forte verum esset quod dicebatur, et videretur inique agere: unde sequitur: Cum ergo audisset Pilatus hunc sermonem, magis timuit. Non timuit quia legem audivit, quia alienigena erat; sed magis timuit, ne Filium Dei occideret.
 
 @trecho Chrysostomus | (hom. ead.).
 Illi vero hoc dicentes non horruerunt; sed interficiunt eum pro quibus oportuerat adorare.
@@ -58,7 +58,7 @@ Et ingressus est praetorium iterum, et dicit ad Jesum: Unde es tu? Jesus autem r
 Pilatus timore concussus, rursus inquisitionem facit. unde dicitur: Et ingressus est praetorium iterum, et dicit ad Jesum: Unde es tu? Non autem ultra interrogat, Quid fecisti? Sequitur: Jesus autem responsum non dedit ei. Qui enim audivit, quoniam in hoc natus sum et ad hoc veni, et quoniam regnum meum non est hinc, cum debuisset resistere et eripere eum, hoc quidem non fecit, sed secutus est Judaicum impetum. Propterea ergo nihil ei respondit, quoniam inaniter omnia interrogabat. Sed et aliter operibus testantibus ei, nolebat per sermones vincere, et excusationes componere, ostendens quoniam ad hoc venit.
 
 @trecho Augustinus | (tract. 116).
-Hoc autem silentium Domini nostri Jesu Christi non semel factum, collatis omnium. Evangelistarum narrationibus, reperitur: et apud principem Sacerdotum, et apud Herodem, et apud ipsum Pilatum, ut non frustra de illo prophetia (Isai. 53) processerit: «Sicut agnus coram tondente fuit sine voce, sic non aperuit os suum:» tunc utique quando interrogantibus non respondit: quamvis enim quibusdam interrogantibus saepe responderit, tamen propter illa in quibus noluit respondere, ad hoc data est de agno similitudo, ut in suo silentio non reus, sed innocens haberetur; idest, non sicut male sibi conscius, qui de peccatis convincebatur suis, sed sicut mansuetus qui pro peccatis immolabatur alienis.
+Hoc autem silentium Domini nostri Jesu Christi non semel factum, collatis omnium Evangelistarum narrationibus, reperitur: et apud principem Sacerdotum, et apud Herodem, et apud ipsum Pilatum, ut non frustra de illo prophetia (Isai. 53) processerit: «Sicut agnus coram tondente fuit sine voce, sic non aperuit os suum:» tunc utique quando interrogantibus non respondit: quamvis enim quibusdam interrogantibus saepe responderit, tamen propter illa in quibus noluit respondere, ad hoc data est de agno similitudo, ut in suo silentio non reus, sed innocens haberetur; idest, non sicut male sibi conscius, qui de peccatis convincebatur suis, sed sicut mansuetus qui pro peccatis immolabatur alienis.
 
 @trecho Chrysostomus | (hom. ead.).
 Quia igitur siluit, sequitur: Dicit ergo ei Pilatus: Mihi non loqueris? Nescis quia potestatem habeo crucifigere te, et potestatem habeo dimittere te? Vide qualiter seipsum condemnavit. Si enim in te totum positum est, cujus gratia nullam causam inveniens, non absolvis? Quia igitur adversus seipsum protulit, Respondit Jesus: Non haberes potestatem adversum me ullam, nisi datum esset tibi desuper: ostendens quoniam non simpliciter et secundum aliorum consequentiam hoc fit, sed mystice consummatur. Ne igitur hoc audiens aestimes eum ab omni erutum crimine, subdit: Propterea qui tradidit me tibi, peccatum majus habet. Et nimirum si datum erat, neque hic neque illi obnoxii sunt criminibus; inaniter dicis. Hoc enim datum est, idest concessum; ac si diceret, Permisit hoc fieri; neque tamen propterea extra nequitiam sunt.
@@ -169,7 +169,7 @@ Tamen et ipsa crux, si attendas, tribunal fuit: in medio enim Judice constituto,
 Scripsit autem et titulum Pilatus. et posuit super crucem. Erat autem scriptum: Jesus Nazarenus rex Judaeorum. Hunc ergo titulum multi legerunt Judaeorum, quia prope civitatem erat locus ubi crucifixus est Jesus. Et erat scriptum hebraice, graece et latine. Dicebant ergo Pilato pontifices Judaeorum: Noli scribere, rex Judaeorum; sed, Quia ipse dixit, rex sum Judaeorum. Respondit Pilatus: Quod scripsi, scripsi.
 
 @trecho Chrysostomus | (hom. 84).
-Sicut in trophaeo litterae ponuntur victoriam ostendentes, ita. Pilatus titulum cruci Christi inscripsit: unde dicitur: Scripsit autem et titulum Pilatus, et posuit super crucem: simul quidem pro Christo respondens, ut eum a communione latronum discerneret: simul autem et de Judaeis ulciscens, ostendens scilicet ipsorum malitiam, dum in suum regem insurrexerunt: unde sequitur: Erat autem scriptum: Jesus Nazarenus rex Judaeorum.
+Sicut in trophaeo litterae ponuntur victoriam ostendentes, ita Pilatus titulum cruci Christi inscripsit: unde dicitur: Scripsit autem et titulum Pilatus, et posuit super crucem: simul quidem pro Christo respondens, ut eum a communione latronum discerneret: simul autem et de Judaeis ulciscens, ostendens scilicet ipsorum malitiam, dum in suum regem insurrexerunt: unde sequitur: Erat autem scriptum: Jesus Nazarenus rex Judaeorum.
 
 @trecho Beda
 In quo monstrabatur jam tum regnum ipsius, non ut ipsi putabant, destructum, sed potius augmentatum.
@@ -234,7 +234,7 @@ Cum milites quae ad propriam spectabant socordiam persequebantur, ipse de genitr
 Maria mater Domini ante crucem stabat filii. Nullus me hoc docuit nisi sanctus Joannes Evangelista. Mundum alii concussum in passione Domini conscripserunt, caelum tenebris obductum, refugisse solem, in paradisum latronem, sed post piam confessionem, receptum. Joannes docuit quod alii non docuerunt, quemadmodum in cruce positus matrem appellaverit. Pluris putavit quod victor suppliciorum, pietatis officia matri exhibebat, quam quod regnum coeleste donabatur vitae aeternae. Nam sj religiosum est quod latroni donatur vita, multo uberioris pietatis est quod a filio mater tanto affectu honoratur. Ecce, inquit, filius tuus: ecce mater tua. Testabatur de cruce Christus, et inter matrem atque discipulum dividebat pietatis officia. Condebat Dominus non solum publicum, sed etiam domesticum testamentum. Et hoc ejus testamentum signabat Joannes, dignus tanto testatore testis. Bonum testamentum non pecuniae, sed vitae aeternae, quod non atramento scriptum est, sed spiritu Dei vivi. «Lingua mea calamus scribae velociter scribentis:» Psal. 44. Sed nec Maria minor quam matrem Christi decebat, fugientibus Apostolis, ante crucem stabat, et piis spectabat oculis filii vulnera, quia spectabat non in pignoris mortem, sed in mundi salutem; aut fortasse quia cognoverat per filii mortem mundi redemptionem, aula regalis etiam suam morte putabat se aliquid publico addituram muneri; sed Jesus non egebat adjutore ad redemptionem omnium, qui omnes sine adjutore servavit: unde et dicit Psal. 87: «Factus sum homo sine adjutorio inter mortuos liber.» Suscepit quidem affectum parentis, sed non quaesivit alterius auxilium. Hanc imitamini matres sanctae, quae in unico filio dilectissimo tantum maternae virtutis exemplum dedit: neque enim vos dulciores liberos habetis, neque illud Virgo quaerebat solatium, ut alium posset generare filium.
 
 @trecho Hieronymus | contra Helvidium (post medium).
-Maria ista, quae in Marco et Matthaeo, Jacobi et Joseph mater dicitur, fuit uxor. Alphaei, et soror Mariae matris Domini, quam Mariam Cleophae nunc Joannes cognominat, a patre, sive a gentilitate familiae aut quacumque alia causa ei nomen imponens. Si autem inde tibi alia atque alia videtur quod alibi dicatur Maria Jacobi minoris mater, et hic Maria Cleophae; disce Scripturae consuetudinem, eumdem hominem diversis nominibus appellari.
+Maria ista, quae in Marco et Matthaeo, Jacobi et Joseph mater dicitur, fuit uxor Alphaei, et soror Mariae matris Domini, quam Mariam Cleophae nunc Joannes cognominat, a patre, sive a gentilitate familiae aut quacumque alia causa ei nomen imponens. Si autem inde tibi alia atque alia videtur quod alibi dicatur Maria Jacobi minoris mater, et hic Maria Cleophae; disce Scripturae consuetudinem, eumdem hominem diversis nominibus appellari.
 
 @trecho Chrysostomus | (hom. 84).
 Et considera, quod imbecillius genus, scilicet mulierum, virilius apparuit juxta crucem stando, fugientibus discipulis.
@@ -274,13 +274,13 @@ Patiebatur haec omnia qui apparebat homo, et ipse idem disponebat haec omnia qui
 Neque enim ex his quae videbant facti sunt mansueti, sed saeviebant magis, et eum potabant, condemnatorum pocula offerentes: propterea enim hyssopus appositus erat.
 
 @trecho Augustinus | (ut supra).
-Hyssopum autem, cui circumposuerunt spongiam aceto plenum, quoniam herba est humilis et pectus purgat, Christi humilitatem congruenter accipimus; quam circumdederunt, et se circumvenisse putaverunt: Christi namque humilitate mundamur. Nec moveat quomodo spongiam ori ejus potuerunt admovere qui in cruce fuerat exaltatus a terra: sicut enim apud alios. Evangelistas legitur, quod hic praetermisit, in arundine factum est, ut in spongia talis potus ad crucis sublimia levaretur.
+Hyssopum autem, cui circumposuerunt spongiam aceto plenum, quoniam herba est humilis et pectus purgat, Christi humilitatem congruenter accipimus; quam circumdederunt, et se circumvenisse putaverunt: Christi namque humilitate mundamur. Nec moveat quomodo spongiam ori ejus potuerunt admovere qui in cruce fuerat exaltatus a terra: sicut enim apud alios Evangelistas legitur, quod hic praetermisit, in arundine factum est, ut in spongia talis potus ad crucis sublimia levaretur.
 
 @trecho Theophylactus
 Quidam vero hyssopum dicunt vocari arundinem: nam frondes habet arundini consimiles.
 
 @ligacao
-Sequitur: Cum ergo accepisset. Jesus acetum, dixit, Consummatum est.
+Sequitur: Cum ergo accepisset Jesus acetum, dixit, Consummatum est.
 
 @trecho Augustinus | (tract. eod.).
 Quid nisi quod prophetia tanto ante praedixerat?

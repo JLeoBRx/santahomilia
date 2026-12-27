@@ -296,3 +296,37 @@ informada ao responsável antes de seguir.
 A Etapa 2 (tradução de João) depende de autorização do responsável. A ordem
 da tradução (a do livro ou a do calendário) fica para o plano dos lotes,
 como diz a decisão D7.
+
+## 10. Pontos falsos do OCR novo, depois do encerramento (tarefa 1-05)
+
+No piloto da tradução (tarefa 2-01), a leitura de Jo 1,1-2 mostrou pontos que
+Parma não imprime: «Hoc erat in principio apud. Deum», «Deus erat. Verbum». Na
+imagem não há ponto. O OCR novo põe um ponto depois da palavra, antes de um
+nome em maiúscula ou de uma palavra em itálico. A votação o deixou porque o OCR
+de Vivès alinhou outro sinal no mesmo lugar.
+
+A procura foi feita nos 22 capítulos, de dois modos:
+
+- as palavras sem decisão em que só o OCR novo lê ponto antes de maiúscula
+  (86);
+- as palavras seguidas do Evangelho do capítulo, citadas no comentário com um
+  ponto no meio (17).
+
+Só 11 ficaram fora da imagem: os pontos antes de uma rubrica de autor ou de
+«Sequitur», que são fim de trecho. Os outros foram vistos na imagem; os que
+tinham dúvida, ampliados duas a três vezes. O resultado:
+
+- **45 pontos falsos tirados.** Por exemplo: «Numquid a Galilaea venit
+  Christus?» e mais duas vezes «venit Christus?» (jo07), «Cum ergo audisset
+  Pilatus», «Cum ergo accepisset Jesus», «Da gloriam Deo», «Ex gestis Concilii
+  ephesini», e «de qua di-|cit Apostolus», dividida no fim da coluna.
+- **4 sinais corrigidos.** Três são dois-pontos («dicit:», «illis:»,
+  «dicit:») e um é vírgula («resurrectionem,»).
+- **Os demais ficam.** São fins de frase verdadeiros, alguns com o ponto mal
+  impresso: «accipitis.», «mendax.», «mihi.», «vado.».
+
+São 49 decisões novas em `revisao/decisoes.tsv`, com a nota «achado na
+tradução de João (tarefa 2-01, piloto)». O total passa a 10.688 decisões.
+
+Em Marcos, a mesma procura não acha nenhum caso. A tabela dos erros de Parma
+não muda (210 casos).

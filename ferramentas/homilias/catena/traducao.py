@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
-"""Catena Aurea, Marcos, Etapa 2 (tradução portuguesa): verificação de cada capítulo traduzido contra o texto latino
-de trabalho da Etapa 1 (marcos/latim/mcNN.txt). Critérios em marcos/TRADUCAO.md.
+"""Catena Aurea, Etapa 2 (tradução portuguesa): verificação de cada capítulo traduzido contra o texto latino de
+trabalho da Etapa 1 (marcos/latim/mcNN.txt, joao/latim/joNN.txt). Critérios em marcos/TRADUCAO.md e joao/TRADUCAO.md.
+
+O livro sai do código do capítulo: «mc» é Marcos (marcos/), «jo» é João (joao/). Os caminhos abaixo dão os de Marcos;
+os de João são os mesmos, dentro de joao/. Sem código, «conferir» confere o livro de CATENA_LIVRO (marcos, se não for
+dado). Todos os códigos de uma chamada são do mesmo livro.
 
 Compara marcos/portugues/mcNN.txt (ou o rascunho marcos/oficina/rascunhos/mcNN.txt) com o latim e separa:
   erros  — o que não pode acontecer: cabeçalho de metadados errado; sequência de blocos diferente; cabeçalho de
@@ -43,17 +47,42 @@ import sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.abspath(os.path.join(AQUI, '..', '..', '..'))
-M = os.path.join(RAIZ, 'dados', 'homilias', 'catena-aurea', 'marcos')
-LA = os.path.join(M, 'latim')
-PT = os.path.join(M, 'portugues')
-RT = os.path.join(M, 'revisao-traducao')
-RASCUNHOS = os.path.join(M, 'oficina', 'rascunhos')
-ERROS_PARMA = os.path.join(M, 'revisao', 'erros-de-parma.tsv')
+LIVROS = {'mc': ('marcos', 'Marcos'), 'jo': ('joao', 'João')}
+PREFIXO = {v[0]: k for k, v in LIVROS.items()}
+
+
+def usar_livro(pasta):
+    """Aponta os caminhos para o livro (marcos ou joao)."""
+    global NOME_DO_LIVRO, M, LA, PT, RT, RASCUNHOS, ERROS_PARMA, DIARIO_DO_TRADUTOR
+    NOME_DO_LIVRO = LIVROS[PREFIXO[pasta]][1]
+    M = os.path.join(RAIZ, 'dados', 'homilias', 'catena-aurea', pasta)
+    LA = os.path.join(M, 'latim')
+    PT = os.path.join(M, 'portugues')
+    RT = os.path.join(M, 'revisao-traducao')
+    RASCUNHOS = os.path.join(M, 'oficina', 'rascunhos')
+    ERROS_PARMA = os.path.join(M, 'revisao', 'erros-de-parma.tsv')
+    DIARIO_DO_TRADUTOR = os.path.join(M, 'oficina', 'diario-do-tradutor.md')
+
+
+def livro_dos_codigos(cods):
+    """A pasta do livro dos códigos dados («mc01» → marcos); recusa códigos de livros diferentes ou sem livro."""
+    pastas = set()
+    for c in cods:
+        if c[:2] not in LIVROS or not re.fullmatch(r'\d\d', c[2:]):
+            raise SystemExit('código de capítulo desconhecido: %r (mcNN ou joNN)' % c)
+        pastas.add(LIVROS[c[:2]][0])
+    if len(pastas) > 1:
+        raise SystemExit('códigos de livros diferentes numa só chamada: %s' % ', '.join(cods))
+    return pastas.pop() if pastas else os.environ.get('CATENA_LIVRO', 'marcos')
+
+
+usar_livro('marcos')
 
 # D3: os nomes dos autores como a Catena os dá, na forma portuguesa (TRADUCAO.md, «Autores»)
 AUTORES = {
     'Ambrosius': 'Ambrósio', 'Augustinus': 'Agostinho', 'Beda': 'Beda', 'Chrysostomus': 'Crisóstomo',
     'Cyrillus': 'Cirilo', 'Eusebius': 'Eusébio', 'Glossa': 'Glosa', 'Gregorius': 'Gregório',
+    'Alcuinus': 'Alcuíno', 'Basilius': 'Basílio', 'Didymus': 'Dídimo', 'Haymo': 'Haimo',
     'Gregorius Nissenus': 'Gregório de Nissa', 'Hieronymus': 'Jerônimo', 'Hilarius': 'Hilário',
     'Leo Papa': 'Leão Papa', 'Origenes': 'Orígenes', 'Remigius': 'Remígio', 'Severianus': 'Severiano',
     'Theophylactus': 'Teofilato', 'Titus': 'Tito',
@@ -304,11 +333,11 @@ def registrar(cod, espec, tarefa, data):
     la, pt = ler(os.path.join(LA, cod + '.txt')), ler(os.path.join(PT, cod + '.txt'))
     _, bla = analisar(la)
     rot = rotular(bla)
-    R = {'_leia': 'Conferência da tradução portuguesa de um capítulo de Marcos da Catena Aurea (Etapa 2): a segunda '
+    R = {'_leia': ('Conferência da tradução portuguesa de um capítulo de %s da Catena Aurea (Etapa 2): a segunda '
                   'leitura com o latim, bloco a bloco, as dúvidas de tradução, os erros de impressão de Parma (D5) '
-                  'lidos pela tabela marcos/revisao/erros-de-parma.tsv e o exame de cada aviso da verificação '
+                  'lidos pela tabela %s/revisao/erros-de-parma.tsv e o exame de cada aviso da verificação '
                   'automática (ferramentas/homilias/catena/traducao.py). Os sha256 prendem a conferência aos dois '
-                  'textos: se um deles mudar, a conferência tem de ser refeita.',
+                  'textos: se um deles mudar, a conferência tem de ser refeita.') % (NOME_DO_LIVRO, os.path.basename(M)),
          'capitulo': cod, 'tarefa': tarefa, 'data': data,
          'original': 'latim/%s.txt' % cod, 'traducao': 'portugues/%s.txt' % cod,
          'sha256_original': sha(la), 'sha256_traducao': sha(pt),
@@ -353,9 +382,6 @@ def conferir(cod):
         if e['chave'] not in chaves:
             erros.append('erro de impressão de Parma sem registro (D5): %s' % e['chave'])
     return erros
-
-
-DIARIO_DO_TRADUTOR = os.path.join(M, 'oficina', 'diario-do-tradutor.md')
 
 
 def verificar_diario(cod):
@@ -470,6 +496,9 @@ def aplicar_revisao(cod, correcoes, caminho_espec):
 
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
+    um_so = cmd in ('aplicar-revisao', 'verificar-diario', 'verificar-espec', 'registrar')
+    if len(sys.argv) > 2 or cmd == 'conferir':
+        usar_livro(livro_dos_codigos(sys.argv[2:3] if um_so else sys.argv[2:]))
     if cmd == 'aplicar-revisao' and len(sys.argv) == 5:
         probs, exames = aplicar_revisao(sys.argv[2], json.load(open(sys.argv[3], encoding='utf-8')), sys.argv[4])
         for p in probs:
