@@ -18,7 +18,9 @@ latim de trabalho, a tradução e a razão.
 - **Pontuação.** Fica a de Parma, salvo a vírgula que o português exige ou não admite
   (critério de Marcos). Só as mudanças que alteram a leitura têm entrada.
 - **O verbo do prólogo.** «erat» de Jo 1,1-2 é «era» nas quatro frases, também com «apud
-  Deum» (critério novo, em `TRADUCAO.md`, para a avaliação do responsável).
+  Deum» (critério de `TRADUCAO.md`, aprovado pelo responsável em 27/12/2026, com a nota de
+  tradução, em forma de referência, que explica ao leitor «era» e não «estava»: `TRADUCAO.md`,
+  «Nota de tradução (Jo 1,1-2)»).
 - **Verbum e verbum.** «Verbo» para Cristo, com a caixa de Parma; «verbo» na analogia do
   verbo humano e no verbo da gramática; «palavras» para «verba» no plural (`TRADUCAO.md`).
 - **Achado da tarefa 2-01: um erro de Parma novo.** Na seção 1 de jo01 (Agostinho, Sobre as

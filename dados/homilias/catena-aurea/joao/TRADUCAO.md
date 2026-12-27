@@ -8,9 +8,11 @@ brasileira, o grego como Parma o imprime, os autores na forma portuguesa (D3), a
 indicações na forma curta, o glossário fixo e as fórmulas fixas. Aqui está só o que João
 acrescenta e o modo de aplicar aqueles critérios aos textos de João.
 
-Os pontos marcados **(novo, para aprovação)** são propostos pelo piloto da tarefa 2-01
-(`portugues/jo00.txt` e `oficina/rascunhos/jo01.txt`, seções 1 a 4) e dependem da avaliação
-do responsável.
+Os pontos que João acrescenta foram propostos pelo piloto da tarefa 2-01
+(`portugues/jo00.txt` e `oficina/rascunhos/jo01.txt`, seções 1 a 4) e **aprovados pelo
+responsável em 27/12/2026**, todos como estão aqui. Ao aprovar o verbo do prólogo, o
+responsável pediu uma nota de tradução, em forma de referência, que diga ao leitor por que
+a tradução diz «era» e não «estava» (abaixo, «Nota de tradução»).
 
 ## Base
 
@@ -33,11 +35,11 @@ do responsável.
   trecho não se divide.
 - **«(!)» de Parma fica** no mesmo lugar («unigenitus (!) Deus», jo01, seção 4).
 
-## O verbo do prólogo (Jo 1,1-2) — (novo, para aprovação)
+## O verbo do prólogo (Jo 1,1-2) — aprovado pelo responsável (27/12/2026)
 
 - **«erat» é «era» nas quatro frases**, também com «apud Deum»: «No princípio era o Verbo,
   e o Verbo era junto de Deus, e Deus era o Verbo. Este era no princípio junto de Deus.»
-  O uso brasileiro diz «estava junto de Deus», mas os trechos comentam o próprio verbo:
+  A alternativa considerada foi «estava junto de Deus», mas os trechos comentam o próprio verbo:
   Orígenes chama-o «verbo substantivo», que designa a substância sem movimento temporal;
   Crisóstomo opõe «era» a «fez»; Alcuíno pergunta por que o evangelista «põe o verbo
   substantivo era». Com «estava», o comentário deixaria de falar do texto que está acima
@@ -51,6 +53,32 @@ do responsável.
   ser»: o latim nomeia o verbo pela primeira pessoa, o português pelo infinitivo.
 - **Palavras citadas sem aspas** («quid commune habet erat ad fecit») ficam sem aspas, como
   em Parma; o artigo as faz nomes em português («o era com o fez», «o é»).
+
+### Nota de tradução (Jo 1,1-2)
+
+O texto abaixo é a nota pedida pelo responsável. Vai ao site com as seções 1 a 4 de Jo 1
+quando João entrar nele (Etapa 3, que tem autorização própria); até lá, fica aqui e no
+registro editorial. As citações são as do texto traduzido (`oficina/rascunhos/jo01.txt`), e
+os lugares, os da Catena.
+
+> **Nota de tradução.** Em Jo 1,1-2 a tradução diz «era» nas quatro frases: «No princípio
+> era o Verbo, e o Verbo era junto de Deus, e Deus era o Verbo. Este era no princípio junto
+> de Deus». Não diz «estava junto de Deus», porque os Padres reunidos pela Catena comentam o
+> próprio verbo, e o português tem de conservar a palavra que eles comentam:
+>
+> 1. Crisóstomo, hom. 2 sobre João (Jo 1,1, seção 1): «Mas que tem de comum o era com o
+>    fez?»
+> 2. Orígenes, hom. 2, sobre diversos lugares (Jo 1,1, seção 1): «Pois o verbo ser tem
+>    dupla significação […]; por isso também se chama substantivo.»
+> 3. Alcuíno (Jo 1,2, seção 4): «De que modo, porém, põe o verbo substantivo era?»
+>
+> Com «estava», esses comentários deixariam de falar do texto do Evangelho que está acima
+> deles. (Texto latino: Catena aurea, edição de Parma, tomo 12, p. 258–262. Critério
+> aprovado pelo responsável em 27/12/2026.)
+
+Limitação: o texto do Lecionário em uso no Brasil não foi conferido para esta nota (a
+Liturgia Diária da CNBB não respondeu em 27/12/2026); por isso a nota não diz qual forma o
+Lecionário usa.
 
 ## Verbum e verbum em João
 

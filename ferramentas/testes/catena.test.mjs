@@ -550,17 +550,44 @@ describe('Catena Aurea, João, Etapa 2 (tradução)', { skip: !fs.existsSync(pat
   const D5 = erros.slice(1).map((l) => Object.fromEntries(l.split('\t').map((v, i) => [cab[i], v])));
   const caps = fs.readdirSync(path.join(J, 'portugues')).filter((f) => /^jo\d\d\.txt$/.test(f)).map((f) => f.slice(0, 4));
 
+  test('a nota de tradução de Jo 1,1-2 («era», e não «estava»), pedida pelo responsável, cita o texto traduzido e fica registrada', () => {
+    const e = R.joao.etapas.etapa_2;
+    assert.equal(e.nota_de_traducao_jo01.texto, 'joao/TRADUCAO.md, «Nota de tradução (Jo 1,1-2)»');
+    assert.match(e.nota_de_traducao_jo01.destino, /Etapa 3 de João/);
+    const T = fs.readFileSync(path.join(J, 'TRADUCAO.md'), 'utf8');
+    const i = T.indexOf('### Nota de tradução (Jo 1,1-2)');
+    assert.ok(i > 0);
+    const nota = T.slice(i, T.indexOf('\n## ', i)).split('\n').filter((l) => l.startsWith('>')).map((l) => l.replace(/^>\s?/, '')).join(' ').replace(/\s+/g, ' ');
+    assert.match(nota, /^\*\*Nota de tradução\.\*\* Em Jo 1,1-2 a tradução diz «era» nas quatro frases/);
+    assert.match(nota, /Não diz «estava junto de Deus»/);
+    // cada citação está, letra por letra, no texto traduzido, e cada autor citado é o do trecho
+    const pt = fs.readFileSync(path.join(J, 'oficina', 'rascunhos', 'jo01.txt'), 'utf8').replace(/\s+/g, ' ');
+    for (const c of ['Mas que tem de comum o era com o fez?', 'Pois o verbo ser tem dupla significação', 'por isso também se chama substantivo.', 'De que modo, porém, põe o verbo substantivo era?']) {
+      assert.ok(nota.includes(c), c);
+      assert.ok(pt.includes(c), c);
+    }
+    for (const [a, c] of [['@trecho Crisóstomo | hom. 2 sobre João', 'Mas que tem de comum o era com o fez?'], ['@trecho Orígenes | hom. 2, sobre diversos lugares', 'Pois o verbo ser tem dupla significação'], ['@trecho Alcuíno', 'De que modo, porém, põe o verbo substantivo era?']]) {
+      const bloco = fs.readFileSync(path.join(J, 'oficina', 'rascunhos', 'jo01.txt'), 'utf8').split(/\n\n+/).filter((b) => b.split('\n')[0] === a && b.replace(/\s+/g, ' ').includes(c));
+      assert.equal(bloco.length, 1, a);
+    }
+    // a limitação fica escrita: o Lecionário não foi conferido
+    assert.match(T, /Limitação: o texto do Lecionário em uso no Brasil não foi conferido para esta nota/);
+  });
+
   test('a Etapa 2 de João está autorizada pelo responsável, com o piloto (2-01) registrado e os critérios de João escritos', () => {
     const e = R.joao.etapas.etapa_2;
     assert.match(e.aprovacao, /«Autorizar Etapa 2 João»/);
     assert.equal(e.plano, 'joao/TRADUCAO.md');
     assert.deepEqual(e.tarefas.map((t) => t.id), ['2-01', '2-02', '2-03', '2-04']);
-    assert.match(e.tarefas[0].estado, /^(concluída; aguarda a avaliação do responsável|aprovada)$/);
+    assert.equal(e.tarefas[0].estado, 'aprovada');
     assert.ok(e.tarefas[0].resultado && /jo00/.test(e.tarefas[0].resultado) && /jo01/.test(e.tarefas[0].resultado));
+    assert.match(e.tarefas[0].aprovacao, /^Aprovada pelo responsável em 27\/12\/2026 \(«Aprovar o piloto sim/);
     const T = fs.readFileSync(path.join(J, 'TRADUCAO.md'), 'utf8');
-    // os critérios de Marcos valem inteiros, e o verbo do prólogo fica proposto para a avaliação do responsável
+    // os critérios de Marcos valem inteiros; os de João foram aprovados, e o verbo do prólogo também
     assert.match(T, /Os critérios de Marcos\s+\(`\.\.\/marcos\/TRADUCAO\.md`\) valem inteiros para João/);
     assert.match(T, /«erat» é «era» nas quatro frases/);
+    assert.ok(T.includes('## O verbo do prólogo (Jo 1,1-2) — aprovado pelo responsável (27/12/2026)'));
+    assert.ok(!/para aprovação/.test(T));
     for (const [la, pt] of [['Alcuinus', 'Alcuíno'], ['Basilius', 'Basílio'], ['Didymus', 'Dídimo'], ['Haymo', 'Haimo']]) {
       assert.ok(T.includes(`| ${la} | ${pt} |`), la);
     }
