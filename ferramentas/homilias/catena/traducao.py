@@ -200,8 +200,9 @@ def bloco_do_erro(erro, bla, rot):
     return cands[0][0] if cands else None
 
 
-def medir(cod, pasta=PT):
+def medir(cod, pasta=None):
     """Erros, avisos e medidas de um capítulo; cada aviso tem uma chave estável («bloco: tipo»)."""
+    pasta = pasta or PT  # a pasta do livro escolhido por usar_livro, lida na hora (não na definição da função)
     la_txt, pt_txt = ler(os.path.join(LA, cod + '.txt')), ler(os.path.join(pasta, cod + '.txt'))
     mla, bla = analisar(la_txt)
     mpt, bpt = analisar(pt_txt)
@@ -302,13 +303,15 @@ def verificar_espec(cod, espec, pasta=None):
         probs.append('exames %s ≠ avisos %s' % (sorted(set(espec.get('exames', {})) - set(avisos)),
                                                  sorted(set(avisos) - set(espec.get('exames', {})))))
     mpt, bpt = analisar(ler(os.path.join(pasta, cod + '.txt')))
-    _, bla = analisar(ler(os.path.join(LA, cod + '.txt')))
-    bla = blocos_do_latim(bla, secoes_parciais(mpt))
-    rot = rotular(bla)
+    _, todos = analisar(ler(os.path.join(LA, cod + '.txt')))
+    rot = set(rotular(blocos_do_latim(todos, secoes_parciais(mpt))))
     registrados = {e.get('chave'): e for e in espec.get('erros_de_parma', [])}
     for e in erros_de_parma(int(cod[2:])):
-        bloco = bloco_do_erro(e, bla, rot)
-        if bloco is None:
+        # o erro se procura no capítulo inteiro: num rascunho parcial, a forma de Parma de um erro de uma seção
+        # ainda não traduzida («es», «ei», «2») pode aparecer também, como parte de outra palavra, num bloco já
+        # traduzido; o contexto escolhe o bloco certo, e o erro só se cobra se esse bloco estiver no trecho traduzido
+        bloco = bloco_do_erro(e, todos, rotular(todos))
+        if bloco is None or bloco not in rot:
             continue  # fora do trecho traduzido (rascunho parcial)
         r = registrados.get(e['chave'])
         if not r:

@@ -1,0 +1,136 @@
+@capitulo 1 | Parma p. 258–284
+@lingua pt-BR
+@original latim/jo01.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-01, piloto, 2026-12-27); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo01.json
+@parcial secoes 1-4
+
+@secao 1 | Vulgata Jo 1,1-1 | atual Jo 1,1-1 | Parma p. 258 (Evangelho), p. 259–261 (comentário)
+@evangelho
+No princípio era o Verbo,
+
+@trecho Crisóstomo | hom. 3 sobre João
+Enquanto todos os outros evangelistas começam pela encarnação, João, passando por cima da concepção, do nascimento, da educação, do crescimento, logo nos narra a geração eterna, dizendo: No princípio era o Verbo.
+
+@trecho Agostinho | Oitenta e três questões (questão 63)
+O que em grego se diz logos, em latim significa tanto razão como verbo; mas neste lugar interpreta-se melhor Verbo, para que se signifique não só a relação com o Pai, mas também com aquelas coisas que, pela potência operativa, foram feitas pelo Verbo. A razão, porém, ainda que nada seja feito por ela, com acerto se chama razão.
+
+@trecho Agostinho | sobre João (tratado 1)
+Ora, por as dizermos todos os dias, as palavras perderam o valor para nós, porque, soando e passando, perderam o valor. Há um verbo também no próprio homem, que permanece dentro: pois o som procede da boca. Há um verbo que verdadeiramente se diz de modo especial, aquele que entendes a partir do som, não o próprio som.
+
+@trecho Agostinho | 15 da Trindade (cap. 10)
+Quem quer que, porém, possa entender o verbo, não só antes que soe, mas ainda antes que as imagens dos seus sons sejam revolvidas no pensamento, já pode ver, por este espelho e neste enigma, alguma semelhança do Verbo, do qual foi dito: No princípio era o Verbo. Pois é necessário, quando dizemos o que sabemos, que da própria ciência que retemos na memória nasça um verbo que seja inteiramente tal qual é aquela ciência de que nasce. Pois o pensamento formado a partir da coisa que sabemos é o verbo que dizemos no coração, o qual não é grego nem latino, nem de língua alguma. Mas, quando é preciso levar isso ao conhecimento daqueles a quem falamos, assume-se algum sinal pelo qual seja significado. (No mesmo lugar, cap. 11). Por isso, o verbo que soa fora é sinal do verbo que se esconde dentro, ao qual compete mais o nome de verbo: pois aquilo que se profere pela boca da carne é voz do verbo, e também ele se chama verbo, por causa daquele de que foi tomado para aparecer fora.
+
+@trecho Basílio | hom. sobre o início de João
+Este Verbo, porém, não é verbo humano. Pois como era no princípio o verbo humano, tendo o homem recebido em último lugar o princípio da geração? Não era, pois, no princípio o verbo humano, mas nem o dos anjos: pois toda criatura está dentro dos términos dos séculos, recebendo do criador o princípio do ser. Mas ouve o Evangelho como convém: pois chamou Verbo ao próprio Unigênito.
+
+@trecho Crisóstomo | hom. sobre João
+Se alguém, porém, disser: Por que, deixando o Pai, logo nos fala do Filho? Porque aquele, de fato, era manifesto a todos, ainda que não como Pai, mas como Deus; o Unigênito, porém, era ignorado; por isso, convenientemente, procurou logo no início pôr o conhecimento que é dele nos que não o conheciam; mas também não calou o Pai nos discursos que são sobre o Filho. Por isso, porém, também o chamou Verbo. Pois, como havia de ensinar que este Verbo é o Filho unigênito de Deus, para que ninguém julgue passível a geração, antecipando-se com o nome de Verbo, destrói a suspeita perniciosa, mostrando que o Filho é de Deus impassivelmente. A segunda razão, porém, é que devia anunciar-nos as coisas que são do Pai. Não o chamou, porém, simplesmente verbo, mas com o acréscimo do artigo, separando-o dos demais. Pois é costume da Escritura chamar palavras às leis de Deus e aos preceitos: este Verbo, porém, é uma certa substância, hipóstase, ente, que procede impassivelmente do próprio Pai.
+
+@trecho Basílio | hom. sobre o início de João
+Por que, pois, Verbo? Porque nasceu impassivelmente; porque é imagem daquele que gera, mostrando em si mesmo todo aquele que gera, nada separando dele, mas sendo perfeito em si mesmo.
+
+@trecho Agostinho | 15 da Trindade (cap. 13)
+Pois, assim como a nossa ciência àquela ciência de Deus, assim o nosso verbo, que nasce da nossa ciência, é dessemelhante àquele Verbo de Deus, que nasceu da essência do Pai. É tal, porém, como se eu dissesse: da ciência do Pai, da sabedoria do Pai; ou, o que é mais expresso, do Pai, ciência; do Pai, sabedoria. (cap. 14). O Verbo de Deus Pai é, pois, o Filho unigênito, em tudo semelhante e igual ao Pai: pois é inteiramente o que é o Pai, não, contudo, o Pai: porque este é Filho, aquele Pai: e por isso conhece todas as coisas que o Pai conhece; mas o conhecer lhe vem do Pai, assim como o ser: pois conhecer e ser ali são uma só coisa; e por isso ao Pai, assim como o ser não lhe vem do Filho, assim também não o conhecer. Por isso, como que dizendo-se a si mesmo, o Pai gerou o Verbo igual a si em tudo; pois não se teria dito a si mesmo íntegra e perfeitamente, se no seu Verbo houvesse algo menos ou mais do que em si mesmo. O nosso verbo interior, porém, que achamos ser de algum modo semelhante àquele, não nos pese considerar quanto é também dessemelhante. (cap. 15). Pois o verbo da nossa mente é às vezes formável, ainda não formado; algo da nossa mente, que revolvemos de cá para lá com um certo movimento volúvel, quando por nós se pensa ora isto, ora aquilo, conforme for achado ou ocorrer; e então se faz verdadeiro verbo quando aquilo que dissemos revolver com movimento volúvel chega ao que sabemos, e dali se forma, tomando a sua semelhança completa; de modo que, como cada coisa é sabida, assim também seja pensada. Quem não vê quanta é aqui a dessemelhança com aquele verbo de Deus, que está na forma de Deus de tal modo que não foi antes formável, depois formado; não pode alguma vez ser informe, mas é forma simples, e simplesmente igual àquele de quem é? Por isso, aquele Verbo de Deus se diz de tal modo que não se diga pensamento de Deus; para que não se diga haver em Deus algo como volúvel, que ora tenha, ora receba forma para ser verbo, e a possa perder, e de certo modo se revolva informemente.
+
+@trecho Agostinho | Sobre as palavras do Senhor (sermão 38)
+Pois o Verbo de Deus é uma certa forma não formada, mas forma de todas as formas, forma imutável, sem queda, sem falta, sem tempo, sem lugar, superando todas as coisas, sendo em todas um certo fundamento, no qual estão, e cume sob o qual estão.
+
+@trecho Basílio | hom. sobre o início de João
+Tem, porém, também o nosso verbo exterior uma certa semelhança do Verbo divino: pois o nosso verbo declara toda a concepção da mente: pois as coisas que concebemos na mente, essas as proferimos pelo verbo. E, de fato, o nosso coração é como uma fonte: e o verbo proferido, como um riacho que mana dela.
+
+@trecho Crisóstomo | hom. 1
+Considera também no evangelista a prudência espiritual. Sabia que os homens honram sobretudo aquilo que é mais antigo e que está antes de todas as coisas, e o põem como Deus: por isso diz primeiro o princípio: No princípio, diz, era o verbo.
+
+@trecho Orígenes | hom. sobre João
+Muitas coisas, porém, são significadas por este nome, princípio. Pois há princípio, como de caminho e de comprimento, segundo aquilo de Pr 16: “O início do bom caminho é o exercício dos justos.” Há também princípio de geração, conforme aquilo de Jó 40: “Este é o princípio da criação do Senhor.” Mas também não descabidamente afirmará alguém que Deus é princípio de todas as coisas. Também aquilo de que, como de matéria preexistente, se fazem as outras coisas é princípio para os que a creem ingênita. Há também princípio segundo a espécie; assim como Cristo é princípio daqueles que foram formados segundo a imagem de Deus. Há também princípio de disciplina, segundo aquilo de Hb 6: “Quando devíeis ser mestres por causa do tempo, de novo precisais que vos ensinem quais são os elementos do exórdio das palavras de Deus.” Pois é dúplice o princípio do ensino: um, de fato, por natureza; outro, quanto a nós; como se se dissesse que o início da sabedoria é, de fato, por natureza, Cristo, enquanto é Sabedoria e Verbo de Deus; quanto a nós, porém, enquanto o Verbo se fez carne. Ocorrendo-nos, pois, de momento, tantos significados de princípio, pode tomar-se aquilo a partir do qual algo é, o agente. Pois Cristo é criador como princípio, enquanto é Sabedoria; de modo que o Verbo esteja no princípio como que na sabedoria. Pois muitos bens se dizem do Salvador. Assim, pois, como a vida está no Verbo, assim o Verbo era no princípio, isto é, na sabedoria. Considera, porém, se nos é possível tomar o princípio segundo este significado, enquanto todas as coisas se fazem segundo a Sabedoria, e os exemplares que nela estão; ou, porque o Pai é princípio do Filho, e princípio das criaturas, e de todos os entes, por aquilo, No princípio era o Verbo, entendas que se disse que o Verbo, o Filho, era no princípio, isto é, no Pai.
+
+@trecho Agostinho | 6 da Trindade (cap. 2)
+Ou no princípio foi dito assim, como se se dissesse, Antes de todas as coisas.
+
+@trecho Basílio | hom. sobre o início de João
+Pois o Espírito Santo previu que viriam alguns invejosos da glória do Unigênito, que proporiam sofismas para a subversão dos ouvintes: que, se foi gerado, não era; e, antes que fosse gerado, não era. Para que, pois, não presumam tagarelar tais coisas, o Espírito Santo diz: No princípio era o Verbo.
+
+@trecho Hilário | 2 da Trindade (perto do meio)
+Passam os tempos, passam os séculos, são levadas as idades: põe algum princípio que quiseres para a tua opinião: não o prendes pelo tempo: pois era aquilo de que se trata.
+
+@trecho Crisóstomo | hom. 1
+Assim, porém, como alguém, quando está num navio junto à praia, vê as cidades e os portos; mas, quando alguém o levar para o meio do pélago, faz que se afaste, de fato, das coisas anteriores, mas não lhe fixa o olho em parte alguma; assim o evangelista, levando-nos aqui acima de toda criatura, deixa o olho suspenso, não lhe dando avistar, para o alto, fim algum: pois isto, No princípio era, é significativo de ser sempre e infinitamente.
+
+@trecho Agostinho | Sobre as palavras do Senhor (sermão 38)
+Mas dizem: Se é Filho, nasceu: isto confessamos. Acrescentam depois. Se ao Pai nasceu o Filho, era o Pai antes que lhe nascesse o Filho: isto a fé rejeita. Logo, diz: Dá-me a razão de como também o Filho pôde nascer ao Pai, de modo que fosse coevo daquele de quem nasceu. Pois o filho nasce depois do pai, certamente para suceder ao pai que há de morrer. Aduzem semelhanças das criaturas; e também nós devemos trabalhar para achar semelhanças das coisas que afirmamos. Mas como podemos achar na criatura o coeterno, quando na criatura nada achamos eterno? Se se podem achar estas duas coisas coevas, o que gera e o gerado, ali entendemos as coeternas. A própria Sabedoria, de fato, foi chamada nas Escrituras candor da luz eterna, foi chamada imagem do Pai. Daqui tomemos a semelhança, para acharmos coisas coevas, pelas quais entendamos as coeternas. Ninguém, porém, duvida de que o esplendor sai do fogo. Ponhamos, pois, o fogo como pai daquele esplendor: logo, de fato, que acendo a lâmpada, junto com o fogo existe também o esplendor. Dá-me aqui fogo sem esplendor, e creio-te que o Pai existiu sem o Filho. A imagem existe a partir do espelho, a do homem que olha o espelho; a imagem existe logo que o espectador tiver surgido; mas aquele que olha era antes de se aproximar do espelho. Ponhamos, pois, algo nascido sobre a água, como um arbusto, ou uma erva: porventura não nasce com a sua imagem? Se, pois, o arbusto existisse sempre, sempre existiria também a imagem do arbusto. Ora, o que é de outro certamente nasceu. Pode, pois, existir sempre o que gera, e sempre com aquilo que dele nasceu. Mas dirá alguém: Eis que entendi o Pai eterno, o Filho coeterno; contudo, como dizemos que o esplendor derramado brilha menos que o fogo, ou que a imagem derramada existe menos que o arbusto. Não, mas a igualdade é completa. Não creio, diz, porque não achaste semelhança. Talvez, porém, achemos na criatura como entendamos o Filho tanto coeterno ao Pai como de modo algum menor; mas não o podemos achar num só gênero de semelhanças. Juntemos, pois, os dois gêneros: um de onde eles próprios dão semelhanças, e o outro de onde nós as demos. Pois eles deram a semelhança a partir das coisas que são precedidas no tempo por aquelas de que nascem, como o homem do homem; mas, contudo, homem e homem são da mesma substância. Louvamos, pois, neste nascimento a igualdade de natureza: falta a igualdade de tempo. Naquele gênero de semelhanças, porém, que nós demos, do esplendor do fogo e da imagem do arbusto, não achas a igualdade de natureza, achas a coevidade. Está, pois, ali o todo que aqui se acha a partir de partes singulares e de coisas singulares; e não só isto que está nas criaturas acho todo ali, mas como no criador. Das Atas do Concílio de Éfeso. Por isso, a Escritura divina em algum lugar, de fato, o chama Filho do Pai, noutro lugar o nomeia Verbo, noutro o chama esplendor; dizendo dele cada um destes nomes, para que entendas que as coisas que se dizem de Cristo são contra a blasfêmia: pois, porque o teu filho se faz da mesma natureza que tu, querendo o discurso mostrar uma só substância do Pai e do Filho, diz Filho do Pai aquele que dele nasceu unigênito. Depois, porque o nascimento e o filho, entre nós, dão mostra de paixão, por isso chama a este Filho e também Verbo, mostrando com este nome a impassibilidade do seu nascimento. Mas, porque um pai qualquer, feito como homem, se mostra indubitavelmente mais velho que o seu filho, para que não pensasses isto mesmo também da natureza divina, chama esplendor ao Unigênito do Pai: pois o esplendor nasce, de fato, do sol, mas não se entende posterior ao sol. Que o esplendor, pois, te anuncie que o Filho coexiste sempre com o Pai; que o Verbo mostre a impassibilidade do nascimento; que o nome de Filho insinue a consubstancialidade.
+
+@trecho Crisóstomo | hom. 2 sobre João
+Mas dizem eles que isto, isto é, no princípio, não mostra simplesmente a eternidade: pois também do céu e da terra isto foi dito. “No princípio (diz Gn 1): fez Deus o céu e a terra.” Mas que tem de comum o era com o fez? Pois, assim como o é, quando, de fato, se diz do homem, significa só o tempo presente; quando, porém, de Deus, aquilo que é sempre e eternamente; assim também o era, quando, de fato, se diz da nossa natureza, significa o tempo passado; quando, porém, de Deus, mostra a eternidade.
+
+@trecho Orígenes | hom. 2, sobre diversos lugares
+Pois o verbo ser tem dupla significação: às vezes declara movimentos temporais, segundo a analogia dos outros verbos; às vezes designa a substância de cada coisa de que se predica, sem nenhum movimento temporal; por isso também se chama substantivo.
+
+@trecho Hilário | 2 da Trindade (perto do meio)
+Olha, pois, para o mundo, entende o que dele está escrito: “No princípio fez Deus o céu e a terra.” Faz-se, pois, no princípio o que é criado, e contém idades aquilo que no princípio é contido para que se fizesse. O pescador, porém, iletrado, indouto, é livre do tempo, solto dos séculos, venceu todo princípio: pois era o que é, e não se encerra em tempo algum de modo que tenha começado aquilo que antes era no princípio do que se fazia.
+
+@trecho Alcuíno
+Contra aqueles, pois, que por causa do nascimento temporal diziam que Cristo não existira sempre, começa o evangelista pela eternidade do Verbo, dizendo: No princípio era o Verbo.
+
+@secao 2 | Vulgata Jo 1,1-1 | atual Jo 1,1-1 | Parma p. 258 (Evangelho), p. 261 (comentário)
+@evangelho
+E o Verbo era junto de Deus,
+
+@trecho Crisóstomo | hom. 2
+Porque isto é sobretudo próprio de Deus, ser eterno e sem princípio; isto pôs primeiro: depois, para que ninguém, ouvindo, No princípio era o Verbo, diga ingênito o Verbo, logo afastou isto, dizendo, E o Verbo era junto de Deus.
+
+@trecho Hilário | 2 da Trindade
+Pois sem princípio é junto de Deus; e quem está ausente do tempo não está ausente do autor.
+
+@trecho Basílio | hom. sobre o início de João
+Diz isto de novo por causa dos que blasfemam que não era. Onde, pois, era o Verbo? Não em lugar se contêm as coisas incircunscritíveis. Mas onde era? Junto de Deus: nem o Pai se contém em lugar, nem o Filho em circunscrição alguma.
+
+@trecho Orígenes | hom. 2, sobre João
+É útil também aduzir que se diz que o verbo vem a alguns, por exemplo a Oseias, ou a Isaías, ou a Jeremias: mas a Deus não vem, como se antes não fosse junto dele: pelo fato, pois, de que está continuamente nele, diz-se: E o Verbo era junto de Deus: porque nem desde o princípio foi separado do Pai.
+
+@trecho Crisóstomo | hom. 3
+Também não disse, Era em Deus, mas Era junto de Deus, mostrando-nos a eternidade que é segundo a sua hipóstase.
+
+@trecho Teofilato | neste lugar
+Parece-me, porém, que Sabélio foi derrubado por este dito. Pois ele dizia que o Pai e o Filho e o Espírito Santo são uma só pessoa, que umas vezes apareceu como Pai, outras como Filho, outras como Espírito Santo. Mas é manifestamente confundido por esta palavra: E o Verbo era junto de Deus. Pois aqui o evangelista declara que um é o Filho, outro Deus, isto é, o Pai.
+
+@secao 3 | Vulgata Jo 1,1-1 | atual Jo 1,1-1 | Parma p. 258 (Evangelho), p. 261 (comentário)
+@evangelho
+E Deus era o Verbo.
+
+@trecho Hilário | 2 da Trindade (perto do meio)
+Dirás: O Verbo é som da voz, enunciação dos assuntos, e elocução dos pensamentos: este Verbo era no princípio junto de Deus, porque o discurso do pensamento é eterno, uma vez que quem pensa é eterno. Mas como era no princípio o que não é nem antes do tempo nem depois do tempo? E não sei se ele mesmo pode estar no tempo. Pois o discurso dos que falam não existe antes que falem, e, quando tiverem falado, não existirá: pois, naquilo mesmo que falam, ao terminarem, já não existirá aquilo por onde começaram. Mas, se tu, ouvinte rude, admitiras a primeira sentença, no princípio era o Verbo, que perguntas sobre a seguinte, E o Verbo era junto de Deus? Porventura ouviras falar de Deus, para que tomasses o discurso de um pensamento escondido; ou escapara a João que diferença havia entre estar em e estar junto? Pois aquilo que era no princípio não se predica estar em outro, mas com outro. Espera, pois, o estado e o nome do verbo: pois diz: E Deus era o Verbo. Cessa o som da voz e o dizer do pensamento. O Verbo aqui é coisa, não som; natureza, não discurso; Deus, não vazio.
+
+@trecho Hilário | 7 da Trindade (antes do meio)
+Simples, porém, é a denominação, e carece do tropeço de um acréscimo alheio. A Moisés foi dito, em Ex 4: “Dei-te como Deus ao Faraó:” mas porventura não se acrescentou a causa do nome, quando se diz ao Faraó? Pois Moisés foi dado como Deus ao Faraó, enquanto é temido, enquanto é rogado, enquanto castiga, enquanto cura. E uma coisa é ser dado como Deus, outra ser Deus. Lembro-me também de outra denominação, onde se diz, em Sl 81: “Eu disse: Sois deuses:” mas nisso há a significação de um nome concedido; e, onde se refere, Eu disse, é antes discurso de quem fala do que nome da coisa. Quando, porém, ouço, E Deus era o Verbo, não ouço o Verbo apenas dito, mas entendo demonstrado que é Deus.
+
+@trecho Basílio | hom. 1 sobre o início de João
+Assim, pois, excluindo a acusação dos que blasfemam e perguntam o que é o Verbo, responde: E Deus era o Verbo.
+
+@trecho Teofilato
+Ou de outro modo, faze a ligação. Uma vez que o Verbo era junto de Deus, é manifesto que eram duas pessoas, ainda que uma só natureza exista nas duas: por isso se diz: E Deus era o Verbo; de modo que seja uma só a natureza do Pai e do Filho, já que é uma só a divindade.
+
+@trecho Orígenes | tomo 2 sobre João
+Deve-se acrescentar também que o verbo, enquanto vem aos profetas, ilumina os profetas com a luz da sabedoria: junto de Deus, porém, é o Verbo, recebendo dele o ser Deus: por isso antepôs o que diz, O Verbo era junto de Deus, ao que diz, Deus era o Verbo.
+
+@trecho Crisóstomo | hom. 3, perto do meio
+E não como Platão, dizendo que este, de fato, é um certo intelecto, aquele, porém, a alma do mundo: pois estas coisas estão longe da natureza divina. Mas dizem que o Pai foi chamado Deus com o acréscimo do artigo, o Filho, porém, sem ele. Que dizer, pois, quando o Apóstolo diz, em Tt 2: “Do grande Deus e Salvador nosso Jesus Cristo:” e de novo, em Rm 9: “Que é Deus sobre todas as coisas:” mas também, escrevendo aos Romanos, diz, no cap. 1: “Graça a vós, e paz da parte de Deus nosso Pai:” sem o acréscimo do artigo. Mas também era supérfluo pôr aqui o que fora acrescentado logo acima. Não, pois, porque o artigo não foi acrescentado ao Filho, por isso o Filho é Deus menor.
+
+@secao 4 | Vulgata Jo 1,2-2 | atual Jo 1,2-2 | Parma p. 258 (Evangelho), p. 261–262 (comentário)
+@evangelho
+Este era no princípio junto de Deus.
+
+@trecho Hilário | 2 da Trindade (perto do meio)
+Porque dissera, Deus era o Verbo, perturbo-me com o dito, e o discurso insólito me abala, já que os profetas anunciaram um só Deus. Mas, para que a minha perturbação não possa avançar mais adiante, o pescador dá a dispensação de tão grande mistério, e refere tudo a um só, sem ultraje, sem abolição, sem tempo, dizendo: Este era no princípio junto de Deus: junto de um só Deus ingênito, do qual ele mesmo é Deus unigênito (!) de um só, se prega.
+
+@trecho Teofilato
+E de novo, para que uma suspeita diabólica não perturbasse alguns, de que porventura, sendo o Verbo Deus, se tivesse insurgido contra o Pai, como fabulam alguns dos gentios, e, separado do Pai, tivesse sido contrário ao próprio Pai, diz: Este era no princípio junto de Deus; como se dissesse: Este Verbo de Deus nunca existiu separado de Deus.
+
+@trecho Crisóstomo | hom. 3, pouco depois do início
+Ou então, para que, ouvindo, no princípio era o Verbo, não o julgues, de fato, eviterno, mas suponhas a vida do Pai mais antiga por algum espaço, introduziu: Este era no princípio junto de Deus: pois nunca foi solitário longe dele; mas sempre Deus era junto de Deus. (no mesmo lugar, perto do meio). Ou então, porque dissera, Deus era o Verbo, para que ninguém julgue menor a divindade do Filho, logo põe as coisas que dão a conhecer a sua própria divindade: e tomando a eternidade, quando diz: Este era no princípio junto de Deus; e acrescentando o que foi feito: Todas as coisas foram feitas por ele.
+
+@trecho Orígenes | tomo sobre João
+Ou de outro modo, depois que o evangelista antepusera três proposições, retoma as três numa só, dizendo, Este era no princípio junto de Deus. Pois na primeira das três aprendemos em que era o Verbo, porque era no princípio; na segunda, junto de quem, porque junto de Deus; na terceira, o que era o Verbo, porque Deus. Como que mostrando, pois, que o Verbo antes dito é Deus, pelo fato de dizer este, e recolhendo numa quarta proposição o que diz, No princípio era o Verbo, e o Verbo era junto de Deus, e Deus era o Verbo, diz: Este era no princípio junto de Deus. Perguntará, porém, alguém por que não foi dito: No princípio era o Verbo de Deus, e o Verbo de Deus era junto de Deus, e Deus era o Verbo de Deus. Quem quer que, porém, confesse que a verdade é única: é claro que também a sua demonstração, que é a sabedoria, é uma só. Mas, se a verdade é uma, e a sabedoria uma, também o Verbo que enuncia a verdade, e expande a sabedoria nos que são suscetíveis, será certamente um só. Nem dizemos isto negando que o Verbo seja de Deus, mas mostrando a utilidade da omissão deste vocábulo, de Deus. O próprio João também diz em Ap 19: “E o seu nome é Verbo de Deus”
+
+@trecho Alcuíno
+De que modo, porém, põe o verbo substantivo era? Para que entendesses que o Verbo, coeterno a Deus Pai, se antecipou a todos os tempos.

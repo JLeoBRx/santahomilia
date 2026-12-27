@@ -1,0 +1,214 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 2 evangelho",
+   "latim": "Et Verbum erat apud Deum,",
+   "traducao": "E o Verbo era junto de Deus,",
+   "nota": "Critério novo de João, para a avaliação do responsável: «erat» de Jo 1,1-2 é «era» nas quatro frases (seções 1 a 4), também com «apud Deum», onde o uso brasileiro diz «estava junto de Deus». Os trechos comentam o próprio verbo: Orígenes (seção 1, trecho 19) chama-o «verbo substantivo», que designa a substância sem movimento temporal; Crisóstomo (seção 1, trecho 18) opõe «era» a «fez»; Alcuíno (seção 4, trecho 5) pergunta por que o evangelista «põe o verbo substantivo era». Com «estava», o comentário deixaria de falar do texto que está acima dele. «apud» é «junto de» em todos os lugares."
+  },
+  {
+   "bloco": "secao 1 trecho 11",
+   "latim": "In principio, inquit, erat verbum.",
+   "traducao": "No princípio, diz, era o verbo.",
+   "nota": "Parma imprime «verbum» com minúscula nesta citação do lema. Pelo critério das maiúsculas (os nomes divinos como Parma os dá), a tradução guarda a minúscula."
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "latim": "Quis non videat quanta sit hic dissimilitudo ab illo Dei verbo",
+   "traducao": "Quem não vê quanta é aqui a dessemelhança com aquele verbo de Deus",
+   "nota": "Parma imprime «Dei verbo» com minúscula; a tradução a guarda (mesmo critério)."
+  },
+  {
+   "bloco": "secao 1 trecho 3",
+   "latim": "Quotidie autem dicendo verba viluerunt nobis",
+   "traducao": "Ora, por as dizermos todos os dias, as palavras perderam o valor para nós",
+   "nota": "«verbum»: «verbo» onde o texto joga com Verbum/verbum (glossário de Marcos), como no verbo interior de Agostinho e de Basílio e no verbo que vem aos profetas em Orígenes; «verba», no plural, das palavras que se dizem todos os dias, é «palavras» (em português, «verbos» seriam os da gramática)."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "Consuetudo enim est Scripturae verba vocare leges Dei et praecepta",
+   "traducao": "Pois é costume da Escritura chamar palavras às leis de Deus e aos preceitos",
+   "nota": "O mesmo critério do plural: «verba» → «palavras»; o contraste com «hoc autem Verbum» fica no Verbo."
+  },
+  {
+   "bloco": "secao 1 trecho 2",
+   "latim": "Quod graece logos dicitur",
+   "traducao": "O que em grego se diz logos",
+   "nota": "A transliteração «logos» fica como Parma a imprime (critério do grego); «et rationem et verbum» → «tanto razão como verbo», para que «Verbo», logo depois, se leia na mesma palavra."
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "latim": "de Patre scientia, de Patre sapientia",
+   "traducao": "do Pai, ciência; do Pai, sabedoria",
+   "nota": "Agostinho distingue «de Patris scientia» (da ciência do Pai) de «de Patre scientia» (ciência vinda do Pai, que é ciência). A tradução guarda a forma breve do latim, com as vírgulas que a fazem ler."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "latim": "omnis enim creatura infra saeculorum terminos est",
+   "traducao": "pois toda criatura está dentro dos términos dos séculos",
+   "nota": "«terminus» → «término» (glossário fixo de Marcos); aqui são os limites dos séculos."
+  },
+  {
+   "bloco": "secao 1 trecho 12",
+   "latim": "Hoc est principium creaturae Domini.",
+   "traducao": "Este é o princípio da criação do Senhor.",
+   "nota": "«creatura», na citação de Jó 40, é a obra criada do Senhor: «criação»; nos outros lugares do piloto, «criatura»."
+  },
+  {
+   "bloco": "secao 1 trecho 12",
+   "latim": "potest accipi illud ex quo quid est agens",
+   "traducao": "pode tomar-se aquilo a partir do qual algo é, o agente",
+   "nota": "Leitura pelo sentido: dos significados de «princípio», Orígenes escolhe aquele de que uma coisa procede, o agente (o Cristo criador da frase seguinte). A vírgula antes de «o agente» é do português."
+  },
+  {
+   "bloco": "secao 1 trecho 13",
+   "latim": "Aut in principio sic dictum est ac si diceretur, Ante omnia.",
+   "traducao": "Ou no princípio foi dito assim, como se se dissesse, Antes de todas as coisas.",
+   "nota": "«in principio» é aqui a expressão citada do lema; Parma não a marca, e a tradução não acrescenta aspas. «Aut» é «Ou» (não é a fórmula «Vel»)."
+  },
+  {
+   "bloco": "secao 1 trecho 17",
+   "latim": "Adjungunt deinde. Si natus est",
+   "traducao": "Acrescentam depois. Se ao Pai nasceu",
+   "nota": "O ponto depois de «deinde» é de Parma (visto na imagem ampliada três vezes, l272:497:3434) e fica: o português o admite."
+  },
+  {
+   "bloco": "secao 1 trecho 17",
+   "latim": "tamen sicut effusum splendorem minus igne lucentem, aut sicut effusam imaginem minus quam virgultum existentem dicimus",
+   "traducao": "contudo, como dizemos que o esplendor derramado brilha menos que o fogo, ou que a imagem derramada existe menos que o arbusto",
+   "nota": "A frase do objetor é elíptica em latim (subentende-se «assim é o Filho»); a tradução a deixa elíptica, e a resposta «Não, mas a igualdade é completa» a completa."
+  },
+  {
+   "bloco": "secao 1 trecho 17",
+   "latim": "Ex Gestis Concilii ephesini.",
+   "traducao": "Das Atas do Concílio de Éfeso.",
+   "nota": "Sinal de fonte dentro do trecho de Agostinho, como Parma o imprime: o que segue é das Atas de Éfeso. O trecho não se divide (a divisão é a do texto latino de trabalho)."
+  },
+  {
+   "bloco": "secao 1 trecho 18",
+   "latim": "Sed quid commune habet erat ad fecit?",
+   "traducao": "Mas que tem de comum o era com o fez?",
+   "nota": "As palavras citadas vão sem aspas, como em Parma; o artigo «o» faz delas nomes em português («o é», «o era», no mesmo trecho)."
+  },
+  {
+   "bloco": "secao 1 trecho 19",
+   "latim": "Sum enim verbum duplicem habet significationem",
+   "traducao": "Pois o verbo ser tem dupla significação",
+   "nota": "O latim nomeia o verbo pela primeira pessoa («sum»); o português o nomeia pelo infinitivo («ser»). «verbum» aqui é o da gramática; «aliorum verborum» → «dos outros verbos»."
+  },
+  {
+   "bloco": "secao 1 trecho 20",
+   "latim": "et aetates continet quod in principio continetur ut fieret",
+   "traducao": "e contém idades aquilo que no princípio é contido para que se fizesse",
+   "nota": "O sujeito de «continet» é a oração «quod … fieret»; «aetates» é o objeto."
+  },
+  {
+   "bloco": "secao 3 trecho 1",
+   "latim": "Numquid audieras de Deo, ut sermonem reconditae cogitationis acciperes",
+   "traducao": "Porventura ouviras falar de Deus, para que tomasses o discurso de um pensamento escondido",
+   "nota": "Traduzido como Parma imprime («de Deo»). «sermo» → «discurso» (glossário de Marcos), em todo o piloto; «eloquium» → «dizer»; «elocutio» → «elocução»."
+  },
+  {
+   "bloco": "secao 3 trecho 1",
+   "latim": "aut fefellerat Joannem quid esset momenti inter inesse et adesse?",
+   "traducao": "ou escapara a João que diferença havia entre estar em e estar junto?",
+   "nota": "«inesse» e «adesse» são os dois modos de estar («em» e «junto de»), que Hilário opõe; «momenti» é o peso, a diferença entre eles."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "latim": "Vel aliter continua.",
+   "traducao": "Ou de outro modo, faze a ligação.",
+   "nota": "«continua» (imperativo de «continuare»): liga o versículo ao anterior de outro modo. A fórmula «Vel aliter» → «Ou de outro modo»."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "latim": "unde praelocavit hoc quod est, Verbum erat apud Deum, ei quod est, Deus erat Verbum.",
+   "traducao": "por isso antepôs o que diz, O Verbo era junto de Deus, ao que diz, Deus era o Verbo.",
+   "nota": "«hoc quod est», antes de palavras citadas, é «o que diz»; o mesmo em «colligens in propositionem quartam hoc quod est» (seção 4, trecho 4). A maiúscula de «O Verbo» marca o começo da citação, como a de Parma."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "latim": "Romanis scribens dicit cap 1:",
+   "traducao": "escrevendo aos Romanos, diz, no cap. 1:",
+   "nota": "Parma imprime «cap» sem ponto; a abreviatura vai na forma brasileira («cap.»), com «no» antes (critério das referências)."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "latim": "Quid ergo, cum Apostolus dicat",
+   "traducao": "Que dizer, pois, quando o Apóstolo diz",
+   "nota": "«Quid ergo» sem verbo: o português pede «dizer», acréscimo mínimo."
+  },
+  {
+   "bloco": "secao 4 trecho 1",
+   "latim": "Quia dixerat, Deus erat Verbum trepido in dicto",
+   "traducao": "Porque dissera, Deus era o Verbo, perturbo-me com o dito",
+   "nota": "Parma não tem sinal depois de «Verbum» (as palavras citadas em itálico, «trepido» em redondo; visto na imagem ampliada três vezes, l273:1853:3679). A vírgula que separa a citação é do português."
+  },
+  {
+   "bloco": "secao 4 trecho 1",
+   "latim": "ex quo ipse unius unigenitus (!) Deus est, praedicatur",
+   "traducao": "do qual ele mesmo é Deus unigênito (!) de um só, se prega",
+   "nota": "O «(!)» é de Parma (p. 262) e fica depois de «unigênito», como no latim. «unum … unius» → «um só … de um só», como «refert ad unum omnia» → «refere tudo a um só». A ordem do português aproxima o «se prega» do fim, como o latim."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "latim": "Omnia per ipsum facta sunt.",
+   "traducao": "Todas as coisas foram feitas por ele.",
+   "nota": "Citação do lema de Jo 1,3, que abre a seção 5; o lema da seção 5 terá a mesma tradução."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "latim": "aeviternum quidem aestimes",
+   "traducao": "não o julgues, de fato, eviterno",
+   "nota": "«aeviternus»: que dura sempre, mas tem começo; «eviterno», termo próprio, oposto aqui a «sem princípio»."
+  },
+  {
+   "bloco": "secao 4 trecho 4",
+   "latim": "per hoc quod dicit hoc",
+   "traducao": "pelo fato de dizer este",
+   "nota": "«hoc» citado (o «Hoc» do lema, «Este»), sem aspas, como em Parma."
+  },
+  {
+   "bloco": "secao 3 trecho 2",
+   "latim": "Dedi te Deum Pharaoni:",
+   "traducao": "Dei-te como Deus ao Faraó:",
+   "nota": "«Deum» com maiúscula, como Parma; «como» é o acréscimo que o português pede para o predicativo («dar alguém como Deus»), o mesmo em «Deum dari» → «ser dado como Deus»."
+  },
+  {
+   "bloco": "secao 1 trecho 1",
+   "latim": "Omnibus aliis Evangelistis ab incarnatione incipientibus",
+   "traducao": "Enquanto todos os outros evangelistas começam pela encarnação",
+   "nota": "Ablativo absoluto dito com «enquanto». «evangelista» e «profeta» vão com minúscula (critério das maiúsculas de Marcos), «o Apóstolo» com maiúscula."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l271:2163:319",
+   "bloco": "secao 1 trecho 7",
+   "parma": "demontrans",
+   "le": "demonstrans",
+   "traducao": "mostrando em si mesmo todo aquele que gera",
+   "nota": "D5, erro certo: Parma imprime «demontrans»; a tradução lê «demonstrans» (Vivès), «mostrando»."
+  },
+  {
+   "chave": "l272:2271:2352",
+   "bloco": "secao 1 trecho 17",
+   "parma": "similitudinem",
+   "le": "similitudinum",
+   "traducao": "Naquele gênero de semelhanças, porém, que nós demos",
+   "nota": "D5, erro certo: Parma imprime «In illo autem genere similitudinem»; a tradução lê «similitudinum», «de semelhanças», como «in uno genere similitudinum» no mesmo trecho. Achado nesta tradução e visto na imagem ampliada três vezes."
+  },
+  {
+   "chave": "l273:1670:3173",
+   "bloco": "secao 3 trecho 6",
+   "parma": "21:",
+   "le": "2",
+   "traducao": "quando o Apóstolo diz, em Tt 2:",
+   "nota": "D5, erro certo: Parma imprime «ad Tit. 21»; a tradução lê «2» (a citação «Magni Dei et Salvatoris nostri» é de Tt 2,13)."
+  }
+ ],
+ "exames": {
+  "secao 3 trecho 6: algarismos": "Parma imprime «Tit. 21»; a tradução lê «Tt 2» (D5, erro l273:1670:3173 registrado nesta especificação). Os outros algarismos (9, 1) estão iguais."
+ }
+}

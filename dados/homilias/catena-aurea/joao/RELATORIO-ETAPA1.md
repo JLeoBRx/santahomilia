@@ -330,3 +330,15 @@ tradução de João (tarefa 2-01, piloto)». O total passa a 10.688 decisões.
 
 Em Marcos, a mesma procura não acha nenhum caso. A tabela dos erros de Parma
 não muda (210 casos).
+
+## 11. Erro de Parma achado na tradução (tarefa 2-01)
+
+Na tradução do piloto (Etapa 2, tarefa 2-01, 27/12/2026), a leitura de Agostinho na
+seção 1 do capítulo 1 (Sobre as palavras do Senhor, sermão 38) achou um erro de impressão
+que a Etapa 1 não tinha posto na tabela: Parma imprime «In illo autem genere
+similitudinem quod nos dedimus» (p. 260, l272:2271:2352); a leitura é «similitudinum»,
+como «in uno genere similitudinum» poucas linhas antes, no mesmo trecho. A forma foi vista
+na imagem ampliada três vezes e fica no latim como Parma a imprime (D5); a decisão foi
+gravada em `revisao/decisoes.tsv` e a tabela `revisao/erros-de-parma.tsv` passa de 210 para
+211 linhas. As contas das seções 1 e 6 deste relatório são as do encerramento (210) e não
+foram refeitas.

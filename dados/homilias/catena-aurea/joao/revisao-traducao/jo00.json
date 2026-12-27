@@ -1,0 +1,235 @@
+{
+ "_leia": "Conferência da tradução portuguesa de um capítulo de João da Catena Aurea (Etapa 2): a segunda leitura com o latim, bloco a bloco, as dúvidas de tradução, os erros de impressão de Parma (D5) lidos pela tabela joao/revisao/erros-de-parma.tsv e o exame de cada aviso da verificação automática (ferramentas/homilias/catena/traducao.py). Os sha256 prendem a conferência aos dois textos: se um deles mudar, a conferência tem de ser refeita.",
+ "capitulo": "jo00",
+ "tarefa": "2-01",
+ "data": "2026-12-27",
+ "original": "latim/jo00.txt",
+ "traducao": "portugues/jo00.txt",
+ "sha256_original": "80ce6379abacfad7aa75715f673dc68651aab198224846ea759a7c6e8b4a62b9",
+ "sha256_traducao": "f1ccaf5af801c3bc0c2c2e7e157104a1398b9966fd58649652037c865afff26d",
+ "blocos_conferidos": [
+  "parte 1",
+  "parte 1 epigrafe",
+  "parte 1 trecho 1",
+  "parte 1 trecho 2",
+  "parte 1 trecho 3",
+  "parte 1 trecho 4",
+  "parte 1 trecho 5",
+  "parte 1 trecho 6",
+  "parte 1 trecho 7",
+  "parte 1 trecho 8",
+  "parte 1 trecho 9"
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "parte 1 trecho 3",
+   "antes": "Por isso, nestas palavras se designa",
+   "depois": "Por isso, por estas palavras se designa",
+   "motivo": "segunda leitura: «ex verbis istis … designatur» é «por estas palavras se designa» (a matéria é designada pelas palavras de Isaías), não «nelas»"
+  },
+  {
+   "bloco": "parte 1 trecho 4",
+   "antes": "isso o Evangelho diz cumprido, entre os próprios escritores dos Evangelhos João se eleva",
+   "depois": "isso o Evangelho diz cumprido; e, entre os próprios escritores dos Evangelhos, João se eleva",
+   "motivo": "segunda leitura: faltavam o ponto e vírgula de Parma e o «autem» de «inter ipsos autem Evangeliorum scriptores», que aqui só continua («e»)"
+  },
+  {
+   "bloco": "parte 1 trecho 5",
+   "antes": "Agostinho | sobre João, tratado 1",
+   "depois": "Agostinho | sobre João (tratado 1)",
+   "motivo": "segunda leitura: os parênteses de dentro da indicação ficam, como em Marcos («4 de Trin. (cap. 13).» → «4 da Trindade (cap. 13)»)"
+  },
+  {
+   "bloco": "parte 1 trecho 6",
+   "antes": "Agostinho | Harmonia dos evangelistas, liv. 1, cap. 5",
+   "depois": "Agostinho | Harmonia dos evangelistas (liv. 1, cap. 5)",
+   "motivo": "segunda leitura: o mesmo critério dos parênteses de dentro da indicação"
+  },
+  {
+   "bloco": "parte 1 trecho 6",
+   "antes": "tendo seguido os feitos temporais",
+   "depois": "tendo exposto os feitos temporais",
+   "motivo": "segunda leitura: «prosecutos» (os três evangelistas que trataram dos feitos e ditos) é «tendo exposto», e não o «seguir» de quem acompanha"
+  },
+  {
+   "bloco": "parte 1 trecho 9",
+   "antes": "Pois a qual dos teólogos foi dado",
+   "depois": "A qual dos teólogos, porém, foi dado",
+   "motivo": "segunda leitura: o latim tem «Cui autem Theologorum»; «autem» é «porém», não «pois»"
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "parte 1 trecho 6",
+   "latim": "facta Domini multo pauciora narrantem. dicta vero ejus",
+   "traducao": "narrando muito menos feitos do Senhor, mas escrevendo com mais cuidado e mais abundância os seus ditos",
+   "nota": "Parma imprime ponto depois de «narrantem» e segue com minúscula («dicta»), no meio da frase («Joannem … narrantem … conscribentem … tenuisse»); o ponto foi visto na imagem (decisão l269:2144:2504, Etapa 1). O português não admite ponto aí: a tradução põe vírgula. Não é erro D5 (nenhuma palavra muda); fica aqui para o responsável ver."
+  },
+  {
+   "bloco": "parte 1 trecho 3",
+   "latim": "Ex Eccle. Historia (lib. 3 cap. 24, cir. finem).",
+   "traducao": "Da História eclesiástica (liv. 3 cap. 24, perto do fim).",
+   "nota": "Indicação de fonte dentro do texto da Glosa: traduz-se com as formas das indicações (TRADUCAO.md), guardando os parênteses e o ponto de Parma, como «(Cap. 6).» no trecho 6."
+  },
+  {
+   "bloco": "parte 1 trecho 4",
+   "latim": "solis radios irreverberatis aspicit luminibus",
+   "traducao": "olha os raios do sol com olhos que não se ofuscam",
+   "nota": "«irreverberatis luminibus»: olhos que a luz não faz recuar; «lumina» são os olhos. Dito pelo sentido."
+  },
+  {
+   "bloco": "parte 1 trecho 7",
+   "latim": "dum omnia per ejus virtutem in esse producta ostendit",
+   "traducao": "ao mostrar todas as coisas trazidas ao ser pelo seu poder",
+   "nota": "«virtus» pelo sentido (glossário de Marcos): aqui o poder criador, «poder»."
+  },
+  {
+   "bloco": "parte 1 trecho 8",
+   "latim": "Quis ergo non admirabitur habitantem in eo virtutem?",
+   "traducao": "Quem, pois, não admirará o poder que habita nele?",
+   "nota": "«virtus» pelo sentido: o poder de Deus que fala por João, «poder»."
+  },
+  {
+   "bloco": "parte 1 trecho 8",
+   "latim": "barbarus hic et indisciplinatus",
+   "traducao": "este bárbaro e sem instrução",
+   "nota": "«indisciplinatus»: sem instrução (sem escola), não «indisciplinado» no sentido moderno."
+  }
+ ],
+ "erros_de_parma": [],
+ "avisos_examinados": {},
+ "medidas": [
+  {
+   "bloco": "parte 1",
+   "palavras": [
+    0,
+    0
+   ],
+   "razao": null,
+   "frases": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "parte 1 epigrafe",
+   "palavras": [
+    26,
+    31
+   ],
+   "razao": 1.19,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "parte 1 trecho 1",
+   "palavras": [
+    11,
+    15
+   ],
+   "razao": 1.36,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "parte 1 trecho 2",
+   "palavras": [
+    32,
+    38
+   ],
+   "razao": 1.19,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "parte 1 trecho 3",
+   "palavras": [
+    57,
+    72
+   ],
+   "razao": 1.26,
+   "frases": [
+    4,
+    3
+   ]
+  },
+  {
+   "bloco": "parte 1 trecho 4",
+   "palavras": [
+    98,
+    152
+   ],
+   "razao": 1.55,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "parte 1 trecho 5",
+   "palavras": [
+    37,
+    48
+   ],
+   "razao": 1.3,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "parte 1 trecho 6",
+   "palavras": [
+    143,
+    202
+   ],
+   "razao": 1.41,
+   "frases": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "parte 1 trecho 7",
+   "palavras": [
+    166,
+    232
+   ],
+   "razao": 1.4,
+   "frases": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "parte 1 trecho 8",
+   "palavras": [
+    62,
+    77
+   ],
+   "razao": 1.24,
+   "frases": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "parte 1 trecho 9",
+   "palavras": [
+    29,
+    38
+   ],
+   "razao": 1.31,
+   "frases": [
+    2,
+    2
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+@capitulo 0 | Parma p. 257–258
+@lingua pt-BR
+@original latim/jo00.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-01, piloto, 2026-12-27); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo00.json
+
+@parte Prefácio | Parma p. 257–258
+@epigrafe
+Vi o Senhor sentado sobre um trono alto e elevado; e a casa estava cheia da sua majestade; e as coisas que estavam debaixo dele enchiam o templo. Is 6,1.
+
+@trecho Glosa
+Iluminado pela sublimidade da visão divina, o profeta Isaías disse: Vi o Senhor sentado etc.
+
+@trecho Jerônimo | sobre Isaías
+Quem seja este Senhor que é visto, aprendemo-lo mais plenamente no evangelista João, que diz, no cap. 12, Estas coisas disse Isaías, quando viu a glória de Deus, e falou dele: não há dúvida de que designa Cristo.
+
+@trecho Glosa
+Por isso, por estas palavras se designa a matéria deste Evangelho, que se escreve segundo João. Da História eclesiástica (liv. 3 cap. 24, perto do fim). Pois, como o nascimento do Salvador segundo a carne já o tinham descrito ou Mateus ou Lucas, João aqui o calou, e toma o exórdio da teologia e da própria divindade dele; parte que, sem dúvida, lhe foi reservada pelo Espírito Santo, como a alguém insigne.
+
+@trecho Alcuíno
+Por isso, como o Evangelho sobressai a todas as páginas da Escritura, porque o que a Lei e os Profetas predisseram para o futuro, isso o Evangelho diz cumprido; e, entre os próprios escritores dos Evangelhos, João se eleva pela profundidade dos mistérios divinos: ele, desde o tempo da ascensão do Senhor, durante sessenta e cinco anos, pregou a palavra de Deus sem o auxílio da escrita, até os últimos tempos de Domiciano; mas, depois do assassinato de Domiciano, quando, com a permissão de Nerva, voltara do exílio a Éfeso, instado pelos bispos da Ásia, escreveu sobre a divindade de Cristo, coeterna ao Pai, contra os hereges que negavam que Cristo tivesse existido antes de Maria. Por isso, com razão, na figura dos quatro animais, é comparado à águia que voa, a qual voa mais alto que todas as aves, e olha os raios do sol com olhos que não se ofuscam.
+
+@trecho Agostinho | sobre João (tratado 1)
+Pois João transcende todos os cumes das terras, transcende todos os campos do ar, transcende todas as alturas dos astros, transcende todos os coros e legiões dos anjos: pois, se não transcendesse todas estas coisas que foram criadas, não chegaria àquele por quem todas as coisas foram feitas.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 1, cap. 5)
+Daí se dá a entender, se atentares com cuidado, que os três evangelistas, tendo exposto os feitos temporais do Senhor e os ditos que mais valiam para formar os costumes da vida presente, se ocuparam da virtude ativa; e que João, narrando muito menos feitos do Senhor, mas escrevendo com mais cuidado e mais abundância os seus ditos, sobretudo os que davam a entender a unidade da Trindade e a felicidade da vida eterna, pôs a sua intenção e a sua pregação em recomendar a virtude contemplativa. (Cap. 6). Por isso, os três animais pelos quais são designados os outros três evangelistas, seja o leão, seja o homem, seja o novilho, andam sobre a terra: porque os três evangelistas se ocuparam sobretudo das coisas que Cristo operou na carne, e dos preceitos de levar a vida mortal que deu aos que trazem a carne; ao passo que João voa como águia acima das nuvens da fraqueza humana, e contempla a luz da verdade imutável com os olhos agudíssimos e firmíssimos do coração: pois tem em vista sobretudo a própria divindade do Senhor, pela qual é igual ao Pai, e cuidou de recomendá-la principalmente no seu Evangelho, quanto julgou bastar entre os homens.
+
+@trecho Glosa
+Pode, pois, o evangelista João dizer com o profeta Isaías: Vi o Senhor sentado sobre um trono alto e elevado: enquanto, com a agudeza da sua vista, contemplou Cristo reinando na majestade da divindade; a qual, de fato, também é alta por sua natureza, e elevada sobre todas as outras coisas. Diga também o evangelista João: E a casa estava cheia da sua majestade: porque narra que todas as coisas foram feitas por ele, e que todos os homens que vêm a este mundo são iluminados pela sua luz. Diga também que as coisas que estavam debaixo dele enchiam o templo: porque diz, no cap. 1: O Verbo se fez carne, e vimos a glória como do Unigênito do Pai, cheio de graça e de verdade, segundo o que da sua plenitude todos nós recebemos. Assim, pois, as palavras postas no começo contêm a matéria deste Evangelho, no qual o próprio João dá a entender o Senhor sentado sobre um trono alto, mostrando a divindade de Cristo; e mostra que a terra se enche da sua majestade, ao mostrar todas as coisas trazidas ao ser pelo seu poder e cheias das suas próprias perfeições; e ensina que as coisas que estão debaixo dele, isto é, os mistérios da humanidade, enchem o templo, isto é, a Igreja, ao prometer aos fiéis, nos sacramentos da humanidade de Cristo, tanto a graça como a glória.
+
+@trecho Crisóstomo | hom. 1 sobre João
+Quando, pois, este bárbaro e sem instrução diz tais coisas, que nenhum dos homens que estão na terra jamais conheceu, se só houvesse isto, seria um grande milagre. Agora, porém, junto com isto dá também outro argumento, maior que este, de que as coisas que aqui se dizem lhe foram inspiradas por Deus, isto é, que todos o ouvem e ele persuade a todos em todo o tempo. Quem, pois, não admirará o poder que habita nele?
+
+@trecho Orígenes | hom. 2 sobre diversos lugares
+João interpreta-se graça de Deus, ou aquele em quem está a graça, ou a quem foi dado. A qual dos teólogos, porém, foi dado penetrar assim os mistérios escondidos do sumo Bem, e assim comunicá-los às mentes humanas?

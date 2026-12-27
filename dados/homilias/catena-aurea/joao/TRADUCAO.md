@@ -1,0 +1,190 @@
+# Tradução portuguesa de João — critérios (Etapa 2)
+
+Este documento diz como se traduz a Catena Aurea de João. **Os critérios de Marcos
+(`../marcos/TRADUCAO.md`) valem inteiros para João**: tradução integral, os mesmos blocos e
+as mesmas linhas do latim, português do Brasil, o Evangelho traduzido do latim da Catena,
+a pontuação, as aspas, os parênteses e as maiúsculas de Parma, as referências na forma
+brasileira, o grego como Parma o imprime, os autores na forma portuguesa (D3), as
+indicações na forma curta, o glossário fixo e as fórmulas fixas. Aqui está só o que João
+acrescenta e o modo de aplicar aqueles critérios aos textos de João.
+
+Os pontos marcados **(novo, para aprovação)** são propostos pelo piloto da tarefa 2-01
+(`portugues/jo00.txt` e `oficina/rascunhos/jo01.txt`, seções 1 a 4) e dependem da avaliação
+do responsável.
+
+## Base
+
+- **Texto de partida:** o texto latino de trabalho de `latim/` (Parma, tomo 12, com as
+  decisões da Etapa 1, conferido com Vivès, tomo 17; João não tem o Turim).
+- **Erros de impressão de Parma (D5):** ficam no latim; a tradução segue a leitura da
+  tabela `revisao/erros-de-parma.tsv`, e cada erro do capítulo vai registrado na
+  conferência (`verificar-espec` os cobra). Achado novo durante a tradução: o tradutor o
+  anota no diário; o revisor o confere na imagem de Parma e o põe na tabela (tarefa 2-01:
+  «similitudinem» → «similitudinum», jo01, seção 1).
+- **O Corpus Thomisticum serve só para conferir** (D8): nada dele se copia para o
+  projeto. Nenhuma tradução moderna da Catena ou da Bíblia é copiada; a inglesa de Oxford
+  (1841–45) é só consulta.
+- **Ponto de Parma que o português não admite**, no meio de uma frase que continua com
+  minúscula («narrantem. dicta», jo00): a tradução põe a vírgula que a frase pede, e a
+  conferência registra o lugar como dúvida. Não é erro D5 (nenhuma palavra muda).
+- **Sinais de fonte dentro do texto** («Ex Eccle. Historia (lib. 3 cap. 24, cir.
+  finem).», «Ex Gestis Concilii ephesini.», «(Cap. 6).», «(ibid circ. med.).») traduzem-se no
+  mesmo lugar, com as formas das indicações e com os parênteses e o ponto de Parma. O
+  trecho não se divide.
+- **«(!)» de Parma fica** no mesmo lugar («unigenitus (!) Deus», jo01, seção 4).
+
+## O verbo do prólogo (Jo 1,1-2) — (novo, para aprovação)
+
+- **«erat» é «era» nas quatro frases**, também com «apud Deum»: «No princípio era o Verbo,
+  e o Verbo era junto de Deus, e Deus era o Verbo. Este era no princípio junto de Deus.»
+  O uso brasileiro diz «estava junto de Deus», mas os trechos comentam o próprio verbo:
+  Orígenes chama-o «verbo substantivo», que designa a substância sem movimento temporal;
+  Crisóstomo opõe «era» a «fez»; Alcuíno pergunta por que o evangelista «põe o verbo
+  substantivo era». Com «estava», o comentário deixaria de falar do texto que está acima
+  dele. O mesmo vale nos trechos («sed semper Deus apud Deum erat» → «mas sempre Deus era
+  junto de Deus»; «Sine principio enim est apud Deum» → «Pois sem princípio é junto de
+  Deus»).
+- **«apud» é «junto de»**; «inesse» e «adesse» (Hilário) → «estar em» e «estar junto».
+- **«Hoc» do versículo 2 é «Este»** (o Verbo), também quando o trecho cita só a palavra
+  («per hoc quod dicit hoc» → «pelo fato de dizer este»).
+- **«sum» nomeado como verbo** («Sum enim verbum duplicem habet significationem») → «o verbo
+  ser»: o latim nomeia o verbo pela primeira pessoa, o português pelo infinitivo.
+- **Palavras citadas sem aspas** («quid commune habet erat ad fecit») ficam sem aspas, como
+  em Parma; o artigo as faz nomes em português («o era com o fez», «o é»).
+
+## Verbum e verbum em João
+
+O glossário de Marcos diz: «verbum» → «palavra»; «verbo» onde o texto joga com
+Verbum/verbum. Em João o jogo é constante, e a regra fica assim:
+
+- **Verbum (Cristo) → Verbo**, com a caixa de Parma: onde Parma imprime minúscula, ainda
+  numa citação do lema, a tradução guarda a minúscula («In principio, inquit, erat
+  verbum» → «No princípio, diz, era o verbo»; «ab illo Dei verbo» → «aquele verbo de
+  Deus»).
+- **verbum na analogia → verbo**: o verbo interior, o verbo da mente, o verbo humano, o
+  verbo que soa fora, o verbo que vem aos profetas (Agostinho, Basílio, Orígenes); e o
+  verbo da gramática.
+- **verba, no plural, das palavras ditas ou escritas → palavras** («Quotidie dicendo verba
+  viluerunt» → «as palavras perderam o valor»; «Scripturae verba vocare leges Dei» →
+  «chamar palavras às leis de Deus»): em português, «verbos» seriam os da gramática.
+- **«verbum» de uma citação que não é o Verbo** («ex hoc verbo», «ex verbis istis») →
+  «palavra(s)».
+- **sermo → discurso** (glossário de Marcos), também em Hilário («sermo cogitationis» → «o
+  discurso do pensamento»; «natura, non sermo» → «natureza, não discurso»).
+
+## Autores (D3)
+
+A tabela de Marcos vale; João acrescenta:
+
+| Latim | Português |
+|---|---|
+| Alcuinus | Alcuíno |
+| Basilius | Basílio |
+| Didymus | Dídimo |
+| Haymo | Haimo |
+
+Os nomes de João são os de Marcos e estes quatro (Augustinus, Chrysostomus,
+Theophylactus, Alcuinus, Origenes, Beda, Gregorius, Hilarius, Glossa, Didymus, Hieronymus,
+Basilius, Haymo, Eusebius, Cyrillus, Ambrosius); a ferramenta recusa um nome fora da tabela.
+
+## Indicações das fontes de João (forma curta)
+
+As formas de Marcos valem (os parênteses de dentro ficam; sem parênteses de fora e sem
+ponto final, salvo o de abreviatura; nada se omite e nada se acrescenta). João acrescenta:
+
+| Latim | Português |
+|---|---|
+| in Joan., super Joan., super Joannem | sobre João |
+| hom. N in Joan., homil. N in Joan. | hom. N sobre João |
+| tract. N, tr. N, tractat. N | tratado N |
+| tract. N in Joan. | tratado N sobre João |
+| super Joan. (tract. N) | sobre João (tratado N) |
+| tom. N in Joan., tomo N in Joan. | tomo N sobre João |
+| tom. N, tomo N | tomo N |
+| tom. In Joan. | tomo sobre João (como a edição o dá, sem número) |
+| in hom. (in princ. Joannis), hom. in princ. Joan., hom. in prin. Joan. | hom. sobre o início de João |
+| hom. N in princ. Joan. | hom. N sobre o início de João |
+| in hom. (N in diver. locos), in hom. (N, in divers. loc.) | hom. N sobre diversos lugares (com a vírgula, se a edição a dá) |
+| lib. 83 quaest. (qu. N), lib. 83 Quaest. (quaest. N) | Oitenta e três questões (questão N) — só o número 83 é essa obra |
+| de ver. Dom., de verb. Dom., de Verb. Dom. (serm. N, ser. N) | Sobre as palavras do Senhor (sermão N) |
+| N de Trin. (cap. N) | N da Trindade (cap. N) |
+| hom. eadem, hom. ead., homil. ead., homil. eadem | mesma hom. |
+| tract. eod., tract. eodem, tr. eod. | mesmo tratado |
+| hom. cit., homil. cit. | hom. citada |
+| loc. cit. | no lugar citado |
+| sparsim | aqui e ali |
+| hom. N et N | hom. N e N |
+| in N cap. Joan. | sobre o cap. N de João |
+| in Joan. ubi supra | sobre João, no lugar citado |
+| de Spiritu sancto | O Espírito Santo |
+| super Ezechielem | sobre Ezequiel |
+| post princ. | depois do início |
+| ultra med. | além do meio |
+| lib. et cap. eodem | mesmo livro e capítulo |
+| Ex Eccle. Historia (no texto) | Da História eclesiástica |
+| Ex Gestis Concilii ephesini (no texto) | Das Atas do Concílio de Éfeso |
+
+Uma forma de João que não esteja aqui nem em Marcos: o tradutor a fixa no primeiro lugar
+em que aparece, pelas regras acima, e a registra no diário; o revisor a confirma e a põe
+nesta tabela.
+
+## Glossário de João (fixo)
+
+O glossário de Marcos vale. Termos de João fixados no piloto:
+
+| Latim | Português |
+|---|---|
+| substantia | substância |
+| hypostasis | hipóstase |
+| essentia | essência |
+| ens, entia | ente, entes |
+| persona | pessoa |
+| natura | natureza |
+| deitas, divinitas | divindade |
+| Unigenitus (nome) / unigenitus (adjetivo) | Unigênito / unigênito, com a caixa de Parma |
+| ingenitus | ingênito |
+| generatio / nativitas | geração / nascimento |
+| coaeternus, coaevus, coaevitas | coeterno, coevo, coevidade |
+| consubstantialitas | consubstancialidade |
+| aequalis, aequalitas | igual, igualdade |
+| passibilis, impassibiliter, impassibilitas | passível, impassivelmente, impassibilidade |
+| aeviternus | eviterno |
+| articulus (gramática) | artigo |
+| nuncupatio | denominação |
+| splendor | esplendor |
+| imago | imagem |
+| scientia | ciência |
+| sapientia / Sapientia | sabedoria / Sabedoria (Cristo), com a caixa de Parma |
+| cogitatio | pensamento |
+| species (Orígenes, sentidos de «princípio») | espécie |
+| exempla (as ideias na Sabedoria) | exemplares |
+| propositio | proposição |
+| creatura | criatura («princípio da criação», na citação de Jó 40) |
+| creator, Conditor | criador, com a caixa de Parma |
+| dispensatio | dispensação |
+| sacramentum (Hilário: «sacramenti tanti») | mistério (critério de Marcos: sentido oculto) |
+| Theologus | teólogo |
+
+Termos próprios de João que o piloto ainda não encontrou (por exemplo Paraclitus,
+clarificare e claritas, manere e mansio): o tradutor os fixa no primeiro capítulo em que
+aparecem, registra a escolha e a razão no diário, e o revisor a confirma antes do
+capítulo seguinte. **Um mesmo lema citado adiante traduz-se como no seu Evangelho**
+(«Omnia per ipsum facta sunt», citado na seção 4 de jo01, → «Todas as coisas foram feitas
+por ele», que será o lema da seção 5).
+
+## Verificação
+
+A mesma ferramenta de Marcos, que agora lê o livro pelo código do capítulo («jo» é João):
+
+```
+python3 ferramentas/homilias/catena/traducao.py medir jo00
+python3 ferramentas/homilias/catena/traducao.py medir-rascunho jo01
+python3 ferramentas/homilias/catena/traducao.py verificar-espec jo01 dados/homilias/catena-aurea/joao/oficina/especificacoes/jo01.json
+python3 ferramentas/homilias/catena/traducao.py registrar jo00 dados/homilias/catena-aurea/joao/oficina/especificacoes/jo00.json 2-01 2026-12-27
+CATENA_LIVRO=joao python3 ferramentas/homilias/catena/traducao.py conferir
+```
+
+Cada capítulo pronto tem a sua conferência em `revisao-traducao/joNN.json`; as escolhas
+de cada capítulo vão em `DIARIO-DA-TRADUCAO.md`. O site precisa de revisão humana: a
+tradução e a conferência são do projeto, feitas do latim de Parma, e não substituem a
+leitura de quem conheça os Padres.
