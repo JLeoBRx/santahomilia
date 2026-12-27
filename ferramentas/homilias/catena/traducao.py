@@ -14,7 +14,8 @@ Compara marcos/portugues/mcNN.txt (ou o rascunho marcos/oficina/rascunhos/mcNN.t
            tradução ou latim mudados depois da conferência registrada (marcos/revisao-traducao/mcNN.json); erro de
            impressão de Parma (D5) do capítulo sem registro na conferência;
   avisos — o que pede nova leitura do trecho: proporção de palavras fora do comum, número de frases diferente,
-           algarismos diferentes, palavra latina que sobrou, fórmula fixa que falta (FORMULAS). Cada aviso tem de ter o
+           algarismos diferentes, palavra latina que sobrou, fórmula fixa que falta (FORMULAS) ou que não abre o bloco
+           (INICIOS: «Ou então,», «Segue-se:»). Cada aviso tem de ter o
            exame registrado na conferência; um aviso sem exame é erro.
 
 Rascunho parcial: um rascunho pode trazer, no cabeçalho, «@parcial secoes 1-K»; então só se comparam os blocos do
@@ -107,6 +108,13 @@ FORMULAS = (
     ('«Sequitur» → «Segue-se»', re.compile(r'\bsequitur\b', re.I), re.compile(r'\bsegue-se\b|\bse segue\b', re.I)),
     ('«Amen dico» → «Em verdade … digo»', re.compile(r'\bamen dico\b', re.I), re.compile(r'\bem verdade\b', re.I)),
     ('«Vel aliter» → «Ou de outro modo»', re.compile(r'\bvel aliter\b', re.I), re.compile(r'\bou de outro modo\b', re.I)),
+    ('«unde sequitur» → «por isso se segue»', re.compile(r'\bunde sequitur\b', re.I), re.compile(r'\bpor isso se segue\b', re.I)),
+)
+# fórmulas do começo do bloco (lição 2 do fecho da Etapa 2 de Marcos, oficina/revisao.md): quando o latim abre o
+# trecho ou a ligação com a fórmula, a tradução abre com a forma fixada, com a sua pontuação («Ou então,» com a vírgula)
+INICIOS = (
+    ('«Vel» → «Ou então,»', re.compile(r'^Vel\b(?!\s+aliter)'), re.compile(r'^Ou então,')),
+    ('«Sequitur:» → «Segue-se:»', re.compile(r'^Sequitur\s*:'), re.compile(r'^Segue-se:')),
 )
 
 
@@ -270,6 +278,7 @@ def medir(cod, pasta=None):
             avisos['%s: latim' % r] = 'palavras latinas na tradução: %s' % ', '.join(sobra)
         fx = ['%s (%d no latim, %d na tradução)' % (nome, len(a.findall(tf)), len(b.findall(tp)))
               for nome, a, b in FORMULAS if len(b.findall(tp)) < len(a.findall(tf))]
+        fx += ['%s (no começo do bloco)' % nome for nome, a, b in INICIOS if a.match(tf.strip()) and not b.match(tp.strip())]
         if fx:
             avisos['%s: fórmula' % r] = '; '.join(fx)
     return erros, avisos, medidas

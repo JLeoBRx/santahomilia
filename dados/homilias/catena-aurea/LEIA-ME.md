@@ -7,9 +7,13 @@ Marcos, como piloto, com aprovação do responsável em 23/12/2026.
 O segundo livro é João (decisão D7): a Etapa 0 (levantamento) foi autorizada
 pelo responsável em 25/12/2026 e está feita. Ele a avaliou e autorizou, no
 mesmo dia, a Etapa 1 (o texto latino), com o OCR novo de Parma no lugar de
-Turim, que não tem o volume de João. A Etapa 1 está feita e aguarda a
-avaliação do responsável; a Etapa 2 (tradução) depende de autorização. Os
-arquivos ficam em `joao/`.
+Turim, que não tem o volume de João. A Etapa 1 está feita e foi avaliada
+pelo responsável, que autorizou a Etapa 2 (tradução) em 27/12/2026. O piloto
+da tradução (o prefácio e Jo 1,1-2) foi aprovado no mesmo dia, com os
+critérios de João e a nota de tradução sobre «era junto de Deus»; a oficina do
+tradutor (tarefa 2-02) está pronta, com os capítulos na ordem do calendário, e
+o ciclo 1 (o resto de Jo 1) depende de autorização. Os arquivos ficam em
+`joao/`.
 
 | Arquivo | O que é |
 |---|---|
@@ -36,7 +40,7 @@ arquivos ficam em `joao/`.
 | [`joao/portugues/`](joao/portugues/) | a tradução portuguesa de João, capítulo por capítulo (Etapa 2): `jo00.txt`, o prefácio, traduzido no piloto (tarefa 2-01) |
 | [`joao/revisao-traducao/`](joao/revisao-traducao/) | a conferência de cada capítulo traduzido de João (segunda leitura com o latim, dúvidas, erros de Parma, avisos examinados, sha256 dos dois textos) |
 | [`joao/DIARIO-DA-TRADUCAO.md`](joao/DIARIO-DA-TRADUCAO.md) | as escolhas de tradução de João, capítulo por capítulo, com o porquê |
-| [`joao/oficina/`](joao/oficina/) | o trabalho em curso da tradução de João: o rascunho do piloto de `jo01` (seções 1 a 4) e as especificações das conferências |
+| [`joao/oficina/`](joao/oficina/) | a oficina da tradução de João (tarefa 2-02): as instruções para o tradutor (`INSTRUCOES-TRADUTOR.md`), o diário de trabalho do tradutor (`diario-do-tradutor.md`), o caderno do revisor com o plano dos lotes e as lições (`revisao.md`), os rascunhos (`rascunhos/`, a começar pelo piloto de `jo01`, seções 1 a 4) e as especificações das conferências (`especificacoes/`) |
 | [`indice.json`](indice.json) | o índice próprio que o site lê (Etapa 3, decisão D2), separado do índice das homilias: as seções com os autores e os dias, e os Evangelhos de Marcos do índice das leituras com as seções que leem ao menos um versículo deles. **Gerado:** não edite à mão; rode `node ferramentas/homilias/catena/indice_site.mjs gerar` (os testes falham se estiver desatualizado). O estado de cada livro (`previa` ou `publicada`) fica em `ESTADO`, no começo da ferramenta; Marcos está `publicada` |
 
 Situação: Etapas 0 e 1 concluídas. Os erros de impressão de Parma ficam no

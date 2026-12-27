@@ -574,6 +574,44 @@ describe('Catena Aurea, João, Etapa 2 (tradução)', { skip: !fs.existsSync(pat
     assert.match(T, /Limitação: o texto do Lecionário em uso no Brasil não foi conferido para esta nota/);
   });
 
+  test('a oficina de João (2-02): instruções, diário do tradutor, caderno do revisor e plano dos lotes na ordem do calendário', () => {
+    const e = R.joao.etapas.etapa_2;
+    assert.match(e.tarefas[1].estado, /^concluída/);
+    for (const f of ['INSTRUCOES-TRADUTOR.md', 'diario-do-tradutor.md', 'revisao.md']) {
+      assert.ok(fs.existsSync(path.join(J, 'oficina', f)), f);
+      assert.ok(e.tarefas[1].resultado.includes(f), f);
+    }
+    const I = fs.readFileSync(path.join(J, 'oficina', 'INSTRUCOES-TRADUTOR.md'), 'utf8');
+    // o ramo é o de João, e as testemunhas que as instruções nomeiam existem
+    assert.ok(I.includes('`claude/catena-joao-etapa0`') && !I.includes('claude/catena-aurea-etapa0'));
+    for (const f of ['fontes/parma-archive.txt', 'fontes/vives.txt']) assert.ok(I.includes(`\`${f}\``) && fs.existsSync(path.join(J, f)), f);
+    assert.ok(I.includes('`fontes/parma-tesseract/lNNN.txt`') && fs.existsSync(path.join(J, 'fontes', 'parma-tesseract', 'l272.txt')));
+    assert.match(I, /O Corpus Thomisticum é do revisor, só para conferir \(decisão\s+D8\)/);
+    assert.ok(!/\bmc\d\d\b/.test(I.replace(/mc02/g, '')), 'código de Marcos nas instruções de João');
+    // o plano: cada capítulo de João (jo01 a jo21) num só ciclo, e as palavras de cada ciclo conferem com o latim
+    const plano = fs.readFileSync(path.join(J, 'oficina', 'revisao.md'), 'utf8').split('\n').filter((l) => /^\| \d+ \|/.test(l));
+    assert.equal(plano.length, 9);
+    const palavras = (t) => t.split('\n').filter((l) => !l.startsWith('@')).join(' ').split(/\s+/).filter(Boolean).length;
+    const vistos = [];
+    for (const l of plano) {
+      const [, , caps, pal] = l.split('|').map((x) => x.trim());
+      let soma = 0;
+      for (const c of caps.match(/jo\d\d/g)) {
+        vistos.push(c);
+        const la = fs.readFileSync(path.join(J, 'latim', c + '.txt'), 'utf8');
+        // jo01: só as seções 5 a 27 (as seções 1 a 4 são do piloto)
+        soma += c === 'jo01' ? palavras(la.split(/\n(?=@secao )/).slice(5).join('\n')) : palavras(la);
+      }
+      const n = Number(pal.replace(/^cerca de /, '').replace('.', ''));
+      assert.ok(Math.abs(n - soma) <= 50, `${caps}: ${n} no plano, ${soma} no latim`);
+    }
+    assert.deepEqual([...vistos].sort(), Array.from({ length: 21 }, (_, i) => `jo${String(i + 1).padStart(2, '0')}`));
+    assert.match(fs.readFileSync(path.join(J, 'oficina', 'revisao.md'), 'utf8'), /\*\*Ciclo 1 \(jo01, seções 5 a 27\): aguarda a autorização do responsável\.\*\*/);
+    // os avisos das fórmulas do começo do bloco (lição 2 do fecho de Marcos)
+    const py = fs.readFileSync(path.join(RAIZ, 'ferramentas', 'homilias', 'catena', 'traducao.py'), 'utf8');
+    for (const x of ["('«Vel» → «Ou então,»'", "('«Sequitur:» → «Segue-se:»'", "('«unde sequitur» → «por isso se segue»'"]) assert.ok(py.includes(x), x);
+  });
+
   test('a Etapa 2 de João está autorizada pelo responsável, com o piloto (2-01) registrado e os critérios de João escritos', () => {
     const e = R.joao.etapas.etapa_2;
     assert.match(e.aprovacao, /«Autorizar Etapa 2 João»/);

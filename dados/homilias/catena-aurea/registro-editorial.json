@@ -500,7 +500,9 @@
      {
       "id": "2-02",
       "titulo": "Oficina do tradutor de João e plano dos lotes, com a ordem dos capítulos (a do livro ou a do calendário, D7)",
-      "estado": "em andamento"
+      "estado": "concluída; o ciclo 1 aguarda a autorização do responsável",
+      "data": "2026-12-27",
+      "resultado": "Feita em 27/12/2026. Oficina do tradutor em joao/oficina/, a mesma de Marcos, com o que muda para João: INSTRUCOES-TRADUTOR.md (papéis, onde se escreve, regras, leitura obrigatória com todas as lições das revisões de Marcos, método, especificação, diário em partes A a H, devolução, commits no ramo claude/catena-joao-etapa0, lotes; as testemunhas de João são três, os dois OCR de Parma e Vivès; o Corpus Thomisticum fica com o revisor, pela D8), diario-do-tradutor.md (o diário de trabalho do tradutor) e revisao.md (o caderno do revisor: o plano dos lotes, as lições herdadas de Marcos e as do piloto de João, a próxima tarefa). Plano dos lotes na ordem do calendário, aprovada pelo responsável com o piloto: nove ciclos, de cerca de 15.000 a 24.600 palavras latinas, cada um com os capítulos que o site lê primeiro a partir de 28/12/2026, segundo o índice das leituras do site (ciclo 1: jo01, seções 5 a 27; o último: jo16 e jo17). A ferramenta (traducao.py) ganhou os avisos pedidos pela lição 2 do fecho da Etapa 2 de Marcos: o bloco que abre com «Vel» (sem «aliter») tem de abrir com «Ou então,», o que abre com «Sequitur:», com «Segue-se:», e cada «unde sequitur» tem o seu «por isso se segue». Com eles, os 17 capítulos de Marcos continuam com 0 erros e as 17 especificações de Marcos com 0 problemas; o piloto de João não ganhou aviso. Prova negativa feita numa cópia de mc02, fora do repositório: tirada a vírgula de um «Ou então,», trocados os dois-pontos de um «Segue-se:» por ponto e um «por isso se segue» por «por isso segue-se», os três avisos apareceram."
      },
      {
       "id": "2-03",
@@ -513,7 +515,7 @@
       "estado": "a fazer"
      }
     ],
-    "pendente_do_responsavel": "Nada, enquanto a 2-02 (oficina do tradutor e plano dos lotes) é preparada.",
+    "pendente_do_responsavel": "Autorizar o ciclo 1 da tradução de João (jo01, seções 5 a 27).",
     "nota_de_traducao_jo01": {
      "lugar": "Jo 1,1-2 (jo01, seções 1 a 4)",
      "texto": "joao/TRADUCAO.md, «Nota de tradução (Jo 1,1-2)»",

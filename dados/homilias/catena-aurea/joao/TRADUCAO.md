@@ -212,6 +212,12 @@ python3 ferramentas/homilias/catena/traducao.py registrar jo00 dados/homilias/ca
 CATENA_LIVRO=joao python3 ferramentas/homilias/catena/traducao.py conferir
 ```
 
+Os avisos são os de Marcos, e mais três de fórmula, pedidos pela lição 2 do fecho da Etapa 2
+de Marcos (`../marcos/oficina/revisao.md`) e postos na tarefa 2-02: o trecho ou a ligação
+que abre com «Vel» (sem «aliter») abre com «Ou então,», com a vírgula; o que abre com
+«Sequitur:» abre com «Segue-se:»; e cada «unde sequitur» do bloco tem o seu «por isso se
+segue». Os 17 capítulos de Marcos não ganharam nenhum aviso com eles.
+
 Cada capítulo pronto tem a sua conferência em `revisao-traducao/joNN.json`; as escolhas
 de cada capítulo vão em `DIARIO-DA-TRADUCAO.md`. O site precisa de revisão humana: a
 tradução e a conferência são do projeto, feitas do latim de Parma, e não substituem a
