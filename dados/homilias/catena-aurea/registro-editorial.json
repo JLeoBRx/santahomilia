@@ -507,7 +507,16 @@
      {
       "id": "2-03",
       "titulo": "Ciclos de tradução (jo01 completo a jo21), com revisão e correções aplicadas pelo revisor",
-      "estado": "a fazer"
+      "estado": "em andamento: ciclo 1 autorizado",
+      "plano": "joao/oficina/revisao.md, «Plano dos lotes», na ordem do calendário: ciclo 1, jo01 (seções 5 a 27, calibragem); ciclo 2, jo03, jo02 e jo09; ciclo 3, jo04 e jo05; ciclo 4, jo07 e jo12; ciclo 5, jo08 e jo11; ciclo 6, jo13, jo18 e jo19; ciclo 7, jo20, jo21 e jo06; ciclo 8, jo10, jo14 e jo15; ciclo 9, jo16 e jo17. Cada lote depende da autorização do responsável.",
+      "ciclos": [
+       {
+        "ciclo": 1,
+        "capitulos": "jo01 (seções 5 a 27)",
+        "estado": "autorizado; aguarda a entrega do tradutor",
+        "autorizacao": "«Sim, pode seguir», resposta do responsável, em 27/12/2026 (UTC), à pergunta «Autoriza o ciclo 1 da tradução de João (o resto de Jo 1)?»"
+       }
+      ]
      },
      {
       "id": "2-04",
@@ -515,7 +524,7 @@
       "estado": "a fazer"
      }
     ],
-    "pendente_do_responsavel": "Autorizar o ciclo 1 da tradução de João (jo01, seções 5 a 27).",
+    "pendente_do_responsavel": "Nada: o ciclo 1 está com o tradutor; a revisão vem depois da entrega.",
     "nota_de_traducao_jo01": {
      "lugar": "Jo 1,1-2 (jo01, seções 1 a 4)",
      "texto": "joao/TRADUCAO.md, «Nota de tradução (Jo 1,1-2)»",

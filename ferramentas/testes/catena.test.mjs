@@ -611,7 +611,9 @@ describe('Catena Aurea, João, Etapa 2 (tradução)', { skip: !fs.existsSync(pat
       assert.ok(Math.abs(n - soma) <= 50, `${caps}: ${n} no plano, ${soma} no latim`);
     }
     assert.deepEqual([...vistos].sort(), Array.from({ length: 21 }, (_, i) => `jo${String(i + 1).padStart(2, '0')}`));
-    assert.match(fs.readFileSync(path.join(J, 'oficina', 'revisao.md'), 'utf8'), /\*\*Ciclo 1 \(jo01, seções 5 a 27\): aguarda a autorização do responsável\.\*\*/);
+    assert.match(fs.readFileSync(path.join(J, 'oficina', 'revisao.md'), 'utf8'), /\*\*Ciclo 1 \(jo01, seções 5 a 27\): (aguarda a autorização do responsável|autorizado pelo responsável em 27\/12\/2026)\.\*\*/);
+    // o ciclo 1 foi autorizado pelo responsável
+    assert.match(e.tarefas[2].ciclos[0].autorizacao, /^«Sim, pode seguir», resposta do responsável, em 27\/12\/2026/);
     // os avisos das fórmulas do começo do bloco (lição 2 do fecho de Marcos)
     const py = fs.readFileSync(path.join(RAIZ, 'ferramentas', 'homilias', 'catena', 'traducao.py'), 'utf8');
     for (const x of ["('«Vel» → «Ou então,»'", "('«Sequitur:» → «Segue-se:»'", "('«unde sequitur» → «por isso se segue»'"]) assert.ok(py.includes(x), x);

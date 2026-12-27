@@ -83,8 +83,8 @@ da Etapa 2, valem para João: o tradutor as lê antes do ciclo 1
 
 ## Próxima tarefa
 
-**Ciclo 1 (jo01, seções 5 a 27): aguarda a autorização do responsável.** Quando
-autorizado, o tradutor:
+**Ciclo 1 (jo01, seções 5 a 27): autorizado pelo responsável em 27/12/2026.** O
+tradutor:
 
 1. lê os documentos da seção 4 de `INSTRUCOES-TRADUTOR.md`, inclusive as lições
    de Marcos e as do piloto de João, acima;
