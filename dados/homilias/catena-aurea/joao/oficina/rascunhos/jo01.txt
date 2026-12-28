@@ -3,7 +3,7 @@
 @original latim/jo01.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-01, piloto, 2026-12-27); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo01.json
-@parcial secoes 1-8
+@parcial secoes 1-11
 
 @secao 1 | Vulgata Jo 1,1-1 | atual Jo 1,1-1 | Parma p. 258 (Evangelho), p. 259–261 (comentário)
 @evangelho
@@ -238,3 +238,111 @@ Não disse, porém, A luz é só para os judeus, mas de todos os homens: pois to
 
 @trecho Orígenes | tratado 3 sobre João cap. 1 sobre: O que foi feito, nele era vida
 Não se deve, porém, omitir que ele antepõe a vida à luz dos homens: pois era inconsequente ser iluminado quem não vive, e a vida chegar à iluminação. Se, porém, é o mesmo A vida era a luz dos homens, que só dos homens, Cristo será luz e vida só dos homens. Opinar isto, porém, é herético. Logo, o que se diz de alguns, não é só deles: pois está escrito sobre Deus que é o Deus de Abraão, Isaac e Jacó; contudo, não é Deus só destes pais. Logo, não se exclui, do que se diz, Luz dos homens, que seja também dos outros. Outro, porém, sustenta, a partir do que está escrito em Gn 1: “Façamos o homem à nossa imagem:” que tudo o que foi feito à imagem e semelhança de Deus deve ser entendido pelo homem. Assim, pois, a luz dos homens é a luz de qualquer criatura racional.
+
+@secao 9 | Vulgata Jo 1,5-5 | atual Jo 1,5-5 | Parma p. 258 (Evangelho), p. 265–266 (comentário)
+
+@evangelho
+E a luz brilha nas trevas, e as trevas não a compreenderam.
+
+@trecho Agostinho | sobre João (tratado 1)
+Porque aquela vida é a luz dos homens, mas os corações estultos não podem receber esta luz, porque são oprimidos por seus pecados, de modo que não a podem ver; para que, por isso, não pensem que a luz está como que ausente, porque não a podem ver, segue-se: E a luz brilha nas trevas, e as trevas não a compreenderam. Assim como, com efeito, o homem cego posto ao sol, o sol lhe está presente, mas ele está ausente do sol; assim todo estulto é cego, e a sabedoria lhe está presente. Mas, quando está presente ao cego, está ausente dos olhos dele; não porque ela lhe esteja ausente, mas porque ele está ausente dela.
+
+@trecho Orígenes | tomo 3 sobre João
+As trevas, porém, de tais homens não são por natureza, segundo aquilo de Paulo, Ef 5: “Éramos outrora trevas, mas agora luz no Senhor.”
+
+@trecho Orígenes | hom. 2 sobre diversos lugares
+Ou de outro modo. A luz brilha nas trevas das almas fiéis, começando pela fé, atraindo para a esperança; mas a perfídia e a ignorância dos corações imperitos não compreenderam a luz do Verbo de Deus que resplandece na carne. Mas este sentido é moral. A consideração física destas palavras, porém, é a seguinte. A natureza humana, ainda que não pecasse, não poderia brilhar com suas próprias forças: com efeito, não é luz por natureza, mas participante da luz: é, de fato, capaz de sabedoria, não a própria sabedoria. Assim como, pois, o ar por si mesmo não brilha, mas se designa com o nome de trevas; assim a nossa natureza, enquanto considerada por si mesma, é uma substância como que tenebrosa, capaz e participante da luz da sabedoria: e assim como o ar, enquanto participa dos raios solares, não se diz brilhar por si, mas o esplendor do sol aparecer nele; assim a parte racional da nossa natureza, enquanto possui a presença do Verbo de Deus, conhece as coisas inteligíveis e o seu Deus não por si, mas pela luz divina nela implantada. A luz, pois, brilha nas trevas: porque o Verbo de Deus, vida e luz dos homens, em nossa natureza, que, investigada e considerada por si, se acha uma como que informe tenebrosidade, não cessa de brilhar: e, porque a própria luz é incompreensível a toda criatura, as trevas não a compreenderam.
+
+@trecho Crisóstomo | hom. 4
+Ou de outro modo, tudo a partir daquele lugar. E a vida era a luz dos homens. Primeiro nos ensinara sobre a criação; depois diz também os bens segundo a alma que o Verbo, vindo, nos proporcionou: por isso diz: E a vida era a luz dos homens. Não diz, Luz dos judeus: mas universalmente dos homens: pois não só os judeus, mas também os gentios chegaram a este conhecimento. Não acrescentou, porém, e dos anjos: porque o discurso dele é sobre a natureza humana, aos quais o Verbo veio evangelizando os bens.
+
+@trecho Orígenes | tomo 2 sobre João, no lugar citado
+Perguntam, porém, por que não se disse que o Verbo é a luz dos homens, mas a vida que se faz no Verbo: aos quais respondemos: Porque a vida de que agora se fala não é a que é comum aos racionais e irracionais, mas a que se junta ao verbo que se faz em nós pela participação do Verbo primário, para discernir a vida aparente e não verdadeira, e desejar a vida verdadeira. Primeiro, pois, participamos da vida que em alguns, de fato, é luz em potência, não em ato; os quais, isto é, não são ávidos de investigar o que pertence à ciência; em alguns, porém, torna-se também luz em ato, os quais, segundo o Apóstolo, aspiram aos dons melhores, isto é, a palavra de sabedoria. Se, contudo, também então a vida e a luz dos homens são o mesmo; ninguém que permanece nas trevas se comprova viver perfeitamente, nem alguém dos viventes está nas trevas.
+
+@trecho Crisóstomo | hom. 4 sobre João, a partir do meio dela
+Com efeito, vindo a vida a nós, dissolveu-se o império da morte; e brilhando a luz para nós, já não há trevas; mas permanece sempre a vida, que a morte não pode vencer, nem as trevas a luz: por isso se segue: E a luz brilha nas trevas. Chama trevas a morte e o erro: pois a luz sensível, de fato, não brilha nas trevas, mas sem elas; a pregação de Cristo, porém, resplandeceu no meio do erro que reinava; e o fez desaparecer, e Cristo, morto, fez da morte vida, vencendo-a de tal modo que reconduziu os que eram detidos. Porque, pois, nem a morte a venceu nem o erro; mas é fulgente a sua pregação em toda parte, e brilha com a própria fortaleza; por isso acrescenta: E as trevas não a compreenderam.
+
+@trecho Orígenes | tomo 2 sobre o passo: Jo 1, A luz brilha nas trevas
+Deve-se saber também que, assim como luz dos homens é nome de duas realidades espirituais, assim também trevas: dizemos, com efeito, que o homem que possui a luz realiza as obras da luz e também conhece como que iluminado pela luz da ciência: e, ao contrário, chamamos trevas os atos ilícitos, e aquela que parece ciência, mas não é. Assim como, porém, o Pai é luz, e nele não há trevas nenhumas, assim também o Salvador. Mas, porque assumiu a semelhança da carne do pecado; não sem propriedade se diz dele que há nele algumas trevas, tomando ele em si as nossas trevas para dissipá-las. Esta luz, pois, que se fez vida dos homens, irradia nas trevas das nossas almas, e chega aonde o príncipe destas trevas guerreia com o gênero humano. Esta luz perseguiram as trevas: o que se patenteia pelo que sofrem o Salvador e seus filhos, combatendo as trevas contra os filhos da luz. Mas, porque Deus os protege, não prevalecem: por isso não apreendem a luz, seja porque não conseguem acompanhar a rapidez da corrida da luz, por causa da própria lentidão, seja porque, se esperam a que sobrevém, são postos em fuga pela aproximação da luz. Convém, porém, considerar isto, que as trevas nem sempre se tomam em sentido sinistro, mas às vezes em bom, segundo o Sl 17: “Pôs as trevas como seu esconderijo:” enquanto as coisas que são junto de Deus são ignoradas e imperceptíveis. Desta louvada escuridão, pois, direi que se dirige para a luz e a apreende: porque o que era escuridão, enquanto ignorado, converte-se em luz conhecida para quem aprendeu.
+
+@trecho Agostinho
+10 da Cidade de Deus (cap. 89 perto do fim). Este início do santo Evangelho, dizia um platônico, devia ser escrito com letras de ouro, e exposto em todas as Igrejas nos lugares mais eminentes.
+
+@trecho Beda | sobre o cap. 1 de João
+Com efeito, os outros evangelistas descrevem Cristo nascido no tempo; João, porém, testemunha que ele estava no princípio, dizendo: No princípio era o Verbo. Os outros comemoram que ele apareceu de repente entre os homens; aquele testemunha que ele esteve sempre junto de Deus, dizendo: E o Verbo era junto de Deus. Os outros, que ele era verdadeiro homem, aquele confirma que era verdadeiro Deus, dizendo: E o Verbo era Deus. Os outros, que o homem conviveu temporalmente entre os homens; aquele mostra Deus junto de Deus permanecendo no princípio, dizendo: Este era no princípio junto de Deus. Os outros relatam as maravilhas que ele realizou no homem; aquele ensina que Deus Pai fez toda criatura por meio dele, dizendo; Todas as coisas foram feitas por ele, e sem ele nada foi feito.
+
+@secao 10 | Vulgata Jo 1,6-8 | atual Jo 1,6-8 | Parma p. 258 (Evangelho), p. 266–267 (comentário)
+
+@evangelho
+Houve um homem enviado por Deus, cujo nome era João. Este veio para testemunho, para que desse testemunho da luz, para que todos cressem por meio dele. Ele não era a luz, mas para que desse testemunho da luz.
+
+@trecho Agostinho | tratado 2, aqui e ali
+As coisas que foram ditas acima foram ditas sobre a divindade de Cristo, que assim veio a nós, enquanto apareceu homem. Porque, pois, era de tal modo homem que Deus nele se ocultava, foi enviado antes dele um grande homem, por cujo testemunho se achasse mais que homem. E quem é este? Houve um homem.
+
+@trecho Teofilato
+Não um anjo, para que destruísse a suspeita de muitos.
+
+@trecho Agostinho | tratado 2
+E como poderia este dizer a verdade sobre Deus, se não fosse enviado por Deus?
+
+@trecho Crisóstomo | hom. 5
+Julgo que nada de humano resta das coisas que são ditas por ele: com efeito, não as que são dele, mas as de quem o envia, tudo diz: por isso foi também chamado anjo pelo profeta (Ml 3) que diz: “Eu envio o meu anjo,” pois é próprio da virtude do anjo nada dizer de próprio. Isto, porém, que diz, Foi enviado, não é daquele que é indicativo do processo ao ser. Assim como Isaías foi enviado não de outro lugar senão do mundo, mas do estado em que viu o Senhor sentado sobre um trono excelso e elevado, ao povo; assim também João é enviado do deserto a batizar: diz, com efeito: Aquele que me enviou a batizar, esse me disse: Sobre quem vires o Espírito descendo e permanecendo sobre ele, este é o que batiza no Espírito Santo.
+
+@trecho Agostinho | tratado 2
+Como se chamava? Cujo nome era João.
+
+@trecho Alcuíno
+Isto é, graça de Deus, ou aquele em quem há graça, que pelo seu testemunho deu a conhecer primeiro ao mundo a graça do novo testamento, isto é, Cristo. Ou João se interpreta: a quem foi dado, porque por graça de Deus lhe foi dado não só preceder o rei dos reis, mas também batizá-lo.
+
+@trecho Agostinho | tratado 2
+Por que veio? Este veio para testemunho, para que desse testemunho da luz.
+
+@trecho Orígenes | tomo 5
+Alguns se esforçam por reprovar os testemunhos dos profetas dados sobre Cristo, dizendo que o Filho de Deus, tendo suficiência de credibilidade, tanto nas palavras salutares que proferiu como em suas obras admiráveis, não precisa de testemunhas. Pois também Moisés mereceu ser acreditado pela palavra e pelos milagres, sem precisar de testemunhas prévias. A isto deve-se dizer que, existindo muitas causas que induzem a crer, muitas vezes alguns não se admiram desta demonstração, mas de outra têm motivo para crer. Deus, porém, é quem por todos os homens se fez homem. Consta, pois, que alguns foram levados, pelos ditos proféticos, à admiração de Cristo, admirando as vozes de tantos profetas antes de sua vinda, que determinam o lugar do seu nascimento e outras coisas semelhantes. Isto também se deve advertir, que os milagres prodigiosos podiam provocar a crer os que viviam no tempo de Cristo, mas não depois de longos tempos: pois foram julgados fabulosos: mais, com efeito, do que os milagres realizados, faz para a credibilidade a profecia que se busca com os milagres. Há também algo assim a dizer: que alguns, por darem testemunho a Deus, foram honrados. Quer, pois, privar o coro dos profetas de ingente graça quem diz que eles não deviam dar testemunho de Cristo. A estes, porém, juntou-se João, para dar testemunho da luz.
+
+@trecho Crisóstomo | hom. 5 sobre João
+Não precisando ela de testemunho, mas por que motivo, o próprio João ensina, dizendo: Para que todos cressem por meio dele. Assim como, com efeito, vestiu a carne para não perder a todos; assim também enviou como arauto um homem, para que, ouvindo uma voz aparentada, mais facilmente se aproximassem.
+
+@trecho Beda
+Não disse, porém, Para que todos cressem nele: “pois maldito é o homem que confia no homem:” Jr 17: mas para que todos cressem por meio dele; isto é, por meio do testemunho dele cressem na luz.
+
+@trecho Teofilato
+Se, porém, alguns não tiverem crido, ele permanece escusável: pois, assim como, se alguém se encerrando numa casa de escuridão, e o raio do sol não o iluminar, ele mesmo dá a causa, e não o sol; assim João foi enviado para que todos cressem; mas, se isto de modo algum se seguiu, ele mesmo não foi a causa disto.
+
+@trecho Crisóstomo | hom. 5 sobre João
+Porque, porém, muito maior entre nós é quem testemunha do que aquele a quem se dá testemunho, e parece mais digno de fé; para que ninguém tenha também a respeito de João esta suspeita, destruiu esta suspeita, dizendo: Ele não era a luz; mas para que desse testemunho da luz. Se, porém, não se opondo a esta opinião tivesse retomado isto, Para que desse testemunho da luz, seria supérfluo o que se diz, e mais repetição do discurso que explicação da doutrina.
+
+@trecho Teofilato | neste lugar
+Mas dirá alguém: Logo, não diremos que nem João nem algum dos santos é ou foi luz. Mas, se quisermos dizer que algum dos santos é luz, poremos luz sem artigo; de modo que, se fores interrogado se João é luz sem artigo, concedas com segurança; se, porém, com artigo, não concedas. Com efeito, não é a própria luz mais principal; mas diz-se luz porque, segundo a participação, tem a luz da verdadeira luz.
+
+@secao 11 | Vulgata Jo 1,9-9 | atual Jo 1,9-9 | Parma p. 258 (Evangelho), p. 267 (comentário)
+
+@evangelho
+Era a luz verdadeira, que ilumina todo homem que vem a este mundo.
+
+@trecho Agostinho | tratado 2
+De que luz João dê testemunho, mostra dizendo, Era a luz verdadeira.
+
+@trecho Crisóstomo | hom. 6
+Ou de outro modo. Porque acima dissera de João que veio e foi enviado para testemunhar da luz; para que ninguém, ouvindo isto, por causa da recente presença de quem testemunha, tome tal suspeita a respeito daquele de quem se dá testemunho, reconduziu a mente e a transportou para aquela existência que está acima de todo princípio, dizendo, Era a luz verdadeira.
+
+@trecho Agostinho | tratado 11 sobre João
+Por que se acrescentou Verdadeira? Porque também o homem iluminado se diz luz; mas luz verdadeira é aquela que ilumina; pois também os nossos olhos se dizem luzes, e, no entanto, se de noite não se acende a lâmpada, ou de dia não sai o sol, aquelas luzes estão abertas sem motivo: por isso acrescenta: Que ilumina todo homem. Se todo homem, logo também o próprio João. Ele mesmo, pois, iluminava, por quem queria ser mostrado. Assim como, com efeito, muitas vezes acontece que num corpo iluminado se reconhece que nasceu o sol, que com os olhos não podemos ver; porque também os que têm olhos feridos são capazes de ver uma parede iluminada, ou algo semelhante; assim todos aqueles a quem Cristo viera eram menos capazes de vê-lo. Iluminou João, e por meio dele, que confessava ter sido iluminado, foi conhecido aquele que ilumina. Diz, porém: Que vem a este mundo: pois, se de lá não se afastasse, não seria iluminado: mas por isso aqui é iluminado, porque de lá se afastou onde o homem podia ser iluminado.
+
+@trecho Teofilato | neste lugar
+Envergonhe-se o maniqueu, que afirma que somos criaturas de um criador maligno e tenebroso: pois não seríamos iluminados, se não fôssemos criaturas da verdadeira luz.
+
+@trecho Crisóstomo | hom. 7 sobre João
+Onde estão também os que não dizem que ele é verdadeiro Deus? Pois ele é chamado luz verdadeira. Mas, se ilumina todo homem que vem a este mundo, como tantos permaneceram sem luz? Pois nem todos conheceram o culto de Cristo. Ilumina, pois, todo homem, quanto depende dele; se, porém, alguns, fechando os olhos da mente, não quiseram receber os raios desta luz, a obscuridade não lhes vem da natureza da luz, mas da malícia deles, que voluntariamente se privam do dom da graça: pois a graça, de fato, derramou-se sobre todos; os que, porém, não querem fruir este dom, atribuam a si mesmos esta cegueira.
+
+@trecho Agostinho | Sobre os méritos e a remissão dos pecados, liv. 25: lê-se isto no Enquirídio, cap. 103, com semelhante autoridade
+Ou então, o que se diz, Ilumina todo homem, entendemo-lo assim: não porque não haja homem algum que não seja iluminado; mas porque ninguém é iluminado senão por ele.
+
+@trecho Beda
+Seja pelo engenho natural, seja pela sabedoria divina: pois, assim como ninguém pode ser por si mesmo, assim também ninguém pode ser sábio por si mesmo.
+
+@trecho Orígenes | hom. 2 sobre diversos lugares
+Ou de outro modo. Não devemos entender, a respeito daqueles que procedem das causas ocultas das sementes a espécies corporais, que ilumina o homem que vem a este mundo; mas daqueles que espiritualmente, pela regeneração da graça, que é dada no batismo, vêm ao mundo invisível. A verdadeira luz ilumina, pois, os que vêm ao mundo das virtudes, não os que se precipitam no mundo dos vícios.
+
+@trecho Teofilato
+Ou de outro modo. O intelecto que nos foi dado, e que nos dirige, que se chama também razão natural, diz-se luz dada a nós por Deus. Mas alguns, usando mal da razão, obscureceram-se a si mesmos,

@@ -10,7 +10,7 @@ piloto (tarefa 2-01, aprovado pelo responsável em 27/12/2026); as suas escolhas
 estão no diário oficial (`../DIARIO-DA-TRADUCAO.md`) e nas especificações
 `especificacoes/jo00.json` e `especificacoes/jo01.json`.
 
-## jo01 — capítulo 1, seções 5 a 27 (ciclo 1) — PARCIAL, seções 5 a 8
+## jo01 — capítulo 1, seções 5 a 27 (ciclo 1) — PARCIAL, seções 5 a 11
 
 ### A. Ficha
 
@@ -133,19 +133,77 @@ estão no diário oficial (`../DIARIO-DA-TRADUCAO.md`) e nas especificações
 - jo01-s8-17 | indicação | LA: «super Joannem (tract. 1).» | PT: «sobre João (tratado 1)» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: jo00 (conferido: grep -n "sobre João (tratado 1)" portugues/jo00.txt → linha 23) | confiança: média
 - jo01-s8-18 | indicação | LA: «(tract. 3 super Joan. cap. 1 super Quod factum est, in ipso vita erat).» | PT: «tratado 3 sobre João cap. 1 sobre: O que foi feito, nele era vida» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "tratado 3 sobre João cap. 1 sobre: O que foi feito, nele era vida" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → nenhum achado; em oficina/rascunhos/jo01.txt só as seções 1 a 4) | confiança: média
 
+#### Seção 9 (Jo 1,5-5)
+
+- jo01-s9-01 | lema | LA: «Et lux in tenebris lucet, et tenebrae eam non comprehenderunt.» | PT: «E a luz brilha nas trevas, e as trevas não a compreenderam.» | «lucet» → «brilha» (sem precedente de «lucere» conferido em portugues/); «comprehenderunt» → «compreenderam» (o verbo latino tem aqui também o sentido de «apreender, vencer», que os trechos de Crisóstomo e Orígenes discutem: registrado em G). O lema volta idêntico nos trechos. | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- jo01-s9-02 | vocabulário | LA: «et tenebrae eam non comprehenderunt» | PT: «e as trevas não a compreenderam» | «comprehenderunt» → «compreenderam» em todos os trechos desta seção; «apprehendunt» (Orígenes, tomo 2) → «apreendem»; «incomprehensibilis» → «incompreensível». | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- jo01-s9-03 | vocabulário | LA: «sequitur: Et lux in tenebris lucet» | PT: «segue-se: E a luz brilha nas trevas» | fórmula «sequitur:» → «segue-se:» (mesmo no meio da frase). | precedente: precedente: fórmulas fixas de ../marcos/TRADUCAO.md | confiança: alta
+- jo01-s9-04 | vocabulário | LA: «unde sequitur: Et lux in tenebris lucet» | PT: «por isso se segue: E a luz brilha nas trevas» | fórmula fixa «unde sequitur» → «por isso se segue». | precedente: precedente: fórmulas fixas de ../marcos/TRADUCAO.md | confiança: alta
+- jo01-s9-05 | referência | LA: «Ephes. 5: «Eramus aliquando tenebrae, nunc autem lux in Domino.»» | PT: «Ef 5: “Éramos outrora trevas, mas agora luz no Senhor.”» | «Ephes. 5» → «Ef 5»; «aliquando» → «outrora»; «nunc autem» → «mas agora»; referência não conferida contra um texto bíblico. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo01-s9-06 | indicação | LA: «(in Joan., tom. 3).» | PT: «tomo 3 sobre João» | forma da tabela «tom. N in Joan.» → «tomo N sobre João», aqui com a ordem invertida no latim («in Joan., tom. 3»). | precedente: precedente: tabela de indicações de TRADUCAO.md | confiança: média
+- jo01-s9-07 | vocabulário | LA: «Dei Verbum vita et lux hominum in nostra natura» | PT: «o Verbo de Deus, vida e luz dos homens, em nossa natureza» | «Verbum» com maiúscula = Cristo → «Verbo»; «hominum» → «dos homens». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo01-s9-08 | vocabulário | LA: «quaedam tenebrosa substantia est» | PT: «é uma substância como que tenebrosa» | «quaedam» atenua o adjetivo → «como que»; «substantia» → «substância» (glossário). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo01-s9-09 | vocabulário | LA: «informis quaedam tenebrositas» | PT: «uma como que informe tenebrosidade» | «tenebrositas» → «tenebrosidade» (sem precedente em portugues/). | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- jo01-s9-10 | vocabulário | LA: «Physica vero horum verborum theoria talis est» | PT: «A consideração física destas palavras, porém, é a seguinte» | «theoria» → «consideração»; «verborum» → «palavras» (palavras ditas, não o Verbo). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo01-s9-11 | vocabulário | LA: «Vel aliter totum ab illo loco» | PT: «Ou de outro modo, tudo a partir daquele lugar» | «Vel aliter» → «Ou de outro modo»; a frase fica com a vírgula que o português pede. | precedente: precedente: fórmulas fixas de ../marcos/TRADUCAO.md | confiança: alta
+- jo01-s9-12 | vocabulário | LA: «Gentes ad hanc venerunt cognitionem» | PT: «os gentios chegaram a este conhecimento» | «Gentes» (maiúscula de Parma) → «gentios» (minúscula, como em Marcos). | precedente: jo01 (conferido: grep -n "gentios" oficina/rascunhos/jo01.txt → linha 127) | confiança: média
+- jo01-s9-13 | sintaxe | LA: «quoniam ei de natura humana sermo est, quibus Verbum venit evangelizans bona» | PT: «porque o discurso dele é sobre a natureza humana, aos quais o Verbo veio evangelizando os bens» | «ei» (dativo de pertença) → «dele»; «quibus» é plural e aponta aos homens, embora a oração anterior diga «natureza humana» no singular; traduzi «aos quais» sem mudar; «sermo» → «discurso» (glossário); registrado em G. | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- jo01-s9-14 | vocabulário | LA: «Verbi primarii» | PT: «do Verbo primário» | «Verbi» maiúscula = Cristo → «Verbo»; «primarii» → «primário». | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- jo01-s9-15 | leitura pelo sentido | LA: «Verbum sapientiae» | PT: «a palavra de sabedoria» | «Verbum sapientiae» é o dom de 1Cor 12,8 (palavra de sabedoria), não Cristo: «palavra», minúscula; Parma traz «Verbum» com maiúscula; registrado em G. | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- jo01-s9-16 | vocabulário | LA: «qui scilicet non sunt avidi perquirere» | PT: «os quais, isto é, não são ávidos de investigar» | «scilicet» → «isto é» (uma só vez na frase). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo01-s9-17 | vocabulário | LA: «secundum Apostolum, aemulantur dona meliora» | PT: «segundo o Apóstolo, aspiram aos dons melhores» | «aemulantur» → «aspiram a» (1Cor 12,31); «Apostolum» → «Apóstolo» (maiúscula). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo01-s9-18 | vocabulário | LA: «Vita enim adveniente nobis, solutum est mortis imperium» | PT: «Com efeito, vindo a vida a nós, dissolveu-se o império da morte» | ablativo absoluto → gerúndio com vírgulas; «solutum est» → «dissolveu-se». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo01-s9-19 | vocabulário | LA: «et in vitam mortem fecit mortuus Christus» | PT: «e Cristo, morto, fez da morte vida» | «in vitam mortem fecit» → «fez da morte vida»; «mortuus» (particípio) → «morto» entre vírgulas. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo01-s9-20 | indicação | LA: «(homil. 4 in Joan., a med. illius).» | PT: «hom. 4 sobre João, a partir do meio dela» | «a med. illius» não está nas tabelas: «a medio illius» → «a partir do meio dela»; registrado em G. | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- jo01-s9-21 | indicação | LA: «(tomo 2 super illud, 1 Joan., Lux in tenebris lucet).» | PT: «tomo 2 sobre o passo: Jo 1, A luz brilha nas trevas» | «super illud, X» → «sobre o passo: X»; «1 Joan.» → «Jo 1» e o lema traduzido como o Evangelho. | precedente: precedente: tabela de indicações de TRADUCAO.md | confiança: média
+- jo01-s9-22 | vocabulário | LA: «similitudinem carnis peccati subiit» | PT: «assumiu a semelhança da carne do pecado» | «subiit» → «assumiu» (Rm 8,3: «in similitudinem carnis peccati»). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo01-s9-23 | vocabulário | LA: «dum ea quae sunt erga Deum, ignota et imperceptibilia sunt» | PT: «enquanto as coisas que são junto de Deus são ignoradas e imperceptíveis» | «erga Deum» → «junto de Deus». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo01-s9-24 | referência | LA: «Psalm. 17: «Posuit tenebras latibulum suum:»» | PT: «Sl 17: “Pôs as trevas como seu esconderijo:”» | numeração da Vulgata (Sl 17,12); aspas «» → “”; não conferido na Bíblia. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo01-s9-25 | vocabulário | LA: «De hac ergo laudata caligine» | PT: «Desta louvada escuridão» | «caligo» → «escuridão» (distinto de «tenebrae» → «trevas»). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo01-s9-26 | indicação | LA: «10 de Civitate Dei (cap. 89 circa finem).» | PT: «10 da Cidade de Deus (cap. 89 perto do fim).» | sinal de fonte dentro do texto, traduzido no lugar: «de Civitate Dei» → «da Cidade de Deus» (precedente: «20 da Cidade de Deus (cap.» em Marcos); «circa finem» → «perto do fim» (como «circa med.» → «perto do meio»); número do capítulo como a edição dá. | precedente: mc01 (conferido: grep -n "Cidade de Deus" ../marcos/portugues/mc01.txt → linha 295) | confiança: média
+- jo01-s9-27 | vocabulário | LA: «quidam Platonicus aureis litteris perscribendum» | PT: «um platônico, devia ser escrito com letras de ouro» | «Platonicus» → «platônico» (minúscula). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo01-s9-28 | vocabulário | LA: «et per omnes Ecclesias in locis eminentissimis proponendum» | PT: «e exposto em todas as Igrejas nos lugares mais eminentes» | «Ecclesias» → «Igrejas» (maiúscula). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo01-s9-29 | leitura pelo sentido | LA: «apud Deum Alii eum verum hominem» | PT: «junto de Deus. Os outros, que ele era verdadeiro homem» | falta o ponto depois de «Deum» e a frase seguinte começa com maiúscula: entra o ponto (6.5 de INSTRUCOES). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo01-s9-30 | sintaxe | LA: «Alii hominem apud homines eum temporaliter conversatum» | PT: «Os outros, que o homem conviveu temporalmente entre os homens» | construção elíptica (sem verbo declarativo); mantive o «que» do verbo «commemorant» anterior; «apud homines» → «entre os homens». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo01-s9-31 | indicação | LA: «(in Joan., tom. 3).» | PT: «tomo 3 sobre João» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "tomo 3 sobre João" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → nenhum achado; em oficina/rascunhos/jo01.txt só as seções 1 a 4) | confiança: média
+- jo01-s9-32 | indicação | LA: «in hom. (homil. 2 in div. loca).» | PT: «hom. 2 sobre diversos lugares» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: jo00 (conferido: grep -n "hom. 2 sobre diversos lugares" portugues/jo00.txt → linha 35) | confiança: média
+- jo01-s9-33 | indicação | LA: «(tom. 2 in Joan. ubi supra).» | PT: «tomo 2 sobre João, no lugar citado» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "tomo 2 sobre João, no lugar citado" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → nenhum achado; em oficina/rascunhos/jo01.txt só as seções 1 a 4) | confiança: média
+- jo01-s9-34 | indicação | LA: «(homil. 4 in Joan., a med. illius).» | PT: «hom. 4 sobre João, a partir do meio dela» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "hom. 4 sobre João, a partir do meio dela" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → nenhum achado; em oficina/rascunhos/jo01.txt só as seções 1 a 4) | confiança: média
+- jo01-s9-35 | indicação | LA: «(tomo 2 super illud, 1 Joan., Lux in tenebris lucet).» | PT: «tomo 2 sobre o passo: Jo 1, A luz brilha nas trevas» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "tomo 2 sobre o passo: Jo 1, A luz brilha nas trevas" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → nenhum achado; em oficina/rascunhos/jo01.txt só as seções 1 a 4) | confiança: média
+- jo01-s9-36 | indicação | LA: «(cap. 1 in Joan.).» | PT: «sobre o cap. 1 de João» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre o cap. 1 de João" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → nenhum achado; em oficina/rascunhos/jo01.txt só as seções 1 a 4) | confiança: média
+
+#### Seção 10 (Jo 1,6-8)
+
+- jo01-s10-01 | indicação | LA: «(tract. 2. sparsim).» | PT: «tratado 2, aqui e ali» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "tratado 2, aqui e ali" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → nenhum achado; em oficina/rascunhos/jo01.txt só as seções 1 a 4) | confiança: média
+- jo01-s10-02 | indicação | LA: «(tract. 2).» | PT: «tratado 2» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc14 (conferido: grep -n "tratado 2" ../marcos/portugues/mc14.txt → linha 69) | confiança: média
+- jo01-s10-03 | indicação | LA: «(homil. 5).» | PT: «hom. 5» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc04 (conferido: grep -n "hom. 5" ../marcos/portugues/mc04.txt → linha 83) | confiança: média
+- jo01-s10-04 | indicação | LA: «(tom. 5).» | PT: «tomo 5» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "tomo 5" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → nenhum achado; em oficina/rascunhos/jo01.txt só as seções 1 a 4) | confiança: média
+- jo01-s10-05 | indicação | LA: «(homil. 5 in Joan.).» | PT: «hom. 5 sobre João» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "hom. 5 sobre João" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → nenhum achado; em oficina/rascunhos/jo01.txt só as seções 1 a 4) | confiança: média
+
+#### Seção 11 (Jo 1,9-9)
+
+- jo01-s11-01 | indicação | LA: «(hom. 6).» | PT: «hom. 6» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc10 (conferido: grep -n "hom. 6" ../marcos/portugues/mc10.txt → linha 23) | confiança: média
+- jo01-s11-02 | indicação | LA: «(tract. 11 in Joan.).» | PT: «tratado 11 sobre João» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "tratado 11 sobre João" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → nenhum achado; em oficina/rascunhos/jo01.txt só as seções 1 a 4) | confiança: média
+- jo01-s11-03 | indicação | LA: «(homil. 7 in Joan.).» | PT: «hom. 7 sobre João» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "hom. 7 sobre João" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → nenhum achado; em oficina/rascunhos/jo01.txt só as seções 1 a 4) | confiança: média
+- jo01-s11-04 | indicação | LA: «(de pec. mer. et rem., lib. 25: id legitur in Enchirid. cap. 103 in simili auctoritate).» | PT: «Sobre os méritos e a remissão dos pecados, liv. 25: lê-se isto no Enquirídio, cap. 103, com semelhante autoridade» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Sobre os méritos e a remissão dos pecados, liv. 25: lê-se isto no Enquirídio, cap. 103, com semelhante autoridade" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → nenhum achado; em oficina/rascunhos/jo01.txt só as seções 1 a 4) | confiança: média
+- jo01-s11-05 | indicação | LA: «in hom. (2 in div. loc.).» | PT: «hom. 2 sobre diversos lugares» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: jo00 (conferido: grep -n "hom. 2 sobre diversos lugares" portugues/jo00.txt → linha 35) | confiança: média
+
 ### C. Segunda leitura
 
 - Seção 5: 33 frases no latim, 34 na tradução.
 - Seção 6: 26 frases no latim, 27 na tradução.
 - Seção 7: 50 frases no latim, 50 na tradução.
 - Seção 8: 12 frases no latim, 12 na tradução.
+- Seção 9: 37 frases no latim, 38 na tradução.
+- Seção 10: 35 frases no latim, 36 na tradução.
+- Seção 11: 24 frases no latim, 24 na tradução.
 - Reli todos os blocos ao lado do latim, depois do rascunho completo. Nada foi omitido nem acrescentado; cada bloco tem o mesmo número de linhas.
 - Mudanças da segunda leitura: nenhuma além das já registradas; as indicações foram conferidas uma a uma no cabeçalho de cada bloco, e as ligações e os trechos curtos foram relidos palavra por palavra.
 
 ### D. Medida e avisos
 
 ```
-== jo01: 74 blocos de texto; erros 0; avisos 2
+== jo01: 108 blocos de texto; erros 0; avisos 2
 AVISO secao 3 trecho 6: algarismos — algarismos ['21', '9', '1'] no latim, ['2', '9', '1'] na tradução
 AVISO secao 7 trecho 2: algarismos — algarismos ['192'] no latim, ['103'] na tradução
 ```
@@ -172,6 +230,12 @@ AVISO secao 7 trecho 2: algarismos — algarismos ['192'] no latim, ['103'] na t
 - grep -n "globosidade" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → achado em oficina/rascunhos/jo01.txt linha 214
 - grep -n "numerosidade" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → achado em oficina/rascunhos/jo01.txt linha 214
 - grep -n "factível" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → achado em oficina/rascunhos/jo01.txt linha 220
+- grep -n "platônico" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → achado em oficina/rascunhos/jo01.txt linha 269
+- grep -n "tenebrosidade" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → achado em oficina/rascunhos/jo01.txt linha 254
+- grep -n "maniqueu" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → achado em oficina/rascunhos/jo01.txt linha 211
+- grep -n "gentios" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → achado em oficina/rascunhos/jo01.txt linha 127
+- grep -n "Cidade de Deus" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → achado em oficina/rascunhos/jo01.txt linha 269
+- grep -n "Enquirídio" em portugues/jo00, oficina/rascunhos/jo01 e ../marcos/portugues → achado em oficina/rascunhos/jo01.txt linha 338
 - Testemunhas de fontes/ (Arquivo, Vivès e Tesseract; João não tem o Turim), só por texto e sem as imagens: as frases suspeitas de cada seção foram pesquisadas e o que cada testemunha traz está nas perguntas G. As outras frases do capítulo não foram pesquisadas nas testemunhas. Não conferi nada na imagem.
 - Para as formas de indicação e os termos com «nenhum achado», não há precedente nos capítulos já traduzidos; ficam registrados em G quando são escolha minha.
 - Bíblia: nenhuma referência foi conferida contra um texto bíblico; as fontes de Parma as dão e a tradução as transcreve.
@@ -190,6 +254,9 @@ Leituras pelo sentido (com o que cada testemunha traz):
 - «Verbis» (S7, Orígenes): D5, lido «Verbi».
 - «es» (S7, Crisóstomo): D5, lido «est».
 - «192» (S7, Agostinho): D5, lido «103».
+- «quod;» (S11, Orígenes): Arquivo sem o sinal, Tesseract «quod ;»; tirei o sinal e registrei.
+- «Alii» sem ponto (S9, Beda): Vivès e Tesseract sem ponto; pus o ponto.
+- «testibus, Ad hoc» (S10, Orígenes): Vivès com ponto; pus o ponto.
 
 ### G. Perguntas ao revisor
 
@@ -215,12 +282,28 @@ Leituras pelo sentido (com o que cada testemunha traz):
 - jo01-G-20 | secao 8 trecho 4 (Teofilato): sem indicação no latim, nenhuma na tradução.
 - jo01-G-21 | secao 8 trecho 2 (Agostinho, tratado 1): «pecora» → «gado» (coletivo). Alternativa: «os animais irracionais». «Judaeis» → «judeus», minúscula.
 - jo01-G-22 | secao 8 trecho 5: «Si autem idem est Vita erat lux hominum, quod solum hominum» é elíptico (sem verbo depois de «solum hominum»); não acrescentei nada, traduzi «que só dos homens». Arquivo, Vivès e Tesseract: não pesquisei esta frase; não conferido na imagem.
+- jo01-G-23 | secao 9 Evangelho e trechos: «tenebrae eam non comprehenderunt» → «as trevas não a compreenderam». O verbo «comprehendere» pode valer «compreender» ou «apreender, vencer»; os trechos de Crisóstomo (que usa «superavit») e de Orígenes (que usa «apprehendunt») o comentam. Mantive «compreender». Alternativa: «não a apreenderam» / «não a venceram».
+- jo01-G-24 | secao 9 trecho 4 (Crisóstomo, hom. 4): «quoniam ei de natura humana sermo est, quibus Verbum venit» — «ei» singular, «quibus» plural; traduzi «o discurso dele é sobre a natureza humana, aos quais o Verbo veio» sem mudar. Alternativa: «porque o discurso é para eles, sobre a natureza humana». Arquivo, Vivès e Tesseract: não pesquisei esta frase; não conferido na imagem.
+- jo01-G-25 | secao 9 trecho 5 (Orígenes, tomo 2): «Verbi primarii» → «Verbo primário»; «verbo quod in nobis fit» (minúscula) → «verbo»; «Verbum sapientiae» → «a palavra de sabedoria» (1Cor 12,8, não Cristo, ainda que Parma traga maiúscula). Alternativa: «Palavra de sabedoria» com maiúscula.
+- jo01-G-26 | secao 9 trecho 6 (Crisóstomo): a indicação «homil. 4 in Joan., a med. illius» foi traduzida «hom. 4 sobre João, a partir do meio dela», forma fora das tabelas. Alternativa: «hom. 4 sobre João, depois do meio».
+- jo01-G-27 | secao 9 trecho 7 (Orígenes, tomo 2): a indicação «super illud, 1 Joan., Lux in tenebris lucet» → «sobre o passo: Jo 1, A luz brilha nas trevas»; «caligo» → «escuridão» para distinguir de «tenebrae».
+- jo01-G-28 | secao 9 trecho 8 (Agostinho): «10 de Civitate Dei (cap. 89 circa finem)» é sinal de fonte no texto. Traduzi «10 da Cidade de Deus (cap. 89 perto do fim)»; o número do capítulo é o da edição, não conferido. Alternativa: «No fim».
+- jo01-G-29 | secao 9 trecho 9 (Beda): faltava o ponto depois de «apud Deum» antes de «Alii eum verum hominem» (Vivès e Tesseract trazem o mesmo, sem ponto). Pus o ponto. As falas dos outros evangelistas não têm verbo na frase («Alii eum verum hominem»), e traduzi sem acrescentar além do «que» exigido pelo português.
+- jo01-G-30 | secao 10 trecho 4 (Crisóstomo, hom. 5): «Hoc autem quod dicit, Fuit missus, non ejus qui ad esse processus ostensivum est» é obscuro (gênero de «ostensivum»). Nenhuma testemunha foi achada com a frase. Traduzi «não é daquele que é indicativo do processo ao ser». Alternativa: «não é próprio de quem mostra a sua origem». Não conferido na imagem.
+- jo01-G-31 | secao 10 trecho 4: «Sicut autem Isaias missus fuit non aliunde quam a mundo» → «não de outro lugar senão do mundo»; Vivès e Tesseract trazem a mesma forma («a mundo»). Alternativa: «não de outro lugar, mas do mundo».
+- jo01-G-32 | secao 10 trecho 8 (Orígenes, tomo 5): «Siquidem et Moyses credi meruit ... non egens praeviis testibus, Ad hoc dicendum est» — o Vivès traz ponto («testibus. Ad hoc»); pus o ponto. Também «plus enim peractis virtutibus facit ad credulitatem quae cum virtutibus quaeritur prophetia» → «mais, com efeito, do que os milagres realizados, faz para a credibilidade a profecia que se busca com os milagres» (sujeito: «prophetia»). «virtutes» → «milagres» nas três ocorrências.
+- jo01-G-33 | secao 10 trecho 12 (Crisóstomo): «non huic instans opinioni» → «não se opondo a esta opinião». Alternativa: «não insistindo nesta opinião». O Tesseract e o Vivès trazem «esse Videtur» (V maiúsculo no Tesseract).
+- jo01-G-34 | secao 10 trecho 13 (Teofilato): «Non enim est ipsa lux principalior» → «Com efeito, não é a própria luz mais principal». O Vivès traz a mesma forma; Arquivo e Tesseract: não pesquisei esta frase. Alternativa: «Com efeito, ele não é a luz principal».
+- jo01-G-35 | secao 11 trecho 3 (Agostinho, tratado 11 sobre João): «Ipse ergo illuminabat, a quo se demonstrari volebat» — nenhuma testemunha foi achada com a frase. Traduzi «Ele mesmo, pois, iluminava, por quem queria ser mostrado», sem tomar partido sobre o sujeito. Alternativa: «Ele, pois, era iluminado por aquele por quem queria ser mostrado». Não conferido na imagem.
+- jo01-G-36 | secao 11 trecho 6 (Agostinho): a indicação «de pec. mer. et rem., lib. 25: id legitur in Enchirid. cap. 103 in simili auctoritate» foi traduzida «Sobre os méritos e a remissão dos pecados, liv. 25: lê-se isto no Enquirídio, cap. 103, com semelhante autoridade». Os dois títulos não estão nas tabelas nem em portugues/. Alternativa: manter os títulos em latim.
+- jo01-G-37 | secao 11 trecho 8 (Orígenes, hom. 2 sobre diversos lugares): «debemus intelligere quod; illuminat hominem venientem» — o ponto e vírgula depois de «quod» é de Parma (Arquivo traz «quod il- luminat», sem sinal; Tesseract «quod ;»). Traduzi sem o sinal: «que ilumina o homem que vem a este mundo». Alternativa: «que: ilumina…».
+- jo01-G-38 | secao 11 trecho 9 (Teofilato): o trecho termina em «obscuraverunt,» com vírgula; mantive a vírgula final, sem completar.
 
 ### H. Entrega
 
 - `medir-rascunho jo01`: 0 erros e 2 avisos (secao 3 trecho 6: algarismos; secao 7 trecho 2: algarismos), todos com exame na especificação.
-- `verificar-espec jo01`: 0 problemas (25 dúvidas, 4 erros de Parma, 0 mudanças da segunda leitura, 1 exames).
-- `verificar-diario jo01`: 0 citações fora dos textos (96 linhas de log).
+- `verificar-espec jo01`: 0 problemas (35 dúvidas, 4 erros de Parma, 0 mudanças da segunda leitura, 1 exames).
+- `verificar-diario jo01`: 0 citações fora dos textos (142 linhas de log).
 - Testes: `node --test "ferramentas/testes/*.test.mjs"` → 880 aprovados, 0 falhas.
 - Só escrevi em `oficina/` (rascunhos/jo01.txt, especificacoes/jo01.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
 - Commit de entrega: ver a mensagem do commit «Catena João 2-03 (oficina): lote jo01 entregue para revisão (ciclo 1)».

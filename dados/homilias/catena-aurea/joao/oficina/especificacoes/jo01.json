@@ -330,6 +330,66 @@
    "latim": "Gen. 1: «Faciamus hominem ad imaginem nostram:»",
    "traducao": "Gn 1: “Façamos o homem à nossa imagem:”",
    "nota": "«Gen. 1» → «Gn 1»; aspas «» → “” com os dois-pontos dentro, como no latim; não conferido na Bíblia."
+  },
+  {
+   "bloco": "secao 9 evangelho",
+   "latim": "Et lux in tenebris lucet, et tenebrae eam non comprehenderunt.",
+   "traducao": "E a luz brilha nas trevas, e as trevas não a compreenderam.",
+   "nota": "«lucet» → «brilha» (sem precedente de «lucere» conferido em portugues/); «comprehenderunt» → «compreenderam» (o verbo latino tem aqui também o sentido de «apreender, vencer», que os trechos de Crisóstomo e Orígenes discutem: registrado em G). O lema volta idêntico nos trechos."
+  },
+  {
+   "bloco": "secao 9 evangelho",
+   "latim": "et tenebrae eam non comprehenderunt",
+   "traducao": "e as trevas não a compreenderam",
+   "nota": "«comprehenderunt» → «compreenderam» em todos os trechos desta seção; «apprehendunt» (Orígenes, tomo 2) → «apreendem»; «incomprehensibilis» → «incompreensível»."
+  },
+  {
+   "bloco": "secao 9 trecho 2",
+   "latim": "Ephes. 5: «Eramus aliquando tenebrae, nunc autem lux in Domino.»",
+   "traducao": "Ef 5: “Éramos outrora trevas, mas agora luz no Senhor.”",
+   "nota": "«Ephes. 5» → «Ef 5»; «aliquando» → «outrora»; «nunc autem» → «mas agora»; referência não conferida contra um texto bíblico."
+  },
+  {
+   "bloco": "secao 9 trecho 3",
+   "latim": "informis quaedam tenebrositas",
+   "traducao": "uma como que informe tenebrosidade",
+   "nota": "«tenebrositas» → «tenebrosidade» (sem precedente em portugues/)."
+  },
+  {
+   "bloco": "secao 9 trecho 4",
+   "latim": "quoniam ei de natura humana sermo est, quibus Verbum venit evangelizans bona",
+   "traducao": "porque o discurso dele é sobre a natureza humana, aos quais o Verbo veio evangelizando os bens",
+   "nota": "«ei» (dativo de pertença) → «dele»; «quibus» é plural e aponta aos homens, embora a oração anterior diga «natureza humana» no singular; traduzi «aos quais» sem mudar; «sermo» → «discurso» (glossário); registrado em G."
+  },
+  {
+   "bloco": "secao 9 trecho 5",
+   "latim": "Verbi primarii",
+   "traducao": "do Verbo primário",
+   "nota": "«Verbi» maiúscula = Cristo → «Verbo»; «primarii» → «primário»."
+  },
+  {
+   "bloco": "secao 9 trecho 5",
+   "latim": "Verbum sapientiae",
+   "traducao": "a palavra de sabedoria",
+   "nota": "«Verbum sapientiae» é o dom de 1Cor 12,8 (palavra de sabedoria), não Cristo: «palavra», minúscula; Parma traz «Verbum» com maiúscula; registrado em G."
+  },
+  {
+   "bloco": "secao 9 trecho 6",
+   "latim": "(homil. 4 in Joan., a med. illius).",
+   "traducao": "hom. 4 sobre João, a partir do meio dela",
+   "nota": "«a med. illius» não está nas tabelas: «a medio illius» → «a partir do meio dela»; registrado em G."
+  },
+  {
+   "bloco": "secao 9 trecho 7",
+   "latim": "Psalm. 17: «Posuit tenebras latibulum suum:»",
+   "traducao": "Sl 17: “Pôs as trevas como seu esconderijo:”",
+   "nota": "numeração da Vulgata (Sl 17,12); aspas «» → “”; não conferido na Bíblia."
+  },
+  {
+   "bloco": "secao 9 trecho 9",
+   "latim": "apud Deum Alii eum verum hominem",
+   "traducao": "junto de Deus. Os outros, que ele era verdadeiro homem",
+   "nota": "falta o ponto depois de «Deum» e a frase seguinte começa com maiúscula: entra o ponto (6.5 de INSTRUCOES)."
   }
  ],
  "erros_de_parma": [
