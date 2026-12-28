@@ -180,6 +180,156 @@
    "latim": "Omnibus aliis Evangelistis ab incarnatione incipientibus",
    "traducao": "Enquanto todos os outros evangelistas começam pela encarnação",
    "nota": "Ablativo absoluto dito com «enquanto». «evangelista» e «profeta» vão com minúscula (critério das maiúsculas de Marcos), «o Apóstolo» com maiúscula."
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "latim": "haec omnia excedens uno verbo comprehedit",
+   "traducao": "passando por cima de tudo isto, compreende-o numa só palavra",
+   "nota": "«comprehedit» lido «comprehendit» (faltaria o «n»); Vivès e Tesseract trazem «comprehedit»; Arquivo: não achado nesta frase; traduzido «compreende». Não conferido na imagem."
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "latim": "In principio enim (ait) fecit Deus caelum et terram.",
+   "traducao": "No princípio, com efeito (diz), fez Deus o céu e a terra.",
+   "nota": "o parêntese «(ait)» fica como Parma o dá; «enim» → «com efeito»; «ait» → «diz» (presente, citação de Moisés); a vírgula depois de «No princípio» entra pelo inciso."
+  },
+  {
+   "bloco": "secao 5 trecho 4",
+   "latim": "1 super Genesim ad litteram (cap. 2).",
+   "traducao": "1 sobre o Gênesis ao pé da letra (cap. 2).",
+   "nota": "sinal de fonte dentro do texto, traduzido no lugar (TRADUCAO.md); a obra não está nas tabelas: «super» → «sobre», «ad litteram» → «ao pé da letra», «Genesim» → «Gênesis»; registrado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "latim": "et Dei conditorem",
+   "traducao": "e criador de Deus",
+   "nota": "«conditor» → «criador» (glossário de João); o genitivo «Dei» fica («criador de Deus»), apesar do sentido estranho; nenhuma testemunha traz outra forma; registrado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "latim": "Initio tu, Domine, terram fundasti, et opera manuum tuarum sunt caeli",
+   "traducao": "No princípio, tu, Senhor, fundaste a terra, e as obras das tuas mãos são os céus",
+   "nota": "citação de Sl 101 que o latim de trabalho abre sem aspas e fecha com «»»; a tradução fecha com ” no mesmo lugar e não acrescenta a aspa de abertura. O Tesseract traz «Psal. 101:« Initio»; não conferido na imagem; registrado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "latim": "caeli» Quod autem hoc de Unigenito dixerit",
+   "traducao": "são os céus”. Que isto, porém, tenha dito do Unigênito",
+   "nota": "falta o ponto depois da aspa de fecho, e a frase seguinte começa com maiúscula: entra o ponto (6.5 de INSTRUCOES). Os OCR trazem o mesmo."
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "latim": "vehementer consideraret quoniam quae sunt dignitatis, cohonorabilia sunt utrique",
+   "traducao": "considerasse com firmeza que as coisas que são de dignidade são igualmente honráveis a ambos",
+   "nota": "«cohonorabilia» (nenhuma testemunha foi achada) → «igualmente honráveis»; «utrique» dativo → «a ambos»; registrado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "latim": "Fidelis (inquit 1 Corinth. 1) Dominus, per quem vocati sumus in societatem Filii ejus.",
+   "traducao": "Fiel é (diz 1Cor 1) o Senhor, por quem fomos chamados à sociedade do seu Filho.",
+   "nota": "«1 Corinth. 1» → «1Cor 1» (forma brasileira); «Fidelis Dominus» sem verbo → «Fiel é o Senhor» (verbo subentendido); «vocati sumus» (1ª pessoa do plural) → «fomos chamados»."
+  },
+  {
+   "bloco": "secao 5 trecho 9",
+   "latim": "Erravit etiam in hoc Valentinus",
+   "traducao": "Errou também nisto Valentim",
+   "nota": "«Valentinus» → «Valentim» (forma portuguesa corrente); sem precedente em portugues/ nem em jo00."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "super Joannem (tr. 1 aliq. ante fin.).",
+   "traducao": "sobre João (tratado 1 um tanto antes do fim)",
+   "nota": "«super Joannem» → «sobre João»; «tr. 1» → «tratado 1»; «aliq. ante fin.» não está nas tabelas: «aliquantum ante finem» → «um tanto antes do fim»; registrado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "dicitur in Psalmo 192:",
+   "traducao": "diz-se no Salmo 103",
+   "nota": "D5: «192:» → «103» (Sl 103,24: «Omnia in sapientia fecisti»). Traduzi a forma lida, «103», e registrei o erro na especificação; «Psalmo» → «Salmo»; numeração da Vulgata."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "hic subdistingue",
+   "traducao": "aqui subdistingue",
+   "nota": "«subdistingue» (imperativo) → «subdistingue», forma mantida; sem precedente."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "non haec continuo sunt vita",
+   "traducao": "estas não são logo vida",
+   "nota": "«continuo» → «logo» (advérbio), como «sem demora» em Marcos mas aqui sem sentido temporal; registrado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "latim": "Postest autem et sic distingui sine errore",
+   "traducao": "Pode, porém, também assim distinguir-se sem erro",
+   "nota": "D5: «Postest» → «Potest»; traduzi «Pode»."
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "latim": "globositas",
+   "traducao": "globosidade",
+   "nota": "«globositas» → «globosidade»; sem precedente."
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "latim": "numerositas herbarum",
+   "traducao": "numerosidade das ervas",
+   "nota": "«numerositas» → «numerosidade»; sem precedente."
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "latim": "arcana Verbis",
+   "traducao": "os arcanos do Verbo",
+   "nota": "D5: «Verbis» → «Verbi»; o genitivo «Verbi» → «do Verbo» (Cristo). Traduzi a forma lida."
+  },
+  {
+   "bloco": "secao 7 trecho 4",
+   "latim": "(2 lib. de Trin. par. a med.).",
+   "traducao": "2 liv. da Trindade pouco depois do meio",
+   "nota": "«par. a med.» lido «paulo a medio» → «pouco depois do meio»; a tabela dá «par./paulo a princ.» → «pouco depois do início»; adaptação para «meio»; registrado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 5",
+   "latim": "Sine ipso factum es nihil, secundum haereticos",
+   "traducao": "Sem ele nada foi feito, segundo os hereges",
+   "nota": "D5: «es» → «est»; traduzi «foi feito»."
+  },
+  {
+   "bloco": "secao 7 trecho 5",
+   "latim": "idest factibilium",
+   "traducao": "isto é, dos factíveis",
+   "nota": "«idest» → «isto é»; «factibilium» → «dos factíveis»; sem precedente."
+  },
+  {
+   "bloco": "secao 7 trecho 5",
+   "latim": "infra 5.",
+   "traducao": "abaixo em 5",
+   "nota": "«infra 5» → «abaixo em 5» (o «em» entra pelo português); referência a Jo 5,26, não conferida contra um texto bíblico."
+  },
+  {
+   "bloco": "secao 7 trecho 6",
+   "latim": "infra 14: Ego sum vita",
+   "traducao": "abaixo em 14: Eu sou a vida",
+   "nota": "«infra 14» → «abaixo em 14»; «Ego sum vita» → «Eu sou a vida» (Jo 14,6); não conferido na Bíblia."
+  },
+  {
+   "bloco": "secao 7 trecho 6",
+   "latim": "verbo praeexistenti aderit",
+   "traducao": "estará presente ao verbo preexistente",
+   "nota": "«verbo» minúsculo de Parma, aqui referente ao Verbo? Mantive «verbo» como Parma dá; registrado em G."
+  },
+  {
+   "bloco": "secao 8 trecho 4",
+   "latim": "(tract. 3 super Joan. cap. 1 super Quod factum est, in ipso vita erat).",
+   "traducao": "tratado 3 sobre João cap. 1 sobre: O que foi feito, nele era vida",
+   "nota": "junção de «tract. N» → «tratado N», «super Joan.» → «sobre João», «cap. 1» e «super X» → «sobre: X»; registrado em G."
+  },
+  {
+   "bloco": "secao 8 trecho 4",
+   "latim": "Gen. 1: «Faciamus hominem ad imaginem nostram:»",
+   "traducao": "Gn 1: “Façamos o homem à nossa imagem:”",
+   "nota": "«Gen. 1» → «Gn 1»; aspas «» → “” com os dois-pontos dentro, como no latim; não conferido na Bíblia."
   }
  ],
  "erros_de_parma": [
@@ -206,9 +356,42 @@
    "le": "2",
    "traducao": "quando o Apóstolo diz, em Tt 2:",
    "nota": "D5, erro certo: Parma imprime «ad Tit. 21»; a tradução lê «2» (a citação «Magni Dei et Salvatoris nostri» é de Tt 2,13)."
+  },
+  {
+   "chave": "l275:1475:2205",
+   "bloco": "secao 7 trecho 2",
+   "parma": "192:",
+   "le": "103",
+   "traducao": "Salmo 103",
+   "nota": "Parma imprime «Psalmo 192»; a leitura é «103» (D5)."
+  },
+  {
+   "chave": "l275:1664:3399",
+   "bloco": "secao 7 trecho 3",
+   "parma": "Postest",
+   "le": "Potest",
+   "traducao": "Pode, porém, também assim distinguir-se",
+   "nota": "Parma imprime «Postest»; a leitura é «Potest» (D5)."
+  },
+  {
+   "chave": "l276:624:823",
+   "bloco": "secao 7 trecho 3",
+   "parma": "Verbis",
+   "le": "Verbi",
+   "traducao": "arcanos do Verbo",
+   "nota": "Parma imprime «Verbis»; a leitura é «Verbi» (D5)."
+  },
+  {
+   "chave": "l276:429:2261",
+   "bloco": "secao 7 trecho 5",
+   "parma": "es",
+   "le": "est",
+   "traducao": "Sem ele nada foi feito, segundo os hereges",
+   "nota": "Parma imprime «es»; a leitura é «est» (D5)."
   }
  ],
  "exames": {
-  "secao 3 trecho 6: algarismos": "Parma imprime «Tit. 21»; a tradução lê «Tt 2» (D5, erro l273:1670:3173 registrado nesta especificação). Os outros algarismos (9, 1) estão iguais."
+  "secao 3 trecho 6: algarismos": "Parma imprime «Tit. 21»; a tradução lê «Tt 2» (D5, erro l273:1670:3173 registrado nesta especificação). Os outros algarismos (9, 1) estão iguais.",
+  "secao 7 trecho 2: algarismos": "O latim traz «192» e a tradução «103»: é o erro D5 l275:1475:2205 («Psalmo 192» lido «103»); a diferença é a leitura registrada, não omissão."
  }
 }

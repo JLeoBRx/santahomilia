@@ -3,7 +3,7 @@
 @original latim/jo01.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-01, piloto, 2026-12-27); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo01.json
-@parcial secoes 1-4
+@parcial secoes 1-8
 
 @secao 1 | Vulgata Jo 1,1-1 | atual Jo 1,1-1 | Parma p. 258 (Evangelho), p. 259–261 (comentário)
 @evangelho
@@ -134,3 +134,107 @@ Ou de outro modo, depois que o evangelista antepusera três proposições, retom
 
 @trecho Alcuíno
 De que modo, porém, põe o verbo substantivo era? Para que entendesses que o Verbo, coeterno a Deus Pai, se antecipou a todos os tempos.
+
+@secao 5 | Vulgata Jo 1,3-3 | atual Jo 1,3-3 | Parma p. 258 (Evangelho), p. 262–263 (comentário)
+
+@evangelho
+Todas as coisas foram feitas por ele,
+
+@trecho Alcuíno
+Depois que falou da natureza do Filho, acrescenta a sua operação, dizendo: Todas as coisas foram feitas por ele; isto é, tudo o que é, seja na substância, seja em alguma propriedade.
+
+@trecho Hilário | 2 da Trindade (perto do meio)
+Ou de outro modo. O Verbo era, de fato, no princípio, mas poderia não ser antes do princípio. Mas que diz ele? Todas as coisas foram feitas por ele. Infinito é aquilo por meio de que se faz tudo o que foi feito; e, como todas as coisas são por ele, também o tempo é por ele.
+
+@trecho Crisóstomo | hom. 4
+Moisés, de fato, começando a Escritura do Antigo Testamento, fala-nos das coisas sensíveis, e as enumera por muitas palavras: “No princípio, com efeito (diz), fez Deus o céu e a terra.” Depois acrescenta que também a luz foi feita, e o firmamento, e as naturezas das estrelas, e os gêneros dos animais. O evangelista, porém, passando por cima de tudo isto, compreende-o numa só palavra, como coisas já conhecidas dos ouvintes, apressando-se para uma matéria mais elevada; instituindo todo este livro não sobre as obras, mas sobre o criador.
+
+@trecho Agostinho
+1 sobre o Gênesis ao pé da letra (cap. 2). Pois, quando se diz, Todas as coisas foram feitas por ele, mostra-se suficientemente que também a luz foi feita por ele, quando Deus disse: “Faça-se a luz:” e semelhantemente quanto às outras coisas. Mas, se assim é, é eterno o que Deus disse: “Faça-se a luz,” porque o Verbo de Deus, Deus junto de Deus, é coeterno ao Pai, embora a criatura temporal tenha sido feita. Pois, ainda que as palavras sejam do tempo, quando dizemos, Quando e algum dia; é, contudo, eterno no Verbo de Deus quando uma coisa deve fazer-se; e então se faz, quando está naquele Verbo que devia fazer-se, no qual não há quando e algum dia: porque todo aquele Verbo é eterno.
+
+@trecho Agostinho | sobre João (tratado 1)
+Como, pois, pode ser que o Verbo de Deus tenha sido feito, quando Deus fez todas as coisas por meio do Verbo? Se também o próprio Verbo foi feito, por meio de que outro Verbo foi feito? Se dizes isto, que há um verbo do Verbo, por meio do qual foi feito aquele; a esse mesmo eu chamo Filho unigênito de Deus. Se, porém, não o dizes Verbo de Deus; concede que não foi feito o Verbo por meio do qual foram feitas todas as coisas.
+
+@trecho Agostinho | 1 da Trindade (cap. 4)
+E se não foi feito, não é criatura; se, porém, não é criatura, é da mesma substância que o Pai: pois toda substância que não é Deus é criatura: e a que não é criatura é Deus.
+
+@trecho Teofilato | neste lugar
+Costumam, porém, os arianos dizer que, assim como dizemos que a porta se faz por meio da serra, como por meio de um instrumento; assim também se diz que todas as coisas foram feitas por meio do Filho, não que ele seja o fazedor, mas o instrumento; e assim dizem que o Filho é obra, como feito para isto, para que por ele todas as coisas se fizessem. Nós, porém, respondemos simplesmente a tais forjadores de mentira. Se, com efeito, como dizeis, o Pai tivesse criado o Filho para isto, para servir-se dele como de um instrumento; pareceria que o Filho é menos honrável do que as coisas que foram feitas; assim como as coisas que foram feitas pela serra existem mais nobres do que o próprio instrumento: pois a serra foi feita por causa das próprias coisas feitas. Assim também, por causa das próprias coisas que foram feitas, como dizem, o Pai criou o Filho; como se Deus, se não devesse criar todas as coisas, de modo nenhum tivesse produzido o Filho. Que há de mais insano do que estas palavras? Mas dizem: Por que não disse que o Verbo fez todas as coisas, mas usou desta preposição por? Para que não entendesses o Filho como ingênito, e sem princípio, e criador de Deus.
+
+@trecho Crisóstomo | hom. 4
+Mas se a preposição por te perturba, e buscas na Escritura que o próprio Verbo fizesse todas as coisas; ouve Davi no Sl 101: No princípio, tu, Senhor, fundaste a terra, e as obras das tuas mãos são os céus”. Que isto, porém, tenha dito do Unigênito, aprenderás do Apóstolo, que usa desta palavra na Epístola aos Hebreus a respeito do Filho. Se, porém, dizes que o profeta disse isto do Pai, e que Paulo o adaptou ao Filho; dá-se de novo o mesmo. Pois não teria dito que isto convém ao Filho, se não considerasse com firmeza que as coisas que são de dignidade são igualmente honráveis a ambos. Se, de novo, a preposição por te parece introduzir alguma sujeição; por que Paulo a põe a respeito do Pai? “Fiel é (diz 1Cor 1) o Senhor, por quem fomos chamados à sociedade do seu Filho.” E de novo em 2Cor 1: “Paulo, apóstolo, por vontade de Deus.”
+
+@trecho Orígenes | tomo 2
+Errou também nisto Valentim, dizendo que o Verbo é o que deu ao criador a causa da criação mundana. Mas, se a verdade das coisas assim se tem, como ele entende; convinha que estivesse escrito que todas as coisas subsistem, por meio do criador, a partir do Verbo, e não, ao contrário, por meio do Verbo, a partir do criador.
+
+@secao 6 | Vulgata Jo 1,3-3 | atual Jo 1,3-3 | Parma p. 258 (Evangelho), p. 263 (comentário)
+
+@evangelho
+E sem ele nada foi feito.
+
+@trecho Crisóstomo | hom. 4
+Para que não julgues que, ao dizer, Todas as coisas foram feitas por ele, ele diga somente aquelas coisas todas que foram ditas por Moisés, acrescenta convenientemente: E sem ele nada foi feito; seja algo visível, seja inteligível. Ou de outro modo. Para que não suspeites que o que disse, Todas as coisas foram feitas por ele, é dito agora dos sinais, de que falaram os outros evangelistas; acrescenta: E sem ele nada foi feito.
+
+@trecho Hilário | liv. 2 da Trindade, perto do meio
+Ou de outro modo. Isto que se diz, Todas as coisas foram feitas por ele, não tem medida: é ingênito aquele que não foi feito por ninguém, e é também ele mesmo gerado pelo não nascido. Devolveu o autor, quando confessou o companheiro, dizendo: Sem ele nada foi feito: pois, como nada sem ele, entendo que não é só: porque um é aquele por meio de quem, outro aquele sem quem não.
+
+@trecho Orígenes | hom. 3 sobre diversos lugares
+Ou de outro modo. Para que não julgasses que as coisas que foram feitas por meio do Verbo existiam por si, não contidas pelo Verbo; diz: E sem ele nada foi feito; isto é, nada foi feito fora dele: porque ele abarca todas as coisas, conservando-as.
+
+@trecho Agostinho | Questões do Novo e do Antigo Testamento (questão 97)
+Ou então, dizendo, Sem ele nada foi feito, ensinou que de modo algum se deve suspeitar que ele seja obra. Pois como se pode dizer, Ele é obra; quando se diz que Deus nada fez sem ele?
+
+@trecho Orígenes | sobre João tomo 2
+Ou de outro modo. Se todas as coisas foram feitas por meio do Verbo; do número de todas, porém, é a malícia e toda a corrente do pecado; e também estas foram feitas por meio do Verbo: e isto é falso. Quanto, pois, às significações, nada e não ente são uma só coisa. Parece, porém, que o Apóstolo fala de não entes perversos: “Deus chama (diz Rm 4) as coisas que não são como as que são.” E toda a perversidade se diz nada, enquanto foi feita sem o Verbo.
+
+@trecho Agostinho | sobre João (tratado 1)
+Pois o pecado não foi feito por meio dele, e é manifesto que o pecado é nada, e os homens se tornam nada quando pecam. E o ídolo não foi feito por meio do Verbo: tem, de fato, certa forma humana, e o próprio homem foi feito por meio do Verbo; mas a forma do homem no ídolo não foi feita por meio do Verbo: pois está escrito em 1Cor 8: “Sabemos que o ídolo é nada.” Logo, estas coisas não foram feitas por meio do Verbo; mas quaisquer que foram feitas naturalmente, toda a natureza das coisas, toda criatura, absolutamente, desde o anjo até o vermezinho.
+
+@trecho Orígenes | tomo 2
+Valentim, porém, excluiu de todas as coisas feitas por meio do Verbo as que foram feitas nos séculos, que crê ter existido antes do Verbo, falando contra a evidência: visto que as coisas que por ele se julgam divinas são removidas de todas; as que, porém, como ele mesmo julga, são totalmente destruídas, verdadeiramente se dizem todas. Alguns, com efeito, dizem falsamente que o diabo não “é criatura de Deus: pois, enquanto é diabo, não é criatura de Deus; aquele, porém, a quem aconteceu ser diabo, é criatura divina; como se disséssemos que o homicida não é criatura de Deus, o qual, contudo, naquilo em que é homem, é criatura de Deus.
+
+@trecho Agostinho | A natureza do bem (cap. 25)
+Não se devem, porém, ouvir os delírios dos homens que julgam que neste lugar nada deve ser entendido como algo, porque o próprio nada foi posto no fim da sentença: nem entendem que não importa que se diga, Sem ele nada foi feito, ou Sem ele foi feito nada.
+
+@trecho Orígenes | tomo 2
+Se se tomar o verbo por aquilo que está em qualquer dos homens, porque também ele foi implantado em cada um por aquilo que no princípio era o Verbo, também sem este verbo nada cometemos, tomando simplesmente o que se diz, Nada. Diz, com efeito, o Apóstolo que sem a lei o pecado estava morto; chegado, porém, o mandamento, o pecado reviveu: pois o pecado não se reputa, não existindo a lei; mas nem havia pecado, não existindo o Verbo: porque o Senhor diz, abaixo em 15: Se eu não tivesse vindo e não lhes tivesse falado, não teriam pecado. Qualquer desculpa, com efeito, falta a quem quer dar resposta sobre o crime, quando, estando presente o Verbo e julgando o que se deve fazer, alguém não lhe obedece. Nem por isso se deve culpar o Verbo, como nem o mestre por cuja disciplina não resta lugar de escusa ao discípulo que falta como por ignorância. Todas as coisas, pois, foram feitas por meio do Verbo, não só as naturais, mas também as que são feitas pelos irracionais.
+
+@secao 7 | Vulgata Jo 1,3-4 | atual Jo 1,3-4 | Parma p. 258 (Evangelho), p. 263–264 (comentário)
+
+@evangelho
+O que foi feito, nele era vida;
+
+@trecho Beda | sobre o cap. 1 de João
+Porque o evangelista disse que toda criatura foi feita por meio do Verbo; para que ninguém, porventura, cresse mutável a vontade dele, como quem de repente quisesse fazer a criatura que desde a eternidade nunca antes fizera; cuidou por isso de ensinar que a criatura, de fato, foi feita no tempo; mas que na eterna sabedoria do criador esteve sempre disposto quando e quais criaria: por isso diz: O que foi feito nele, era vida.
+
+@trecho Agostinho | sobre João (tratado 1 um tanto antes do fim)
+Pode-se, porém, pontuar assim. O que foi feito nele, e depois se diga, Era vida. Logo, tudo é vida, se assim pronunciarmos: pois que não foi feito nele? Pois ele é a sabedoria de Deus, e diz-se no Salmo 103: “Todas as coisas fizeste na sabedoria.” Todas as coisas, pois, assim como por meio dele, assim também nele foram feitas. Se, pois, o que nele foi feito é vida; logo também a terra é vida, e a pedra é vida. É inconveniente entender assim, para que não se insinue em nós a seita dos maniqueus, e diga que a pedra tem vida, e a parede tem vida: pois costumam dizer estas coisas, delirando; e, quando forem repreendidos e repelidos; como que das Escrituras propõem, dizendo: Para que, pois, foi dito: O que foi feito nele, era vida? Pronuncia, pois, assim. O que foi feito: aqui subdistingue: e depois infere, nele era vida. Foi feita, com efeito, a terra; mas a própria terra que foi feita não é vida. Há, porém, na própria sabedoria de Deus, espiritualmente, uma razão pela qual a terra foi feita; esta é vida. Assim como a arca, em toda obra, não é vida; a arca na arte é vida, porque vive a alma do artífice. Assim, pois, porque a sabedoria de Deus, por meio da qual foram feitas todas as coisas, contém, segundo a arte, todas as coisas que se fazem por meio da própria arte, estas não são logo vida; mas tudo o que foi feito é vida nele.
+
+@trecho Orígenes | hom. 2, sobre diversos lugares, antes do meio
+Pode, porém, também assim distinguir-se sem erro: O que foi feito nele, e depois se diga, era vida; de modo que o sentido seja: Todas as coisas que foram feitas por meio dele e nele, são nele vida, e são uma só coisa. Eram, com efeito, isto é, subsistem nele causalmente, antes que sejam em si mesmas efetivamente. Mas, se perguntas como e por que razão todas as coisas que foram feitas por meio do Verbo subsistem nele vitalmente, uniformemente e causalmente; recebe exemplos da natureza das criaturas. Considera como as causas de todas as coisas que a globosidade deste mundo sensível compreende subsistem simultânea e uniformemente neste sol, que é o maior luminar do mundo; como a numerosidade das ervas e dos frutos se contém simultaneamente em cada semente; como as múltiplas regras na arte do artífice são uma só coisa, e vivem no ânimo de quem as dispõe; como o número infinito de linhas subsiste uno em um só ponto; e contempla outros exemplos semelhantes, dos quais, como com as penas da teoria física, poderás inspecionar com a agudeza da mente os arcanos do Verbo, e, quanto é dado às razões humanas, ver como todas as coisas que foram feitas por meio do Verbo vivem nele e foram feitas.
+
+@trecho Hilário | 2 liv. da Trindade pouco depois do meio
+Ou de outro modo pode ler-se. Naquilo que dissera, Sem ele nada foi feito, poderia alguém perturbado dizer: Há, pois, algo feito por meio de outro, que contudo não foi feito sem ele; e se algo por meio de outro, ainda que não sem ele, já não todas as coisas por meio dele; porque uma coisa é ter feito, outra é ter intervindo em quem faz. Expõe, pois, o evangelista o que não foi feito sem ele, dizendo: O que foi feito nele. Isto, pois, não é sem ele, o que foi feito nele: pois aquilo que foi feito nele também foi feito por meio dele: todas as coisas, com efeito, foram criadas por meio dele e nele. Nele, porém, foram criadas, porque nascia Deus criador; mas por isto nada foi feito sem ele: o que contudo foi feito nele, porque Deus, nascendo, era vida; e o que era vida, não depois de nascido se fez vida. Nada, pois, se fazia sem ele daquilo que nele se fazia, porque é vida aquele em quem se faziam; e Deus, que dele nasceu, não depois de nascido, mas também ao nascer existiu.
+
+@trecho Crisóstomo | hom. 4 sobre João
+Ou de outro modo. Não poremos ponto final onde se diz, Sem ele nada foi feito, segundo os hereges. Aqueles, com efeito, querendo dizer que o Espírito Santo é criado, dizem: O que foi feito nele, era vida. Mas assim não se pode entender. Primeiro, de fato, nem era tempo de mencionar aqui o Espírito Santo; mas, se isto foi dito do Espírito Santo; leiamos, entretanto, segundo o modo deles: assim, com efeito, isto nos será inconveniente: pois, quando se diz, O que foi feito nele, era vida: dizem que o Espírito Santo é chamado vida; mas esta vida acha-se ser também luz: acrescenta, com efeito: A vida era a luz dos homens. Por isso, segundo eles, diz que este Espírito é a luz de todos. Mas o que acima chama Verbo, aqui, em consequência, nomeia Deus, e vida, e luz. O Verbo, porém, se fez carne: será, pois, o Espírito Santo encarnado, e não o Filho. Por isso, deixando este modo de ler, venhamos à leitura e exposição conveniente; esta é, porém, quando se diz: Todas as coisas foram feitas por ele, e sem ele nada foi feito do que foi feito: aí faze repousar o discurso; depois, a partir da expressão que vem em seguida, começa, a qual diz, Nele era vida; como se dissesse: Sem ele nada foi feito do que foi feito, isto é, dos factíveis. Vês de que modo, com esta breve adição, corrigiu todas as inconveniências supervenientes. Acrescentando, com efeito, Sem ele nada foi feito, e adicionando, O que foi feito; compreende também as coisas inteligíveis, e exclui o Espírito Santo: o Espírito Santo, com efeito, não é factível. Estas coisas, pois, que foram ditas, disse-as João sobre a criação das coisas. Acrescenta, porém, também o discurso que é sobre a providência, dizendo, Nele era vida. Assim como na fonte que gera abismos, e em nada a fonte diminui; assim também na operação do Unigênito, quaisquer coisas que creias terem sido feitas por meio dele, ele mesmo não se fez menor. O nome de vida, porém, aqui não é só de criação, mas também da providência das coisas, que é segundo a permanência delas. Quando, porém, ouves que nele era vida, não julgues que seja composto: pois, assim como o Pai tem vida em si mesmo, assim deu também ao Filho ter vida: abaixo em 5. Logo, assim como não dirás que o Pai seja composto, assim tampouco o Filho.
+
+@trecho Orígenes | tomo 3
+Ou de outro modo. É preciso saber que o Salvador diz algumas coisas que não são para si, mas para os outros; e algumas, porém, para si e para os outros. Naquilo, pois, que se diz, O que foi feito no Verbo, era vida, há que examinar se é vida para si e para os outros, ou só para os outros; e, se para os outros, para quais outros. A vida, porém, é o mesmo que a luz; a luz, porém, é dos homens: faz-se, pois, vida dos homens, de quem é a luz; e assim, naquilo que se diz vida, diz-se o Salvador não para si, mas para os outros. Esta vida, certamente, estará presente ao verbo preexistente, pelo fato de que a alma, expiada dos pecados, seja serena, e a vida se enxerte naquele que se pôs como receptivo do Verbo de Deus. Por isso, não disse que o Verbo foi feito no princípio: pois não havia quando o princípio carecesse do Verbo. A vida dos homens, porém, nem sempre estava no Verbo; mas esta vida dos homens foi feita, porque a vida é a luz dos homens: pois, quando o homem não existia, nem a luz dos homens existia, entendida a luz segundo a relação com os homens; e por isso diz: O que foi feito no verbo, era vida; e não, O que estava no verbo, era vida. Acha-se, porém, outra leitura, que traz, não sem propriedade: O que foi feito nele, é vida. Se, porém, entendermos que a vida dos homens, que se faz no Verbo, é aquele que disse abaixo em 14: Eu sou a vida, confessaremos que nenhum dos infiéis de Cristo vive; mas que todos estão mortos os que não vivem em Deus.
+
+@secao 8 | Vulgata Jo 1,4-4 | atual Jo 1,4-4 | Parma p. 258 (Evangelho), p. 264–265 (comentário)
+
+@evangelho
+E a vida era a luz dos homens.
+
+@trecho Teofilato | neste lugar
+Dissera, Nele era vida, para que não julgasses que o Verbo é sem vida; agora mostra que a vida é espiritual, e luz para todos os racionais: por isso se diz: E a vida era a luz dos homens; como se dissesse: Esta luz não é sensível, mas intelectual, iluminando a própria alma.
+
+@trecho Agostinho | sobre João (tratado 1)
+Pois é dessa vida que são iluminados os homens, o gado não é iluminado: porque não tem mentes racionais que possam ver a sabedoria; o homem, porém, feito à imagem de Deus, tem mente racional, pela qual pode perceber a sabedoria. Logo, aquela vida por meio da qual foram feitas todas as coisas é luz, e não de quaisquer animais, mas dos homens.
+
+@trecho Teofilato
+Não disse, porém, A luz é só para os judeus, mas de todos os homens: pois todos os homens, enquanto recebemos o intelecto e a razão daquele que nos criou pelo Verbo, tanto somos ditos ser iluminados por ele: pois a razão que nos foi dada, pela qual somos ditos racionais, é luz que nos dirige ao que se deve fazer e ao que não se deve fazer.
+
+@trecho Orígenes | tratado 3 sobre João cap. 1 sobre: O que foi feito, nele era vida
+Não se deve, porém, omitir que ele antepõe a vida à luz dos homens: pois era inconsequente ser iluminado quem não vive, e a vida chegar à iluminação. Se, porém, é o mesmo A vida era a luz dos homens, que só dos homens, Cristo será luz e vida só dos homens. Opinar isto, porém, é herético. Logo, o que se diz de alguns, não é só deles: pois está escrito sobre Deus que é o Deus de Abraão, Isaac e Jacó; contudo, não é Deus só destes pais. Logo, não se exclui, do que se diz, Luz dos homens, que seja também dos outros. Outro, porém, sustenta, a partir do que está escrito em Gn 1: “Façamos o homem à nossa imagem:” que tudo o que foi feito à imagem e semelhança de Deus deve ser entendido pelo homem. Assim, pois, a luz dos homens é a luz de qualquer criatura racional.
