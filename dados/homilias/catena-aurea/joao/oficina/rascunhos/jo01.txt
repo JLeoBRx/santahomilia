@@ -3,7 +3,7 @@
 @original latim/jo01.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-01, piloto, 2026-12-27); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo01.json
-@parcial secoes 1-11
+@parcial secoes 1-14
 
 @secao 1 | Vulgata Jo 1,1-1 | atual Jo 1,1-1 | Parma p. 258 (Evangelho), p. 259–261 (comentário)
 @evangelho
@@ -346,3 +346,117 @@ Ou de outro modo. Não devemos entender, a respeito daqueles que procedem das ca
 
 @trecho Teofilato
 Ou de outro modo. O intelecto que nos foi dado, e que nos dirige, que se chama também razão natural, diz-se luz dada a nós por Deus. Mas alguns, usando mal da razão, obscureceram-se a si mesmos,
+
+@secao 12 | Vulgata Jo 1,10-10 | atual Jo 1,10-10 | Parma p. 258 (Evangelho), p. 267–268 (comentário)
+
+@evangelho
+Estava no mundo, e o mundo foi feito por ele, e o mundo não o conheceu.
+
+@trecho Agostinho | tratado 2 sobre João, perto do meio
+A luz que ilumina todo homem que vem a este mundo; veio aqui pela carne: porque, enquanto estava aqui pela divindade, não podia ser vista pelos estultos, cegos e iníquos, dos quais se disse acima: As trevas não a compreenderam: e por isso se diz: Estava no mundo.
+
+@trecho Orígenes | hom. 2 sobre diversos lugares
+Assim como, com efeito, quem fala, quando cessa de falar, a sua voz deixa de existir e se desvanece; assim o Pai celeste, se o seu Verbo cessasse de falar; o efeito do Verbo, isto é, a universidade das coisas criadas pelo Verbo, não subsistiria. Não julgues, porém, que estava no mundo como no mundo está a terra, o gado e os homens; mas como o artífice que rege o que fez: por isso se segue: E o mundo foi feito por ele. Não fez, com efeito, como faz o artesão: pois quem fabrica está fora daquilo que fabrica. Deus, porém, infundido no mundo, fabrica estando em toda parte, e não se afasta de ninguém: pela presença da majestade faz o que faz, e governa o que faz. Assim, pois, estava no mundo, como aquele por quem foi feito o mundo.
+
+@trecho Crisóstomo | hom. 7 sobre João
+E de novo, porque estava no mundo, mas não como contemporâneo do mundo, por isso acrescentou: E o mundo foi feito por ele; por isso também de novo te conduzindo à existência eterna do Unigênito; quem, com efeito, ouvir que isto tudo é obra dele; mesmo que seja muito insensível, será obrigado a conceder que antes das obras existe o fazedor.
+
+@trecho Teofilato
+Ao mesmo tempo, porém, subverte aqui a raiva do maniqueu, que dizia que um criador maligno produziu todas as coisas; e também a de Ário, que dizia que o Filho de Deus é criatura.
+
+@trecho Agostinho | tratado 2
+Que é, porém, O mundo foi feito por ele? Céu, terra, mar e tudo o que neles há, chama-se mundo. De novo, em outra significação, os amadores do mundo se chamam mundo: do que se segue: E o mundo não o conheceu. Acaso, com efeito, os céus ou os anjos ou os astros não conheceram o criador, que os demônios confessam, tudo por toda parte deu testemunho? Mas quem não o conheceu? Os que, amando o mundo, foram chamados mundo: amando, com efeito, o mundo, habitamos com o coração no mundo: pois os que não amam o mundo vivem no mundo pela carne, mas com o coração habitam o céu; como diz o Apóstolo em Fl 3: “A nossa conversação está nos céus.” Amando, pois, o mundo, mereceram ser chamados por aquilo em que habitam. Assim como, com efeito, quando dizemos, Má é aquela casa ou boa, não acusamos ou louvamos as paredes, mas os que a habitam; assim também chamamos mundo os que habitam o mundo amando-o.
+
+@trecho Crisóstomo | hom. 7 sobre João
+Os que, porém, eram amigos de Deus, o conheceram, mesmo antes da presença corporal: por isso também Cristo diz, abaixo em 8, que Abraão, vosso pai, exultou por ver o meu dia. Quando, pois, nos interpelam os gentios, dizendo: Que é isto, que no último tempo veio para operar a nossa salvação, negligenciando-nos durante tanto tempo? respondemos que também antes disto estava no mundo, e provia às suas obras, e era conhecido por todos os dignos, e, embora o mundo não o tenha conhecido, aqueles, contudo, de quem o mundo não era digno, o conheceram. Dizendo, porém, O mundo não o conheceu, indicou brevemente a causa da ignorância. Chama mundo, com efeito, os homens que estão apegados só ao mundo e saboreiam as coisas do mundo. Nada, porém, perturba tanto a mente quanto ser derretido pelo amor das coisas presentes.
+
+@secao 13 | Vulgata Jo 1,11-13 | atual Jo 1,11-13 | Parma p. 258 (Evangelho), p. 268–269 (comentário)
+
+@evangelho
+Veio para o que era seu, e os seus não o receberam. Mas a todos os que o receberam, deu-lhes o poder de se tornarem filhos de Deus, aos que creem no seu nome: os quais não nasceram de sangues, nem da vontade da carne, nem da vontade do homem, mas de Deus.
+
+@trecho Crisóstomo | hom. 8
+Disse que o mundo não o conheceu, falando dos tempos anteriores; mas, quanto ao resto, conduziu o discurso aos tempos da pregação, e diz: Veio para o que era seu.
+
+@trecho Agostinho | tratado 1
+Porque, a saber, todas as coisas foram feitas por ele.
+
+@trecho Teofilato
+Ou então, entenda por o que era seu o mundo, ou a Judeia, que escolhera como herança.
+
+@trecho Crisóstomo | hom. 9
+Veio, pois, ao que era seu, não por causa da sua necessidade, mas por causa do benefício dos seus. Mas de onde veio aquele que tudo enche e está presente em toda parte? Aquelas coisas, de fato, que são para nós por condescendência, isto operou: porque, com efeito, existindo no mundo, não se julgava estar presente, por ainda não ser conhecido, dignou-se revestir a carne. Esta manifestação e condescendência chama, porém, advento. Sendo, porém, misericordioso, Deus tudo faz para que resplandeçamos segundo a virtude; e por isso, de fato, a ninguém atrai a si por necessidade, mas pela persuasão e pelos benefícios, os que querem; e por isso, vindo ele, uns o receberam, outros, porém, não o receberam. A ninguém, com efeito, quer ter por servidão involuntária nem forçada: ser arrastado contra a vontade é igual a quem de todo não serve: por isso se segue: E os seus não o receberam. (Hom. 8). Os judeus agora diz seus, como povo peculiar, mas também todos os homens, como feitos por ele: e assim como acima, envergonhado em favor da natureza comum, dizia que o mundo, feito por ele, não conheceu o criador, assim também aqui, de novo, inquieto pela indevoção dos judeus, põe a acusação mais grave, dizendo: E os seus não o receberam.
+
+@trecho Agostinho | tratado 2
+Se, porém, ninguém absolutamente o recebeu, ninguém, pois, foi salvo. Ninguém, com efeito, será salvo, senão quem tiver recebido a Cristo que vem; e por isso acrescenta: Mas a todos os que o receberam.
+
+@trecho Crisóstomo | hom. 9
+Sejam servos ou livres, gregos ou bárbaros, insensatos ou sábios, mulheres ou homens, meninos ou velhos, todos foram feitos dignos da mesma honra, do que se segue: Deu-lhes o poder de se tornarem filhos de Deus.
+
+@trecho Agostinho | tratado 2 sobre João
+Grande benevolência! O Único nasceu, e não quis permanecer único: não temeu ter coerdeiros, porque a herança dele não se torna estreita, se muitos a possuírem.
+
+@trecho Crisóstomo | hom. 9
+Não disse, porém, que os fez tornar-se filhos de Deus; mas deu-lhes o poder de se tornarem filhos de Deus; mostrando que é preciso muito esforço para guardarmos sempre incontaminada a imagem que no batismo da adoção foi formada: ao mesmo tempo mostrando que este poder ninguém nos poderá tirar, a menos que nós mesmos o tiremos. Se, com efeito, os que recebem dos homens o domínio de algumas coisas têm tanta força quanto aproximadamente os que o deram; muito mais nós, que de Deus conseguimos esta honra. Ao mesmo tempo, quer mostrar que esta graça vem aos que querem e se esforçam: pois está em poder do livre-arbítrio e da operação da graça tornar-se filhos de Deus.
+
+@trecho Teofilato
+Ou então, porque na ressurreição conseguiremos a filiação perfeitíssima, segundo o que diz o Apóstolo, em Rm 8: “Esperando a adoção dos filhos de Deus, a redenção do nosso corpo.” Deu, pois, o poder de se tornarem filhos de Deus, isto é, esta graça de conseguir na graça futura.
+
+@trecho Crisóstomo | hom. 9 sobre João
+E porque nestes mesmos bens inefáveis, isto é, de Deus o dar a graça; do homem, porém, isto é, oferecer a fé; acrescenta: Aos que creem no seu nome. Por que, pois, não nos dizes, ó João, qual é o suplício dos que não o receberam? Porque acaso haverá maior que este suplício, quando, estando-lhes ao alcance o poder de se tornarem filhos de Deus, não se tornam, mas, querendo, privam a si mesmos de tão grande honra? Mas também os receberá o fogo inextinguível, o que mais manifestamente revelará depois.
+
+@trecho Agostinho | tratado 2
+Os que creem, pois, que se tornam filhos de Deus e irmãos de Cristo, certamente nascem: pois, se não nascem, como podem ser filhos? Mas os filhos dos homens nascem da carne e do sangue, e da vontade do homem, e do abraço conjugal. Como, porém, estes nascem, acrescenta: Os quais não de sangues, como do macho e da fêmea. Sanguina ou sanguines não é latim; mas, porque em grego está posto no plural, preferiu o que traduzia pô-lo assim, e falar como que menos latinamente segundo os gramáticos, e contudo explicar a verdade segundo o ouvido dos fracos. Com efeito, de sangues do macho e da fêmea nascem os homens.
+
+@trecho Beda
+Deve-se saber também que nas santas Escrituras o sangue, quando se diz no plural, costuma significar pecado: por isso Sl 50: “Livra-me dos sangues.”
+
+@trecho Agostinho | tratado 2
+No que se segue, porém, Nem da vontade da carne, nem da vontade do homem, pôs a carne pela mulher: porque, tendo sido feita da costela, Adão disse. Gn 2: “Isto agora, osso dos meus ossos, e carne da minha carne.” Põe-se, pois, a carne pela esposa como às vezes o espírito pelo marido: porque aquele deve temperar, esta servir. Que há, com efeito, de pior que uma casa onde a mulher tem império sobre o marido? Estes, pois, nasceram nem da vontade da carne nem da vontade do homem, mas de Deus.
+
+@trecho Beda
+Com efeito, a geração carnal de cada um tirou origem do abraço conjugal: mas a espiritual é ministrada pela graça do Espírito Santo.
+
+@trecho Crisóstomo | hom. 9
+Isto, porém, narra o evangelista, para que, aprendendo a vileza e humildade do primeiro parto, que é pelo sangue e pela vontade da carne, e conhecendo a altura do segundo, que é pela graça e nobreza, recebamos aqui uma grande inteligência e digna do dom daquele que gerou, e mostremos depois disto muito esforço.
+
+@secao 14 | Vulgata Jo 1,14-14 | atual Jo 1,14-14 | Parma p. 258 (Evangelho), p. 269–270 (comentário)
+
+@evangelho
+E o Verbo se fez carne, e habitou em nós.
+
+@trecho Agostinho | tratado 2
+Tendo dito, Nasceram de Deus; como para que não nos admirássemos e horrorizássemos de tamanha graça, e nos parecesse incrível que homens nasceram de Deus; como que dando segurança, diz: E o Verbo se fez carne. Por que, pois, te admiras de que homens nasçam de Deus? Atende ao próprio Deus nascido de homens.
+
+@trecho Crisóstomo | hom. 10
+Ou de outro modo. Tendo dito que os que o receberam nasceram de Deus, pôs a causa desta honra, isto é, que o Verbo se fez carne: fez-se, com efeito, filho do homem o Filho próprio de Deus, para que faça os filhos dos homens filhos de Deus. Quando, porém, ouvires que o Verbo se fez carne, não te perturbes: pois não converteu a substância em carne; isto, com efeito, é verdadeiramente ímpio de entender; mas, permanecendo o que é, assumiu a forma de servo. Porque, com efeito, há os que dizem que foram fantasmas todas as coisas que são da encarnação; destruindo a blasfêmia deles, pôs esta expressão, Fez-se, querendo representar não a transmutação da substância, mas a assunção da carne verdadeira. Se, porém, disserem: Visto que Deus é onipotente, por que não pôde também transmutar-se em carne? diremos que ser transmutado é totalmente alheio àquela natureza imutável.
+
+@trecho Agostinho | 15 da Trindade (cap. 11)
+Assim como, porém, o nosso verbo se faz de certo modo voz do corpo, assumindo-o, no qual se manifesta aos sentidos dos homens; assim o Verbo de Deus se fez carne, assumindo-a, na qual também ele se manifestasse aos sentidos dos homens. E assim como o nosso verbo se faz voz, e não se muda em voz; assim o Verbo de Deus fez-se carne, de fato; mas longe de que se mudasse em carne: assumindo-a, com efeito, não se consumindo nela, e assim este nosso se faz voz, e aquele se fez carne. Das Atas do Concílio de Éfeso. Também o discurso que proferimos, de que usamos nas conversações mútuas, é um discurso incorpóreo, não submetido à vista, não palpável ao tato; mas, quando o discurso se reveste de letras e elementos, torna-se visível, é compreendido pela vista, é palpado pelo tato: assim também o Verbo de Deus, que por natureza é invisível, torna-se visível; e o que por natureza é incorpóreo, acha-se ser palpável.
+
+@trecho Alcuíno
+Visto que também cremos que a alma incorpórea se une ao corpo, para que destes dois se faça um só homem; mais facilmente podemos crer que a substância divina incorpórea se une à alma no corpo em união de pessoa; de modo que o Verbo não se converteu em carne, nem a carne em Verbo; como nem o corpo em alma, nem a alma se converte em corpo.
+
+@trecho Teofilato | sobre: E o verbo carne
+Apolinário de Laodiceia, porém, estabeleceu nesta palavra uma heresia: dizia, com efeito, que Cristo não teve alma racional, mas somente carne; tendo a divindade em lugar da alma, que dirige e governa o corpo.
+
+@trecho Agostinho | Contra o sermão dos arianos (cap. 9)
+Se, porém, se perturbam com o que está escrito, que o Verbo se fez carne, e ali não se nomeia a alma; entendam a carne posta pelo homem, o todo pela parte, ao modo de linguagem figurada, como está: “A ti virá toda carne:” Sl 61: e também Rm 1, que “pelas obras da lei não será justificada toda carne:” o que mais claramente em outro lugar (Gl 2) se diz: “Não será justificado o homem pelas obras da lei.” Assim, pois, foi dito, O Verbo se fez carne; como se dissesse: O Verbo se fez homem.
+
+@trecho Teofilato | no lugar citado
+O evangelista, querendo mostrar a inenarrável condescendência de Deus, menciona a carne, para que admiremos a sua misericórdia, porque por causa da nossa salvação assumiu o que é totalmente remoto e distante da sua natureza, isto é, a carne: a alma, com efeito, tem alguma proximidade com Deus. Se, porém, o Verbo se encarnou, e não assumiu a alma humana; seguir-se-ia que as nossas almas ainda não estariam curadas: pois o que não assumiu, não santificou. E que escárnio é, tendo a alma pecado primeiro, que tenha santificado a carne assumindo-a, e deixado enfermo o que é mais principal? Por este dito é subvertido Nestório, que dizia que não o próprio Deus Verbo se fez homem, concebido do sagrado sangue da Virgem; mas a Virgem deu à luz um homem que era dotado da aparência de toda virtude, e a este estava unido o Verbo de Deus: e daí afirmava dois filhos: um nascido da Virgem, isto é, o homem; outro de Deus, isto é, o Filho de Deus unido àquele homem segundo a relação da graça e do amor. Contra ele o evangelista disse que o próprio Verbo se fez homem; não que o Verbo, achando um homem virtuoso, o tenha unido a si.
+
+@trecho Cirilo | a Nestório (carta 8)
+Unindo, com efeito, a si o Verbo, segundo a subsistência, uma carne animada por alma racional, fez-se homem de modo inefável e ininteligível, e foi chamado Filho do homem, não segundo a só vontade ou beneplácito, mas nem na assunção de uma só pessoa. Diversas, de fato, quanto à união, as naturezas reunidas; um só, porém, de ambas, Cristo e Filho; não como se a diferença das naturezas tivesse sido suprimida por causa da união.
+
+@trecho Teofilato | sobre: E habitou em nós
+Aprendemos, pois, por isto que se diz, O Verbo se fez carne, que o próprio Verbo é homem, e, sendo Filho de Deus, tornou-se filho de uma mulher; a qual é chamada principalmente Mãe de Deus, como se tivesse gerado Deus na carne.
+
+@trecho Hilário | 10 da Trindade (antes do meio)
+Alguns, porém, querendo que o Deus unigênito, que no princípio estava junto de Deus, Deus Verbo, não seja Deus substancial, mas a palavra de uma voz emitida, de modo que o que é a palavra dos que falam, isso seja o Filho para o Deus Pai; pretendem insinuar sutilmente que o Verbo subsistente, Deus, e permanecendo na forma de Deus, Cristo, não nasceu homem: de sorte que, tendo animado aquele homem mais por causa da origem humana que pelo mistério da concepção espiritual, o Deus Verbo não tenha existido fazendo-se homem pelo parto da Virgem; mas, como nos profetas o espírito de profecia, assim em Jesus tenha estado o Verbo de Deus. E costumam arguir-nos de que dizemos que Cristo nasceu não homem do nosso corpo e alma, quando nós pregamos que o Verbo se fez carne, que nasceu homem da nossa semelhança, de modo que verdadeiramente o Filho de Deus nasceu verdadeiramente Filho do homem; e como por si assumiu da Virgem o corpo, assim de si assumiu a alma; que certamente nunca é fornecida por um homem pelas origens dos que geram: e, sendo ele mesmo aquele Filho do homem; quão ridiculamente pregaremos, fora do Filho de Deus, que é o Verbo que se fez carne, não sei que outro, como um profeta animado pelo Verbo de Deus, sendo o Senhor Jesus Cristo Filho de Deus e Filho do homem?
+
+@trecho Crisóstomo | hom. 10
+Para que, porém, do que foi dito, O Verbo se fez carne, não suspeites inconvenientemente a conversão daquela natureza incorruptível; acrescenta: E habitou em nós. Com efeito, o que habita não é o mesmo que a habitação, mas outro: digo outro segundo a natureza: pela união, porém, e junção é um só Deus Verbo carne, sem que se tenha feito confusão nem destruição das substâncias.
+
+@trecho Alcuíno
+Ou então, habitou em nós; isto é, viveu entre os homens.

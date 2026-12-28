@@ -390,6 +390,162 @@
    "latim": "apud Deum Alii eum verum hominem",
    "traducao": "junto de Deus. Os outros, que ele era verdadeiro homem",
    "nota": "falta o ponto depois de «Deum» e a frase seguinte começa com maiúscula: entra o ponto (6.5 de INSTRUCOES)."
+  },
+  {
+   "bloco": "secao 12 trecho 2",
+   "latim": "hoc est universitas Verbo condita",
+   "traducao": "isto é, a universidade das coisas criadas pelo Verbo",
+   "nota": "«hoc est» → «isto é»; «universitas» → «universidade» (no sentido de «totalidade»); «condita» → «criadas»."
+  },
+  {
+   "bloco": "secao 12 trecho 2",
+   "latim": "ad illud quod fabricat Deus autem infusus mundo",
+   "traducao": "fora daquilo que fabrica. Deus, porém, infundido no mundo",
+   "nota": "falta o ponto depois de «fabricat» e a frase seguinte começa com maiúscula: entra o ponto (6.5 de INSTRUCOES). O Arquivo, o Vivès e o Tesseract não foram pesquisados nesta frase."
+  },
+  {
+   "bloco": "secao 12 trecho 3",
+   "latim": "Et mundus per ipsum factum est; per hoc et rursus te deducens",
+   "traducao": "E o mundo foi feito por ele; por isso também de novo te conduzindo",
+   "nota": "D5: «factum» → «factus» (concorda com «mundus»); traduzi a forma lida, «foi feito»."
+  },
+  {
+   "bloco": "secao 12 trecho 5",
+   "latim": "ad Philipp. 3: «Nostra conversatio in caelis est.»",
+   "traducao": "em Fl 3: “A nossa conversação está nos céus.”",
+   "nota": "«ad Philipp. 3» → «em Fl 3» (o «em» entra pelo português); «conversatio» → «conversação» (Fl 3,20); não conferido contra um texto bíblico."
+  },
+  {
+   "bloco": "secao 12 trecho 6",
+   "latim": "infra 8, quoniam Abraham pater vester exultavit",
+   "traducao": "abaixo em 8, que Abraão, vosso pai, exultou",
+   "nota": "«infra 8» → «abaixo em 8» (Jo 8,56), referência como a edição dá; «vester» → «vosso»."
+  },
+  {
+   "bloco": "secao 12 trecho 6",
+   "latim": "cognitus erat et si eum mundum non cognovit",
+   "traducao": "era conhecido por todos os dignos, e, embora o mundo não o tenha conhecido",
+   "nota": "D5: «mundum» → «mundus» (sujeito de «cognovit»); traduzi a forma lida."
+  },
+  {
+   "bloco": "secao 13 evangelho",
+   "latim": "neque ex voluntate viri",
+   "traducao": "nem da vontade do homem",
+   "nota": "«viri» → «do homem» (varão), por distinção do «homo» de outros passos; alternativa «do varão» registrada em G."
+  },
+  {
+   "bloco": "secao 13 trecho 4",
+   "latim": "Ea quidem quae ad nos condescensione hoc operatus est quia enim",
+   "traducao": "Aquelas coisas, de fato, que são para nós por condescendência, isto operou: porque, com efeito",
+   "nota": "falta a pontuação entre «est» e «quia enim»; traduzi com os dois-pontos que o sentido pede e registrei em G. Nenhuma testemunha foi pesquisada."
+  },
+  {
+   "bloco": "secao 13 trecho 4",
+   "latim": "pro Judaeorum anxius indevotione",
+   "traducao": "inquieto pela indevoção dos judeus",
+   "nota": "«anxius» → «inquieto»; «indevotione» → «indevoção» (sem precedente em portugues/)."
+  },
+  {
+   "bloco": "secao 13 trecho 7",
+   "latim": "Unicus natus est, et noluit manere unus",
+   "traducao": "O Único nasceu, e não quis permanecer único",
+   "nota": "«Unicus» (maiúscula na tradução por ser o Filho) → «O Único»; «unus» → «único»."
+  },
+  {
+   "bloco": "secao 13 trecho 9",
+   "latim": "Rom. 8: «Adoptionem filiorum Dei expectantes redemptionem corporis nostri.»",
+   "traducao": "Rm 8: “Esperando a adoção dos filhos de Deus, a redenção do nosso corpo.”",
+   "nota": "«Rom. 8» → «Rm 8»; a citação (Rm 8,23) começa em «Adoptionem» sem «nós» e fica como está; não conferido na Bíblia."
+  },
+  {
+   "bloco": "secao 13 trecho 10",
+   "latim": "scilicet dare gratiam; illud vero hominis, idest praebere fidem",
+   "traducao": "isto é, de Deus o dar a graça; do homem, porém, isto é, oferecer a fé",
+   "nota": "duas fórmulas na mesma frase, traduzidas por «isto é» (as duas), com a oração «hoc quidem est Dei» antes; registrado em G."
+  },
+  {
+   "bloco": "secao 13 trecho 11",
+   "latim": "filii quomodo esse possunt?. Sed filii",
+   "traducao": "como podem ser filhos? Mas os filhos",
+   "nota": "o Tesseract traz «possunt?.» (interrogação seguida de ponto) e o Vivès «possunt? Sed»; traduzi com a interrogação só."
+  },
+  {
+   "bloco": "secao 13 trecho 12",
+   "latim": "Psal. 50: «Libera me de sanguinibus.»",
+   "traducao": "Sl 50: “Livra-me dos sangues.”",
+   "nota": "numeração da Vulgata (Sl 50,16); não conferido."
+  },
+  {
+   "bloco": "secao 13 trecho 13",
+   "latim": "Gen. 2: «Hoc nunc os de ossibus meis, et caro de carne mea.»",
+   "traducao": "Gn 2: “Isto agora, osso dos meus ossos, e carne da minha carne.”",
+   "nota": "a citação não traz «est» no latim e fica sem verbo; «Hoc» neutro → «Isto»; não conferido na Bíblia."
+  },
+  {
+   "bloco": "secao 14 trecho 2",
+   "latim": "factus est enim proprius Filius Dei hominis filius",
+   "traducao": "fez-se, com efeito, filho do homem o Filho próprio de Deus",
+   "nota": "as duas expressões estão no nominativo; li «proprius Filius Dei» como sujeito e «hominis filius» como predicativo; registrado em G."
+  },
+  {
+   "bloco": "secao 14 trecho 5",
+   "latim": "(super Et verbum caro).",
+   "traducao": "sobre: E o verbo carne",
+   "nota": "«super X» → «sobre: X»; a citação truncada («Et verbum caro») fica sem o «factum est»; «verbum» minúsculo como na indicação latina; registrado em G."
+  },
+  {
+   "bloco": "secao 14 trecho 5",
+   "latim": "Apollinarius autem Laodicensis",
+   "traducao": "Apolinário de Laodiceia",
+   "nota": "«Apollinarius» → «Apolinário»; «Laodicensis» → «de Laodiceia»; sem precedente em portugues/."
+  },
+  {
+   "bloco": "secao 14 trecho 6",
+   "latim": "contra ser. Arian. (cap. 9)",
+   "traducao": "Contra o sermão dos arianos (cap. 9)",
+   "nota": "«ser.» lido «sermonem»: «Contra sermonem Arianorum»; forma fora das tabelas; «cap. 9» como a edição dá; registrado em G."
+  },
+  {
+   "bloco": "secao 14 trecho 6",
+   "latim": "Psalm. 61: item ad Rom. 1",
+   "traducao": "Sl 61: e também Rm 1",
+   "nota": "«Psalm. 61» e «ad Rom. 1» como a edição dá; as citações de Sl 64,3 e Rm 3,20 estão com outro número, e a tradução não corrige; não conferido na Bíblia."
+  },
+  {
+   "bloco": "secao 14 trecho 6",
+   "latim": "(Galat. 2)",
+   "traducao": "(Gl 2)",
+   "nota": "«Galat. 2» → «Gl 2»."
+  },
+  {
+   "bloco": "secao 14 trecho 6",
+   "latim": "Ad te omnis caro veniet:» Psalm. 61: item ad Rom. 1, quod «ex operibus legis non justificabitur omnis caro:»",
+   "traducao": "A ti virá toda carne:” Sl 61: e também Rm 1, que “pelas obras da lei não será justificada toda carne:”",
+   "nota": "duas citações com aspas «» → “” (4 aspas, como no latim); «justificabitur omnis caro» → «será justificada toda carne»."
+  },
+  {
+   "bloco": "secao 14 trecho 7",
+   "latim": "inenarrabilem Dei condescensum",
+   "traducao": "a inenarrável condescendência de Deus",
+   "nota": "«condescensum» → «condescendência»; «inenarrabilem» → «inenarrável»."
+  },
+  {
+   "bloco": "secao 14 trecho 10",
+   "latim": "10 de Trin. (ante med.).",
+   "traducao": "10 da Trindade (antes do meio)",
+   "nota": "«ante med.» → «antes do meio» (forma curta, como «circ. med.» → «perto do meio»); registrado em G."
+  },
+  {
+   "bloco": "secao 14 trecho 10",
+   "latim": "ne subsistens Verbum Deus, et manens in forma Dei Christus homo natus sit",
+   "traducao": "que o Verbo subsistente, Deus, e permanecendo na forma de Deus, Cristo, não nasceu homem",
+   "nota": "«ne … natus sit» depende de «subrepere volunt» (insinuar sutilmente); traduzi o subjuntivo por «não nasceu», como conteúdo da insinuação, sem mudar as palavras; alternativa «para que não nascesse»; registrado em G."
+  },
+  {
+   "bloco": "secao 14 trecho 10",
+   "latim": "natum non nostri corporis atque animae hominem. cum nos Verbum",
+   "traducao": "nasceu não homem do nosso corpo e alma, quando nós pregamos que o Verbo",
+   "nota": "ponto de Parma antes de «cum» minúsculo: entra a vírgula que a frase pede (6.4 de INSTRUCOES). O Arquivo e o Vivès não foram pesquisados."
   }
  ],
  "erros_de_parma": [
@@ -448,6 +604,22 @@
    "le": "est",
    "traducao": "Sem ele nada foi feito, segundo os hereges",
    "nota": "Parma imprime «es»; a leitura é «est» (D5)."
+  },
+  {
+   "chave": "l279:1721:2485",
+   "bloco": "secao 12 trecho 3",
+   "parma": "factum",
+   "le": "factus",
+   "traducao": "E o mundo foi feito por ele; por isso também de novo te conduzindo",
+   "nota": "Parma imprime «factum»; a leitura é «factus» (D5)."
+  },
+  {
+   "chave": "l280:244:1041",
+   "bloco": "secao 12 trecho 6",
+   "parma": "mundum",
+   "le": "mundus",
+   "traducao": "embora o mundo não o tenha conhecido",
+   "nota": "Parma imprime «mundum»; a leitura é «mundus» (D5)."
   }
  ],
  "exames": {
