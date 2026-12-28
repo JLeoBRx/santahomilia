@@ -3,7 +3,7 @@
 @original latim/jo01.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-01, piloto, 2026-12-27); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo01.json
-@parcial secoes 1-18
+@parcial secoes 1-22
 
 @secao 1 | Vulgata Jo 1,1-1 | atual Jo 1,1-1 | Parma p. 258 (Evangelho), p. 259–261 (comentário)
 @evangelho
@@ -600,3 +600,236 @@ Houve, porém, homens que diziam, enganados pela vaidade do seu coração: O Pai
 
 @trecho Crisóstomo | hom. 14
 Logo, não é próprio somente dele, Ninguém jamais viu a Deus, mas também do Filho: porque, como diz Paulo, é imagem do Deus invisível; o que, porém, é imagem invisível, ele mesmo é invisível.
+
+@secao 19 | Vulgata Jo 1,19-23 | atual Jo 1,19-23 | Parma p. 258 (Evangelho), p. 273–275 (comentário)
+
+@evangelho
+E este é o testemunho de João, quando os judeus enviaram de Jerusalém sacerdotes e levitas a ele para que o interrogassem. Tu, quem és? E confessou, e não negou, e confessou: Eu não sou o Cristo. E interrogaram-no: Que então? És tu Elias? E disse: Não sou. És tu o profeta? E respondeu: Não. Disseram-lhe, pois: Quem és, para que demos resposta aos que nos enviaram? Que dizes de ti mesmo? Disse: Eu sou a voz do que clama no deserto: Endireitai o caminho do Senhor; como disse o profeta Isaías.
+
+@trecho Orígenes | sobre João, sobre o passo: Este veio para testemunho
+Lê-se, em segundo lugar, este testemunho proferido por João Batista sobre Cristo, começando primeiro ali, Este é aquele de quem disse, e terminando ali, Ele mesmo narrou.
+
+@trecho Teofilato
+Ou de outro modo. Depois que acima o evangelista disse que João testemunhava de Cristo, Foi feito antes de mim, agora acrescenta quando João prestou o testemunho antes mencionado a Cristo: por isso diz: E este é o testemunho de João, quando os judeus enviaram de Jerusalém sacerdotes e levitas a João.
+
+@trecho Orígenes | sobre João, sobre: Enviaram os judeus de Jerusalém
+Os judeus, de fato, de Jerusalém, como parentes do Batista, que era de estirpe sacerdotal, enviam sacerdotes e levitas, para indagar quem era João; isto é, aqueles que eram reputados diferir dos outros segundo a eleição; e do lugar eleito de Jerusalém. Procuram, pois, João com tanta veneração; a respeito de Cristo, porém, não se lê que os judeus tenham feito nada semelhante. Mas o que os judeus fazem com João, isto João o faz em relação a Cristo, interrogando por meio de seus discípulos, Lc 7: “És tu o que há de vir, ou esperamos outro?”
+
+@trecho Crisóstomo | hom. 15
+Julgaram, porém, João tão digno de fé que acreditavam nele quando falava de si mesmo: por isso se diz: Para que o interrogassem, Tu, quem és?
+
+@trecho Agostinho | tratado 4
+Não enviariam, porém, se não fossem movidos pela excelência da sua autoridade, porque ousou batizar.
+
+@trecho Orígenes | sobre João, no lugar citado
+João, porém, como se vê, discernia pela questão a dúvida dos sacerdotes e levitas, de que porventura fosse ele o Cristo que batizava; contudo evitavam professar isso mais abertamente, para não serem tidos por temerários. Por isso, com razão, para que primeiro se abolisse a opinião falsa deles a seu respeito, e em seguida se divulgasse a verdade; manifesta antes de tudo que não é o Cristo: por isso se segue: E confessou, e não negou; e confessou: Eu não sou o Cristo. Acrescentemos aqui também que o tempo da vinda de Cristo reanimava o povo, de certo modo já presente, colhendo os peritos da lei, das Sagradas Escrituras, o tempo esperado dele: por isso Teudas reuniu não pequena multidão como Cristo, e depois dele Judas Galileu nos dias do recenseamento: At 5. Esperando-se, pois, mais ardentemente a vinda de Cristo, os judeus enviam a João, por aquilo que é, Tu, quem és? querendo conjeturar se ele mesmo se confessava Cristo. Não negou, porém, por aquilo que diz, Eu não sou o Cristo: por isto mesmo, com efeito, confessou a verdade.
+
+@trecho Gregório | hom. 7 sobre os Evangelhos
+Negou claramente o que não era, mas não negou o que era; para que, falando a verdade, se tornasse membro daquele cujo nome não usurpasse para si falsamente.
+
+@trecho Crisóstomo | hom. 15, aqui e ali
+Ou de outro modo. Os judeus tinham sofrido uma certa paixão humana a respeito de João. Julgavam, com efeito, indigno que ele fosse sujeito a Cristo, por muitas coisas que demonstravam a claridade de João: das quais a primeira era a linhagem ilustre, pois era filho do príncipe dos sacerdotes; depois a educação dura, o desprezo das coisas humanas. Em Cristo, porém, via-se o contrário: linhagem humilde, que lhe censuravam dizendo, Mt 13: “Não é este o filho do carpinteiro?” dito comum, e vestes que nada tinham a mais que as de muitos. Porque, pois, João continuamente remetia a Cristo, querendo ter antes João por mestre, enviam a ele, julgando atraí-lo por lisonjas a confessar que era o Cristo. Não enviam, pois, quaisquer desprezíveis, como a Cristo ministros e herodianos, mas sacerdotes e levitas; e não quaisquer, mas os que eram de Jerusalém, isto é, os mais honoráveis; e enviam para isto, para que perguntassem, Tu, quem és? não como ignorantes; mas querendo induzi-lo ao que disse: por isso João respondeu-lhes ao pensamento e não à pergunta: E confessou, e não negou; e confessou: Eu não sou o Cristo. E vê a sabedoria do evangelista. Pela terceira vez diz como que o mesmo, indicando ao mesmo tempo a virtude do Batista, e a malícia e a insensatez dos judeus. É próprio, com efeito, do servo devoto não só não arrebatar a glória do senhor, mas rejeitar a que lhe é oferecida por muitos. As multidões, de fato, vieram por ignorância a esta suspeita de julgar João o Cristo; estes, porém, por mente maligna, pela qual o interrogavam, julgando atraí-lo por lisonjas ao que queriam: pois, se não tivessem pensado isto, a quem respondia, Eu não sou o Cristo, teriam dito: Não suspeitamos isto, não viemos interrogar isto. Mas, apanhados e tornados manifestos, vêm a outra coisa: por isso se segue: E interrogaram-no: Que então? És tu Elias?
+
+@trecho Agostinho | tratado 4 sobre João
+Sabiam, com efeito, que Elias havia de preceder a Cristo: não era, com efeito, desconhecido de ninguém o nome de Cristo entre os hebreus; mas não julgavam que ele fosse o Cristo; contudo, não julgaram absolutamente que Cristo não havia de vir; e, esperando-o futuro, tropeçaram no presente.
+
+@ligacao
+Segue-se: E disse, não sou.
+
+@trecho Gregório | hom. 7, como acima
+Destas palavras nos nasce uma questão muito intricada. Em outro lugar, com efeito (Mt 9), interrogado pelos discípulos sobre a vinda de Elias, o Senhor respondeu: “Se quereis saber, o próprio João é Elias.” Interrogado, porém, João diz, Não sou Elias. Como, pois, é profeta da verdade, se não concorda com as palavras da mesma verdade?
+
+@trecho Orígenes | sobre João, sobre: Então enviaram
+Dirá alguém que João ignorava ser Elias; e disto, sem dúvida, usarão como documento os que aderem à razão da reincorporação repetida, como se a alma de novo vestisse corpos. Perguntam, com efeito, os judeus por meio de levitas e sacerdotes se era Elias, pois julgam verdadeiro o documento da repetida assunção do corpo, como algo paterno, nem alheio à doutrina dos seus arcanos. Por isso, pois, João diz: Elias não sou; pois desconhece a sua vida primeva. Como, porém, parece racional que, se, como profeta, foi iluminado pelo Espírito, e narrou tantas coisas de Deus e do Unigênito, tenha ignorado de si mesmo se alguma vez a sua alma estivera em Elias?
+
+@trecho Gregório | hom. 6 sobre os Evangelhos
+Mas, se a própria verdade for buscada sutilmente, o que soa contrário entre si, encontra-se como não é contrário. A Zacarias, com efeito, disse o anjo sobre João, em Lc: “Ele irá adiante dele no espírito e virtude de Elias:” porque, isto é, assim como Elias precederá a segunda vinda do Senhor, assim João precedeu a primeira: assim como aquele há de ser o precursor do Juiz, assim este foi feito o precursor do Redentor. João, pois, era Elias em espírito, em pessoa não era Elias. O que, porém, o Senhor confessa a respeito do espírito, João o nega a respeito da pessoa: porque também era justo que o Senhor dissesse aos discípulos a sentença espiritual sobre João, e João respondesse às turbas carnais não sobre o seu espírito, mas sobre o corpo.
+
+@trecho Orígenes | sobre João, no lugar citado
+Respondeu, pois, aos levitas e sacerdotes, Não sou, conjecturando o propósito da questão deles: com efeito, o exame anterior não tinha sentido, se o mesmo espírito estivesse em ambos; mas se João fosse o próprio Elias que foi arrebatado, agora aparecendo, segundo o que era esperado pelos judeus, sem nascimento. Quem, porém, primeiro julga a retomada dos corpos, dirá que é inconsequente que o filho de Zacarias, tão grande sacerdote, nascido na velhice, acima de toda expectativa humana, fosse ignorado pelos sacerdotes e levitas ter ele nascido; sobretudo testemunhando Lucas, cap. 1, que veio o temor sobre todos os que habitavam em torno deles.” Mas talvez, porque esperavam Elias perto do fim, antes de Cristo, parecem interrogar como que em sentido figurado: És tu o que anuncia de antemão que Cristo há de vir? E cautelosamente respondeu, Não sou. Mas nada de admirável. Assim como no Salvador, sabendo muitos o seu nascimento de Maria, alguns se enganavam julgando-o João Batista ou Elias, ou algum dos profetas; assim também em João a origem dele a partir de Zacarias não era ignorada por alguns; e alguns duvidavam se porventura Elias, que era esperado, aparecera em João. Porque, porém, tendo sido dados muitos profetas em Israel, esperava-se sobretudo um, de quem Moisés profetizara, conforme aquilo de Dt 18: “Deus vos suscitará um profeta dentre os vossos irmãos: como a mim, a ele obedecereis:” pela terceira vez perguntam, não se seria profeta simplesmente, mas com artigo, como se põe no grego: por isso se segue: És tu o profeta? Por cada um dos profetas, com efeito, o povo de Israel sabia que nenhum deles seria este de quem Moisés profetizara, o qual, como Moisés, ficaria no meio entre Deus e os homens, e, recebido o testamento de Deus, o transmitiria aos discípulos. Atribuindo eles, porém, este nome não a Cristo, mas julgando que ele seria outro que não Cristo, João soube que também Cristo era aquele profeta: por isso se acrescenta: E respondeu: Não.
+
+@trecho Agostinho | tratado 4
+Ou então, porque João era maior que um profeta: porque os profetas anunciaram de longe, João mostrava o presente.
+
+@ligacao
+Segue-se: Disseram-lhe, pois: Quem és, para que demos resposta aos que nos enviaram? Que dizes de ti mesmo?
+
+@trecho Crisóstomo | hom. 15
+Vês aqui os que insistem e interrogam mais veementemente; este, porém, com mansidão destruindo as suspeitas que não eram por palavra, e pondo a que é verdadeira: por isso se segue: Disse: Eu sou a voz do que clama no deserto.
+
+@trecho Agostinho | tratado 4
+Isaías disse aquilo: em João esta profecia foi cumprida.
+
+@trecho Gregório | hom. 7, no lugar citado
+Sabeis, porém, que o Filho unigênito se chama Verbo do Pai. Pela nossa própria fala, porém, sabemos que primeiro soa a voz, para que o verbo possa ser ouvido. João, pois, afirma ser voz, porque precede o Verbo, e pelo seu ministério o Verbo do Pai é ouvido pelos homens.
+
+@trecho Orígenes | sobre João, sobre: Quem és, para que demos resposta?
+Inelegantemente, porém, Heracleão, considerando João e os profetas, diz que o Verbo é o Salvador, enquanto a voz se entende por João; todo grau profético, com efeito, é só som. Ao qual se deve dizer que, se a trombeta não der uma voz significativa, ninguém se cingirá para a batalha. Se, pois, a voz profética não é senão som, como nos remete o Salvador a ela? Examinai (diz abaixo em 5) as Escrituras. Diz, porém, João que é voz não clamante no deserto, mas de quem clama no deserto, isto é, daquele que estava de pé e clamava, abaixo em 7: Se alguém tem sede, venha a mim, e beba. Clama, com efeito, para que os distantes percebam pelo ouvido, e os que têm o ouvido pesado sintam a imensidade das coisas que se dizem.
+
+@trecho Teofilato
+Ou então, porque anunciam manifestamente a verdade: todos os que estavam na Lei, com efeito, falavam obscuramente.
+
+@trecho Gregório | hom. 7, como acima
+Ou então, João clama no deserto, porque, como a uma Judeia abandonada e desamparada, anuncia o consolo do Redentor.
+
+@trecho Orígenes | sobre João, no lugar citado
+Obra, porém, da voz que clama no deserto é que a alma, desamparada por Deus, seja reconduzida a fazer reto o caminho do Senhor, de modo algum prosseguindo a perversidade do passo serpentino segundo a contemplação, de fato, sublimada na verdade sem mistura de mentira, e segundo a ação, referindo, depois da conveniente especulação, a obra lícita: por isso se segue: Endireitai o caminho do Senhor, como disse o profeta Isaías.
+
+@trecho Gregório | como acima
+O caminho do Senhor dirige-se ao coração, quando o discurso da verdade é ouvido humildemente; o caminho do Senhor dirige-se ao coração, quando a vida é preparada para o preceito.
+
+@secao 20 | Vulgata Jo 1,24-28 | atual Jo 1,24-28 | Parma p. 258 (Evangelho), p. 275–276 (comentário)
+
+@evangelho
+E os que tinham sido enviados eram dos fariseus. E interrogaram-no, e disseram-lhe: Por que então batizas, se tu não és o Cristo, nem Elias, nem o profeta? Respondeu-lhes João dizendo; Eu batizo em água; mas no meio de vós esteve aquele que vós não conheceis: ele é o que depois de mim foi feito: de quem eu não sou digno de desatar a correia do calçado. Isto se passou em Betânia, além do Jordão, onde João estava batizando.
+
+@trecho Orígenes | sobre João, no lugar citado
+Dada a resposta aos sacerdotes e levitas, de novo se enviou da parte dos fariseus: por isso se diz: E os que tinham sido enviados eram dos fariseus. Quanto, com efeito, se pode conjeturar pelo próprio discurso, digo que este é o terceiro testemunho. Vê, contudo, como, conforme a pessoa sacerdotal e levítica, foi proferido com mansidão aquilo, Tu, quem és? pois nada de arrogante ou protervo se contém na pergunta deles, mas tudo conveniente aos verdadeiros ministros de Deus. Mas os fariseus, segundo o seu nome, divididos e importunos, por discórdia dirigem ao Batista vozes injuriosas; por isso se segue: E disseram-lhe: Por que então batizas, se tu não és o Cristo, nem Elias, nem o profeta? não como querendo saber, mas para impedi-lo do batismo. Depois, porém, não sei por que modo, propensos ao batismo, foram a João. Disto, porém, a solução é: que os fariseus não se aproximam do batismo crendo, mas por hipocrisia, por temerem o povo.
+
+@trecho Crisóstomo | hom. 15
+Ou então, os mesmos sacerdotes e levitas eram dos fariseus. E, porque não puderam suplantá-lo com lisonjas, tentam lançar-lhe uma acusação, obrigando-o a dizer o que não era: por isso se segue: E interrogaram-no, e disseram: Por que então batizas, se tu não és o Cristo, nem Elias, nem o profeta? Como se parecesse ousadia batizar, se não era o Cristo, nem seu precursor, nem arauto, isto é, profeta.
+
+@trecho Gregório | hom. 7 sobre os Evangelhos
+Mas todo santo, mesmo quando interrogado com mente perversa, não se muda do zelo da sua bondade. Por isso também João respondeu às palavras de inveja com os predicamentos da vida: por isso se segue: Respondeu-lhes dizendo: Eu batizo em água.
+
+@trecho Orígenes | sobre João, no lugar citado
+A isto, com efeito, Por que então batizas? que outra coisa convinha trazer, senão alegar o seu próprio batismo carnal?
+
+@trecho Gregório | hom. 7, como acima
+João, com efeito, não batiza com o Espírito, mas com água: porque não podia perdoar os pecados: lava os corpos dos batizados pela água, mas não lava as almas pelo perdão. Por que, pois, batiza quem não remite os pecados pelo batismo? Senão para que, guardando a ordem da sua precedência, isto é, quem precedera, nascendo, o que havia de nascer, precedesse também, batizando, o Senhor que havia de batizar; e quem pela pregação foi feito precursor de Cristo, pelo batismo também fosse seu precursor por imitação do sacramento; o qual, anunciando entre estas coisas o mistério da nossa redenção, afirma que ele esteve no meio dos homens e é ignorado: segue-se, com efeito: No meio de vós esteve aquele que vós não conheceis: porque o Senhor, aparecendo pela carne, foi visível pelo corpo, e invisível pela majestade.
+
+@trecho Crisóstomo | como acima
+Isto, porém, disse porque era conveniente que Cristo estivesse misturado ao povo, como um de muitos, ensinando ser humilde em toda parte. Quando, porém, disse, Que vós não conheceis, aqui chama ciência o conhecimento certíssimo; a saber, quem é, e de onde.
+
+@trecho Agostinho | tratado
+Humilde, com efeito, não parecia, e por isso foi acesa a lâmpada.
+
+@trecho Teofilato
+Ou então, o Senhor estava no meio dos fariseus; mas ignoravam-no, porque eles julgavam conhecer as Escrituras: e enquanto nelas se anunciava o Senhor, estava no meio deles, isto é, nos corações deles; mas não o conheciam, porque não entendiam as Escrituras. Ou de outro modo: Estava, de fato, no meio, enquanto Cristo Jesus, sendo mediador de Deus e dos homens, esteve no meio dos fariseus, querendo uni-los a Deus; mas eles mesmos não o conheciam.
+
+@trecho Orígenes | sobre João, sobre: Respondeu-lhes João dizendo
+Ou de outro modo. Dito isto, Eu batizo em água, a outra coisa, Por que então batizas? à segunda, Se tu não és o Cristo? propõe o anúncio da substância preexistente de Cristo, de que tão grande é nele o poder que é invisível pela sua divindade, estando presente a qualquer um e difundido por todo o orbe: o que se nota por aquilo, No meio de vós esteve. Este, com efeito, difundiu-se por toda a máquina do orbe, de modo que as coisas que se criam, se criem por ele: todas as coisas, com efeito, foram feitas por ele: por isso é claro que, aos que perguntavam a João, Por que então batizas? ele mesmo estava no meio. Ou então, o que se diz, No meio de vós esteve, deve-se entender de nós, homens. Sendo, com efeito, racionais, no meio de nós existe; pelo fato de que o princípio, isto é, o coração, está implantado no meio de todo o corpo. Os que, pois, trazem o Verbo no meio, e não conhecem a natureza dele, nem de que fonte manou, nem como consiste neles; estes, possuindo o Verbo no meio de si, ignoram, o que contudo João reconheceu: por isso, censurando, diz aos fariseus: Que vós não conheceis. Porque os fariseus, esperando a vinda de Cristo, nada tão elevado contemplavam a respeito dele, julgando que ele era apenas um homem santo. Diz, porém, Esteve: pois está de pé o Pai, existindo invariável e imutável: está também de pé o seu Verbo, para salvar continuamente, ainda que assuma carne, ainda que esteja de pé invisível no meio dos homens. Para que ninguém julgue que um outro é o invisível que vem a todos os homens, ou ao universo, distinto daquele que foi humanado e apareceu na terra, acrescenta: O que depois de mim vem, isto é, o que depois de mim há de aparecer. Não se denota aqui, porém, o mesmo com o que diz, Depois, e quando Jesus nos convida a vir depois de si: ali, com efeito, é-nos prescrito segui-lo, para que, investigando-lhe os vestígios, cheguemos ao Pai: aqui, porém, para que se manifeste o que se segue dos ensinamentos de João: veio, com efeito, para que todos creiam por ele, preparados pelas coisas menores para o Verbo perfeito. Diz, pois: Ele é o que depois de mim vem.
+
+@trecho Crisóstomo | hom. 15
+Como se dissesse: Não julgueis que tudo consiste no meu batismo; se, com efeito, o meu batismo fosse perfeito, outro não viria depois de mim, para dar outro batismo. Mas esta é a preparação dele, e passará em breve, como sombra e imagem; mas convém que venha depois de mim aquele que imporá a verdade: se isto, com efeito, fosse perfeito, de modo algum se buscaria lugar para um segundo: e por isso acrescenta: Aquele que foi feito antes de mim, este é mais honrável e mais claro.
+
+@trecho Gregório | hom. 7, como acima
+Assim, com efeito, se diz, Foi feito antes de mim, como se se dissesse, Foi posto adiante de mim. Vem, pois, depois de mim, porque nasceu depois; foi feito antes de mim, porém, porque me foi preferido.
+
+@trecho Crisóstomo | hom. 15
+Para que não julgues, porém, que esta excelência seja comparável, querendo mostrar a incomparabilidade, acrescenta: De quem eu não sou digno de desatar a correia do calçado; como se dissesse: Tanto está adiante de mim que eu não seria digno de ser chamado nem sequer entre os últimos dos ministros: desatar, com efeito, o calçado é coisa do último ministério.
+
+@trecho Agostinho | tratado 4
+Por isso, mesmo que se dissesse digno apenas de desatar a correia do calçado, teria tido muito.
+
+@trecho Gregório | hom. 7 sobre os Evangelhos
+Ou de outro modo. Foi costume entre os antigos que, se alguém não quisesse tomar por esposa aquela que lhe competia, desatava-lhe o calçado aquele que por direito de parentesco viesse a ela como esposo. Que apareceu, pois, entre os homens Cristo senão esposo da santa Igreja? Com razão, pois, João declara-se indigno de desatar a correia do calçado dele; como se dissesse abertamente: Não posso desnudar os passos do Redentor; porque não usurpo para mim, sem o merecer, o nome de esposo. Pode, contudo, entender-se também de outro modo. Quem, com efeito, ignora que os calçados se fazem de animais mortos? O Senhor encarnado, vindo, apareceu como que calçado, ele que na sua divindade assumiu as coisas mortas da nossa corrupção. A correia do calçado, pois, é a ligadura do mistério. João, pois, não é capaz de desatar a correia do calçado dele: porque o mistério da encarnação nem ele mesmo consegue investigar; como se dissesse claramente: Que admira que me tenha sido preferido aquele que considero nascido depois de mim, mas cujo mistério de nascimento não compreendo?
+
+@trecho Orígenes | tomo 6 sobre João
+Alguém, porém, disse não ineptamente que isto se deve entender assim. Eu não sou tão importante que por minha causa desça das grandezas, e assuma a carne como calçado.
+
+@trecho Crisóstomo | hom. 16 sobre João
+E porque João, com conveniente liberdade, pregava a todos as coisas que são de Cristo, por isso o evangelista também designa o lugar, dizendo: Isto se passou em Betânia, além do Jordão, onde João estava batizando. Não pregava, com efeito, Cristo em casa nem num canto, mas atravessando o Jordão no meio da multidão, estando presentes todos os que eram batizados por ele. Alguns exemplares, porém, trazem com mais certeza: Em Betabara: pois Betânia não estava além do Jordão nem no deserto, mas perto de Jerusalém.
+
+@trecho Glosa
+Ou então, são duas as Betânias: uma além do Jordão, outra deste lado não longe de Jerusalém, onde Lázaro foi ressuscitado.
+
+@trecho Crisóstomo | hom. 16 sobre João, pouco depois do início
+Isto, porém, também designa por outra causa: porque, narrando não coisas antigas, mas coisas acontecidas pouco antes, torna testemunhas presentes e videntes das coisas que se dizem, dando a demonstração a partir dos lugares.
+
+@trecho Alcuíno
+Betânia, porém, interpreta-se casa de obediência; pela qual se insinua que todos devem chegar ao batismo pela obediência da fé.
+
+@trecho Orígenes | sobre João, sobre: Isto se passou em Betabara
+Betabara, porém, interpreta-se casa de preparação, e convém com o batismo que prepara para o Senhor um povo perfeito. Jordão, porém, interpreta-se descida deles. Quem será este rio senão o nosso Salvador, por quem convém ser purificado quem entra neste mundo, descendo não a sua descida, mas a do gênero humano? Este separa os lotes dados por Moisés dos que são dados por Jesus: os seus riachos alegram a cidade de Deus. Assim como o dragão se esconde no rio do Egito, assim Deus neste. O Pai, com efeito, está no Filho; e os que partem para onde se lavem, depõem o opróbrio do Egito, e são preparados aptos para a percepção da herança, e são purificados da lepra, e são capazes de dupla graça, e tornam-se prontos para a recepção do Espírito benigno, não descendo a pomba espiritual noutro rio. Além do Jordão, porém, João batiza, para que, como precursor do que vem, chame não inocentes, mas pecadores.
+
+@secao 21 | Vulgata Jo 1,29-31 | atual Jo 1,29-31 | Parma p. 258 (Evangelho), p. 276–278 (comentário)
+
+@evangelho
+No dia seguinte viu João a Jesus que vinha a ele, e disse: Eis o cordeiro de Deus, eis o que tira o pecado do mundo. Este é aquele de quem eu disse: Depois de mim vem um homem que foi feito antes de mim, porque era primeiro que eu. E eu não o conhecia; mas, para que seja manifestado em Israel, por isso vim eu batizando em água.
+
+@trecho Orígenes | tomo 6 sobre João, sobre o passo: No dia seguinte viu João
+Depois do testemunho de João, já se vê Jesus vindo a ele, não só ainda perseverante, mas tornado ainda mais poderoso: o que se designa pelo segundo dia; por isso se diz: No dia seguinte viu João a Jesus que vinha a ele. Há pouco, porém, a mãe de Jesus, logo que o concebeu, vai à mãe de João, que estava grávida, e pela voz que chegou aos ouvidos de Isabel, pela saudação de Maria, exulta João concebido no ventre; aqui, porém, depois do testemunho de João, ele mesmo é visto pelo Batista, aproximando-se dele. Primeiro, com efeito, alguém é instruído pelo ouvir dos outros, e depois contempla com os olhos aquelas coisas. Pelo fato de que Maria vai a Isabel, a menor, e o Filho de Deus ao Batista, somos advertidos ao fervor de socorrer os menores, e à modéstia. Mas de onde vem o Salvador ao Batista, não se diz aqui; mas colhemo-lo das palavras de Mateus, que diz, cap. 2: “Então veio Jesus da Galileia ao Jordão, a João, para ser batizado por ele:”
+
+@trecho Crisóstomo | hom. 16 sobre João, não longe do início
+Ou de outro modo. Mateus diz presencialmente a vinda de Cristo ao batismo; João, porém, mostra também que ele foi de novo a João depois do batismo; e isto manifesta o que diz depois: Porque vi o Espírito que descia etc. Os evangelistas, com efeito, repartiram entre si os tempos da narração: Mateus, com efeito, passando por alto aquilo que antes de João Batista ser preso, apressa-se para aqueles tempos que vêm depois; João, porém, demora-se sobretudo nestas coisas, que, isto é, foram antes da prisão de João; por isso aqui se diz: No dia seguinte viu João a Jesus que vinha a ele. Por causa de quê, pois, vinha a ele pela segunda vez depois do batismo? Porque o tinha batizado com muitos; para que ninguém suspeite que ele vinha a João pela mesma causa por que também os outros; a saber, para confessar pecados, ou para ser lavado no rio em penitência. Por isso, pois, aproxima-se, dando a João ocasião de corrigir esta suspeita, a qual João corrigiu por palavras: por isso se segue: E disse: Eis o cordeiro de Deus, eis o que tira o pecado do mundo. Quem, pois, era tão puro que podia absolver os pecados dos outros, é manifesto que não se aproxima para confessar pecados, mas para dar a João ocasião de falar dele. Veio também pela segunda vez, para que os que tinham ouvido as coisas anteriores recebam com mais certeza o que foi pregado, e ouçam de novo outras coisas. Diz, porém, Eis o cordeiro de Deus, insinuando que este é aquele que outrora era procurado, recordando a profecia de Isaías, e a sombra que havia segundo Moisés, para que da figura os conduza mais facilmente à verdade.
+
+@trecho Agostinho | tratado sobre João, a partir do meio
+Se, porém, o cordeiro de Deus é inocente, e João é cordeiro; acaso ele mesmo não é inocente? Mas todos vêm daquela linhagem de que canta gemendo Davi, Sl 1: “Eu fui concebido em iniquidades.” Só aquele, pois, é o cordeiro que não veio assim: não foi, com efeito, concebido em iniquidade, nem em pecados a sua mãe o nutriu no ventre, a quem a virgem concebeu, a virgem deu à luz, porque concebeu pela fé, e pela fé o recebeu.
+
+@trecho Orígenes | tomo 6 sobre João, no lugar citado, entre o início e o meio
+Mas, como cinco animais são oferecidos no templo: três terrestres, o novilho, a ovelha e a cabra; as aves, porém, duas, a rola e a pomba; e das ovelhas três são trazidas, o carneiro, a ovelha, o cordeiro; do gênero das ovelhas mencionou o cordeiro: vemos, com efeito, o cordeiro ser oferecido nas oblações diárias, um de manhã, o outro à tarde. Que outra oblação, porém, pode ser diária, que a natureza racional compreenda, senão o Verbo vigoroso, designado figuradamente cordeiro? Esta será considerada, sem dúvida, a oblação matutina, referida à frequência do entendimento nas coisas divinas: a alma, com efeito, não pode suportar que se detenha sem cessar nas coisas supremas, porque lhe coube o consórcio de um corpo terrestre e pesado. Por esta palavra também, que é Cristo, cordeiro, poderemos conjeturar muitas coisas: e de certo modo à tarde chegaremos, procedendo às coisas corporais. Quem, porém, ofereceu este cordeiro para ser imolado, foi Deus escondido no homem, grande Sacerdote, que disse, abaixo em 10: Ninguém tira a minha alma de mim, mas eu a ponho: por isso se diz: cordeiro de Deus: ele mesmo, com efeito, tomando as nossas enfermidades, tirando os pecados de todo o mundo, recebeu a morte como um batismo. Junto de Deus, com efeito, não passa sem correção tudo o que fazemos que necessite de disciplina, a qual se exerce por coisas difíceis.
+
+@trecho Teofilato | sobre: Eis o Cordeiro de Deus
+Ou então, Cristo é chamado cordeiro de Deus, enquanto Deus Pai aceitou a morte de Cristo pela nossa salvação, ou enquanto o entregou por nós à morte: assim como, com efeito, costumamos dizer, Esta oblação é de tal homem, isto é, que tal homem ofereceu; assim também Cristo é chamado cordeiro de Deus, que, isto é, dá o seu Filho pela nossa salvação à morte. E aquele cordeiro típico não tirou o pecado de ninguém absolutamente; este, porém, o pecado de todo o orbe das terras: livrou, com efeito, o mundo em perigo da ira de Deus: por isso acrescenta: Eis o que tira o pecado do mundo. Não disse, porém, O que tirará, mas o que tira o pecado do mundo, como se ele sempre o fizesse: não só tirou então, quando padeceu, mas desde aquele tempo até o presente tira, não sempre crucificado; ofereceu, com efeito, uma só oblação pelos pecados, mas sempre purificando por ela.
+
+@trecho Gregório | 8 dos Morais (cap. 32, nos novos exemplares, cap. 20)
+Então, porém, será plenamente tirado o pecado do gênero humano, quando, pela glória da incorrupção, a nossa corrupção for mudada: não podemos, com efeito, estar livres da culpa enquanto formos retidos na morte do corpo.
+
+@trecho Teofilato | neste lugar
+Mas por que não disse, Os pecados do mundo, mas o pecado? Isto é, para que, por dizer o pecado, parecesse designar universalmente o pecado; assim como costumamos dizer que o homem foi expulso do paraíso, isto é, todo o gênero humano.
+
+@trecho Beda
+Ou então, o pecado do mundo diz-se o pecado original, que é comum a todo o mundo; pecado original que Cristo, de fato, também dos singulares acrescentados, perdoa pela graça.
+
+@trecho Agostinho | tratado sobre João, a partir do meio
+Quem, com efeito, não assumiu da nossa natureza o pecado, ele é o que tira o nosso pecado. Sabeis que alguns homens dizem: Nós tiramos os pecados dos homens porque somos santos: se, com efeito, não for santo quem batiza, como tira o pecado de outro, sendo ele mesmo homem cheio de pecado? Contra estas disputas leiamos aqui: Eis o que tira o pecado do mundo: para que não haja presunção dos homens sobre os homens.
+
+@trecho Orígenes | sobre João, tomo 6, sobre: No dia seguinte
+Assim como, contudo, ao contínuo sacrifício do cordeiro são aparentadas as demais oblações legais; assim ao sacrifício deste cordeiro parecem-me aparentadas as efusões de sangue dos mártires, cuja paciência, confissão e prontidão para o bem embotam as maquinações dos ímpios.
+
+@trecho Teofilato | sobre: Este é aquele de quem eu disse
+Porque, porém, acima João tinha dito aos que tinham vindo dentre os fariseus, que no meio de vós está aquele que vós não conheceis; aqui o mostra aos que ignoravam, dizendo: Este é aquele de quem eu disse: Depois de mim vem um homem que foi feito antes de mim. O Senhor é chamado homem pela perfeição da idade: pois foi batizado aos trinta anos: ou porque é homem da alma espiritual, e esposo da Igreja: por isso Paulo, 2Cor 11: “Desposei-vos com um só esposo, para vos apresentar a Cristo como virgem casta.”
+
+@trecho Agostinho | tratado 4 sobre João, a partir do meio
+Vem, porém, depois de mim, porque nasceu depois; foi feito antes de mim, porque me foi preferido.
+
+@trecho Gregório | hom. 7 sobre os Evangelhos
+Abre, porém, as causas da sua preferência, quando acrescenta: Porque era primeiro que eu; como se dissesse abertamente: Por isso, embora nascido depois de mim, me supera, porque os tempos do seu nascimento não o estreitam: pois quem pela mãe nasce no tempo, sem tempo é gerado do Pai.
+
+@trecho Teofilato | neste lugar
+Escuta, ó Ário. Não disse, Porque foi criado primeiro que eu, mas porque era primeiro que eu. Ouça isto o abuso de Paulo de Samosata, que não tomou de Maria o princípio, porque, se tomou da Virgem o princípio de ser, como foi anterior ao precursor? Pois é manifesto que o precursor superava Cristo em seis meses segundo a geração humana.
+
+@trecho Crisóstomo | hom. 16 sobre João, a partir do meio
+Para que não pareça, porém, que dá testemunho dele por amizade, por causa do parentesco, porque era seu parente segundo a carne, por isso diz: Eu não o conhecia. E segundo a razão isto acontece: pois João viveu no deserto. Os milagres, porém, quaisquer que foram feitos quando Cristo era menino, a saber, os que houve em torno dos Magos, e quaisquer tais que tinham acontecido muito antes, sendo João também ele ainda muito menino. No tempo intermediário, porém, era desconhecido de todos: por isso acrescenta: Mas para que seja manifestado em Israel, por isso vim eu em” água batizando. Daqui, com efeito, é manifesto que também aqueles sinais que alguns dizem ter sido feitos por Cristo na infância são mentiras e ficções. Se, com efeito, Jesus tivesse feito milagres desde a primeira idade, de modo algum nem João o teria ignorado, nem a restante multidão teria precisado de um mestre para o manifestar. O próprio Cristo, pois, não precisava do batismo, nem tinha qualquer outra causa aquele lavacro senão fazer a demonstração prévia da fé que há em Cristo. Não disse, com efeito, Para purificar os que são batizados, nem para livrar dos pecados, vim batizando; mas para que seja manifestado em Israel. Mas acaso sem batismo não era lícito pregar e atrair as turbas? Mas fez-se assim mais facilmente: de modo algum, com efeito, teriam todos acorrido, se a pregação se tivesse feito sem batismo.
+
+@trecho Agostinho | tratado 5
+Onde, pois, foi conhecido o Senhor, em vão se lhe preparava o caminho, porque, aos que o conhecem, ele mesmo se fez caminho. Por isso não durou muito o batismo de João, mas até que foi demonstrado o Senhor humilde. Portanto, para que nos fosse dado pelo Senhor um exemplo de humildade para receber a salvação do batismo, recebeu o batismo do servo; e para que o batismo do servo não fosse preferido ao batismo do Senhor, outros foram batizados com o batismo do companheiro de servidão. Mas os que foram batizados com o batismo do companheiro de servidão, convinha que fossem batizados com o batismo do Senhor; os que, porém, são batizados com o batismo do Senhor, não precisam do batismo do companheiro de servidão.
+
+@secao 22 | Vulgata Jo 1,32-34 | atual Jo 1,32-34 | Parma p. 258 (Evangelho), p. 278–279 (comentário)
+
+@evangelho
+E deu testemunho João, dizendo: Porque vi o Espírito que descia como pomba do céu, e permaneceu sobre ele. E eu não o conhecia; mas aquele que me enviou a batizar em água, ele me disse: Sobre quem vires o Espírito descer e permanecer sobre ele, este é o que batiza no Espírito Santo. E eu vi, e dei testemunho, porque este é o Filho de Deus.
+
+@trecho Crisóstomo | hom. 16
+Porque João testemunhou algo tão grande que bastava para espantar todos os ouvintes, a saber, que só ele tirava os pecados de todo o orbe das terras, querendo torná-lo mais digno de crédito, remeteu isto a Deus e ao Espírito Santo. Poderia, com efeito, alguém dizer a João: Como, pois, tu o conheceste? Responde que pela descida do Espírito Santo: por isso se segue: E deu testemunho João, dizendo: Porque vi o Espírito que descia como pomba do céu, e permaneceu sobre ele.
+
+@trecho Agostinho | 15 da Trindade (cap. 27)
+Cristo, porém, não foi então ungido com o Espírito Santo quando, batizado, desceu sobre ele como uma pomba: então, com efeito, dignou-se prefigurar o seu corpo, isto é, a sua Igreja, na qual sobretudo os batizados recebem o Espírito Santo. É, com efeito, absurdíssimo que creiamos que ele, quando já tinha trinta anos (dessa idade, com efeito, foi batizado por João), recebeu o Espírito Santo; mas que veio àquele batismo, assim como sem nenhum pecado, assim não sem o Espírito Santo. Se, com efeito, do seu servo e precursor, do próprio João, está escrito, Lc 1: “Será cheio do Espírito Santo desde o ventre de sua mãe;” o qual, embora semeado por pai, recebeu contudo o Espírito Santo formado no ventre: que se deve entender ou crer do homem Cristo, cuja concepção da carne não foi carnal, mas espiritual?
+
+@trecho Agostinho | Sobre a luta cristã (cap. 22)
+Não dizemos, porém, só que Cristo teve verdadeiro corpo, e que o Espírito Santo apareceu enganosamente aos olhos dos homens: assim como, com efeito, não convinha que o Filho de Deus enganasse os homens, assim também não o Espírito Santo. Mas a Deus onipotente, que fabricou do nada toda a criatura, não era difícil figurar um verdadeiro corpo de pomba sem o ministério de outras pombas; como não lhe foi difícil fabricar um verdadeiro corpo no ventre da virgem sem sêmen viril.
+
+@trecho Agostinho | sobre João (tratado 6, aqui e ali)
+De dois modos, porém, mostrou o Senhor visivelmente o Espírito Santo: pela pomba sobre o Senhor batizado; pelo fogo, porém, sobre os discípulos reunidos: ali mostra-se a simplicidade, aqui o fervor. Para que, pois, os santificados pelo Espírito não tenham dolo, foi mostrado na pomba; e para que a simplicidade não permaneça fria, foi mostrado no fogo. Nem perturba que as línguas se dividiram: não queiras temer a dissipação, na pomba reconhece a unidade. Assim, pois, convinha que fosse demonstrado o Espírito Santo que vinha sobre o Senhor, para que cada um reconheça, se tem o Espírito Santo, que deve ser simples como a pomba, e ter com os irmãos a verdadeira paz, que significam os beijos das pombas. Beijam-se também os corvos, mas dilaceram: da dilaceração é inocente a natureza das pombas: pois os corvos se alimentam de morte, a pomba não vive senão dos frutos da terra. Se também gemem as pombas no amor, não vos admireis, porque o Espírito Santo quis ser demonstrado em espécie de pomba: “ele mesmo, com efeito, intercede por nós com gemidos inenarráveis:” Rm 8. O Espírito Santo, porém, não geme em si mesmo, mas em nós, porque nos faz gemer. Quem, com efeito, sabe que está na pressão desta mortalidade, e peregrina longe do Senhor, enquanto por isso geme, geme bem: o Espírito lhe ensinou a gemer. Muitos, porém, gemem, por infelicidade terrena, ou abalados por danos, ou pesados pela doença do corpo; mas não gemem com o gemido da pomba. Donde, pois, devia ser demonstrado o Espírito Santo, designando uma certa unidade, senão pela pomba, para que se dissesse à Igreja pacificada: “Uma só é a minha pomba?” Ct 6. Donde devia ser figurada a humildade senão por uma ave simples e gemente? Apareceu ali a santa e verdadeira Trindade: o Pai na voz que diz, Lc 3: “Tu és o meu Filho amado:” o Espírito Santo na pomba. Nesta Trindade foram enviados os Apóstolos a batizar “em nome do Pai e do Filho e do Espírito Santo:” Mt, último.
+
+@trecho Gregório | 2 dos Morais (cap. 41 nos exemplares antigos, 28 nos novos)
+Diz, porém, Que permanece sobre ele: em todos os fiéis, com efeito, vem o Espírito Santo, mas só no mediador permanece sempre singularmente: porque nunca deixou a sua humanidade, de cuja divindade procede. Mas, como se diz do mesmo Espírito aos discípulos, abaixo em 16: Permanecerá convosco, como será sinal singular o que permanece em Cristo? O que conheceremos mais depressa, se discernirmos os dons do Espírito. Nestes dons, com efeito, sem os quais não se pode chegar à vida, o Espírito Santo permanece sempre em todos os eleitos: como são a mansidão, a humildade, a fé, a esperança, a caridade; naqueles, porém, em que pela manifestação do Espírito não se conserva a nossa vida, mas se busca a dos outros, nem sempre permanece, mas às vezes se retira das manifestações dos sinais, para que mais humildemente se tenham as suas virtudes. Cristo, porém, teve-o sempre e continuamente em todos eles.
+
+@trecho Crisóstomo | hom. 16 sobre João
+Para que ninguém julgue, porém, que Cristo precisou do Espírito como nós, destrói também esta suspeita, mostrando que a descida do Espírito Santo se fez só para manifestar Cristo: por isso se segue: E eu não o conhecia; mas aquele que me enviou a batizar em água, disse-me: Sobre quem vires o Espírito descer e permanecer sobre ele, este é o que batiza no Espírito Santo.
+
+@trecho Agostinho | tratado 5, no início
+Quem, porém, enviou João? Se dissermos, o Pai, dizemos a verdade: se dissermos, o Filho, dizemos a verdade. É mais manifesto, porém, que digamos, o Pai e o Filho. Como, pois, não conhecia aquele por quem foi enviado? Se, com efeito, não conhecia aquele por quem quis ser batizado, dizia temerariamente: Eu devo ser batizado por ti. Conhecia-o, pois: que é então que diz: E eu não o conhecia?
+
+@trecho Crisóstomo | hom. 16 sobre João
+Mas, quando diz, Não o conhecia, diz o tempo anterior, não o tempo que está perto do batismo, quando o impedia, dizendo: Eu devo ser batizado por ti.
+
+@trecho Agostinho | tratados 4, 5 e 6, aqui e ali
+Mas leiam-se os outros evangelistas, que disseram isso mais claramente; e acharemos muito abertamente que então desceu a pomba quando o Senhor subiu da água. Se, pois, a pomba desceu depois do batismo, e antes de ser batizado João lhe disse, Eu devo ser batizado por ti; antes do batismo o conhecia: como, pois, disse: Eu não o conhecia; mas aquele que me enviou a batizar? etc. Ouviu João isto para conhecer aquele que não conhecia, ou porventura para conhecer mais plenamente aquele que já conhecia? Conhecia, de fato, o Senhor, conhecia o Filho de Deus, conhecia que ele batizaria no Espírito Santo. Antes, com efeito, que Cristo viesse ao rio, quando muitos acorriam a João, disse-lhes: Aquele que vem depois de mim é maior que eu: ele vos batizará no Espírito Santo e no fogo. Mas que? Não conhecia que o próprio Senhor teria o poder do batismo e o reteria para si (para que Paulo ou Pedro não dissesse, Meu batismo, como achas que disse, Meu Evangelho), mas que o ministério passaria plenamente aos bons e aos maus? Que te fará um ministro mau, onde o bom é o Senhor? Eis que depois de João foi batizado, depois do homicida não foi batizado: porque João deu o seu batismo, o homicida deu o batismo de Cristo: sacramento tão santo que nem pelo ministério do homicida é manchado. Pôde, porém, o Senhor, se quisesse, dar o poder a algum servo seu para que desse o seu batismo como em seu lugar, e constituir tanta força no batismo transferido ao servo, quanta teria o batismo dado pelo Senhor. Isto não quis, para que estivesse nele a esperança dos batizados, por quem se reconhecessem batizados; e não quis pôr a esperança do servo no servo. Se, porém, desse este poder aos servos, tantos seriam os batismos quantos fossem os servos: e assim como se disse o batismo de João, assim se diria o batismo de Pedro ou de Paulo. Por este poder, pois, que Cristo reteve só para si, está firme a unidade da Igreja, da qual se disse, Ct 6: “Uma só é a minha pomba.” Pode, porém, acontecer que alguém tenha o batismo sem a pomba; que lhe aproveite o batismo sem a pomba, não pode.
+
+@trecho Crisóstomo | hom. 16, a partir do meio
+E porque o Pai emitiu a voz, proclamando o Filho, sobreveio o Espírito Santo, arrastando a voz sobre a cabeça de Cristo, para que nenhum dos presentes julgasse que se dizia de João o que foi dito de Cristo. Mas dirá alguém: Como não creram os judeus, se viram o Espírito? Mas tais coisas não precisam só dos olhos do corpo, mas mais da visão da mente. Se, com efeito, vendo-o fazer milagres, estavam tão ébrios de inveja que enunciavam o contrário do que viam, como teriam expulsado a incredulidade só com a vinda do Espírito Santo em espécie de pomba? Alguns, porém, dizem que nem todos viram o Espírito, mas só João, e os que estavam mais devotamente dispostos. Ainda que, com efeito, fosse possível ver com os olhos sensíveis o espírito descer em espécie de pomba; não é, contudo, necessário por isso que isto tenha sido manifesto a todos. Com efeito, Zacarias considerou muitas coisas em espécie sensível, e Daniel e Ezequiel; mas também Moisés viu muitas, quais nenhum dos outros: por isso acrescenta João: E eu vi, e dei testemunho, porque este é o Filho de Deus. Cordeiro, de fato, o tinha chamado; e porque devia batizar no Espírito, o disse; Filho, porém, nunca antes disto.
+
+@trecho Agostinho | tratado 7 sobre João, não muito longe do início
+Convinha, com efeito, que batizasse aquele que é o Filho de Deus único, não adotado. Os filhos adotados são ministros. O único, porém, tem o poder, os adotados o ministério.

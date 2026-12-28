@@ -774,6 +774,342 @@
    "latim": "quid ergo plus didicimus a Filio in finibus paternalibus existente?",
    "traducao": "que mais, pois, aprendemos do Filho que existe nos seios paternos?",
    "nota": "D5: «finibus» → «sinibus» (o seio paterno); traduzi a forma lida."
+  },
+  {
+   "bloco": "secao 19 evangelho",
+   "latim": "Ft dixit, Non sum",
+   "traducao": "E disse: Não sou",
+   "nota": "«Ft» lido «Et»: a forma é de Parma e não está nas tabelas de erros de impressão; o Tesseract traz «Ft dixit»; o Arquivo e o Vivès não foram achados nesta frase; traduzi «E disse». O Evangelho tem a pontuação «Ft dixit, Non sum.» com vírgula e o português põe dois-pontos (ponto antes da fala)."
+  },
+  {
+   "bloco": "secao 19 trecho 3",
+   "latim": "Luc. 7: «Tu es qui venturus es, an alium expectamus?»",
+   "traducao": "Lc 7: “És tu o que há de vir, ou esperamos outro?”",
+   "nota": "«Luc. 7» → «Lc 7»; aspas «» → “” com a interrogação dentro."
+  },
+  {
+   "bloco": "secao 19 trecho 6",
+   "latim": "propter quod Theodas non modicam multitudinem quasi Christus congregavit, et post illum Judas Galilaeus in diebus professionis: Act. 5.",
+   "traducao": "por isso Teudas reuniu não pequena multidão como Cristo, e depois dele Judas Galileu nos dias do recenseamento: At 5.",
+   "nota": "«Theodas» → «Teudas»; «Judas Galilaeus» → «Judas Galileu»; «professionis» → «do recenseamento» (declaração/recenseamento); «Act. 5» → «At 5»; sem precedente em portugues/."
+  },
+  {
+   "bloco": "secao 19 trecho 7",
+   "latim": "(hom. 7. in Evang.).",
+   "traducao": "hom. 7 sobre os Evangelhos",
+   "nota": "«hom. N in Evang.» fora das tabelas: «hom. N sobre os Evangelhos»; registrado em G."
+  },
+  {
+   "bloco": "secao 19 trecho 8",
+   "latim": "quod ei exprobabant dicentes, Matth. 13",
+   "traducao": "que lhe censuravam dizendo, Mt 13",
+   "nota": "D5: «exprobabant» → «exprobrabant»; traduzi a forma lida, «censuravam»."
+  },
+  {
+   "bloco": "secao 19 trecho 8",
+   "latim": "Matth. 13: «Nonne hic est fabri filius?» dieta communis",
+   "traducao": "Mt 13: “Não é este o filho do carpinteiro?” dito comum",
+   "nota": "aspas «» → “”; «fabri» → «carpinteiro» (ferreiro/artífice); «dieta» lido «dicta» (Archive e Tesseract trazem «dieta»); registrado em G."
+  },
+  {
+   "bloco": "secao 19 trecho 8",
+   "latim": "dieta communis, et vestimenta nihil plus multis habentia",
+   "traducao": "dito comum, e vestes que nada tinham a mais que as de muitos",
+   "nota": "«dieta» lido «dicta» («dito»); o Arquivo e o Tesseract trazem «dieta»; o Vivès não foi pesquisado; não conferido na imagem."
+  },
+  {
+   "bloco": "secao 19 trecho 8",
+   "latim": "et ad hoc mittunt ut interrogarent, Tu qui es? non quasi ignorantes",
+   "traducao": "e enviam para isto, para que perguntassem, Tu, quem és? não como ignorantes",
+   "nota": "«qui» lido «quis» (pergunta direta); o Tesseract traz «Tu qui es ?»; Arquivo e Vivès não foram achados nesta frase; traduzi «quem»."
+  },
+  {
+   "bloco": "secao 19 trecho 8",
+   "latim": "quod volebant nisi enim excogitassent hoc",
+   "traducao": "ao que queriam: pois, se não tivessem pensado isto",
+   "nota": "falta pontuação entre «volebant» e «nisi enim»; entrou o dois-pontos que o sentido pede; nenhuma testemunha foi pesquisada nesta frase."
+  },
+  {
+   "bloco": "secao 19 trecho 9",
+   "latim": "nec tamen. omnino putaverunt",
+   "traducao": "contudo, não julgaram absolutamente",
+   "nota": "ponto antes de «omnino» minúsculo: entra a vírgula (6.4 de INSTRUCOES); o Arquivo e o Vivès não foram pesquisados."
+  },
+  {
+   "bloco": "secao 19 trecho 10",
+   "latim": "Alio quippe in loco (Matth. 9) inquisitus a discipulis Dominus de Eliae adventu, respondit: «Si vultis scire, Joannes ipse est Elias.»",
+   "traducao": "Em outro lugar, com efeito (Mt 9), interrogado pelos discípulos sobre a vinda de Elias, o Senhor respondeu: “Se quereis saber, o próprio João é Elias.”",
+   "nota": "«Matth. 9» → «Mt 9», o número da edição; aspas «» → “”."
+  },
+  {
+   "bloco": "secao 19 trecho 12",
+   "latim": "in hom. (6 in Evang.).",
+   "traducao": "hom. 6 sobre os Evangelhos",
+   "nota": "como acima, «hom. N sobre os Evangelhos»."
+  },
+  {
+   "bloco": "secao 19 trecho 12",
+   "latim": "Luc. «Ipse praecedet ante illum in spiritu et virtute Eliae:»",
+   "traducao": "Lc: “Ele irá adiante dele no espírito e virtude de Elias:”",
+   "nota": "a edição dá «Luc.» sem número (Lc 1,17); traduzi «Lc» sem número; «virtute» → «virtude» (Lc 1,17)."
+  },
+  {
+   "bloco": "secao 19 trecho 13",
+   "latim": "non enim sapiebat praemissa examinatio",
+   "traducao": "com efeito, o exame anterior não tinha sentido",
+   "nota": "«sapiebat» → «tinha sentido»."
+  },
+  {
+   "bloco": "secao 19 trecho 13",
+   "latim": "Primus autem arbitrans resumptionem corporum, dicet",
+   "traducao": "Quem, porém, primeiro julga a retomada dos corpos, dirá",
+   "nota": "«Primus» isolado; traduzi «Quem … primeiro»; o sentido é obscuro; o Arquivo, o Vivès e o Tesseract não foram achados nesta frase; registrado em G."
+  },
+  {
+   "bloco": "secao 19 trecho 13",
+   "latim": "quod factus est timor in omnibus habitantibus circa eos.» Sed forsan",
+   "traducao": "que veio o temor sobre todos os que habitavam em torno deles.” Mas talvez",
+   "nota": "a citação traz só a aspa de fecho no latim (sem aspa de abertura), e a tradução mantém só a de fecho, no mesmo lugar; o Arquivo e o Tesseract trazem «circa 0 eos. »» e «circa « eos. »» (a aspa de abertura aparece só no ruído)."
+  },
+  {
+   "bloco": "secao 19 trecho 13",
+   "latim": "Deut. 18: «Prophetam vobis suscitabit Deus ex fratribus vestris: sicut mihi, illi parebitis:»",
+   "traducao": "Dt 18: “Deus vos suscitará um profeta dentre os vossos irmãos: como a mim, a ele obedecereis:”",
+   "nota": "«Deut. 18» → «Dt 18»; aspas «» → “”; «sicut mihi, illi parebitis» → «como a mim, a ele obedecereis»."
+  },
+  {
+   "bloco": "secao 19 trecho 15",
+   "latim": "eas quae non erant verbo suspiciones destruentem",
+   "traducao": "destruindo as suspeitas que não eram por palavra",
+   "nota": "«verbo» (ablativo) lido «por palavra», sem acrescentar «verdadeiras»; o Arquivo, o Vivès e o Tesseract trazem a mesma forma; frase obscura; registrado em G."
+  },
+  {
+   "bloco": "secao 19 trecho 18",
+   "latim": "(in Joan. super Quis es, itt responsum demus)?",
+   "traducao": "sobre João, sobre: Quem és, para que demos resposta?",
+   "nota": "«itt» lido «ut» e a interrogação, que Parma põe depois do parêntese, ficou dentro da citação; Arquivo, Vivès e Tesseract não foram pesquisados; registrado em G."
+  },
+  {
+   "bloco": "secao 19 trecho 18",
+   "latim": "Scrutamini (inquit infra 5) Scripturas.",
+   "traducao": "Examinai (diz abaixo em 5) as Escrituras.",
+   "nota": "«infra 5» → «abaixo em 5» (Jo 5,39); parênteses mantidos (1 abre, 1 fecha)."
+  },
+  {
+   "bloco": "secao 19 trecho 18",
+   "latim": "infra 7, Si quis sitit, veniat ad me, et bibat.",
+   "traducao": "abaixo em 7: Se alguém tem sede, venha a mim, e beba.",
+   "nota": "«infra 7» → «abaixo em 7» (Jo 7,37); a vírgula do latim vira dois-pontos antes da fala."
+  },
+  {
+   "bloco": "secao 20 trecho 1",
+   "latim": "Facta responsione versus sacerdotes, et levitas. denuo missum est a Pharisaeis",
+   "traducao": "Dada a resposta aos sacerdotes e levitas, de novo se enviou da parte dos fariseus",
+   "nota": "ponto antes de «denuo» minúsculo (leitura): vírgula não necessária no português, onde o ablativo absoluto fica separado por vírgula."
+  },
+  {
+   "bloco": "secao 20 trecho 3",
+   "latim": "ad verba invidiae praedicamenta respondit vitae",
+   "traducao": "às palavras de inveja com os predicamentos da vida",
+   "nota": "«praedicamenta» → «predicamentos» (o que se pode predicar da vida); alternativa em G."
+  },
+  {
+   "bloco": "secao 20 trecho 5",
+   "latim": "et visibilis extitit corpore, et invibilis majestate",
+   "traducao": "foi visível pelo corpo, e invisível pela majestade",
+   "nota": "D5: «invibilis» → «invisibilis»; traduzi a forma lida, «invisível»."
+  },
+  {
+   "bloco": "secao 20 trecho 9",
+   "latim": "praeconium de praecedenti Christi substantia proponit",
+   "traducao": "propõe o anúncio da substância preexistente de Cristo",
+   "nota": "«praecedenti» → «preexistente» (que precede); alternativa em G."
+  },
+  {
+   "bloco": "secao 20 trecho 9",
+   "latim": "unde exprobando dicit ad pharisaeos",
+   "traducao": "por isso, censurando, diz aos fariseus",
+   "nota": "D5: «exprobando» → «exprobrando»; traduzi a forma lida, «censurando»."
+  },
+  {
+   "bloco": "secao 20 trecho 15",
+   "latim": "Quidam vero nou inepte dixit",
+   "traducao": "Alguém, porém, disse não ineptamente",
+   "nota": "D5: «nou» → «non»; traduzi a forma lida, «não»."
+  },
+  {
+   "bloco": "secao 20 trecho 18",
+   "latim": "(hom. 16 in Joan. par. a princ.).",
+   "traducao": "hom. 16 sobre João, pouco depois do início",
+   "nota": "«par. a princ.» fora das tabelas: «pouco depois do início»; registrado em G."
+  },
+  {
+   "bloco": "secao 21 trecho 1",
+   "latim": "Pridem autem Jesu mater protinus ut illum concepit",
+   "traducao": "Há pouco, porém, a mãe de Jesus, logo que o concebeu",
+   "nota": "«Pridem» → «Há pouco»; sentido de tempo anterior, registrado em G."
+  },
+  {
+   "bloco": "secao 21 trecho 1",
+   "latim": "ex dictis Matthaei colligimus dicentis, cap. 2: «Tunc venit Jesus a Galilaea ad Jordanem ad Joannem, ut baptizaretur ab eo:»",
+   "traducao": "colhemo-lo das palavras de Mateus, que diz, cap. 2: “Então veio Jesus da Galileia ao Jordão, a João, para ser batizado por ele:”",
+   "nota": "«cap. 2» é a indicação da edição (a passagem é Mt 3,13); mantida como está; aspas «» → “”."
+  },
+  {
+   "bloco": "secao 21 trecho 2",
+   "latim": "(hom. 16 Joan. non remote a princ.).",
+   "traducao": "hom. 16 sobre João, não longe do início",
+   "nota": "«Joan.» → «sobre João»; «non remote a princ.» → «não longe do início», na linha de «não longe do fim» de Marcos."
+  },
+  {
+   "bloco": "secao 21 trecho 2",
+   "latim": "Matthaeus enim ea quae antequam ligaretur Joannes Baptista praeteriens, festinat ad ea quae deinceps sunt tempora",
+   "traducao": "Mateus, com efeito, passando por alto aquilo que antes de João Batista ser preso, apressa-se para aqueles tempos que vêm depois",
+   "nota": "falta o verbo depois de «ea quae antequam ligaretur … praeteriens»; não o acrescentei; o Arquivo, o Vivès e o Tesseract não foram pesquisados nesta frase; registrado em G."
+  },
+  {
+   "bloco": "secao 21 trecho 2",
+   "latim": "Et ait: Ecce ognus Dei",
+   "traducao": "E disse: Eis o cordeiro de Deus",
+   "nota": "D5: «ognus» → «agnus»; traduzi a forma lida, «cordeiro»."
+  },
+  {
+   "bloco": "secao 21 trecho 3",
+   "latim": "de qua cantat gemens David Psal. 1: «Ego in iniquitatibus conceptus sum.»",
+   "traducao": "de que canta gemendo Davi, Sl 1: “Eu fui concebido em iniquidades.”",
+   "nota": "«Psal. 1» → «Sl 1», o número da edição (a passagem é Sl 50,7 na Vulgata); aspas «» → “”."
+  },
+  {
+   "bloco": "secao 21 trecho 4",
+   "latim": "ad frequentiam intellectus in divinis relatum",
+   "traducao": "referida à frequência do entendimento nas coisas divinas",
+   "nota": "«relatum» → «referida» (concordando com «oblação»)."
+  },
+  {
+   "bloco": "secao 21 trecho 4",
+   "latim": "Ex hoc etiam verbo quod Christus est, agnus conjectare de pluribus poterimus",
+   "traducao": "Por esta palavra também, que é Cristo, cordeiro, poderemos conjeturar muitas coisas",
+   "nota": "«verbo» → «palavra»; frase obscura, ficou literal; registrado em G."
+  },
+  {
+   "bloco": "secao 21 trecho 4",
+   "latim": "ei quodammodo vespere pertingemus ad corporalia procedentes",
+   "traducao": "e de certo modo à tarde chegaremos, procedendo às coisas corporais",
+   "nota": "D5: «ei» → «et»; traduzi a forma lida, «e»."
+  },
+  {
+   "bloco": "secao 21 trecho 4",
+   "latim": "qui dixit, infra 10: Nemo tollit animam meam a me, sed ego pono eam",
+   "traducao": "que disse, abaixo em 10: Ninguém tira a minha alma de mim, mas eu a ponho",
+   "nota": "«infra 10» → «abaixo em 10» (Jo 10,18)."
+  },
+  {
+   "bloco": "secao 21 trecho 8",
+   "latim": "quod quidem peccatum originale et singulorum superaddita Christus per gratiam relaxat",
+   "traducao": "pecado original que Cristo, de fato, também dos singulares acrescentados, perdoa pela graça",
+   "nota": "«singulorum superaddita» → «dos singulares acrescentados» (sem substantivo no latim); frase obscura; registrado em G."
+  },
+  {
+   "bloco": "secao 21 trecho 11",
+   "latim": "unde Paulus, 2 Corinth. 11, «Despondi vos uni viro virginem castam exhibere Christo.»",
+   "traducao": "por isso Paulo, 2Cor 11: “Desposei-vos com um só esposo, para vos apresentar a Cristo como virgem casta.”",
+   "nota": "«2 Corinth. 11» → «2Cor 11»; aspas «» → “”; «viro» → «esposo»."
+  },
+  {
+   "bloco": "secao 21 trecho 13",
+   "latim": "(homil 7 in Evang.).",
+   "traducao": "hom. 7 sobre os Evangelhos",
+   "nota": "«homil N in Evang.» → «hom. N sobre os Evangelhos» (como em s19)."
+  },
+  {
+   "bloco": "secao 21 trecho 14",
+   "latim": "Ausculta o Ari.",
+   "traducao": "Escuta, ó Ário.",
+   "nota": "o latim traz «o» interjeição e «Ari» vocativo de «Arius»; traduzi «ó Ário»; o Arquivo traz «Ausculta o Ari»; «Ário» tem precedente em portugues/ (Marcos); Vivès e Tesseract não foram achados nesta frase."
+  },
+  {
+   "bloco": "secao 21 trecho 14",
+   "latim": "Audiat hoc Pauli Samosateni abusio",
+   "traducao": "Ouça isto o abuso de Paulo de Samosata",
+   "nota": "«Samosateni» → «de Samosata»; «abusio» → «abuso»; sem precedente de «Paulo de Samosata» em portugues/."
+  },
+  {
+   "bloco": "secao 21 trecho 15",
+   "latim": "In medie vero tempore ignotus omnibus existebat",
+   "traducao": "No tempo intermediário, porém, era desconhecido de todos",
+   "nota": "D5: «medie» → «medio»; traduzi a forma lida, «intermediário»."
+  },
+  {
+   "bloco": "secao 21 trecho 15",
+   "latim": "propterea veni ego in» aqua baptizans",
+   "traducao": "por isso vim eu em” água batizando",
+   "nota": "há uma aspa de fecho solta no latim, depois de «in»; mantive uma só aspa de fecho no mesmo lugar (“”) para conservar o número; o Arquivo, o Vivès e o Tesseract não foram pesquisados nesta frase; registrado em G."
+  },
+  {
+   "bloco": "secao 21 trecho 16",
+   "latim": "baptizati sunt alii baptismo conservi",
+   "traducao": "outros foram batizados com o batismo do companheiro de servidão",
+   "nota": "«conservi» → «do companheiro de servidão» (o servo como companheiro de serviço); alternativa em G."
+  },
+  {
+   "bloco": "secao 22 trecho 2",
+   "latim": "Luc. 1: «Spiritu sancto replebitur ab utero matris suae;»",
+   "traducao": "Lc 1: “Será cheio do Espírito Santo desde o ventre de sua mãe;”",
+   "nota": "«Luc. 1» → «Lc 1»; aspas «» → “”; «replebitur» → «será cheio»."
+  },
+  {
+   "bloco": "secao 22 trecho 3",
+   "latim": "de Agone christiano (cap. 22).",
+   "traducao": "Sobre a luta cristã (cap. 22)",
+   "nota": "«de Agone christiano» → «Sobre a luta cristã»; sem precedente em portugues/ nem nas tabelas; registrado em G."
+  },
+  {
+   "bloco": "secao 22 trecho 4",
+   "latim": "«ipse enim interpellat pro nobis gemitibus inenarrabilibus:» Rom. 8.",
+   "traducao": "“ele mesmo, com efeito, intercede por nós com gemidos inenarráveis:” Rm 8.",
+   "nota": "«Rom. 8» → «Rm 8»; aspas «» → “”."
+  },
+  {
+   "bloco": "secao 22 trecho 4",
+   "latim": "ut pacatae Ecclesiae diceretur: «Una est columba mea?» Cant. 6.",
+   "traducao": "para que se dissesse à Igreja pacificada: “Uma só é a minha pomba?” Ct 6.",
+   "nota": "«Cant. 6» → «Ct 6»; a interrogação fica dentro das aspas, como no latim."
+  },
+  {
+   "bloco": "secao 22 trecho 4",
+   "latim": "Pater in voce dicente Luc. 3: «Tu es Filius meus dilectus:» Spiritus sanctus in columba.",
+   "traducao": "o Pai na voz que diz, Lc 3: “Tu és o meu Filho amado:” o Espírito Santo na pomba.",
+   "nota": "«Luc. 3» → «Lc 3»; aspas «» → “”."
+  },
+  {
+   "bloco": "secao 22 trecho 4",
+   "latim": "«in nomine Patris et Filii et Spiritus sancti:» Matth. ult.",
+   "traducao": "“em nome do Pai e do Filho e do Espírito Santo:” Mt, último.",
+   "nota": "«Matth. ult.» → «Mt, último» (tabela de Marcos)."
+  },
+  {
+   "bloco": "secao 22 trecho 6",
+   "latim": "Ne autem aliquis aestimet Spiritus Christum indiguisse sicut et nos",
+   "traducao": "Para que ninguém julgue, porém, que Cristo precisou do Espírito como nós",
+   "nota": "«Spiritus» (genitivo, escrito assim por Parma) lido «Spiritu»; traduzi «do Espírito»; o Tesseract traz «Spiritus … indiguisse (4)»; Arquivo e Vivès não foram pesquisados; registrado em G."
+  },
+  {
+   "bloco": "secao 22 trecho 9",
+   "latim": "sicut invenis dixisse, Evangelium meum",
+   "traducao": "como achas que disse, Meu Evangelho",
+   "nota": "«invenis» lido como «invenis» (segunda pessoa de «invenire», «achas»), com «dixisse» oração infinitiva; o Arquivo e o Vivès trazem «invenis»; registrado em G."
+  },
+  {
+   "bloco": "secao 22 trecho 10",
+   "latim": "supervenit Spiritus sanctus vocem trahens super caput Christi",
+   "traducao": "sobreveio o Espírito Santo, arrastando a voz sobre a cabeça de Cristo",
+   "nota": "«trahens» → «arrastando»."
+  },
+  {
+   "bloco": "secao 22 trecho 11",
+   "latim": "(tract. 7 in Joan. non multum remote a princ.).",
+   "traducao": "tratado 7 sobre João, não muito longe do início",
+   "nota": "«non multum remote a princ.» fora das tabelas: «não muito longe do início»; registrado em G."
   }
  ],
  "erros_de_parma": [
@@ -880,6 +1216,78 @@
    "le": "sinibus",
    "traducao": "nos seios paternos",
    "nota": "Parma imprime «finibus»; a leitura é «sinibus» (D5)."
+  },
+  {
+   "chave": "l286:1355:938",
+   "bloco": "secao 19 trecho 8",
+   "parma": "exprobabant",
+   "le": "exprobrabant",
+   "traducao": "que lhe censuravam dizendo",
+   "nota": "Parma imprime «exprobabant»; a leitura é «exprobrabant» (D5)."
+  },
+  {
+   "chave": "l287:723:3016",
+   "bloco": "secao 19 trecho 22",
+   "parma": "eum",
+   "le": "cum",
+   "traducao": "quando o discurso da verdade é ouvido humildemente",
+   "nota": "Parma imprime «eum veritatis sermo»; a leitura é «cum» (D5)."
+  },
+  {
+   "chave": "l287:1687:2207",
+   "bloco": "secao 20 trecho 5",
+   "parma": "invibilis",
+   "le": "invisibilis",
+   "traducao": "e invisível pela majestade",
+   "nota": "Parma imprime «invibilis»; a leitura é «invisibilis» (D5)."
+  },
+  {
+   "chave": "l287:1093:3803",
+   "bloco": "secao 20 trecho 1",
+   "parma": "vocas",
+   "le": "voces",
+   "traducao": "dirigem ao Batista vozes injuriosas",
+   "nota": "Parma imprime «vocas»; a leitura é «voces» (D5)."
+  },
+  {
+   "chave": "l288:2637:486",
+   "bloco": "secao 20 trecho 15",
+   "parma": "nou",
+   "le": "non",
+   "traducao": "disse não ineptamente",
+   "nota": "Parma imprime «nou»; a leitura é «non» (D5)."
+  },
+  {
+   "chave": "l288:322:529",
+   "bloco": "secao 20 trecho 9",
+   "parma": "exprobando",
+   "le": "exprobrando",
+   "traducao": "censurando, diz aos fariseus",
+   "nota": "Parma imprime «exprobando»; a leitura é «exprobrando» (D5)."
+  },
+  {
+   "chave": "l289:633:1652",
+   "bloco": "secao 21 trecho 2",
+   "parma": "ognus",
+   "le": "agnus",
+   "traducao": "E disse: Eis o cordeiro de Deus",
+   "nota": "Parma imprime «ognus»; a leitura é «agnus» (D5)."
+  },
+  {
+   "chave": "l289:738:3629",
+   "bloco": "secao 21 trecho 4",
+   "parma": "ei",
+   "le": "et",
+   "traducao": "e de certo modo à tarde chegaremos",
+   "nota": "Parma imprime «ei quodammodo»; a leitura é «et» (D5)."
+  },
+  {
+   "chave": "l290:579:1448",
+   "bloco": "secao 21 trecho 15",
+   "parma": "medie",
+   "le": "medio",
+   "traducao": "No tempo intermediário, porém",
+   "nota": "Parma imprime «In medie vero tempore»; a leitura é «medio» (D5)."
   }
  ],
  "exames": {
