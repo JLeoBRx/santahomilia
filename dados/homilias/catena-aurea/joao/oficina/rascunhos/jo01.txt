@@ -3,7 +3,7 @@
 @original latim/jo01.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-01, piloto, 2026-12-27); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo01.json
-@parcial secoes 1-22
+@parcial secoes 1-26
 
 @secao 1 | Vulgata Jo 1,1-1 | atual Jo 1,1-1 | Parma p. 258 (Evangelho), p. 259–261 (comentário)
 @evangelho
@@ -833,3 +833,173 @@ E porque o Pai emitiu a voz, proclamando o Filho, sobreveio o Espírito Santo, a
 
 @trecho Agostinho | tratado 7 sobre João, não muito longe do início
 Convinha, com efeito, que batizasse aquele que é o Filho de Deus único, não adotado. Os filhos adotados são ministros. O único, porém, tem o poder, os adotados o ministério.
+
+@secao 23 | Vulgata Jo 1,35-36 | atual Jo 1,35-36 | Parma p. 258 (Evangelho), p. 279–280 (comentário)
+
+@evangelho
+No dia seguinte estava João de novo, e dois dos seus discípulos; e, olhando para Jesus que andava, disse: Eis o cordeiro de Deus.
+
+@trecho Crisóstomo | hom. 17
+Porque muitos não davam atenção ao que João dizia desde o princípio, desperta-os de novo com a segunda voz: por isso se diz: No dia seguinte estava João de novo, e dois dos seus discípulos.
+
+@trecho Beda | hom. na vigília de santo André
+Estava de pé, de fato, João, porque tinha subido àquela cidadela das virtudes, de onde não podia ser derrubado pelas perversidades das tentações: estavam de pé com ele os discípulos, porque seguiam o seu magistério com coração imóvel.
+
+@trecho Crisóstomo | hom. 17
+Mas por que não percorreu o mundo todo, pregando-o em todo lugar da Judeia; mas estava de pé junto ao rio, esperando que ele viesse, para mostrar o que vinha? Porque, isto é, queria que isto se fizesse pelas obras de Cristo. Vê também como isto foi de maior edificação: porque, com efeito, lançou uma pequena centelha, de repente a chama se elevou nas alturas. De outro modo, porém, ainda que, andando em torno, o tivesse dito, pareceria que se fazia por algum empenho humano o que se fazia, e cheio de suspeita seria o seu anúncio. Assim, pois, os profetas e todos os apóstolos pregaram a Cristo ausente; aqueles antes da presença segundo a carne, estes depois da assunção: por isso, para que se mostre que não só com a voz, mas também com os olhos o mostrava, acrescenta: E, olhando para Jesus que andava, disse: Eis o cordeiro de Deus.
+
+@trecho Teofilato
+Olhando, diz, como que insinuando com os olhos a graça e a admiração que tinha em Cristo.
+
+@trecho Agostinho | tratado 7 sobre João, pouco antes do meio
+João era, de fato, amigo do esposo; não buscava a sua glória, mas dava testemunho à verdade: não quis, com efeito, que os seus discípulos ficassem junto de si para que não seguissem o Senhor; mas antes mostrou a quem haviam de seguir, dizendo: Eis o cordeiro de Deus.
+
+@trecho Crisóstomo | hom. 17 sobre João
+Não fez longo o discurso; porque só uma coisa tinha em seu esforço: conduzi-los e uni-los a Cristo: sabia, com efeito, que de resto não precisariam do seu testemunho. Não fala, porém, João disto aos discípulos singularmente, mas a eles publicamente com todos: porque, recebendo da doutrina comum o seguimento de Cristo, permaneceram firmes de resto, não seguindo-o por causa da graça de Cristo, mas por causa do seu proveito e não faz o seu discurso deprecativo, mas só admira o presente, e mostra-lhes a preparação por causa de quem veio, e o modo da preparação: cordeiro, com efeito, insinua ambas as coisas: e diz, Cordeiro com o acréscimo do artigo, mostrando a excelência dele.
+
+@trecho Agostinho | tratado 7, não longe do início
+Este, com efeito, é chamado singularmente cordeiro, o único sem mancha, sem pecado; não aquele cujas manchas foram limpas, mas aquele cuja mancha nenhuma houve: singularmente este é o cordeiro de Deus, porque singularmente só pelo sangue deste cordeiro puderam os homens ser redimidos. Este é o cordeiro que os lobos temem, que, morto, matou o leão.
+
+@trecho Beda | hom. 1 entre as de inverno, sobre os santos
+Também por isso o chama cordeiro, porque previu que ele havia de dar espontaneamente os dons do seu velo, do qual podemos fazer para nós a veste nupcial, isto é, que havia de deixar-nos exemplos de viver, pelos quais devêssemos aquecer-nos no amor.
+
+@trecho Alcuíno
+Misticamente, porém, João está de pé, a Lei cessa, e vem Jesus, isto é, a graça do Evangelho, a quem a própria Lei dá testemunho. Jesus anda para recolher os discípulos.
+
+@trecho Beda | hom. na vigília de santo André Apóstolo
+O andar de Jesus também insinua a dispensação da encarnação, pela qual se dignou vir a nós e dar-nos exemplos de viver.
+
+@secao 24 | Vulgata Jo 1,37-40 | atual Jo 1,37-40 | Parma p. 258 (Evangelho), p. 280–281 (comentário)
+
+@evangelho
+E ouviram-no os dois discípulos falar, e seguiram Jesus. Jesus, porém, voltando-se e vendo-os seguir, diz-lhes: Que buscais? Eles disseram-lhe: Rabi (que se diz, traduzido, mestre), onde habitas? Diz-lhes: Vinde e vede. Foram e viram onde morava, e ficaram com ele naquele dia. Era, porém, cerca da hora décima. Era André, irmão de Simão Pedro, um dos dois que tinham ouvido de João, e o tinham seguido.
+
+@trecho Alcuíno
+Dando João testemunho de que Jesus era o cordeiro de Deus, os discípulos que antes estavam com João, cumprindo o mando do mestre, seguiram Jesus: por isso se diz: E ouviram-no os dois discípulos falar, e seguiram Jesus.
+
+@trecho Crisóstomo | hom. 17
+Considera, porém, que quando disse, Vindo depois de mim, foi feito antes de mim, e que não sou digno de desatar a correia do calçado dele, não conquistou ninguém; mas quando falou da dispensação, e conduziu o discurso às coisas mais humildes, dizendo, Eis o cordeiro de Deus, então os discípulos o seguiram. Muitos, com efeito, não são assim atraídos quando se diz algo grande e elevado de Deus, como quando ouvem algo benigno e amigo dos homens, e algo que pertence à salvação dos homens. Deve-se considerar, porém, que João diz: Eis o cordeiro de Deus, e Cristo nada fala: pois também o esposo está presente em silêncio: outros o conduzem, e põem a esposa em sua mão; a qual, quando a recebeu, dispõe dela. Assim Cristo veio para unir a si a Igreja: ele mesmo nada disse; mas aproximou-se só o seu amigo João, impôs a direita à esposa, pondo por seus discursos as almas dos homens nas mãos dele; as quais, recebendo-as, dispôs de modo que não voltassem mais a João. Mas outra coisa se deve observar aqui: assim como, com efeito, nas núpcias não vai a donzela ao esposo, mas ele mesmo se apressa a ela; assim aqui acontece: não subiu, com efeito, ao céu a natureza dos homens; mas o Filho de Deus se aproximou dela, e a conduziu à casa paterna. E havia, de fato, outros discípulos de João que não só não o seguiram, mas também estavam dispostos com zelotipia para com Cristo; os que eram melhores, porém, ao mesmo tempo ouviram e seguiram, não como desprezando o mestre anterior, mas persuadidos por ele, que prometia que Cristo batizaria no Espírito Santo. E vê que o esforço dos discípulos se faz com recato: não interrogaram, com efeito, logo ao subir, Jesus sobre coisas necessárias e máximas; nem publicamente, mas singularmente se esforçaram por falar-lhe: por isso se segue: Jesus, porém, voltando-se e vendo-os seguir, diz-lhes: Que buscais? Daqui somos instruídos de que, quando começamos a querer o bem, então Deus nos dá muitas ocasiões de salvação. Interroga, porém, não para aprender, mas para que pela interrogação os torne mais familiares, e dê maior confiança, e mostre que eram dignos de ser ouvidos.
+
+@trecho Teofilato | imediatamente antes do passo: Era, porém, André
+Vê, porém, que ao que o seguia o Senhor voltou o rosto, e olhou: porque, se não o tiveres seguido por boa operação, jamais chegarás à visão do seu rosto, nem poderás chegar à sua casa.
+
+@trecho Alcuíno
+Aqueles discípulos, pois, seguiam as suas costas para ver, e não podiam ver o rosto do Senhor; por isso voltou-se, e de certo modo desceu da sua majestade, para que os discípulos pudessem contemplar o seu rosto.
+
+@trecho Orígenes
+Talvez, porém, não em vão depois do sexto testemunho João deixe de os testemunhar, e Jesus, segundo o sétimo, diga: Que buscais?
+
+@trecho Crisóstomo | hom. 17 sobre João, aqui e ali
+Mas eles manifestaram o seu amor a Cristo não só seguindo, mas interrogando: por isso se segue: Eles disseram-lhe: Rabi (que se diz, traduzido, mestre), onde habitas? Sem ainda aprender dele algo, chamam-no mestre, impelindo-se ao discipulado, e mostrando a causa por que o seguiam.
+
+@trecho Orígenes
+Expressão conveniente, de fato, aos que progrediram pelo testemunho de João, apresentando Cristo como doutor, e exprimindo desejar contemplar a habitação do Filho de Deus.
+
+@trecho Alcuíno
+Não querem, com efeito, servir-se do seu magistério de modo transitório; mas indagam onde permanece, para que então, em segredo, fossem imbuídos das suas palavras, e daí pudessem visitá-lo mais vezes e ser mais plenamente instruídos. Misticamente, porém, querem que se lhes mostre em quem Cristo habita, para que, pelo exemplo deles, se mostrem tais que ele queira habitar neles. Ou então, o que veem Jesus andando, e logo perguntam onde permanece, adverte-nos que, quando reconduzimos à mente a sua encarnação, lhe peçamos com coração solícito que nos mostre a mansão da habitação eterna: por isso, porque vê os que pedem bem, livremente lhes refira os seus arcanos: por isso se segue: Diz-lhes: Vinde e vede; como se dissesse: A minha habitação não pode ser explicada por discurso, mas é demonstrada pela obra. Vinde, pois, crendo e operando, e vede entendendo.
+
+@trecho Orígenes
+Ou então, pelo que diz, Vinde, convida à ação; pelo que diz, Vede, à contemplação.
+
+@trecho Crisóstomo | hom. 17
+Cristo, porém, não lhes diz os sinais da casa nem o lugar, mas atrai-os a segui-lo. Não disse: Não é tempo agora, ouvireis amanhã, se quereis aprender algo; mas fala como a amigos e familiares. Como, pois, diz em outro lugar (Mt 8): O Filho do homem não tem onde reclinar a cabeça:” aqui, porém, diz: Vinde e vede onde habito? Mas por aquilo que disse, “Não tem onde reclinar a sua cabeça” mostrou que não tinha habitação própria: não que não permanecesse em casa: segue-se, com efeito: Foram, e viram onde morava, e ficaram ali naquele dia. Por que causa, porém, ficaram, o evangelista não acrescenta, porque era manifesto que por causa da doutrina.
+
+@trecho Agostinho | tratado 7 sobre João, antes do meio
+Que dia bem-aventurado passaram, que noite bem-aventurada! Edifiquemos, pois, também nós mesmos no nosso coração, e façamos uma casa, para que venha aquele e nos ensine.
+
+@trecho Teofilato
+Não em vão, porém, também notou o tempo o evangelista, quando acrescenta: Era, porém, cerca da hora décima; para que instruísse tanto os doutores como os discípulos, de que a doutrina não deve ser omitida por causa da hora.
+
+@trecho Crisóstomo | hom. 17
+Mostravam, com efeito, muito empenho em ouvir, porque nem da hora se afastaram, estando o sol no ocaso. E a muitos que servem à carne o tempo depois das comidas não é apto para nenhuma das coisas necessárias, porque o corpo está pesado de comidas. João, porém, de quem estes eram discípulos, não era tal; mas passando a tarde com muito maior sobriedade do que nós a manhã.
+
+@trecho Agostinho | tratado 7 sobre João, algo antes do meio
+Este número também significa a Lei, porque a Lei foi dada em dez preceitos. Havia chegado, porém, o tempo de a Lei ser cumprida pelo amor, a qual não podia ser cumprida pelos judeus por temor: por isso também na hora décima o Senhor ouviu, Rabi: o mestre da Lei, com efeito, não é senão o dador da Lei.
+
+@ligacao
+Segue-se: Era, porém, André, irmão de Simão Pedro, um dos dois que tinham ouvido de João, e o tinham seguido.
+
+@trecho Crisóstomo | hom. 17
+Por causa de quê, porém, não se põe o nome do outro? Alguns dizem, porque este que escreve é o que o seguiu. Outros, porém, dizem que aquele outro não era insigne: que utilidade haveria, pois, se soubéssemos o seu nome? Nem o evangelista pôs, com efeito, os nomes dos setenta e dois discípulos.
+
+@trecho Alcuíno
+Ou então, os dois discípulos que seguiram Jesus são André e Filipe.
+
+@secao 25 | Vulgata Jo 1,41-42 | atual Jo 1,41-42 | Parma p. 258 (Evangelho), p. 281–282 (comentário)
+
+@evangelho
+Encontrou este primeiro a seu irmão Simão, e lhe diz: Encontramos o Messias, que se traduz Cristo. E o conduziu a Jesus. Jesus, porém, fixando-o, disse: Tu és Simão, filho de Joana; tu serás chamado Cefas, que se interpreta Pedro.
+
+@trecho Crisóstomo | hom. 18 e 19
+André não reteve para si o que aprendeu de Jesus; mas apressa-se, e corre depressa ao irmão, para lhe comunicar os bens que recebeu: por isso se diz: Encontrou este primeiro a seu irmão Simão, e lhe disse: Encontramos o Messias, que se traduz Cristo.
+
+@trecho Beda | hom. 1 sobre os santos, do tempo de inverno
+Isto é, com efeito, encontrar verdadeiramente o Senhor: fervilhar de verdadeiro amor por ele, e ter também cuidado da salvação dos irmãos.
+
+@trecho Crisóstomo | hom. 18
+E o evangelista de fato não tinha dito o que Cristo falara aos que o seguiam; mas por estas coisas que aqui se dizem é lícito aprender. Tudo o que André aprendeu, com efeito, mostrou em resumo, o poder do mestre, que os tinha persuadido, e o desejo deles que antes tinham tido, representando: esta palavra, com efeito, encontramos, é de quem sofre a pressão por causa da ausência e de quem exulta depois que apareceu o que se esperava.
+
+@trecho Agostinho | tratado 7, pouco depois do meio
+Messias, porém, em hebraico, em grego Cristo, em latim se diz Ungido: crisma, com efeito, é unção; ele, porém, foi ungido singularmente: por isso todos os cristãos são ungidos, segundo o que se diz no Sl 44: “Ungiu-te Deus, o teu Deus, com óleo de exultação, mais que aos teus companheiros:” companheiros dele, com efeito, são todos os santos; mas ele é singularmente santo, e singularmente ungido.
+
+@trecho Crisóstomo | hom. 18 sobre João, aqui e ali
+E por isso não disse Messias simplesmente, mas com o acréscimo do artigo. Considera, porém, desde o próprio princípio a mente obediente de Pedro: logo, com efeito, correu sem nada tardar: por isso se segue: E o conduziu a Jesus. Mas ninguém lhe atribua facilidade, se não tivesse primeiro indagado muito, e assim recebido o discurso; é conveniente, com efeito, que também o irmão lhe tenha dito isto com mais cuidado, e com longas palavras; mas os evangelistas omitem em toda parte muitas coisas, tendo cuidado da brevidade. De outro modo, porém, nem se disse que creu simplesmente, mas que o levou a Jesus, entregando-lhe aquele de quem tinha falado, para que dele aprenda tudo. O próprio Senhor, porém, começa a revelar as coisas que são da divindade, e pouco a pouco a abri-las por predições. As profecias, com efeito, não atraem menos que os sinais: isto é, com efeito, sobretudo obra de Deus, que nem os demônios podem imitar: pois nos milagres também há de fato fantasia; predizer, porém, o futuro com certeza é próprio só de natureza incorruptível: por isso se segue: Jesus, porém, fixando-o, disse: Tu és Simão, filho de Joana; tu serás chamado Cefas, que se interpreta Pedro.
+
+@trecho Beda | hom. 1, do tempo de inverno, na vigília de santo André
+Fixou-o, porém, não só com os olhos exteriores, mas viu também com o olhar eterno da divindade a simplicidade do seu coração, a sublimidade do seu ânimo, por cujo mérito havia de ser preferido a toda a Igreja. Não é preciso, porém, procurar outra interpretação no nome de Pedro, como se fosse hebraico ou siríaco: porque Pedro em grego e em latim é o mesmo que Cefas em siríaco; e em ambas as línguas o nome deriva de pedra. Chama-se, porém, Pedro pela firmeza da fé, pela qual aderiu àquela Pedra de que diz o Apóstolo, 1Cor 10: “A pedra, porém, era Cristo:” que torna seguros os que esperam nele das ciladas do inimigo, e ministra as torrentes dos carismas espirituais.
+
+@trecho Agostinho | tratado 7
+Não é, porém, grande que o Senhor tenha dito de quem era filho este: sabia, com efeito, todos os nomes dos seus santos, que predestinou antes da constituição do mundo. Grande é aquilo, porém, que lhe mudou o nome, e fez de Simão Pedro. Pedro, porém, vem de pedra; a Pedra, de fato, é a Igreja: portanto, no nome de Pedro foi figurada a Igreja. E quem está seguro, senão quem edifica sobre a pedra? Tornou-te atento, porém, o Senhor: pois, se antes se chamasse Pedro, não verias assim o mistério da Pedra, e julgarias que por acaso era assim chamado, não por providência de Deus. Por isso quis que fosse chamado antes outra coisa, para que, pela própria mudança do nome, se recomendasse a vivacidade do sacramento.
+
+@trecho Crisóstomo | hom. 18
+Também por isso mudou o nome, para mostrar que ele é quem deu o antigo testamento e mudou os nomes, quem chamou Abrão Abraão, e Sarai Sara, e Jacó Israel. Assim, a muitos, de fato, impôs os nomes também desde o nascimento, como a Isaac e a Sansão; a outros, porém, depois da designação que vem dos progenitores, como a Pedro e aos filhos de Zebedeu: pois àqueles a quem desde a primeira idade devia brilhar a virtude, desde então receberam nomes; àqueles, porém, a quem depois devia ser aumentada, depois foi posta a designação.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 3, cap. 17)
+Não se pode julgar, porém, pequena a contradição, se junto do Jordão, antes que Jesus fosse à Galileia, o seguiram, pelo testemunho de João Batista, dois, dos quais um era André, que levou a seu irmão Simão a Jesus; quando também recebeu o nome de ser chamado Pedro; enquanto pelos outros evangelistas se diz que os encontrou pescando na Galileia, e os chamou ao discipulado: a não ser que se deva entender que não viram assim o Senhor junto do Jordão que já lhe aderissem inseparavelmente; mas só conheceram quem era, e, admirados dele, voltaram ao que era seu. Ninguém julgue, porém, que então Pedro recebeu o nome, quando lhe disse o Senhor, Mt 16: “Tu és Pedro, e sobre esta pedra edificarei a minha Igreja:”, mas quando se lembra que lhe foi dito: Tu serás chamado Cefas, que se interpreta Pedro.
+
+@trecho Alcuíno
+Ou de outro modo. Ainda não lhe impõe o nome, mas designa de antemão o que depois lhe foi imposto, quando Jesus lhe disse, no lugar citado: “Tu és Pedro, e sobre esta pedra edificarei a minha Igreja.” Cristo, porém, havendo de mudar o nome, quis mostrar que também aquele nome que fora dado pelos pais não carecia de significação de virtude. Simão, com efeito, interpreta-se obediente, Joana graça, Jonas pomba; como se dissesse: Tu és obediente, filho da graça, ou filho da pomba, isto é, do Espírito Santo: porque recebeste a humildade do Espírito Santo, para que, chamando André, desejasses ver-me. Não se desdenhou, com efeito, o maior de seguir o menor: porque não há ordem de idade onde há mérito de fé.
+
+@secao 26 | Vulgata Jo 1,43-46 | atual Jo 1,43-46 | Parma p. 258 (Evangelho), p. 282–283 (comentário)
+
+@evangelho
+No dia seguinte quis sair para a Galileia, e encontrou Filipe. E Jesus lhe diz: Segue-me. Era, porém, Filipe de Betsaida, cidade de André e de Pedro. Filipe encontrou Natanael, e lhe diz: Aquele de quem escreveu Moisés na Lei e os profetas, encontramos: Jesus, filho de José, de Nazaré. E Natanael lhes disse: De Nazaré pode haver algo de bom? Filipe lhe diz: Vem e vê.
+
+@trecho Crisóstomo | hom. 19
+Depois que Cristo recebeu estes discípulos, veio de resto para converter outros, isto é, Filipe e Natanael: por isso se diz: No dia seguinte, porém, quis sair para a Galileia.
+
+@trecho Alcuíno
+Da Judeia, isto é, onde estava João batizando, prestando honra ao Batista, para que não pareça diminuir o seu magistério enquanto ainda tem posição. Havendo de chamar também um discípulo para o seguir, quis sair para a Galileia, isto é, para a transmigração feita ou a revelação; para que, assim como ele progredia em sabedoria e idade e graça diante de Deus e dos homens, e assim como padeceu e ressuscitou, e assim entrou na sua glória; assim também mostrasse que os seus seguidores devem sair e progredir nas virtudes, e por meio das paixões transmigrar para as alegrias: por isso se segue: E encontrou Filipe, e Jesus lhe diz: Segue-me. Segue-o quem imita a sua humildade e paixão, para ser companheiro da ressurreição e da ascensão.
+
+@trecho Crisóstomo | hom. 19
+E vê que, antes que alguém aderisse a ele, a ninguém chamou: pois, se tivesse atraído alguém já sem que viesse espontaneamente, talvez recuassem: agora, porém, escolhendo por si mesmos seguir o Senhor, permaneceram firmes de resto. A Filipe, porém, chama, por lhe ser mais conhecido, porque fora criado na Galileia. Mas de onde seguiu Filipe a Cristo? André, de fato, ouvindo de João Batista, Pedro, porém, de André; este, porém, sem aprender nada de ninguém, só dizendo-lhe Cristo, Segue-me, logo foi persuadido. É conveniente, porém, que Filipe, ouvindo de João, seguisse a Cristo, ou também que a voz de Cristo tenha operado isto.
+
+@trecho Teofilato
+Não era, com efeito, simplesmente dita a todos a voz de Cristo; mas inflamava o íntimo dos fiéis ao seu amor: depois, porque no coração de Filipe havia o pensamento de Cristo, e nos livros de Moisés a leitura assídua, para esperar a Cristo, logo que o viu, creu. Talvez, porém, tenha aprendido algo de Cristo por André e Pedro, porque eram da mesma pátria; o que o evangelista parece insinuar por aquilo que acrescenta: Era, porém, Filipe de Betsaida, cidade de André e de Pedro.
+
+@trecho Crisóstomo | no lugar citado, não longe do início
+Cristo também daqui mostra o seu poder, porque de uma terra que não dá fruto algum, pois da Galileia não surge profeta, escolheu discípulos ilustres.
+
+@trecho Alcuíno
+Betsaida também se interpreta casa dos caçadores; com cujo nome de cidade cuidou o evangelista de mostrar quais eram então já em ânimo Filipe, Pedro e André, e quais haviam de ser em ofício, isto é, atentos a capturar almas para a vida.
+
+@trecho Crisóstomo | hom. 19
+Não só Filipe, porém, foi persuadido por Cristo, mas torna-se arauto para os outros: por isso se segue: Filipe encontrou Natanael, e lhe diz: Aquele de quem escreveu Moisés na Lei e os profetas, encontramos Jesus, filho de José, de Nazaré. Vê como tinha a mente solícita, e meditava continuamente as coisas de Moisés, e esperava a vinda de Cristo. E de fato que Cristo devia vir, sabia-o antes; mas que este era o Cristo, ignorava. Diz, porém: Aquele de quem escreveu Moisés e os profetas, tornando crível a sua pregação, e daí persuadindo o ouvinte de que estava atento à Lei e aos profetas, e examinando tudo com verdade, como também Cristo testemunhou. Se, porém, diz filho de José, não te perturbes: filho dele, com efeito, era julgado ser.
+
+@trecho Agostinho | tratado 7
+Aquele a quem, isto é, estava desposada a sua mãe: pois que foi concebido e nasceu sem que ela fosse tocada, bem o sabem pelo Evangelho todos os cristãos. Acrescenta, porém, também o lugar. De Nazaré.
+
+@trecho Teofilato
+Não porque nela tivesse nascido, mas fora criado. A sua geração, com efeito, era desconhecida de muitos; mas que fora criado em Nazaré era conhecido.
+
+@ligacao
+E Natanael lhe disse: De Nazaré pode haver algo de bom?
+
+@trecho Agostinho | como acima
+A voz seguinte de Filipe pode seguir ambas as pronúncias: seja que pronuncies assim, como confirmando: De Nazaré pode haver algo de bom: e aquele diga, Vem e vê: seja como duvidando, e interrogando o todo: De Nazaré pode haver algo de bom? Vem, e vê. Como, pois, quer se pronuncie daquele modo, quer deste, as palavras seguintes não repugnam, cabe a nós indagar o que antes entendamos nestas palavras. Natanael, com efeito, doutíssimo da Lei, ouvindo Filipe dizer, Encontramos Jesus, ouvido de Nazaré, ergueu-se em esperança, e disse: De Nazaré pode haver algo de bom. Estava, com efeito, perscrutando as Escrituras, e sabia, o que não facilmente os outros escribas e fariseus sabiam, que dali devia ser esperado o Salvador.
+
+@trecho Alcuíno
+Aquele que é singularmente santo, inocente, imaculado; do qual o profeta (Is 11): “Sairá uma vara da raiz de Jessé, e um Nazareno (isto é, flor) subirá da sua raiz.” Ou então, este versículo pode ser proferido com dúvida, de modo interrogativo.
+
+@trecho Crisóstomo | hom. 19
+Natanael, com efeito, tinha ouvido das Escrituras que de Belém devia vir Cristo, segundo aquilo de Mq 5: “E tu, Belém, terra de Judá, de ti sairá o chefe que reja o meu povo Israel.” Quando, pois, ouviu, De Nazaré, duvidou, não achando convir o anúncio de Filipe com a pregação profética. Os profetas, porém, chamam-no Nazareno pela criação e convivência. Considera, porém, a sua prudência e mansidão ao indagar: não disse, com efeito, Enganas-me, Filipe; mas interroga dizendo: De Nazaré pode haver algo de bom? Muito prudente, porém, era também Filipe; não, com efeito, interrogado se abate, mas demora-se em conduzir o homem a Cristo: por isso se segue: Filipe lhe diz: Vem e vê. Atrai-o, de fato, a Cristo, sabendo que de resto não contradiria, se provasse as palavras e a doutrina dele.

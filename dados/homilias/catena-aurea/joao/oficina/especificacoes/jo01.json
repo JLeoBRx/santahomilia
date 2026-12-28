@@ -843,12 +843,6 @@
   },
   {
    "bloco": "secao 19 trecho 12",
-   "latim": "in hom. (6 in Evang.).",
-   "traducao": "hom. 6 sobre os Evangelhos",
-   "nota": "como acima, «hom. N sobre os Evangelhos»."
-  },
-  {
-   "bloco": "secao 19 trecho 12",
    "latim": "Luc. «Ipse praecedet ante illum in spiritu et virtute Eliae:»",
    "traducao": "Lc: “Ele irá adiante dele no espírito e virtude de Elias:”",
    "nota": "a edição dá «Luc.» sem número (Lc 1,17); traduzi «Lc» sem número; «virtute» → «virtude» (Lc 1,17)."
@@ -1016,12 +1010,6 @@
    "nota": "«2 Corinth. 11» → «2Cor 11»; aspas «» → “”; «viro» → «esposo»."
   },
   {
-   "bloco": "secao 21 trecho 13",
-   "latim": "(homil 7 in Evang.).",
-   "traducao": "hom. 7 sobre os Evangelhos",
-   "nota": "«homil N in Evang.» → «hom. N sobre os Evangelhos» (como em s19)."
-  },
-  {
    "bloco": "secao 21 trecho 14",
    "latim": "Ausculta o Ari.",
    "traducao": "Escuta, ó Ário.",
@@ -1110,6 +1098,198 @@
    "latim": "(tract. 7 in Joan. non multum remote a princ.).",
    "traducao": "tratado 7 sobre João, não muito longe do início",
    "nota": "«non multum remote a princ.» fora das tabelas: «não muito longe do início»; registrado em G."
+  },
+  {
+   "bloco": "secao 23 trecho 2",
+   "latim": "(in hom. in vig. S. Andreae).",
+   "traducao": "hom. na vigília de santo André",
+   "nota": "«in hom. in vig. S. Andreae» fora das tabelas: «hom. na vigília de santo André» (como «in hom. (in princ. Joannis)» → «hom. sobre o início de João»); «S.» → «santo» minúscula; registrado em G."
+  },
+  {
+   "bloco": "secao 23 trecho 3",
+   "latim": "videretur ex studio quodam humano fieri quae fiebant",
+   "traducao": "pareceria que se fazia por algum empenho humano o que se fazia",
+   "nota": "«studio» → «empenho» (aqui o sentido é zelo); o glossário geral usa «esforço»; alternativa em G."
+  },
+  {
+   "bloco": "secao 23 trecho 6",
+   "latim": "propter suum lucrum et non facit sermonem suum deprecativum",
+   "traducao": "por causa do seu proveito e não faz o seu discurso deprecativo",
+   "nota": "a frase muda de sujeito sem pontuação (os discípulos seguem… e João não faz…); não corrigi; o Arquivo, o Vivès e o Tesseract não foram achados nesta frase; registrado em G."
+  },
+  {
+   "bloco": "secao 23 trecho 7",
+   "latim": "(tract. 7, non remote a princ.).",
+   "traducao": "tratado 7, não longe do início",
+   "nota": "«non remote a princ.» → «não longe do início» (como em s21)."
+  },
+  {
+   "bloco": "secao 23 trecho 8",
+   "latim": "(hom. 1 inter hiemales de sanctis).",
+   "traducao": "hom. 1 entre as de inverno, sobre os santos",
+   "nota": "«inter hiemales de sanctis» fora das tabelas; traduzi «entre as de inverno, sobre os santos»; registrado em G."
+  },
+  {
+   "bloco": "secao 23 trecho 10",
+   "latim": "(hom. in vig. S. Andreae Apost.).",
+   "traducao": "hom. na vigília de santo André Apóstolo",
+   "nota": "como acima; «Apost.» → «Apóstolo» (maiúscula do título)."
+  },
+  {
+   "bloco": "secao 24 evangelho",
+   "latim": "Rabbi (quod dicitur interpretatum magister) ubi habitas?",
+   "traducao": "Rabi (que se diz, traduzido, mestre), onde habitas?",
+   "nota": "«Rabbi» → «Rabi»; sem precedente em portugues/ da forma; «interpretatum» → «traduzido»; registrado em G."
+  },
+  {
+   "bloco": "secao 24 trecho 2",
+   "latim": "qui non solum secuti non sunt, sed et zelotype ad Christum dispositi erant",
+   "traducao": "que não só não o seguiram, mas também estavam dispostos com zelotipia para com Cristo",
+   "nota": "«zelotype» (advérbio grego) → «com zelotipia»; o Arquivo, o Vivès e o Tesseract trazem «zelotype»; sem precedente; registrado em G."
+  },
+  {
+   "bloco": "secao 24 trecho 3",
+   "latim": "(immed. ante illud, Erat autem Andreas).",
+   "traducao": "imediatamente antes do passo: Era, porém, André",
+   "nota": "«immed. ante» fora das tabelas: «imediatamente antes do»; «illud, X» → «do passo: X»; registrado em G."
+  },
+  {
+   "bloco": "secao 24 trecho 5",
+   "latim": "Forte autem non frustra post sextum testimonium desinit Joannes eos contestari, et Jesus secundum septimum dicit, Quid quaeritis?",
+   "traducao": "Talvez, porém, não em vão depois do sexto testemunho João deixe de os testemunhar, e Jesus, segundo o sétimo, diga: Que buscais?",
+   "nota": "«Forte» → «Talvez», com o subjuntivo que o «talvez» pede em português («deixe», «diga»), embora o latim traga o indicativo («desinit», «dicit»); alternativa em G."
+  },
+  {
+   "bloco": "secao 24 trecho 7",
+   "latim": "Congrua vero provectis ex Joannis testimonio prolatio depromens Christum doctorem",
+   "traducao": "Expressão conveniente, de fato, aos que progrediram pelo testemunho de João, apresentando Cristo como doutor",
+   "nota": "«prolatio» → «expressão»; frase sem verbo principal no latim; não acrescentei."
+  },
+  {
+   "bloco": "secao 24 trecho 8",
+   "latim": "unde quia videt bene petentes, libere eis sua referat arcana",
+   "traducao": "por isso, porque vê os que pedem bem, livremente lhes refira os seus arcanos",
+   "nota": "o subjuntivo «referat» fica «refira»; frase obscura; registrado em G."
+  },
+  {
+   "bloco": "secao 24 trecho 10",
+   "latim": "Qualiter ergo alibi (Matth. 8) ait: Filius hominis non habet ubi caput reclinet:» hic autem dicit",
+   "traducao": "Como, pois, diz em outro lugar (Mt 8): O Filho do homem não tem onde reclinar a cabeça:” aqui, porém, diz",
+   "nota": "a aspa de fecho solta do latim fica no mesmo lugar (“” em número igual); o Tesseract traz a aspa de fecho depois de «reclinet:»; o Arquivo e o Vivès não foram achados nesta frase; registrado em G."
+  },
+  {
+   "bloco": "secao 24 trecho 10",
+   "latim": "(Matth. 8)",
+   "traducao": "(Mt 8)",
+   "nota": "«Matth. 8» → «Mt 8» (Mt 8,20)."
+  },
+  {
+   "bloco": "secao 24 trecho 14",
+   "latim": "(tract. 7 in Joannem aliq. ante med.).",
+   "traducao": "tratado 7 sobre João, algo antes do meio",
+   "nota": "«aliq. ante med.» fora das tabelas: «algo antes do meio»; registrado em G."
+  },
+  {
+   "bloco": "secao 25 evangelho",
+   "latim": "Tu es Simon filius Joanna; tu vocaberis Cephas, quod interpretatur Petrus.",
+   "traducao": "Tu és Simão, filho de Joana; tu serás chamado Cefas, que se interpreta Pedro.",
+   "nota": "«Joanna» → «Joana» (forma do latim, na edição, e depois «Joanna gratia» no Alcuíno); «Cephas» → «Cefas»; sem precedente em portugues/; registrado em G."
+  },
+  {
+   "bloco": "secao 25 trecho 2",
+   "latim": "(in homil. 1 de sanct. temp. hiem.).",
+   "traducao": "hom. 1 sobre os santos, do tempo de inverno",
+   "nota": "«in homil. 1 de sanct. temp. hiem.» fora das tabelas; traduzi «hom. 1 sobre os santos, do tempo de inverno»; registrado em G."
+  },
+  {
+   "bloco": "secao 25 trecho 4",
+   "latim": "secundum quod in Psal. 44 dicitur: «Unxit te Deus Deus tuus oleo exultationis prae participibus tuis:»",
+   "traducao": "segundo o que se diz no Sl 44: “Ungiu-te Deus, o teu Deus, com óleo de exultação, mais que aos teus companheiros:”",
+   "nota": "«Psal. 44» → «Sl 44» (a edição; Sl 44,8 Vulgata); aspas «» → “”; «participibus» → «companheiros»."
+  },
+  {
+   "bloco": "secao 25 trecho 6",
+   "latim": "(hom. 1 temp. hiem. in vig. S. Andreae).",
+   "traducao": "hom. 1, do tempo de inverno, na vigília de santo André",
+   "nota": "«temp. hiem.» e «in vig. S. Andreae» fora das tabelas, como acima."
+  },
+  {
+   "bloco": "secao 25 trecho 6",
+   "latim": "de qua Apostolus ait, 1 Corinth. 10: «Petra autem erat Christus:»",
+   "traducao": "de que diz o Apóstolo, 1Cor 10: “A pedra, porém, era Cristo:”",
+   "nota": "«1 Corinth. 10» → «1Cor 10»; aspas «» → “”; «Petra» → «pedra» (minúscula, como a Vulgata em português); «Apostolus» → «o Apóstolo»."
+  },
+  {
+   "bloco": "secao 25 trecho 7",
+   "latim": "Petrus autem a Petra; Petra vero Ecclesia: ergo in Petri nomine figurata est Ecclesia",
+   "traducao": "Pedro, porém, vem de pedra; a Pedra, de fato, é a Igreja: portanto, no nome de Pedro foi figurada a Igreja",
+   "nota": "«Petra» (a rocha, Cristo/Igreja) → «pedra» na primeira, «Pedra» na segunda; alternativa em G."
+  },
+  {
+   "bloco": "secao 25 trecho 9",
+   "latim": "Matth. 16: «Tu es Petrus, et super hanc petram aedificabo Ecclesiam meam:». sed ubi commemoratur",
+   "traducao": "Mt 16: “Tu és Pedro, e sobre esta pedra edificarei a minha Igreja:”, mas quando se lembra",
+   "nota": "a edição traz «:». sed» (ponto antes de minúscula); pus vírgula, como manda a regra do ponto solto; aspas «» → “”; Arquivo, Vivès e Tesseract não foram achados nesta frase."
+  },
+  {
+   "bloco": "secao 25 trecho 10",
+   "latim": "Simon enim obediens interpretatur, Joanna gratia, Jona columba",
+   "traducao": "Simão, com efeito, interpreta-se obediente, Joana graça, Jonas pomba",
+   "nota": "«Jona» → «Jonas»; «interpretatur» → «interpreta-se»."
+  },
+  {
+   "bloco": "secao 26 evangelho",
+   "latim": "Erat autem Philippus a Bethsaida civitate Andreae et Petri",
+   "traducao": "Era, porém, Filipe de Betsaida, cidade de André e de Pedro",
+   "nota": "«Bethsaida» → «Betsaida»; sem precedente em portugues/; registrado em G."
+  },
+  {
+   "bloco": "secao 26 evangelho",
+   "latim": "Invenit Philippus Nathanael, et dicit ei: Quem scripsit Moyses in lege et Prophetae, invenimus Jesum filium Joseph, a Nazareth.",
+   "traducao": "Filipe encontrou Natanael, e lhe diz: Aquele de quem escreveu Moisés na Lei e os profetas, encontramos: Jesus, filho de José, de Nazaré.",
+   "nota": "«Nathanael» → «Natanael»; «Nazareth» → «Nazaré»; «Joseph» → «José»; «Quem scripsit Moyses … et Prophetae» → «Aquele de quem escreveu Moisés na Lei e os profetas»; sem precedente em portugues/ de «Natanael»; registrado em G."
+  },
+  {
+   "bloco": "secao 26 evangelho",
+   "latim": "Et dixit eis Nathanael: A. Nazareth potest aliquid boni esse?",
+   "traducao": "E Natanael lhes disse: De Nazaré pode haver algo de bom?",
+   "nota": "«eis» (plural) no Evangelho; a ligação traz «ei»; traduzi cada uma como está; o ponto depois de «A.» foi lido como pontuação solta e não traduzido; o Tesseract traz «A. Nazareth» nas duas passagens; Arquivo e Vivès não foram achados; registrado em G."
+  },
+  {
+   "bloco": "secao 26 trecho 2",
+   "latim": "idest in transmigrationem factam vel revelationem",
+   "traducao": "isto é, para a transmigração feita ou a revelação",
+   "nota": "«Galilaeam» → «Galileia» (etimologia: transmigração)."
+  },
+  {
+   "bloco": "secao 26 trecho 4",
+   "latim": "statim cum vidit, credidit. Forte autem ab Andrea et Petro de Christo aliquid didicit",
+   "traducao": "logo que o viu, creu. Talvez, porém, tenha aprendido algo de Cristo por André e Pedro",
+   "nota": "«Forte» → «Talvez»; pus o subjuntivo («tenha aprendido»), como a lição do «talvez»; o latim traz o indicativo «didicit»; alternativa em G."
+  },
+  {
+   "bloco": "secao 26 trecho 5",
+   "latim": "(ubi supra non procul a princ.).",
+   "traducao": "no lugar citado, não longe do início",
+   "nota": "«ubi supra» → «no lugar citado»; «non procul a princ.» → «não longe do início»."
+  },
+  {
+   "bloco": "secao 26 trecho 11",
+   "latim": "de quo Propheta (Isai. 11): «Exiet virga de radice Jesse, et Nazaraeus (idest flos) de radice ejus ascendet.»",
+   "traducao": "do qual o profeta (Is 11): “Sairá uma vara da raiz de Jessé, e um Nazareno (isto é, flor) subirá da sua raiz.”",
+   "nota": "«Isai. 11» → «Is 11»; aspas «» → “”; parênteses (2 abrem, 2 fecham) mantidos; «Nazaraeus» → «Nazareno»; «Jesse» → «Jessé»."
+  },
+  {
+   "bloco": "secao 26 trecho 12",
+   "latim": "secundum illud Mich. 5: «Et tu Bethlehem terra Juda, ex te exiet dux qui regat populum meum Israel.»",
+   "traducao": "segundo aquilo de Mq 5: “E tu, Belém, terra de Judá, de ti sairá o chefe que reja o meu povo Israel.”",
+   "nota": "«Mich. 5» → «Mq 5»; aspas «» → “”; «Bethlehem» → «Belém»."
+  },
+  {
+   "bloco": "secao 26 trecho 12",
+   "latim": "Chrysostomus | (hem. 19).",
+   "traducao": "hom. 19",
+   "nota": "D5: «hem.» → «hom.» na indicação; traduzi a forma lida, «hom. 19»."
   }
  ],
  "erros_de_parma": [
@@ -1288,11 +1468,21 @@
    "le": "medio",
    "traducao": "No tempo intermediário, porém",
    "nota": "Parma imprime «In medie vero tempore»; a leitura é «medio» (D5)."
+  },
+  {
+   "chave": "l295:883:511",
+   "bloco": null,
+   "parma": "hem.",
+   "le": "hom.",
+   "traducao": "hom. 19",
+   "nota": "Parma imprime «hem. 19» na indicação; a leitura é «hom. 19» (D5)."
   }
  ],
  "exames": {
   "secao 3 trecho 6: algarismos": "Parma imprime «Tit. 21»; a tradução lê «Tt 2» (D5, erro l273:1670:3173 registrado nesta especificação). Os outros algarismos (9, 1) estão iguais.",
   "secao 7 trecho 2: algarismos": "O latim traz «192» e a tradução «103»: é o erro D5 l275:1475:2205 («Psalmo 192» lido «103»); a diferença é a leitura registrada, não omissão.",
-  "secao 18 trecho 10: algarismos": "O latim traz «2 ad Tim. 6» e a tradução «1Tm 6»: é o erro D5 l284:2436:3613 (leitura «1 ad Tim.»); a diferença é a leitura registrada, não omissão."
+  "secao 18 trecho 10: algarismos": "O latim traz «2 ad Tim. 6» e a tradução «1Tm 6»: é o erro D5 l284:2436:3613 (leitura «1 ad Tim.»); a diferença é a leitura registrada, não omissão.",
+  "secao 24 trecho 9: razao": "Latim: «Vel per hoc quod dicit. Venite, ad actionem invitat; per hoc autem quod dicit, Videte, ad contemplationem.» (17 palavras); português: «Ou então, pelo que diz, Vinde, convida à ação; pelo que diz, Vede, à contemplação.» (15 palavras). A diferença vem de «per hoc quod» → «pelo que» e de «autem» omitido junto com a repetição de «per hoc»; nenhum membro da frase ficou sem tradução.",
+  "secao 26 trecho 2: fórmula": "Latim: «unde sequitur: Et invenit Philippum…» e «Sequitur qui imitatur humilitatem…»; a primeira é a fórmula de ligação («por isso se segue»); na segunda «Sequitur» é verbo com sujeito («qui imitatur»), traduzido «Segue-o quem imita»; por isso há uma só fórmula «segue-se» na tradução."
  }
 }
