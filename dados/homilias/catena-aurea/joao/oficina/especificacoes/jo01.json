@@ -520,7 +520,7 @@
   {
    "bloco": "secao 14 trecho 6",
    "latim": "Ad te omnis caro veniet:» Psalm. 61: item ad Rom. 1, quod «ex operibus legis non justificabitur omnis caro:»",
-   "traducao": "A ti virá toda carne:” Sl 61: e também Rm 1, que “pelas obras da lei não será justificada toda carne:”",
+   "traducao": "A ti virá toda carne:” Sl 61: e também Rm 1, que “pelas obras da Lei não será justificada toda carne:”",
    "nota": "duas citações com aspas «» → “” (4 aspas, como no latim); «justificabitur omnis caro» → «será justificada toda carne»."
   },
   {
@@ -546,6 +546,234 @@
    "latim": "natum non nostri corporis atque animae hominem. cum nos Verbum",
    "traducao": "nasceu não homem do nosso corpo e alma, quando nós pregamos que o Verbo",
    "nota": "ponto de Parma antes de «cum» minúsculo: entra a vírgula que a frase pede (6.4 de INSTRUCOES). O Arquivo e o Vivès não foram pesquisados."
+  },
+  {
+   "bloco": "secao 15 trecho 3",
+   "latim": "Cherubim et Seraphim",
+   "traducao": "Querubins e Serafins",
+   "nota": "formas indeclináveis do latim → «Querubins e Serafins» (plural); sem precedente em portugues/."
+  },
+  {
+   "bloco": "secao 15 trecho 4",
+   "latim": "(lib. 28 Moral. cap. 4, vel in nov. exemp. cap. 6).",
+   "traducao": "liv. 28 dos Morais, cap. 4, ou nos novos exemplares, cap. 6",
+   "nota": "«lib.» → «liv.»; «Moral.» → «Morais»; «vel in nov. exemp.» fora das tabelas: «ou nos novos exemplares»; registrado em G."
+  },
+  {
+   "bloco": "secao 15 trecho 4",
+   "latim": "sicut et quasi aliquando non pro similitudine ponitur",
+   "traducao": "o assim como e o como às vezes não se põem por semelhança",
+   "nota": "«sicut et quasi» são palavras citadas; sem aspas na edição, traduzidas «o assim como e o como», e o verbo no plural."
+  },
+  {
+   "bloco": "secao 15 trecho 5",
+   "latim": "et Paraclytus super ipsum advenit",
+   "traducao": "e o Paráclito veio sobre ele",
+   "nota": "«Paraclytus» → «Paráclito»; sem precedente em portugues/."
+  },
+  {
+   "bloco": "secao 15 trecho 6",
+   "latim": "septiformis operatio",
+   "traducao": "operação setiforme",
+   "nota": "«septiformis» → «setiforme»; sem precedente em portugues/."
+  },
+  {
+   "bloco": "secao 15 trecho 7",
+   "latim": "Psal. 44: «Diffusa est gratia in labiis tuis:»",
+   "traducao": "Sl 44: “Derramou-se a graça nos teus lábios:”",
+   "nota": "numeração da Vulgata (Sl 44,3); não conferido na Bíblia."
+  },
+  {
+   "bloco": "secao 16 trecho 2",
+   "latim": "hic autem altiorem et recentiorem testem inducit",
+   "traducao": "este, porém, apresenta uma testemunha mais elevada e mais recente",
+   "nota": "«testem» (acusativo de «testis») → «uma testemunha»; no latim gênero masculino, traduzi no feminino do português."
+  },
+  {
+   "bloco": "secao 16 trecho 2",
+   "latim": "Sequitur, Et clamat; idest, cum propalatione, cum libertate",
+   "traducao": "Segue-se, E clama; isto é, com divulgação, com liberdade",
+   "nota": "«Sequitur» → «Segue-se»; «idest» → «isto é»; «propalatione» → «divulgação» (sem precedente em portugues/)."
+  },
+  {
+   "bloco": "secao 16 trecho 2",
+   "latim": "mente jam praedetenta ab aliis",
+   "traducao": "estando a mente dos homens já preocupada com as outras coisas",
+   "nota": "«praedetenta» → «preocupada» (ocupada de antemão); ablativo absoluto com «hominum mente»."
+  },
+  {
+   "bloco": "secao 16 trecho 3",
+   "latim": "nativitatis sex enim mensibus prior Christo Joannes erat",
+   "traducao": "nascimento; com efeito, João era seis meses anterior a Cristo",
+   "nota": "falta pontuação entre «nativitatis» e «sex enim»; traduzi com ponto e vírgula (mantendo a ordem e acrescentando só o sinal); Vivès e Tesseract não foram pesquisados nesta frase."
+  },
+  {
+   "bloco": "secao 17 trecho 1",
+   "latim": "(in Joan. super illud, Hoc est testimonium Joannis).",
+   "traducao": "sobre João, sobre o passo: Este é o testemunho de João",
+   "nota": "«in Joan.» → «sobre João» e «super illud, X» → «sobre o passo: X», juntas; forma fora das tabelas; registrado em G."
+  },
+  {
+   "bloco": "secao 17 trecho 1",
+   "latim": "Ille enarravit credentes in persona joannis Apostoli recitari",
+   "traducao": "Aquele narrou que os que creem são recitados na pessoa de João Apóstolo",
+   "nota": "a frase é obscura; nenhuma testemunha foi achada com ela; traduzi sem acrescentar e deixei a pergunta em G. «joannis» com minúscula em Parma → «João»."
+  },
+  {
+   "bloco": "secao 17 trecho 1",
+   "latim": "conjecto priorem me fore",
+   "traducao": "conjecturo que há de ser primeiro que eu",
+   "nota": "«priorem me fore»: li «me» como complemento de comparação, como em «prior me erat» do Evangelho; o sujeito do infinitivo não está no latim; Vivès e Tesseract trazem a mesma forma."
+  },
+  {
+   "bloco": "secao 17 trecho 1",
+   "latim": "infra 14: Ego sum veritas",
+   "traducao": "abaixo em 14: Eu sou a verdade",
+   "nota": "«infra 14» → «abaixo em 14» (Jo 14,6); não conferido na Bíblia."
+  },
+  {
+   "bloco": "secao 17 trecho 4",
+   "latim": "Quia lux per Moysen data est, gratia et veritas per Jesum Christum facta est",
+   "traducao": "Porque a Lei foi dada por Moisés, a graça e a verdade foram feitas por Jesus Cristo",
+   "nota": "D5: «lux» → «lex»; traduzi a forma lida, «a Lei»."
+  },
+  {
+   "bloco": "secao 17 trecho 4",
+   "latim": "et huic addit: Data est: quod ministrantis erat; huic autem, Facta est",
+   "traducao": "e a esta acrescenta: Foi dada: o que era de quem ministra; a esta, porém, Foi feita",
+   "nota": "«huic … huic» repetidos no latim: o primeiro refere-se à Lei, o segundo à graça e à verdade; traduzi com «a esta» nos dois e a pergunta fica em G."
+  },
+  {
+   "bloco": "secao 18 trecho 2",
+   "latim": "nam ille quidem famulus existens",
+   "traducao": "aquele, com efeito, sendo servo",
+   "nota": "«quidem» → «com efeito» (por ser a primeira oração de dois membros; glossário do «de fato» é para a forma «quidem»; aqui «nam … quidem» já traz «pois», e traduzi «com efeito»)."
+  },
+  {
+   "bloco": "secao 18 trecho 3",
+   "latim": "Gen. 32: «Vidi Dominum facie ad faciem:»",
+   "traducao": "Gn 32: “Vi o Senhor face a face:”",
+   "nota": "«Gen. 32» → «Gn 32»; aspas «» → “”; não conferido na Bíblia."
+  },
+  {
+   "bloco": "secao 18 trecho 3",
+   "latim": "Exod. 32: «quia loquebatur cum Deo facie ad faciem:»",
+   "traducao": "Ex 32: “que falava com Deus face a face:”",
+   "nota": "«Exod. 32» → «Ex 32» (a edição dá 32; não corrigi); aspas «» → “”."
+  },
+  {
+   "bloco": "secao 18 trecho 3",
+   "latim": "«Vidi Dominum sabaoth sedentem in throno?»",
+   "traducao": "“Vi o Senhor Sabaot sentado no trono?”",
+   "nota": "«sabaoth» → «Sabaot» (precedente: «Senhor Sabaot» em Marcos); aspas «» → “” com a interrogação dentro."
+  },
+  {
+   "bloco": "secao 18 trecho 4",
+   "latim": "Exod. 33: «Ostende mihi temetipsum manifeste, ut videam te.»",
+   "traducao": "Ex 33: “Mostra-me a ti mesmo manifestamente, para que te veja.”",
+   "nota": "«Exod. 33» → «Ex 33»; a citação não é a literal da Vulgata; não conferido."
+  },
+  {
+   "bloco": "secao 18 trecho 4",
+   "latim": "per incircumscriptae naturae suae claritatem",
+   "traducao": "pela claridade da sua natureza incircunscrita",
+   "nota": "«incircumscriptae» → «incircunscrita»; sem precedente em portugues/."
+  },
+  {
+   "bloco": "secao 18 trecho 5",
+   "latim": "simplex enim quaedam est et infigurabilis",
+   "traducao": "é, com efeito, simples e sem figura",
+   "nota": "«infigurabilis» → «sem figura»."
+  },
+  {
+   "bloco": "secao 18 trecho 5",
+   "latim": "Oseae 12: «Ego visionem multiplicavi eis, et in manibus Prophetarum assimilatus sum:»",
+   "traducao": "Os 12: “Eu multipliquei visões para eles, e fui assemelhado nas mãos dos profetas:”",
+   "nota": "«Oseae 12» → «Os 12»; aspas «» → “”; «Prophetarum» → «profetas»."
+  },
+  {
+   "bloco": "secao 18 trecho 6",
+   "latim": "Matth. 5: «Beati mundo corde, quoniam ipsi Deum videbunt:»",
+   "traducao": "Mt 5: “Bem-aventurados os puros de coração, porque eles verão a Deus:”",
+   "nota": "«Matth. 5» → «Mt 5»; «mundo corde» → «os puros de coração»."
+  },
+  {
+   "bloco": "secao 18 trecho 6",
+   "latim": "1 Joan. 3: «Cum apparuerit, similes ei erimus, quoniam videbimus eum sicuti est:»",
+   "traducao": "1Jo 3: “Quando aparecer, seremos semelhantes a ele, porque o veremos como ele é:”",
+   "nota": "«1 Joan. 3» → «1Jo 3»; aspas «» → “”."
+  },
+  {
+   "bloco": "secao 18 trecho 6",
+   "latim": "«Ipsi enim Deum videbunt,» dictum est, non viderunt; et non vidimus, sed «videbimus eum sicuti est:»",
+   "traducao": "“Eles, com efeito, verão a Deus,” foi dito, não viram; e não vimos, mas “o veremos como ele é:”",
+   "nota": "duas citações com aspas «» → “” (4 aspas, como no latim)."
+  },
+  {
+   "bloco": "secao 18 trecho 7",
+   "latim": "18 Moral. (cap. 38 al. 28).",
+   "traducao": "18 dos Morais (cap. 38 ou 28)",
+   "nota": "«al.» (alias) fora das tabelas: «ou»; registrado em G."
+  },
+  {
+   "bloco": "secao 18 trecho 8",
+   "latim": "2 Corinth. 12",
+   "traducao": "2Cor 12",
+   "nota": "«2 Corinth. 12» → «2Cor 12»; não conferido."
+  },
+  {
+   "bloco": "secao 18 trecho 10",
+   "latim": "2 ad Tim. 6: «Quam nemo, inquit, hominum vidit, sed nec videre potest:»",
+   "traducao": "1Tm 6: “A quem nenhum dos homens, diz, viu, nem pode ver:”",
+   "nota": "D5: «2» → «1 ad Tim.» e «Quam» → «Quem»; traduzi as formas lidas: «1Tm 6» e «A quem»."
+  },
+  {
+   "bloco": "secao 18 trecho 10",
+   "latim": "Matth. 18: «Angeli eorum semper vident faciem Patris mei:»",
+   "traducao": "Mt 18: “Os seus anjos veem sempre a face do meu Pai:”",
+   "nota": "«Matth. 18» → «Mt 18»; «Angeli» → «anjos»."
+  },
+  {
+   "bloco": "secao 18 trecho 10",
+   "latim": "ut scilicet Angelos Deum videre credamus",
+   "traducao": "isto é, que creiamos que os anjos veem a Deus",
+   "nota": "«ut scilicet» → «isto é»; «quem nemo vidit unquam, scilicet hominum» → «isto é, dos homens» (as duas por «isto é»)."
+  },
+  {
+   "bloco": "secao 18 trecho 12",
+   "latim": "«Gloria vero in excelsis Deo» non solum cantantes; sed «et in terra pax hominibus bonae voluntatis:» Luc. 2.",
+   "traducao": "“Glória, porém, a Deus nas alturas” cantando, de fato, não só; mas “e na terra paz aos homens de boa vontade:” Lc 2.",
+   "nota": "duas citações com aspas «» → “” (4 aspas); «vero» dentro da primeira citação fica como Parma o dá («Glória, porém, a Deus nas alturas»); «cantantes» → «cantando»."
+  },
+  {
+   "bloco": "secao 18 trecho 12",
+   "latim": "mysticam sanctimonii melodiam audies",
+   "traducao": "ouvirás a melodia mística da santidade",
+   "nota": "«sanctimonii» → «santidade» (a forma latina não está em portugues/)."
+  },
+  {
+   "bloco": "secao 18 trecho 14",
+   "latim": "Quod enim creabilis est naturae, qualiter poterit videre quod increabile est",
+   "traducao": "O que é de natureza criável, como poderá ver o que é incriável",
+   "nota": "«creabilis» → «criável»; «increabile» → «incriável»; sem precedente em portugues/."
+  },
+  {
+   "bloco": "secao 18 trecho 15",
+   "latim": "nisi proprietatis virtus per exceptionis significantiam adderetur",
+   "traducao": "se a força da propriedade não fosse acrescentada pela significação da exceção",
+   "nota": "«virtus» → «força» (sentido de eficácia); alternativa «virtude»; registrado em G."
+  },
+  {
+   "bloco": "secao 18 trecho 16",
+   "latim": "nequaquam dicas, quoniam etsi plus omnibus novit Patrem, sed non quantus est novit eum",
+   "traducao": "de modo algum digas que, embora conheça o Pai mais que todos, mas não o conhece quão grande é",
+   "nota": "o «sed» depois de «etsi» fica em «mas», sem completar; registrado em G."
+  },
+  {
+   "bloco": "secao 18 trecho 18",
+   "latim": "quid ergo plus didicimus a Filio in finibus paternalibus existente?",
+   "traducao": "que mais, pois, aprendemos do Filho que existe nos seios paternos?",
+   "nota": "D5: «finibus» → «sinibus» (o seio paterno); traduzi a forma lida."
   }
  ],
  "erros_de_parma": [
@@ -620,10 +848,43 @@
    "le": "mundus",
    "traducao": "embora o mundo não o tenha conhecido",
    "nota": "Parma imprime «mundum»; a leitura é «mundus» (D5)."
+  },
+  {
+   "chave": "l284:1238:632",
+   "bloco": "secao 17 trecho 4",
+   "parma": "lux",
+   "le": "lex",
+   "traducao": "a Lei foi dada por Moisés, a graça e a verdade foram feitas por Jesus Cristo",
+   "nota": "Parma imprime «lux per Moysen data est»; a leitura é «lex» (D5)."
+  },
+  {
+   "chave": "l284:2436:3613",
+   "bloco": "secao 18 trecho 10",
+   "parma": "2",
+   "le": "1 ad Tim.",
+   "traducao": "1Tm 6: “A quem nenhum dos homens",
+   "nota": "Parma imprime «2 ad Tim. 6»; a leitura é «1 ad Tim. 6» (D5)."
+  },
+  {
+   "chave": "l284:1613:3674",
+   "bloco": "secao 18 trecho 10",
+   "parma": "Quam",
+   "le": "Quem",
+   "traducao": "A quem nenhum dos homens",
+   "nota": "Parma imprime «Quam»; a leitura é «Quem» (D5)."
+  },
+  {
+   "chave": "l285:812:3563",
+   "bloco": "secao 18 trecho 18",
+   "parma": "finibus",
+   "le": "sinibus",
+   "traducao": "nos seios paternos",
+   "nota": "Parma imprime «finibus»; a leitura é «sinibus» (D5)."
   }
  ],
  "exames": {
   "secao 3 trecho 6: algarismos": "Parma imprime «Tit. 21»; a tradução lê «Tt 2» (D5, erro l273:1670:3173 registrado nesta especificação). Os outros algarismos (9, 1) estão iguais.",
-  "secao 7 trecho 2: algarismos": "O latim traz «192» e a tradução «103»: é o erro D5 l275:1475:2205 («Psalmo 192» lido «103»); a diferença é a leitura registrada, não omissão."
+  "secao 7 trecho 2: algarismos": "O latim traz «192» e a tradução «103»: é o erro D5 l275:1475:2205 («Psalmo 192» lido «103»); a diferença é a leitura registrada, não omissão.",
+  "secao 18 trecho 10: algarismos": "O latim traz «2 ad Tim. 6» e a tradução «1Tm 6»: é o erro D5 l284:2436:3613 (leitura «1 ad Tim.»); a diferença é a leitura registrada, não omissão."
  }
 }

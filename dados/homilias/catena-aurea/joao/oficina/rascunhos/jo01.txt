@@ -3,7 +3,7 @@
 @original latim/jo01.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-01, piloto, 2026-12-27); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo01.json
-@parcial secoes 1-14
+@parcial secoes 1-18
 
 @secao 1 | Vulgata Jo 1,1-1 | atual Jo 1,1-1 | Parma p. 258 (Evangelho), p. 259–261 (comentário)
 @evangelho
@@ -441,7 +441,7 @@ Visto que também cremos que a alma incorpórea se une ao corpo, para que destes
 Apolinário de Laodiceia, porém, estabeleceu nesta palavra uma heresia: dizia, com efeito, que Cristo não teve alma racional, mas somente carne; tendo a divindade em lugar da alma, que dirige e governa o corpo.
 
 @trecho Agostinho | Contra o sermão dos arianos (cap. 9)
-Se, porém, se perturbam com o que está escrito, que o Verbo se fez carne, e ali não se nomeia a alma; entendam a carne posta pelo homem, o todo pela parte, ao modo de linguagem figurada, como está: “A ti virá toda carne:” Sl 61: e também Rm 1, que “pelas obras da lei não será justificada toda carne:” o que mais claramente em outro lugar (Gl 2) se diz: “Não será justificado o homem pelas obras da lei.” Assim, pois, foi dito, O Verbo se fez carne; como se dissesse: O Verbo se fez homem.
+Se, porém, se perturbam com o que está escrito, que o Verbo se fez carne, e ali não se nomeia a alma; entendam a carne posta pelo homem, o todo pela parte, ao modo de linguagem figurada, como está: “A ti virá toda carne:” Sl 61: e também Rm 1, que “pelas obras da Lei não será justificada toda carne:” o que mais claramente em outro lugar (Gl 2) se diz: “Não será justificado o homem pelas obras da Lei.” Assim, pois, foi dito, O Verbo se fez carne; como se dissesse: O Verbo se fez homem.
 
 @trecho Teofilato | no lugar citado
 O evangelista, querendo mostrar a inenarrável condescendência de Deus, menciona a carne, para que admiremos a sua misericórdia, porque por causa da nossa salvação assumiu o que é totalmente remoto e distante da sua natureza, isto é, a carne: a alma, com efeito, tem alguma proximidade com Deus. Se, porém, o Verbo se encarnou, e não assumiu a alma humana; seguir-se-ia que as nossas almas ainda não estariam curadas: pois o que não assumiu, não santificou. E que escárnio é, tendo a alma pecado primeiro, que tenha santificado a carne assumindo-a, e deixado enfermo o que é mais principal? Por este dito é subvertido Nestório, que dizia que não o próprio Deus Verbo se fez homem, concebido do sagrado sangue da Virgem; mas a Virgem deu à luz um homem que era dotado da aparência de toda virtude, e a este estava unido o Verbo de Deus: e daí afirmava dois filhos: um nascido da Virgem, isto é, o homem; outro de Deus, isto é, o Filho de Deus unido àquele homem segundo a relação da graça e do amor. Contra ele o evangelista disse que o próprio Verbo se fez homem; não que o Verbo, achando um homem virtuoso, o tenha unido a si.
@@ -460,3 +460,143 @@ Para que, porém, do que foi dito, O Verbo se fez carne, não suspeites inconven
 
 @trecho Alcuíno
 Ou então, habitou em nós; isto é, viveu entre os homens.
+
+@secao 15 | Vulgata Jo 1,14-14 | atual Jo 1,14-14 | Parma p. 258 (Evangelho), p. 270 (comentário)
+
+@evangelho
+E vimos a sua glória, glória como do Unigênito da parte do Pai, cheio de graça e de verdade.
+
+@trecho Crisóstomo | hom. 11
+Tendo dito que nos tornamos filhos de Deus, e não de outro modo senão pelo fato de que o Verbo se fez carne; de novo diz outro proveito dele: E vimos a sua glória: a qual certamente não teríamos visto, se por meio do consórcio da humanidade não tivesse sido visto por nós. Se, com efeito, não suportaram ver o rosto glorificado de Moisés, mas foi preciso um véu; como poderíamos nós, de barro e terrenos, suportar a divindade nua, inacessível mesmo às próprias virtudes superiores?
+
+@trecho Agostinho | tratado 2
+Ou de outro modo. Porque o Verbo se fez carne, e habitou em nós, por este nascimento fez um colírio, com que fossem limpos os olhos do nosso coração, para que possamos ver a sua majestade por meio da sua humanidade; e por isso se diz: E vimos a sua glória. A sua glória ninguém poderia ver, se não fosse sanado pela humildade da carne. Tinha caído, com efeito, no homem, como pó no olho, da terra: este olho estava ferido, e para lá é enviada a terra para que seja sanado: a carne te cegara, a carne te sana. Carnal, com efeito, se fizera a alma, consentindo nos afetos carnais; daí fora cegado o olho do coração: o médico te fez um colírio, porque assim veio para extinguir da carne os vícios da carne. O Verbo, com efeito, se fez carne, para que possas dizer: Vimos a sua glória.
+
+@trecho Crisóstomo | hom. 11
+Acrescenta, porém, Como do Unigênito da parte do Pai: porque muitos dos profetas foram glorificados, como Moisés, Eliseu e muitos outros que mostraram milagres; mas também os anjos, aparecendo aos homens, e manifestando a luz fulgurante da sua própria natureza, mas também os Querubins e Serafins com grande glória foram vistos pelo profeta. Afastando-nos de todos estes, o evangelista, e elevando a mente acima de toda natureza e da claridade dos nossos conservos, conduz-nos ao próprio cume; como se dissesse: Não é como a de um profeta ou de outro homem, ou de um anjo ou arcanjo, ou de alguma das virtudes superiores, a glória que vimos; mas como do próprio soberano, do próprio rei, do próprio Filho natural unigênito.
+
+@trecho Gregório | liv. 28 dos Morais, cap. 4, ou nos novos exemplares, cap. 6
+Na sagrada eloquência, com efeito, o assim como e o como às vezes não se põem por semelhança, mas por verdade: por isso também aquilo, Como do Unigênito da parte do Pai.
+
+@trecho Crisóstomo | hom. 11
+Como se dissesse. Vimos a glória tal qual convinha, e é conveniente ter o Filho unigênito e natural. O costume de muitos, vendo um rei muito ornado, é que, ao narrá-lo a outros, não podendo representar toda a claridade, acrescentam isto: Que é preciso dizer muito? Ia como rei. Assim também João diz: Vimos a sua glória, glória como do Unigênito da parte do Pai. Os anjos, com efeito, aparecendo, faziam tudo como servos e tendo Senhor; ele, porém, como Senhor, aparecendo com humilde forma. Mas também as criaturas reconheceram o Senhor: a estrela chamando os magos, os anjos os pastores, a criança exultando no útero; mas também o Pai deu testemunho dos céus, e o Paráclito veio sobre ele; mas também a própria natureza das coisas clamou mais claramente que toda trombeta, que o rei dos céus chegara: com efeito, os demônios fugiam, as espécies de enfermidade eram dissolvidas, os sepulcros deixavam ir os mortos, e conduzia as almas da malícia ao cume da virtude. Que, pois, alguém diria da filosofia dos preceitos, da virtude das leis celestes, da boa ordenação da urbanidade angélica?
+
+@trecho Orígenes | hom. 2 sobre diversos lugares
+Do que se segue, porém, Cheio de graça e de verdade, há duplo entendimento. Pode, com efeito, ser tomado da humanidade e divindade do Verbo encarnado; de modo que a plenitude da graça se refira à humanidade; segundo a qual Cristo é cabeça da Igreja e primogênito de toda criatura: porque o máximo e principal exemplo da graça, pela qual, sem nenhum mérito precedente, o homem é feito Deus, nele foi manifestado primordialmente. Pode também a plenitude da graça de Cristo ser entendida do Espírito Santo, cuja operação setiforme encheu a humanidade de Cristo. A plenitude da verdade, porém, refere-se à divindade (Tomo 2 sobre João). Se, porém, preferes entender a plenitude da graça e da verdade do novo testamento; não sem propriedade se pronunciava que a plenitude da graça do novo testamento foi dada por Cristo, e a verdade dos símbolos legais foi nele cumprida.
+
+@trecho Teofilato | neste lugar
+Ou então, cheio de graça, enquanto a sua palavra era graciosa, dizendo Davi no Sl 44: “Derramou-se a graça nos teus lábios:” e de verdade, segundo o que Moisés e os profetas falavam ou operavam em figura, Cristo, porém, com verdade.
+
+@secao 16 | Vulgata Jo 1,15-15 | atual Jo 1,15-15 | Parma p. 258 (Evangelho), p. 270–271 (comentário)
+
+@evangelho
+João dá testemunho dele, e clama dizendo: Este era aquele de quem eu disse: O que vem depois de mim, foi feito antes de mim, porque era primeiro que eu.
+
+@trecho Alcuíno
+Dissera acima que o homem foi enviado para dar testemunho; aqui determina o seu testemunho, que o Precursor pronunciou manifestamente: por isso se diz: João dá testemunho dele.
+
+@trecho Crisóstomo | hom. 13
+Ou de outro modo isto acrescenta; como se dissesse: Não julgueis que nós, que estivemos com ele muito tempo e participamos da sua mesa, o testemunhamos por causa da graça; porque João, que antes não o tinha visto, nem com ele convivera, lhe dava testemunho. Muitas vezes, porém, o evangelista repete o testemunho dele, porque os judeus tinham grande admiração deste homem. E os outros evangelistas, de fato, mencionam os antigos profetas, dizendo: “Isto foi feito para que se cumprisse o que foi dito pelo profeta:” este, porém, apresenta uma testemunha mais elevada e mais recente, não pretendendo tornar digno de fé o soberano por meio do servo, mas condescendendo com a fraqueza dos ouvintes. Assim como, com efeito, se não tivesse assumido a forma de servo, não teria sido tão facilmente acessível; assim, se não tivesse despertado previamente o ouvido dos conservos com voz de servo, de modo algum muitos dos judeus teriam aceitado a palavra de Cristo. Segue-se, E clama; isto é, com divulgação, com liberdade, sem reserva prega tudo. Não disse, porém, desde o princípio, que este é o Filho de Deus unigênito natural; mas clama dizendo: Este era aquele de quem eu disse: O que vem depois de mim, foi feito antes de mim, porque era primeiro que eu. Assim como, com efeito, as mães das aves não ensinam logo aos seus filhotes o voo; mas primeiro os levam para fora do ninho, depois, porém, lhes propõem outro voo muito mais veloz; assim também João não levou logo os judeus às alturas, mas por ora ensinou-os a voar um pouco da terra, dizendo que Cristo era melhor que ele; o que por ora não era pouco. E vê como sabiamente apresenta o testemunho: não só mostra Cristo aparecendo; mas antes de ele ter aparecido o prega: o que se significa naquilo que diz: Este era aquele de quem eu disse. Fez isto, porém, para que Cristo fosse facilmente acessível, estando a mente dos homens já preocupada com as outras coisas que dele se tinham dito, e a humildade do aspecto em nada prejudicasse. Assim, com efeito, Cristo usava a forma humilde e comum a todos, que, se ao mesmo tempo ouvissem estas palavras dele, e o considerassem, teriam zombado do testemunho de João.
+
+@trecho Teofilato
+Diz, porém, O que vem depois de mim, isto é, segundo os tempos do nascimento; com efeito, João era seis meses anterior a Cristo segundo a humanidade.
+
+@trecho Crisóstomo | hom. 13
+Ou então, isto não o diz daquela geração que é de Maria: com efeito, Cristo já tinha nascido quando isto era dito por João; mas da vinda dele à pregação. Diz, porém: Foi feito antes de mim; isto é, é mais claro e mais honrado; como se dissesse: Não porque vim primeiro a pregar, por isso julgueis que eu seja maior que ele
+
+@trecho Teofilato | sobre: Foi feito antes de mim
+Os arianos, porém, expõem esta leitura assim, querendo mostrar que o Filho de Deus não é gerado pelo Pai: mas feito, como uma outra criatura.
+
+@trecho Agostinho | tratado 3
+Não se entende, pois, Foi feito antes de eu ser feito; mas foi posto adiante de mim.
+
+@trecho Crisóstomo | hom. 13
+Se, porém, o que se diz, Foi feito antes de mim, se entendesse da produção ao ser, seria supérfluo o que se acrescenta, Porque era primeiro que eu. Quem, com efeito, é tão insensato que ignore que, desde que foi feito antes dele, era primeiro que ele? De outro modo, ao contrário, convinha dizer, a saber, Era primeiro que eu, porque foi feito antes. Logo, o que diz, Foi feito antes de mim, entende-se da honra: com efeito, o que havia de ser, diz como feito, porque era costume dos antigos profetas falar das coisas futuras como já passadas.
+
+@secao 17 | Vulgata Jo 1,16-17 | atual Jo 1,16-17 | Parma p. 258 (Evangelho), p. 271–272 (comentário)
+
+@evangelho
+E da sua plenitude todos nós recebemos, e graça por graça: porque a Lei foi dada por Moisés; a graça e a verdade foram feitas por Jesus Cristo.
+
+@trecho Orígenes | sobre João, sobre o passo: Este é o testemunho de João
+Este discurso foi proferido na pessoa do Batista que testemunha de Cristo; o que engana a muitos, daqui até ali. Aquele narrou que os que creem são recitados na pessoa de João Apóstolo. Inconsequente, porém, é julgar que subitamente e como que fora de tempo se interrompe o discurso do Batista pela palavra de um discípulo; e a quem sabe perceber a conexão das coisas ditas, a série do dito consta à vista. Dissera, com efeito, por isto: Foi feito antes de mim, porque era primeiro que eu. Disto, porém, conjecturo que há de ser primeiro que eu, porque da sua plenitude eu, de fato, e antes de mim os profetas, recebemos a graça segunda pela primeira. Chegaram, com efeito, também aqueles, depois das figuras, pelo espírito, à contemplação da verdade. Daqui também ponderamos, recebendo da sua plenitude, que a Lei foi dada por Moisés, a graça, porém, e a verdade, por Jesus Cristo, não só foram dadas, mas feitas; dando o Pai, de fato, a Lei por Moisés, fazendo a graça e a verdade por Jesus. Mas, se Jesus é quem diz, abaixo em 14: Eu sou a verdade, como a verdade se faz por Jesus? Mas deve-se entender que a própria verdade substancial (da qual primeira verdade e da sua imagem são esculpidas muitas verdades nos que tratam a verdade) de modo algum foi feita por Jesus Cristo, nem absolutamente por alguém; mas a verdade, como a que consiste em Paulo e nos Apóstolos, foi feita por Jesus Cristo.
+
+@trecho Crisóstomo | hom. 13
+Ou de outro modo. Une aqui ao testemunho de João Batista o seu testemunho João Evangelista, dizendo: E da sua plenitude todos nós recebemos. Não é palavra do Precursor, mas do discípulo; como se dissesse: Também todos nós doze, e toda a plenitude dos fiéis, e dos que agora são, e dos futuros, da sua plenitude recebemos.
+
+@trecho Agostinho | tratado 3, aqui e ali
+Que recebestes, porém? E graça por graça: de modo que não sei o que quis que entendêssemos termos recebido da sua plenitude, e ainda por cima graça por graça: recebemos, com efeito, da sua plenitude primeiro a graça, e de novo recebemos graça por graça. Que graça recebemos primeiro? A fé. Chama-se, com efeito, graça, porque se dá gratuitamente. Esta primeira graça, pois, recebeu o pecador, para que lhe fossem perdoados os pecados; e de novo graça por graça; isto é, por esta graça em que vivemos da fé, havemos de receber outra, isto é, a vida eterna: a vida eterna, com efeito, é como que o prêmio da fé: mas, porque a própria fé é graça, a vida eterna é graça por graça. Não havia esta graça no antigo testamento: porque a Lei ameaçava, não socorria; mandava, não sanava: mostrava a enfermidade, não a tirava, mas preparava para o médico que havia de vir com a graça e a verdade: por isso se segue: Porque a Lei foi dada por Moisés; a graça e a verdade foram feitas por Jesus Cristo. A morte temporal e eterna, com efeito, matou-a a morte do teu Senhor: esta é a graça que fora prometida e não possuída na Lei.
+
+@trecho Crisóstomo | hom. 13, aqui e ali
+Ou então, recebemos graça por graça; isto é; a nova pela antiga. Assim como há justiça e justiça, adoção e adoção, circuncisão e circuncisão: assim graça e graça: aquela, porém, como tipo, esta como verdade. Isto, porém, acrescentou mostrando que também os judeus eram salvos pela graça, mas também todos nós somos salvos pela graça: era de misericórdia e de graça receber a Lei. Por isso, tendo dito, Graça por graça, mostrando a grandeza das coisas que foram dadas, acrescenta: Porque a Lei foi dada por Moisés, a graça e a verdade foram feitas por Jesus Cristo. E acima, de fato, João, comparando Cristo a si mesmo, diz: Foi feito antes de mim: aqui, porém, o evangelista faz a comparação de Cristo com aquele que naquele tempo estava em maior admiração entre os judeus do que João, isto é, com Moisés. E considera a prudência. Não faz comparação de pessoas, mas de coisas, opondo à Lei a graça e a verdade; e a esta acrescenta: Foi dada: o que era de quem ministra; a esta, porém, Foi feita: o que é do rei que opera todas as coisas com poder: com a graça, de fato, porque com poder perdoava todos os pecados. E a graça dele, de fato, mostram o dom do batismo e a adoção que nos é dada pelo Espírito e muitas outras coisas: a verdade, porém, conheceremos mais plenamente se tivermos aprendido as figuras da antiga Lei: com efeito, as coisas que haviam de ser realizadas no novo testamento, as prescreveram as figuras no antigo testamento, as quais Cristo, vindo, cumpriu. Por isso a figura foi dada por Moisés; a verdade foi feita por Cristo.
+
+@trecho Agostinho | 13 da Trindade (cap. 19)
+Ou então, refiramos a graça à ciência, a verdade à sabedoria: nas coisas, com efeito, nascidas no tempo, aquela suma graça é que o homem foi unido a Deus na unidade da pessoa: nas coisas, porém, eternas, a suma verdade é corretamente atribuída ao Verbo de Deus.
+
+@secao 18 | Vulgata Jo 1,18-18 | atual Jo 1,18-18 | Parma p. 258 (Evangelho), p. 272–273 (comentário)
+
+@evangelho
+Ninguém jamais viu a Deus. O Filho Unigênito, que está no seio do Pai, ele mesmo narrou.
+
+@trecho Orígenes | tomo 4
+Incongruentemente afirma Heracleão que isto foi promulgado não pelo Batista, mas pelo discípulo: pois, se aquilo, Da sua plenitude todos nós recebemos, foi proferido pelo Batista; como não é consequente que ele, recebendo da graça de Cristo, e a graça segunda pela primeira, e confessando que a Lei foi transmitida por Moisés, a graça, porém, e a verdade vieram por Jesus Cristo; tenha compreendido como ninguém jamais viu a Deus, e que o Unigênito, repousando no regaço do Pai, tenha concedido a interpretação ao próprio João, e também a todos os que tiverem provado da perfeição? Não anunciou, com efeito, agora pela primeira vez: pois antes que Abraão fosse feito, ensina-nos que Abraão exultou por ver a sua glória.
+
+@trecho Crisóstomo | hom. 14
+Ou de outro modo. O evangelista, mostrando a grande eminência dos dons de Cristo em relação aos que foram dispensados por Moisés, quer dizer, quanto ao resto, a causa racional da diferença: aquele, com efeito, sendo servo, foi ministro de coisas menores; este, porém, sendo soberano e filho de rei, trouxe-nos coisas muito maiores, coexistindo sempre com o Pai e vendo-o: por isso acrescentou assim, dizendo: Ninguém jamais viu a Deus.
+
+@trecho Agostinho | a Paulina (carta 110, cap. 4)
+Que é, pois, o que Jacó diz em Gn 32: “Vi o Senhor face a face:” e o que de Moisés está escrito em Ex 32: “que falava com Deus face a face:” e aquilo que o profeta Isaías, falando de si mesmo, diz no cap. 6: “Vi o Senhor Sabaot sentado no trono?”
+
+@trecho Gregório | 18 dos Morais (cap. 37, ou nos novos exemplares, 28)
+Mas dá-se a entender claramente que, enquanto aqui se vive mortalmente, Deus pode ser visto por certas imagens; mas pela própria espécie da sua natureza não pode; de modo que a alma, inspirada pela graça do Espírito, veja Deus por certas figuras; mas não alcance a própria força da sua essência. Daí é que Jacó, que testemunha ter visto Deus, não viu senão um anjo: daí é que Moisés, que fala com Deus face a face, diz em Ex 33: “Mostra-me a ti mesmo manifestamente, para que te veja.” Desta petição dele se colige que desejava ver, pela claridade da sua natureza incircunscrita, aquele que já começara a ver por certas imagens.
+
+@trecho Crisóstomo | hom. 14
+Se, porém, os antigos pais tivessem visto a própria natureza, de modo algum o teriam considerado diferentemente: é, com efeito, simples e sem figura; não se senta nem anda; estas coisas, com efeito, são dos corpos: por isso diz também pelo profeta, Os 12: “Eu multipliquei visões para eles, e fui assemelhado nas mãos dos profetas:” isto é, condescendi com eles, não apareci o que eu era: porque, com efeito, o Filho de Deus haveria de aparecer-nos por verdadeira carne, primeiro excitou-os a ver Deus, tal como lhes era possível ver.
+
+@trecho Agostinho | a Paulina (carta 112, aqui e ali)
+Mas, estando escrito, Mt 5: “Bem-aventurados os puros de coração, porque eles verão a Deus:” e de novo 1Jo 3: “Quando aparecer, seremos semelhantes a ele, porque o veremos como ele é:” que é isto que aqui se diz: Ninguém jamais viu a Deus? Ou acaso se responde que aqueles testemunhos são sobre o ver a Deus, não sobre o visto? “Eles, com efeito, verão a Deus,” foi dito, não viram; e não vimos, mas “o veremos como ele é:” pois a Deus ninguém jamais viu: seja nesta vida como ele é, seja também na vida dos anjos, como as coisas visíveis estas que se percebem pela visão corporal.
+
+@trecho Gregório | 18 dos Morais (cap. 38 ou 28)
+Se, porém, por alguns que vivem nesta carne corruptível, mas que crescem com virtude inestimável, pode ser vista, por certa agudeza de contemplação, a claridade eterna de Deus; isto não discorda desta sentença; porque quem quer que veja a sabedoria, que é Deus, morre inteiramente para esta vida, para que já não seja retido pelo amor dela.
+
+@trecho Agostinho
+12 sobre o Gênesis ao pé da letra (cap. 27). Se, com efeito, alguém não morre de algum modo para esta vida, ou saindo inteiramente do corpo, ou de tal modo desviado e alheado dos sentidos carnais, que com razão não saiba, como diz o Apóstolo em 2Cor 12, se está no corpo ou fora do corpo, não é arrebatado e levado àquela visão.
+
+@trecho Gregório | 18 dos Morais (como acima)
+Deve-se saber, porém, que houve alguns que diziam que Deus naquela região da bem-aventurança se contempla na sua claridade, mas na natureza de modo algum se vê. A estes, sem dúvida, enganou a menor sutileza da investigação: pois para aquela essência simples e imutável não é uma coisa a claridade, outra a natureza.
+
+@trecho Agostinho | a Paulina (cap. 4)
+Se, porém, se diz que, no que está escrito, Ninguém jamais viu a Deus, devem entender-se somente os homens: pois isto o Apóstolo explicando mais claramente, 1Tm 6: “A quem nenhum dos homens, diz, viu, nem pode ver:” de modo que assim seja dito, Ninguém jamais viu a Deus, como se se dissesse: Nenhum dos homens: aquela questão parecerá resolvida, de modo que não seja contrário a esta sentença o que o Senhor diz em Mt 18: “Os seus anjos veem sempre a face do meu Pai:” isto é, que creiamos que os anjos veem a Deus, a quem ninguém jamais viu, isto é, dos homens.
+
+@trecho Gregório | 18 dos Morais (no lugar citado)
+Há, porém, alguns que de modo algum suspeitam que nem os anjos veem a Deus.
+
+@trecho Crisóstomo | hom. 14
+Dizendo que aquilo que Deus é não o viram só os profetas, mas nem os anjos, nem os arcanjos. Mas, se os interrogares, nada ouvirás que respondam sobre a substância: “Glória, porém, a Deus nas alturas” cantando, de fato, não só; mas “e na terra paz aos homens de boa vontade:” Lc 2. E se desejares aprender algo dos Querubins e Serafins, ouvirás a melodia mística da santidade, e que cheio está o céu e a terra da sua glória.
+
+@trecho Agostinho | a Paulina (carta 12, cap. 7)
+O que, de fato, é tão verdadeiro porque ninguém compreende jamais a plenitude de Deus, não só com os olhos do corpo, mas nem mesmo com a própria mente. Uma coisa é, com efeito, ver, outra, vendo, compreender o todo: visto que se vê aquilo que, presente, de algum modo se percebe; o todo, porém, compreende-se vendo o que assim se vê que nada dele escape a quem vê, ou cujos limites se possam abarcar.
+
+@trecho Crisóstomo | hom. 14
+Assim, pois, só o Filho e o Espírito Santo veem o Pai. O que é de natureza criável, como poderá ver o que é incriável? Assim, pois, conhece a Deus como o Filho: por isso se segue: O Filho Unigênito, que está no seio do Pai, ele mesmo narrou. Para que, por causa da comunhão do nome, não julgues que ele seja um daqueles que por graça se fizeram filhos, primeiro, de fato, foi acrescentado o artigo. Se, porém, isto não te basta, ouve outro nome, Unigênito.
+
+@trecho Hilário | 6 da Trindade (além do meio)
+A fé na natureza, de fato, não parecia suficientemente explicada pelo nome de Filho, se a força da propriedade não fosse acrescentada pela significação da exceção: com efeito, não dando outro nome senão Filho e unigênito, excluiu totalmente a suspeita de adoção, já que a natureza dava a verdade do nome de unigênito.
+
+@trecho Crisóstomo | hom. 14
+Mas pôs também outra coisa, dizendo: Que está no seio do Pai. Com efeito, conviver no seio é muito mais do que simplesmente ver: pois quem simplesmente vê, não tem totalmente o conhecimento do que vê; quem, porém, convive no seio, nada ignorará. Quando, pois, ouvires que ninguém conhece o Pai senão o Filho, de modo algum digas que, embora conheça o Pai mais que todos, mas não o conhece quão grande é: por isso o evangelista diz que ele mora no seio do Pai, para que não julguemos por isso significada outra coisa senão a familiaridade do Unigênito, e a coeternidade com o Pai.
+
+@trecho Agostinho | tratado 3
+No seio, com efeito, do Pai, isto é, no segredo do Pai: pois Deus não tem seio, como nós temos nas vestes; nem se deve pensar que se senta como nós; ou porventura está cingido, para ter um seio: mas, porque o nosso seio é interior, o segredo do Pai se chama seio do Pai. Quem, pois, no segredo do Pai conhece o Pai, ele mesmo narrou o que viu.
+
+@trecho Crisóstomo | hom. 14
+Mas que narrou? Que um só é Deus. Mas também isto clamam os demais profetas e Moisés: que mais, pois, aprendemos do Filho que existe nos seios paternos? Primeiro, de fato, estas mesmas coisas que outros narraram, foram narradas pela operação do Unigênito; depois, porque recebemos muito maior doutrina pelo Unigênito, e conhecemos que Deus é espírito, e que os que o adoram devem adorar em espírito e verdade, e que Deus é Pai do Unigênito.
+
+@trecho Beda
+Além disso, deve-se saber que, se o que diz, Narrou, se refere ao passado, feito homem narrou o que se deve sentir sobre a unidade da Trindade, como se deve apressar-se à sua contemplação, por que atos se deve chegar. Se, porém, se refere ao futuro, então narrará quando conduzir os seus eleitos à visão da sua claridade.
+
+@trecho Agostinho | tratado 3
+Houve, porém, homens que diziam, enganados pela vaidade do seu coração: O Pai é invisível, o Filho, porém, é visível. Se, pois, por causa da carne se diz visível o Filho, nós também o concedemos, e é a fé católica; se, porém, como eles dizem, antes de se encarnar, deliram muito, se Cristo é sabedoria de Deus e poder de Deus: a sabedoria de Deus, com efeito, não pode ser vista pelos olhos. Se o verbo do homem não é visto pelos olhos, o Verbo de Deus assim pode ser visto?
+
+@trecho Crisóstomo | hom. 14
+Logo, não é próprio somente dele, Ninguém jamais viu a Deus, mas também do Filho: porque, como diz Paulo, é imagem do Deus invisível; o que, porém, é imagem invisível, ele mesmo é invisível.
