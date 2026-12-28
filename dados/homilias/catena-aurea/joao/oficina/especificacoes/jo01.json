@@ -932,12 +932,6 @@
    "nota": "D5: «nou» → «non»; traduzi a forma lida, «não»."
   },
   {
-   "bloco": "secao 20 trecho 18",
-   "latim": "(hom. 16 in Joan. par. a princ.).",
-   "traducao": "hom. 16 sobre João, pouco depois do início",
-   "nota": "«par. a princ.» fora das tabelas: «pouco depois do início»; registrado em G."
-  },
-  {
    "bloco": "secao 21 trecho 1",
    "latim": "Pridem autem Jesu mater protinus ut illum concepit",
    "traducao": "Há pouco, porém, a mãe de Jesus, logo que o concebeu",
@@ -948,12 +942,6 @@
    "latim": "ex dictis Matthaei colligimus dicentis, cap. 2: «Tunc venit Jesus a Galilaea ad Jordanem ad Joannem, ut baptizaretur ab eo:»",
    "traducao": "colhemo-lo das palavras de Mateus, que diz, cap. 2: “Então veio Jesus da Galileia ao Jordão, a João, para ser batizado por ele:”",
    "nota": "«cap. 2» é a indicação da edição (a passagem é Mt 3,13); mantida como está; aspas «» → “”."
-  },
-  {
-   "bloco": "secao 21 trecho 2",
-   "latim": "(hom. 16 Joan. non remote a princ.).",
-   "traducao": "hom. 16 sobre João, não longe do início",
-   "nota": "«Joan.» → «sobre João»; «non remote a princ.» → «não longe do início», na linha de «não longe do fim» de Marcos."
   },
   {
    "bloco": "secao 21 trecho 2",
@@ -1094,12 +1082,6 @@
    "nota": "«trahens» → «arrastando»."
   },
   {
-   "bloco": "secao 22 trecho 11",
-   "latim": "(tract. 7 in Joan. non multum remote a princ.).",
-   "traducao": "tratado 7 sobre João, não muito longe do início",
-   "nota": "«non multum remote a princ.» fora das tabelas: «não muito longe do início»; registrado em G."
-  },
-  {
    "bloco": "secao 23 trecho 2",
    "latim": "(in hom. in vig. S. Andreae).",
    "traducao": "hom. na vigília de santo André",
@@ -1116,12 +1098,6 @@
    "latim": "propter suum lucrum et non facit sermonem suum deprecativum",
    "traducao": "por causa do seu proveito e não faz o seu discurso deprecativo",
    "nota": "a frase muda de sujeito sem pontuação (os discípulos seguem… e João não faz…); não corrigi; o Arquivo, o Vivès e o Tesseract não foram achados nesta frase; registrado em G."
-  },
-  {
-   "bloco": "secao 23 trecho 7",
-   "latim": "(tract. 7, non remote a princ.).",
-   "traducao": "tratado 7, não longe do início",
-   "nota": "«non remote a princ.» → «não longe do início» (como em s21)."
   },
   {
    "bloco": "secao 23 trecho 8",
@@ -1146,12 +1122,6 @@
    "latim": "qui non solum secuti non sunt, sed et zelotype ad Christum dispositi erant",
    "traducao": "que não só não o seguiram, mas também estavam dispostos com zelotipia para com Cristo",
    "nota": "«zelotype» (advérbio grego) → «com zelotipia»; o Arquivo, o Vivès e o Tesseract trazem «zelotype»; sem precedente; registrado em G."
-  },
-  {
-   "bloco": "secao 24 trecho 3",
-   "latim": "(immed. ante illud, Erat autem Andreas).",
-   "traducao": "imediatamente antes do passo: Era, porém, André",
-   "nota": "«immed. ante» fora das tabelas: «imediatamente antes do»; «illud, X» → «do passo: X»; registrado em G."
   },
   {
    "bloco": "secao 24 trecho 5",
@@ -1182,12 +1152,6 @@
    "latim": "(Matth. 8)",
    "traducao": "(Mt 8)",
    "nota": "«Matth. 8» → «Mt 8» (Mt 8,20)."
-  },
-  {
-   "bloco": "secao 24 trecho 14",
-   "latim": "(tract. 7 in Joannem aliq. ante med.).",
-   "traducao": "tratado 7 sobre João, algo antes do meio",
-   "nota": "«aliq. ante med.» fora das tabelas: «algo antes do meio»; registrado em G."
   },
   {
    "bloco": "secao 25 evangelho",
@@ -1290,6 +1254,54 @@
    "latim": "Chrysostomus | (hem. 19).",
    "traducao": "hom. 19",
    "nota": "D5: «hem.» → «hom.» na indicação; traduzi a forma lida, «hom. 19»."
+  },
+  {
+   "bloco": "secao 27 evangelho",
+   "latim": "Rabbi, tu es rex Israel",
+   "traducao": "Rabi, tu és o rei de Israel",
+   "nota": "«rex» → «o rei» (minúscula, como no Evangelho); no trecho 8 o latim traz «Rex» com maiúscula, mantida."
+  },
+  {
+   "bloco": "secao 27 trecho 2",
+   "latim": "Vel aliter. Quid est In quo dolus non est? Forte non habebat peccatum?",
+   "traducao": "Ou de outro modo. Que é Em quem não há dolo? Talvez não tinha pecado?",
+   "nota": "«Vel aliter» → «Ou de outro modo»; «Forte» → «Talvez» com o verbo do latim, no imperfeito do indicativo («tinha»); a pergunta retórica lembra o indicativo; alternativa em G."
+  },
+  {
+   "bloco": "secao 27 trecho 3",
+   "latim": "sequitur enim: Dicit ei? Nathanael: Unde me nosti?",
+   "traducao": "segue-se, com efeito: Diz-lhe? Natanael: De onde me conheces?",
+   "nota": "o «?» depois de «ei» é pontuação solta de Parma; mantive-a; o Arquivo, o Vivès e o Tesseract não foram pesquisados nesta frase; registrado em G."
+  },
+  {
+   "bloco": "secao 27 trecho 5",
+   "latim": "de foliis ficus subvinctoria sibi fecerunt",
+   "traducao": "fizeram para si cinturas de folhas de figueira",
+   "nota": "D5: «subvinctoria» → «subcinctoria»; traduzi a forma lida, «cinturas»; o Arquivo, o Vivès e o Tesseract trazem «subvinctoria»; alternativa em G."
+  },
+  {
+   "bloco": "secao 27 trecho 6",
+   "latim": "(18 Moral. cap. 20, al).",
+   "traducao": "18 dos Morais (cap. 20, al.)",
+   "nota": "«18 Moral.» → «18 dos Morais»; o «al» final fica «al.», sem expandir; registrado em G."
+  },
+  {
+   "bloco": "secao 27 trecho 9",
+   "latim": "Si autem ad illum descendunt, et ad illum ascendunt; et sursum est, et hic est sursum in se, deorsum in suis",
+   "traducao": "Se, porém, descem a ele, e a ele sobem; também está no alto, e aqui está no alto em si, embaixo nos seus",
+   "nota": "frase elíptica, ficou literal; registrado em G."
+  },
+  {
+   "bloco": "secao 27 trecho 10",
+   "latim": "non quaesivit per oratorem piscatorem; sed de piscatore lucratus est Imperatorem",
+   "traducao": "não buscou por um orador o pescador; mas de um pescador ganhou o Imperador",
+   "nota": "«Imperatorem» → «Imperador» (maiúscula de Parma); frase invertida em português: «por um orador o pescador»; alternativa em G."
+  },
+  {
+   "bloco": "secao 27 trecho 10",
+   "latim": "Magnus Cyprianus orator; sed prius Petrus piscator",
+   "traducao": "Grande é Cipriano, orador; mas antes Pedro, pescador",
+   "nota": "«Cyprianus» → «Cipriano»; sem precedente em portugues/."
   }
  ],
  "erros_de_parma": [
@@ -1476,6 +1488,14 @@
    "le": "hom.",
    "traducao": "hom. 19",
    "nota": "Parma imprime «hem. 19» na indicação; a leitura é «hom. 19» (D5)."
+  },
+  {
+   "chave": "l295:2110:455",
+   "bloco": "secao 27 trecho 5",
+   "parma": "subvinctoria",
+   "le": "subcinctoria",
+   "traducao": "fizeram para si cinturas de folhas de figueira",
+   "nota": "Parma imprime «subvinctoria»; a leitura é «subcinctoria» (D5)."
   }
  ],
  "exames": {

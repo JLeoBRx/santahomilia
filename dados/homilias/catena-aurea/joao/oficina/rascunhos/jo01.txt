@@ -1,9 +1,8 @@
 @capitulo 1 | Parma p. 258–284
 @lingua pt-BR
 @original latim/jo01.txt (texto latino de trabalho, Parma, Etapa 1)
-@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-01, piloto, 2026-12-27); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2: seções 1 a 4 na tarefa 2-01, piloto, 2026-12-27; seções 5 a 27 na tarefa 2-03, ciclo 1, 2026-12-28); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo01.json
-@parcial secoes 1-26
 
 @secao 1 | Vulgata Jo 1,1-1 | atual Jo 1,1-1 | Parma p. 258 (Evangelho), p. 259–261 (comentário)
 @evangelho
@@ -913,7 +912,7 @@ Não em vão, porém, também notou o tempo o evangelista, quando acrescenta: Er
 @trecho Crisóstomo | hom. 17
 Mostravam, com efeito, muito empenho em ouvir, porque nem da hora se afastaram, estando o sol no ocaso. E a muitos que servem à carne o tempo depois das comidas não é apto para nenhuma das coisas necessárias, porque o corpo está pesado de comidas. João, porém, de quem estes eram discípulos, não era tal; mas passando a tarde com muito maior sobriedade do que nós a manhã.
 
-@trecho Agostinho | tratado 7 sobre João, algo antes do meio
+@trecho Agostinho | tratado 7 sobre João, um tanto antes do meio
 Este número também significa a Lei, porque a Lei foi dada em dez preceitos. Havia chegado, porém, o tempo de a Lei ser cumprida pelo amor, a qual não podia ser cumprida pelos judeus por temor: por isso também na hora décima o Senhor ouviu, Rabi: o mestre da Lei, com efeito, não é senão o dador da Lei.
 
 @ligacao
@@ -1003,3 +1002,38 @@ Aquele que é singularmente santo, inocente, imaculado; do qual o profeta (Is 11
 
 @trecho Crisóstomo | hom. 19
 Natanael, com efeito, tinha ouvido das Escrituras que de Belém devia vir Cristo, segundo aquilo de Mq 5: “E tu, Belém, terra de Judá, de ti sairá o chefe que reja o meu povo Israel.” Quando, pois, ouviu, De Nazaré, duvidou, não achando convir o anúncio de Filipe com a pregação profética. Os profetas, porém, chamam-no Nazareno pela criação e convivência. Considera, porém, a sua prudência e mansidão ao indagar: não disse, com efeito, Enganas-me, Filipe; mas interroga dizendo: De Nazaré pode haver algo de bom? Muito prudente, porém, era também Filipe; não, com efeito, interrogado se abate, mas demora-se em conduzir o homem a Cristo: por isso se segue: Filipe lhe diz: Vem e vê. Atrai-o, de fato, a Cristo, sabendo que de resto não contradiria, se provasse as palavras e a doutrina dele.
+
+@secao 27 | Vulgata Jo 1,47-51 | atual Jo 1,47-51 | Parma p. 258 (Evangelho), p. 283–284 (comentário)
+
+@evangelho
+Viu Jesus a Natanael que vinha a ele, e diz dele: Eis verdadeiramente um israelita, em quem não há dolo. Diz-lhe Natanael: De onde me conheces? Respondeu Jesus, e disse-lhe: Antes que Filipe te chamasse, estando tu debaixo da figueira, eu te vi. Respondeu-lhe Natanael, e disse: Rabi, tu és o rei de Israel. Respondeu Jesus, e disse-lhe: Porque te disse: Vi-te debaixo da figueira, crês: verás coisas maiores que estas. E diz-lhe: Em verdade, em verdade vos digo, vereis o céu aberto, e os anjos de Deus subindo e descendo sobre o Filho do homem.
+
+@trecho Crisóstomo | hom. 19, aqui e ali
+Natanael, ao não aceitar que de Nazaré fosse Cristo, mostrou aquela diligência que tinha acerca das Escrituras; ao não rejeitar, porém, o que o anunciara, mostrou o muito desejo que tinha da presença de Cristo. Sabia, com efeito, que Filipe podia enganar-se quanto ao lugar: por isso se segue: Viu Jesus a Natanael que vinha a ele, e diz dele: Eis verdadeiramente um israelita, em quem não há dolo: porque nada falava por favor ou ódio.
+
+@trecho Agostinho | no lugar citado
+Ou de outro modo. Que é Em quem não há dolo? Talvez não tinha pecado? Talvez para ele o médico não era necessário? Longe disso. Ninguém nasceu assim, de modo a não precisar daquele médico. Dolo, com efeito, é quando se faz uma coisa e se finge outra: como, pois, não havia nele dolo, se é pecador? Confessa-se pecador; se, com efeito, é pecador e se diz justo, há dolo na sua boca. Portanto, em Natanael louvou a confissão do pecado, não indicou que não era pecador.
+
+@trecho Teofilato
+Mas Natanael, louvado, não acedeu de imediato, mas esperou, querendo ainda aprender algo mais manifesto; e interroga: segue-se, com efeito: Diz-lhe? Natanael: De onde me conheces?
+
+@trecho Crisóstomo | hom. 19, aqui e ali
+Ele, de fato, como homem investigava, mas Jesus, como Deus, respondia: segue-se, com efeito: Respondeu Jesus, e disse-lhe: Antes que Filipe te chamasse, estando tu debaixo da figueira, eu te vi: não como homem olhando-o, mas como Deus conhecendo do alto. Vi-te, diz, isto é, a mansidão dos teus costumes. Diz, porém, Estando tu debaixo da figueira: porque ninguém ali estava, mas só Filipe e Natanael falavam singularmente: por isso foi dito que, vendo-o de longe, disse: Eis verdadeiramente um israelita; para que soubesses que, antes que Filipe se aproximasse, Cristo dizia isto, e o testemunho de Cristo se tornasse insuspeitável. Cristo não quis dizer, porém, Não sou de Nazaré, como te anunciou Filipe; mas de Belém, para não fazer o discurso discutível; nem teria dado por isso argumento suficiente de que ele mesmo era o Cristo; mas mostrou-se Cristo por estar presente aos que falavam.
+
+@trecho Agostinho | no lugar citado
+Deve-se indagar, com efeito, se a figueira significa algo. Encontramos uma figueira amaldiçoada, porque só teve folhas, e careceu de fruto. Na origem do gênero humano, Adão e Eva, depois que pecaram, fizeram para si cinturas de folhas de figueira. As folhas da figueira entendem-se, pois, os pecados. Estava Natanael, porém, debaixo da figueira, como debaixo da sombra da morte; como se o Senhor lhe dissesse: Ó Israel, sem dolo quem quer que sejas, ó povo judeu pela fé, antes que eu te chamasse por meus apóstolos, e estando tu debaixo da sombra da morte, e tu não me vendo, eu te vi.
+
+@trecho Gregório | 18 dos Morais (cap. 20, al.)
+Ou então, Estando tu debaixo da figueira, eu te vi; isto é, posto tu debaixo da sombra da Lei, eu te escolhi.
+
+@trecho Agostinho | Sobre as palavras do Senhor (sermão 40)
+Lembrou-se, porém, Natanael de que estivera debaixo da figueira, onde não estava Cristo por presença corporal, mas por ciência espiritual; e, porque sabia que estivera só debaixo da figueira, reconheceu nele a divindade.
+
+@trecho Crisóstomo | hom. 19, aqui e ali
+Assim, pois, por esta pregação, e por ter perscrutado a sua mente, e porque, parecendo ele falar contra ele, não o censurou, mas louvou, conheceu que verdadeiramente é o Cristo: por isso se segue: Respondeu-lhe Natanael, e disse: Rabi, tu és o Filho de Deus, tu és o Rei de Israel; como se dissesse: Tu és aquele que era esperado, tu és aquele que era procurado. Porque, com efeito, recebeu argumento inalterável, chegou à confissão, mostrando diligência na demora anterior, e devoção na confissão posterior, (Hom. 20 sobre João, pouco depois do início). Muitos, porém, dos que leem este discurso se angustiam: Pedro, com efeito, que depois dos milagres e da doutrina confessou que é Filho de Deus, é beatificado, como quem já recebe a revelação do Pai; Natanael, porém, dizendo isto antes dos sinais e da doutrina, nada tal ouviu. Há, pois, a causa disto: que Pedro e Natanael disseram as mesmas palavras, mas não com a mesma mente; mas Pedro confessou o Filho de Deus como Deus verdadeiro; este, porém, como homem nu; dizendo-lhe, com efeito, Tu és o Filho de Deus, acrescentou, Tu és o rei de Israel; o Filho de Deus, porém, não é rei só de Israel, mas também de todo o orbe das terras. Isto também é manifesto pelo que se segue. Pois a Pedro nada acrescentou depois Cristo: mas, como estando a sua fé perfeita, disse que edificaria a Igreja na confissão dele. Natanael, porém, como faltando-lhe muito e a maior parte da confissão, é conduzido a coisas maiores: pois se segue: E disse-lhe: Porque te disse: Vi-te debaixo da figueira, crês: verás coisas maiores que estas; como se dissesse: Pareceu-te grande o que eu disse, e por isso me confessaste rei de Israel: que dirás, pois, quando vires coisas maiores? E o que seja isto maior, mostra acrescentando: E diz-lhe: Em verdade, em verdade vos digo, vereis o céu aberto, e os anjos de Deus subindo e descendo sobre o Filho do homem. Vê como pouco a pouco o afasta da terra, e faz que não julgue mais Cristo apenas homem: aquele a quem servem os anjos, como seria este um simples homem? Por isso persuade que ele é o senhor dos anjos: assim como, com efeito, desceram e subiram sobre o próprio Filho do rei os ministros régios; isto no tempo da cruz, aquilo no tempo da ressurreição e da ascensão; mas também antes disto, quando se aproximaram e o serviam, e quando evangelizavam o seu nascimento. Provou, porém, o futuro pelo passado: quem, com efeito, tinha reconhecido nos fatos passados o seu poder, também ouvindo sobre os futuros mais facilmente os recebeu.
+
+@trecho Agostinho | Sobre as palavras do Senhor (sermão 40, pouco depois do início)
+Recordemos, porém, a velha história, quando Jacó viu em sonhos uma escada que ia da terra até o céu, e o Senhor se inclinava sobre ela, e os anjos subiam e desciam por ela. Por fim, o próprio Jacó, porque entendeu o que tinha visto, pôs uma pedra e derramou óleo: quando Jacó ungiu a pedra, acaso fez um ídolo? Significou, não adorou. Reconheceis o crisma, reconhecei também o Cristo. Ele é a pedra que rejeitaram os que edificavam. Se, pois, Jacó viu a escada, que é chamado Israel, e este Natanael era verdadeiramente israelita; convenientemente o Senhor lhe disse o sonho de Jacó; como se dissesse: Em cujo nome te chamei, o sonho dele apareceu em ti: verás, com efeito, o céu aberto, e os anjos de Deus subindo e descendo sobre o Filho do homem. Se, porém, descem a ele, e a ele sobem; também está no alto, e aqui está no alto em si, embaixo nos seus.
+
+@trecho Agostinho | sobre João (tratado 7, antes do fim)
+São, porém, os anjos de Deus os bons pregadores que pregam Cristo; isto é, sobem e descem sobre o Filho do homem, como Paulo, que tinha subido até o terceiro céu, desceu até dar o leite a beber aos pequeninos. Disse, porém, Verás coisas maiores que estas: porque é mais que o Senhor nos tenha justificado, chamados, do que tenha visto os que jaziam debaixo da sombra da morte. Que nos aproveitaria, com efeito, se tivéssemos permanecido onde nos viu? Pergunta-se, porém, por que Natanael, de quem o Filho de Deus deu tão grande testemunho, não se encontra entre os doze apóstolos. Devemos entender, porém, que ele era erudito e perito da Lei: por isso o Senhor não quis pô-lo entre os discípulos, porque escolheu os ignorantes, para com eles confundir o mundo. Querendo, com efeito, quebrar as cervizes dos soberbos, não buscou por um orador o pescador; mas de um pescador ganhou o Imperador. Grande é Cipriano, orador; mas antes Pedro, pescador; por meio de quem depois havia de crer não só o orador, mas também o Imperador.
