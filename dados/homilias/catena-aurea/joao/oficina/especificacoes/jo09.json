@@ -1,0 +1,187 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 trecho 1",
+   "latim": "Ubi considerandum, quod egrediens de templo, studiose venit ad opus sui manifestativum",
+   "traducao": "Onde se deve considerar que, saindo do templo, veio solícito a uma obra que o manifestasse",
+   "nota": "«studiose» → «solícito» (com cuidado); «sui manifestativum» → «que o manifestasse» (adjetivo; sem precedente)."
+  },
+  {
+   "bloco": "secao 1 trecho 3",
+   "latim": "neque enim susceperant Apostoli nugas Gentilium, quoniam anima in alio saeculo vivens peccavit",
+   "traducao": "os Apóstolos, com efeito, não tinham recebido as banalidades dos gentios, de que a alma, vivendo em outro século, pecou",
+   "nota": "«nugas» → «banalidades»; «Gentilium» → «dos gentios»; «quoniam» completiva → «de que»."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "latim": "sed non ipso peccato factum est ut caecus nasceretur Ipse autem causam dicit",
+   "traducao": "mas não por esse pecado se fez que nascesse cego. Ele mesmo, porém, diz a causa",
+   "nota": "Parma não põe ponto antes de «Ipse»; pus ponto. «non ipso peccato» → «não por esse pecado». Dúvida em G."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "Dicunt autem quidam, quoniam ut hic non est causativum, sed significat eventum",
+   "traducao": "Dizem, porém, alguns, que o para que aqui não é causativo, mas significa o evento",
+   "nota": "«ut» mencionado como palavra → «o para que» (sem aspas, para manter a contagem de aspas e sem palavra latina na tradução); alternativa: «a conjunção “ut”»."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "«Lex subintravit, ut abundaret delictum:»",
+   "traducao": "“A lei sobreveio, para que abundasse o delito:”",
+   "nota": "Aspas «» → “”; «Rom. 5» → «Rm 5» (Rm 5,20); não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "sic et hoc consecutum est, ut Dominus oculos clausos aperiens, et alia naturalis infirmitatis nocumenta corrigens, suam demonstravit virtutem",
+   "traducao": "assim também isto sucedeu, que o Senhor, abrindo olhos fechados, e corrigindo outros danos de enfermidade natural, demonstrou a sua virtude",
+   "nota": "«consecutum est ut» → «sucedeu que»; «virtutem» → «virtude» (poder; alternativa: «poder»)."
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "latim": "Sed dum inopinata salus percussionem sequitur, salvantis virtus cognita ardentius amatur.",
+   "traducao": "Mas quando a salvação inesperada se segue à percussão, a virtude do que salva, conhecida, é amada mais ardentemente.",
+   "nota": "«sequitur» verbo («segue»); escrevi «se segue» para a regra de fórmula, sem alterar o sentido; «salvantis virtus» → «a virtude do que salva»."
+  },
+  {
+   "bloco": "secao 1 trecho 11",
+   "latim": "Addidit autem, Donec dies est; idest, donec licet credere hominibus in me",
+   "traducao": "Acrescentou, porém, Enquanto é dia; isto é, enquanto é lícito crer nos homens em mim",
+   "nota": "«credere hominibus in me» → «crer nos homens em mim» (os homens podem crer em mim)."
+  },
+  {
+   "bloco": "secao 1 trecho 11",
+   "latim": "«Projicite eum in tenebras exteriores»",
+   "traducao": "“Lançai-o nas trevas exteriores”",
+   "nota": "Aspas «» → “”; Parma não põe ponto final depois da citação; mantive sem ponto; Mt 22,13."
+  },
+  {
+   "bloco": "secao 1 trecho 12",
+   "latim": "«Ecce ego vobiscum sum usque in consummationem saeculi.»",
+   "traducao": "“Eis que estou convosco até a consumação do século.”",
+   "nota": "Aspas «» → “”; Mt 28,20."
+  },
+  {
+   "bloco": "secao 1 trecho 13",
+   "latim": "Vade, et lava ad natatoriae Siloe",
+   "traducao": "Vai, lava na piscina de Siloé",
+   "nota": "Parma traz «ad natatoriae Siloe» (preposição «ad» com genitivo, em vez de «in natatoria»); traduzi «na piscina de Siloé» (forma do Evangelho). Dúvida em G."
+  },
+  {
+   "bloco": "secao 1 trecho 13",
+   "latim": "«petra erat Christus»",
+   "traducao": "“a pedra era Cristo”",
+   "nota": "Aspas «» → “”; «2 Corinth. 10» → «2Cor 10» (1Cor 10,4: a edição diz 2Cor; não conferido contra a Bíblia)."
+  },
+  {
+   "bloco": "secao 1 trecho 13",
+   "latim": "Ut destruatur Judaeorum indevotio: conveniens enim erat omnes eum videre euntem, et lutum super oculos habentem.",
+   "traducao": "Para que se destrua a indevoção dos judeus: convinha, com efeito, que todos o vissem indo, e tendo o lodo sobre os olhos.",
+   "nota": "«indevotio» → «indevoção» (sem precedente); «euntem» e «habentem» concordam com «eum»."
+  },
+  {
+   "bloco": "secao 1 trecho 13",
+   "latim": "Non autem erat timendum ne Siloe sumeret hanc gloriam multi enim lavantes ibi oculos, nullo tali beneficio sunt potiti.",
+   "traducao": "Não se devia, porém, temer que Siloé tomasse esta glória: muitos, com efeito, lavando ali os olhos, não alcançaram nenhum tal benefício.",
+   "nota": "Parma não põe pontuação entre «gloriam» e «multi»; pus dois-pontos. «potiti sunt» → «alcançaram»."
+  },
+  {
+   "bloco": "secao 1 trecho 13",
+   "latim": "ea enim quae de majori est fides, quod minus est certificat.",
+   "traducao": "a fé que é do maior, com efeito, certifica o que é menor.",
+   "nota": "«ea ... fides» (a fé) com «ea» de «fides» pronome; o sentido: a fé no maior certifica o menor."
+  },
+  {
+   "bloco": "secao 1 trecho 17",
+   "latim": "Gregorius | 8 Mor. (cap. 21 in nov. codd. 12).",
+   "traducao": "8 dos Morais (cap. 21, nos códices novos 12)",
+   "nota": "«in nov. codd.» → «nos códices novos» (precedente: «in nov. exempl.» → «nos exemplares novos»); sem precedente para «codd.»; em G."
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "latim": "Ille homo qui dicitur Jesus, lutum fecit, et unxit oculos meos",
+   "traducao": "Aquele homem que se chama Jesus, fez lodo, e ungiu os meus olhos",
+   "nota": "«qui dicitur» → «que se chama»; a vírgula de Parma entre sujeito e verbo, «Jesus, lutum fecit» tem a oração relativa como parte do sujeito: tirei a vírgula? Mantive, por ser separação do sujeito longo; alternativa: tirar. Em G."
+  },
+  {
+   "bloco": "secao 2 trecho 1",
+   "latim": "Inopinabilitas facti miraculi incredulitatem inducebat",
+   "traducao": "A inopinabilidade do milagre feito induzia a incredulidade",
+   "nota": "«Inopinabilitas» → «inopinabilidade» (sem precedente); «facti miraculi» → «do milagre feito» (genitivo)."
+  },
+  {
+   "bloco": "secao 2 trecho 1",
+   "latim": "Mirabilis Dei clementia quo descendebat? Eos qui mendicabant, cum multa devotione curabat",
+   "traducao": "Admirável a clemência de Deus: aonde descia! Curava com muita devoção os que mendigavam",
+   "nota": "«quo descendebat?» é uma exclamação de admiração: «aonde descia!»; li como exclamativa (a pontuação de Parma é «?»); dúvida em G."
+  },
+  {
+   "bloco": "secao 2 trecho 1",
+   "latim": "et hinc Judaeorum os obstruens, quoniam non praeclaros, non insignes, neque principes, sed ignobiles sua dignos ducebat providentia",
+   "traducao": "e assim fechando a boca dos judeus, porque julgava dignos da sua providência não os insignes, nem os notáveis, nem os príncipes, mas os ignóbeis",
+   "nota": "«praeclaros», «insignes» → «os insignes», «os notáveis»; «ducebat» → «julgava»; a negação recai sobre os três primeiros."
+  },
+  {
+   "bloco": "secao 2 trecho 1",
+   "latim": "Caeco enim per longam viam eunte diligentes inspectores facti ex inopinabilitate ejus quod viderant, non ultra poterant dicere, Non est hic.",
+   "traducao": "O cego, com efeito, indo por longo caminho, feitos inspetores diligentes pela inopinabilidade do que tinham visto, não podiam mais dizer, Não é este.",
+   "nota": "Ablativo absoluto «Caeco ... eunte» → «O cego indo por longo caminho»; «facti» (nominativo: os vizinhos) → «feitos inspetores diligentes»; frase obscura; traduzi à letra."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "latim": "Quoniam autem superunxit, per sensum tactus didicit. Sequitur. Et dixit: Vade ad natatoria Siloe, et lava.",
+   "traducao": "Que, porém, o untou por cima, aprendeu pelo sentido do tato. Segue-se. E disse: Vai à piscina de Siloé, e lava-te.",
+   "nota": "«Sequitur.» com ponto (Parma): «Segue-se.»; «Quoniam» no início (completiva) → «Que»; «superunxit» → «untou por cima»."
+  },
+  {
+   "bloco": "secao 2 trecho 8",
+   "latim": "ut scilicet occasionem contra eum invenirent, et ut detraherent miraculo per aestimatam legis praevaricationem",
+   "traducao": "para, a saber, achar ocasião contra ele, e para detrair do milagre por uma presumida prevaricação da lei",
+   "nota": "«detraherent miraculo» → «detrair do milagre» (dativo: tirar o crédito); «aestimatam» → «presumida»."
+  },
+  {
+   "bloco": "secao 2 trecho 8",
+   "latim": "nam quando quidem turbis dicebat sine periculo interrogatus, non ita magnum erat veritatem dicere",
+   "traducao": "quando, de fato, dizia às turbas, interrogado sem perigo, não era tão grande dizer a verdade",
+   "nota": "«nam» não traduzido como «pois»; «turbis» → «às turbas»; «non ita magnum» → «não tão grande»."
+  },
+  {
+   "bloco": "secao 2 trecho 8",
+   "latim": "et sic contrarium passi sunt ejus quod volebant duxerunt enim eum ut negaturum, sed ab eo certius didicerunt.",
+   "traducao": "e assim padeceram o contrário do que queriam: levaram-no, com efeito, como quem havia de negar, mas dele aprenderam com mais certeza.",
+   "nota": "Parma não põe pontuação antes de «duxerunt»; pus dois-pontos. «ut negaturum» → «como quem havia de negar»."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "latim": "«Omne opus servile non facietis.»",
+   "traducao": "“Nenhuma obra servil fareis.”",
+   "nota": "Aspas «» → “”; «Exod. 20» → «Ex 20»; «Omne ... non» → «nenhuma ... fareis» (negação recai sobre «omne»: nenhuma obra servil); alternativa «Não fareis nenhuma obra servil»; «facietis» → «fareis». Não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "latim": "hi quidem propter improbilitatem. alii vero propter amorem principatus.",
+   "traducao": "uns, de fato, por improbidade, outros, porém, por amor do principado.",
+   "nota": "Parma põe ponto antes de «alii» (minúscula): li vírgula; «improbilitatem» (forma de Parma; «improbitatem»?) → «improbidade»; dúvida em G."
+  },
+  {
+   "bloco": "secao 2 trecho 12",
+   "latim": "Volentes autem qui dixerant, Homo peccator non potest talia signa facere, os aliorum obstruere; eum qui suscepit virtutis experientiam, in medium ducunt",
+   "traducao": "Querendo, porém, os que tinham dito, Um homem pecador não pode fazer tais sinais, fechar a boca dos outros, levam ao meio aquele que recebeu a experiência da virtude",
+   "nota": "Sujeito de «ducunt»: «qui dixerant» (os que tinham dito); «volentes» concorda com ele; «virtutis» → «da virtude» (poder)."
+  },
+  {
+   "bloco": "secao 2 trecho 12",
+   "latim": "ut non videantur ipsi advocatione uti",
+   "traducao": "para que não pareça que eles mesmos usam de advocacia",
+   "nota": "«advocatione» → «advocacia» (sem precedente; alternativa: «intercessão»)."
+  },
+  {
+   "bloco": "secao 2 trecho 14",
+   "latim": "«Non est Propheta sine honore nisi in patria sua.»",
+   "traducao": "“Não há profeta sem honra senão na sua pátria.”",
+   "nota": "Aspas «» → “”; «Luc. 4» → «Lc 4»; «Propheta» com maiúscula de Parma, mas na tradução «profeta» (minúscula; regra)."
+  }
+ ],
+ "erros_de_parma": [],
+ "exames": {}
+}

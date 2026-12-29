@@ -1,0 +1,118 @@
+@capitulo 9 | Parma p. 365–370
+@lingua pt-BR
+@original latim/jo09.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 2, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo09.json
+@parcial secoes 1-2
+
+@secao 1 | Vulgata Jo 9,1-7 | atual Jo 9,1-7 | Parma p. 365 (Evangelho), p. 365–367 (comentário)
+
+@evangelho
+E passando Jesus, viu um homem cego de nascença: e interrogaram-no os seus discípulos: Rabi, quem pecou, este ou os seus pais, para que nascesse cego? Respondeu Jesus: Nem este pecou, nem os seus pais; mas para que se manifestem nele as obras de Deus. Convém que eu opere as obras daquele que me enviou, enquanto é dia. Vem a noite, quando ninguém pode operar. Enquanto estou no mundo, sou a luz do mundo. Tendo dito isto, cuspiu na terra, e fez lodo com o cuspe, e untou o lodo sobre os olhos dele, e lhe disse: Vai, lava-te na piscina de Siloé, que se interpreta enviado. Foi, pois, e lavou-se e voltou vendo.
+
+@trecho Crisóstomo | hom. 55
+Como os judeus não tinham recebido a altura dos discursos de Cristo, saindo do templo curou o cego, mitigando o furor deles com a sua ausência, e abrandando a dureza deles pela operação do sinal, e fazendo fé do que por ele fora dito: por isso se diz: E passando Jesus, viu um homem cego de nascença. Onde se deve considerar que, saindo do templo, veio solícito a uma obra que o manifestasse: ele mesmo, com efeito, viu o cego, não o cego se aproximou dele; e olhou tão solícito que os seus discípulos, vendo-o olhar solícito, o interrogaram: segue-se, com efeito: E interrogaram-no os seus discípulos: Rabi, quem pecou, este ou os seus pais, para que nascesse cego?
+
+@trecho Agostinho | tratado 44
+Rabi é mestre. Chamam-no mestre, porque desejavam aprender: propuseram, com efeito, a questão ao Senhor como a um mestre.
+
+@trecho Teofilato
+Parece, contudo, pecar esta questão: os Apóstolos, com efeito, não tinham recebido as banalidades dos gentios, de que a alma, vivendo em outro século, pecou: mas, a quem considera diligentemente, não aparece simples esta questão.
+
+@trecho Crisóstomo | mesma hom.
+Chegaram, com efeito, a esta interrogação, porque antes, acima em 5, curando o paralítico, disse: Eis que ficaste são: não peques mais. Aqueles, pois, pensando que por causa de pecados aquele fora resolvido em paralisia, perguntam deste, Se este pecou; o que não se pode dizer, é cego, com efeito, de nascença: ou os seus pais; mas nem isto, pois o filho não sofre a pena pelo pai.
+
+@ligacao
+Segue-se: Respondeu Jesus: Nem este pecou, nem os seus pais.
+
+@trecho Agostinho | mesmo tratado
+Acaso nascera ele sem o pecado original, ou, vivendo, nada acrescentara? Tinham, pois, pecado tanto ele como os seus pais, mas não por esse pecado se fez que nascesse cego. Ele mesmo, porém, diz a causa por que nasceu cego, quando acrescenta: Mas para que se manifestem nele as obras de Deus.
+
+@trecho Crisóstomo | como acima
+Não mostra, porém, por isso que outros foram feitos cegos por causa dos pecados dos pais: não acontece, com efeito, que, pecando um, outro seja punido. O que, porém, diz, Para que se manifeste a glória de Deus, diz de si mesmo, não do Pai: a glória deste, com efeito, já era manifesta. Mas acaso este padeceu injustamente? Mas eu digo que ele recebeu um benefício pela cegueira: por ela, com efeito, olhou com os olhos interiores. Quem, porém, o conduziu do não ser ao ser, tinha poder de, sem injúria, também assim deixá-lo. Dizem, porém, alguns, que o para que aqui não é causativo, mas significa o evento, como também aquilo de Rm 5: “A lei sobreveio, para que abundasse o delito:” assim também isto sucedeu, que o Senhor, abrindo olhos fechados, e corrigindo outros danos de enfermidade natural, demonstrou a sua virtude.
+
+@trecho Gregório | no prefácio dos Morais (cap. 5)
+Uma é, pois, a percussão com que o pecador é ferido, para ser punido sem retratação; outra, com que o pecador é ferido para ser corrigido; outra, com que cada um é ferido não para corrigir o passado, mas para não cometer o futuro; outra, pela qual nem a culpa passada é corrigida, nem a futura impedida. Mas quando a salvação inesperada se segue à percussão, a virtude do que salva, conhecida, é amada mais ardentemente.
+
+@trecho Crisóstomo | mesma hom.
+E porque disse de si mesmo, Para que se manifeste a glória de Deus, acrescenta: Convém que eu opere as obras daquele que me enviou; isto é, convém que eu me manifeste a mim mesmo, e faça as coisas que me manifestem ao Pai, fazendo as mesmas.
+
+@trecho Beda
+Quando, com efeito, o Filho afirmou que opera as obras do Pai, mostrou que as obras suas e do Pai são as mesmas: que são salvar os fracos, fortalecer os débeis, iluminar os homens.
+
+@trecho Agostinho | mesmo tratado
+Por isto, porém, que diz, Aquele que me enviou, dá toda a glória àquele de quem é, porque aquele tem o Filho que seja dele; ele mesmo não tem de quem seja.
+
+@trecho Crisóstomo | como acima
+Acrescentou, porém, Enquanto é dia; isto é, enquanto é lícito crer nos homens em mim, enquanto esta vida subsiste, convém que eu opere: e mostra isto acrescentando: Vem a noite, quando ninguém pode operar. Chama-se noite, segundo aquilo de Mt 22: “Lançai-o nas trevas exteriores” Ali, pois, será a noite, onde ninguém pode operar, mas receber o que operou. Enquanto vives, faze o que hás de fazer: depois, com efeito, não há nem fé, nem trabalhos, nem penitência.
+
+@trecho Agostinho | mesmo tratado
+Se, porém, operamos agora, este é o dia, aqui está Cristo: por isso acrescenta: Enquanto estou no mundo, sou a luz do mundo. Eis que ele mesmo é o dia. Este dia cumpre-se pela volta do sol, tem poucas horas; o dia da presença de Cristo estender-se-á até a consumação do século: ele mesmo, com efeito, disse em Mt 28: “Eis que estou convosco até a consumação do século.”
+
+@trecho Crisóstomo | hom. 55 e 56
+Como, porém, fez que o discurso que dissera fosse crido pelas obras, acrescenta o evangelista: Tendo dito isto, cuspiu na terra, e fez lodo com o cuspe, e untou o lodo sobre os olhos do cego. Quem, porém, conduziu do nada ao ser substâncias maiores, muito mais teria feito os olhos sem matéria; mas quis ensinar que ele mesmo é o criador, que no princípio usou de lodo para a formação do homem. Por isso, porém, não usa de água para fazer o lodo, mas de cuspe, para que nada se atribua à fonte; mas aprendas que a virtude da boca abriu e plasmou os olhos: e depois, para que não lhes parecesse que a cura vinha da virtude da terra, mandou lavar-se: por isso se segue: E lhe disse: Vai, lava na piscina de Siloé, que se interpreta enviado: para que aprendas que não preciso de lodo para fazer olhos. E porque em Siloé estava a virtude de Cristo, que operava todas as coisas, por isso o evangelista acrescentou-nos também a interpretação, dizendo: Que se interpreta enviado: para que aprendas que também ali Cristo o curou. Assim como, com efeito, diz o Apóstolo, 2Cor 10, que “a pedra era Cristo”; assim também Siloé era espiritual, cujo repentino fluxo de água nos insinua ocultamente a manifestação de Cristo para além de toda esperança. Mas por que não o fez lavar-se logo, mas o enviou a Siloé? Para que se destrua a indevoção dos judeus: convinha, com efeito, que todos o vissem indo, e tendo o lodo sobre os olhos. E também querendo mostrar que não é alheio à lei e ao Antigo Testamento, envia-o a Siloé. Não se devia, porém, temer que Siloé tomasse esta glória: muitos, com efeito, lavando ali os olhos, não alcançaram nenhum tal benefício. E de novo, para que aprendas a fé do cego, que não contradisse, nem pensou consigo mesmo: O lodo costuma mais cegar: muitas vezes lavei-me em Siloé, e em nada fui ajudado: se tivesse alguma virtude, presente, certamente teria curado. Mas simplesmente obedeceu: por isso se segue: Foi, pois, e lavou-se e voltou vendo. Assim, pois, manifestou a sua glória: não é, com efeito, pequena glória que seja estimado autor da criação: a fé que é do maior, com efeito, certifica o que é menor. Em toda a criação, porém, o homem é mais honrado; dos membros que estão em nós, porém, o olho é mais honrado: este, com efeito, governa o corpo, este orna a vista; e o que o sol é no orbe das terras, isto é o olho no corpo: por isso obtém o lugar superior, como colocado em certo lugar régio.
+
+@trecho Teofilato
+Alguns, contudo, dizem que o lodo não foi deposto, mas se converteu em olhos.
+
+@trecho Beda
+Misticamente, porém, depois que foi expulso dos corações dos judeus, passou logo ao povo dos gentios. Passar, porém, ele, ou fazer caminho, é descer do céu à terra. Assim, vê o cego, quando olhou misericordiosamente o gênero humano.
+
+@trecho Agostinho | no lugar citado
+O gênero humano é, com efeito, este cego: esta cegueira, com efeito, sobreveio no primeiro homem pelo pecado, do qual todos tiramos a origem: é cego, pois, de nascença. Cuspiu o Senhor na terra, fez lodo da sua saliva, porque o Verbo se fez carne e ungiu os olhos do cego. Estava ungido e ainda não via: quando, com efeito, ungiu, talvez o tenha feito catecúmeno. Envia-o à piscina, que se chama Siloé, porque foi batizado em Cristo, e então o iluminou. Coube, porém, ao evangelista recomendar-nos o nome desta piscina: e diz: Que se interpreta enviado: se aquele, com efeito, não tivesse sido enviado, nenhum de nós teria sido libertado da iniquidade.
+
+@trecho Gregório | 8 dos Morais (cap. 21, nos códices novos 12)
+Ou de outro modo. Pela saliva toma-se o sabor da contemplação íntima, que flui da cabeça à boca, porque da claridade do Criador, ainda postos nesta vida, nos toca com o gosto da revelação: por isso o Senhor misturou saliva ao lodo, e reparou os olhos do cego de nascença, porque a graça celeste ilumina o nosso conhecimento carnal pela mistura da sua contemplação, e reforma o homem da cegueira original para a inteligência.
+
+@secao 2 | Vulgata Jo 9,8-17 | atual Jo 9,8-17 | Parma p. 365 (Evangelho), p. 367–368 (comentário)
+
+@evangelho
+Assim, os vizinhos, e os que antes o tinham visto, porque era mendigo, diziam: Não é este o que se sentava e mendigava? Uns diziam, Que este é; outros, porém, De modo algum, mas é semelhante a ele. Ele, porém, dizia, Que eu sou. Diziam-lhe, pois: Como se te abriram os olhos? Respondeu: Aquele homem que se chama Jesus, fez lodo, e ungiu os meus olhos, e me disse: Vai à piscina de Siloé e lava-te. E fui, e lavei-me, e vejo. E disseram-lhe: Onde está ele? Disse: Não sei. Levam aos fariseus aquele que fora cego. Era sábado quando Jesus fez o lodo, e abriu os olhos dele. De novo, pois, os fariseus lhe perguntavam como vira. Ele, porém, disse-lhes: Pôs-me lodo sobre os olhos, e lavei-me, e vejo. Diziam, pois, alguns dos fariseus: Este homem não é de Deus, porque não guarda o sábado. Outros, porém, diziam: Como pode um homem pecador fazer estes sinais? E havia entre eles um cisma. Dizem, pois, de novo ao cego: Tu, que dizes dele, que te abriu os olhos? Ele, porém, disse que é Profeta.
+
+@trecho Crisóstomo | hom. 56
+A inopinabilidade do milagre feito induzia a incredulidade: e por isso se diz: Assim, os vizinhos, e os que antes o tinham visto, porque era mendigo, diziam: Não é este o que se sentava e mendigava? Admirável a clemência de Deus: aonde descia! Curava com muita devoção os que mendigavam, e assim fechando a boca dos judeus, porque julgava dignos da sua providência não os insignes, nem os notáveis, nem os príncipes, mas os ignóbeis: vinha, com efeito, para a salvação de todos. Segue-se: Uns diziam, que este é. O cego, com efeito, indo por longo caminho, feitos inspetores diligentes pela inopinabilidade do que tinham visto, não podiam mais dizer, Não é este.
+
+@ligacao
+Segue-se: Outros, porém, De modo algum, mas é semelhante a ele.
+
+@trecho Agostinho | tratado 44
+Os olhos abertos, com efeito, mudaram o rosto. Segue-se: Ele, porém, dizia, Que eu sou. Voz grata, para não ser condenada como ingrata.
+
+@trecho Crisóstomo | hom. 56
+Não se envergonhou, com efeito, da cegueira anterior, nem temeu o furor do povo, nem recusou mostrar-se a si mesmo, para proclamar o benfeitor. Segue-se: Diziam-lhe, pois: Como se te abriram os olhos? Este modo nem nós sabemos, nem o conhece aquele mesmo que foi curado; mas o que, de fato, foi feito, sabia, o modo, porém, não podia compreendê-lo: por isso se segue: Respondeu: Aquele homem que se chama Jesus, fez lodo, e untou os meus olhos. Vê como é verídico. Não disse de onde o fez: o que, com efeito, não sabia, não diz: pois não soube que cuspiu na terra. Que, porém, o untou por cima, aprendeu pelo sentido do tato. Segue-se. E disse: Vai à piscina de Siloé, e lava-te. E isto também testemunhou por ouvido: reconheceu, com efeito, a voz dele pela discussão com os discípulos. E porque se tinha preparado para uma só coisa, a saber, que tudo lhe fosse persuadido por quem mandava, acrescenta: E fui, e lavei-me, e vi.
+
+@trecho Agostinho | tratado 44
+Eis que se fez anunciador da graça, eis que evangeliza e confessa aos judeus. Aquele cego confessava, e o coração dos ímpios se estreitava, porque não tinham no coração o que ele já tinha no rosto: por isso se segue: E disseram: Onde está ele?
+
+@trecho Crisóstomo | como acima
+Diziam, porém, isto, meditando a morte; já tinham, com efeito, conspirado contra ele. Cristo, porém, não estava presente aos que eram curados, pois não buscava glória, nem exibir-se. Retirava-se também sempre, ao curar, Jesus, para que toda suspeita dos sinais fosse removida. Os que, com efeito, não o conheciam, como confessariam que por graça dele foram curados? por isso se segue: Disse: Não sei.
+
+@trecho Agostinho | tratado 44
+Nestas palavras era semelhante ao ungido que ainda não via: proclama, e não sabe o que proclama.
+
+@trecho Beda
+Por isso mantém a figura dos catecúmenos, que, embora creiam em Jesus, ainda assim, contudo, como que o ignoram, porque ainda não estão lavados. Era, porém, dos fariseus aprovar ou reprovar a obra.
+
+@trecho Crisóstomo | hom. 56
+Os judeus, pois, procurando, Onde está ele? queriam achá-lo, para levá-lo a eles; porque, porém, não o tiveram, levam o cego: por isso se segue: Levam aos fariseus aquele que fora cego, para, a saber, interrogá-lo mais veementemente. Por isso, porém, também o evangelista acrescenta: Era sábado quando Jesus fez o lodo, e abriu os olhos dele: para, a saber, demonstrar a mente má deles, e a causa por que o buscavam; para, a saber, achar ocasião contra ele, e para detrair do milagre por uma presumida prevaricação da lei: o que também é manifesto pelo que se segue: segue-se, com efeito: De novo, pois, os fariseus lhe perguntavam como vira. Vê, porém, como o cego não se perturba: quando, de fato, dizia às turbas, interrogado sem perigo, não era tão grande dizer a verdade; admirável é, porém, agora, que, posto em perigo maior, nem nega, nem diz o contrário do que antes: segue-se, com efeito: Ele, porém, disse-lhes: Pôs lodo sobre os meus olhos, e lavei-me, e vejo. Isto, porém, fala mais brevemente aos que já tinham ouvido: não disse, com efeito, o nome de quem dizia, nem que me disse, Vai e lava-te; mas logo: Pôs-me lodo sobre os olhos, e lavei-me, e vejo, e assim padeceram o contrário do que queriam: levaram-no, com efeito, como quem havia de negar, mas dele aprenderam com mais certeza.
+
+@ligacao
+Segue-se: Diziam, pois, alguns dos fariseus.
+
+@trecho Agostinho | tratado 44
+Não todos, mas alguns: já alguns, com efeito, estavam sendo ungidos. Diziam, pois, nem vendo nem ungidos: Este homem não é de Deus, porque não guarda o sábado. Ele, antes, guardava, que estava sem pecado: observar o sábado espiritualmente, com efeito, é não ter pecado; e isto adverte Deus quando recomenda o sábado, Ex 20: “Nenhuma obra servil fareis.” Que seja obra servil, ouvi do Senhor, acima em 8: Todo aquele que faz o pecado, é servo do pecado. Mas estes observavam o sábado carnalmente, violavam-no espiritualmente.
+
+@trecho Crisóstomo | hom. 56
+Maliciosamente, porém, calando o que foi feito, punham em meio a presumida prevaricação: não diziam, com efeito, que cura no sábado, mas que não guarda o sábado. Segue-se: Outros diziam: Como pode um homem pecador fazer estes sinais? Eram, com efeito, induzidos pelos sinais: mas estavam fracamente dispostos: era conveniente, com efeito, mostrar como o sábado não é violado; mas ainda não tinham esta mente, de que era Deus, para poderem responder que o Senhor do sábado fez isto. Nenhum deles, enfim, ousava dizer manifestamente o que queria, mas na ambiguidade: uns, de fato, por improbidade, outros, porém, por amor do principado. Segue-se: E havia entre eles um cisma.
+
+@trecho Agostinho | como acima
+Era dia, com efeito, Cristo, que divide entre a luz e as trevas.
+
+@trecho Crisóstomo | hom. 57
+Querendo, porém, os que tinham dito, Um homem pecador não pode fazer tais sinais, fechar a boca dos outros, levam ao meio aquele que recebeu a experiência da virtude, para que não pareça que eles mesmos usam de advocacia: por isso se segue: Dizem, pois, de novo ao cego: Tu, que dizes dele, que te abriu os olhos?
+
+@trecho Teofilato
+Vê como benevolamente perguntam: não disseram, com efeito: Tu, que dizes daquele que não observa o sábado? mas lembram o milagre: Como te abriu os olhos? quase incitando o próprio curado; como se dissessem: Fez-te bem, por isso deves proclamá-lo.
+
+@trecho Agostinho | tratado 44
+Ou então, procuravam como caluniar o homem, para expulsá-lo da sinagoga. Mas ele exprimiu constantemente o que sentia: por isso se segue: Ele, porém, disse que é Profeta. Ainda ungido, de fato, no coração, não confessava ainda o Filho de Deus; não mente, contudo: o próprio Senhor, com efeito, diz de si em Lc 4: “Não há profeta sem honra senão na sua pátria.”
