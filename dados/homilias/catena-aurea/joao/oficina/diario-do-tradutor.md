@@ -2533,3 +2533,15 @@ Leituras pelo sentido: ver a parte G.
 - Só escrevi em `oficina/` (rascunhos/jo09.txt, especificacoes/jo09.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
 - Commits parciais enviados antes da entrega: seções 1-2 `2c2a59a`; seções 1-4 `67f282c`. O commit final traz as 5 seções.
 Entregue para revisão.
+
+## Fecho do lote jo03, jo02 e jo09 (tarefa 2-03, ciclo 2)
+
+| Capítulo | Commit de entrega | Parciais | Blocos | Dúvidas | Erros de Parma |
+|---|---|---|---|---|---|
+| jo03 | `c250a0a` | `d4703a4` (seções 1-4), `ac4ea7c` (seções 1-8) | 145 | 72 | 7 |
+| jo02 | `89870cc` | `7dc94d5` (seções 1-2), `5c102b1` (seções 1-4) | 104 | 92 | 5 |
+| jo09 | `ebfe590` | `2c2a59a` (seções 1-2), `67f282c` (seções 1-4) | 84 | 63 | 4 |
+
+Verificação final nos três capítulos: `medir-rascunho` com 0 erros e 0 avisos; `verificar-espec` e `verificar-diario` em 0; testes com 918 aprovados e 0 falhas.
+
+Limitações do lote: as referências bíblicas não foram conferidas contra um texto bíblico; as testemunhas de `fontes/` (Arquivo, Vivès e Tesseract) foram comparadas só por texto, sem as imagens, e cada pergunta de G diz «não conferi na imagem»; o Oxford, as traduções modernas e o Corpus Thomisticum não foram consultados. Muitas linhas do log não têm busca própria nas testemunhas: só as frases suspeitas foram pesquisadas, e o que cada busca achou está nas perguntas G e na parte E de cada capítulo.
