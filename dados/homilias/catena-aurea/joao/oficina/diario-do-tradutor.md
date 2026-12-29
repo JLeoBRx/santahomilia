@@ -3792,3 +3792,14 @@ Leituras pelo sentido: ver a parte G.
 - Só escrevi em `oficina/` (rascunhos/jo05.txt, especificacoes/jo05.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
 - Commits parciais enviados antes da entrega: seções 1-3 `f8de5b8`; seções 1-5 `5655caa`; seções 1-7 `01bc072`; seções 1-9 `a248157`. O commit final traz as 10 seções.
 Entregue para revisão.
+
+## Fecho do lote jo04 e jo05 (tarefa 2-03, ciclo 3)
+
+| Capítulo | Commit de entrega | Parciais | Blocos | Dúvidas | Erros de Parma |
+|---|---|---|---|---|---|
+| jo04 | `da9bfc3` | `8c54d80` (seções 1-4), `d731616` (seções 1-8) | 169 | 116 | 19 |
+| jo05 | `691b420` | `f8de5b8` (seções 1-3), `5655caa` (seções 1-5), `01bc072` (seções 1-7), `a248157` (seções 1-9) | 143 | 101 | 13 |
+
+Verificação final nos dois capítulos: `medir-rascunho` com 0 erros (jo04 sem avisos; jo05 com 1 aviso de algarismos, «Psal. 53» lido «33», com exame na especificação); `verificar-espec` e `verificar-diario` em 0; testes com 921 aprovados e 0 falhas.
+
+Limitações do lote: as referências bíblicas não foram conferidas contra um texto bíblico; as testemunhas de `fontes/` (Arquivo, Vivès e Tesseract) foram comparadas só por texto, sem as imagens, e cada pergunta de G diz «não conferi na imagem»; o Oxford, as traduções modernas e o Corpus Thomisticum não foram consultados. Muitas linhas do log não têm busca própria nas testemunhas: só as frases suspeitas foram pesquisadas, e o que cada busca achou está nas perguntas G e na parte E de cada capítulo. Os nomes e termos sem precedente em `portugues/` (por exemplo Dositeu, Garizim, Somer, arquissinagogo, Anticristo, «indissemelhança», «vista enferma») estão marcados na parte E.
