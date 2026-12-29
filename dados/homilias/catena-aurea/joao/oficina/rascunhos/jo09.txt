@@ -3,7 +3,7 @@
 @original latim/jo09.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 2, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo09.json
-@parcial secoes 1-2
+@parcial secoes 1-4
 
 @secao 1 | Vulgata Jo 9,1-7 | atual Jo 9,1-7 | Parma p. 365 (Evangelho), p. 365–367 (comentário)
 
@@ -116,3 +116,108 @@ Vê como benevolamente perguntam: não disseram, com efeito: Tu, que dizes daque
 
 @trecho Agostinho | tratado 44
 Ou então, procuravam como caluniar o homem, para expulsá-lo da sinagoga. Mas ele exprimiu constantemente o que sentia: por isso se segue: Ele, porém, disse que é Profeta. Ainda ungido, de fato, no coração, não confessava ainda o Filho de Deus; não mente, contudo: o próprio Senhor, com efeito, diz de si em Lc 4: “Não há profeta sem honra senão na sua pátria.”
+
+@secao 3 | Vulgata Jo 9,18-23 | atual Jo 9,18-23 | Parma p. 365 (Evangelho), p. 368 (comentário)
+
+@evangelho
+Não creram, pois, os judeus, dele, que tivesse sido cego e visse, até que chamaram os pais daquele que tinha visto, e os interrogaram, dizendo: É este o vosso filho, que vós dizeis que nasceu cego? Como, pois, vê agora? Responderam-lhes os seus pais, e disseram: Sabemos que este é o nosso filho, e que nasceu cego. Como, porém, vê agora, não sabemos; ou quem lhe abriu os olhos, nós não sabemos: interrogai-o: tem idade, fale ele de si. Isto disseram os seus pais, porque temiam os judeus. Já, com efeito, os judeus tinham conspirado que, se alguém o confessasse ser o Cristo, fosse posto fora da sinagoga. Por isso os seus pais disseram: Porque tem idade, interrogai-o.
+
+@trecho Crisóstomo | hom. 57
+Como os fariseus não puderam atordoar o cego, mas viam que ele, com toda a publicidade, proclamava o seu benfeitor, julgavam anular o milagre de Cristo por meio dos pais: por isso se diz: Não creram, pois, os judeus, dele, que tivesse sido cego e visse, até que chamaram os pais daquele que tinha visto.
+
+@trecho Agostinho | tr. 44
+Isto é, que fora cego e vira.
+
+@trecho Crisóstomo | acima
+Mas tal é a natureza da verdade: por aquilo mesmo por que se julga sofrer insídias, por isso se torna mais forte: a mentira, com efeito, a si mesma se opõe, e por aquilo mesmo por que parece lesar a verdade, por isso a mostra mais clara; o que também agora aconteceu. Para que ninguém dissesse que os vizinhos nada disseram de certo, mas falaram por certa semelhança, os pais são levados ao meio, que mais conheciam o seu filho. Pondo-os, porém, no meio, interrogam com muito furor: por isso se segue: E os interrogaram, dizendo: É este o vosso filho? e não dizem, O que outrora foi cego, mas, que dizeis que nasceu cego. Ó iníquos! Que pai escolheria mentir tais coisas do filho? Só não dizem, Que vós fizestes cego. Por estas duas coisas, porém, tentam induzi-los à negação: e no que dizem, que dizeis que nasceu cego, e no que acrescentam, Como, pois, vê agora?
+
+@trecho Teofilato
+Como se dissessem: Ou é falso que agora veja, ou o que primeiro, que fora cego; mas consta que é verdade que vê: foi falso, pois, que o dizíeis cego.
+
+@trecho Crisóstomo | no lugar citado
+Feitas, pois, três interrogações: se é filho deles, se foi cego, e como viu, confessam duas: por isso se segue: Responderam-lhes, pois, os seus pais, e disseram: Sabemos que este é o nosso filho, e que nasceu cego. A terceira, porém, rejeitam: por isso acrescentam: Como, porém, vê agora não sabemos, ou quem lhe abriu os olhos nós não sabemos. E isto também se fez pela verdade, para que nenhum outro, mas aquele que foi curado, e que era digno de fé, o confessasse: por isso se segue: Interrogai-o: tem idade, fale ele de si.
+
+@trecho Agostinho | tratado 44
+Como se dissessem: Justamente seríamos obrigados a falar por um infante, porque ele mesmo não poderia falar por si. Sabemos que é cego de nascença, mas falando.
+
+@trecho Crisóstomo | hom. 57
+Como, pois, foram gratos os pais, que calaram algumas das coisas que sabiam por temor dos judeus? Segue-se, com efeito, Isto diziam os seus pais, porque temiam os judeus. De novo também aqui o evangelista introduz a opinião e a mente dos judeus: por isso se segue: Já, com efeito, os judeus tinham conspirado que, se alguém o confessasse ser o Cristo, fosse posto fora da sinagoga.
+
+@trecho Agostinho | tratado 44
+Já não era mal ser posto fora da sinagoga: aqueles expulsavam, Cristo recebia.
+
+@ligacao
+Segue-se: Por isso os seus pais disseram: Porque tem idade, interrogai-o.
+
+@trecho Alcuíno
+No que o evangelista mostra que eles responderam tais coisas não por ignorância, mas por medo.
+
+@trecho Teofilato
+Eram, com efeito, mais fracos do que o filho, que estava presente como testemunha intrépida da verdade, tendo os olhos da inteligência iluminados por Deus.
+
+@secao 4 | Vulgata Jo 9,24-34 | atual Jo 9,24-34 | Parma p. 365 (Evangelho), p. 368–369 (comentário)
+
+@evangelho
+Chamaram, pois, de novo o homem que fora cego, e lhe disseram: Dá glória a Deus. Nós sabemos que este homem é pecador, Disse-lhes, pois, ele: Se é pecador, não sei: uma coisa sei, que, sendo cego, agora vejo. Disseram-lhe, pois: Que te fez? Como te abriu os olhos? Respondeu-lhes: Já vos disse, e ouvistes. Que quereis ouvir de novo? Acaso também vós quereis tornar-vos seus discípulos? Amaldiçoaram-no, pois, e disseram: Sê tu discípulo dele; nós, porém, somos discípulos de Moisés. Nós sabemos que Deus falou; este, porém, não sabemos de onde é. Respondeu aquele homem, e disse-lhes: Nisto, com efeito, é admirável que vós não saibais de onde é, e abriu os meus olhos. Sabemos, porém, que Deus não ouve os pecadores; mas se alguém é cultor de Deus, e faz a vontade dele, a este ouve. Desde o século não se ouviu que alguém abrisse os olhos de um cego de nascença. Se este não fosse de Deus, não poderia fazer coisa alguma. Responderam e disseram-lhe: Em pecados nasceste todo, e tu nos ensinas? E expulsaram-no para fora.
+
+@trecho Crisóstomo | homil. 57
+Como os pais enviaram os fariseus àquele que foi curado, chamaram-no de novo uma segunda vez: por isso se diz: Chamaram, pois, de novo o homem que fora cego. Não dizem, porém, manifestamente, Nega que Cristo te curou; mas sob pretexto de religião querem induzi-lo a isto: por isso se segue: Dá glória a Deus; como se dissessem: Confessa que este nada operou.
+
+@trecho Agostinho | tratado 44
+Nega o que recebeste. Isto claramente não é dar glória a Deus, mas antes blasfemar contra Deus.
+
+@trecho Alcuíno
+Queriam, porém, que ele desse glória a Deus de tal modo que, como eles mesmos, dissesse que Cristo é pecador: por isso se segue: Nós sabemos que este homem é pecador.
+
+@trecho Crisóstomo | hom. 58
+Como, pois, não o repreendestes quando dizia, acima em 8: Quem de vós me arguirá de pecado?
+
+@trecho Alcuíno
+Mas ele, para nem se expor à calúnia, nem ocultar a verdade, não disse, Sei que ele é justo: pois se segue: Diz, pois, ele: Se é pecador, não sei.
+
+@trecho Crisóstomo | homil. 57
+Como é que quem disse, Que é Profeta, agora diz: Se é pecador não sei? Teria temido agora o cego? Longe disso; mas quis livrar Cristo da acusação pelo testemunho do fato, e não pela sua voz, e tornar a sua resposta digna de fé pelo benefício recebido: por isso acrescenta: Uma coisa sei, que, sendo cego, agora vejo; como se dissesse: Nada digo agora sobre isto, se é pecador, mas digo de novo o que manifestamente conheci. Porque, pois, não puderam subverter o que foi feito, voltam aos primeiros discursos, perguntando de novo o modo da cura; como cães, de fato, que buscam a caça ora aqui ora ali: por isso se segue: Disseram-lhe, pois: Que te fez? Como te abriu os olhos? isto é, acaso por algum prestígio? Não disseram, com efeito, Como viste? Mas Como te abriu os olhos? dando ocasião de detrair da sua operação. Enquanto, pois, a coisa precisava de inquirição, o cego falava com negligência; mas porque já tinha vencido, fala-lhes daí por diante com audácia: por isso se segue: Respondeu-lhes: Já vos disse, e ouvistes; que quereis ouvir de novo? como se dissesse: Não atendeis ao que se diz: por isso não vos responderei mais, interrogando vós inutilmente, e não querendo aprender, mas cavilar sobre o que se diz: por isso se segue: Acaso também vós quereis tornar-vos seus discípulos?
+
+@trecho Agostinho | tratado 44
+Que é, Acaso também vós, senão porque já eu sou, acaso também vós quereis? Já vejo, mas não invejo. Isto dizia já irritado contra a dureza dos judeus, e de cego vendo, não suportando cegos.
+
+@trecho Crisóstomo | hom. 57
+Assim, talvez, que coisa é a verdade, tão fraca é a mentira: a verdade, com efeito, ainda que assuma desprezados, torna-os ou mostra-os ilustres; a mentira, porém, ainda que esteja com os fortes, mostra-os fracos.
+
+@ligacao
+Segue-se: Amaldiçoaram-no, pois, e disseram: Sê tu discípulo dele.
+
+@trecho Agostinho | tratado 44
+É maldição, se examinas o coração, não se pesas as palavras. Tal maldição sobre nós e sobre os nossos filhos.
+
+Segue-se: Nós, porém, somos discípulos de Moisés; nós sabemos que Deus falou a Moisés. Mas então saberíeis, porque por Moisés foi predito Deus: tendes, com efeito, o Senhor que diz, acima em 5: Se creísseis em Moisés, creríeis também em mim: de mim, com efeito, aquele escreveu. Assim, pois, seguis o servo e voltais o dorso contra o Senhor? pois acrescentais: Este, porém, não sabemos de onde é.
+
+@trecho Crisóstomo | hom. 57
+As coisas que conheceis pela vista, julgais menores do que as ouvidas: aquelas, com efeito, que dizeis saber, ouvistes dos antepassados. Mas acaso não é mais digno de fé aquele que certificou que vem de Deus pelos milagres, que não só ouvistes, mas vistes? Por isso se segue: Respondeu aquele homem, e disse-lhes: Nisto, com efeito, é admirável, que vós não saibais de onde é, e abriu os meus olhos. Em toda parte introduz o sinal, porque isto não podiam depravar, mas por ele eram convencidos: e porque tinham dito que um homem pecador não pode fazer tais sinais, daí por diante assume o juízo deles, trazendo-lhes à memória as suas próprias palavras: por isso acrescenta: Sabemos, porém, que Deus não ouve os pecadores; como se dissesse: Esta opinião é comum a mim e a vós.
+
+@trecho Agostinho | tratado 44
+Ainda assim fala como ungido; pois Deus também ouve os pecadores. Se, com efeito, não ouvisse, em vão diria o publicano Lc 18: “Deus, sê propício a mim pecador:” daquela confissão mereceu a justificação, como o próprio cego a iluminação.
+
+@trecho Teofilato
+Ou então, deve-se dizer que, o que foi dito, Deus não ouve os pecadores, isto significa que Deus não concede aos pecadores fazer milagres. Quando, porém, imploram perdão dos delitos, são transferidos do grau dos que pecam ao estado dos penitentes.
+
+@trecho Crisóstomo | hom. 57
+E vê que, quando disse acima, Se é pecador não sei, não o disse duvidando: aqui, com efeito, não só o escusa de pecados, mas o mostra muito agradável a Deus: pois acrescenta: Se alguém é cultor de Deus, e faz a vontade dele, a este ouve. Não basta, com efeito, conhecer a Deus, mas fazer a vontade dele. Depois exalta o que foi feito, dizendo: Desde o século não se ouviu que alguém abrisse os olhos de um cego de nascença; como se dissesse: Se confessais que Deus não ouve os pecadores; este, porém, fez um milagre, e tal qual nenhum dos homens fez; é manifesto que a virtude pela qual o fez é maior do que a que é segundo o homem: por isso acrescenta: Se este não fosse de Deus, não poderia fazer coisa alguma.
+
+@trecho Agostinho | tratado 44
+Com liberdade, com constância, com veracidade. Estas coisas, com efeito, que foram feitas pelo Senhor, por quem seriam feitas senão por Deus? Ou quando seriam feitas tais coisas pelos discípulos, se neles não habitasse o Senhor?
+
+@trecho Crisóstomo | hom. 57
+Como, pois, falando a verdade, em nada foi confundido; quando sobretudo convinha admirá-lo, então o condenam: segue-se, com efeito: Responderam-lhe: Em pecados nasceste todo, e tu nos ensinas?
+
+@trecho Agostinho | tratado 44
+Que é todo? Com os olhos fechados. Mas quem abriu os olhos, salva também o todo.
+
+@trecho Crisóstomo | hom. 57
+Ou então, dizem, Todo; como se dissessem: Desde a primeira idade estás em pecados. Aqui, pois, lançam-lhe em rosto a cegueira dele, mostrando que por causa dos pecados se fez cego; o que não tinha razão. Enquanto, pois, esperavam que ele havia de negar, julgavam-no digno de fé; mas agora o expulsam: por isso se segue: E expulsaram-no para fora.
+
+@trecho Agostinho | como acima
+Eles mesmos o tinham feito mestre, eles mesmos, para aprender, tantas vezes interrogaram, e ingratos lançaram fora o que ensinava.
+
+@trecho Beda
+Costuma, com efeito, o costume dos maiores desdenhar de aprender algo dos menores.
