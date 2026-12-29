@@ -306,6 +306,78 @@
    "latim": "Quid est totus? Cum oculis clausis. Sed qui aperuit oculos, salvat et totum.",
    "traducao": "Que é todo? Com os olhos fechados. Mas quem abriu os olhos, salva também o todo.",
    "nota": "«salvat et totum» → «salva também o todo»; sujeito: «qui aperuit», sem vírgula entre sujeito e verbo… a vírgula de Parma entre «oculos» e «salvat» foi tirada."
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "latim": "Et vidisti eum, et qui loquitur tecum, ipse est.",
+   "traducao": "Tu o viste, e o que fala contigo, ele mesmo é.",
+   "nota": "«Et vidisti eum» → «Tu o viste» (o «Et» inicial e o «tu» retomam o interlocutor); a vírgula de Parma entre «tecum» e «ipse» fica (sujeito relativo longo)."
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "latim": "Dixit eis Jesus Si caeci essetis, non haberetis peccatum.",
+   "traducao": "Disse-lhes Jesus: Se fôsseis cegos, não teríeis pecado.",
+   "nota": "Parma não põe pontuação entre «Jesus» e «Si»; pus dois-pontos antes da fala; «Si essetis ... haberetis» → «Se fôsseis ... teríeis» (irreal). Dúvida em G."
+  },
+  {
+   "bloco": "secao 5 trecho 1",
+   "latim": "et eum suscepit sicut agonotheta athletam multum laborantem, et coronavit",
+   "traducao": "e o recebeu como o agonoteta ao atleta que muito trabalhou, e o coroou",
+   "nota": "«agonotheta» → «agonoteta» (o juiz dos jogos; sem precedente em portugues/); «multum laborantem» → «que muito trabalhou»."
+  },
+  {
+   "bloco": "secao 5 trecho 2",
+   "latim": "Sed quia haereticis pene omnibus hoc nomen in ore esset futurum ut Christum confiterentur, et Filium tamen negarent",
+   "traducao": "Mas porque a quase todos os hereges haveria de estar na boca este nome, de modo que confessassem Cristo, e negassem contudo o Filho",
+   "nota": "«esset futurum ut» → «haveria de ... de modo que»; «pene omnibus» → «a quase todos»."
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "latim": "sed medie adhuc loquitur",
+   "traducao": "mas fala ainda de modo médio",
+   "nota": "«medie» → «de modo médio» (de maneira intermediária; sem precedente); alternativa: «de modo intermediário»."
+  },
+  {
+   "bloco": "secao 5 trecho 5",
+   "latim": "Parum est credere; vis videre qualem credat?",
+   "traducao": "Pouco é crer; queres ver qual crença?",
+   "nota": "«qualem credat» → «qual crença» (alternativa: «como crê»); frase breve e obscura; traduzi à letra."
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "latim": "Per hoc igitur ejus divinam virtutem ostendit, verbo opus adjungens.",
+   "traducao": "Por isto, pois, mostra a sua divina virtude, juntando a obra à palavra.",
+   "nota": "«virtutem» → «virtude»; «verbo» → «palavra» (fala; minúscula)."
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "latim": "Dominus autem illum ferventiorem circa fidem fecit, et eos qui eum sequebantur, erexit",
+   "traducao": "O Senhor, porém, tornou-o mais fervoroso quanto à fé, e levantou os que o seguiam",
+   "nota": "Parma põe vírgula depois de «sequebantur» (antes de «erexit») e omite a pontuação antes de «unde»; tirei a vírgula (sujeito/objeto longo) e pus dois-pontos. Dúvida em G."
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "latim": "Nunc vos quia dicitis, Videmus, peccatum vestrum manet",
+   "traducao": "Agora, porém, porque dizeis, Vemos, o vosso pecado permanece",
+   "nota": "«vos» → «vero» (tabela D5, l382:262:1000): «Nunc vero quia dicitis» → «Agora, porém, porque dizeis»."
+  },
+  {
+   "bloco": "secao 5 trecho 9",
+   "latim": "«Gentes quae non quaerebant justitiam, invenerunt justitiam quae est ex fide Christi; Israel autem persequens legem justitiae, in legem justitiae non pervenit.»",
+   "traducao": "“Os gentios, que não buscavam a justiça, alcançaram a justiça que vem da fé de Cristo; Israel, porém, perseguindo a lei da justiça, não chegou à lei da justiça.”",
+   "nota": "Aspas «» → “”; «Rom. 9» → «Rm 9»; «Gentes» → «os gentios» (minúscula); a vírgula depois de «Os gentios» fica como Parma a põe; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 5 trecho 12",
+   "latim": "Non considerantes factum in caeco miraculum, non estis digni venia, quasi ex visis miraculis ad fidem non attracti.",
+   "traducao": "Não considerando o milagre feito no cego, não sois dignos de perdão, como quem, pelos milagres vistos, não foi atraído à fé.",
+   "nota": "«quasi ... non attracti» → «como quem ... não foi atraído» (comparação de motivo)."
+  },
+  {
+   "bloco": "secao 5 trecho 13",
+   "latim": "audierunt hoc quidam ex Phasisaeis qui cum ipso erant",
+   "traducao": "diz que alguns dos fariseus que estavam com ele ouviram isto",
+   "nota": "«Phasisaeis» → «Pharisaeis» (tabela D5, l382:2160:1327): «fariseus»."
   }
  ],
  "erros_de_parma": [
@@ -324,6 +396,22 @@
    "le": "fortibus",
    "traducao": "a mentira, porém, ainda que esteja com os fortes, mostra-os fracos",
    "nota": "«fertibus» → «fortibus»: «cum fortibus»."
+  },
+  {
+   "chave": "l382:262:1000",
+   "bloco": "secao 5 trecho 8",
+   "parma": "vos",
+   "le": "vero",
+   "traducao": "Agora, porém, porque dizeis, Vemos, o vosso pecado permanece",
+   "nota": "«vos» → «vero» (leitura «Nunc vero quia dicitis»)."
+  },
+  {
+   "chave": "l382:2160:1327",
+   "bloco": "secao 5 trecho 13",
+   "parma": "Phasisaeis",
+   "le": "Pharisaeis",
+   "traducao": "diz que alguns dos fariseus que estavam com ele ouviram isto",
+   "nota": "«Phasisaeis» → «Pharisaeis»."
   }
  ],
  "exames": {}

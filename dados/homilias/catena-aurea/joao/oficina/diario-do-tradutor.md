@@ -2239,14 +2239,14 @@ Leituras pelo sentido: ver a parte G.
 - Commits parciais enviados antes da entrega: seções 1-2 `7dc94d5`; seções 1-4 `5c102b1`. O commit final traz as 6 seções.
 Entregue para revisão.
 
-## jo09 — capítulo 9 (ciclo 2) — PARCIAL, seções 1 a 2
+## jo09 — capítulo 9 (ciclo 2)
 
 ### A. Ficha
 
-- Capítulo 9 de João (Jo 9,1-41), 5 seções; Parma p. 365–370; 69 blocos de texto: 4 Evangelhos, 60 trechos e 5 ligações.
-- Ficha: o capítulo tem 6 seções (Jo 2,1-25, em secoes.json): as bodas de Caná (seções 1 e 2), a descida a Cafarnaum e a subida a Jerusalém (3), a expulsão dos vendedores (4), o sinal do templo (5) e os que criam no nome (6).
-- Linhas de revisao/erros-de-parma.tsv para o capítulo 2: 5 («Jesus»→«Jesu», «aestas»→«aetas», «cum»→«eum», «ae»→«ac» e «quadragintasex»→«quadraginta sex»), todas registradas.
-- Particularidades: um ponto solto antes de «scilicet» (seção 5, trecho 6) e outro dentro de «templum. intelligitur»; indicação com «?» fora do parêntese (seção 1, trecho 11); «qvi» e «vnde» com v por u; aspas desencontradas em 1Cor 12 (seção 5, trecho 7); indicação «Al ille dicebat de templo».
+- Capítulo 9 de João (Jo 9,1-41), 5 seções; Parma p. 365–370; 84 blocos de texto: 5 Evangelhos, 74 trechos e 5 ligações.
+- Ficha: o capítulo tem 5 seções (Jo 9,1-41, em secoes.json): a cura do cego de nascença (seções 1 e 2), o interrogatório dos pais (3), a segunda interrogação do cego e a expulsão (4) e a confissão do cego e a cegueira dos fariseus (5).
+- Linhas de revisao/erros-de-parma.tsv para o capítulo 9: 4 («habeo,»→«habet», «fertibus»→«fortibus», «vos»→«vero» e «Phasisaeis»→«Pharisaeis»), todas registradas.
+- Particularidades: «quam» no lugar de «quem» no Evangelho da seção 3; marca de nota «(1)» nas testemunhas na frase «Itaque forte quid est veritas» (seção 4); parágrafo duplo dentro do trecho de Agostinho da seção 4; «e!» por «et» e «improbilitatem» na seção 2; várias citações bíblicas sem conferência.
 
 ### B. Log, seção a seção
 
@@ -2429,19 +2429,67 @@ Entregue para revisão.
 - jo09-s4-45 | indicação | LA: «(homil. 57).» | PT: «homil. 57» | indicação traduzida pela tabela de ../marcos/TRADUCAO.md e de TRADUCAO.md e pelos precedentes de jo01; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "homil. 57" em portugues/jo00 e jo01, nos outros rascunhos do lote e em ../marcos/portugues → nenhum achado) | confiança: média
 - jo09-s4-46 | indicação | LA: «(hom. 58).» | PT: «hom. 58» | indicação traduzida pela tabela de ../marcos/TRADUCAO.md e de TRADUCAO.md e pelos precedentes de jo01; nada foi acrescentado. | precedente: mc09 (conferido: grep -n "hom. 58" ../marcos/portugues/mc09.txt → linha 122) | confiança: média
 
+#### Seção 5 (Jo 9,35-41)
+
+- jo09-s5-01 | evangelho | LA: «Audivit Jesus quia ejecerunt eum foras, et cum invenisset eum, dixit ei: Tu credis in Filium Dei?» | PT: «Ouviu Jesus que o tinham expulsado para fora, e, tendo-o achado, disse-lhe: Tu crês no Filho de Deus?» | «quia ejecerunt» → «que o tinham expulsado» (completiva, mais-que-perfeito do português); «cum invenisset» → «tendo-o achado». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-02 | evangelho | LA: «Quis est, Domine, ut credam in eum?» | PT: «Quem é, Senhor, para que eu creia nele?» | «ut credam» → «para que eu creia» (final); «Domine» → «Senhor». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-03 | evangelho | LA: «Et vidisti eum, et qui loquitur tecum, ipse est.» | PT: «Tu o viste, e o que fala contigo, ele mesmo é.» | «Et vidisti eum» → «Tu o viste» (o «Et» inicial e o «tu» retomam o interlocutor); a vírgula de Parma entre «tecum» e «ipse» fica (sujeito relativo longo). | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- jo09-s5-04 | evangelho | LA: «At ille ait, Credo, Domine; et procidens adoravit eum.» | PT: «Mas ele disse, Creio, Senhor; e, prostrando-se, adorou-o.» | «procidens» → «prostrando-se». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-05 | evangelho | LA: «Et dixit eis Jesus: in judicium ego in hunc mundum veni, ut qui non vident videant, et qui vident caeci fiant.» | PT: «E Jesus lhes disse: para juízo eu vim a este mundo, para que os que não veem vejam, e os que veem se tornem cegos.» | «in judicium» com minúscula depois de dois-pontos (Parma): mantive «para juízo» com minúscula; «ut ... videant ... fiant» → «para que ... vejam ... se tornem». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-06 | evangelho | LA: «Dixit eis Jesus Si caeci essetis, non haberetis peccatum.» | PT: «Disse-lhes Jesus: Se fôsseis cegos, não teríeis pecado.» | Parma não põe pontuação entre «Jesus» e «Si»; pus dois-pontos antes da fala; «Si essetis ... haberetis» → «Se fôsseis ... teríeis» (irreal). Dúvida em G. | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- jo09-s5-07 | evangelho | LA: «Nunc vero dicitis, Quia videmus, Peccatum vestrum manet.» | PT: «Agora, porém, dizeis, Que vemos, o vosso pecado permanece.» | «Quia» que abre a fala → «Que»; «Peccatum» com maiúscula depois da vírgula (Parma): na tradução, minúscula («o vosso pecado»), por ser a oração principal que segue. | precedente: jo00 (conferido: grep -n "Que" portugues/jo00.txt → linha 15) | confiança: alta
+- jo09-s5-08 | sintaxe | LA: «Qui propter veritatem et Christi confessionem injuria opprimuntur, hi maxime honorantur» | PT: «Os que, por causa da verdade e da confissão de Cristo, são oprimidos por injúria, estes são sobretudo honrados» | «Qui ... opprimuntur, hi ... honorantur» → «Os que ... são oprimidos, estes são ... honrados» (relativo + demonstrativo; vírgula de Parma separa). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-09 | sintaxe | LA: «et eum suscepit sicut agonotheta athletam multum laborantem, et coronavit» | PT: «e o recebeu como o agonoteta ao atleta que muito trabalhou, e o coroou» | «agonotheta» → «agonoteta» (o juiz dos jogos; sem precedente em portugues/); «multum laborantem» → «que muito trabalhou». | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- jo09-s5-10 | sintaxe | LA: «Interrogat autem non ignorans, sed volens seipsum notum facere, et ostendens quoniam multum appretiatur ejus fidem» | PT: «Interroga, porém, não ignorando, mas querendo dar-se a conhecer, e mostrando que aprecia muito a fé dele» | «seipsum notum facere» → «dar-se a conhecer»; «appretiatur» → «aprecia». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-11 | sintaxe | LA: «Melior est faciens voluntatem Dei, quam decies mille iniqui.» | PT: «Melhor é o que faz a vontade de Deus do que dez mil iníquos.» | «decies mille» → «dez mil». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-12 | sintaxe | LA: «Si autem sola Christi qualiscumque confessio fidei esset consummatio, dictum fuisset, Tu credis in Christum?» | PT: «Se, porém, a só confissão de Cristo, qualquer que fosse, fosse a consumação da fé, teria sido dito, Tu crês em Cristo?» | «sola» → «a só confissão» (só antes do substantivo, depois do artigo); «qualiscumque» → «qualquer que fosse». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-13 | sintaxe | LA: «Sed quia haereticis pene omnibus hoc nomen in ore esset futurum ut Christum confiterentur, et Filium tamen negarent» | PT: «Mas porque a quase todos os hereges haveria de estar na boca este nome, de modo que confessassem Cristo, e negassem contudo o Filho» | «esset futurum ut» → «haveria de ... de modo que»; «pene omnibus» → «a quase todos». | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- jo09-s5-14 | sintaxe | LA: «Credidisse autem in Dei Filium quid proficit, si credatur in creaturam» | PT: «Crer, porém, no Filho de Deus, que aproveita, se se crê numa criatura» | «credatur in creaturam» → «se crê numa criatura» (impessoal passivo). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-15 | sintaxe | LA: «Desiderantis et valde inquirentis animae verbum est. Pro quo tot disputavit, hunc ignorat, ut discas in eo veritatis amorem.» | PT: «É palavra de alma que deseja e muito inquire. Aquele por quem tanto disputou, a este ignora, para que aprendas nele o amor da verdade.» | «verbum» → «palavra» (fala; minúscula); «ut discas» → «para que aprendas» (tu). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-16 | sintaxe | LA: «sed medie adhuc loquitur» | PT: «mas fala ainda de modo médio» | «medie» → «de modo médio» (de maneira intermediária; sem precedente); alternativa: «de modo intermediário». | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- jo09-s5-17 | sintaxe | LA: «Hoc autem dicit, ut reducat ei in memoriam sanitatem, et quia ab ipso virtutem videndi acceperat.» | PT: «Diz isto, porém, para lhe trazer à memória a sanidade, e porque dele recebera a virtude de ver.» | «sanitatem» → «sanidade»; «virtutem videndi» → «a virtude de ver» (poder). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-18 | sintaxe | LA: «non alius et alius secundum errorem Nestorii» | PT: «não um e outro segundo o erro de Nestório» | «Nestorii» → «de Nestório» (regra). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-19 | sintaxe | LA: «Modo lavat faciem cordis ejus. Denique jam facie lota cordis, et mundata conscientia» | PT: «Agora lava o rosto do coração dele. Enfim, já lavado o rosto do coração, e purificada a consciência» | «facie lota» → «lavado o rosto» (ablativo absoluto). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-20 | sintaxe | LA: «Parum est credere; vis videre qualem credat?» | PT: «Pouco é crer; queres ver qual crença?» | «qualem credat» → «qual crença» (alternativa: «como crê»); frase breve e obscura; traduzi à letra. | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- jo09-s5-21 | sintaxe | LA: «In quo possunt sumere exemplum, ut non erecta cervice quis Dominum roget» | PT: «Nisto podem tomar exemplo, para que ninguém rogue ao Senhor de cerviz erguida» | «ut non ... quis» → «para que ninguém»; «erecta cervice» → «de cerviz erguida». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-22 | sintaxe | LA: «Per hoc igitur ejus divinam virtutem ostendit, verbo opus adjungens.» | PT: «Por isto, pois, mostra a sua divina virtude, juntando a obra à palavra.» | «virtutem» → «virtude»; «verbo» → «palavra» (fala; minúscula). | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- jo09-s5-23 | sintaxe | LA: «Dominus autem illum ferventiorem circa fidem fecit, et eos qui eum sequebantur, erexit» | PT: «O Senhor, porém, tornou-o mais fervoroso quanto à fé, e levantou os que o seguiam» | Parma põe vírgula depois de «sequebantur» (antes de «erexit») e omite a pontuação antes de «unde»; tirei a vírgula (sujeito/objeto longo) e pus dois-pontos. Dúvida em G. | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- jo09-s5-24 | sintaxe | LA: «Dies enim erat inter lucem et tenebras discurrens.» | PT: «Era dia, com efeito, correndo entre a luz e as trevas.» | «discurrens» → «correndo». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-25 | sintaxe | LA: «Sed quid est quod sequitur, Et qui vident, caeci fiant? Audi quod sequitur» | PT: «Mas que é o que se segue, E os que veem se tornem cegos? Ouve o que se segue» | «quod sequitur» (verbo; 2 vezes) → «o que se segue»; «Audi» → «Ouve» (tu). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-26 | sintaxe | LA: «Hoc enim eos movebat, Et qui vident, caeci fiant. Sequitur: Dixit ergo eis Jesus» | PT: «Isto, com efeito, os movia: E os que veem se tornem cegos. Segue-se: Disse-lhes, pois, Jesus» | Parma põe vírgula depois de «movebat» antes da citação; a vírgula de Parma antes da fala fica; «Sequitur:» → «Segue-se:». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-27 | sintaxe | LA: «id est, si vos caecos diceretis, et ad medicum recurreretis» | PT: «isto é, se vos dissésseis cegos, e recorrêsseis ao médico» | «id est» → «isto é»; irreal. | precedente: jo00 (conferido: grep -n "isto é" portugues/jo00.txt → linha 30) | confiança: média
+- jo09-s5-28 | erro de Parma | LA: «Nunc vos quia dicitis, Videmus, peccatum vestrum manet» | PT: «Agora, porém, porque dizeis, Vemos, o vosso pecado permanece» | «vos» → «vero» (tabela D5, l382:262:1000): «Nunc vero quia dicitis» → «Agora, porém, porque dizeis». | precedente: nenhum (grep específico não feito; ver E) | confiança: alta
+- jo09-s5-29 | sintaxe | LA: «in sua caecitate permaneant. Ergo istam discretionem vocavit judicium» | PT: «permaneçam na sua cegueira. Esta discriminação, pois, chamou juízo» | «discretionem» → «discriminação»; «permaneant» (subjuntivo) → «permaneçam». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-30 | sintaxe | LA: «Non illud judicium jam intulit mundo quo de vivis et mortuis in fine saeculi judicabit.» | PT: «Não trouxe ainda ao mundo aquele juízo em que julgará os vivos e os mortos no fim do século.» | «jam» com negação → «ainda não»; «in fine saeculi» → «no fim do século». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-31 | fórmula | LA: «Vel aliter. In judicium dixit, id est in majus supplicium» | PT: «Ou de outro modo. Para juízo disse, isto é, para maior suplício» | «Vel aliter» → «Ou de outro modo»; «id est» → «isto é». | precedente: jo01 (conferido: grep -n "Ou de outro modo" portugues/jo01.txt → linha 110) | confiança: alta
+- jo09-s5-32 | aspas | LA: ««Gentes quae non quaerebant justitiam, invenerunt justitiam quae est ex fide Christi; Israel autem persequens legem justitiae, in legem justitiae non pervenit.»» | PT: «“Os gentios, que não buscavam a justiça, alcançaram a justiça que vem da fé de Cristo; Israel, porém, perseguindo a lei da justiça, não chegou à lei da justiça.”» | Aspas «» → “”; «Rom. 9» → «Rm 9»; «Gentes» → «os gentios» (minúscula); a vírgula depois de «Os gentios» fica como Parma a põe; não conferido contra a Bíblia. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-33 | sintaxe | LA: «Ecce qui a nativitate non viderat, jam videt anima et corpore; qui vero videre videntur, excaecati sunt intellectu.» | PT: «Eis que o que desde o nascimento não via, já vê com a alma e com o corpo; os que, porém, parecem ver, foram cegados na inteligência.» | «excaecati sunt intellectu» → «foram cegados na inteligência». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-34 | sintaxe | LA: «Illi autem ad sensibilia inhiabant solum, et de sensibili solum verecundabantur caecitate» | PT: «Aqueles, porém, só aspiravam às coisas sensíveis, e só da cegueira sensível se envergonhavam» | «solum» → «só», antes de «às coisas sensíveis» e de «da cegueira sensível». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-35 | sintaxe | LA: «propter quod dicit: Si caeci essetis, non haberetis peccatum, quia tolerabilius fieret vobis supplicium.» | PT: «por isso diz: Se fôsseis cegos, não teríeis pecado, porque o suplício se tornaria mais tolerável para vós.» | «tolerabilius fieret» → «se tornaria mais tolerável». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-36 | sintaxe | LA: «Non considerantes factum in caeco miraculum, non estis digni venia, quasi ex visis miraculis ad fidem non attracti.» | PT: «Não considerando o milagre feito no cego, não sois dignos de perdão, como quem, pelos milagres vistos, não foi atraído à fé.» | «quasi ... non attracti» → «como quem ... não foi atraído» (comparação de motivo). | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- jo09-s5-37 | sintaxe | LA: «Hoc igitur quod aestimabant esse magnam laudem, ostendit quod eis fert supplicium» | PT: «Isto, pois, que julgavam ser grande louvor, mostra que lhes traz suplício» | «quod» relativo e «quod» completiva em seguida. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-38 | erro de Parma | LA: «audierunt hoc quidam ex Phasisaeis qui cum ipso erant» | PT: «diz que alguns dos fariseus que estavam com ele ouviram isto» | «Phasisaeis» → «Pharisaeis» (tabela D5, l382:2160:1327): «fariseus». | precedente: nenhum (grep específico não feito; ver E) | confiança: alta
+- jo09-s5-39 | sintaxe | LA: «sed ut rememoretur quoniam isti illi erant qui prius restiterant Christo, deinde eum lapidare voluerunt» | PT: «mas para que se lembre que estes eram aqueles que antes tinham resistido a Cristo, depois quiseram apedrejá-lo» | «rememoretur» → «se lembre»; «lapidare» → «apedrejar». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-40 | sintaxe | LA: «Erant enim quidam superficie tenus sequentes, et facile in contrarium transmutabantur.» | PT: «Havia, com efeito, alguns que seguiam só superficialmente, e facilmente se mudavam para o contrário.» | «superficie tenus» → «só superficialmente» (só antes do advérbio). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-41 | fórmula | LA: «Vel aliter. Si caeci essetis, idest inscii Scripturarum» | PT: «Ou de outro modo. Se fôsseis cegos, isto é, ignorantes das Escrituras» | «Vel aliter» → «Ou de outro modo»; «idest» → «isto é». | precedente: jo01 (conferido: grep -n "Ou de outro modo" portugues/jo01.txt → linha 110) | confiança: alta
+- jo09-s5-42 | sintaxe | LA: «nequaquam tam grande vobis peccatum incumberet, tamquam ignorantia peccantibus: nunc vero quia prudentes vos atque legisperitos asseritis, per vos ipsos condemnabiles estis.» | PT: «de modo algum vos incumbiria tão grande pecado, como a quem peca por ignorância: agora, porém, porque vos afirmais prudentes e peritos da lei, sois condenáveis por vós mesmos.» | «condemnabiles» → «condenáveis»; «legisperitos» → «peritos da lei». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- jo09-s5-43 | indicação | LA: «6 de Trin. (circa finem).» | PT: «6 da Trindade (perto do fim)» | indicação traduzida pela tabela de ../marcos/TRADUCAO.md e de TRADUCAO.md e pelos precedentes de jo01; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "6 da Trindade (perto do fim)" em portugues/jo00 e jo01, nos outros rascunhos do lote e em ../marcos/portugues → nenhum achado) | confiança: média
+- jo09-s5-44 | indicação | LA: «(homil. 58).» | PT: «homil. 58» | indicação traduzida pela tabela de ../marcos/TRADUCAO.md e de TRADUCAO.md e pelos precedentes de jo01; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "homil. 58" em portugues/jo00 e jo01, nos outros rascunhos do lote e em ../marcos/portugues → nenhum achado) | confiança: média
+
 ### C. Segunda leitura
 
 - Seção 1: 58 frases no latim, 59 na tradução.
 - Seção 2: 66 frases no latim, 66 na tradução.
 - Seção 3: 29 frases no latim, 29 na tradução.
 - Seção 4: 63 frases no latim, 63 na tradução.
+- Seção 5: 51 frases no latim, 51 na tradução.
 - Reli todos os blocos ao lado do latim, depois do rascunho completo. Nada foi omitido nem acrescentado; cada bloco tem o mesmo número de linhas.
 - Mudanças da segunda leitura: nenhuma além das já registradas; as indicações foram conferidas uma a uma no cabeçalho de cada bloco, e as ligações e os trechos curtos foram relidos palavra por palavra.
 
 ### D. Medida e avisos
 
 ```
-== jo09: 69 blocos de texto; erros 0; avisos 0
+== jo09: 84 blocos de texto; erros 0; avisos 0
 ```
 
 
@@ -2454,7 +2502,7 @@ Entregue para revisão.
 
 ### F. Para o diário oficial
 
-Capítulo 2 de João (Jo 2,1-25): as bodas de Caná, a água feita vinho, a descida a Cafarnaum, a expulsão dos vendedores do templo, o sinal do templo destruído e levantado em três dias, e os que criam no nome sem que Jesus se confiasse a eles. Trechos de Crisóstomo, Agostinho, Beda, Alcuíno, Orígenes, Teofilato, Hilário e Eusébio.
+Capítulo 9 de João (Jo 9,1-41): o cego de nascença, o lodo e a piscina de Siloé, o interrogatório dos vizinhos, dos pais e do próprio cego, a sua expulsão, a confissão de fé e a cegueira dos fariseus. Trechos de Crisóstomo, Agostinho, Beda, Alcuíno, Gregório, Hilário e Teofilato.
 
 Leituras pelo sentido: ver a parte G.
 
@@ -2472,13 +2520,16 @@ Leituras pelo sentido: ver a parte G.
 - jo09-G-10 | Seção 3, trecho 5 (Crisóstomo): «aetatem habeo» (Parma) em vez de «habet» (D5): traduzi «tem idade» (a leitura da tabela). Alternativa: «tenho idade» (a forma impressa). Não conferi na imagem.
 - jo09-G-11 | Seção 4, trecho 8 (Crisóstomo, hom. 57): «Itaque forte quid est veritas, ita imbecille mendacium»: nas três testemunhas pesquisadas (Arquivo, Vivès, Tesseract) a forma é a mesma, com marca de nota «(1)» depois de «quid»; sem verbo no segundo membro. Traduzi à letra. Não conferi na imagem. Alternativa: ler «fortis quidem est veritas» (não adotei).
 - jo09-G-12 | Seção 4, trecho 10 (Agostinho): «Si crederetis Moysi, crederetis et mihi: de me enim ille scripsit»: «ille» é Moisés (sujeito); traduzi «de mim, com efeito, aquele escreveu». Não conferi na imagem.
+- jo09-G-13 | Seção 5, Evangelho: «Dixit eis Jesus Si caeci essetis» sem pontuação em Parma; pus dois-pontos. «Peccatum vestrum manet» com maiúscula em Parma; traduzi com minúscula. Não conferi na imagem.
+- jo09-G-14 | Seção 5, trecho 6 (Crisóstomo): «Dominus autem illum ferventiorem circa fidem fecit, et eos qui eum sequebantur, erexit unde sequitur»: tirei a vírgula e pus dois-pontos antes de «por isso se segue».
+- jo09-G-15 | Seção 5, trecho 4 (Teofilato): «Qui loquebatur, ex Maria natus est» — «não um e outro segundo o erro de Nestório»; mantido.
 
 ### H. Entrega
 
 - `medir-rascunho jo09`: 0 erros e 0 avisos.
-- `verificar-espec jo09`: 0 problemas (51 dúvidas, 2 erros de Parma, 0 mudanças da segunda leitura, 0 exames).
-- `verificar-diario jo09`: 0 citações fora dos textos (167 linhas de log).
+- `verificar-espec jo09`: 0 problemas (63 dúvidas, 4 erros de Parma, 0 mudanças da segunda leitura, 0 exames).
+- `verificar-diario jo09`: 0 citações fora dos textos (211 linhas de log).
 - Testes: `node --test "ferramentas/testes/*.test.mjs"` → 918 aprovados e 0 falhas.
 - Só escrevi em `oficina/` (rascunhos/jo09.txt, especificacoes/jo09.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
-- Commits parciais enviados antes da entrega: seções 1-2 `7dc94d5`; seções 1-4 `5c102b1`. O commit final traz as 6 seções.
+- Commits parciais enviados antes da entrega: seções 1-2 `2c2a59a`; seções 1-4 `67f282c`. O commit final traz as 5 seções.
 Entregue para revisão.

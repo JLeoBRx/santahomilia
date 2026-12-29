@@ -3,7 +3,6 @@
 @original latim/jo09.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 2, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo09.json
-@parcial secoes 1-4
 
 @secao 1 | Vulgata Jo 9,1-7 | atual Jo 9,1-7 | Parma p. 365 (Evangelho), p. 365–367 (comentário)
 
@@ -221,3 +220,50 @@ Eles mesmos o tinham feito mestre, eles mesmos, para aprender, tantas vezes inte
 
 @trecho Beda
 Costuma, com efeito, o costume dos maiores desdenhar de aprender algo dos menores.
+
+@secao 5 | Vulgata Jo 9,35-41 | atual Jo 9,35-41 | Parma p. 365 (Evangelho), p. 369–370 (comentário)
+
+@evangelho
+Ouviu Jesus que o tinham expulsado para fora, e, tendo-o achado, disse-lhe: Tu crês no Filho de Deus? Respondeu ele, e disse: Quem é, Senhor, para que eu creia nele? E Jesus lhe disse: Tu o viste, e o que fala contigo, ele mesmo é. Mas ele disse, Creio, Senhor; e, prostrando-se, adorou-o. E Jesus lhes disse: para juízo eu vim a este mundo, para que os que não veem vejam, e os que veem se tornem cegos. E ouviram alguns dos fariseus que estavam com ele, e disseram-lhe: Acaso também nós somos cegos? Disse-lhes Jesus: Se fôsseis cegos, não teríeis pecado. Agora, porém, dizeis, Que vemos, o vosso pecado permanece.
+
+@trecho Crisóstomo | hom. 58
+Os que, por causa da verdade e da confissão de Cristo, são oprimidos por injúria, estes são sobretudo honrados; o que aconteceu ao cego: expulsaram-no, com efeito, do templo os judeus, e achou-o o Senhor do templo, e o recebeu como o agonoteta ao atleta que muito trabalhou, e o coroou: por isso se diz: Ouviu Jesus que o tinham expulsado para fora, e, tendo-o achado, disse-lhe: Tu crês no Filho de Deus? Mostra, porém, o evangelista que por isso veio Jesus, para lhe falar. Interroga, porém, não ignorando, mas querendo dar-se a conhecer, e mostrando que aprecia muito a fé dele; como se dissesse: O povo me injuriou, mas nenhum cuidado tenho deles: o cuidado é de um só: que tu creias. Melhor é o que faz a vontade de Deus do que dez mil iníquos.
+
+@trecho Hilário | 6 da Trindade (perto do fim)
+Se, porém, a só confissão de Cristo, qualquer que fosse, fosse a consumação da fé, teria sido dito, Tu crês em Cristo? Mas porque a quase todos os hereges haveria de estar na boca este nome, de modo que confessassem Cristo, e negassem contudo o Filho; o que é próprio de Cristo pede-se à fé, isto é, que se creia no Filho de Deus. Crer, porém, no Filho de Deus, que aproveita, se se crê numa criatura, quando de nós se pede a fé em Cristo, não criatura de Deus, mas Filho de Deus?
+
+@trecho Crisóstomo | homil. 58
+Ainda não conhecia, porém, o cego a Cristo: era cego, com efeito, antes de vir a Cristo, e depois da cura era arrastado de um lado a outro pelos judeus: por isso se segue: Respondeu ele, e disse: Quem é, Senhor, para que eu creia nele? É palavra de alma que deseja e muito inquire. Aquele por quem tanto disputou, a este ignora, para que aprendas nele o amor da verdade. O Senhor, porém, não lhe disse, Eu sou quem te curei; mas fala ainda de modo médio: por isso se segue: Tu o viste.
+
+@trecho Teofilato
+Diz isto, porém, para lhe trazer à memória a sanidade, e porque dele recebera a virtude de ver. Atende, porém, que aquele que falava nasceu de Maria, e ele mesmo é o Filho de Deus, não um e outro segundo o erro de Nestório: por isso se segue: E o que fala contigo, ele mesmo é.
+
+@trecho Agostinho | tratado 44
+Agora lava o rosto do coração dele. Enfim, já lavado o rosto do coração, e purificada a consciência, reconhece-o não só Filho do homem, o que antes tinha crido, mas já Filho de Deus, que tinha assumido a carne: por isso se segue: Mas ele disse: Creio, Senhor. Pouco é crer; queres ver qual crença? E prostrando-se, adorou-o.
+
+@trecho Beda
+Nisto podem tomar exemplo, para que ninguém rogue ao Senhor de cerviz erguida; mas, suplicante, prostrado em terra, implore a misericórdia dele.
+
+@trecho Crisóstomo | hom. 58
+Por isto, pois, mostra a sua divina virtude, juntando a obra à palavra. O Senhor, porém, tornou-o mais fervoroso quanto à fé, e levantou os que o seguiam: por isso se segue: E Jesus lhes disse: para juízo eu vim a este mundo.
+
+@trecho Agostinho | no lugar citado
+Era dia, com efeito, correndo entre a luz e as trevas. Com razão, porém, se acrescenta: Para que os que não veem vejam: porque liberta das trevas. Mas que é o que se segue, E os que veem se tornem cegos? Ouve o que se segue: alguns fariseus, com efeito, ficaram comovidos por estas palavras: por isso se segue: E ouviram alguns dos fariseus que estavam com ele, e disseram-lhe: Acaso também nós somos cegos? Isto, com efeito, os movia: E os que veem se tornem cegos. Segue-se: Disse-lhes, pois, Jesus: Se fôsseis cegos, não teríeis pecado; isto é, se vos dissésseis cegos, e recorrêsseis ao médico. Agora, porém, porque dizeis, Vemos, o vosso pecado permanece: porque, dizendo, Vemos, não buscais o médico, permanecereis na vossa cegueira. Isto, pois, que pouco antes disse: Eu vim para que os que não veem vejam; isto é, os que confessam que não veem, e buscam o médico para ver: e os que veem se tornem cegos; isto é, os que julgam ver, e não buscam o médico, permaneçam na sua cegueira. Esta discriminação, pois, chamou juízo, quando disse: Vim a este mundo para juízo. Não trouxe ainda ao mundo aquele juízo em que julgará os vivos e os mortos no fim do século.
+
+@trecho Crisóstomo | como acima
+Ou de outro modo. Para juízo disse, isto é, para maior suplício; mostrando que os que o condenaram são eles mesmos os condenados. O que, porém, diz, Para que os que não veem vejam, e os que veem se tornem cegos, é o mesmo que Paulo diz em Rm 9: “Os gentios, que não buscavam a justiça, alcançaram a justiça que vem da fé de Cristo; Israel, porém, perseguindo a lei da justiça, não chegou à lei da justiça.”
+
+@trecho Teofilato
+Como se dissesse: Eis que o que desde o nascimento não via, já vê com a alma e com o corpo; os que, porém, parecem ver, foram cegados na inteligência.
+
+@trecho Crisóstomo | hom. 58
+Há, com efeito, duas visões e duas cegueiras, a saber, a sensível e a intelectual. Aqueles, porém, só aspiravam às coisas sensíveis, e só da cegueira sensível se envergonhavam: por isso lhes mostra que seria melhor serem cegos do que verem assim; por isso diz: Se fôsseis cegos, não teríeis pecado, porque o suplício se tornaria mais tolerável para vós. Mas agora dizeis que vedes.
+
+@trecho Teofilato
+Não considerando o milagre feito no cego, não sois dignos de perdão, como quem, pelos milagres vistos, não foi atraído à fé.
+
+@trecho Crisóstomo | como acima
+Isto, pois, que julgavam ser grande louvor, mostra que lhes traz suplício: e ao mesmo tempo consolou aquele que desde o nascimento fora cego da cegueira corporal. Não sem causa, porém, o evangelista diz que alguns dos fariseus que estavam com ele ouviram isto; mas para que se lembre que estes eram aqueles que antes tinham resistido a Cristo, depois quiseram apedrejá-lo. Havia, com efeito, alguns que seguiam só superficialmente, e facilmente se mudavam para o contrário.
+
+@trecho Teofilato
+Ou de outro modo. Se fôsseis cegos, isto é, ignorantes das Escrituras, de modo algum vos incumbiria tão grande pecado, como a quem peca por ignorância: agora, porém, porque vos afirmais prudentes e peritos da lei, sois condenáveis por vós mesmos.
