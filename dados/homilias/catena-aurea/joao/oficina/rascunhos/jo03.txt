@@ -3,7 +3,6 @@
 @original latim/jo03.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 2, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo03.json
-@parcial secoes 1-8
 
 @secao 1 | Vulgata Jo 3,1-3 | atual Jo 3,1-3 | Parma p. 292 (Evangelho), p. 292–293 (comentário)
 
@@ -326,3 +325,138 @@ Isto é: Aquele que tu batizaste. Não disseram, porém, Aquele que tu batizaste
 
 @trecho Alcuíno
 Como se dissessem: Deixado tu, todos correm ao batismo daquele que tu batizaste.
+
+@secao 9 | Vulgata Jo 3,27-30 | atual Jo 3,27-30 | Parma p. 292 (Evangelho), p. 299–300 (comentário)
+
+@evangelho
+Respondeu João, e disse: Não pode o homem receber coisa alguma, se não lhe for dado do céu. Vós mesmos me dais testemunho de que eu disse: Não sou eu o Cristo, mas que fui enviado diante dele. Quem tem a esposa, é o esposo; o amigo, porém, do esposo, que está de pé e o ouve, alegra-se com alegria por causa da voz do esposo. Nisto, pois, a minha alegria está cumprida. Convém que ele cresça e eu diminua.
+
+@trecho Crisóstomo | mesma hom.
+Interrogado, João não repreende veementemente os discípulos, temendo que, separados dele, operassem algo diferente; mas fala-lhes de certo modo com brandura: por isso se diz: Respondeu João, e lhes disse: Não pode o homem receber coisa alguma, se não lhe for dado do céu: como se dissesse: Embora sejam excelentes as coisas que são de Cristo, embora todos corram a ele, não convém admirar: é Deus, com efeito, quem faz isto. As coisas humanas, com efeito, são facilmente apreensíveis, e fracas, e depressa se esvaem; estas, porém, não são tais: não são, pois, inventadas humanamente, mas ordenadas divinamente. Se, porém, fala mais humildemente de Cristo, não te admires: não era, com efeito, conveniente que àqueles previamente tomados por tal paixão, isto é, a inveja, ensinasse tudo desde o início; mas por ora quer aterrá-los, mostrando que tentam coisas impossíveis, e que se acham rebeldes a Deus.
+
+@trecho Agostinho | tratado 13
+Ou de outro modo. Isto João diz de si mesmo: Como homem recebi do céu: então, porque recebi para ser alguma coisa, quereis que eu seja vazio, para que fale contra a verdade?
+
+@trecho Crisóstomo | mesma hom.
+E vê que aquilo que julgavam ser proposto para a subversão de Cristo, quando disseram, A quem deste testemunho, ele o volta contra eles, dizendo: Vós mesmos me dais testemunho, de que eu disse: Não sou eu o Cristo; como se dissesse: Se julgais verdadeiro o meu testemunho, dizei que convém que eu o honre mais que a mim: por isso acrescenta: Mas que fui enviado diante dele, como se dissesse: Sou ministro, e digo as coisas que são daquele que me enviou, não lhe adulando por graça humana, mas servindo ao Pai dele que me enviou.
+
+@trecho Alcuíno
+Mas se alguém disser: Visto que tu não és o Cristo, quem és, pois, tu: ou quem é aquele a quem dás testemunho? A isto responde: Aquele é o esposo; eu sou o amigo do esposo, enviado para que por mim a esposa seja preparada para o seu esposo; por isso se acrescenta: Quem tem a esposa, é o esposo. Esposa diz a Igreja, congregada de todos os gentios, que é virgem pela integridade da mente, pela perfeição da caridade, pela unidade da fé católica, pela concórdia da paz, pela integridade da alma e do corpo; a qual tem um esposo, de quem cada dia gera.
+
+@trecho Beda
+Ademais, é em vão virgem no corpo a que não permanece virgem na mente. Esta esposa, porém, Cristo a uniu a si no tálamo do útero virginal, e a mesma resgatou com o preço do seu sangue.
+
+@trecho Teofilato
+De toda alma também é esposo Cristo; o lugar das núpcias, porém, onde se faz a união, é o lugar do batismo, ou a Igreja. Dá, porém, à esposa o penhor, a remissão dos pecados, a comunhão do Espírito Santo; coisas mais perfeitas, porém, retribuirá no século futuro aos dignos. Nenhum outro, porém, é esposo senão Cristo: todos os doutores, com efeito, são paraninfos, como também o Precursor. Ninguém, com efeito, é doador dos bens senão o Senhor: todos os outros são ministros dos bens que são dados pelo Senhor.
+
+@trecho Beda
+A sua esposa, pois, o Senhor a confiou ao seu amigo, isto é, à ordem dos pregadores; o qual deve zelá-la não para si, mas para Cristo: por isso se acrescenta: O amigo, porém, do esposo, que está de pé e o ouve, alegra-se com alegria por causa da voz do esposo.
+
+@trecho Agostinho | tratado 13
+Como se dissesse: Não é minha a esposa. Mas acaso não te alegras nas núpcias? Antes, alegro-me, diz, porque sou amigo do esposo.
+
+@trecho Crisóstomo | hom. 28
+Mas como aquele que disse, acima em 1: Não sou digno de desatar a correia do calçado, diz-se agora amigo? Não por igualdade de honra, mas querendo representar a multidão da alegria. Não se alegram, com efeito, em tais coisas os ministros do esposo como os amigos. Ao mesmo tempo, porém, condescendendo com a fraqueza deles, diz-se amigo: porque, com efeito, julgavam que ele era mordido por aquilo que acontecia, mostra que não só não é mordido, mas também se alegra muito, se a esposa conhece o esposo.
+
+@trecho Agostinho | tratado 13, aqui e ali
+Mas por que está de pé? Porque não cai, porque é humilde. Vê-o de pé em solo firme. Não sou digno de desatar-lhe a correia do calçado. Está, porém, de pé, e o ouve. Se, pois, cai, não o ouve: portanto deve estar de pé o amigo do esposo e ouvir, isto é, permanecer na graça que recebeu, e ouvir a voz de que se alegre. Não me alegro, diz, por causa da minha voz, mas por causa da voz do esposo me alegro: eu no ouvir, ele no dizer; eu o ouvido, ele o verbo. Quem, com efeito, guarda a esposa ou a mulher do seu amigo, procura, de fato, que nenhum outro seja amado; mas se quiser ser amado em vez do amigo, e quiser usar das coisas que lhe foram confiadas, quão detestável aparece a todo o gênero humano? Vejo, porém, muitos adúlteros, que querem possuir a esposa comprada por tão grande preço, e procuram com as suas palavras ser amados em lugar do esposo.
+
+@trecho Crisóstomo | mesma hom.
+Ou de outro modo. O que diz: Que está de pé, não o pôs sem causa; mas indicando que as coisas suas já cessaram, e que quanto ao resto lhe convém estar de pé e ouvir: o que, de fato, diz, transferindo o discurso da parábola ao propósito: porque, com efeito, tinha feito menção do esposo e da esposa, mostra como se fazem estas núpcias, a saber, pela voz e pela doutrina: “A fé, com efeito, vem do ouvir; o ouvir, porém, pela palavra de Deus:” Rm 10. E porque as coisas que esperara aconteceram, por isso acrescenta: Nisto, porém, a minha alegria está cumprida; isto é, foi cumprida por mim a obra que devia fazer-se, e nada mais posso operar quanto ao resto.
+
+@trecho Teofilato
+Por isso agora me alegro, porque, a saber, todos o atendem. Se, com efeito, a esposa, isto é, o povo, não tivesse chegado ao esposo, então eu, paraninfo, me doeria.
+
+@trecho Agostinho | tratado 14
+Ou de outro modo. Nisto a minha alegria está cumprida, a saber, que me alegre à voz do esposo. Tenho a minha graça; não assumo mais para mim, para não perder o que recebi. Quem, com efeito, quer alegrar-se de si, é triste; quem, porém, quer alegrar-se de Deus, sempre se alegrará, porque Deus é sempiterno.
+
+@trecho Beda
+Alegra-se, porém, com alegria o homem por causa da voz do esposo, quando entende que não se deve alegrar da sua sabedoria, mas da sabedoria que recebeu do Senhor. Quem quer que, com efeito, nas boas obras não busca a sua glória ou louvor, nem deseja lucros terrenos, mas celestes, este é amigo do esposo.
+
+@trecho Crisóstomo | mesma hom.
+Em seguida, não só quanto às coisas presentes, mas também quanto às futuras, afastou de si a paixão da inveja: Convém que ele cresça e eu diminua; como se dissesse: As coisas que são nossas pararam, e quanto ao resto cessaram; crescem, porém, as que são dele.
+
+@trecho Agostinho | no lugar citado
+Mas que é isto, Convém que ele cresça? Deus nem cresce nem diminui. Mas João e Jesus, no que diz respeito à carne, eram coevos: os seis meses que mediavam não distinguem nenhuma idade. Grande é este mistério. Antes que o Senhor viesse, os homens gloriavam-se de si: veio aquele homem, para que diminuísse a glória do homem e aumentasse a glória de Deus. Assim, com efeito, veio ele para que perdoasse os pecados, e o homem confessasse; pois a confissão do homem é humildade do homem, misericórdia de Deus, altura de Deus. Esta verdade, porém, Cristo e João a significaram também pelas paixões: pois João foi diminuído na cabeça. Cristo, porém, exaltado na cruz. Depois, nasceu Cristo quando os dias já começavam a crescer; nasceu João quando os dias tinham começado a diminuir. Cresça, pois, em nós a glória de Deus, e diminua a nossa glória, para que em Deus cresça também a nossa. Quanto mais, porém, entendes a Deus, parece crescer Deus em ti; não cresce, porém, em si, mas é sempre perfeito: como se os olhos de alguém fossem curados da cegueira de antes, e começasse a ver um pouco de luz, e no outro dia visse mais, pareceria a ele que a luz cresce; a luz, porém, é perfeita, quer ele veja, quer não: assim, com efeito, também o homem interior progride, de fato, em Deus, e Deus parece crescer nele; ele mesmo, porém, diminui, para que decaia da sua glória e se levante na glória de Deus.
+
+@trecho Teofilato
+Ou de outro modo. Assim como, ao chegar o sol, a luz dos outros luminares parece extinguir-se, embora não esteja de fato extinta, mas oculta por um maior; assim também o Precursor, como estrela escondida pelo sol, diz-se que diminui. Cresce, porém, Cristo conforme vai se manifestando pouco a pouco pelos milagres: não que crescesse ou progredisse em virtudes (esta é, com efeito, a opinião de Nestório), mas segundo a manifestação da sua divindade.
+
+@secao 10 | Vulgata Jo 3,31-32 | atual Jo 3,31-32 | Parma p. 292 (Evangelho), p. 300 (comentário)
+
+@evangelho
+Aquele que vem de cima está acima de todos; o que é da terra, e da terra fala. Aquele que vem do céu está acima de todos; e o que viu e ouviu, isto testemunha.
+
+@trecho Crisóstomo | hom. 29
+Assim como o verme corrói a madeira e a ferrugem o ferro, assim a vã glória perde a alma que a nutre; por isso é preciso muito esforço para destruirmos esta paixão: por isso João, com muitas razões, a custo mitiga os seus discípulos que têm esta paixão: depois, com efeito, das coisas que antes dissera, de novo os dispõe com outros discursos, dizendo: Aquele que vem de cima está acima de todos; como se dissesse: Porque vós exaltais o meu testemunho, e por isso dizeis que eu sou mais digno de fé do que aquele a quem dei testemunho; é necessário que saibais isto: que não é o caso de aquele que vem dos céus tornar-se digno de fé por aquele que habita a terra; e é isto que diz, está acima de todos, porque ele mesmo é suficiente a si, e porque é incomparavelmente maior que todos.
+
+@trecho Teofilato
+Ele mesmo, com efeito, Cristo, veio de cima, descendo do Pai, e está acima de todos, distinto de todos.
+
+@trecho Alcuíno
+Ou então, veio de cima, isto é, da altura da natureza humana, que teve antes do pecado do primeiro homem: daquela altura, com efeito, o Verbo de Deus assumiu a natureza humana: não assumiu a culpa, de que assumiu a pena.
+
+@ligacao
+Segue-se: Quem é da terra, é da terra, isto é, é terreno, e da terra fala, isto é, fala coisas terrenas.
+
+@trecho Crisóstomo | hom. 29 sobre João
+E sem dúvida nem todas as coisas lhe eram da terra: tinha, com efeito, alma, e participava de um espírito não da terra. Como, pois, ele mesmo diz ser da terra? Nada mais mostra por isso, ocultamente, senão que é pequeno, como quem rasteja no chão, e nasceu na terra, e não é digno de nenhuma comparação com Cristo, que nos vem de cima. Não diz, porém: Da terra fala, porque falava de mente própria; mas diz falar da terra em comparação com a doutrina de Cristo; como se dissesse: Pequenas e humildes são as coisas que são minhas, comparadas com as que são de Cristo, quais convém que receba a natureza terrestre em comparação com aquele em quem estão todos “os tesouros da sabedoria e da ciência de Deus escondidos:” Cl 2.
+
+@trecho Agostinho | tratado 14
+Ou então, o que diz, Da terra fala, dizia-o do homem, no que pertence ao próprio homem. Se, com efeito, fala algumas coisas divinas, é iluminado por Deus; como diz o Apóstolo, 1Cor 15: “Não eu, porém, mas a graça de Deus comigo.” Portanto, João, e no que pertence a João, é da terra, e fala da terra: se algo divino ouvistes de João, é de quem ilumina, não de quem recebe.
+
+@trecho Crisóstomo | mesma hom.
+Extinta, pois, a paixão dos discípulos, fala de Cristo quanto ao resto com mais ampla expressão: pois antes disto era supérfluo antepor estas coisas, que ainda não podiam ter lugar na mente dos ouvintes: por isso se segue: Quem vem do céu.
+
+@trecho Agostinho
+Isto é, vem do Pai, está acima de todos de dois modos: primeiro acima de toda a humanidade, ele que dela, antes que pecasse, veio; segundo, segundo a altura do Pai, ao qual é igual.
+
+@trecho Crisóstomo | como acima
+Dizendo, porém, algo grande e elevado de Cristo, de novo conduz o discurso a algo mais humilde, dizendo: E o que viu e ouviu, isto testemunha. Porque, a saber, por estes sentidos aprendemos todas as coisas com certeza, e somos julgados dignos de fé como mestres das coisas que recebemos pela vista, ou apreendemos pelo ouvido; querendo João afirmar isto de Cristo, disse: O que viu e ouviu, isto testemunha: mostrando que nada do que por ele era dito é falso, mas todas as coisas são verdadeiras; como se dissesse: Eu preciso ouvir as coisas que são ditas por aquele que vem de cima, anunciando as que viu e ouviu; isto é, as que só ele mesmo manifestamente conhece.
+
+@trecho Teofilato
+Quando, pois, ouves que Cristo fala as coisas que ouviu e viu do Pai, não penses que precisa aprender do Pai; mas porque tudo quanto naturalmente conhece o tem do Pai, por isso se diz ouvir do Pai tudo o que conhece. Mas que é isto, que o Filho ouviu do Pai? Acaso o Filho ouviu o Verbo do Pai? Antes, o Filho é o Verbo do Pai.
+
+@trecho Agostinho | tratado 14
+Quando concebes o verbo que proferes, queres dizer uma coisa, e a própria concepção da coisa no teu coração já é verbo. Como, pois, tu tens no coração o verbo que falas, e ele está junto de ti; assim Deus emitiu o Verbo; isto é, gerou o Filho. Sendo, pois, o Filho Verbo de Deus, e tendo o Filho falado a nós; não quis falar-nos o seu Verbo, mas o Verbo do Pai, ele que falava o Verbo do Pai. Isto, pois, como convinha e era preciso, disse João.
+
+@secao 11 | Vulgata Jo 3,32-36 | atual Jo 3,32-36 | Parma p. 292 (Evangelho), p. 300–301 (comentário)
+
+@evangelho
+E o seu testemunho ninguém o recebe. Quem, porém, tiver recebido o seu testemunho, selou que Deus é veraz. Quem, com efeito, Deus enviou, fala as palavras de Deus: pois não dá Deus o espírito por medida. O Pai ama o Filho, e deu todas as coisas na sua mão. Quem crê no Filho tem a vida eterna; quem, porém, é incrédulo ao Filho, não verá a vida, mas a ira de Deus permanece sobre ele.
+
+@trecho Crisóstomo | hom. 29
+Tinha dito: O que viu: e ouviu, isto testemunha; como que desculpando, para que, por serem poucos os que por ora haviam de crer, não se julgassem falsas as coisas que se dizem; e por isso acrescenta: E o seu testemunho ninguém o recebe, isto é, poucos: tinha, com efeito, discípulos, que recebiam o seu testemunho nas coisas que se diziam. Nisto, porém, toca os seus discípulos que ainda não criam nele: ao mesmo tempo mostra também a insensibilidade judaica, como também no princípio do Evangelho se disse: Veio para o que era seu, e os seus não o receberam.
+
+@trecho Agostinho | tratado 14
+Ou de outro modo. Há um povo preparado para a ira de Deus, a ser condenado com o diabo. Destes ninguém recebe o testemunho de Cristo. Observou, pois, em espírito, a divisão, no gênero humano, porém, a mistura; e o que ainda não está separado por lugares, separou-o com o olhar do coração; e viu dois povos, o dos infiéis e o dos fiéis. Observou os infiéis, e disse: E o seu testemunho ninguém o recebe: depois afastou-se da esquerda, e olhou para a direita, e, seguindo, disse: Quem, porém, tiver recebido o seu testemunho, selou.
+
+@trecho Crisóstomo | mesma hom.
+Isto é, mostrou; e aumentando ainda o temor, acrescenta, Que Deus é veraz; mostrando que ninguém descrerá dele de outro modo senão acusando de falso a Deus, que o enviou: porque nada fala fora das coisas que são do Pai: e é isto que acrescenta: Quem, com efeito, Deus enviou fala as palavras de Deus.
+
+@trecho Alcuíno
+Ou de outro modo. Selou, isto é, pôs um sinal no seu coração, como algo singular e especial, de que este é o Deus verdadeiro, que padeceu para a salvação do gênero humano.
+
+@trecho Agostinho | mesmo tratado
+Que é, Que Deus é veraz, senão que o homem é mentiroso, e Deus é veraz? Porque nenhum dos homens pode dizer o que é a verdade, se não for iluminado por aquele que não pode mentir. Deus, pois, é veraz. Cristo, porém, é Deus. Queres prová-lo? Recebe o seu testemunho, e acharás. Mas se ainda não entendes Deus, ainda não recebeste o seu testemunho. Ele mesmo, pois, Cristo, é Deus veraz, e Deus o enviou. Deus enviou Deus. Junta os dois: um só Deus: isto, com efeito, Quem Deus enviou, dizia-o de Cristo, para distinguir-se dele. Que, porém? A João mesmo, acaso Deus não o enviou? Mas vê o que acrescenta: Pois não dá Deus o Espírito por medida. Aos homens dá por medida, ao Filho único não dá por medida. A um é dado, pelo Espírito, o discurso da sabedoria, a outro o discurso da ciência; uma coisa tem aquele, e outra tem este. A medida é uma certa divisão dos dons; mas Cristo não recebeu por medida as coisas que dá.
+
+@trecho Crisóstomo | mesma hom.
+Espírito, porém, diz aqui a ação do Espírito Santo: quer, com efeito, mostrar que todos nós recebemos, de fato, as ações do Espírito por medida; Cristo, porém, recebe toda a ação do Espírito. Como, pois, será digno de ser tido por suspeito? Nada, com efeito, diz que não seja de Deus, nem que não seja do Espírito; e por ora nada fala do Deus Verbo, mas faz digna de fé a doutrina, pelo Pai e pelo Espírito. Pois que é Deus, sabiam; e que é Espírito, conheciam, embora não tivessem dele opinião conveniente: que, porém, é Filho, não sabiam.
+
+@trecho Agostinho | mesmo tratado
+Porque, pois, tinha dito do Filho: Não dá Deus o Espírito por medida, acrescenta: O Pai ama o Filho; e acrescentou: E deu todas as coisas na sua mão: para que conhecesses também aqui distintamente, que foi dito: O Pai ama o Filho. O Pai, com efeito, ama a João ou a Paulo, e contudo não deu todas as coisas na mão deles. O Pai ama o Filho; mas como Filho, não como o senhor ama o servo; como o único, não como o adotado. Por isso deu todas as coisas na sua mão, para que o Filho seja tão grande quanto é o Pai. Portanto, quando se dignou enviar-nos o Filho, não julguemos que nos foi enviado algo menos do que é o Pai.
+
+@trecho Teofilato
+Assim, pois, segundo a divindade, o Pai deu todas as coisas ao Filho, por natureza, não por graça. Ou deu todas as coisas na sua mão, segundo a humanidade; domina, com efeito, todas as coisas que estão no céu e que estão na terra.
+
+@trecho Alcuíno
+E porque todas as coisas estão na sua mão, também a vida eterna: por isso acrescenta: Quem crê no Filho tem a vida eterna.
+
+@trecho Beda
+Não se deve aqui entender a fé que se tem só de palavra, mas a que se cumpre com obras.
+
+@trecho Crisóstomo | hom. 30
+Não diz aqui, com efeito, que crer no Filho baste para ter a vida perpétua, quando ele mesmo diz em outro lugar, Mt 7: “Nem todo o que me diz, Senhor, Senhor, entrará no reino dos céus.” Mas também a blasfêmia que há contra o Espírito basta, só ela, para lançar na geena. Mas ainda que alguém tenha crido retamente no Pai, e no Filho, e no Espírito Santo, não julguemos que basta para a salvação: precisamos, com efeito, de vida e conversação retas. Depois, sabendo que muitos não são levados tanto pela promessa dos bens como pelas ameaças dos terríveis, conclui nisto o discurso, dizendo: Quem, porém, é incrédulo ao Filho, não verá a vida, mas a ira de Deus permanece sobre ele. Vê como aqui reconduz ao Pai o discurso que é do suplício: não disse, com efeito, A ira do Filho, embora ele seja o juiz; mas instituiu o Pai como juiz, querendo antes aterrar. E não diz, Permanecerá nele, mas sobre ele, mostrando que nunca se afastará dele: para que ninguém julgue que a morte é temporária, disse, Não verá a vida.
+
+@trecho Agostinho | no lugar citado
+E não disse, A ira de Deus vem a ele, mas permanece sobre ele; porque todos os que nascem mortais têm consigo a ira de Deus, que recebeu o primeiro Adão. Veio o Filho de Deus, sem ter pecado, e vestiu-se de mortalidade; morreu para que vivas. Quem, pois, não quer crer no Filho, a ira de Deus permanece sobre ele, da qual diz o Apóstolo, Ef 2: “Éramos por natureza filhos da ira

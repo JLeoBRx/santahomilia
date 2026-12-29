@@ -294,6 +294,144 @@
    "latim": "Quem tu clarum ostendisti, et circumspectum fecisti, eadem tibi audet",
    "traducao": "Aquele que tu mostraste claro e fizeste notável, ousa as mesmas coisas para ti",
    "nota": "«eadem tibi audet»: «eadem» acusativo neutro plural, «tibi» dativo. Obscuro: pode ser «ousa as mesmas coisas que tu» ou «ousa as mesmas coisas contra ti»; o Tesseract traz «eadem tibi audet» (Arquivo e Vivès não achados). Traduzi à letra («para ti»). Não conferi na imagem. Vai para G."
+  },
+  {
+   "bloco": "secao 9 trecho 1",
+   "latim": "Si autem humilius loquitur de Christo, non mireris: non enim erat conveniens quod praeassumptos a tali passione, scilicet invidiae, ab initio doceret omnia",
+   "traducao": "Se, porém, fala mais humildemente de Cristo, não te admires: não era, com efeito, conveniente que àqueles previamente tomados por tal paixão, isto é, a inveja, ensinasse tudo desde o início",
+   "nota": "«quod ... doceret» completiva de «conveniens»: «que ensinasse»; «praeassumptos a tali passione» → «previamente tomados por tal paixão» (particípio, objeto de «doceret»: «àqueles»); «scilicet invidiae» (genitivo de aposto) → «isto é, a inveja»; o «àqueles» é pronome sem palavra nova."
+  },
+  {
+   "bloco": "secao 9 trecho 3",
+   "latim": "dicite quoniam illum mihi praehonorare oportet",
+   "traducao": "dizei que convém que eu o honre mais que a mim",
+   "nota": "«illum mihi praehonorare oportet»: «mihi» dativo de agente, «illum» objeto de «praehonorare»; «praehonorare» → «honrar mais que a mim» (sem precedente); alternativa: «honrar primeiro»."
+  },
+  {
+   "bloco": "secao 9 trecho 6",
+   "latim": "Dat vero arrham sponsae, peccatorum remissionem, Spiritus sancti communionem",
+   "traducao": "Dá, porém, à esposa o penhor, a remissão dos pecados, a comunhão do Espírito Santo",
+   "nota": "«arrham» → «penhor» (sem precedente; alternativa: «arras»); a lista que se segue é aposto de «arrham»."
+  },
+  {
+   "bloco": "secao 9 trecho 10",
+   "latim": "ego auris, ille verbum",
+   "traducao": "eu o ouvido, ele o verbo",
+   "nota": "«verbum» no sentido de Verbo (Cristo, a voz do esposo) mas impresso com minúscula por Parma: «verbo» (TRADUCAO.md: guarda a minúscula). Alternativa: «ele a palavra»."
+  },
+  {
+   "bloco": "secao 9 trecho 11",
+   "latim": "«Fides enim est ex auditu; auditus autem per verbum Dei:» Rom. 10.",
+   "traducao": "“A fé, com efeito, vem do ouvir; o ouvir, porém, pela palavra de Deus:” Rm 10.",
+   "nota": "Aspas «» → “”; «Rom. 10.» → «Rm 10.»; «est ex auditu» → «vem do ouvir» (Rm 10,17); «verbum Dei» → «palavra de Deus» (não é o Verbo); não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 9 trecho 16",
+   "latim": "Sic enim venit ille ut dimitteret peccata, et homo confiteretur etenim confessio hominis, humilitas hominis, miseratio Dei, altitudo Dei.",
+   "traducao": "Assim, com efeito, veio ele para que perdoasse os pecados, e o homem confessasse; pois a confissão do homem é humildade do homem, misericórdia de Deus, altura de Deus.",
+   "nota": "«ut dimitteret ... et homo confiteretur» → duas finais coordenadas: «para que perdoasse ... e o homem confessasse»; «etenim» sem pontuação em Parma: «pois» precedido de ponto e vírgula; «est» omitido nos quatro predicados, completado por «é» (sintaxe)."
+  },
+  {
+   "bloco": "secao 9 trecho 6",
+   "latim": "sicut et Praecursor",
+   "traducao": "como também o Precursor",
+   "nota": "Regra de TRADUCAO.md: Precursor com maiúscula (João Batista); no latim, em Teofilato «Praecursor» já vem com maiúscula e em Beda e Teofilato mais abaixo «praecursor» com minúscula; segui a regra."
+  },
+  {
+   "bloco": "secao 10 trecho 1",
+   "latim": "hoc necesse est vos scire, quod non est eum qui de caelis venit, fieri fide dignum ab eo qui terram habitat",
+   "traducao": "é necessário que saibais isto: que não é o caso de aquele que vem dos céus tornar-se digno de fé por aquele que habita a terra",
+   "nota": "«quod non est eum ... fieri» acusativo com infinitivo depois de «non est» (impessoal): «que não é o caso de aquele ... tornar-se»; «ab eo qui terram habitat» → «por aquele que habita a terra»."
+  },
+  {
+   "bloco": "secao 10 trecho 1",
+   "latim": "et hoc est quod dicit, super omnes est, quia ipse sibi sufficiens, et quod omnibus incomparabiliter major est",
+   "traducao": "e é isto que diz, está acima de todos, porque ele mesmo é suficiente a si, e porque é incomparavelmente maior que todos",
+   "nota": "«quia ipse sibi sufficiens» sem verbo no latim; completei «é» (sintaxe); «et quod» → «e porque»."
+  },
+  {
+   "bloco": "secao 10 trecho 4",
+   "latim": "«thesauri sapientiae et scientiae Dei absconditi:» Coloss. 2.",
+   "traducao": "“os tesouros da sabedoria e da ciência de Deus escondidos:” Cl 2.",
+   "nota": "Aspas «» → “”; as aspas de Parma começam em «thesauri» (o «omnes» fica de fora): «todos “os tesouros»; «Coloss. 2.» → «Cl 2.»; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 10 trecho 4",
+   "latim": "comparata his quae Christi sunt, qualia decens est suscipere terrestrem naturam in comparatione ad illum",
+   "traducao": "comparadas com as que são de Cristo, quais convém que receba a natureza terrestre em comparação com aquele",
+   "nota": "«qualia ... suscipere terrestrem naturam» → «quais convém que receba a natureza terrestre» (infinitivo com sujeito acusativo, «terrestrem naturam» objeto implícito: a natureza terrestre recebe as coisas de Cristo); «decens est» → «convém». Frase obscura; traduzi à letra."
+  },
+  {
+   "bloco": "secao 10 trecho 5",
+   "latim": "«Non autem ego, sed gratia Dei mecum.»",
+   "traducao": "“Não eu, porém, mas a graça de Deus comigo.”",
+   "nota": "Aspas «» → “”; «1 Corinth. 15» → «1Cor 15» (forma brasileira); não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 10 trecho 7",
+   "latim": "Idest, de Patre venit, duobus modis super omnes est: primo super omnem humanitatem, qui de ipsa, priusquam peccaret, venit",
+   "traducao": "Isto é, vem do Pai, está acima de todos de dois modos: primeiro acima de toda a humanidade, ele que dela, antes que pecasse, veio",
+   "nota": "«qui» concorda com o sujeito de «est» (Cristo): «ele que»; «de ipsa» → «dela» (da humanidade); «priusquam peccaret» → «antes que pecasse» (a humanidade, em Adão)."
+  },
+  {
+   "bloco": "secao 10 trecho 7",
+   "latim": "secundo juxta altitudinem Patris, cui est aequalis",
+   "traducao": "segundo, segundo a altura do Pai, ao qual é igual",
+   "nota": "«juxta» → «segundo» (repete o «secundo» ordinal: «segundo, segundo a altura»); «cui est aequalis» → «ao qual é igual»."
+  },
+  {
+   "bloco": "secao 10 trecho 8",
+   "latim": "Ego indigeo audire ea quae ab illo dicuntur qui desuper venit, annuntians ea quae vidit et audivit",
+   "traducao": "Eu preciso ouvir as coisas que são ditas por aquele que vem de cima, anunciando as que viu e ouviu",
+   "nota": "«annuntians» concorda com «illo qui desuper venit» (aquele que vem de cima): «anunciando»; «indigeo audire» → «preciso ouvir»."
+  },
+  {
+   "bloco": "secao 11 trecho 1",
+   "latim": "Quod vidit: et audivit, hoc testatur; quasi excusans, ne quia pauci interim credituri erant, falsa aestimarentur esse quae dicuntur",
+   "traducao": "O que viu: e ouviu, isto testemunha; como que desculpando, para que, por serem poucos os que por ora haviam de crer, não se julgassem falsas as coisas que se dizem",
+   "nota": "O dois-pontos de Parma depois de «vidit» (antes de «et audivit») fica como a edição dá; «ne quia» → «para que, por»; «credituri erant» (perifrástica) → «haviam de crer»; «quasi excusans» → «como que desculpando»."
+  },
+  {
+   "bloco": "secao 11 trecho 2",
+   "latim": "Attendit ergo in spiritu divisionem, in genere autem humano commixtionem",
+   "traducao": "Observou, pois, em espírito, a divisão, no gênero humano, porém, a mistura",
+   "nota": "«Attendit» → «Observou» (olhar atento); «divisionem» e «commixtionem» objetos; «in genere humano» liga-se a «commixtionem»."
+  },
+  {
+   "bloco": "secao 11 trecho 3",
+   "latim": "ostendens quoniam non aliter quis discredet huic, nisi falsi arguerit Deum, qui misit illum",
+   "traducao": "mostrando que ninguém descrerá dele de outro modo senão acusando de falso a Deus, que o enviou",
+   "nota": "«non aliter quis ... nisi» → «ninguém ... senão»; «falsi arguerit» → «acusando de falso» (genitivo de acusação); «qui misit illum» tem por antecedente «Deum»: «que o enviou»."
+  },
+  {
+   "bloco": "secao 11 trecho 5",
+   "latim": "Quid autem?. Ipsum Joannem nonne Deus misit?",
+   "traducao": "Que, porém? A João mesmo, acaso Deus não o enviou?",
+   "nota": "Parma imprime «?.» (ponto de interrogação seguido de ponto); li «?»; «Ipsum Joannem» objeto: «A João mesmo» com «o» no verbo; «nonne» → «acaso ... não»."
+  },
+  {
+   "bloco": "secao 11 trecho 11",
+   "latim": "«Non omnis qui dicit mihi, Domine, Domine, intrabit in regnum caelorum.»",
+   "traducao": "“Nem todo o que me diz, Senhor, Senhor, entrará no reino dos céus.”",
+   "nota": "Aspas «» → “”; «Matth. 7» → «Mt 7»; «Non omnis» → «Nem todo o que» (a negação recai sobre «omnis»); não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 11 trecho 11",
+   "latim": "Deinde sciens non ita promissione bonorum multos adduci ut terribilium minis, in hoc sermonem concludit",
+   "traducao": "Depois, sabendo que muitos não são levados tanto pela promessa dos bens como pelas ameaças dos terríveis, conclui nisto o discurso",
+   "nota": "«non ita ... ut» → «não tanto ... como»; «terribilium minis» → «pelas ameaças dos terríveis» (dos males terríveis); «sermonem» → «discurso»."
+  },
+  {
+   "bloco": "secao 11 trecho 11",
+   "latim": "Vide qualiter hic ad Patrem reducit eum qui est supplicii sermonem",
+   "traducao": "Vê como aqui reconduz ao Pai o discurso que é do suplício",
+   "nota": "Função dos casos: «sermonem» objeto de «reducit»; «eum» concorda com «sermonem»; «qui est supplicii» é a oração relativa: «que é do suplício» (genitivo de pertença). Traduzi «o discurso que é do suplício». Vai para G (obscura)."
+  },
+  {
+   "bloco": "secao 11 trecho 12",
+   "latim": "«Eramus natura filii irae",
+   "traducao": "“Éramos por natureza filhos da ira",
+   "nota": "O trecho termina com aspas só de abertura e sem ponto final, e a citação de Ef 2,3 fica incompleta («sicut et caeteri»); traduzi à letra, sem fechar as aspas nem acrescentar nada. Aspas de abertura mantidas (uma «» → uma “); «Ephes. 2» → «Ef 2». Vai para G (provavelmente trecho cortado ou aspas de fecho perdidas; o revisor confere a imagem); não conferi na imagem."
   }
  ],
  "erros_de_parma": [
