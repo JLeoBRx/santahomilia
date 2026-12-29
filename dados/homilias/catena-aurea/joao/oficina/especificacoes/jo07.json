@@ -1,0 +1,196 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 evangelho",
+   "latim": "quia quaeebant eum Judaei interficere",
+   "traducao": "porque os judeus procuravam matá-lo",
+   "nota": "«quaeebant» → «quaerebant» (tabela D5, l353:1034:2195): «procuravam»; o trecho 1 do mesmo versículo traz «quaerebant»."
+  },
+  {
+   "bloco": "secao 1 trecho 12",
+   "latim": "multae autem amaritudinis erant quae dicebuntur",
+   "traducao": "eram, porém, de muita amargura as coisas que se diziam",
+   "nota": "«dicebuntur» → «dicebantur» (tabela D5, l354:2044:2458): «se diziam»."
+  },
+  {
+   "bloco": "secao 1 trecho 12",
+   "latim": "quod erat formidinem incusantium, et simul suspicantium quae fiebant non vere facta esse",
+   "traducao": "o que era próprio de quem lhe censura o medo, e ao mesmo tempo de quem suspeita que as coisas que se faziam não eram feitas de verdade",
+   "nota": "«formidinem incusantium» (genitivo plural de quem acusa de medo); frase elíptica sem verbo próprio: «erat» + genitivos → «era próprio de»; construção escolhida mesmo segura; perguntado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 13",
+   "latim": "Galat. 4: «At ubi venit plenitudo temporis, misit Deus Filium suum:»",
+   "traducao": "Gl 4: “Mas quando veio a plenitude do tempo, Deus enviou seu Filho:”",
+   "nota": "«Galat.» → «Gl»; não conferido contra a Bíblia; «Apostolus» → «o Apóstolo» (Paulo, maiúscula)."
+  },
+  {
+   "bloco": "secao 1 trecho 16",
+   "latim": "Contra formidinem quidem dicit, quod opera mundi redarguit, idest, opera eorum qui mundana sapiunt",
+   "traducao": "Contra o medo diz, certamente, que repreende as obras do mundo, isto é, as obras dos que têm gosto das coisas mundanas",
+   "nota": "«quod» completivo → «que»; «sapiunt» → «têm gosto» (sentido de «sapere» com acusativo); «mundana» → «as coisas mundanas»."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "Postmodum vero Dominus ascendit, quid membra Christi non hujus vitae",
+   "traducao": "Depois, porém, o Senhor sobe, porque os membros de Cristo buscam",
+   "nota": "«quid» → «quia» (tabela D5, l355:1549:944): «porque»."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "«de corde puro et conscientia bona, et fide non ficta:» 1 ad Timoth. 1.",
+   "traducao": "“de coração puro e consciência boa, e fé não fingida:” 1Tm 1.",
+   "nota": "«1 ad Timoth.» → «1Tm»; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "latim": "quia a festivitate credebant Christum fraudulenter detinere",
+   "traducao": "porque pela festividade julgavam deter Cristo fraudulentamente",
+   "nota": "«a festivitate» → «pela festividade»; «credebant» + infinitivo → «julgavam deter»."
+  },
+  {
+   "bloco": "secao 2 ligacao 2",
+   "latim": "Sequitur: Et murmur multum erat de ea in turba.",
+   "traducao": "Segue-se: E havia muito murmúrio a respeito dele na multidão.",
+   "nota": "«de ea» → «de eo» (tabela D5, l355:2491:2265): «a respeito dele», como no Evangelho («de eo»)."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "latim": "Igitur illam quidem aestimo opinionem multitudinis esse; qua scilicet dicebatur bonus esse; hanc vero principum et sacerdotum",
+   "traducao": "Julgo, pois, que aquela opinião é da multidão, pela qual a saber se dizia que ele era bom; esta, porém, dos príncipes e sacerdotes",
+   "nota": "«qua scilicet» → «pela qual a saber» (o aviso de fórmula não saiu; alternativa: «isto é»); «principum et sacerdotum» → «príncipes e sacerdotes» (minúscula)."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "latim": "Seducit? turbas: non dicunt, Seducit nos.",
+   "traducao": "Seduz? as multidões: não dizem, Seduz-nos.",
+   "nota": "O «?» no meio da frase é de Parma; mantido; perguntado em G."
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "latim": "Eorum scilicet qui dicebant, Bonus est, non qui dicebant, Seducit turbas: haec enim clarius sonabant, sed Bonus est pressius susurrabant.",
+   "traducao": "A saber, dos que diziam, É bom, não dos que diziam, Seduz as multidões: estas coisas, com efeito, soavam mais claramente, mas É bom sussurravam mais baixo.",
+   "nota": "«Eorum» genitivo de «Nemo ... de illo» (ninguém falava dos que...): ligado a «Nemo» da ligação anterior; «scilicet» → «A saber,»."
+  },
+  {
+   "bloco": "secao 3 trecho 1",
+   "latim": "Dominus traditione sua auditores attentiores facere volens",
+   "traducao": "Querendo o Senhor, com a sua tardança, tornar os ouvintes mais atentos",
+   "nota": "«traditione» → «tardatione» (tabela D5, l356:1240:359): «com a sua tardança»."
+  },
+  {
+   "bloco": "secao 3 trecho 3",
+   "latim": "cum illius dici festi tot dies remansissent quot praeterissent",
+   "traducao": "quando daquele dia de festa tinham restado tantos dias quantos tinham passado",
+   "nota": "«dici» → «diei» (tabela D5, l356:269:1207): «daquele dia de festa»."
+  },
+  {
+   "bloco": "secao 3 trecho 3",
+   "latim": "ut etiam hoc impleretur quod ait, Non ascendam ad diem festum hunc, idest ad quem vos vultis, primum vel secundum diem",
+   "traducao": "para que se cumprisse também isto que disse: Não subirei a este dia de festa, isto é, àquele que vós quereis, o primeiro ou o segundo dia",
+   "nota": "«quod ait» → «isto que disse»; a vírgula de Parma antes da fala fica; «idest» → «isto é»."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "latim": "Illud enim quod latebat, erat causa exempli, hoc potestatis.",
+   "traducao": "Aquilo, com efeito, de ele se ocultar era causa de exemplo, isto, de poder.",
+   "nota": "Frase elíptica: «illud quod latebat» → «aquilo de ele se ocultar»; «hoc» → «isto» (ensinar abertamente); construção escolhida; perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "latim": "Quid est tam tuum quam tu; ei quid tam non tuum quam tu, si alicujus es quod es?",
+   "traducao": "Que é tão teu como tu; e que é tão não teu como tu, se és de alguém o que és?",
+   "nota": "«ei» → «et» (tabela D5, l356:1284:3791): «e»."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "latim": "Sabellianam haeresim sententia ista dissolvit, qui dicere ausi sunt, ipsum esse Filium qui est et Pater: duo esse nomina, sed unam rem.",
+   "traducao": "Esta sentença dissolve a heresia sabeliana, dos que ousaram dizer que o mesmo é o Filho que é também o Pai: serem dois os nomes, mas uma só a coisa.",
+   "nota": "«qui dicere ausi sunt» (plural) não concorda com «haeresim»: li como «os que ousaram dizer»; perguntado em G; «ipsum» → «o mesmo»."
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "latim": "ex hoc ipso quod Patris est, deberet esse et sua",
+   "traducao": "por isso mesmo, que é do Pai, deveria ser também sua",
+   "nota": "«ex hoc ipso quod» → «por isso mesmo, que»; sujeito: a doutrina."
+  },
+  {
+   "bloco": "secao 3 trecho 12",
+   "latim": "«nisi credideritis, non intelligetis:» Isai. 7.",
+   "traducao": "“se não crerdes, não entendereis:” Is 7.",
+   "nota": "«Isai.» → «Is»; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 3 trecho 15",
+   "latim": "quando aliquid mali facis, Deo calumniam meditaris",
+   "traducao": "quando fazes algo de mau, meditas calúnia contra Deus",
+   "nota": "«Deo calumniam meditaris» → «meditas calúnia contra Deus» (dativo de desvantagem)."
+  },
+  {
+   "bloco": "secao 3 trecho 16",
+   "latim": "et ut doceat homines moderata sapere, et nihil de se dicere magnum, sed semper humile.",
+   "traducao": "e para ensinar os homens a ter sentimentos moderados, e a nada dizer de grande de si, mas sempre o humilde.",
+   "nota": "«moderata sapere» → «ter sentimentos moderados»; «semper humile» → «sempre o humilde»."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l353:1034:2195",
+   "bloco": "secao 1 evangelho",
+   "parma": "quaeebant",
+   "le": "quaerebant",
+   "traducao": "porque os judeus procuravam matá-lo",
+   "nota": "«quaeebant» → «quaerebant»."
+  },
+  {
+   "chave": "l354:2044:2458",
+   "bloco": "secao 1 trecho 12",
+   "parma": "dicebuntur",
+   "le": "dicebantur",
+   "traducao": "eram, porém, de muita amargura as coisas que se diziam",
+   "nota": "«dicebuntur» → «dicebantur»."
+  },
+  {
+   "chave": "l355:1549:944",
+   "bloco": "secao 2 trecho 5",
+   "parma": "quid",
+   "le": "quia",
+   "traducao": "porque os membros de Cristo buscam",
+   "nota": "«quid» → «quia»."
+  },
+  {
+   "chave": "l355:2491:2265",
+   "bloco": "secao 2 ligacao 2",
+   "parma": "ea",
+   "le": "eo",
+   "traducao": "E havia muito murmúrio a respeito dele na multidão.",
+   "nota": "«ea» → «eo»."
+  },
+  {
+   "chave": "l356:1240:359",
+   "bloco": "secao 3 trecho 1",
+   "parma": "traditione",
+   "le": "tardatione",
+   "traducao": "Querendo o Senhor, com a sua tardança, tornar os ouvintes mais atentos",
+   "nota": "«traditione» → «tardatione»."
+  },
+  {
+   "chave": "l356:269:1207",
+   "bloco": "secao 3 trecho 3",
+   "parma": "dici",
+   "le": "diei",
+   "traducao": "quando daquele dia de festa tinham restado tantos dias quantos tinham passado",
+   "nota": "«dici» → «diei»."
+  },
+  {
+   "chave": "l356:1284:3791",
+   "bloco": "secao 3 trecho 9",
+   "parma": "ei",
+   "le": "et",
+   "traducao": "Que é tão teu como tu; e que é tão não teu como tu",
+   "nota": "«ei» → «et»."
+  }
+ ],
+ "exames": {}
+}

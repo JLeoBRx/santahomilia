@@ -1,0 +1,174 @@
+@capitulo 7 | Parma p. 341–350
+@lingua pt-BR
+@original latim/jo07.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 3, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo07.json
+@parcial secoes 1-3
+
+@secao 1 | Vulgata Jo 7,1-8 | atual Jo 7,1-8 | Parma p. 341 (Evangelho), p. 342–343 (comentário)
+
+@evangelho
+Depois disto, porém, andava Jesus na Galileia: não queria, com efeito, andar na Judeia, porque os judeus procuravam matá-lo. Estava, porém, próximo o dia de festa dos judeus, a escenopégia. Disseram-lhe, porém, seus irmãos: Passa daqui, e vai à Judeia, para que também os teus discípulos vejam as obras que fazes. Ninguém, com efeito, faz algo em oculto e procura ele mesmo estar em público. Se fazes estas coisas, manifesta-te ao mundo. Nem seus irmãos, com efeito, criam nele. Diz-lhes, pois, Jesus: O meu tempo ainda não chegou: o vosso tempo, porém, está sempre preparado. O mundo não pode odiar-vos: a mim, porém, odeia, porque eu dou testemunho dele, de que as suas obras são más. Subi vós a este dia de festa; eu, porém, não subirei a este dia de festa, porque o meu tempo ainda não se cumpriu.
+
+@trecho Agostinho | tratado 28
+Havia de acontecer que algum fiel de Cristo se escondesse, para não ser achado pelos perseguidores; e para que não lhe fosse objetado como crime o esconderijo, precedeu na cabeça o que no membro seria confirmado: por isso se diz: Depois disto, porém, andava Jesus na Galileia: não queria, com efeito, andar na Judeia, porque os judeus procuravam matá-lo.
+
+@trecho Beda
+Esta conexão das palavras é tal que entendamos que no meio puderam ser feitas e acontecer muitas coisas. A Judeia e a Galileia são regiões da província da Palestina; mas a Judeia foi assim chamada da tribo de Judá: contudo, não só aquela região que a tribo de Judá, mas também aquela que a tribo de Benjamim possuía, foi chamada Judeia, porque da tribo de Judá nasciam os reis. A Galileia, porém, diz-se assim porque gera um povo lácteo, isto é, cândido: Galileia, com efeito, em grego, em latim se diz leite.
+
+@trecho Agostinho | tratado 28
+Assim, porém, o Senhor não disse isto como se não pudesse andar entre os judeus e não ser morto pelos judeus: este poder, com efeito, demonstrou-o quando quis; mas oferecia um exemplo à nossa fraqueza: ele mesmo não tinha perdido o poder, mas consolava a nossa fragilidade.
+
+@trecho Crisóstomo | hom. 47
+Mas há também isto a dizer, que mostrava tanto as coisas que eram da divindade como as da humanidade: fugia, com efeito, dos perseguidores como homem, e aparecia-lhes como Deus, sendo verdadeiramente uma e outra coisa.
+
+@trecho Teofilato
+Retirou-se também agora para a Galileia, porque ainda não chegara o tempo da paixão: por isso julgava vão ficar no meio dos inimigos, e antes incitá-los ao ódio; por isso também em seguida se descreve o tempo, quando se acrescenta: Estava, porém, próximo o dia de festa dos judeus, a escenopégia.
+
+@trecho Agostinho | tratado 28
+O que seja a escenopégia, sabem-no os que leram as Escrituras. Faziam tabernáculos no dia de festa, à semelhança dos tabernáculos em que habitaram quando, tirados do Egito, peregrinavam no deserto. Celebravam por isso o dia de festa, lembrando-se dos benefícios do Senhor, eles que contudo haviam de matar o Senhor. Chamava-se, porém, dia de festa entre os judeus, embora não fosse um só, mas vários.
+
+@trecho Crisóstomo | mesma hom.
+Mostra, pois, por isto o evangelista, que passou por alto muito tempo. Quando, com efeito, o Senhor se sentou no monte, estava perto o dia de festa da Páscoa. Aqui, porém, faz menção da escenopégia, e nos cinco meses intermédios nada mais nos narrou senão o milagre dos pães e a alocução feita aos que comeram. Como, com efeito, fazia sem cessar sinais e disputava, os evangelistas não podiam enumerar tudo; mas procuraram dizer sobretudo aquelas coisas por causa das quais seguia da parte dos judeus ou uma queixa ou alguma contradição; o que também aqui aparece.
+
+@trecho Teofilato
+Como, com efeito, seus irmãos tinham visto que ele não estava disposto a descer, acrescenta-se: Disseram-lhe, porém, seus irmãos: Passa daqui, e vai à Judeia.
+
+@trecho Beda
+Como se dissessem: Tu fazes sinais, e poucos os veem: passa, pois, à cidade régia, onde estão os príncipes, para que, vistos os sinais, consigas deles o louvor. Mas, porque nem todos os discípulos seguiam sempre o Senhor, e muitos deles estavam na Judeia, acrescentam por isso: Para que também os teus discípulos vejam as obras que fazes.
+
+@trecho Teofilato
+Isto é, as multidões que te seguem: não falam, com efeito, dos doze discípulos, mas de outros que conviviam com ele.
+
+@trecho Agostinho | tratado 28
+Quando, porém, ouvis irmãos do Senhor, pensai na consanguinidade de Maria, não em alguma descendência de quem pariu outra vez. Assim como, com efeito, no sepulcro onde foi posto o corpo do Senhor nem antes nem depois jazeu um morto; assim o útero de Maria nem antes nem depois concebeu algo mortal. As obras do Senhor, certamente, não escapavam aos discípulos; mas escapavam a estes, e por isso diziam: Para que os teus discípulos vejam as obras que fazes. Falavam, porém, a prudência da carne ao Verbo que se fez carne: por isso também acrescentam: Ninguém, com efeito, faz algo em oculto e procura ele mesmo estar em público. Se fazes isto, manifesta-te ao mundo; como se dissessem: Fazes milagres: aparece aos homens, para poderes ser louvado pelos homens: pois os que parecem aconselhá-lo, olham pela glória dele: e porque buscavam a glória humana, não criam nele: por isso se segue: Nem seus irmãos, com efeito, criam nele. Cristo, com efeito, puderam tê-lo por consanguíneo; crer nele, porém, desdenharam pela própria proximidade.
+
+@trecho Crisóstomo | mesma hom.
+É digno, porém, de admiração o costume dos evangelistas, amigo da verdade, como não se envergonham de dizer as coisas que parecem trazer injúria ao Mestre, mas procuraram sobretudo enunciá-las. Não tem, com efeito, pequena detração o fato de que seus irmãos descriam. E parece que o início das palavras é como de amigos; eram, porém, de muita amargura as coisas que se diziam: porque o notam de medo e de amor da glória: dizem, com efeito: Ninguém faz algo em oculto: o que era próprio de quem lhe censura o medo, e ao mesmo tempo de quem suspeita que as coisas que se faziam não eram feitas de verdade. Por isto, porém, que dizem, E procura ele mesmo estar em público, notam nele o amor da glória. Cristo, porém, respondeu-lhes com mansidão, ensinando-nos a não levar a mal que alguns, até vis, nos aconselhem: segue-se, com efeito; Diz-lhes Jesus: O meu tempo ainda não chegou; o vosso tempo, porém, está sempre preparado.
+
+@trecho Beda
+Para que isto, porém, não pareça contrário ao que diz o Apóstolo, Gl 4: “Mas quando veio a plenitude do tempo, Deus enviou seu Filho:” deve-se referir o que aqui se diz, não ao tempo do nascimento, mas ao tempo da glorificação.
+
+@trecho Agostinho | tratado 28
+Davam-lhe, com efeito, aqueles um conselho para conseguir a glória, como que mundanamente, e aconselhando-o com afeto terreno, para que não fosse obscuro e não se escondesse. Mas o Senhor quis preparar o caminho à própria elevação pela humildade: diz, pois: O meu tempo, isto é, o da minha glória, porque virei em altura para julgar, ainda não chegou; o vosso tempo, porém, isto é, a glória do mundo, está sempre preparado. E porque nós somos o corpo do Senhor, quando nos insultam os amadores deste século, digamos-lhes: O vosso tempo está presente, preparado; o nosso tempo ainda não chegou: excelsa, com efeito, é a pátria, humilde o caminho. Quem recusa o caminho, por que procura a pátria?
+
+@trecho Crisóstomo | hom. 47
+Ou de outro modo. Parece-me que insinua ocultamente outra coisa: talvez, com efeito, quisessem traí-lo e entregá-lo aos judeus; por isso diz: O meu tempo ainda não chegou, isto é, o tempo da cruz e da morte; o vosso tempo, porém, está sempre preparado: porque, ainda que estejais sempre com os judeus, não vos matarão, zelando as mesmas coisas que eles; por isso se segue: O mundo não pode odiar-vos; a mim, porém, odeia, porque eu dou testemunho dele, de que as suas obras são más; como se dissesse: Como o mundo odeia os que querem as mesmas coisas que ele, e se empenham pelas mesmas? A mim, porém, odeia, porque o repreendo. A tal ponto, pois, não busco a glória dos homens, que não deixo de repreendê-los; embora saiba que daí nasce o ódio e se ameaça a morte. Por isto também mostra que o ódio dos judeus contra ele era suscitado pela repreensão pública, e não pela violação do sábado.
+
+@trecho Teofilato
+Ou então, o Senhor, contra duas coisas de que aqueles o acusavam, aduz outras duas. Contra o medo diz, certamente, que repreende as obras do mundo, isto é, as obras dos que têm gosto das coisas mundanas: o que não faria se fosse medroso: mas contra a vanglória enviou-os à festa: por isso se segue: Subi vós a este dia de festa: pois, se fosse detido pela paixão da vanglória, tê-los-ia retido consigo: os ávidos de glória costumam, com efeito, ter muitos que os sigam.
+
+@trecho Crisóstomo | mesma hom.
+Diz isto também mostrando que não quer lisonjeá-los, mas concede-lhes fazer as coisas judaicas.
+
+@trecho Agostinho | tratado 28
+Ou de outro modo. Subi vós a este dia de festa, onde buscais a glória humana, onde quereis estender os gozos carnais, não pensar nas coisas celestes.
+
+@ligacao
+Segue-se: Eu, porém, não subirei a este dia de festa.
+
+@trecho Crisóstomo | mesma hom.
+A saber, agora convosco: porque o meu tempo ainda não se cumpriu: na Páscoa futura, com efeito, havia de ser crucificado.
+
+@trecho Agostinho | tratado 28
+Ou então, o meu tempo, isto é, o da minha glória, ainda não chegou: ele mesmo será o meu dia de festa, não correndo por estes dias, e passando; mas permanecendo para sempre. Ela mesma será a festividade e o gozo sem fim, a eternidade sem trabalho, a serenidade sem nuvem.
+
+@secao 2 | Vulgata Jo 7,9-13 | atual Jo 7,9-13 | Parma p. 341 (Evangelho), p. 343–344 (comentário)
+
+@evangelho
+Tendo dito isto, ele mesmo permaneceu na Galileia. Quando, porém, subiram seus irmãos, então também ele subiu ao dia de festa, não manifestamente, mas como que em oculto. Os judeus, pois, o procuravam no dia de festa, e diziam: Onde está aquele? E havia muito murmúrio na multidão a respeito dele: uns, com efeito, diziam, Que é bom: outros, porém, diziam: Não, mas seduz as multidões. Ninguém, contudo, falava abertamente dele, por medo dos judeus.
+
+@trecho Teofilato
+Porque o Senhor dissera, Não subirei convosco, no princípio negou a subida, evitando a ira dos judeus enfurecidos: por isso se diz: Tendo dito isto, ele mesmo permaneceu na Galileia. Depois, porém, subiu: por isso se segue: Quando, porém, subiram seus irmãos, então também ele subiu.
+
+@trecho Agostinho | sobre João (tratado 28)
+Subiu, porém, não para gloriar-se temporalmente, mas para ensinar algo salutarmente, e para advertir sobre a festa eterna.
+
+@trecho Crisóstomo | hom. 47
+Ou então, subiu não para padecer, mas para instruir os outros. Subiu, porém, às ocultas: podia, com efeito, subir manifestamente e deter o ímpeto desordenado deles, o que fez muitas vezes; mas não queria fazê-lo logo, para não desnudar mais a sua divindade, e para que a sua encarnação fosse mais certa, e para nos instruir para a virtude. Para que, pois, aprendêssemos o que nos convém fazer, nós que não podemos deter os perseguidores, quis subir às ocultas. Não disse, porém: Em oculto, para mostrar que isto foi feito por dispensação. Se, com efeito, fizesse tudo como Deus, como poderíamos nós saber, incidindo em perigos humanos, o que convém fazer?
+
+@trecho Alcuíno
+Ou então, subiu ocultamente, porque não busca o favor dos homens, não se deleita com as pompas das multidões que o cercam.
+
+@trecho Beda
+Misticamente, porém, designa-se que, para cada um dos carnais que buscam a glória humana, o Senhor permanece na Galileia, que se interpreta migração santa, isto é, nos seus membros, que migram dos vícios para as virtudes, e neles progridem. Depois, porém, o Senhor sobe, porque os membros de Cristo buscam a glória não desta vida, mas da eterna. Em oculto, porém, sobe o Senhor, porque toda a sua glória é de dentro, isto é, “de coração puro e consciência boa, e fé não fingida:” 1Tm 1.
+
+@trecho Agostinho | como acima
+Ou então, o fato de ter subido como às ocultas, quis significar algo: todas as coisas, com efeito, que foram ditas ao antigo povo de Israel, foram sombras das coisas futuras, e a escenopégia era sombra das futuras. Todas as coisas, pois, que se faziam em figura, manifestam-se em nós. Subiu, pois, em oculto; era, com efeito, figura o próprio estar em oculto. No próprio dia de festa Cristo se ocultava, porque o próprio dia de festa significava os membros de Cristo que haviam de peregrinar. Aquele, com efeito, está nos tabernáculos que entende estar no mundo como peregrino: a escenopégia, porém, era a celebração dos tabernáculos.
+
+@ligacao
+Segue-se: Os judeus, porém, o procuravam no dia de festa e diziam, Onde está aquele?
+
+@trecho Crisóstomo | hom. 48
+Por muito ódio e inimizade; não queriam, com efeito, chamá-lo pelo nome. Não tinham, porém, muita reverência na festividade, nem muita religião: porque pela festividade julgavam deter Cristo fraudulentamente.
+
+@ligacao
+Segue-se: E havia muito murmúrio a respeito dele na multidão.
+
+@trecho Agostinho | tratado 27
+O murmúrio era a respeito de uma contenda, que ele expõe convenientemente dizendo: Uns, com efeito, diziam, Que é bom; outros, porém, diziam, Não, mas seduz as multidões. Todo aquele que sobressair em alguma graça, uns dizem, É bom; outros, Não, mas seduz as multidões. O que, porém, se disse dele vale como consolação a respeito de qualquer cristão de quem se disser isto. E certamente, se seduzir é enganar, nem Cristo é sedutor, nem qualquer cristão deve ser sedutor. Se, porém, seduzir é conduzir alguém de um lugar a outro persuadindo, deve-se perguntar de onde e para onde. Se do bom para o mau, é mau sedutor; se do mau para o bom, é bom: e oxalá todos sejamos assim chamados sedutores, e o sejamos.
+
+@trecho Crisóstomo | hom. 48
+Julgo, pois, que aquela opinião é da multidão, pela qual a saber se dizia que ele era bom; esta, porém, dos príncipes e sacerdotes: o que se mostra por isto que dizem, Seduz? as multidões: não dizem, Seduz-nos.
+
+@ligacao
+Segue-se: Ninguém, contudo, falava abertamente dele, por medo dos judeus.
+
+@trecho Agostinho | tratado 28
+A saber, dos que diziam, É bom, não dos que diziam, Seduz as multidões: estas coisas, com efeito, soavam mais claramente, mas É bom sussurravam mais baixo.
+
+@trecho Crisóstomo | hom. 48
+Vê, porém, a corrupção dos que governam; os que, porém, estão sujeitos aos poderes, eram sãos no juízo, mas não tinham liberdade de falar: o que é sobretudo próprio da multidão.
+
+@secao 3 | Vulgata Jo 7,14-18 | atual Jo 7,14-18 | Parma p. 341 (Evangelho), p. 344 (comentário)
+
+@evangelho
+Já, porém, estando no meio o dia de festa, subiu Jesus ao templo e ensinava. E os judeus se admiravam, dizendo: Como sabe este as letras, sem as ter aprendido? Respondeu-lhes Jesus, e disse: A minha doutrina não é minha, mas daquele que me enviou. Se alguém quiser fazer a vontade dele, conhecerá a respeito da doutrina se é de Deus, ou se eu falo por mim mesmo. Quem fala por si mesmo, busca a glória própria; quem, porém, busca a glória daquele que o enviou, este é verdadeiro, e nele não há injustiça.
+
+@trecho Crisóstomo | hom. 48
+Querendo o Senhor, com a sua tardança, tornar os ouvintes mais atentos, não subiu nos primeiros dias, mas perto do meio da solenidade, por isso se diz: Já, porém, estando no meio o dia de festa, subiu Jesus ao templo e ensinava. Os que, com efeito, o procuraram nos primeiros dias, vendo-o de repente presente, prestavam mais atenção ao que ensinava, tanto os que o diziam bom como os que o diziam mau: aqueles, certamente, para lucrar algo e admirar-se; estes, porém, para o apanhar.
+
+@trecho Teofilato
+Pois no princípio da festa atendiam mais às coisas que eram da festa: por isso depois ouviram Cristo com mais atenção.
+
+@trecho Agostinho | tratado 28
+Quanto, com efeito, se dá a entender, celebravam a própria festividade por vários dias; e por isso diz: Já, estando no meio o dia de festa; isto é, quando daquele dia de festa tinham restado tantos dias quantos tinham passado; para que se cumprisse também isto que disse: Não subirei a este dia de festa, isto é, àquele que vós quereis, o primeiro ou o segundo dia; subiu, porém, depois, estando no meio o dia de festa.
+
+@trecho Agostinho | Questões do Novo e do Antigo Testamento (questão 78)
+Então também subiu, não como para o dia de festa, mas como para a luz. Aqueles, porém, subiram como para desfrutar das delícias do dia de festa. Para Cristo, porém, aquele foi o dia de festa em que pela sua paixão redimiu o mundo.
+
+@trecho Agostinho | sobre João (tratado 29)
+Aquele, porém, que antes se ocultava, ensinava e falava abertamente, e não era detido. Aquilo, com efeito, de ele se ocultar era causa de exemplo, isto, de poder.
+
+@trecho Crisóstomo | hom. 48
+O que, porém, ensinava, o evangelista não o disse; mas que ensinava admiravelmente, só isto mostra: tão grande era, com efeito, o poder de quem ensinava, que os que tinham dito, Seduz as multidões, transformados se admiravam: por isso se segue: E os judeus se admiravam, dizendo: Como sabe este as letras, sem as ter aprendido? Vê a admiração cheia de maldade: não diz, com efeito, que se admirassem da doutrina; mas caíram em outra admiração.
+
+@trecho Agostinho | tratado 29
+Todos, na verdade, quanto julgo, se admiravam, mas nem todos se convertiam. E donde a admiração? Porque muitos sabiam onde nascera, como fora educado: nunca o tinham visto aprender as letras; ouviam-no, porém, disputar sobre a lei, apresentar os testemunhos da lei; os quais ninguém poderia apresentar, a não ser que os tivesse lido; ninguém os leria, se não tivesse aprendido as letras; e por isso se admiravam.
+
+@trecho Crisóstomo | hom. 48
+Por esta admiração, porém, deviam conhecer que esta ciência não estava nele humanamente, mas divinamente; mas porque eles mesmos não queriam confessá-lo, mas ficavam só na admiração, o Senhor revelou-o; segue-se, com efeito: Respondeu-lhes Jesus, e disse: A minha doutrina não é minha, mas daquele que me enviou.
+
+@trecho Agostinho | tratado 29
+Parece, porém, contrário isto que diz, Minha e não é minha: pois se tivesse dito, Esta doutrina não é minha, não haveria questão. Qual é, pois, a doutrina do Pai, senão o Verbo do Pai? O próprio Cristo é, pois, a doutrina do Pai, se é o Verbo do Pai. Mas porque uma palavra não pode ser de ninguém, mas é de alguém; chamou a si mesmo a sua doutrina, e não sua: porque é Verbo do Pai. Que é tão teu como tu; e que é tão não teu como tu, se és de alguém o que és? Brevemente, pois, parece-me ter dito isto: A minha doutrina não é minha; como se dissesse: Eu não sou por mim mesmo. Esta sentença dissolve a heresia sabeliana, dos que ousaram dizer que o mesmo é o Filho que é também o Pai: serem dois os nomes, mas uma só a coisa.
+
+@trecho Crisóstomo | hom. 48
+Ou então, diz sua, porque a tinha ensinado: não sua, porém, porque era doutrina do Pai. Mas se todas as coisas que são do Pai, são dele; por isso mesmo, que é do Pai, deveria ser também sua. Mas isto que diz, Não é minha, mostra veementemente que a doutrina é uma só, tanto dele como do Pai; como se dissesse: Nada tenho de trocado ou diverso; mas ajo de modo que não se julgue que digo ou faço algo fora do Pai.
+
+@trecho Agostinho | 1 da Trindade (cap. 11)
+Ou de outro modo. Segundo uma coisa chamou-a sua, segundo outra não sua; segundo a forma de Deus sua, segundo a forma de servo, não sua.
+
+@trecho Agostinho | tratado 29
+Se alguém, porém, entendeu isto pouco, ouça o conselho que o Senhor consequentemente dá, dizendo: Se alguém quiser fazer a vontade dele, conhecerá a respeito da doutrina se é de Deus, ou se eu falo por mim mesmo. Que é: Se alguém quiser fazer a vontade dele? É crer nele: ele mesmo, com efeito, disse acima, 6: Esta é a obra de Deus, que creiais naquele que ele mesmo enviou. Quem, porém, ignoraria que fazer a vontade de Deus é isto, operar a sua obra? Conhecer, porém, é entender. Portanto não queiras buscar entender para crer, mas crê para entender: porque “se não crerdes, não entendereis:” Is 7.
+
+@trecho Crisóstomo | mesma hom.
+Ou então, diz isto assim, como se dissesse: Tirai a ira, a inveja e o ódio que sem causa tendes contra mim; e nada haverá que vos impeça de conhecer que são palavras de Deus as que falo. Depois aduz outro argumento insolúvel, das coisas que estão no costume dos homens, instruindo-nos: por isso se segue: Quem fala por si mesmo, busca a glória própria; como se dissesse: Quem quer instituir alguma doutrina própria, por nada mais o quer senão para adquirir glória. Se, porém, eu busco a glória daquele que me enviou, por amor de quem quereria ensinar-vos coisas alheias? E é isto que acrescenta: Quem, porém, busca a glória daquele que o enviou, este é verdadeiro, e nele não há injustiça.
+
+@trecho Teofilato
+Como se dissesse: Sou verdadeiro, porque a minha doutrina contém a verdade: em mim não há injustiça, porque não usurpo a glória de outro.
+
+@trecho Agostinho | mesmo tratado
+Quem busca a glória própria, é o Anticristo. O nosso Senhor, porém, deu-nos grande exemplo de humildade, quando, achado em hábito como homem, busca a glória do Pai, não a sua. Se tu, quando fazes algo de bom, buscas a tua glória; quando fazes algo de mau, meditas calúnia contra Deus.
+
+@trecho Crisóstomo | mesma hom.
+Vê, pois, que a causa por que diz de si coisas humildes, é esta: para que creiam que não deseja glória nem principado; e também por causa da fraqueza dos ouvintes, e para ensinar os homens a ter sentimentos moderados, e a nada dizer de grande de si, mas sempre o humilde.
