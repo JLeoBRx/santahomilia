@@ -3,7 +3,6 @@
 @original latim/jo04.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 3, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo04.json
-@parcial secoes 1-8
 
 @secao 1 | Vulgata Jo 4,1-6 | atual Jo 4,1-6 | Parma p. 301 (Evangelho), p. 302–303 (comentário)
 
@@ -401,3 +400,135 @@ Diz, pois: Eu vos enviei a ceifar o que vós não trabalhastes; como se dissesse
 
 @trecho Orígenes | tomo 15 sobre João, no capítulo cujo texto é Acaso não dizeis vós?
 Ou de outro modo, tudo. Como não seria inconveniente alegorizar isto, Levantai os vossos olhos etc.; o que, porém, se diz, Acaso não dizeis vós que são quatro meses e vem a ceifa, não tratar segundo a alegoria? Julgamos, pois, que há algo assim no que dizem os discípulos: São quatro meses e vem a ceifa. A maior parte dos discípulos do Verbo, com efeito, notando que a verdade seria incompreensível à natureza humana, quando conjeturaram que há outra vida além da presente, que está sujeita à corrupção dos quatro elementos como de quatro meses, julgam que só depois desta vida há conhecimento da verdade. Dizem, pois, os discípulos, das ceifas, que são o termo das obras que conduzem à verdade, que acontecem depois da quaternidade iminente. Refutando, porém, tal opinião como não sã, diz o Verbo encarnado aos que suspeitam tais coisas: Acaso não dizeis: que ainda faltam quatro meses e vem a ceifa? Eu, porém, digo isto: Levantai os vossos olhos. Em muitos lugares da Escritura divina isto se lê; mandando-nos o Verbo divino elevar e sublimar as considerações e pensamentos que estão em baixo e não podem erguer-se, a não ser que Jesus os eleve: ninguém, com efeito, que persiste nas paixões e vive carnalmente, observa este mandamento proposto. Por isso quem é tal não verá as regiões, se estão brancas para a ceifa. Embranquecem, com efeito, as regiões para a ceifa quando está presente o Verbo de Deus fecundando cada região da Escritura na sua vinda: e também todas as coisas sensíveis são como regiões brancas preparadas para a ceifa, estando à mão, para os que levantam os olhos, a razão que há de cada coisa, de modo que qualquer um contemple o fulgor da verdade difundida por toda parte. (E tratado 16). Quem, porém, ceifa as ditas ceifas, tem dupla vantagem no ceifar: uma, enquanto recebe o prêmio: por isso se diz: E o que ceifa recebe salário; o que julgo dito por causa das futuras remunerações; outra, o que se segue, E junta fruto para a vida eterna, denota um certo bom hábito do intelecto, que é fruto vindo da própria especulação. Julgo, porém, que em qualquer doutrina semeia quem excogita os princípios, que outros, recebendo e tratando, se puderem exprimir algo de novo, juntando, tornam-se, pela graça da sua invenção, causa para os pósteros de, ceifando, recolherem como frutos maduros. Quanto mais convém contemplar isto na arte das artes? Com efeito, os semeadores são Moisés e os Profetas, que precederam a vinda de Cristo; os ceifadores, porém, são os Apóstolos, que receberam Cristo e perscrutaram a sua glória. A semente era, porém, toda a razão segundo a revelação do mistério, obscurecido pelo silêncio nos tempos passados: as regiões, isto é, as Escrituras legais e proféticas, ainda não tinham embranquecido para os que de modo algum foram capazes da vinda do Verbo. Quanto a alegrar-se ao mesmo tempo o que semeia e o que ceifa, será quando houver privação de tristeza e angústia no século futuro. Quando também Jesus se transfigurou em glória, ao mesmo tempo com os ceifadores Pedro, Tiago e João, Moisés e Elias, semeadores, igualmente se alegram ao ver a glória do Filho de Deus. Atende, porém, se isto que digo, um e outro, pode entender-se por causa de uma e outra conduta de vida em que os homens foram justificados: de modo que se possa dizer um cultor da lei, outro do Evangelho: e contudo exultam ao mesmo tempo, quando o mesmo fim é posto por um só Deus, por um só Cristo, num só Espírito Santo. Aos trabalhos, porém, dos Profetas e de Moisés vieram os Apóstolos, instruídos por Jesus, ceifando, e recolhendo nos celeiros o intelecto da alma escondido nas suas Escrituras: e sempre os que devidamente recebem a disciplina levam os trabalhos dos anteriores a maior evidência, não só os que lançaram as sementes são trabalhadores.
+
+@secao 9 | Vulgata Jo 4,39-42 | atual Jo 4,39-42 | Parma p. 302 (Evangelho), p. 311 (comentário)
+
+@evangelho
+Daquela cidade, porém, muitos dos samaritanos creram nele, por causa da palavra da mulher que dava testemunho: Que me disse tudo quanto fiz, Quando, pois, os samaritanos vieram a ele, rogaram-lhe que ficasse ali. E ficou ali dois dias. E muitos mais creram por causa da sua palavra. E diziam à mulher; Que já não é por causa da tua fala que cremos; nós mesmos, com efeito, ouvimos, e sabemos que este é verdadeiramente o Salvador do mundo.
+
+@trecho Orígenes | tomo 17 sobre João
+Depois que foram ditas aos discípulos as coisas que foram tratadas, retoma a Escritura os que tinham vindo da cidade a Jesus, e tinham crido pelo testemunho da mulher.
+
+@trecho Crisóstomo | hom. 33
+Assim como na ceifa os frutos se juntam com facilidade, e num só momento a eira se enche de feixes; assim também agora se faz: por isso se diz: Daquela cidade, porém, muitos dos samaritanos creram nele, por causa da palavra da mulher que dava testemunho, que me disse tudo quanto fiz. Consideravam, com efeito, que de modo algum a mulher teria admirado com gratidão aquele que lhe tinha repreendido os delitos, se não fosse grande e excelente aquele que por ela era anunciado. (Hom. 34). Assim, pois, crendo só no testemunho da mulher, e sem ver nenhum sinal, saíram suplicando a Cristo que ficasse com eles; e é isto que se segue: Quando, pois, os samaritanos vieram a ele, rogaram-lhe que ficasse ali. Os judeus, porém, vendo os milagres, não o detiveram consigo; mas fizeram tudo para o lançar fora da sua região: nada há, com efeito, pior que a inveja e o ciúme, nada mais difícil que a vanglória, que costuma corromper bens infinitos. E certamente os samaritanos queriam detê-lo sempre consigo; ele mesmo, porém, não o suportou, mas só ficou ali dois dias depois disto, o que se acrescenta: E ficou ali dois dias.
+
+@trecho Orígenes | como acima
+Não sem razão, porém, alguém objetará isto, como o Salvador, rogado, fica com os samaritanos, ele que mandou não entrar na cidade dos samaritanos. É claro, com efeito, que também os seus discípulos entraram com ele. A isto deve-se dizer que ir pelo caminho dos gentios é ser imbuído da doutrina gentílica, e andar nela. Entrar, porém, na cidade dos samaritanos é aceitar a falsa doutrina dos que recebem as palavras legais, proféticas, evangélicas e apostólicas. Quando, porém, tiverem abandonado a sua própria doutrina, e vierem a Jesus, é lícito ficar com eles.
+
+@trecho Crisóstomo | hom. 34
+E os judeus, mesmo vistos os sinais, permaneceram incorrigíveis; estes, porém, mesmo sem sinais, mostraram muita fé nele: ouviram só palavras: por isso se segue: E muitos mais creram por causa da sua palavra. Por que razão, pois, os Evangelistas não dizem estas palavras? Para que aprendas que passaram por alto muitas coisas grandes, mas pelo fim mostraram o todo: persuadiu, com efeito, a cidade inteira pelas coisas ditas. Onde, porém, os ouvintes não se persuadem, então os Evangelistas são obrigados a dizer as coisas ditas, para que ninguém impute ao defeito do pregador o que vem da falta de devoção dos ouvintes. Eles mesmos, porém, já feitos discípulos de Cristo, repeliram o mestre: por isso se segue: E diziam à mulher: Que já não é por causa da tua fala que cremos: nós mesmos, com efeito, ouvimos, e sabemos que este é verdadeiramente o Salvador do mundo. Vê, porém, como logo entenderam que viera libertar o orbe da terra, e que, vindo para a salvação comum, não devia encerrar nos judeus a sua providência, mas semear por toda parte a palavra. Dizendo também que é Salvador do mundo, mostraram que o mundo estava perdido, existindo em grandes males. E certamente vieram salvar os Profetas e os Anjos; mas este é verdadeiramente o Salvador, que dá a salvação, não só temporária, mas eterna. Vê também como, ouvindo a mulher que dizia com dúvida, Acaso é este o Cristo? não disseram! estes, Que nós suspeitamos, mas que sabemos; e não simplesmente, mas que este é verdadeiramente o Salvador do mundo, não confessando Cristo como um entre muitos. Ouviram só palavras, e disseram o que haviam de dizer se tivessem visto muitos e grandes milagres.
+
+@trecho Orígenes | no lugar citado
+Aliás, se nos lembramos do que foi dito, não é difícil conjeturar como, quando encontram o verbo sincero, abandonam as outras disciplinas, como a cidade das doutrinas, da qual, saindo, creem salutarmente. E julgo que João pôs isto cuidadosamente, quando não disse: Rogavam-lhe os samaritanos que só entrasse na Samaria, ou ingressasse na cidade, mas também que ali ficasse. Jesus fica, com efeito, junto dos que suplicam; e sobretudo quando os que rogam saem da cidade, e vêm ao seu encontro.
+
+@trecho Agostinho | tratado 15
+Fica com eles dois dias; isto é, dá-lhes os dois preceitos da caridade.
+
+@trecho Orígenes | como acima
+Não eram, com efeito, capazes do seu terceiro dia: não ávidos de ver algo milagroso, como os que tinham estado em Caná da Galileia, depois de três dias, a banquetear com Jesus. O princípio de crer foi, porém, para muitos a palavra da mulher: o verbo, com efeito, não se realiza assim por si mesmo, iluminando quem o capta, como quando se dá testemunho a si pelo dito de outro.
+
+@trecho Agostinho | mesmo tratado
+Assim, pois, conheceram Cristo primeiro pela fama, depois pela presença; como se faz hoje com os que estão fora, e ainda não são cristãos: Cristo é anunciado por amigos cristãos: como por aquela mulher, isto é, a Igreja, que anuncia, vêm a Cristo: creem por esta mulher e muitos mais e com mais firmeza creem nele, porque verdadeiramente ele é o Salvador do mundo.
+
+@trecho Orígenes | no lugar citado
+É impossível, com efeito, que a mesma paixão se dê quanto ao intelecto em quem vê e em quem é instruído por quem vê; e é mais andar por espécie do que por fé; por isso estes creem não só pelo testemunho do homem, mas também pela própria verdade.
+
+@secao 10 | Vulgata Jo 4,43-45 | atual Jo 4,43-45 | Parma p. 302 (Evangelho), p. 311–312 (comentário)
+
+@evangelho
+Depois de dois dias, porém, saiu dali, e foi à Galileia. O próprio Jesus, com efeito, deu testemunho de que o profeta não tem honra na sua pátria. Quando, pois, chegou à Galileia, receberam-no os galileus, tendo visto tudo o que fizera em Jerusalém no dia da festa: também eles, com efeito, tinham ido à festa.
+
+@trecho Alcuíno
+Depois dos dois dias que fez na Samaria, foi à Galileia, onde fora criado: por isso se diz: Depois de dois dias, porém, saiu dali, e foi à Galileia.
+
+@trecho Agostinho | tratado 16
+Move-nos, porém, por que o evangelista disse em seguida: O próprio Jesus, com efeito, deu testemunho de que o profeta não tem honra na sua pátria. Parece, com efeito, que poderia atestar melhor que o profeta não tem honra na sua pátria, se desdenhasse ir à Galileia e tivesse ficado na Samaria. Isto eu sinto. Na Samaria fez dois dias e creram nele os samaritanos: fez tantos dias na Galileia, e não creram nele os galileus; e por isso disse que o profeta não tem honra na sua pátria.
+
+@trecho Crisóstomo | hom. 34
+Ou de outro modo. Isto foi acrescentado porque não foi a Cafarnaum, mas à Galileia, e a Caná, como se dirá abaixo. Julgo eu, com efeito, que a pátria que ele aqui diz é Cafarnaum. Porque, porém, ali não obteve honra, ouve-o dizendo Mt 11: E “tu, Cafarnaum, que até o céu foste exaltada, até o inferno descerás.” Diz, porém, aqui pátria própria aquela em que parece ter mais convivido.
+
+@trecho Teofilato
+Ou de outro modo. Porque o Senhor, saindo da Samaria, veio à Galileia; para que alguém não duvidasse e perguntasse por que causa não ficava sempre na Galileia, diz que por isso não ficava na Galileia, porque ali não recebia nenhuma honra: o que ele mesmo atestou, dizendo: Que o profeta não tem honra na sua pátria.
+
+@trecho Orígenes | no lugar citado
+Deve-se perscrutar, porém, o sentido deste dito. Os pais dos Profetas, com efeito, estavam na Judeia, e não é ignorado que honra dos judeus de modo algum alcançaram, segundo aquilo de Mt 23: “A qual dos Profetas não perseguiram vossos pais?” Notável é também a veracidade deste decreto, que chegou não só aos santos Profetas desprezados pelos seus, e ao próprio Senhor nosso; mas estendeu-se também a alguns seguidores da profecia, desprezados pelos seus concidadãos, e levados à morte.
+
+@trecho Crisóstomo | hom. 34 sobre João
+Que é, pois? Acaso não vemos também junto dos seus muitos levados à admiração? Assim é: mas das coisas que raramente acontecem não convém pronunciar tais coisas. Mas, também se na própria pátria alguns são honrados, muito mais na alheia. O costume, com efeito, costuma tornar os homens desprezíveis facilmente. Quando, pois, veio à Galileia, receberam-no os galileus: por isso se segue: Quando, pois, chegou à Galileia, receberam-no os galileus. Vês que os que se diziam maus, estes sobretudo são achados a aproximar-se de Cristo. Por causa dos galileus diz-se, com efeito, abaixo em 7: Interroga, e vê, que da Galileia não surgiu profeta. Por causa dos samaritanos, porém, lançavam-lhe em rosto, abaixo em 8: És samaritano, e tens demônio. Mas eis que samaritanos e galileus creem, em confusão dos judeus. Acham-se também galileus melhores do que os samaritanos: aqueles, com efeito, creram nas palavras da mulher; estes, porém, vendo os sinais que fazia: por isso se segue: Tendo visto tudo o que fizera em Jerusalém no dia da festa.
+
+@trecho Orígenes | sobre João, como acima
+O fato, com efeito, de o Senhor expulsar do templo os que vendiam ovelhas e bois, é achado tão grande que, movidos por isso, os galileus receberam o Senhor, considerando e admirando a sua majestade: não se mostra, com efeito, menor o seu poder nisto do que em que os cegos vejam e os surdos ouçam. Julgo, porém, que nem só isto fez então, mas também outros sinais.
+
+@trecho Beda
+Mas donde lhes foi dada a ocasião de ver, mostra acrescentando: Também eles, com efeito, tinham ido à festa. Misticamente, porém, se dá a entender que, consolidados os gentios na fé pelos dois preceitos da caridade, Cristo voltará, perto dos confins do mundo, à pátria, isto é, aos judeus.
+
+@trecho Orígenes | tomo 14 sobre João
+Convém, porém, ao galileu, isto é, ao que transmigra, ficar em Jerusalém, onde está o templo de Deus, e ver cada coisa que Jesus ali faz. Este é, com efeito, o princípio, para que os galileus recebam o Filho de Deus que vai a eles; de outro modo, ou não o teriam recebido, ou ele mesmo, não estando ainda eles preparados para o receber, não teria chegado tão perto deles.
+
+@secao 11 | Vulgata Jo 4,46-54 | atual Jo 4,46-54 | Parma p. 302 (Evangelho), p. 312–313 (comentário)
+
+@evangelho
+Veio, pois, de novo a Caná da Galileia, onde fez da água vinho. E havia um certo oficial régio, cujo filho estava doente em Cafarnaum. Este, tendo ouvido que Jesus vinha da Judeia à Galileia, foi a ele, e rogava-lhe que descesse, e curasse. Seu filho: começava, com efeito, a morrer. Disse-lhe, pois, Jesus: Se não virdes sinais e prodígios, não credes. Diz-lhe o oficial régio: Senhor, desce antes que morra meu filho. Diz-lhe Jesus: Vai: teu filho vive. O homem creu na palavra que Jesus lhe disse, e ia. Já, porém, ao descer ele, os servos saíram-lhe ao encontro, e anunciaram, dizendo, que o seu filho vivia. Perguntava, pois, a hora em que melhorara. E disseram-lhe, Que ontem, à hora sétima, a febre o deixou. Reconheceu, pois, o pai que aquela hora era aquela em que lhe disse Jesus, Teu filho vive, e creu ele, e toda a sua casa. Este foi, de novo, o segundo sinal que fez Jesus, quando veio da Judeia à Galileia.
+
+@trecho Crisóstomo | hom. 34
+Primeiro, com efeito, o Senhor, como foi dito acima, tinha vindo a Caná da Galileia chamado para as bodas; agora, porém, vai a eles, para os atrair mais, indo espontaneamente a eles, deixada a pátria própria, e para tornar mais forte, por causa da sua presença, a fé neles iniciada pelo primeiro milagre.
+
+@trecho Agostinho | tratado 16
+Ali, com efeito, quando converteu a água em vinho, creram nele os seus discípulos: e certamente a casa estava cheia de multidões de convivas, e se fez tão grande milagre, e não creram senão os seus discípulos: e por isso voltou agora a esta cidade, a saber, para que os que pelas coisas anteriores não tinham crido, agora creiam.
+
+@trecho Teofilato
+Lembra-nos, porém, o evangelista o milagre realizado em Caná da Galileia, da água convertida em vinho, para aumentar o louvor de Cristo: porque os galileus receberam Jesus não só por causa dos milagres feitos em Jerusalém, mas também por causa dos que tinham sido feitos entre eles; e ao mesmo tempo para mostrar que o oficial régio creu por causa do milagre realizado em Caná, embora não conhecesse a sua dignidade perfeita: por isso se segue: E havia um certo oficial régio, cujo filho estava doente em Cafarnaum.
+
+@trecho Orígenes | tomo 14 sobre João
+Julgará, porém, alguém que este oficial régio é do rei Herodes: e alguém afirma que é da família de César, exercendo então algum cargo na Judeia: não se diz, com efeito, que fosse judeu.
+
+@trecho Crisóstomo | mesma hom.
+Chama-se, porém, régio, ou por ser de estirpe real, ou por ter alguma dignidade de principado; ou porque assim se chamava. Alguns julgam que este é o mesmo Centurião que está em Mateus. Mostra-se, porém, que é outro: aquele, com efeito, a Cristo que queria ir à sua casa, pede que fique; este, porém, atrai à casa também quem nada tal promete: e aquele entrou em Cafarnaum junto de Jesus que descia do monte; este, porém, aproximou-se de Jesus que vinha a Caná: e o filho, um menino, era detido por paralisia; o deste, porém, por febre. Deste oficial régio, pois, acrescenta-se: Este, tendo ouvido que Jesus vinha da Judeia à Galileia, foi a ele, e rogava-lhe que descesse, e curasse seu filho: começava, com efeito, a morrer.
+
+@trecho Agostinho | tratado 16 sobre João
+Quem rogava, acaso não cria? Que esperas ouvir de mim? Interroga o Senhor sobre o que sentiu dele: segue-se, com efeito: Disse-lhe, pois, Jesus: Se não virdes sinais e prodígios, não credes. Repreende o homem, tíbio na fé, ou frio, ou de nenhuma fé; mas desejoso de pôr à prova, quanto à saúde do seu filho, qual era Cristo, que era, quanto podia. Prodígio, de fato, chama-se como porrodício, porque diz adiante, significa adiante, e pressagia algo futuro.
+
+@trecho Agostinho | Sobre a concórdia dos Evangelistas (liv. 4, cap. 10)
+Tanto, porém, quer o Senhor elevar acima de todas as coisas mutáveis a mente do que crê, que nem os próprios milagres, que, embora divinamente, se fazem da mutabilidade dos corpos, quer que sejam procurados pelos fiéis.
+
+@trecho Gregório | hom. 28 sobre os Evangelhos
+Mas lembrai-vos também do que pediu; e reconhecereis claramente que duvidou na fé. Pediu, com efeito, que descesse, e curasse seu filho: por isso se segue: Diz-lhe o oficial régio: Senhor, desce antes que morra meu filho. Creu, pois, menos naquele a quem não julgou poder dar a saúde, a não ser que estivesse presente também em corpo.
+
+@trecho Crisóstomo | hom. 34 sobre João
+Ouve também como ainda terrenamente o atrai, como se não pudesse ressuscitá-lo depois da morte. Se, porém, veio e rogou sem crer, nada de admirável. Os pais, com efeito, costumaram, por muito amor, falar não só aos médicos em quem confiam, mas àqueles em quem não confiam; não querendo omitir nada do que pertence à salvação dos filhos. Se, contudo, cresse muito no poder de Cristo, não teria negligenciado ir também à Judeia.
+
+@trecho Gregório | mesma hom.
+Mas o Senhor, que é rogado para ir, indica que não falta onde é convidado: por um só mandato devolveu a saúde, ele que criou todas as coisas por vontade: por isso se segue: Diz-lhe Jesus: Vai, teu filho vive. Aqui se rebate a nossa soberba, que nos homens veneramos não a natureza, pela qual foram feitos à imagem de Deus, mas as honras e riquezas. O nosso Redentor, porém, para mostrar que as coisas que são altas para os homens devem ser desprezadas pelos santos, e as que devem ser desprezadas pelos homens não devem ser desprezadas pelos santos, não quis ir ao filho do oficial régio, mas esteve pronto a ir ao servo do centurião.
+
+@trecho Crisóstomo | como acima
+Ou de outro modo. Ali, com efeito, a fé estava confirmada; por isso também prometeu ir, para que aprendamos a devoção do varão: aqui, porém, ainda estava imperfeito, e ainda não sabia manifestamente que ausente podia curar: por isso, do fato de que Jesus não vai, aprende isto: segue-se, com efeito: O homem creu na palavra que Jesus lhe disse, e ia; não contudo integralmente, nem sadiamente.
+
+@trecho Orígenes | tomo 14 sobre João
+Mostra-se, porém, a sua dignidade e cargo pelo fato de que servos lhe saem ao encontro: por isso se segue: Já, porém, ao descer ele, os servos saem-lhe ao encontro, e anunciaram-lhe, dizendo, que o seu filho vivia.
+
+@trecho Crisóstomo | mesma hom.
+Os quais, de fato, lhe foram ao encontro, não só para anunciar, mas como julgando, quanto ao mais, supérflua a presença de Cristo, a quem criam que viesse. O fato, porém, de que o oficial régio não creu integralmente nem sadiamente, mostra-se pelo que se segue: Perguntava, pois, a hora em que melhorara. Queria, com efeito, saber se por acaso ou por mandato de Cristo isto se fizera. Segue-se: E disseram-lhe, Que ontem, à hora sétima, a febre o deixou. Vê como o milagre é manifesto: não foi, com efeito, simplesmente, nem como acontece, livre do perigo; mas de repente e de uma vez: para que apareça que não era pela consequência da natureza o que se fazia, mas pela ação de Cristo: por isso se segue: Reconheceu, pois, o pai que aquela hora era aquela em que lhe disse Jesus, Teu filho vive: e creu ele, e toda a sua casa.
+
+@trecho Agostinho | tratado 16
+Se, pois, creu porque lhe foi anunciado que seu filho estava são, e comparou a hora dos que anunciavam com a hora de quem predisse; quando rogava, ainda não cria.
+
+@trecho Beda
+Daí se dá a entender que também na fé há graus, como nas outras virtudes, das quais há princípio, incremento e perfeição. A fé deste teve princípio quando pediu a saúde do filho; incremento enquanto creu na palavra do Senhor que dizia, Teu filho vive; depois obteve a perfeição pelos servos que anunciavam.
+
+@trecho Agostinho | mesmo tratado
+Só pela palavra creram muitos samaritanos; neste, o milagre, só aquela casa creu, onde se fez: por isso acrescenta o evangelista: Este foi, de novo, o segundo sinal que fez Jesus, quando veio da Judeia à Galileia.
+
+@trecho Crisóstomo | hom. 33
+Não acrescentou sem razão; mas mostrando que, feito o segundo sinal, os judeus ainda não chegaram à perfeição dos samaritanos, que não viam nenhum sinal.
+
+@trecho Orígenes | tomo 18 sobre João
+Contém, porém, anfibologia o presente dito; de um modo, com efeito, denota que Jesus, vindo da Judeia à Galileia, fez dois milagres: dos quais o segundo foi feito a favor do filho do oficial régio: de outro modo, assim: havendo dois sinais que Jesus exerceu na Galileia, fez o segundo vindo da Judeia à Galileia; e este sentido é verdadeiro. Misticamente, porém, pelo fato de Jesus ir duas vezes à Galileia, mostra-se a dupla vinda do Salvador ao mundo: a primeira de misericórdia, para alegrar os convivas feito o vinho; a segunda para ressuscitar o filho do oficial régio, quase levado à morte, isto é, o povo dos judeus: que, depois da plenitude dos gentios, virá para ser salvo no fim. Grande, porém, é o rei dos reis que foi constituído por Deus no seu santo monte Sião: os que viram o dia deste e se alegraram, são reconhecidos como oficiais régios. Julgamos, pois, que o oficial régio é Abraão, e o filho enfermo dele, a raça israelita enfraquecida quanto ao culto divino; e por isso se esquentou com os dardos inflamados do inimigo, de modo que se julgue febril. Aparece, porém, que, precedendo os santos, depois de despirem o manto da carne, o povo foi objeto de cuidado: por isso lê-se nos Macabeus, liv. 2, cap. 15, depois da morte de Jeremias: “Este é Jeremias, profeta de Deus, que muito ora pelo povo.” Abraão, pois, suplica que o povo enfermo seja ajudado pelo Salvador. E certamente a palavra de poder sai de Caná, onde foi dito, Teu filho vive; mas a eficácia da palavra se realiza em Cafarnaum, pois ali o filho do oficial régio foi curado, como que demorando no campo da consolação; o que significa uma certa raça de fracos, não contudo totalmente privados de frutos. Aquilo, porém, Se não virdes sinais e prodígios, não credes, dito a ele, refere-se à multidão dos seus filhos, e de algum modo a ele mesmo: assim como João esperava o sinal que lhe fora dado, a saber, Aquele sobre quem vires descer o Espírito; assim também os santos já mortos esperavam a vinda de Cristo na carne, a manifestar-se por sinais e prodígios. Tinha, porém, este oficial régio não só filho, mas também servos; pelos quais se significa uma certa matéria de menos bem e fracamente crentes. Nem por acaso à hora sétima a febre deixa o filho: o número sete é, com efeito, de repouso.
+
+@trecho Alcuíno
+Ou então, porque pelo Espírito setiforme vem toda a remissão dos pecados: o sete, com efeito, dividido em três e quatro, significa a santa Trindade, nas quatro partes do mundo, nos quatro elementos.
+
+@trecho Orígenes | tomo 18 sobre João
+Podem também significar-se as duas vindas do verbo de Cristo à alma: a primeira, feito o vinho, dando à alma a alegria do convívio espiritual; a segunda, cortando todos os restos de languidez e morte.
+
+@trecho Teofilato
+O oficial régio é, porém, todo homem: não só porque está próximo do rei do universo segundo a alma, mas porque também ele mesmo recebeu o principado sobre todas as coisas; cujo filho, isto é, a mente, febrilita com os prazeres e desejos depravados. Aproxima-se, porém, de Jesus, e suplica que desça; isto é, que use da condescendência da misericórdia, e perdoe os pecados, antes que seja mortificado pela enfermidade dos prazeres. Mas o Senhor diz, Vai; isto é, mostres contínuo progresso no bem, e então teu filho viverá; se, porém, cessares de andar, mortificar-se-á em ti o intelecto quanto à operação do bem.

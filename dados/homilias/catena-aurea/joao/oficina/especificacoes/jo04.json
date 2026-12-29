@@ -540,6 +540,162 @@
    "latim": "Quod autem simul ferens et metens gaudeat",
    "traducao": "Quanto a alegrar-se ao mesmo tempo o que semeia e o que ceifa",
    "nota": "«ferens» → «serens» (tabela D5, l322:2408:2757): «o que semeia»."
+  },
+  {
+   "bloco": "secao 9 trecho 2",
+   "latim": "nihil enim livore et invidia deterius, nihil inani gloria difficilius, quae infinita corrumpere consuevit bona",
+   "traducao": "nada há, com efeito, pior que a inveja e o ciúme, nada mais difícil que a vanglória, que costuma corromper bens infinitos",
+   "nota": "«livore» → «ciúme» (alternativa: «rancor»)."
+  },
+  {
+   "bloco": "secao 9 trecho 4",
+   "latim": "Cujus igitur gratia haec verba non dicunt Evangelistae? Ut discas quoniam multa magnorum transcurrerunt, a fine vero totum ostenderunt",
+   "traducao": "Por que razão, pois, os Evangelistas não dizem estas palavras? Para que aprendas que passaram por alto muitas coisas grandes, mas pelo fim mostraram o todo",
+   "nota": "«Cujus gratia» → «por que razão»; «Evangelistae» → «Evangelistas» (maiúscula como no resto do bloco)."
+  },
+  {
+   "bloco": "secao 9 trecho 7",
+   "latim": "Neque enim capaces erant tertiae diei ejus: non enim avidi miraculosum quid cernere, quale qui fuerant in Cana Galilaeae post triduum cum Jesus convivantes.",
+   "traducao": "Não eram, com efeito, capazes do seu terceiro dia: não ávidos de ver algo milagroso, como os que tinham estado em Caná da Galileia, depois de três dias, a banquetear com Jesus.",
+   "nota": "«cum Jesus» é forma de Parma; li «com Jesus»; «convivantes» → «a banquetear»."
+  },
+  {
+   "bloco": "secao 9 trecho 7",
+   "latim": "non enim sic per seipsum verbum conficitur illuminans capientem, velut cum alterius dicto sibi testimonium perhibetur",
+   "traducao": "o verbo, com efeito, não se realiza assim por si mesmo, iluminando quem o capta, como quando se dá testemunho a si pelo dito de outro",
+   "nota": "«verbum» → «verbo» (minúscula), a palavra; frase obscura; traduzi à letra; G."
+  },
+  {
+   "bloco": "secao 9 trecho 9",
+   "latim": "Impossibile est namque eamdem circa intellectum fieri passionem videnti, et ei qui per videntem instruitur; magisque est per speciem ambulare quam per fidem",
+   "traducao": "É impossível, com efeito, que a mesma paixão se dê quanto ao intelecto em quem vê e em quem é instruído por quem vê; e é mais andar por espécie do que por fé",
+   "nota": "«passionem» → «paixão»; alusão a 2Cor 5,7."
+  },
+  {
+   "bloco": "secao 10 trecho 3",
+   "latim": "Ego enim patria eum hic aestimo dicere Capharnaum.",
+   "traducao": "Julgo eu, com efeito, que a pátria que ele aqui diz é Cafarnaum.",
+   "nota": "«patria eum ... dicere Capharnaum» → «que a pátria que ele diz é Cafarnaum»; «patria» ablativo; traduzi à letra; perguntado em G."
+  },
+  {
+   "bloco": "secao 10 trecho 3",
+   "latim": "Matth. 11: Et «tu Capharnaum, quae usque ad caelum exaltata es, usque ad infernum descendes.»",
+   "traducao": "Mt 11: E “tu, Cafarnaum, que até o céu foste exaltada, até o inferno descerás.”",
+   "nota": "A aspa de abertura vem depois de «Et»; mantive a posição; «infernum» → «inferno»; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 10 trecho 5",
+   "latim": "Matth. 23: «Quemnam Prophetarum non persecuti sunt patres vestri?»",
+   "traducao": "Mt 23: “A qual dos Profetas não perseguiram vossos pais?”",
+   "nota": "«Prophetarum» → «dos Profetas» (maiúscula do latim); não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 10 trecho 5",
+   "latim": "Miranda etiam occurrit hujus decreti veracitas, cum pervenerit non tantum ad sanctos Prophetas vilipensos a propriis",
+   "traducao": "Notável é também a veracidade deste decreto, que chegou não só aos santos Profetas desprezados pelos seus",
+   "nota": "«Miranda» → «Notável»; «cum pervenerit» → «que chegou»."
+  },
+  {
+   "bloco": "secao 10 trecho 5",
+   "latim": "sed protensa sit etiam in quosdam prophetiae sequaces contemptos a suis civibus, et ad mortem deductos",
+   "traducao": "mas estendeu-se também a alguns seguidores da profecia, desprezados pelos seus concidadãos, e levados à morte",
+   "nota": "«prophetiae sequaces» → «seguidores da profecia»."
+  },
+  {
+   "bloco": "secao 10 trecho 7",
+   "latim": "non enim minor potentia ejus ostenditur in his quam ut caeci videant, audiantque surdi",
+   "traducao": "não se mostra, com efeito, menor o seu poder nisto do que em que os cegos vejam e os surdos ouçam",
+   "nota": "«quam ut» → «do que em que»."
+  },
+  {
+   "bloco": "secao 10 trecho 9",
+   "latim": "Expedit autem Galilaeum. idest transmigrantem, festare Hierosolymis",
+   "traducao": "Convém, porém, ao galileu, isto é, ao que transmigra, ficar em Jerusalém",
+   "nota": "«festare» → «restare» (tabela D5, l324:527:3264): «ficar»; o ponto antes de «idest» (minúscula) vira vírgula por leitura pelo sentido; perguntado em G."
+  },
+  {
+   "bloco": "secao 11 evangelho",
+   "latim": "Credidit homo sermoni quem dixit ei Jesus. et ibat.",
+   "traducao": "O homem creu na palavra que Jesus lhe disse, e ia.",
+   "nota": "«Jesus.» → «Jesus,» (tabela D5, l314:2167:1435): o ponto vira vírgula; «sermoni quem» → «na palavra que»."
+  },
+  {
+   "bloco": "secao 11 trecho 2",
+   "latim": "et utique plena domus erat turbis convitantium",
+   "traducao": "e certamente a casa estava cheia de multidões de convivas",
+   "nota": "«convitantium,» → «convivantium» (tabela D5, l324:1751:373): «de convivas»; a vírgula depois de «convitantium» também some, pela leitura da tabela."
+  },
+  {
+   "bloco": "secao 11 trecho 3",
+   "latim": "simulque ut ostenderet quod regulus credidit propter miraculum in Cana perpetratum, quamvis ejus non perfectae cognoverit dignitatem",
+   "traducao": "e ao mesmo tempo para mostrar que o oficial régio creu por causa do milagre realizado em Caná, embora não conhecesse a sua dignidade perfeita",
+   "nota": "«ejus non perfectae cognoverit dignitatem» → «não conhecesse a sua dignidade perfeita» (a dignidade de Cristo, «perfectae» concordando com «dignitatem»? Li «perfeita» ligado a «dignidade»; alternativa: «não perfeitamente»); perguntado em G."
+  },
+  {
+   "bloco": "secao 11 trecho 5",
+   "latim": "et filius quidem puer a paralysi detinebatur; hujus autem filius a febre",
+   "traducao": "e o filho, um menino, era detido por paralisia; o deste, porém, por febre",
+   "nota": "«filius puer» → «o filho, um menino»."
+  },
+  {
+   "bloco": "secao 11 trecho 6",
+   "latim": "Prodigium quidem appellatum est, quasi porrodicium, quod porro dicat, porro significet, et futurum aliquid portendat.",
+   "traducao": "Prodígio, de fato, chama-se como porrodício, porque diz adiante, significa adiante, e pressagia algo futuro.",
+   "nota": "«porrodicium» é etimologia latina; traduzi «porrodício»; sem precedente."
+  },
+  {
+   "bloco": "secao 11 trecho 10",
+   "latim": "Hic superbia nostra retunditur, qui in hominibus non naturam, qua ad imaginem Dei facti sunt, sed honores et divitias veneramur.",
+   "traducao": "Aqui se rebate a nossa soberba, que nos homens veneramos não a natureza, pela qual foram feitos à imagem de Deus, mas as honras e riquezas.",
+   "nota": "«qui ... veneramur» concorda com «nostra»; traduzi «que nos homens veneramos»; perguntado em G."
+  },
+  {
+   "bloco": "secao 11 trecho 11",
+   "latim": "hic autem adhuc imperfectus erat, ei nondum noverat manifeste quod absens curare poterat",
+   "traducao": "aqui, porém, ainda estava imperfeito, e ainda não sabia manifestamente que ausente podia curar",
+   "nota": "«ei» → «et» (tabela D5, l325:1054:1165): «e ainda não sabia»."
+  },
+  {
+   "bloco": "secao 11 trecho 11",
+   "latim": "unde ex hoc quod non accedit Jesus, hoc addicis: sequitur enim",
+   "traducao": "por isso, do fato de que Jesus não vai, aprende isto: segue-se, com efeito",
+   "nota": "«addicis:» → «addiscit» (tabela D5, l325:1252:1270): «aprende»; o sinal «:» do latim fica depois do verbo na tradução."
+  },
+  {
+   "bloco": "secao 11 trecho 11",
+   "latim": "Credidit homo sermonis quem dixit ei Jesus, et ibat; non tamen integre, neque sane.",
+   "traducao": "O homem creu na palavra que Jesus lhe disse, e ia; não contudo integralmente, nem sadiamente.",
+   "nota": "«sermonis» → «sermoni» (tabela D5, l325:1129:1327): «na palavra»."
+  },
+  {
+   "bloco": "secao 11 trecho 13",
+   "latim": "Et dixerunt ei, quiu heri hora septima reliquit eum febris.",
+   "traducao": "E disseram-lhe, Que ontem, à hora sétima, a febre o deixou.",
+   "nota": "«quiu» → «quia» (tabela D5, l325:624:2178): «Que» (abre a fala)."
+  },
+  {
+   "bloco": "secao 11 trecho 17",
+   "latim": "Non sine causa adjecit; sed ostendens quoniam secundo signo facto, nondum ad perfectionem Samaritanorum nullum signum videntium Judaei pervenerunt.",
+   "traducao": "Não acrescentou sem razão; mas mostrando que, feito o segundo sinal, os judeus ainda não chegaram à perfeição dos samaritanos, que não viam nenhum sinal.",
+   "nota": "Frase com «nondum ... nullum»; traduzi «ainda não chegaram ... que não viam nenhum sinal»."
+  },
+  {
+   "bloco": "secao 11 trecho 18",
+   "latim": "et ideo incaluit ignitis spiculis inimici, ut proinde febrire censeatur",
+   "traducao": "e por isso se esquentou com os dardos inflamados do inimigo, de modo que se julgue febril",
+   "nota": "«febrire censeatur» → «se julgue febril»."
+  },
+  {
+   "bloco": "secao 11 trecho 18",
+   "latim": "lib. 2, cap. 15, post mortem Hieremiae: «Hic est Hieremias Propheta Dei, qui plurimum orat pro populo.»",
+   "traducao": "liv. 2, cap. 15, depois da morte de Jeremias: “Este é Jeremias, profeta de Deus, que muito ora pelo povo.”",
+   "nota": "Referência «Machabaeis» → «Macabeus»; «Hieremias» → «Jeremias»; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 11 trecho 20",
+   "latim": "Possunt quoque significari duo adventus Christi verbi ad animam",
+   "traducao": "Podem também significar-se as duas vindas do verbo de Cristo à alma",
+   "nota": "«Christi verbi» → «do verbo de Cristo» (genitivos em cadeia)."
   }
  ],
  "erros_de_parma": [
@@ -638,6 +794,62 @@
    "le": "serens",
    "traducao": "o que semeia e o que ceifa, será quando",
    "nota": "«ferens» → «serens»."
+  },
+  {
+   "chave": "l324:527:3264",
+   "bloco": "secao 10 trecho 9",
+   "parma": "festare",
+   "le": "restare",
+   "traducao": "Convém, porém, ao galileu, isto é, ao que transmigra, ficar em Jerusalém",
+   "nota": "«festare» → «restare»."
+  },
+  {
+   "chave": "l314:2167:1435",
+   "bloco": "secao 11 evangelho",
+   "parma": "Jesus.",
+   "le": "Jesus,",
+   "traducao": "O homem creu na palavra que Jesus lhe disse, e ia",
+   "nota": "«Jesus.» → «Jesus,»."
+  },
+  {
+   "chave": "l324:1751:373",
+   "bloco": "secao 11 trecho 2",
+   "parma": "convitantium,",
+   "le": "convivantium",
+   "traducao": "cheia de multidões de convivas",
+   "nota": "«convitantium,» → «convivantium»."
+  },
+  {
+   "chave": "l325:1054:1165",
+   "bloco": "secao 11 trecho 11",
+   "parma": "ei",
+   "le": "et",
+   "traducao": "e ainda não sabia manifestamente",
+   "nota": "«ei» → «et»."
+  },
+  {
+   "chave": "l325:1252:1270",
+   "bloco": "secao 11 trecho 11",
+   "parma": "addicis:",
+   "le": "addiscit",
+   "traducao": "aprende isto",
+   "nota": "«addicis:» → «addiscit»."
+  },
+  {
+   "chave": "l325:1129:1327",
+   "bloco": "secao 11 trecho 11",
+   "parma": "sermonis",
+   "le": "sermoni",
+   "traducao": "O homem creu na palavra que Jesus lhe disse, e ia; não contudo",
+   "nota": "«sermonis» → «sermoni»."
+  },
+  {
+   "chave": "l325:624:2178",
+   "bloco": "secao 11 trecho 13",
+   "parma": "quiu",
+   "le": "quia",
+   "traducao": "Que ontem, à hora sétima, a febre o deixou",
+   "nota": "«quiu» → «quia»."
   }
  ],
  "exames": {}
