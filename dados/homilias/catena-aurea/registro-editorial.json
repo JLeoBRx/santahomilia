@@ -507,7 +507,7 @@
      {
       "id": "2-03",
       "titulo": "Ciclos de tradução (jo01 completo a jo21), com revisão e correções aplicadas pelo revisor",
-      "estado": "em andamento: ciclos 1 e 2 concluídos e aprovados; ciclo 3 concluído, aguarda a avaliação do responsável",
+      "estado": "em andamento: ciclos 1, 2 e 3 concluídos e aprovados; ciclo 4 autorizado",
       "plano": "joao/oficina/revisao.md, «Plano dos lotes», na ordem do calendário: ciclo 1, jo01 (seções 5 a 27, calibragem); ciclo 2, jo03, jo02 e jo09; ciclo 3, jo04 e jo05; ciclo 4, jo07 e jo12; ciclo 5, jo08 e jo11; ciclo 6, jo13, jo18 e jo19; ciclo 7, jo20, jo21 e jo06; ciclo 8, jo10, jo14 e jo15; ciclo 9, jo16 e jo17. Cada lote depende da autorização do responsável.",
       "ciclos": [
        {
@@ -560,7 +560,7 @@
        {
         "ciclo": 3,
         "capitulos": "jo04 e jo05",
-        "estado": "concluído; aguarda a avaliação do responsável: jo04 e jo05 entregues, revistos e fechados; os dois capítulos estão em joao/portugues/",
+        "estado": "concluído e aprovado pelo responsável: jo04 e jo05 entregues, revistos e fechados; os dois capítulos estão em joao/portugues/",
         "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 29/12/2026 (UTC), à pergunta «Aprova o ciclo 2 (jo03, jo02, jo09) e autoriza o ciclo 3 (jo04, jo05)?»",
         "entregas": [
          {
@@ -579,7 +579,14 @@
         "correcoes_do_latim": "Regra D6, na revisão do ciclo 3 (29/12/2026), cada caso visto na imagem de Parma ampliada: 17 decisões de leitura em joao/revisao/decisoes.tsv (7 em jo04, 10 em jo05): letras lidas mal pelo OCR, sinais que Parma não imprime («?.», «!», um ponto e um «?» soltos), sinais que o OCR perdeu (dois-pontos e uma aspa de abertura), uma caixa e o número de uma indicação («hom. 38», onde uma decisão anterior dava «58»; a nota da nova o diz). Sete erros de impressão novos de Parma (D5) entraram em joao/revisao/erros-de-parma.tsv (219 linhas), com as decisões de leitura correspondentes: «Psal 82)» (83), «Gen. 59» (49), «lib. 85 Quaest.» (83), «Dicit ei Jesus» (eis), «magistrum» (magistram), «infra 19» (8) e «2 Corinth. 6» (5). O latim foi gerado de novo (colacao_joao.py gerar: 10.742 decisões, 0 dúvidas pendentes). Relatadas em joao/oficina/revisao.md, revisão do ciclo 3, e no diário oficial, com a página.",
         "tabelas": "Formas de indicação do ciclo («in cap. cujus text. est X», «circa med.», «a med.», «de Synodis», «in sermone contra Arianos», «ad Seleucianum», «homil. N in Evang.», e «lib. 85 Quaest.» como erro de impressão) e termos fixados (claridade, também no Evangelho de Jo 5,41; chefe da sinagoga; oficial régio; a caixa de anjo, profeta, apóstolos, patriarca, evangelista e centurião pelo critério de Marcos; «quoniam» que abre fala) postos nas tabelas de joao/TRADUCAO.md.",
         "motivos_corrigidos": "Antes do fecho, uma conferência das citações latinas dos motivos das correções com o latim de trabalho achou quatro motivos com o latim citado de memória (R-jo04-01; R-jo05-24, 40 e 60); foram corrigidos na especificação, e nenhum mudou a leitura.",
-        "para_o_fecho_da_etapa_2": "Duas uniformizações ficam para o fecho da Etapa 2, porque tocam capítulos já aprovados: a caixa de «Apóstolos», «Profetas» e «Evangelista» que a busca ainda acha com maiúscula fora das exceções em jo01, jo02, jo03 e jo09; e o «Quoniam» que abre fala, que jo03 traduz «Que» (R-jo03-11) e o ciclo 3 não traduz."
+        "para_o_fecho_da_etapa_2": "Duas uniformizações ficam para o fecho da Etapa 2, porque tocam capítulos já aprovados: a caixa de «Apóstolos», «Profetas» e «Evangelista» que a busca ainda acha com maiúscula fora das exceções em jo01, jo02, jo03 e jo09; e o «Quoniam» que abre fala, que jo03 traduz «Que» (R-jo03-11) e o ciclo 3 não traduz.",
+        "aprovacao": "«Aprovar e autorizar», resposta do responsável, em 29/12/2026 (UTC), à pergunta «Aprova o ciclo 3 (jo04, jo05) e autoriza o ciclo 4 (jo07, jo12)?»"
+       },
+       {
+        "ciclo": 4,
+        "capitulos": "jo07 e jo12",
+        "estado": "autorizado; aguarda a entrega do tradutor",
+        "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 29/12/2026 (UTC), à pergunta «Aprova o ciclo 3 (jo04, jo05) e autoriza o ciclo 4 (jo07, jo12)?»"
        }
       ]
      },

@@ -118,10 +118,10 @@ Da revisão de jo04 e jo05 (29/12/2026; revisão completa abaixo):
 
 ## Próxima tarefa
 
-**Ciclo 4 (jo07, jo12): aguarda a autorização do responsável.** O ciclo 3
+**Ciclo 4 (jo07, jo12): autorizado pelo responsável em 29/12/2026.** O ciclo 3
 (jo04, jo05) foi entregue em 29/12/2026, revisto e fechado pelo revisor no
-mesmo dia (revisão abaixo) e aguarda a avaliação do responsável: os dois
-capítulos estão em `portugues/`. Autorizado o ciclo 4, o tradutor:
+mesmo dia (revisão abaixo) e aprovado pelo responsável: os dois capítulos
+estão em `portugues/`. O tradutor:
 
 1. lê as lições acima, as de Marcos, as do piloto e as dos ciclos 1, 2 e 3, e a
    revisão do ciclo 3 (abaixo), com as respostas às suas perguntas;
