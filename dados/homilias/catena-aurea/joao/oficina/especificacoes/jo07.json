@@ -132,6 +132,162 @@
    "latim": "et ut doceat homines moderata sapere, et nihil de se dicere magnum, sed semper humile.",
    "traducao": "e para ensinar os homens a ter sentimentos moderados, e a nada dizer de grande de si, mas sempre o humilde.",
    "nota": "«moderata sapere» → «ter sentimentos moderados»; «semper humile» → «sempre o humilde»."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "latim": "In quo nobis patientiae reliquit exemplum: ut quoties nobis ab aliquibus falsa objiciuntur convicia, patienter toleremus, et vera quae possumus non objiciamus, sed salutaria monita praedicemus",
+   "traducao": "Nisto deixou-nos exemplo de paciência: para que, quantas vezes nos são objetadas por alguns injúrias falsas, as toleremos com paciência, e as verdadeiras que podemos não as objetemos, mas preguemos avisos salutares",
+   "nota": "«ut quoties ... toleremus» → «para que, quantas vezes ..., as toleremos»; «vera quae possumus» → «as verdadeiras que podemos» (objetar); «monita» → «avisos»; «convicia» → «injúrias»."
+  },
+  {
+   "bloco": "secao 4 trecho 4",
+   "latim": "quasi si quisquam eorum aegrotus sabbato sinceraret, alius illum sanum fecisset quam iste qui eos scandalizavit",
+   "traducao": "como se, se algum deles, enfermo, ficasse são no sábado, teria sido outro a fazê-lo são, e não este que os escandalizou",
+   "nota": "«sinceraret» (Parma, Vivès e Tesseract trazem a mesma forma) traduzi «ficasse são» pelo sentido; a nota (2) de Parma, p. 345, diz que P. Nicolai lê «sanaretur»; perguntado em G; «alius ... quam iste» → «outro, e não este»."
+  },
+  {
+   "bloco": "secao 4 trecho 5",
+   "latim": "Vide autem quomodo prudenter a lege eos syllogizat.",
+   "traducao": "Vê, porém, como prudentemente os silogiza a partir da lei.",
+   "nota": "«syllogizat» → «silogiza» (sem precedente); «a lege» → «a partir da lei»."
+  },
+  {
+   "bloco": "secao 4 trecho 5",
+   "latim": "sunt enim multa principaliora quam lex de observatione sabbati, per quorum observationem lex non solvitur, sed impletur",
+   "traducao": "há, com efeito, muitas coisas mais principais que a lei sobre a observância do sábado, pela observância das quais a lei não se viola, mas se cumpre",
+   "nota": "«principaliora» → «mais principais»; «per quorum observationem» → «pela observância das quais»."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "latim": "occurrit ad idem septimum sabbati",
+   "traducao": "coincide com o sétimo dia do sábado",
+   "nota": "«idem» → «diem» (tabela D5, l357:1057:2987): «ad diem septimum sabbati» → «coincide com o sétimo dia do sábado»."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "latim": "quae circumcisio pertinet ad aliquod signaculum salutis, et non debent homines sabbato vacare a salute.",
+   "traducao": "circuncisão que pertence a algum selo de salvação, e os homens não devem, no sábado, abster-se da salvação.",
+   "nota": "«signaculum» → «selo» (jo03: «selou» para «signavit»); «vacare a salute» → «abster-se da salvação»; «quae» (relativo) liga-se a «circumcisio» → «circuncisão que»."
+  },
+  {
+   "bloco": "secao 4 trecho 7",
+   "latim": "indignamini mihi, qui totum hominem sanum feci in sabbato?",
+   "traducao": "indignais-vos comigo, porque fiz são todo um homem no sábado?",
+   "nota": "«qui» → «quia» (tabela D5, l357:579:3717): «porque», como no Evangelho da seção."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "Non ergo sine causa data est in eo membro per quod procreatur creatura mortalium",
+   "traducao": "Não foi, pois, sem causa dada naquele membro pelo qual se procria a criatura dos mortais",
+   "nota": "«creatura mortalium» → «a criatura dos mortais» (literal); «procreatur» → «se procria»."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "«per unum hominem peccatum intravit in mundum:» Rom. 5.",
+   "traducao": "“por um só homem o pecado entrou no mundo:” Rm 5.",
+   "nota": "«Rom.» → «Rm»; Rm 5,12 (não conferido contra a Bíblia)."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "Ideo autem quisquis cum praeputio nascitur, quia omnis cum vitio propaginis nascitur",
+   "traducao": "Por isso todo aquele que nasce com prepúcio, é porque todos nascem com o vício da propagação",
+   "nota": "«Ideo ... quia» → «Por isso ... é porque»; «propaginis» → «propagação» (aqui, a transmissão do pecado)."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "Ideo autem octavo die, quia post septimum sabbati Dominus die dominico resurrexit.",
+   "traducao": "Por isso também no oitavo dia, porque depois do sétimo dia do sábado o Senhor ressuscitou no dia do Senhor.",
+   "nota": "«die dominico» → «no dia do Senhor» (sem precedente em portugues/; alternativa: «no domingo»); «post septimum sabbati» → «depois do sétimo dia do sábado»."
+  },
+  {
+   "bloco": "secao 4 trecho 10",
+   "latim": "Nullus autem incusavit Moysen de hoc quod jussit sabatum solvi",
+   "traducao": "Ninguém, porém, acusou Moisés de ter mandado violar o sábado",
+   "nota": "«sabatum» → «sabbatum» (tabela D5, l357:1597:2417)."
+  },
+  {
+   "bloco": "secao 4 trecho 11",
+   "latim": "Hoc autem quod Dominus notavit hoc loco, evadere in hoc saeculo, magni laboris est: non personaliter judicare.",
+   "traducao": "Isto, porém, que o Senhor notou neste lugar, escapar-lhe neste século, é de grande trabalho: não julgar por acepção de pessoas.",
+   "nota": "«personaliter judicare» → «julgar por acepção de pessoas» (com «personas accipiamus» mais adiante); «evadere» → «escapar-lhe» (a esta acepção); construção escolhida; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 1",
+   "latim": "se occultari, et suum esse mysterium",
+   "traducao": "ele se ocultava, e que era seu o mistério",
+   "nota": "«mysterium» → «mistério» (glossário)."
+  },
+  {
+   "bloco": "secao 5 trecho 1",
+   "latim": "Nonne hic est quem Judaei quaerebant interficere?. Ecce palam loquitur",
+   "traducao": "Não é este aquele que os judeus procuravam matar?. Eis que fala abertamente",
+   "nota": "O trecho cita o Evangelho com «quaerebant» (o Evangelho da seção traz «quaerunt») e com «?.» solto; mantive o sinal; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 2",
+   "latim": "An non magnum, insanientes et quaerentes interficere, habere eum in manibus, et repente quiescere?",
+   "traducao": "Ou não é grande coisa, estando enlouquecidos e procurando matá-lo, tê-lo nas mãos e de repente aquietar-se?",
+   "nota": "«An non» → «Ou não é»; sujeito: os infinitivos «habere» e «quiescere»; «magnum» predicativo → «grande coisa»."
+  },
+  {
+   "bloco": "secao 5 trecho 5",
+   "latim": "«Nazaraeus vocabitur:» Matth. 2: ergo praedixerunt unde sit.",
+   "traducao": "“Nazareno será chamado:” Mt 2: predisseram, pois, de onde é.",
+   "nota": "«Nazaraeus» → «Nazareno» (Mt 2,23, não conferido); «Matth.» → «Mt»."
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "latim": "Numquid autem non omnis homo, licet in carne ex Deo natus, secundum sensum communis opinionis ex Deo est?",
+   "traducao": "Acaso, porém, todo homem, embora nascido de Deus na carne, não é de Deus segundo o sentido da opinião comum?",
+   "nota": "Nota (3) de Parma, p. 346: «Al. licet in carne ex Deo natus est: et quomodo ne-gat»; traduzi o texto de Parma; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "latim": "Et quomodo negat ab his vel seipsum vel unde ipse sit sciri, nisi id unde est ad naturae suae referret auctorem?",
+   "traducao": "E como nega que por eles seja conhecido ou ele mesmo ou de onde ele é, a não ser que referisse aquilo de onde é ao autor da sua natureza?",
+   "nota": "«nisi ... referret» → «a não ser que referisse» (subjuntivo imperfeito); «id unde est» → «aquilo de onde é»."
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "latim": "Nam id quod unde sit ignoratur, naturam ex qua est, dum unde sit nescitur, ostendit.",
+   "traducao": "Pois aquilo de que se ignora de onde é, mostra a natureza da qual é, enquanto não se sabe de onde é.",
+   "nota": "Sujeito: «id quod unde sit ignoratur»; «ostendit» rege «naturam»."
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "latim": "quia hoc ipsum quod non ignoratur ex nihilo, ignorationem ejus unde sit, non habet.",
+   "traducao": "porque isto mesmo, que se sabe ser do nada, não tem a ignorância de onde é.",
+   "nota": "«quod non ignoratur ex nihilo» → «que se sabe ser do nada» (leitura pelo sentido); perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "latim": "Ob hoc autem quid sit ipse, nescitur, dum ignoratur a quo sit: non enim confitetur Filium qui negat natum, nec natum intelligit, qui putat eum esse ex nihilo.",
+   "traducao": "Por isso, porém, ele mesmo não é conhecido, o que é, enquanto se ignora de quem é: não confessa, com efeito, o Filho quem nega que é nascido, nem entende nascido quem julga que ele é do nada.",
+   "nota": "«quid sit ipse, nescitur» → «ele mesmo não é conhecido, o que é»; «a quo sit» → «de quem é»; «natum» predicativo → «nascido»."
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "latim": "«Confitentur se nosse Deum, factis autem negant.»",
+   "traducao": "“Confessam que conhecem a Deus, mas pelas obras o negam.”",
+   "nota": "Tt 1,16 (não conferido); «ad Tit. 1» → «Tt 1»; «factis autem» → «mas pelas obras»; «Paulus» → «Paulo»."
+  },
+  {
+   "bloco": "secao 5 trecho 11",
+   "latim": "Quaero autem utrum id quod ab eo est, opus in eo creationis, aut naturam generationis ostendat.",
+   "traducao": "Pergunto, porém, se aquilo que é dele, mostra nele a obra da criação ou a natureza da geração.",
+   "nota": "Nota (2) de Parma, p. 346: «Al. quod ab eo opus est, in eo, etc.»; traduzi o texto de Parma."
+  },
+  {
+   "bloco": "secao 5 trecho 11",
+   "latim": "Et quomodo Patrem non universa noverunt, cum Filius eum. idcirco quia ab eo est, non nesciat!?",
+   "traducao": "E como todas as coisas não conhecem o Pai, quando o Filho, por isso que é dele, não o desconhece!?",
+   "nota": "«eum. idcirco» → «eum, idcirco» (ponto antes de minúscula → vírgula); «!?» mantido (o Vivès traz «?»); perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 11",
+   "latim": "Tamen, ne forte id quod ab eo est, ad adventus sui tempus haeresis invaderet, continuo subjecit, Et ipse me misit.",
+   "traducao": "Contudo, para que, talvez, a heresia não invadisse, até o tempo do seu advento, aquilo que é dele, logo acrescentou, E ele me enviou.",
+   "nota": "«ne forte» → «para que, talvez»; «continuo» → «logo» (lição); a vírgula antes da fala fica."
   }
  ],
  "erros_de_parma": [
@@ -190,6 +346,30 @@
    "le": "et",
    "traducao": "Que é tão teu como tu; e que é tão não teu como tu",
    "nota": "«ei» → «et»."
+  },
+  {
+   "chave": "l357:1057:2987",
+   "bloco": "secao 4 trecho 6",
+   "parma": "idem",
+   "le": "diem",
+   "traducao": "coincide com o sétimo dia do sábado",
+   "nota": "«idem» → «diem»."
+  },
+  {
+   "chave": "l357:579:3717",
+   "bloco": "secao 4 trecho 7",
+   "parma": "qui",
+   "le": "quia",
+   "traducao": "indignais-vos comigo, porque fiz são todo um homem no sábado?",
+   "nota": "«qui» → «quia»."
+  },
+  {
+   "chave": "l357:1597:2417",
+   "bloco": "secao 4 trecho 10",
+   "parma": "sabatum",
+   "le": "sabbatum",
+   "traducao": "Ninguém, porém, acusou Moisés de ter mandado violar o sábado",
+   "nota": "«sabatum» → «sabbatum»."
   }
  ],
  "exames": {}

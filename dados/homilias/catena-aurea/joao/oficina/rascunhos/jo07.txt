@@ -3,7 +3,7 @@
 @original latim/jo07.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 3, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo07.json
-@parcial secoes 1-3
+@parcial secoes 1-5
 
 @secao 1 | Vulgata Jo 7,1-8 | atual Jo 7,1-8 | Parma p. 341 (Evangelho), p. 342–343 (comentário)
 
@@ -172,3 +172,88 @@ Quem busca a glória própria, é o Anticristo. O nosso Senhor, porém, deu-nos 
 
 @trecho Crisóstomo | mesma hom.
 Vê, pois, que a causa por que diz de si coisas humildes, é esta: para que creiam que não deseja glória nem principado; e também por causa da fraqueza dos ouvintes, e para ensinar os homens a ter sentimentos moderados, e a nada dizer de grande de si, mas sempre o humilde.
+
+@secao 4 | Vulgata Jo 7,19-24 | atual Jo 7,19-24 | Parma p. 341 (Evangelho), p. 344–345 (comentário)
+
+@evangelho
+Acaso Moisés não vos deu a lei, e ninguém de vós cumpre a lei? Por que procurais matar-me? Respondeu a multidão, e disse: Tens demônio: quem procura matar-te? Respondeu Jesus, e disse-lhes: Fiz uma só obra, e todos vos admirais. Por isso Moisés vos deu a circuncisão, não porque venha de Moisés, mas dos pais; e no sábado circuncidais o homem. Se o homem recebe a circuncisão no sábado para que não seja violada a lei de Moisés; indignais-vos comigo, porque fiz são todo um homem no sábado? Não julgueis segundo a aparência, mas julgai um justo juízo.
+
+@trecho Crisóstomo | hom. 48 sobre João
+Os judeus apresentavam duas acusações contra Cristo: uma, que violava o sábado; outra, que dizia ser Deus o seu Pai, fazendo-se a si mesmo igual a Deus. Isto, pois, confirmou primeiro, ao mostrar que não é contrário a Deus, mas ensina as mesmas coisas que ele. Quanto ao resto, insiste na violação do sábado, dizendo: Acaso Moisés não vos deu a lei, e ninguém de vós cumpre a lei? como se dissesse: A lei diz, Não matarás; vós, porém, matais; e é isto que se acrescenta: Por que procurais matar-me? como se dissesse: Ainda que eu tenha violado a lei sanando um homem, foi transgressão, mas para a salvação; vós, porém, transgredis para o mal: por isso não devo ser julgado por vós a respeito da violação da lei. Em duas coisas, pois, os repreendeu: dizendo, Por que procurais matar-me? e mostrando que os que meditam o homicídio não são dignos de julgar outro.
+
+@trecho Agostinho | tratado 30
+Ou então, diz isto porque, se cumprissem a lei, reconheceriam Cristo nas próprias letras, e presente não o matariam. Respondeu-lhe, porém, a multidão coisas não pertencentes à ordem, mas à perturbação: segue-se, com efeito: Respondeu a multidão, e disse: Tens demônio: quem procura matar-te? Foi-lhe dito que tinha demônio, a ele que expulsava demônios. O Senhor, porém, não perturbado, mas tranquilo na sua verdade, não retribuiu maldição por maldição, mas respondeu tranquilamente.
+
+@trecho Beda
+Nisto deixou-nos exemplo de paciência: para que, quantas vezes nos são objetadas por alguns injúrias falsas, as toleremos com paciência, e as verdadeiras que podemos não as objetemos, mas preguemos avisos salutares: segue-se, com efeito: Respondeu Jesus, e disse-lhes: Fiz uma só obra, e todos vos admirais.
+
+@trecho Agostinho | tratado 30
+Como se dissesse: E se visseis todas as minhas obras? Eram, com efeito, obras dele as que viam no mundo, e a ele mesmo, que fez todas as coisas, não viam. Fez uma só coisa e perturbaram-se, porque salvou um homem no sábado; como se, se algum deles, enfermo, ficasse são no sábado, teria sido outro a fazê-lo são, e não este que os escandalizou, porque salvou um só homem no sábado.
+
+@trecho Crisóstomo | hom. 48
+Isto, com efeito, que diz, Admirais-vos, é: perturbais-vos e tumultuais. Vê, porém, como prudentemente os silogiza a partir da lei. Quer, com efeito, mostrar que fazer esta obra não era violar a lei: há, com efeito, muitas coisas mais principais que a lei sobre a observância do sábado, pela observância das quais a lei não se viola, mas se cumpre; e por isso acrescenta: Por isso Moisés vos deu a circuncisão, não porque venha de Moisés, mas dos pais; e no sábado circuncidais o homem.
+
+@trecho Agostinho | tratado 33
+Como se dissesse: Bem se fez que recebêsseis a circuncisão de Moisés, não porque venha de Moisés, mas dos pais. Abraão, com efeito, foi o primeiro a receber a circuncisão do Senhor. E no sábado circuncidais. Moisés vos convenceu: recebestes na lei que circuncideis no oitavo dia; recebestes na lei que descanseis no sétimo dia. Se o oitavo dia daquele que nasceu coincide com o sétimo dia do sábado, circuncidais o homem; circuncisão que pertence a algum selo de salvação, e os homens não devem, no sábado, abster-se da salvação.
+
+@trecho Alcuíno
+Por três causas, com efeito, foi dada a circuncisão: primeiro, para ser sinal da grande fé de Abraão; segundo, para por ela serem discernidos das outras nações; terceiro, para que, recebendo-a no membro viril, devessem observar a castidade da mente e do corpo. E tanto conferia então a circuncisão quanto agora o batismo; exceto que a porta ainda não estava aberta. Conclui, pois, das premissas: Se o homem recebe a circuncisão no sábado, para que não seja violada a lei de Moisés; indignais-vos comigo, porque fiz são todo um homem no sábado?
+
+@trecho Crisóstomo | hom. 48
+Como se dissesse: A violação do sábado na circuncisão é observância da lei: assim também eu, curando um homem no sábado, guardei a lei. Vós, que não sois legisladores, defendeis a lei além da medida; mas Moisés manda violar a lei por causa de um mandamento que não era da lei, mas dos pais. Por isto, porém, que diz, Fiz são todo um homem no sábado, mostra que a circuncisão é uma saúde parcial.
+
+@trecho Agostinho | tratado 30
+Talvez aquela circuncisão significasse o próprio Senhor. Que é, com efeito, a circuncisão senão o despojamento da carne? Significou, pois, o despojamento, do coração, dos desejos carnais. Não foi, pois, sem causa dada naquele membro pelo qual se procria a criatura dos mortais: porque “por um só homem o pecado entrou no mundo:” Rm 5. Por isso todo aquele que nasce com prepúcio, é porque todos nascem com o vício da propagação; e Deus não purifica nem do vício com que nascemos, nem dos vícios que acrescentamos vivendo mal, senão por Cristo: circuncidavam, com efeito, com facas de pedra, e no nome da pedra figuravam Cristo. Por isso também no oitavo dia, porque depois do sétimo dia do sábado o Senhor ressuscitou no dia do Senhor. A própria ressurreição, porém, nos circuncida; isto é, tirou os desejos carnais. Entendei que isto é significado pela obra boa pela qual eu salvei todo o homem no sábado: porque foi curado para ser são no corpo, e creu para ser são na alma. Estais, porém, proibidos de fazer obras servis no sábado: acaso é obra servil sanar um homem no sábado? Comeis, com efeito, e bebeis no sábado, porque pertence à saúde; com o que mostrais que as obras de saúde de modo algum devem ser omitidas no dia do sábado.
+
+@trecho Crisóstomo | hom. 48
+Não disse, porém, Fiz obra maior que a circuncisão; mas, narrando só o fato, concedeu-lhes o juízo: por isso se acrescenta: Não julgueis segundo a aparência, mas julgai um justo juízo; como se dissesse: Não porque Moisés tenha junto de vós maior glória do que eu, profirais sentença pela dignidade das pessoas, mas pela natureza das coisas: isto, com efeito, é julgar justamente. Ninguém, porém, acusou Moisés de ter mandado violar o sábado por causa do mandamento da circuncisão, que fora introduzido de outra parte que não da lei. Logo, mais digno de fé é para vós Moisés, que manda violar a lei por um mandamento não legal.
+
+@trecho Agostinho | tratado 30
+Isto, porém, que o Senhor notou neste lugar, escapar-lhe neste século, é de grande trabalho: não julgar por acepção de pessoas. O Senhor admoestou, é certo, os judeus, admoestou também a nós: o que, com efeito, soava precioso da boca do Senhor, também por nossa causa foi escrito, e para nós foi conservado, e por nossa causa foi recitado. O Senhor está no alto, mas também aqui está a verdade, o Senhor. O corpo do Senhor, no qual ressuscitou, pode estar em um só lugar; a verdade dele está difundida por toda parte. Quem é, pois, o que não julga por acepção de pessoas? Quem ama igualmente. Quando, com efeito, honramos os homens de modo diverso segundo os seus graus, não se deve temer que aceitemos pessoas: às vezes, com efeito, há juízo entre pai e filho: não igualamos o filho ao pai em honra; mas preferimos, se tem boa causa, o filho ao pai na verdade; e assim tributamos a honra devida, de modo que a equidade não perca o mérito.
+
+@secao 5 | Vulgata Jo 7,25-30 | atual Jo 7,25-30 | Parma p. 341 (Evangelho), p. 345–346 (comentário)
+
+@evangelho
+Diziam, pois, alguns de Jerusalém: Não é este aquele que os judeus procuram matar? Eis que fala abertamente, e nada lhe dizem. Acaso conheceram de verdade os príncipes que este é o Cristo? Mas sabemos de onde é este; quando, porém, vier o Cristo, ninguém saberá de onde é. Clamava, pois, Jesus no templo, ensinando e dizendo: Também a mim me conheceis, e sabeis de onde sou; e não vim por mim mesmo; mas é verdadeiro aquele que me enviou, a quem vós não conheceis. Eu o conheço. E se eu disser que não o conheço, serei semelhante a vós, mentiroso. Mas eu o conheço porque sou dele, e ele me enviou. Procuravam, pois, prendê-lo; e ninguém pôs as mãos nele, porque ainda não tinha chegado a sua hora.
+
+@trecho Agostinho | tratado 31
+Disse-se acima que o Senhor subiu como às ocultas à festa não porque temesse ser preso, ele que tinha o poder de não ser preso; mas para significar que, mesmo no próprio dia de festa, que era celebrado pelos judeus, ele se ocultava, e que era seu o mistério: agora, porém, aparece como poder o que se julgava timidez: falava, com efeito, abertamente no dia de festa, de modo que as multidões se admiravam: por isso se diz: Diziam, pois, alguns de Jerusalém: Não é este aquele que os judeus procuravam matar?. Eis que fala abertamente, e nada lhe dizem. Sabiam, com efeito, com que crueldade era procurado; admiravam-se com que poder não era preso.
+
+@trecho Crisóstomo | hom. 49
+Acrescenta, porém, o evangelista: De Jerusalém: porque os que mais tinham gozado dos sinais, estes eram mais dignos de lástima que todos; eles que, vendo o máximo sinal da sua divindade, permitiam tudo ao juízo de príncipes corrompidos. Ou não é grande coisa, estando enlouquecidos e procurando matá-lo, tê-lo nas mãos e de repente aquietar-se?
+
+@trecho Agostinho | tratado 31
+Não entendendo, pois, plenamente o poder de Cristo, julgaram que era ciência dos príncipes o fato de o terem poupado: por isso acrescentam: Acaso conheceram de verdade os príncipes que este é o Cristo?
+
+@trecho Crisóstomo | mesma hom.
+Mas eles mesmos nem seguem a sentença dos príncipes: mas apresentam outra, corrompida e digna da sua própria demência; por isso se acrescenta: Mas sabemos de onde é este: quando, porém, vier o Cristo, ninguém saberá de onde é:
+
+@trecho Agostinho | tratado 31
+Esta opinião não nasceu em vão entre os judeus. Encontramos, contudo, que as Escrituras disseram de Cristo que “Nazareno será chamado:” Mt 2: predisseram, pois, de onde é. Os judeus disseram também a Herodes, que perguntava, que Cristo nasceria em Belém de Judá, e apresentaram também o testemunho profético. De onde nasceu, pois, esta opinião entre os judeus, de que, quando vier Cristo, ninguém saiba de onde é, senão porque as Escrituras anunciaram uma e outra coisa? Segundo o homem, predisseram de onde seria; segundo Deus, ficava oculto aos ímpios, e procurava os piedosos. Esta opinião, pois, gerara neles o que foi dito por Isaías, cap. 53: “A sua geração, quem a narrará?” Por fim, o Senhor respondeu a ambas as coisas, tanto a de que sabiam de onde era, quanto a de que não sabiam: por isso se segue: Clamava, pois, Jesus, ensinando no templo, e dizendo: Também a mim me conheceis, e sabeis de onde sou; isto é dizer: E sabeis de onde sou, e não sabeis de onde sou: sabeis de onde sou, Jesus de Nazaré, cujos pais também conheceis. Só o parto da Virgem, com efeito, ficava oculto nesta causa, o qual excetuado, conheceram tudo em Jesus que pertence ao homem. Com razão, pois, disse: Também a mim me conheceis, e sabeis de onde sou, segundo a carne e a figura de homem que trazia; segundo a divindade, porém, não vim por mim mesmo; mas é verdadeiro aquele que me enviou.
+
+@trecho Crisóstomo | mesma hom.
+Com isto revela o que tinham na mente; como se dissesse: Não sou do número dos que vieram sem causa; mas é verdadeiro aquele que me enviou; e se é verdadeiro, enviou na verdade; e quem foi enviado, convém que seja verdadeiro. De novo, porém, apanha-os pelos seus próprios discursos; porque, com efeito, diziam: Quando vier o Cristo, ninguém saberá de onde é: mostra também por aí que é o Cristo; porque veio do Pai, a quem eles não conheciam: e por isso acrescenta, A quem vós não conheceis.
+
+@trecho Hilário | 6 da Trindade (além do meio)
+Acaso, porém, todo homem, embora nascido de Deus na carne, não é de Deus segundo o sentido da opinião comum? E como nega que por eles seja conhecido ou ele mesmo ou de onde ele é, a não ser que referisse aquilo de onde é ao autor da sua natureza? Pois aquilo de que se ignora de onde é, mostra a natureza da qual é, enquanto não se sabe de onde é. Não pode, com efeito, ignorar-se de onde é aquilo que subsiste a partir do nada: porque isto mesmo, que se sabe ser do nada, não tem a ignorância de onde é. Por isso, porém, ele mesmo não é conhecido, o que é, enquanto se ignora de quem é: não confessa, com efeito, o Filho quem nega que é nascido, nem entende nascido quem julga que ele é do nada.
+
+@trecho Crisóstomo | como acima
+Ou então, fala aqui da ignorância que há nas obras, como diz Paulo em Tt 1: “Confessam que conhecem a Deus, mas pelas obras o negam.” De dois modos, porém, os repreende. E primeiro, certamente, as coisas que diziam ocultamente, estas as põe no meio, clamando, para os envergonhar.
+
+@trecho Agostinho | tratado 31
+Por fim, para lhes mostrar de onde poderiam conhecer, acrescentou, Eu o conheço. Buscai, pois, em mim, para o conhecerdes. Ninguém, com efeito, conhece o Pai senão o Filho, e aquele a quem o Filho quiser revelar. E se eu disser que não o conheço, serei semelhante a vós, mentiroso.
+
+@trecho Crisóstomo | mesma hom.
+O que é impossível: porque, sendo verdadeiro quem enviou, convém também que quem foi enviado seja verdadeiro. Em toda parte, porém, atribui só a si o conhecimento do Pai, porque é do Pai: por isso se segue: E eu o conheço, porque sou dele.
+
+@trecho Hilário | 6 da Trindade (além do meio)
+Pergunto, porém, se aquilo que é dele, mostra nele a obra da criação ou a natureza da geração. Se é nele obra da criação, todas as coisas que são criadas são também de Deus. E como todas as coisas não conhecem o Pai, quando o Filho, por isso que é dele, não o desconhece!? Se, porém, por isso lhe é próprio conhecê-lo, porque é dele; como isto não será próprio daquele que é dele, a saber, ser verdadeiro Filho da natureza de Deus? Tens, pois, a propriedade do conhecimento a partir da propriedade da geração. Contudo, para que, talvez, a heresia não invadisse, até o tempo do seu advento, aquilo que é dele, logo acrescentou, E ele me enviou. Manteve a ordem do mistério evangélico, professando-se nascido e enviado.
+
+@trecho Agostinho | tratado 31
+Sou dele, diz, porque o Filho é do Pai: quanto a me verdes na carne, foi ele quem me enviou. Aqui não queiras entender dessemelhança de natureza, mas a autoridade de quem gera.
+
+@trecho Crisóstomo | mesma hom.
+Irritaram, porém, os judeus as coisas que se diziam, por ter dito, A quem vós não conheceis, porque professavam conhecê-lo: por isso se segue: Procuravam, pois, prendê-lo, e ninguém pôs as mãos nele. Vê o furor deles invisivelmente refreado. O evangelista, porém, querendo falar mais humanamente e mais humildemente, para que por isso Cristo fosse tido por homem, não disse que os deteve invisivelmente; mas acrescentou: Porque ainda não tinha chegado a sua hora.
+
+@trecho Agostinho | tratado 31
+Isto é, porque não queria: o Senhor, com efeito, não nasceu sob o destino. Isto nem de ti se deve crer: quanto menos daquele por quem foste feito? Se a tua hora é a vontade dele, a hora dele que é senão a sua vontade? Não disse, pois, a hora em que seria forçado a morrer, mas aquela em que se dignaria ser morto.
