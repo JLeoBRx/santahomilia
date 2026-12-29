@@ -3,7 +3,7 @@
 @original latim/jo02.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 2, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo02.json
-@parcial secoes 1-2
+@parcial secoes 1-4
 
 @secao 1 | Vulgata Jo 2,1-4 | atual Jo 2,1-4 | Parma p. 284 (Evangelho), p. 284–285 (comentário)
 
@@ -116,3 +116,127 @@ Se, porém, tivesse mandado derramar a água, e ele mesmo enviasse vinho dos lim
 
 @trecho Alcuíno
 Os ministros, porém, são os doutores do Novo Testamento, que interpretam espiritualmente a outros as Escrituras sagradas; o arquitriclino, porém, é algum perito da lei, como Nicodemos, Gamaliel, Saulo. Quando, pois, a tais se confia a palavra do Evangelho, que se ocultava na letra da lei, como que se serve vinho feito de água ao arquitriclino. E com razão se descrevem na casa das núpcias três ordens de convivas: porque a Igreja consta de três ordens de fiéis: os casados, os continentes e os doutores. O ótimo vinho, porém, Cristo o guardou até agora, isto é, adiou o Evangelho até a sexta idade.
+
+@secao 3 | Vulgata Jo 2,12-13 | atual Jo 2,12-13 | Parma p. 284 (Evangelho), p. 287–288 (comentário)
+
+@evangelho
+Depois disto desceu a Cafarnaum ele mesmo, e a sua mãe, e os seus irmãos, e os seus discípulos; e ficaram ali não muitos dias. E estava próxima a Páscoa dos judeus; e subiu Jesus a Jerusalém.
+
+@trecho Crisóstomo | hom. 22
+Como, porém, o Senhor havia de subir pouco depois a Jerusalém, foi a Cafarnaum, para não arrastar por toda parte consigo os irmãos e a mãe: por isso se diz: Depois disto desceu a Cafarnaum ele mesmo, e a sua mãe, e os seus irmãos, e os seus discípulos; e ficaram ali não muitos dias.
+
+@trecho Agostinho | tratado 10 sobre João, não longe do início
+Este é, porém, o Senhor nosso Deus, excelso, para nos fazer; humilde, para nos restaurar; andando entre os homens, padecendo as coisas humanas, escondendo as divinas. Eis que tem mãe, tem irmãos, tem também discípulos. Irmãos, daí de onde a mãe. A nossa Escritura costuma, com efeito, chamar irmãos não só os que nascem do mesmo útero ou do mesmo pai; mas do mesmo grau, como primos-irmãos ou primos. De onde, pois, irmãos ao Senhor? Maria, com efeito, não deu à luz outra vez: longe disso: dali começou a dignidade das virgens. Abraão era tio paterno de Ló, e Jacó tinha por tio materno Labão, o sírio; e ambos foram chamados irmãos.
+
+@trecho Alcuíno
+Chamam-se, pois, irmãos do Senhor os parentes de Maria ou de José, não filhos de Maria ou de José: porque não só a bem-aventurada Virgem, mas também José, testemunha da castidade dela, permaneceu isento de toda ação conjugal.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 2. cap. 17)
+O que, porém, diz, E os seus discípulos, é incerto se já lhe tinham aderido também Pedro e André, e os filhos de Zebedeu. Mateus, com efeito, narra primeiro que ele veio e habitou em Cafarnaum, e depois que os chamou dos barcos, pescando. Ou acaso Mateus recapitulou o que tinha omitido? porque sem nenhuma diferença do tempo seguinte disse no cap. 4: “Andando junto ao mar da Galileia, viu dois irmãos:” ou antes foram outros discípulos? A Escritura evangélica e apostólica, com efeito, não só chama discípulos dele àqueles doze, mas a todos os que, crendo em Deus, eram instruídos para o reino dos céus pelo magistério dele. (cap. 18). Isto também se deve indagar: como diz aqui que, antes de João Batista ter sido lançado no cárcere, Jesus veio à Galileia: ao passo que Mateus diz, cap. 4: “Quando, porém, ouviu que João fora entregue, retirou-se para a Galileia:” e semelhantemente também Marcos. Lucas também nada diz, de fato, de João entregue; mas depois do batismo e da tentação de Cristo diz que ele foi à Galileia, como esses dois. Daí se entende que os três evangelistas não narraram coisas contrárias a João Evangelista, mas omitiram a primeira vinda do Senhor à Galileia depois de batizado, quando ali converteu a água em vinho.
+
+@trecho Eusébio | na História Eclesiástica (liv. 3, cap. 24)
+Quando, com efeito, o conhecimento dos três Evangelhos chegou a João Evangelista, diz-se que aprovou a fé e a verdade das coisas ditas; viu, contudo, que faltavam algumas, e sobretudo as que o Senhor fizera no primeiro tempo da sua pregação: é certo, com efeito, que nos três primeiros Evangelhos parecem conter-se somente as coisas que nele se fizeram no ano em que João Batista foi encerrado no cárcere, ou punido. E por isso se diz que João Apóstolo, rogado, escreveu as coisas do Salvador que os primeiros tinham omitido, antes da entrega de João. Daí, se alguém considerar diligentemente, achará que os Evangelhos não discordam; mas que as coisas que João escreve foram feitas em outro tempo, e as que os outros, em outro.
+
+@trecho Crisóstomo | homil. 22
+Nem, com efeito, em Cafarnaum fez então milagre algum: pois os que habitavam aquela cidade não se tinham de modo algum para Cristo, mas eram muito corruptos: contudo, vai e demora ali pouco tempo, por causa da honra que tinha para com a mãe.
+
+@trecho Beda | sobre estas palavras
+Por isso também não ficaram ali muitos dias, por causa da festa da Páscoa, que já se aproximava; por isso se segue: E estava próxima a Páscoa dos judeus.
+
+@trecho Orígenes | tomo 10 sobre João
+Mas que pretendia ali o acréscimo dos judeus? a solenidade da Páscoa não tinha sido, com efeito, de outra nação. Talvez, porém, porque há uma certa Páscoa humana dos que, longe do propósito da Escritura, a celebram, e uma certa divina e verdadeira, que se cumpre em espírito e verdade. Para distinção, pois, da divina, diz-se, dos judeus.
+
+@ligacao
+Segue-se: E subiu a Jerusalém.
+
+@trecho Alcuíno
+Lê-se nos Evangelhos que Jesus subiu duas vezes a Jerusalém: uma, no primeiro ano da pregação, enquanto João ainda não tinha sido lançado no cárcere; desta subida se trata agora: e outra, naquele ano em que havia de padecer. Deu-nos, porém, o Senhor exemplo de quanta solicitude devemos nos submeter aos mandamentos divinos. Se, com efeito, o próprio Filho de Deus cumpria os decretos da lei por ele dada, celebrando as solenidades com os demais homens; com quanto empenho de boas obras devem os servos antecipar e celebrar as solenidades?
+
+@trecho Orígenes | tomo 10 sobre João, no título: Depois desceu a Cafarnaum
+Misticamente, porém, quando se fez o preparativo das núpcias em Caná da Galileia, desceu, junto com a mãe, os irmãos e os discípulos, a Cafarnaum, que se interpreta campo de consolação. Convinha, com efeito, depois da alegria do vinho, que o Salvador subisse ao campo de consolação junto com a mãe e os discípulos, para consolar nos frutos futuros e na multidão de campos os que recebem a disciplina dele, e a alma que o concebeu pelo Espírito Santo, e para ajudar ali. Há, com efeito, alguns que frutificam, aos quais o próprio Senhor desce junto com os ministros da palavra e os discípulos, ajudando tais, estando presente a sua mãe. Parece, porém, que os que foram conduzidos a Cafarnaum não conseguem ter em si uma presença duradoura de Jesus: porque a iluminação que vem de muitas doutrinas, o pequeno campo de inferior consolação não a comporta, ele que é capaz de poucas.
+
+@trecho Alcuíno
+Ou então, Cafarnaum é uma aldeia belíssima, e significa o mundo, no qual o Verbo do Pai desceu.
+
+@trecho Beda
+Não muitos dias, porém, ficou ali, porque por pouco tempo neste mundo conviveu com os homens.
+
+@trecho Orígenes | tomo 10 sobre João, título: E subiu Jesus
+Jerusalém é, porém, cidade do grande rei, como o próprio Salvador diz, à qual nenhum dos que permanecem na terra sobe nem entra; mas toda alma que obtém a elevação natural e a agudeza perspícua das coisas inteligíveis é moradora dessa cidade, à qual se diz que só Jesus subiu. Parecem, contudo, os discípulos estar depois presentes, quando recordam: O zelo da tua casa me devorou; mas é como em qualquer dos discípulos que Jesus subiu.
+
+@secao 4 | Vulgata Jo 2,14-17 | atual Jo 2,14-17 | Parma p. 284 (Evangelho), p. 288–290 (comentário)
+
+@evangelho
+E achou no templo vendedores de ovelhas, de bois e de pombas, e cambistas sentados. E tendo feito como que um açoite de cordas, expulsou a todos do templo, também as ovelhas e os bois; e derramou o dinheiro dos cambistas e derrubou as mesas. E aos que vendiam as pombas disse: Tirai isto daqui, e não façais da casa de meu Pai casa de negócio. Lembraram-se, porém, os seus discípulos de que está escrito: O zelo da tua casa me devorou.
+
+@trecho Beda | Mt 21, sobre o passo: «Jesus entrou no templo»
+O Senhor, chegando a Jerusalém, foi logo ao templo para orar, dando-nos exemplo de que, para onde quer que nos apressemos, entremos primeiro na casa de Deus, para suplicar ao Senhor: por isso se diz: E achou no templo vendedores de bois, de ovelhas e de pombas.
+
+@trecho Agostinho | tratado 10
+Tais sacrifícios foram dados àquele povo, com efeito, por causa da sua carnalidade, pelos quais fosse retido para não resvalar aos ídolos; e imolavam bois, ovelhas e pombas.
+
+@trecho Beda | no lugar citado, sobre as palavras: «E expulsava a todos os que vendiam»
+Mas porque os que vinham de longe não podiam levar consigo as coisas que se mandava imolar ao Senhor, levavam o preço delas: por isso, aproveitada a ocasião, os escribas e fariseus instituíram que estes animais se vendessem no templo, para que os que vinham comprassem e oferecessem, e as mesmas coisas oferecidas eles mesmos as vendessem a outros; e assim acumulassem os seus lucros. Por isso também os cambistas se sentavam para isto à mesa, para que, entre compradores e vendedores das vítimas, houvesse dinheiro pronto: por isso se acrescenta, E cambistas sentados. O Senhor, porém, não querendo que houvesse algo de negócio terreno em sua casa, nem mesmo daquele que se julgasse honesto, expulsou para fora todos os negociantes.
+
+@trecho Agostinho | tratado 10
+E aquele que havia de ser açoitado por eles, açoitou-os primeiro: por isso se segue: E tendo feito como que um açoite de cordas, expulsou a todos do templo.
+
+@trecho Teofilato
+Nem só expulsou os que vendiam e compravam, mas também as coisas deles: por isso se acrescenta; As ovelhas também e os bois e o dinheiro dos cambistas derramou, e as mesas derrubou, a saber, as mesas de cambistas, que eram como vasos de denários.
+
+@trecho Orígenes | tomo 10 sobre João, no lugar citado
+Consideremos, porém, que não pareça enorme que o Filho de Deus, tomadas cordas, prepare para si um açoite para expulsar do templo. Resta, contudo, um só refúgio para a resposta destes: o poder divino de Jesus, para que, quando quisesse, pudesse sufocar a ira dos inimigos, embora fossem inumeráveis, e acalmar os turbilhões das mentes: “O Senhor, com efeito, dissipa os pensamentos das nações:” Sl 32. A presente história, porém, em nada mostra menor poder do que as coisas por ele feitas de modo mais miraculoso: antes consta que esta mostra maior poder do que o milagre em que a água se converteu em vinho: porque ali subsiste uma matéria inanimada, aqui, porém, são domados os engenhos de tantos milhares de homens.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 2, cap. 67)
+É manifesto, porém, que isto foi feito pelo Senhor não uma vez, mas repetidamente. Mas aquela primeira aqui é lembrada por João, esta última pelos outros três.
+
+@trecho Orígenes | tomo 10 sobre João, no texto: E subiu Jesus a Jerusalém, por volta do meio
+E João diz aqui que expulsou os vendedores do templo; Mateus, porém, diz que expulsou os vendedores e os compradores. Era muito maior o número dos compradores do que o dos vendedores, e a expulsão deles ultrapassava a dignidade daquele que era reputado filho do carpinteiro; a não ser que, por poder divino, sujeitou todos a si, como foi dito.
+
+@trecho Beda | sobre: Não façais da casa de meu Pai
+Nesta leitura recomendam-se, porém, ambas as naturezas de Cristo: a humana, de fato, no que se diz que teve a mãe como companheira; a divina, no que se demonstra ser verdadeiro Filho de Deus: segue-se, com efeito: E aos que vendiam as pombas disse: Tirai isto daqui, e não façais da casa de meu Pai casa de negócio.
+
+@trecho Crisóstomo | hom. 22 sobre João
+Eis que chama de Pai, e não se irritam: julgam, com efeito, que ele fala simplesmente; mas porque depois falava mais abertamente, para representar só a inteligência da paridade, por isso se enfureciam. E Mateus, de fato, diz, cap. 21, que, expulsando-os, dizia: “Não façais da minha casa uma caverna de ladrões:” isso, com efeito, fez ao vir para a paixão, por isso usava de discursos mais duros; isto, porém, fez no princípio dos sinais; por isso não usa de repreensão tão áspera, mas de certo modo suave.
+
+@trecho Agostinho | tratado 10 sobre João
+Eis que aquele templo era ainda figura, e o Senhor expulsou dali todos os que tinham vindo às feiras. E que vendiam ali? As coisas de que os homens tinham necessidade no sacrifício daquele tempo. E se ali achasse bêbados? Se da casa de Deus não se deve fazer casa de negócio, deve fazer-se de bebedeira?
+
+@trecho Crisóstomo | como acima
+Mas por que causa Cristo usou de tamanha veemência? Porque havia de curar no sábado, e de fazer muitas coisas que lhes pareciam transgressão da lei; para que não parecesse contrário a Deus, fez isto com risco, dando a entender que quem se expõe a riscos pelo bom ornato da casa não despreza o dono da casa: e por isso, para mostrar a sua consonância com Deus, não disse, casa santa, mas casa de meu Pai. E por isso também se acrescenta: Lembraram-se, porém, os seus discípulos de que está escrito: O zelo da tua casa me devorou.
+
+@trecho Beda | no lugar citado
+Os discípulos, com efeito, vendo nele este fervorosíssimo zelo, lembraram-se de que, pelo zelo da casa do Pai, o Salvador expulsou os ímpios do templo.
+
+@trecho Alcuíno
+O zelo, quando se toma em bom sentido, é um certo fervor do ânimo, pelo qual a mente, deixado o temor humano, se inflama pela defesa da verdade.
+
+@trecho Agostinho | como acima
+É devorado, pois, pelo zelo da casa de Deus aquele que deseja emendar todas as coisas perversas que ali vê; e se não pode emendar, tolera e geme. Se, pois, na tua casa te esforças para que nada de perverso aconteça; na casa de Deus, onde a salvação está proposta, deves suportar, quanto está em ti, se vires algo de perverso? É um amigo? seja admoestado com suavidade; é a esposa? seja freada com a máxima severidade; é a serva? seja contida até com açoites. Faze o que puderes pela pessoa que levas.
+
+@trecho Alcuíno
+Misticamente, porém, cada dia Deus entra espiritualmente na sua Igreja, e observa como ali se comporta cada um. Cuidemos, pois, de não nos entregar na Igreja de Deus a fábulas, ou risos, ou ódios, ou cobiças, para que, vindo de improviso, não nos açoite e nos expulse da sua Igreja.
+
+@trecho Orígenes | tomo 11 sobre João
+É possível, com efeito, que também o hierosolimita esteja sujeito a delito, e que os mais capazes se desviem: o que, se não se converterem muito depressa depois do delito, perdem a capacidade. Achou, pois, no templo, isto é, nas coisas sagradas, ou no anúncio do discurso eclesiástico, alguns que faziam da casa do Pai casa de negócio; os quais, a saber, expõem à venda os bois, que convém reservar para o arado, para que, retrocedendo, não fiquem sem disposição para o reino de Deus; os quais também preferem o mamon da iniquidade às ovelhas, das quais têm matéria de ornato; os quais também menosprezam a argúcia das pombas por qualquer amargura privada. Quando, pois, o Salvador os achou na casa consagrada, feito um açoite de cordas, expulsa-os junto com as ovelhas e os bois venais deles, e espalha o peso do bronze como indigno de ser retido na casa de Deus, e derrubou as mesas postas nas almas dos avarentos, e manda que não se vendam mais pombas na casa de Deus. Julgo, porém, que também estabeleceu o próprio exemplo, mais secretamente, pelo que foi dito, para que entendamos por isso que, se algo se deve fazer acerca daquela oblação sagrada pelos sacerdotes, não se deve fazer ao rito das oblações sensíveis, nem observar a lei, como queriam os judeus carnais: pois, expulsando Jesus os bois e as ovelhas, mandando retirar as pombas, que na maioria das vezes se ofereciam segundo o costume dos judeus, e derrubando as mesas dos dinheiros materiais, que contêm, não expressamente, mas figuradamente, as impressões divinas, isto é, as coisas que, segundo a Escritura da lei, pareciam honestas, e usando ele de açoites contra o povo, estas coisas deviam ser dissolvidas e dispersas, transferido o reino aos que creram dentre os gentios.
+
+@trecho Agostinho | como acima
+Ou então, vendedores na Igreja são os que buscam as coisas que são suas, não as de Jesus Cristo. Têm tudo à venda, porque querem ser resgatados. Simão queria comprar o Espírito Santo por isso, porque queria vender: era, com efeito, daqueles que vendem pombas: pois o Espírito Santo apareceu em pomba: a pomba, porém, não é venal; dá-se de graça, porque se chama graça.
+
+@trecho Beda | sobre: E aos que vendiam as pombas
+Vendem, pois, pombas os que a graça do Espírito Santo recebida não a dão de graça, como foi mandado, mas por prêmio; os que a imposição das mãos, pela qual se recebe o Espírito Santo, embora não para lucro de dinheiro, a concedem contudo para o favor do vulgo; os que conferem as ordens sagradas não pelo mérito da vida, mas por favor.
+
+@trecho Agostinho | como acima
+Entendem-se, porém, por bois os Apóstolos e os Profetas, que nos dispensaram as Escrituras sagradas. Os que, pois, enganam os povos pelas próprias Escrituras, dos quais buscam honras, vendem bois, vendem também ovelhas, isto é, as próprias multidões; e a quem vendem, senão ao diabo? Tudo o que, com efeito, se corta da única Igreja, quem o toma senão o leão rugidor?
+
+@trecho Beda | sobre: Expulsa a todos do templo
+Ou então, as ovelhas são as obras de pureza e de piedade. Vendem, pois, ovelhas os que por causa do louvor humano exercem obras de piedade. Dão dinheiro a juros no templo os que abertamente servem às coisas terrenas na Igreja. Fazem também da casa do Senhor casa de negócio, não só os que por causa das ordens sagradas buscam preço de dinheiro, ou de louvor, ou de honra; mas também os que o grau ou a graça espiritual, que receberam na Igreja por concessão do Senhor, exercem não com intenção simples, mas com cuidado de retribuição humana.
+
+@trecho Agostinho | no lugar citado
+O Senhor nos mostra, porém, um certo sinal, porque fez um açoite de cordinhas, e com ele açoitou os que faziam negócio no templo. Cada um, com efeito, tece em seus pecados uma corda, enquanto acrescenta pecados a pecados. Quando, pois, os homens padecem alguma coisa por causa das suas iniquidades, reconheçam que o Senhor fez um açoite de cordinhas, e ainda os admoesta a que se mudem: pois se não se mudarem, ouvirão no fim, Mt 23: “atai-lhe as mãos e os pés.”
+
+@trecho Beda | sobre: E tendo feito
+Feito, pois, o açoite de cordas, expulsou-os do templo: porque são expulsos da parte da sorte dos santos os que, postos entre os santos, ou fingidamente fazem o bem, ou abertamente fazem obras más. Expulsou também as ovelhas e os bois: porque mostra que a vida de tais, e igualmente a doutrina, é reprovada. Derramou também o dinheiro dos cambistas, e derrubou as mesas: porque, condenados no fim os réprobos, tirará também a figura das próprias coisas que amaram. Mandou que se tirasse do templo a venda de pombas: porque a graça do Espírito, que se recebe de graça, deve ser dada de graça.
+
+@trecho Orígenes | tomo 12 sobre João, sobre o texto: Responderam os judeus
+Pode também entender-se por templo a alma do estudioso, que traz dentro a palavra de Deus, na qual, antes da doutrina de Jesus, tinham estado movimentos terrenos e bestiais. Sinal dos movimentos terrenos é o boi, porque é cultivador do campo; dos movimentos insensatos, a ovelha, que é mais irracional do que muitos animais; sinal, porém, das mentes leves e inconstantes é a pomba; e dos que parecem bons, são sinais os bronzes, que Cristo expulsa com a palavra da doutrina, para que a casa de seu Pai não seja mais um mercado.
