@@ -4738,3 +4738,14 @@ Leituras pelo sentido: ver a parte G.
 - Só escrevi em `oficina/` (rascunhos/jo12.txt, especificacoes/jo12.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
 - Commits parciais enviados antes da entrega: ver a tabela do fecho do lote.
 Entregue para revisão.
+
+## Fecho do lote jo07 e jo12 (tarefa 2-03, ciclo 4)
+
+| Capítulo | Commit de entrega | Parciais | Blocos | Dúvidas | Erros de Parma |
+|---|---|---|---|---|---|
+| jo07 | `7a1ea5f` | `fba562a` (seções 1-3), `9e968de` (seções 1-5), `d6fbe9c` (seções 1-7) | 151 | 85 | 17 |
+| jo12 | `4c8e83e` | `a4fc33e` (seções 1-3), `413b678` (seções 1-5) | 132 | 70 | 11 |
+
+Verificação final nos dois capítulos: `medir-rascunho` com 0 erros (jo07 com 1 aviso de «frases», seção 6 trecho 8, e jo12 com 1 aviso de «latim», seção 6 trecho 6, a palavra «ut» comentada; os dois com exame na especificação); `verificar-espec` e `verificar-diario` em 0; testes com 923 aprovados e 0 falhas.
+
+Limitações do lote: as referências bíblicas não foram conferidas contra um texto bíblico; as testemunhas de `fontes/` (Arquivo, Vivès e Tesseract) foram comparadas só por texto, sem as imagens, e cada pergunta de G diz «não conferi na imagem»; o Oxford, as traduções modernas e o Corpus Thomisticum não foram consultados. Muitas linhas do log não têm busca própria nas testemunhas: só as frases suspeitas foram pesquisadas, e o que cada busca achou está nas perguntas G e na parte E de cada capítulo. Os termos sem precedente em `portugues/` (por exemplo «escenopégia», «pontífices», «prosélitos», «unguento de nardo pístico», «trovão», «orbe terrestre») estão marcados na parte E de cada capítulo. Os termos «clarificar» e «ministro», fixados no jo07, valem também no jo12 e estão perguntados em G.
