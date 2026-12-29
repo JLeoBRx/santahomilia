@@ -330,6 +330,126 @@
    "latim": "quidquid possunt faciant non ut auferant, sed ut differant mortem Si ergo tanto labore",
    "traducao": "fazem tudo o que podem, não para tirá-la, mas para adiá-la a morte. Se, pois, com tanto trabalho",
    "nota": "Falta o ponto depois de «mortem» no latim, e «Si» vem com maiúscula; o latim não tem ponto antes de «Si»; pus ponto no português; perguntado em G."
+  },
+  {
+   "bloco": "secao 6 trecho 1",
+   "latim": "Posset aliquis dicere: Ex Patre aliquis vivificatur cui credit. Quid tu? Non vivificas?",
+   "traducao": "Poderia alguém dizer: Por meio do Pai é vivificado alguém em quem crê. E tu? Não vivificas?",
+   "nota": "«Ex Patre» → «por meio do Pai»; «cui credit» → «em quem crê»."
+  },
+  {
+   "bloco": "secao 6 trecho 6",
+   "latim": "non quasi particeps sit vitae, quae non est quod ipse; sed habet vitam in semetipso, ut ipsa vita sibi sit ipse",
+   "traducao": "não como se fosse partícipe da vida, que não é o que ele mesmo é; mas tem a vida em si mesmo, de modo que ele mesmo seja para si a própria vida",
+   "nota": "«quae non est quod ipse» → «que não é o que ele mesmo é» (a vida participada); «particeps» → «partícipe»."
+  },
+  {
+   "bloco": "secao 6 trecho 6",
+   "latim": "Haec enim vita, quod Pater et Filius est, ad animam pertinet.",
+   "traducao": "Esta vida, com efeito, que é o Pai e o Filho, pertence à alma.",
+   "nota": "«quod Pater et Filius est» → «que é o Pai e o Filho» (relativo neutro com sujeito plural)."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "latim": "Conclusi quidem haeretici Scripturarum auctoritatibus, hoc solum tribuere solent Filio, ut Patri tantum virtute similis sit",
+   "traducao": "Concluídos pelas autoridades das Escrituras, os hereges costumam atribuir ao Filho só isto, que seja semelhante ao Pai somente em poder",
+   "nota": "«Conclusi» → «Concluídos» (reduzidos ao silêncio); «virtute» → «em poder»."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "latim": "neque enim aliquando inferior natura superioris a se potiorisque naturae virtutem consequitur",
+   "traducao": "nunca, com efeito, a natureza inferior alcança o poder de uma natureza superior e melhor que ela",
+   "nota": "«a se potiorisque» → «melhor que ela»."
+  },
+  {
+   "bloco": "secao 6 trecho 9",
+   "latim": "et vitae quae nativitatem sumit ex vita, necesse est per naturae unitatem, et perfectae nativitatis sacramentum, ut in vivente vivat, et in se habeat vitam viventem",
+   "traducao": "e à vida que toma o nascimento da vida, é necessário, pela unidade da natureza e pelo sacramento do nascimento perfeito, que viva no vivente e tenha em si a vida vivente",
+   "nota": "«sacramentum» → «sacramento» (glossário); «vitae» dativo → «à vida»."
+  },
+  {
+   "bloco": "secao 6 trecho 9",
+   "latim": "Et quidem naturae humanae infirmitas ex disparibus comparatur, et ex inanimatis continetur ad vitam, nec statim in ea quod gignitur vivit",
+   "traducao": "E, de fato, a fraqueza da natureza humana é composta de coisas dispares, e é mantida para a vida por coisas inanimadas, e não vive logo o que nela é gerado",
+   "nota": "«quidem» → «de fato»; «statim» → «logo»."
+  },
+  {
+   "bloco": "secao 6 trecho 9",
+   "latim": "cum in ea multa sint quae sine naturae sensu, cum excreverint, desiccentur",
+   "traducao": "havendo nela muitas coisas que, sem sentido da natureza, quando crescem, se secam",
+   "nota": "«excreverint» → «crescem»."
+  },
+  {
+   "bloco": "secao 6 trecho 10",
+   "latim": "sed ipse esset plenitudo vitae unde credentes alii viverent, dum viverent",
+   "traducao": "mas ele mesmo fosse a plenitude da vida de que viveriam os outros que creem, enquanto vivessem",
+   "nota": "«unde ... viverent» → «de que viveriam»; «alii credentes» → «os outros que creem»."
+  },
+  {
+   "bloco": "secao 6 trecho 11",
+   "latim": "Vides indissimilitudinem, in uno solo differentiam ostendentem",
+   "traducao": "Vês a indissemelhança, mostrando a diferença em uma só coisa",
+   "nota": "«indissimilitudinem» → «indissemelhança»; «uno solo» → «uma só coisa»."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "Cujus autem gratia circa hoc continue vertitur judicium, dico et resurrectionem et vitam?",
+   "traducao": "Por que motivo, porém, se volta continuamente em torno disto o juízo, digo, a ressurreição e a vida?",
+   "nota": "«Cujus gratia» → «Por que motivo»; «vertitur judicium» → «se volta o juízo»; o sujeito «judicium» ligado a «vertitur» (sentido: o discurso)."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "quia enim videbatur audientibus obstare his quae dicebantur: quoniam nihil plus aestimabant esse Christum quam purum hominem",
+   "traducao": "como parecia, com efeito, obstar aos ouvintes às coisas que se diziam: porque julgavam que Cristo nada mais era que um puro homem",
+   "nota": "«quia enim videbatur» sem sujeito claro: li «isto» (o título de Filho do homem) como sujeito; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "Si resurrectionem posuit, quasi scilicet opus dicens quod Dei proprium erat, dat audientibus ex eo syllogizare de reliquo",
+   "traducao": "Se pôs a ressurreição, dizendo como que uma obra que era própria de Deus, dá aos ouvintes de daí concluir o resto",
+   "nota": "«scilicet» → «como que» (com «quasi»): «quasi scilicet» → «como que»; alternativa «como se, a saber»; «syllogizare» → «concluir»."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "cum partes ponentes nobiliter daemonstraverint quod quaeritur",
+   "traducao": "quando, pondo as partes, demonstraram nobremente o que se busca",
+   "nota": "«daemonstraverint» → «demonstraverint» (tabela D5, l334:2224:2297): «demonstraram»."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "Etenim qui argumenta complicant",
+   "traducao": "Pois os que ligam argumentos",
+   "nota": "«complicant» → «ligam»."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "Igitur ejus quidem quae secundum Lazarum resurrectionis supra reminiscens, de judicio tacuit",
+   "traducao": "Assim, pois, lembrando acima a ressurreição de Lázaro, calou sobre o juízo",
+   "nota": "«secundum Lazarum» → «de Lázaro»; «reminiscens» → «lembrando»."
+  },
+  {
+   "bloco": "secao 7 trecho 4",
+   "latim": "qui actus est falso reus",
+   "traducao": "aquele que foi feito réu falso",
+   "nota": "«actus» → «factus» (tabela D5): «foi feito»."
+  },
+  {
+   "bloco": "secao 7 trecho 4",
+   "latim": "«Beati enim mundo corde, quoniam ipsi Deum videbunt:» Matth. 5.",
+   "traducao": "“Bem-aventurados, com efeito, os limpos de coração, porque eles verão a Deus:” Mt 5.",
+   "nota": "Aspas e dois-pontos como no latim; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 7 trecho 7",
+   "latim": "Superius etiam eum diceret",
+   "traducao": "Acima também, quando dizia",
+   "nota": "«eum» → «cum» (tabela D5): «quando dizia»."
+  },
+  {
+   "bloco": "secao 7 trecho 7",
+   "latim": "Accepisti certe potestatem judicandi, quia Filius hominis es. Resurgent corpora: de ipso judicio dic aliquid, et hoc audite",
+   "traducao": "Recebeste certamente o poder de julgar, porque és Filho do homem. Ressurgirão os corpos: dize algo do próprio juízo, e ouvi isto",
+   "nota": "«dic» e «audite» (singular e plural) mantidos: «dize» e «ouvi»."
   }
  ],
  "erros_de_parma": [
@@ -364,6 +484,30 @@
    "le": "omne",
    "traducao": "que deu todo o juízo ao Filho",
    "nota": "«omnem» → «omne»."
+  },
+  {
+   "chave": "l334:2224:2297",
+   "bloco": "secao 7 trecho 2",
+   "parma": "daemonstraverint",
+   "le": "demonstraverint",
+   "traducao": "nobremente o que se busca",
+   "nota": "«daemonstraverint» → «demonstraverint»."
+  },
+  {
+   "chave": "l335:1234:419",
+   "bloco": "secao 7 trecho 4",
+   "parma": "actus",
+   "le": "factus",
+   "traducao": "que foi feito réu falso",
+   "nota": "«actus» → «factus»."
+  },
+  {
+   "chave": "l335:322:1726",
+   "bloco": "secao 7 trecho 7",
+   "parma": "eum",
+   "le": "cum",
+   "traducao": "Acima também, quando dizia",
+   "nota": "«eum» → «cum»."
   }
  ],
  "exames": {}

@@ -3,7 +3,7 @@
 @original latim/jo05.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 3, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo05.json
-@parcial secoes 1-5
+@parcial secoes 1-7
 
 @secao 1 | Vulgata Jo 5,1-13 | atual Jo 5,1-13 | Parma p. 314 (Evangelho), p. 314–316 (comentário)
 
@@ -248,3 +248,70 @@ Mas quem é este? Haverá alguém melhor que o Apóstolo Paulo, que diz, 2Cor 6:
 
 @trecho Agostinho | Sobre as palavras do Senhor (serm. 64)
 Vemos, porém, os homens amadores da vida presente, temporal e que há de acabar, trabalhar tanto por ela que, quando vem o medo da morte, fazem tudo o que podem, não para tirá-la, mas para adiá-la a morte. Se, pois, com tanto trabalho, com tanto cuidado se faz para viver um pouco mais; como se deve agir para viver sempre? E se se dizem prudentes os que por todos os modos fazem para adiar a morte e viver poucos dias; quão estultos são os que vivem de modo que percam o dia eterno?
+
+@secao 6 | Vulgata Jo 5,25-26 | atual Jo 5,25-26 | Parma p. 314 (Evangelho), p. 321–322 (comentário)
+
+@evangelho
+Em verdade vos digo, que vem a hora, e agora é, em que os mortos ouvirão a voz do Filho de Deus, e os que a ouvirem viverão. Assim como, com efeito, o Pai tem a vida em si mesmo, assim deu também ao Filho ter a vida em si mesmo.
+
+@trecho Agostinho | tratado 23
+Poderia alguém dizer: Por meio do Pai é vivificado alguém em quem crê. E tu? Não vivificas? Vê que também o Filho vivifica os que quer: por isso diz: Em verdade, em verdade vos digo, que vem a hora, e agora é, em que os mortos ouvirão a voz do Filho de Deus, e os que a ouvirem viverão.
+
+@trecho Crisóstomo | hom. 38
+Dizendo, porém, Vem a hora, para que por acaso não suspeites um tempo longo, acrescentou, E agora é. Assim como, com efeito, na ressurreição futura seremos ressuscitados ouvindo a voz que ordena, assim também agora se faz.
+
+@trecho Teofilato
+Isto, com efeito, disse a respeito daqueles que havia de ressuscitar dentre os mortos, a saber, a filha do arquissinagogo, o filho da viúva e Lázaro.
+
+@trecho Agostinho | tratado 22
+Ou de outro modo. Para que por acaso, porque disse, Passa da morte para a vida, não entendamos isto na ressurreição futura, querendo mostrar como passa quem crê, acrescenta: Em verdade, em verdade vos digo, que vem a hora. Que hora? E agora é, em que os mortos ouvirão a voz do Filho de Deus, e os que a ouvirem viverão. Não diz, Porque vivem, ouvem, mas ouvindo revivem. Que é, com efeito, ouvirão, senão obedecerão? Os que, com efeito, creem, e agem segundo a verdadeira fé, vivem, e não são mortos; os que, porém, ou não creem, ou creem mal vivendo e não tendo caridade, devem antes ser tidos por mortos. E contudo esta hora ainda se está passando, e até o fim do século esta mesma hora é uma só, como diz João, 1Jo cap. 2: “É a última hora.”
+
+@trecho Agostinho | Sobre as palavras do Senhor (serm. 64)
+Quando os mortos, isto é, os infiéis, ouvirem a voz do Filho de Deus, isto é, o Evangelho; e os que a ouvirem, isto é, os que obedecerem, viverão; isto é, serão justificados, e já não serão infiéis.
+
+@trecho Agostinho | sobre João (tratado 22)
+Mas perguntará alguém: Tem o Filho a vida de que vivam os que creem? Ouve-o dizer: Assim como, com efeito, o Pai tem a vida em si mesmo, assim deu também ao Filho ter a vida em si mesmo. O viver, com efeito, é próprio dele, não de outra parte, não é alheio; não como se fosse partícipe da vida, que não é o que ele mesmo é; mas tem a vida em si mesmo, de modo que ele mesmo seja para si a própria vida. E tu? A alma estava morta. Ouve o Pai por meio do Filho: levanta-te, para receberes nele a vida, que não tens em ti, nele que tem a vida em si mesmo; e assim se faz a primeira ressurreição. Esta vida, com efeito, que é o Pai e o Filho, pertence à alma. O corpo, com efeito, não sente aquela vida da sabedoria, mas a mente racional.
+
+@trecho Hilário | Sobre os Sínodos (def. 6)
+Concluídos pelas autoridades das Escrituras, os hereges costumam atribuir ao Filho só isto, que seja semelhante ao Pai somente em poder; tiram-lhe, porém, a semelhança de natureza; não entendendo que não há semelhança de poder senão por semelhança de natureza: nunca, com efeito, a natureza inferior alcança o poder de uma natureza superior e melhor que ela. Não se pode negar, porém, que o Filho de Deus possa o mesmo, tendo dito: Tudo o que o Pai faz, o Filho também o faz semelhantemente. Mas à semelhança de poder sucede a semelhança de natureza, quando disse: Assim como o Pai tem a vida em si mesmo, assim também deu ao Filho ter a vida em si mesmo. Na vida há significação de natureza e de essência; a qual, assim como se tem, assim se ensina que foi dada para ter. O que, com efeito, é vida em ambos, isto se significa como essência em ambos; e a vida que é gerada da vida, isto é, a essência que nasce da essência, enquanto nasce não dessemelhante, a saber, porque a vida vem da vida, conserva em si a natureza indissemelhante de sua origem.
+
+@trecho Agostinho | 15 da Trindade (cap. 27)
+Entende-se, porém, que o Pai não deu a vida ao Filho já existente sem vida; mas gerou-o sem tempo de tal modo que a vida que o Pai deu ao Filho, gerando-o, é coeterna à vida daquele que a deu.
+
+@trecho Hilário | 7 da Trindade (cerca do meio)
+O que nasceu do vivo vivo, tem a perfeição do nascimento sem novidade de natureza: não é, com efeito, novo o que se gera do vivo no vivo, porque a vida não foi buscada do nada para o nascimento; e à vida que toma o nascimento da vida, é necessário, pela unidade da natureza e pelo sacramento do nascimento perfeito, que viva no vivente e tenha em si a vida vivente. E, de fato, a fraqueza da natureza humana é composta de coisas dispares, e é mantida para a vida por coisas inanimadas, e não vive logo o que nela é gerado, nem vive todo da vida, havendo nela muitas coisas que, sem sentido da natureza, quando crescem, se secam. Em Deus, porém, tudo o que é vive: Deus, com efeito, é vida, e da vida nada pode ser senão o vivo.
+
+@trecho Agostinho | tratado 22
+Logo, o que se diz, Deu ao Filho, é como se se dissesse, gerou o Filho: gerando, com efeito, deu. Como deu para que fosse, assim deu para que a vida fosse nele mesmo, de modo que não necessitasse de vida de outra parte; mas ele mesmo fosse a plenitude da vida de que viveriam os outros que creem, enquanto vivessem. Que diferença há? Que aquele deu, este recebeu.
+
+@trecho Crisóstomo | hom. 38
+Vês a indissemelhança, mostrando a diferença em uma só coisa, em ser este Pai, aquele, porém, Filho.
+
+@trecho Hilário | Sobre os Sínodos (cerca do princípio, no lugar citado)
+Distingue-se, com efeito, a pessoa de quem recebe e de quem dá: não se pode, com efeito, entender que o mesmo e um só tenha recebido de si quem deu: porque um é vivente para si, outro professa viver por um autor.
+
+@secao 7 | Vulgata Jo 5,27-29 | atual Jo 5,27-29 | Parma p. 314 (Evangelho), p. 322–323 (comentário)
+
+@evangelho
+E deu-lhe poder de fazer juízo, porque é Filho do homem. Não vos admireis disto: porque vem a hora em que todos os que estão nos sepulcros ouvirão a voz do Filho de Deus, e sairão os que fizeram o bem, para a ressurreição da vida; os que, porém, fizeram o mal, para a ressurreição do juízo.
+
+@trecho Teofilato
+Não só o Pai deu ao Filho que vivifique, mas também que faça juízo: por isso diz: E deu-lhe poder de fazer juízo.
+
+@trecho Crisóstomo | hom. 38
+Por que motivo, porém, se volta continuamente em torno disto o juízo, digo, a ressurreição e a vida? Porque estas são, mais que todas, as coisas que podem levar à fé até o ouvinte difícil. Quem, com efeito, está persuadido de que ressurgirá, e dará ao Filho as culpas do que cometeu; ainda que não veja mais nada, recebendo este sinal correrá, fazendo-se um juiz benigno. Segue-se: Porque é Filho do homem, não vos admireis disto. Paulo de Samosata, certamente, não o diz assim; mas assim: Deu-lhe poder de fazer juízo, porque é Filho do homem. Mas isto assim dito não tem nenhuma conveniência: não recebeu, com efeito, o juízo porque é homem: pois quem impede que todos os homens sejam juízes? Mas porque é Filho do Deus inefável, por isso é também juiz. Assim, pois, deve-se ler: Porque é Filho do homem, não vos admireis disto: como parecia, com efeito, obstar aos ouvintes às coisas que se diziam: porque julgavam que Cristo nada mais era que um puro homem; as coisas, porém, que se diziam eram maiores do que segundo o homem, e até do que segundo o Anjo; e eram só de Deus: por isso, dissolvendo esta opinião, disse: Não vos admireis de que seja Filho do homem: e acrescenta a causa por que não se há de admirar, dizendo: Porque vem a hora em que todos os que estão nos sepulcros ouvirão a voz do Filho de Deus. E por que não disse: Não vos admireis, porque é Filho do homem: pois também ele mesmo é Filho de Deus? Se pôs a ressurreição, dizendo como que uma obra que era própria de Deus, dá aos ouvintes de daí concluir o resto, que era Deus, e Filho de Deus. Pois os que ligam argumentos, quando, pondo as partes, demonstraram nobremente o que se busca, muitas vezes não induzem eles mesmos a conclusão, mas, tornando mais clara a vitória, deixam que aquele que contradiz profira por eles a sentença. Assim, pois, lembrando acima a ressurreição de Lázaro, calou sobre o juízo: não ressuscitou, com efeito, Lázaro por causa do juízo: introduzindo, porém, a ressurreição universal, pôs o juízo: por isso se segue: E sairão os que fizeram o bem, para a ressurreição da vida; os que, porém, fizeram o mal, para a ressurreição do juízo. Porque, com efeito, tinha dito acima: Quem ouve o meu discurso e crê naquele que me enviou, não vem a juízo: para que ninguém julgue que o crer basta para a salvação, acrescentou estas coisas também sobre a vida, ao dizer: E os que fizeram o bem.... e os que fizeram o mal.
+
+@trecho Agostinho | tratado 22 sobre João
+Ou de outro modo. Enquanto o Verbo estava no princípio junto de Deus, deu-lhe ter a vida em si mesmo; mas porque o Verbo se fez carne da Virgem Maria, feito homem é Filho do homem; e porque é Filho do homem, recebeu poder de fazer juízo, que será no fim do século e ali será a ressurreição dos corpos dos mortos. As almas, pois, Deus ressuscita por meio de Cristo Filho de Deus, os corpos ressuscita por meio do mesmo Filho do homem: por isso se acrescenta: Porque é Filho do homem pois enquanto é Filho de Deus, sempre teve.
+
+@trecho Agostinho | Sobre as palavras do Senhor (serm. 64)
+Para o juízo, com efeito, virá a forma de homem; julgará aquela forma que foi julgada: sentará como juiz o que estava de pé sob o juiz, condenará os réus aquele que foi feito réu falso. Era justo, com efeito, que os que haviam de ser julgados vissem o juiz: os que haviam de ser julgados eram, porém, bons e maus: restava que no juízo a forma de servo fosse mostrada aos bons e aos maus, a forma de Deus fosse reservada só aos bons. “Bem-aventurados, com efeito, os limpos de coração, porque eles verão a Deus:” Mt 5.
+
+@trecho Agostinho | tratado 22 sobre João
+Todos, porém, os que instituíram a seita de alguma religião, ainda que falsa, não puderam negar a ressurreição das mentes; mas muitos negaram a ressurreição da carne; e, se tu não a disseres, Senhor Jesus, que oporemos aos contraditores? Para mostrá-la acrescenta: Não vos admireis disto, a saber, que deu poder ao Filho do homem de fazer juízo, porque vem a hora.
+
+@trecho Agostinho | Sobre as palavras do Senhor (serm. 64)
+Aqui não acrescenta, E agora é, porque esta hora será no fim do século. Não vos admireis, digo, porque disse: Convém que os homens sejam julgados por um homem; mas quais homens? Não só os que achar vivos: por isso se segue: Porque vem a hora em que todos os que estão nos sepulcros.
+
+@trecho Agostinho | sobre João (tratado 22)
+Que há mais evidente? Os corpos estão nos sepulcros, não as almas. Acima também, quando dizia, Vem a hora, e acrescentava, E agora é, acrescentou, Em que os mortos ouvirão a voz do Filho de Deus. Não disse, Todos os mortos: quis, com efeito, que se entendessem os mortos iníquos; mas nem todos os iníquos obedecem ao Evangelho; no fim, porém, todos os que estão nos sepulcros ouvirão a sua voz, e sairão. Não quis dizer, E viverão, o que disse acima, onde quis que se entendesse a vida eterna e bem-aventurada, que não terão todos os que saírem dos sepulcros. Recebeste certamente o poder de julgar, porque és Filho do homem. Ressurgirão os corpos: dize algo do próprio juízo, e ouvi isto: Os que fizeram o bem, para a ressurreição da vida, a saber, viver com os Anjos de Deus; os que agiram mal, para a ressurreição do juízo. Aqui pôs o juízo no lugar da pena.
