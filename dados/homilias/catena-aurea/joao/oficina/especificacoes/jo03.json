@@ -1,0 +1,172 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 trecho 3",
+   "latim": "alibi (infra 12)",
+   "traducao": "em outro lugar (abaixo em 12)",
+   "nota": "Sinal de fonte «infra 12» traduzido no lugar: «abaixo em 12»; o número é o da edição, não conferido. Vivès traz «infra xi_» (a leitura do número é incerta no OCR do Vivès); Arquivo e Tesseract não foram achados nesta frase. Não conferi na imagem."
+  },
+  {
+   "bloco": "secao 1 trecho 4",
+   "latim": "«Fuistis aliquando tenebrae, nunc autem lux in Domino.»",
+   "traducao": "“Fostes outrora trevas, mas agora luz no Senhor.”",
+   "nota": "Aspas «» do latim → “” na mesma posição; «aliquando» → «outrora»; «ad Ephes. 5» → «Ef 5» (forma brasileira; não conferido contra a Bíblia)."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "latim": "ut perfectae Deum verum crederet",
+   "traducao": "que cresse perfeitamente em Deus verdadeiro",
+   "nota": "«perfectae» não tem função na frase (seria genitivo ou dativo feminino sem substantivo); li o advérbio «perfecte». O Vivès traz «perfecte» neste lugar; o Arquivo e o Tesseract não foram achados nesta frase. Não conferi na imagem; vai para G."
+  },
+  {
+   "bloco": "secao 2 trecho 1",
+   "latim": "Dicit ad cum Nicodemus",
+   "traducao": "Diz-lhe Nicodemos",
+   "nota": "«cum» → «eum» (tabela D5, l305:826:1478): «Dicit ad eum Nicodemus», como no Evangelho da própria seção; traduzi «Diz-lhe Nicodemos»."
+  },
+  {
+   "bloco": "secao 2 trecho 6",
+   "latim": "aqua enim. quae visibilis est",
+   "traducao": "a água, com efeito, que é visível",
+   "nota": "Parma imprime «enim.» antes de relativo; a tabela D5 (l305:1879:331) lê «enim,»; traduzi com vírgula antes de «que» (relativa explicativa, vírgula necessária)."
+  },
+  {
+   "bloco": "secao 2 trecho 6",
+   "latim": "Si propter hereditatem patris hominis temporalem nascitur aliquis ex visceribus matris carnalis; et propter hereditatem Patris Dei sempiternam nascatur ex visceribus Ecclesiae.",
+   "traducao": "Se por causa da herança temporal do pai homem alguém nasce das entranhas de uma mãe carnal; e por causa da herança eterna do Pai Deus nasça das entranhas da Igreja.",
+   "nota": "Frase sem oração principal: «Si ... nascitur ... ; et ... nascatur» (indicativo e depois subjuntivo, sem apódose). Traduzi cada verbo no seu modo, sem completar a oração. O Vivès e o Tesseract trazem a mesma forma («nascatur»); o Tesseract lê «patris hominis lemporalem». Não conferi na imagem. Vai para G."
+  },
+  {
+   "bloco": "secao 2 trecho 8",
+   "latim": "nisi impedimento prohibente peccati",
+   "traducao": "senão por proibi-la o impedimento do pecado",
+   "nota": "Ablativo absoluto («impedimento prohibente») com «peccati» genitivo de «impedimento»: «por proibi-la o impedimento do pecado». O pronome «-la» retoma «imago Dei», sem palavra nova."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "latim": "secreta mysteria",
+   "traducao": "segredos e mistérios",
+   "nota": "«secreta» pode ser adjetivo («mistérios secretos») ou substantivo neutro plural («segredos»); sem «et» no latim, li «secreta» como substantivo coordenado a «mysteria» por causa do «tanta» no plural; vai para G; alternativa «mistérios secretos»."
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "latim": "Spiritus ubi vult spirat",
+   "traducao": "O Espírito sopra onde quer",
+   "nota": "No Evangelho Parma imprime «Spiritus» com maiúscula e em «ex spiritu» com minúscula; segui a caixa de Parma. Em Crisóstomo o «spiritus» do vento é minúsculo."
+  },
+  {
+   "bloco": "secao 2 trecho 8",
+   "latim": "lib. 1 de Bapt. par. (cap. 30).",
+   "traducao": "liv. 1 Sobre o batismo, par. (cap. 30)",
+   "nota": "«lib. 1» → «liv. 1»; «de Bapt.» → «Sobre o batismo»; «par.» ficou como a edição dá (não sei se é «parvulorum»); sem forma na tabela. Vai para G."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "latim": "Habet quidem commune: nam qui primus homo factus est, et quae de costa facta est mulier, et quae steriles genuerunt, et quae per aquam miracula perfecta sunt",
+   "traducao": "Tem, sim, algo de comum: pois o que foi feito primeiro homem, e a que foi feita da costela, a mulher, e as que as estéreis geraram, e os milagres que se realizaram pela água",
+   "nota": "Frase sem verbo principal no latim (os sujeitos «qui ... homo», «quae ... mulier», «quae ... genuerunt», «quae ... miracula» ficam em suspenso até «haec omnia ... personabant»); «quae steriles genuerunt» → «as que as estéreis geraram» (relativo objeto, «steriles» sujeito). Traduzi sem completar. Não conferi na imagem."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "latim": "Naaman",
+   "traducao": "Naamã",
+   "nota": "Nome próprio fora dos precedentes de jo01; forma portuguesa corrente («Naamã»). Alternativa: «Naaman»."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "latim": "«Renovabitur ut aquilae juventus tua;»",
+   "traducao": "“Renovar-se-á como a da águia a tua juventude;”",
+   "nota": "Aspas do latim → “”; Sl 102,5 (Vulgata); «ut aquilae» → «como a da águia» (a juventude, elíptico) ; a referência é «Psal. 102» → «Sl 102». Não conferido."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "latim": "«Beati quorum remissae sunt iniquitates.»",
+   "traducao": "“Bem-aventurados aqueles cujas iniquidades foram perdoadas.”",
+   "nota": "Aspas do latim → “”; «Psal. 31» → «Sl 31»; «quorum» relativo, genitivo ligado a «iniquitates»: «cujas iniquidades». Não conferido."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "latim": "Spiritus sanctus ab utroque indivisibilis procedat",
+   "traducao": "o Espírito Santo procede indivisível de ambos",
+   "nota": "O trecho de Haimo termina sem ponto final em Parma; o verbo é «procedat» (subjuntivo, sem o «ut» que o governaria, depois de «ostendens qualiter»): «procede». Parma não põe ponto; deixei sem ponto, como a edição dá. Não conferi na imagem; vai para G."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "latim": "Ego et illi qui modo Spiritu sunt renati, intelligimus illud quod loquitur",
+   "traducao": "Eu e aqueles que agora renasceram do Espírito, entendemos aquilo que se diz",
+   "nota": "«loquitur» é depoente e a frase «illud quod loquitur» tem sujeito indeterminado na terceira pessoa («aquilo que se diz»); alternativa: «aquilo que ele diz». O verbo em singular depois de «intelligimus» (plural) é como a edição dá."
+  },
+  {
+   "bloco": "secao 3 trecho 8",
+   "latim": "cum ad aliquos locuti fuerimus et non persuaserimus, non tristari neque irasci",
+   "traducao": "quando tivermos falado a alguns e não os tivermos persuadido, não nos entristeçamos nem nos irritemos",
+   "nota": "Os dois infinitivos «tristari» e «irasci» dependem de «erudit nos» (ensina-nos a não...); traduzi como exortação: «não nos entristeçamos nem nos irritemos»; os verbos depoentes «locuti fuerimus» → «tivermos falado». Alternativa: «ensina-nos a não nos entristecer nem irar-nos»."
+  },
+  {
+   "bloco": "secao 4 trecho 1",
+   "latim": "respondet quod alii credant, si illi non credunt ad illud quod interrogatus est",
+   "traducao": "responde que outros creem, se estes não creem, àquilo que foi interrogado",
+   "nota": "«credant» subjuntivo na oração dependente de «respondet quod»; «alii ... illi» → «outros ... estes»; «ad illud quod interrogatus est» → «àquilo que foi interrogado»: o complemento de «credant». Frase dura; traduzi à letra e vai para G."
+  },
+  {
+   "bloco": "secao 4 trecho 7",
+   "latim": "nudus de mente ad convallia descendat",
+   "traducao": "desnudo descer do monte aos vales",
+   "nota": "«mente» → «monte» (tabela D5, l307:845:3869): «de monte», e o «eumdem montem» da frase seguinte o confirma."
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "latim": "quae non ex infinitatis suae virtute in regionem definiti corporis coarctavit Verbi Dei potestatem",
+   "traducao": "a qual não coarctou, pela virtude da sua infinidade, o poder do Verbo de Deus na região de um corpo definido",
+   "nota": "«quae» é relativo de «potestas» (do «potestas naturae»), sujeito de «coarctavit»; «Verbi Dei potestatem» objeto; «coarctavit» → «coarctou» (do latim; alternativa «restringiu»). «virtus» aqui é «virtude» no sentido de força."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "conversabatur in caeli, Deus caeli et terrae",
+   "traducao": "conversava nos céus",
+   "nota": "«in caeli» → «in caelis» (tabela D5, l307:2071:1366): «conversava nos céus», como na citação de Fl 3,20 («in caelis est»)."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "«Nostra conversatio in caelis est.»",
+   "traducao": "“A nossa conversação está nos céus.”",
+   "nota": "Aspas do latim → “”; «conversatio» → «conversação» (Vulgata portuguesa); «Philipp. 3» → «Fl 3». Não conferido contra a Bíblia."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l305:1879:331",
+   "bloco": "secao 2 trecho 6",
+   "parma": "enim.",
+   "le": "enim,",
+   "traducao": "a água, com efeito, que é visível",
+   "nota": "Parma imprime «enim.»; leitura «enim,» (relativa explicativa)."
+  },
+  {
+   "chave": "l305:826:1478",
+   "bloco": "secao 2 trecho 1",
+   "parma": "cum",
+   "le": "eum",
+   "traducao": "Diz-lhe Nicodemos: Como pode o homem nascer, sendo velho? Acaso pode entrar",
+   "nota": "«cum» → «eum»: «Dicit ad eum Nicodemus»."
+  },
+  {
+   "chave": "l307:2071:1366",
+   "bloco": "secao 4 trecho 9",
+   "parma": "caeli,",
+   "le": "in caelis",
+   "traducao": "conversava nos céus",
+   "nota": "«in caeli» → «in caelis»."
+  },
+  {
+   "chave": "l307:845:3869",
+   "bloco": "secao 4 trecho 7",
+   "parma": "mente",
+   "le": "monte",
+   "traducao": "do monte aos vales",
+   "nota": "«mente» → «monte»."
+  }
+ ],
+ "exames": {}
+}

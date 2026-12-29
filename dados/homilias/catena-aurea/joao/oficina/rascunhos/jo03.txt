@@ -1,0 +1,164 @@
+@capitulo 3 | Parma p. 292–301
+@lingua pt-BR
+@original latim/jo03.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 2, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo03.json
+@parcial secoes 1-4
+
+@secao 1 | Vulgata Jo 3,1-3 | atual Jo 3,1-3 | Parma p. 292 (Evangelho), p. 292–293 (comentário)
+
+@evangelho
+Havia, porém, um homem dentre os fariseus, de nome Nicodemos, príncipe dos judeus. Este veio a Jesus de noite, e lhe disse: Rabi, sabemos que vieste de Deus como mestre: ninguém, com efeito, pode fazer estes sinais que tu fazes, se Deus não estiver com ele. Respondeu Jesus, e lhe disse: Em verdade, em verdade te digo: se alguém não tiver renascido de novo, não pode ver o reino de Deus.
+
+@trecho Agostinho | tratado 11
+Acima tinha dito que, quando estava em Jerusalém.... muitos creram no seu nome, vendo os sinais e prodígios que fazia: destes, porém, era Nicodemos, do qual se diz: Havia, porém, um homem dentre os fariseus, de nome Nicodemos.
+
+@trecho Beda | hom. na invenção da santa cruz
+Mostra também o ofício da sua dignidade, quando se acrescenta, Príncipe dos judeus; depois o que fez, quando acrescentou, Este veio a Jesus de noite, desejando, isto é, aprender mais plenamente, em conversa secreta com ele, os mistérios da fé, de que, pela manifestação aberta dos sinais, já tinha recebido os rudimentos.
+
+@trecho Crisóstomo | hom. 23
+Contudo, ainda era retido pela fraqueza judaica: por isso também veio de noite, temendo fazê-lo de dia: por isso também o evangelista diz em outro lugar (abaixo em 12): Que dos príncipes muitos creram nele; mas por causa dos judeus não confessavam, para não serem expulsos da sinagoga.
+
+@trecho Agostinho | tratado 11
+Também Nicodemos era daquele número dos que creram, mas ainda não renasceram: por isso tem a ver com o assunto que veio de noite. Os renascidos, porém, da água e do Espírito Santo, ouvem do Apóstolo, Ef 5: “Fostes outrora trevas, mas agora luz no Senhor.”
+
+@trecho Haimo | hom. na oitava de Pentecostes
+Ou então, diz-se belamente que veio de noite, porque, obscurecido pelas trevas da ignorância, ainda não tinha chegado a tão grande luz que cresse perfeitamente em Deus verdadeiro: a noite, com efeito, na sagrada eloquência, se põe pela ignorância: por isso se acrescenta: E lhe disse: Rabi, sabemos que vieste de Deus como mestre. O que, porém, em hebraico é Rabi, em latim se diz mestre. Chama-o, pois, mestre, e cala Deus: porque o cria enviado por Deus, mas contudo, como foi dito, não reconhecia Deus.
+
+@trecho Agostinho | tratado 11
+De onde, porém, este tinha crido, fica claro por aquilo que acrescenta: Ninguém, com efeito, pode fazer estes sinais que tu fazes, se Deus não estiver com ele. Assim, pois, Nicodemos era daqueles muitos que tinham crido no seu nome, vendo os sinais que fazia.
+
+@trecho Crisóstomo | hom. 23 sobre João
+Mas, contudo, nem pelos sinais julgava dele algo grande; mas, tendo ainda sobre ele uma mente humana, fala dele como de um profeta, dizendo-o enviado para operar, e necessitado de auxílio alheio para fazer estas coisas que fazia; ao passo que o Pai o gerou perfeito, e suficiente a si mesmo, e sem nada de imperfeito. Porque, porém, o esforço de Cristo era, por ora, não tanto revelar a sua dignidade quanto persuadir de que nada fazia em oposição ao Pai: por isso parece falar muitas vezes humildemente nas palavras, mas nas obras opera todas as coisas com poder. E por isso também a Nicodemos, agora, claramente nada de elevado diz de si mesmo; ocultamente, porém, o reconduz da opinião humilde, ensinando que ele é suficiente a si mesmo na operação dos milagres: por isso se acrescenta: Respondeu Jesus, e lhe disse: Em verdade, em verdade te digo, se alguém não tiver renascido de novo, não pode ver o reino de Deus.
+
+@trecho Agostinho | como acima
+Estes são, pois, aqueles a quem Jesus se confia: os que tiverem nascido de novo, que não vêm a Jesus de noite, como Nicodemos: tais, com efeito, já também professam. Diz, pois: Se alguém não tiver renascido de novo, não pode ver o reino de Deus, como se dissesse: Porque ainda não nasceste de novo, isto é, de Deus, por geração espiritual: o conhecimento que tens de mim não é espiritual, mas animal e humano. Eu, porém, digo-te que, quer tu quer outro qualquer, se não tiver nascido de novo de Deus, não poderá apreender a glória que está em torno de mim; mas estará fora do reino: pois a geração que se faz pelo batismo confere a iluminação da alma.
+
+@trecho Crisóstomo | hom. 23
+Ou então, a letra é esta. Em verdade, em verdade te digo, se alguém não tiver renascido etc., isto é, se tu não tiveres nascido de cima, e tiveres recebido em algum lugar a certeza das doutrinas, erras fora, e estás longe do reino dos céus; mostrando e indicando aqui a si mesmo, que não é só isto o que se vê; mas são precisos outros olhos para o ver. Isto, porém, que diz, De cima, uns, de fato, isto é, do céu, o expõem; outros, porém, desde o princípio. Os judeus, pois, se tivessem ouvido isto, ter-se-iam retirado, decerto, zombando; este, porém, mostra também nisto o amor do discípulo, em que continua a interrogar a Cristo.
+
+@secao 2 | Vulgata Jo 3,4-8 | atual Jo 3,4-8 | Parma p. 292 (Evangelho), p. 293–294 (comentário)
+
+@evangelho
+Diz-lhe Nicodemos: Como pode o homem nascer, sendo velho? Acaso pode entrar outra vez no ventre de sua mãe, e renascer? Respondeu Jesus: Em verdade, em verdade te digo: se alguém não tiver renascido da água e do Espírito Santo, não pode entrar no reino de Deus. O que nasceu da carne, é carne; e o que nasceu do espírito, é espírito. Não te admires, porque te disse: Importa que vós nasçais de novo. O Espírito sopra onde quer, e ouves a sua voz; mas não sabes de onde vem nem para onde vai: assim é todo aquele que nasceu do Espírito
+
+@trecho Crisóstomo | hom. 23
+Nicodemos, vindo a Jesus como a um homem, ouvindo coisas maiores do que de um homem, é erguido à altura das coisas que se dizem: sem de fato decair da fé; mas apresenta esta impossibilidade, para provocar uma doutrina mais aberta. Duas coisas, porém, eram as que admirava: isto é, tal nascimento e o reino: pois não eram coisas ouvidas entre os judeus. Mas por ora insiste na primeira, e no que sobretudo lhe abalava a mente: por isso se diz: Diz-lhe Nicodemos: Como pode o homem nascer, sendo velho? Acaso pode entrar outra vez no ventre de sua mãe, e renascer?
+
+@trecho Beda | sobre: Como pode o homem nascer?
+Assim parecem soar estas palavras, como se um menino pudesse entrar outra vez no ventre da mãe e renascer. Mas deve-se saber que ele mesmo era velho; e por isso apresentou um exemplo tirado de si: como se dissesse: Eu sou velho e busco a minha salvação: como posso entrar no ventre da mãe e renascer?
+
+@trecho Crisóstomo | hom. 5
+Chamas-lhe Rabi, e dizes que veio de Deus; e não acolhes o que se diz, mas falas ao mestre uma expressão que induz muita perturbação: isto, com efeito, a saber, perguntar como, é próprio dos que não creem firmemente, e muitos, perguntando assim, caíram da fé; uns dizendo, Como Deus se encarnou?, outros, como permaneceu impassível? Por isso também aqui, por ansiedade, indaga o modo. Mas quando alguém, com pensamentos próprios, subverte as coisas espirituais, diz coisas risíveis.
+
+@trecho Agostinho | tratado 11
+O Espírito, com efeito, fala, e aquele saboreia a carne: este não conhecia senão um nascimento, a saber, de Adão e Eva; e de Deus e da Igreja ainda não o conhecia. Contudo, entende tu o nascimento do espírito como Nicodemos entendeu o nascimento da carne: assim como, com efeito, o útero não pode ser repetido, assim também o batismo.
+
+@trecho Crisóstomo | hom. 24
+A Nicodemos, porém, que decai ao nascimento que há aqui, Cristo revela mais manifestamente o modo do nascimento espiritual; por isso se segue: Respondeu Jesus: Em verdade, em verdade te digo: se alguém não tiver renascido da água e do Espírito Santo, não pode entrar no reino de Deus.
+
+@trecho Agostinho | tratado 11
+Como se dissesse: Tu entendes a geração carnal; mas é preciso que o homem nasça da água e do Espírito, por causa do reino de Deus. Se por causa da herança temporal do pai homem alguém nasce das entranhas de uma mãe carnal; e por causa da herança eterna do Pai Deus nasça das entranhas da Igreja. Como, porém, o homem consiste de duas coisas, isto é, de corpo e alma, tem também um modo duplo de geração desta espécie; a água, com efeito, que é visível, entende-se para a purificação do corpo; o Espírito, porém, concorrendo invisivelmente, é indicado para a purificação da alma invisível.
+
+@trecho Crisóstomo | hom. 24
+Se, porém, alguém pergunta: Como o homem nasce da água? pergunto eu também: Como nasceu Adão da terra? Assim como, com efeito, no princípio o elemento terra estava sujeito, mas toda a obra era do que modelava; assim também agora está sujeito o elemento água, mas tudo é do espírito da graça. Então deu o paraíso para morada; agora, porém, abriu-nos o céu. Mas qual é a necessidade da água para os que recebem o Espírito Santo? Realizam-se nela, com efeito, os símbolos divinos: sepultura e mortificação, ressurreição e vida. Como, com efeito, num sepulcro, mergulhando nós as cabeças na água, o homem velho é sepultado, e submerso fica oculto embaixo, depois o novo sobe de novo. Isto também se faz para que aprendas que o poder do Pai e do Filho e do Espírito Santo tudo completa, e que Cristo esperou três dias para ressurgir. (hom. 25). O que, pois, é o útero para o feto, isto é a água para o fiel: na água, com efeito, é modelado e configurado. Mas o que é modelado no útero precisa de tempo: o que, porém, na água, não assim, mas num só momento tudo está feito. Tal, com efeito, é a natureza dos corpos que adquirem a perfeição com o tempo; nas coisas espirituais, porém, não é assim; porque as coisas que se fazem se constituem perfeitas desde o princípio. Desde que, pois, o Senhor subiu do Jordão, a água restitui já não répteis de almas viventes, mas almas espirituais e racionais.
+
+@trecho Agostinho | liv. 1 Sobre o batismo, par. (cap. 30)
+Mas porque não disse: Se alguém não tiver renascido da água e do Espírito, não terá a salvação, ou a vida eterna; mas: não entrará no reino de Deus; a isto, dizem alguns, as crianças devem ser batizadas, para que estejam com Cristo no reino de Deus, onde não estarão, se não tiverem sido batizadas; embora também, se as crianças morrerem sem batismo, hajam de ter a salvação e a vida eterna, porque não estão atadas por nenhum vínculo de pecado. Mas por que nasceria de novo, senão para ser renovado da velhice? Ou por que a imagem de Deus não entra no reino de Deus senão por proibi-la o impedimento do pecado?
+
+@trecho Haimo | hom. na oitava de Pentecostes
+A Nicodemos, que não podia captar segredos e mistérios tais e tão grandes, deu o Senhor uma semelhança tirada do nascimento carnal, dizendo: O que nasceu da carne, é carne; e o que nasceu do espírito, é espírito: assim como, com efeito, a carne gera a carne, assim também o espírito dá à luz o espírito.
+
+@trecho Crisóstomo | hom. 25 sobre João
+Não indagues, pois, nada das coisas sensíveis, nem julgues que o Espírito gera a carne: a carne do Senhor, com efeito, foi gerada não só do Espírito, mas também da carne. O que, porém, nasceu do espírito, é espiritual. Por nascimento, com efeito, não diz aqui o que é segundo a substância, mas o que é segundo a honra e a graça. Se, pois, também o Filho de Deus nasceu assim, que terá a mais que todos os que assim nasceram? Será achado também menor que o Espírito, sendo o Espírito a graça do nascimento dele. E como estas coisas diferem das doutrinas judaicas? Vê também a dignidade do Espírito Santo: parece, com efeito, fazer obra de Deus. Acima, com efeito, no cap. 1, disse que nasceram de Deus; aqui, porém, que o espírito os gera. Cristo, porém, dizendo que o que nasceu do espírito é espírito; como o viu perturbado de novo, conduz o discurso a um exemplo sensível, dizendo: Não te admires porque te disse: Importa que vós nasçais de novo. Dizendo, com efeito, Não te admires, mostra a perturbação do ânimo dele. Põe, porém, um exemplo que não tem nenhuma comunhão com a grossura dos corpos, nem chega à natureza dos incorpóreos, que é o transporte do vento, dizendo: O Espírito sopra onde quer, e ouves a sua voz; mas não sabes de onde vem nem para onde vai. Assim é todo aquele que nasceu do espírito. O que diz é isto. Se ninguém detém o vento, mas é levado para onde quer: muito mais a ação do espírito não poderão detê-la as leis da natureza, nem o termo do nascimento corporal, nem outra coisa dessas. Que se tenha dito aqui do vento, manifesta-o aquilo que diz, Ouves a sua voz, isto é, o som do choque: não diria, com efeito, isto falando a um infiel e ignorante da ação do espírito. Diz, porém, Sopra onde quer, não como se o vento tivesse uma certa escolha, mas o movimento que vem da natureza, que não é impedido, e se faz com poder. E não sabes de onde vem nem para onde vai; isto é, se deste espírito, cujo sentido recebes pelo ouvido e pelo tato, não sabes interpretar o caminho, como examinas a operação do divino Espírito? Por isso acrescenta: Assim é todo aquele que nasceu do Espírito.
+
+@trecho Agostinho | tratado 12
+Mas quem de nós não vê, por exemplo, o vento sul indo do meio-dia ao norte, ou outro vento vindo do oriente e do ocidente? Como, pois, não sabemos de onde vem ou para onde vai?
+
+@trecho Beda
+O Espírito Santo é, pois, aquele que sopra onde quer, porque ele tem em seu poder de quem ilumine o coração com a graça da sua visita. E ouves a sua voz, quando, estando tu presente, fala aquele que está cheio do Espírito Santo.
+
+@trecho Agostinho | tratado 12
+Soa o Salmo, soa o Evangelho, soa o discurso divino, a voz é do espírito. Diz, pois, isto, porque pela palavra e pelo mistério está presente invisivelmente o Espírito Santo, para que nasçamos.
+
+@trecho Alcuíno
+Portanto, não sabes de onde vem nem para onde vai: porque, ainda que o Espírito, estando tu presente, tenha enchido a alguém por uma hora, não se pode ver como entrou nele, ou como saiu; porque a natureza é invisível.
+
+@trecho Haimo | hom. na oitava de Pentecostes
+Ou: não sabes de onde vem: porque ignoras como introduz na fé os que creem: ou para onde vai, porque não sabes como conduz os fiéis à esperança: e assim é todo aquele que nasceu do Espírito; como se dissesse: O Espírito Santo é espírito invisível; assim também quem quer que nasça do Espírito, nasce invisivelmente.
+
+@trecho Agostinho | no lugar citado
+Ou de outro modo. Também se tu nasceres do Espírito, serás tal que aquele que ainda não nasceu do Espírito ignorará de onde vens ou para onde vás: isto, com efeito, acrescentou: Assim é todo aquele que nasceu do Espírito.
+
+@trecho Teofilato | sobre: O Espírito sopra onde quer
+Confunda-se, pois, Macedônio, impugnador do Espírito, que afirmou ser servo o Espírito Santo: o Espírito Santo, com efeito, por poder próprio opera tanto onde quer como do modo que quer.
+
+@secao 3 | Vulgata Jo 3,9-12 | atual Jo 3,9-12 | Parma p. 292 (Evangelho), p. 294–295 (comentário)
+
+@evangelho
+Respondeu Nicodemos, e lhe disse: Como podem fazer-se estas coisas? Respondeu Jesus, e lhe disse: Tu és mestre em Israel, e ignoras estas coisas? Em verdade, em verdade te digo, que o que sabemos falamos, e o que vimos testemunhamos; e não aceitais o nosso testemunho. Se vos disse coisas terrenas, e não credes; como crereis, se vos disser as celestes?
+
+@trecho Haimo | mesma hom.
+Nicodemos não consegue captar os mistérios da majestade divina que ouvia do Senhor: e por isso, buscando a razão, sem negar o fato, não com o desejo de quem reprova, mas com o afeto de quem aprende, interroga o Senhor: por isso se diz: Respondeu Nicodemos, e lhe disse: Como podem fazer-se estas coisas?
+
+@trecho Crisóstomo | hom. 25
+Porque, pois, ainda permanece na vileza judaica, e, dito a ele um exemplo tão manifesto, ainda interroga; de resto Cristo lhe fala mais asperamente: por isso se segue: Respondeu, e lhe disse: Tu és mestre em Israel, e ignoras estas coisas?
+
+@trecho Agostinho | tratado 12
+Que pensamos? Que o Senhor quis insultar, por assim dizer, este mestre dos judeus? Queria, sim, que ele nascesse do Espírito: ninguém, porém, nasce do Espírito se não for humilde, porque a própria humildade nos faz nascer do Espírito. Ele, porém, estava inchado de magistério, e parecia-lhe ser de alguma importância, porque era doutor dos judeus. Depõe, pois, o Senhor a sua soberba, para que possa nascer do Espírito.
+
+@trecho Crisóstomo | hom. 25
+Contudo, de modo algum acusa a malícia do varão, mas só a insensatez e a rudeza. Mas dirá alguém: Que tem de comum este nascimento, de que, a saber, Cristo falou, com as doutrinas judaicas? Tem, sim, algo de comum: pois o que foi feito primeiro homem, e a que foi feita da costela, a mulher, e as que as estéreis geraram, e os milagres que se realizaram pela água: digo, porém, que Eliseu tirou da água o ferro, e que os judeus atravessaram o mar vermelho, e que Naamã, o sírio, foi purificado no Jordão: todas estas coisas soavam em figura o nascimento espiritual e a purificação que haveria nele; e as coisas que foram ditas pelos profetas mostram ocultamente este modo de nascimento; como aquilo do Sl 102: “Renovar-se-á como a da águia a tua juventude;” e do Sl 31: “Bem-aventurados aqueles cujas iniquidades foram perdoadas.” Mas também Isaac era figura deste nascimento. Lembrando, pois, estas coisas, disse: Tu és mestre em Israel, e ignoras estas coisas? De novo, porém, por outra via torna crível a ele o seu discurso, condescendendo com a fraqueza dele, quando acrescenta: Em verdade, em verdade te digo, que o que sabemos falamos, e o que vimos testemunhamos, e não aceitais o nosso testemunho. Entre nós a vista é mais certa que os outros sentidos; e se queremos fazer alguém crer, dizemos assim: porque o vimos com os nossos olhos. Por isso Cristo, falando-lhe em discurso humano, não introduz a vista sensível; mas é manifesto que fala de conhecimento certíssimo e que não se dá de outro modo. Isto, pois, isto é, o que sabemos, diz-o só de si mesmo.
+
+@trecho Haimo | hom. na oitava de Pentecostes
+Pergunta-se, porém, por que diz no plural: O que sabemos falamos. A isto se deve dizer que era o Unigênito Filho de Deus quem falava isto; mostrando como o Pai está no Filho, e o Filho no Pai, e o Espírito Santo procede indivisível de ambos
+
+@trecho Alcuíno
+Ou então, diz no plural, como se dissesse: Eu e aqueles que agora renasceram do Espírito, entendemos aquilo que se diz; e o que vimos junto do Pai em segredo, isto testemunhamos fora, no mundo; e vós, que sois carnais e soberbos, não aceitais o nosso testemunho.
+
+@trecho Teofilato
+O que de modo algum diz de Nicodemos, mas do gênero dos judeus, que até o fim permaneceram na perfídia.
+
+@trecho Crisóstomo | hom. 25 e 26
+Isto, com efeito, não é palavra de quem se perturba, mas de quem mostra mansidão. Daqui, com efeito, nos ensina que, quando tivermos falado a alguns e não os tivermos persuadido, não nos entristeçamos nem nos irritemos, mas tornemos crível o nosso discurso, não só não nos irritando, mas também não gritando: a matéria da ira, com efeito, é o grito. Jesus, porém, devendo tocar doutrinas elevadas, por causa da fraqueza dos ouvintes se detém muitas vezes; e não se demora continuamente em doutrinas dignas da sua grandeza, mas antes nas que têm condescendência: por isso aqui se acrescenta: Se vos disse coisas terrenas, e não credes; como crereis, se vos disser as celestes?
+
+@trecho Agostinho | tratado 12 sobre João
+Isto é: se não credes que posso suscitar o templo destruído por vós, como crereis que pelo Espírito Santo os homens podem ser regenerados?
+
+@trecho Crisóstomo | hom. 26
+Ou de outro modo. Se diz o batismo terreno, não te admires, porque se realiza na terra, e em comparação com aquele nascimento estupendo que é da substância do Pai, o nascimento da graça é terreno. E bem não disse: Não entendeis; mas: não credes: pois quando alguém não consegue receber algumas coisas pelo intelecto, imputa-se à demência ou à ignorância; quando, porém, alguém não recebe aquilo que só se deve receber pela fé, a acusação não é de demência, mas de infidelidade. Diziam-se, porém, estas coisas, embora não fossem cridas, porque os vindouros haviam de recebê-las.
+
+@secao 4 | Vulgata Jo 3,13-13 | atual Jo 3,13-13 | Parma p. 292 (Evangelho), p. 295 (comentário)
+
+@evangelho
+E ninguém subiu ao céu, senão aquele que desceu do céu, o Filho do homem que está no céu.
+
+@trecho Agostinho | Sobre os méritos e a remissão dos pecados, cap. 31
+Notada um pouco a imperícia daquele que se antepunha aos demais como mestre, e reprovada a incredulidade de todos os tais, responde que outros creem, se estes não creem, àquilo que foi interrogado: Como podem fazer-se estas coisas? dizendo: E ninguém subiu ao céu, senão aquele que desceu do céu, o Filho do homem que está no céu; como se dissesse: Assim se fará a geração espiritual, para que de terrenos se façam homens celestes; o que não poderão alcançar senão se se tornarem meus membros, para que suba aquele mesmo que desceu, não considerando o seu corpo, isto é, a sua Igreja, outra coisa senão ele mesmo.
+
+@trecho Gregório | 27 dos Morais (cap. 8 al. 11)
+Porque, com efeito, nós já nos fizemos um com ele; por isso só ele veio em si, só ele volta também em nós; e aquele que está sempre no céu, ao céu sobe cada dia.
+
+@trecho Agostinho | mesmo livro e capítulo
+Embora, porém, o Filho do homem tenha sido feito na terra, não julgou indigna da denominação de Filho do homem a sua divindade, pela qual, permanecendo no céu, desceu à terra, como se dignou chamar a sua carne com o nome de Filho de Deus. Pela unidade, com efeito, da pessoa, pela qual ambas as substâncias são um só Cristo, tanto o Filho de Deus andava na terra, como o mesmo Filho do homem permanecia no céu. Faz-se, pois, a fé das coisas mais críveis a partir das coisas mais incríveis que se creem. Se, com efeito, a substância divina, muito mais distante, pôde, por nossa causa, assumir assim a substância humana, de modo que se fizesse uma só pessoa; quanto mais crível é que os outros santos se façam com o homem Cristo um só Cristo, de modo que, subindo todos pela graça, suba ao céu um só, o mesmo que desceu do céu?
+
+@trecho Crisóstomo | hom. 26 sobre João
+Ou de outro modo. Porque Nicodemos tinha dito: Sabemos que vieste de Deus como mestre; para que não se julgue que é mestre à maneira de muitos dos profetas que existiam na terra, acrescenta: E ninguém subiu ao céu, senão aquele que desceu do céu. O Filho do homem que está no céu.
+
+@trecho Teofilato | neste lugar
+Quando, porém, ouves que o Filho do homem desceu do céu, não penses que a carne desceu do céu: esta, com efeito, é doutrina dos hereges, que ensinavam que Cristo tomou do céu um corpo e passou pela Virgem.
+
+@trecho Crisóstomo | mesma hom.
+Filho do homem, com efeito, não chamou aqui a carne, mas designou-se todo pela substância menor: tem ele, com efeito, o costume de chamar o todo muitas vezes pela divindade, muitas vezes pela humanidade.
+
+@trecho Beda | sobre: E ninguém subiu
+Se, com efeito, algum homem desnudo descer do monte aos vales, e, tomadas as vestes e as armas, subir ao mesmo monte, com razão se diz que subiu o mesmo que antes desceu.
+
+@trecho Hilário | 10 da Trindade (depois do início)
+Ou então, porque desceu do céu, é causa da origem do concebido do Espírito: a Maria deu origem ao corpo, ainda que para os crescimentos e o parto do corpo tenha concorrido com tudo o que é natural do seu sexo. Que, porém, é Filho do homem, é parto da carne tomada na Virgem. O que, porém, está nos céus, é o poder da natureza que permanece sempre, a qual não coarctou, pela virtude da sua infinidade, o poder do Verbo de Deus na região de um corpo definido, e, permanecendo em forma de servo, o Senhor do céu e do mundo não esteve ausente de todo o círculo, dentro e fora, do céu e do mundo. Por isso, pois, também desceu do céu, porque é Filho do homem; e está nos céus, porque o Verbo feito carne não tinha perdido o permanecer o que é o Verbo.
+
+@trecho Agostinho | tratado 12
+Admiras-te de que aqui estivesse no céu? Tais fez os seus discípulos. Ouve Paulo dizendo, Fl 3: “A nossa conversação está nos céus.” Se o homem Paulo andava na terra e conversava nos céus, o Deus do céu e da terra não podia estar no céu e na terra?
+
+@trecho Crisóstomo | mesma hom.
+Vê, porém, que o que parece muito elevado é indigno da sua grandeza: não está, com efeito, só no céu, mas em toda parte; e tudo enche. Mas ainda fala à fraqueza do ouvinte, querendo reconduzi-lo pouco a pouco.
