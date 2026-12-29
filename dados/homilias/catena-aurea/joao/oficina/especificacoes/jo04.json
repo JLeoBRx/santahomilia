@@ -1,5 +1,504 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "secao 1 trecho 13",
+   "antes": "está no alto e na profundeza",
+   "depois": "está em lugar fundo e na profundeza",
+   "motivo": "R-jo04-01 (revisor): «in alto»: em lugar fundo, oposto a «in superficie»"
+  },
+  {
+   "bloco": "secao 2 trecho 2",
+   "antes": "mas já a justificar-se",
+   "depois": "mas já a ser justificada",
+   "motivo": "R-jo04-02 (revisor): «justificandae»: passivo"
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "antes": "àquele que de Cristo recebeu a palavra",
+   "depois": "a palavra que de Cristo recebeu",
+   "motivo": "R-jo04-03 (revisor): «eum qui a Christo accepit sermonem»: «eum» vai com «sermonem»; a imagem não traz outro verbo (G-07)"
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "antes": "passar por tais observâncias",
+   "depois": "passar por cima de tais observâncias",
+   "motivo": "R-jo04-04 (revisor): «praeterire»"
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "antes": "que ninguém recebe o dom divino dos que não o procuram",
+   "depois": "que ninguém, dentre os que não o procuram, recebe o dom divino",
+   "motivo": "R-jo04-05 (revisor): «ex non quaerentibus»"
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "antes": "desejava dar ao que tinha sede o Espírito Santo",
+   "depois": "desejava dar a ela, que tinha sede, o Espírito Santo",
+   "motivo": "R-jo04-06 (revisor): «eidem sitienti»: à mulher"
+  },
+  {
+   "bloco": "secao 2 trecho 14",
+   "antes": "tens a água viva?.",
+   "depois": "tens a água viva?",
+   "motivo": "R-jo04-07 (revisor): Parma imprime «vivam ? Augustinus», sem ponto; visto na imagem de Parma ampliada; latim corrigido (D6) (G-08)"
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "antes": "e o que tens agora, não é teu varão",
+   "depois": "e este que tens, não é teu varão",
+   "motivo": "R-jo04-08 (revisor): Parma imprime «et hunc quem habes»; «agora» não está no latim"
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "antes": "E o que tens agora, não é teu varão",
+   "depois": "E este que tens, não é teu varão",
+   "motivo": "R-jo04-09 (revisor): como no bloco do Evangelho"
+  },
+  {
+   "bloco": "secao 3 trecho 8",
+   "antes": "lhe fala convenientemente os mistérios",
+   "depois": "lhe diz convenientemente os mistérios",
+   "motivo": "R-jo04-10 (revisor): regência"
+  },
+  {
+   "bloco": "secao 4 trecho 1",
+   "antes": "nem foi-se embora",
+   "depois": "nem, deixando-o, fugiu",
+   "motivo": "R-jo04-11 (revisor): «neque dimittens fugit»"
+  },
+  {
+   "bloco": "secao 4 trecho 11",
+   "antes": "O que diz vós,",
+   "depois": "O que digo, vós,",
+   "motivo": "R-jo04-12 (revisor): «dico»: fala o Verbo"
+  },
+  {
+   "bloco": "secao 4 trecho 12",
+   "antes": "mas o que há em nós mesmo, dos judeus teve princípio da oração",
+   "depois": "mas aquilo mesmo que há entre nós teve dos judeus o princípio da oração",
+   "motivo": "R-jo04-13 (revisor): construção (G-15)"
+  },
+  {
+   "bloco": "secao 4 trecho 13",
+   "antes": "mas não em pessoa dos judeus reprovados, mas de quais",
+   "depois": "mas não na pessoa dos judeus reprovados, mas na de tais quais",
+   "motivo": "R-jo04-14 (revisor): construção"
+  },
+  {
+   "bloco": "secao 4 trecho 14",
+   "antes": "Assim, pois, mais abundantemente têm, ó mulher, os judeus a vosso respeito,",
+   "depois": "Assim, pois, os judeus, ó mulher, têm mais abundantemente do que vós,",
+   "motivo": "R-jo04-15 (revisor): «vobis»: termo da comparação (G-14)"
+  },
+  {
+   "bloco": "secao 4 trecho 15",
+   "antes": "os que nem circunscrevem a Deus no lugar",
+   "depois": "os que nem circunscrevem ao lugar o culto de Deus",
+   "motivo": "R-jo04-16 (revisor): «Dei culturam»"
+  },
+  {
+   "bloco": "secao 4 trecho 16",
+   "antes": "cidade que se diz ser de Cristo, o Príncipe altíssimo",
+   "depois": "cidade que Cristo diz ser do excelso Príncipe",
+   "motivo": "R-jo04-17 (revisor): «a Christo»: por Cristo (Mt 5,35) (G-13)"
+  },
+  {
+   "bloco": "secao 4 trecho 16",
+   "antes": "alguém é atribuído ao Pai no Filho",
+   "depois": "alguém é contado ao Pai como filho",
+   "motivo": "R-jo04-18 (revisor): «in filium deputatur» (G-16)"
+  },
+  {
+   "bloco": "secao 4 trecho 16",
+   "antes": "Mas na presente cultuam",
+   "depois": "Mas no presente cultuam",
+   "motivo": "R-jo04-19 (revisor): concordância"
+  },
+  {
+   "bloco": "secao 5 trecho 2",
+   "antes": "mas ainda não reconhecia o que já ensinava",
+   "depois": "mas ainda não reconhecia aquele que já a ensinava",
+   "motivo": "R-jo04-20 (revisor): «docentem»"
+  },
+  {
+   "bloco": "secao 4 trecho 23",
+   "antes": "(diz o Sl 82)",
+   "depois": "(diz o Sl 83)",
+   "motivo": "R-jo04-21 (revisor): Parma imprime «Psal 82)»; a leitura é «83» (Sl 83,6 da Vulgata) (D5; G-12)"
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "antes": "disse Gn 59:",
+   "depois": "disse, Gn 49:",
+   "motivo": "R-jo04-22 (revisor): Parma imprime «Gen. 59»; a leitura é «49» (Gn 49,10) (D5; G-17)"
+  },
+  {
+   "bloco": "secao 6 trecho 11",
+   "antes": "liv. 85 das Questões (questão 64)",
+   "depois": "Oitenta e três questões (questão 64)",
+   "motivo": "R-jo04-23 (revisor): Parma imprime «lib. 85 Quaest.»; a leitura é «83» (D5); forma da tabela (G-18)"
+  },
+  {
+   "bloco": "secao 6 trecho 3",
+   "antes": "porque era-lhes necessário",
+   "depois": "porque lhes era necessário",
+   "motivo": "R-jo04-24 (revisor): colocação do pronome"
+  },
+  {
+   "bloco": "secao 6 trecho 4",
+   "antes": "E quase como a um certo Apóstolo, serve-se desta mulher",
+   "depois": "E quase como de um certo apóstolo se serve desta mulher",
+   "motivo": "R-jo04-25 (revisor): «utitur» + ablativo; «apóstolo» com minúscula (não é Paulo)"
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "antes": "abandona a vasilha já pudica",
+   "depois": "abandona a vasilha, já pudica",
+   "motivo": "R-jo04-26 (revisor): «já pudica» vai com a mulher"
+  },
+  {
+   "bloco": "secao 6 trecho 12",
+   "antes": "a lançar primeiro a hídria ao poço",
+   "depois": "a lançar primeiro a hídria junto ao poço",
+   "motivo": "R-jo04-27 (revisor): «ad puteum»"
+  },
+  {
+   "bloco": "secao 7 trecho 11",
+   "antes": "O que seja, porém, querer do Pai",
+   "depois": "O que seja, porém, o querer do Pai",
+   "motivo": "R-jo04-28 (revisor): artigo"
+  },
+  {
+   "bloco": "secao 7 trecho 11",
+   "antes": "Se, com efeito, alguém afirmar mais simplesmente que a obra é a ordem de quem manda;",
+   "depois": "Com efeito, alguém afirmará mais simplesmente que a obra é a ordem de quem manda;",
+   "motivo": "R-jo04-29 (revisor): «siquidem … asseret»: não é condicional"
+  },
+  {
+   "bloco": "secao 8 trecho 10",
+   "antes": "no capítulo cujo texto é Acaso não dizeis vós?",
+   "depois": "no capítulo cujo texto é: Acaso não dizeis vós?",
+   "motivo": "R-jo04-30 (revisor): forma das indicações (G-24)"
+  },
+  {
+   "bloco": "secao 8 trecho 10",
+   "antes": "a não ser que Jesus os eleve",
+   "depois": "senão elevando-os a Jesus",
+   "motivo": "R-jo04-31 (revisor): construção (G-27)"
+  },
+  {
+   "bloco": "secao 8 trecho 10",
+   "antes": "pela graça da sua invenção",
+   "depois": "em razão da sua invenção",
+   "motivo": "R-jo04-32 (revisor): «gratia» + genitivo: por causa de"
+  },
+  {
+   "bloco": "secao 8 trecho 10",
+   "antes": "quando o mesmo fim é posto por",
+   "depois": "quando o mesmo fim é reservado por",
+   "motivo": "R-jo04-33 (revisor): «reponitur»"
+  },
+  {
+   "bloco": "secao 9 trecho 4",
+   "antes": "repeliram o mestre",
+   "depois": "repeliram a mestra",
+   "motivo": "R-jo04-34 (revisor): Parma imprime «magistrum»; a leitura é «magistram» (a samaritana) (D5; G-30)"
+  },
+  {
+   "bloco": "secao 9 trecho 4",
+   "antes": "não disseram! estes,",
+   "depois": "não disseram estes,",
+   "motivo": "R-jo04-35 (revisor): Parma imprime «dixerunt hi», sem «!»; visto na imagem de Parma ampliada; latim corrigido (D6) (G-31)"
+  },
+  {
+   "bloco": "secao 9 trecho 7",
+   "antes": "não ávidos de ver algo milagroso",
+   "depois": "não eram, com efeito, ávidos de ver algo milagroso",
+   "motivo": "R-jo04-36 (revisor): «non enim avidi»"
+  },
+  {
+   "bloco": "secao 10 trecho 8",
+   "antes": "perto dos confins do mundo",
+   "depois": "perto do fim do mundo",
+   "motivo": "R-jo04-37 (revisor): «circa fines mundi»: no tempo"
+  },
+  {
+   "bloco": "secao 11 evangelho",
+   "antes": "e curasse. Seu filho:",
+   "depois": "e curasse seu filho:",
+   "motivo": "R-jo04-38 (revisor): Parma imprime «et sanaret Filium ejus:», sem ponto; visto na imagem de Parma ampliada; latim corrigido (D6) (G-35)"
+  },
+  {
+   "bloco": "secao 11 trecho 3",
+   "antes": "embora não conhecesse a sua dignidade perfeita",
+   "depois": "embora não conhecesse perfeitamente a sua dignidade",
+   "motivo": "R-jo04-39 (revisor): Parma imprime «non perfecte», advérbio; visto na imagem de Parma ampliada; latim corrigido (D6) (G-39)"
+  },
+  {
+   "bloco": "secao 11 trecho 5",
+   "antes": "o mesmo Centurião",
+   "depois": "o mesmo centurião",
+   "motivo": "R-jo04-40 (revisor): minúscula (critério de Marcos)"
+  },
+  {
+   "bloco": "secao 11 trecho 8",
+   "antes": "Creu, pois, menos naquele a quem não julgou poder dar a saúde",
+   "depois": "Creu, pois, menos naquele que não julgou poder dar a saúde",
+   "motivo": "R-jo04-41 (revisor): construção"
+  },
+  {
+   "bloco": "secao 11 trecho 10",
+   "antes": "Aqui se rebate a nossa soberba, que nos homens veneramos",
+   "depois": "Aqui se rebate a soberba de nós, que nos homens veneramos",
+   "motivo": "R-jo04-42 (revisor): o relativo retoma «nós» (G-38)"
+  },
+  {
+   "bloco": "secao 11 trecho 13",
+   "antes": "a quem criam que viesse",
+   "depois": "que criam que viria",
+   "motivo": "R-jo04-43 (revisor): construção"
+  },
+  {
+   "bloco": "secao 11 trecho 15",
+   "antes": "depois obteve a perfeição pelos servos que anunciavam",
+   "depois": "depois obteve a perfeição quando os servos anunciaram",
+   "motivo": "R-jo04-44 (revisor): ablativo absoluto"
+  },
+  {
+   "bloco": "secao 11 trecho 16",
+   "antes": "neste, o milagre, só aquela casa creu, onde se fez",
+   "depois": "diante daquele milagre só creu aquela casa onde se fez",
+   "motivo": "R-jo04-45 (revisor): construção"
+  },
+  {
+   "bloco": "secao 11 trecho 18",
+   "antes": "Aparece, porém, que, precedendo os santos, depois de despirem o manto da carne, o povo foi objeto de cuidado",
+   "depois": "Aparece, porém, que aos santos precedentes, depois de despirem o manto da carne, o povo foi objeto de cuidado",
+   "motivo": "R-jo04-46 (revisor): dativo"
+  },
+  {
+   "bloco": "secao 11 trecho 21",
+   "antes": "febrilita",
+   "depois": "febricita",
+   "motivo": "R-jo04-47 (revisor): grafia"
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "antes": "como os Apóstolos, expulsos",
+   "depois": "como os apóstolos, expulsos",
+   "motivo": "R-jo04-48 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 1 trecho 14",
+   "antes": "os Patriarcas,",
+   "depois": "os patriarcas,",
+   "motivo": "R-jo04-49 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 1 trecho 19",
+   "antes": "pelos Apóstolos foi",
+   "depois": "pelos apóstolos foi",
+   "motivo": "R-jo04-50 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 1 trecho 19",
+   "antes": "do Patriarca Israel,",
+   "depois": "do patriarca Israel,",
+   "motivo": "R-jo04-51 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 1 trecho 19",
+   "antes": "legítimo do Patriarca.",
+   "depois": "legítimo do patriarca.",
+   "motivo": "R-jo04-52 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "antes": "cuidado dos Profetas. Procuravam",
+   "depois": "cuidado dos profetas. Procuravam",
+   "motivo": "R-jo04-53 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 2 trecho 17",
+   "antes": "rebanhos do Patriarca.",
+   "depois": "rebanhos do patriarca.",
+   "motivo": "R-jo04-54 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "antes": "ao Patriarca Jacó,",
+   "depois": "ao patriarca Jacó,",
+   "motivo": "R-jo04-55 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "antes": "nem os Anjos, com",
+   "depois": "nem os anjos, com",
+   "motivo": "R-jo04-56 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 4 trecho 13",
+   "antes": "sido os Apóstolos, quais",
+   "depois": "sido os apóstolos, quais",
+   "motivo": "R-jo04-57 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 4 trecho 13",
+   "antes": "sido os Profetas, quais",
+   "depois": "sido os profetas, quais",
+   "motivo": "R-jo04-58 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 4 trecho 13",
+   "antes": "dos Apóstolos os",
+   "depois": "dos apóstolos os",
+   "motivo": "R-jo04-59 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 4 trecho 14",
+   "antes": "os Profetas muitos",
+   "depois": "os profetas muitos",
+   "motivo": "R-jo04-60 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 4 trecho 16",
+   "antes": "nem os Anjos, com",
+   "depois": "nem os anjos, com",
+   "motivo": "R-jo04-61 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 6 trecho 6",
+   "antes": "os Apóstolos chamados",
+   "depois": "os apóstolos chamados",
+   "motivo": "R-jo04-62 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 8 trecho 5",
+   "antes": "ceifa. Os Profetas, com",
+   "depois": "ceifa. Os profetas, com",
+   "motivo": "R-jo04-63 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 8 trecho 5",
+   "antes": "mas os Apóstolos: porque,",
+   "depois": "mas os apóstolos: porque,",
+   "motivo": "R-jo04-64 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 8 trecho 5",
+   "antes": "os Profetas que",
+   "depois": "os profetas que",
+   "motivo": "R-jo04-65 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 8 trecho 6",
+   "antes": "dos Apóstolos e dos Profetas; mas",
+   "depois": "dos apóstolos e dos profetas; mas",
+   "motivo": "R-jo04-66 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 8 trecho 7",
+   "antes": "os Profetas trabalharam,",
+   "depois": "os profetas trabalharam,",
+   "motivo": "R-jo04-67 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 8 trecho 8",
+   "antes": "os Profetas tinham",
+   "depois": "os profetas tinham",
+   "motivo": "R-jo04-68 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 8 trecho 8",
+   "antes": "dos Apóstolos,",
+   "depois": "dos apóstolos,",
+   "motivo": "R-jo04-69 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 8 trecho 8",
+   "antes": "enviados os Apóstolos, mas os Anjos. “Os",
+   "depois": "enviados os apóstolos, mas os anjos. “Os",
+   "motivo": "R-jo04-70 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 8 trecho 8",
+   "antes": "são os Anjos.”",
+   "depois": "são os anjos.”",
+   "motivo": "R-jo04-71 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 8 trecho 9",
+   "antes": "foi dos Profetas, a",
+   "depois": "foi dos profetas, a",
+   "motivo": "R-jo04-72 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 8 trecho 9",
+   "antes": "dos Profetas era",
+   "depois": "dos profetas era",
+   "motivo": "R-jo04-73 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 8 trecho 10",
+   "antes": "e os Profetas, que",
+   "depois": "e os profetas, que",
+   "motivo": "R-jo04-74 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 8 trecho 10",
+   "antes": "são os Apóstolos, que",
+   "depois": "são os apóstolos, que",
+   "motivo": "R-jo04-75 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 8 trecho 10",
+   "antes": "dos Profetas e",
+   "depois": "dos profetas e",
+   "motivo": "R-jo04-76 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 8 trecho 10",
+   "antes": "vieram os Apóstolos, instruídos",
+   "depois": "vieram os apóstolos, instruídos",
+   "motivo": "R-jo04-77 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 9 trecho 4",
+   "antes": "os Evangelistas não",
+   "depois": "os evangelistas não",
+   "motivo": "R-jo04-78 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 9 trecho 4",
+   "antes": "os Evangelistas são",
+   "depois": "os evangelistas são",
+   "motivo": "R-jo04-79 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 9 trecho 4",
+   "antes": "salvar os Profetas e os Anjos; mas",
+   "depois": "salvar os profetas e os anjos; mas",
+   "motivo": "R-jo04-80 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 10 trecho 5",
+   "antes": "pais dos Profetas, com",
+   "depois": "pais dos profetas, com",
+   "motivo": "R-jo04-81 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 10 trecho 5",
+   "antes": "dos Profetas não",
+   "depois": "dos profetas não",
+   "motivo": "R-jo04-82 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 10 trecho 5",
+   "antes": "santos Profetas desprezados",
+   "depois": "santos profetas desprezados",
+   "motivo": "R-jo04-83 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "secao 1 trecho 5",
@@ -88,7 +587,7 @@
   {
    "bloco": "secao 2 trecho 5",
    "latim": "Mulier ergo audiens, Da mihi bibere, valde sapienter ad formandam interrogationem eum qui a Christo accepit sermonem",
-   "traducao": "A mulher, pois, ouvindo, Dá-me de beber, muito sabiamente, para formar a pergunta, àquele que de Cristo recebeu a palavra",
+   "traducao": "A mulher, pois, ouvindo, Dá-me de beber, muito sabiamente, para formar a pergunta, a palavra que de Cristo recebeu",
    "nota": "«ad formandam interrogationem» gerundivo → «para formar a pergunta»; «sermonem» → «palavra» (fala); a frase não tem verbo principal; mantida à letra; dúvida em G."
   },
   {
@@ -100,7 +599,7 @@
   {
    "bloco": "secao 2 trecho 7",
    "latim": "quia indifferens erat de reliquo tales observantias praeterire",
-   "traducao": "porque era indiferente, quanto ao mais, passar por tais observâncias",
+   "traducao": "porque era indiferente, quanto ao mais, passar por cima de tais observâncias",
    "nota": "«de reliquo» → «quanto ao mais»."
   },
   {
@@ -244,7 +743,7 @@
   {
    "bloco": "secao 4 trecho 1",
    "latim": "Mulier autem a Christo reprehensa, non contristata est, neque dimittens fugit; sed admiratur magis, et immoratur",
-   "traducao": "A mulher, porém, repreendida por Cristo, não se entristeceu, nem foi-se embora; mas admira-se mais, e demora-se",
+   "traducao": "A mulher, porém, repreendida por Cristo, não se entristeceu, nem, deixando-o, fugiu; mas admira-se mais, e demora-se",
    "nota": "«dimittens fugit» → «foi-se embora»."
   },
   {
@@ -298,7 +797,7 @@
   {
    "bloco": "secao 4 trecho 11",
    "latim": "Quod dico vos, quantum ad vocem, Samaritani, quantum ad anagogem, qui erga Scripturas alienae sunt opinionis.",
-   "traducao": "O que diz vós, quanto à palavra, são os samaritanos, quanto à anagogia, os que são de opinião alheia quanto às Escrituras.",
+   "traducao": "O que digo, vós, quanto à palavra, são os samaritanos, quanto à anagogia, os que são de opinião alheia quanto às Escrituras.",
    "nota": "«vox» → «palavra» (voz, o termo); «anagogem» → «anagogia». A nota de Parma (2) traz outra redação (Nicolai); mantive o texto de Parma."
   },
   {
@@ -310,19 +809,19 @@
   {
    "bloco": "secao 4 trecho 12",
    "latim": "sed ipsum quod est apud nos, a Judaeis orationis principium habuit",
-   "traducao": "mas o que há em nós mesmo, dos judeus teve princípio da oração",
+   "traducao": "mas aquilo mesmo que há entre nós teve dos judeus o princípio da oração",
    "nota": "Frase obscura; «ipsum quod est apud nos» → «o que há em nós mesmo»; perguntado em G."
   },
   {
    "bloco": "secao 4 trecho 13",
    "latim": "Multum igitur dedit Judaeis, ex quorum persona dixerat: Nos adoramus quod scimus sed non ex persona Judaeorum reproborum",
-   "traducao": "Muito, pois, deu aos judeus, em cuja pessoa tinha dito: Nós adoramos o que sabemos, mas não em pessoa dos judeus reprovados",
+   "traducao": "Muito, pois, deu aos judeus, em cuja pessoa tinha dito: Nós adoramos o que sabemos, mas não na pessoa dos judeus reprovados, mas na de tais quais",
    "nota": "«ex persona» → «em pessoa de»; falta pontuação antes de «sed» no latim; mantida."
   },
   {
    "bloco": "secao 4 trecho 14",
    "latim": "Sic igitur superabundantius vobis habent Judaei, o mulier, in modo adorationis",
-   "traducao": "Assim, pois, mais abundantemente têm, ó mulher, os judeus a vosso respeito, quanto ao modo de adoração",
+   "traducao": "Assim, pois, os judeus, ó mulher, têm mais abundantemente do que vós, quanto ao modo de adoração",
    "nota": "«superabundantius vobis habent» → «mais abundantemente têm ... a vosso respeito»; perguntado em G."
   },
   {
@@ -340,7 +839,7 @@
   {
    "bloco": "secao 4 trecho 16",
    "latim": "quae civitas esse dicitur a Christo celsi Principis",
-   "traducao": "cidade que se diz ser de Cristo, o Príncipe altíssimo",
+   "traducao": "cidade que Cristo diz ser do excelso Príncipe",
    "nota": "«a Christo celsi Principis»: li «a Christo» como «de Cristo» e «celsi Principis» em aposição a Cristo; perguntado em G."
   },
   {
@@ -352,7 +851,7 @@
   {
    "bloco": "secao 4 trecho 16",
    "latim": "Cum autem haec hora evenerit, Patri aliquis in filium deputatur. Eapropter non dictum est, Adorabitis Deum, sed adorabitis Patrem.",
-   "traducao": "Quando, porém, esta hora tiver chegado, alguém é atribuído ao Pai no Filho. Por isso não foi dito, Adorareis a Deus, mas adorareis o Pai.",
+   "traducao": "Quando, porém, esta hora tiver chegado, alguém é contado ao Pai como filho. Por isso não foi dito, Adorareis a Deus, mas adorareis o Pai.",
    "nota": "«in filium» com minúscula no latim; «Filho» com maiúscula em português (Cristo); perguntado em G."
   },
   {
@@ -388,8 +887,8 @@
   {
    "bloco": "secao 4 trecho 23",
    "latim": "«Ascensiones (inquit Psal 82) in corde ejus in convalle plorationis»",
-   "traducao": "“As ascensões (diz o Sl 82) no seu coração, no vale das lágrimas”",
-   "nota": "O latim traz «Psal 82»; mantive «Sl 82». A numeração da Vulgata para este versículo é 83; registrei em G."
+   "traducao": "“As ascensões (diz o Sl 83) no seu coração, no vale das lágrimas”",
+   "nota": "O latim traz «Psal 82»; mantive «Sl 82». A numeração da Vulgata para este versículo é 83; registrei em G. Revisor (ciclo 3): erro de impressão de Parma (D5), visto na imagem de Parma ampliada pelo revisor (ciclo 3); a leitura é «83» (Sl 83,6 da Vulgata); a tradução põe «Sl 83» (R-jo04)."
   },
   {
    "bloco": "secao 5 evangelho",
@@ -412,8 +911,8 @@
   {
    "bloco": "secao 5 trecho 3",
    "latim": "Gen. 59: «Non deficiet Princeps de Juda, nec dux de femore eius, donec veniat qui mittendus est.»",
-   "traducao": "Gn 59: “Não faltará o Príncipe de Judá, nem o chefe da sua coxa, até que venha aquele que há de ser enviado.”",
-   "nota": "O latim traz «Gen. 59» (a profecia de Jacó é Gn 49,10); mantive «Gn 59» como o latim, e perguntei em G; «femore» → «coxa»; não conferido contra a Bíblia."
+   "traducao": "disse, Gn 49: “Não faltará o Príncipe de Judá, nem o chefe da sua coxa, até que venha aquele que há de ser enviado.”",
+   "nota": "O latim traz «Gen. 59» (a profecia de Jacó é Gn 49,10); mantive «Gn 59» como o latim, e perguntei em G; «femore» → «coxa»; não conferido contra a Bíblia. Revisor (ciclo 3): erro de impressão de Parma (D5), visto na imagem de Parma ampliada pelo revisor (ciclo 3); a leitura é «49» (Gn 49,10); a tradução põe «Gn 49» (R-jo04)."
   },
   {
    "bloco": "secao 5 trecho 3",
@@ -448,7 +947,7 @@
   {
    "bloco": "secao 6 trecho 7",
    "latim": "Quaecumque autem fecit mulier, erat contubernium quinque conjugum, et post illos conversatio cum sexto non proprio viro; quem deserens et septimo adhaerens, lagenam derelinquit jam pudica.",
-   "traducao": "Tudo quanto fez a mulher, era o convívio de cinco cônjuges, e depois deles a convivência com um sexto, não próprio varão; a quem deixando e aderindo a um sétimo, abandona a vasilha já pudica.",
+   "traducao": "Tudo quanto fez a mulher, era o convívio de cinco cônjuges, e depois deles a convivência com um sexto, não próprio varão; a quem deixando e aderindo a um sétimo, abandona a vasilha, já pudica.",
    "nota": "«lagenam» → «vasilha»; «viro» → «varão» (não esposo próprio); «quem» → «a quem»."
   },
   {
@@ -466,7 +965,7 @@
   {
    "bloco": "secao 7 trecho 11",
    "latim": "Siquidem simplicius quis asseret, quoniam opus est jussum mandantis; puta si dicant aedificantes vel fodientes se perficere opus ejus qui conduxit eos.",
-   "traducao": "Se, com efeito, alguém afirmar mais simplesmente que a obra é a ordem de quem manda; por exemplo, se dissessem os que edificam ou cavam que cumprem a obra daquele que os contratou.",
+   "traducao": "Com efeito, alguém afirmará mais simplesmente que a obra é a ordem de quem manda; por exemplo, se dissessem os que edificam ou cavam que cumprem a obra daquele que os contratou.",
    "nota": "«Siquidem ... asseret» sem apódose no latim; traduzi à letra."
   },
   {
@@ -508,7 +1007,7 @@
   {
    "bloco": "secao 8 trecho 6",
    "latim": "Disparis enim temporis labores habuerunt Apostoli et Prophetae; sed gaudio pariter perfruentur, mercedem simul accepturi sunt vitam aeternam.",
-   "traducao": "De tempo desigual, com efeito, foram os trabalhos dos Apóstolos e dos Profetas; mas usufruirão igualmente da alegria, hão de receber ao mesmo tempo o salário, a vida eterna.",
+   "traducao": "De tempo desigual, com efeito, foram os trabalhos dos apóstolos e dos profetas; mas usufruirão igualmente da alegria, hão de receber ao mesmo tempo o salário, a vida eterna.",
    "nota": "«Disparis temporis labores habuerunt» → «De tempo desigual ... foram os trabalhos»; a vírgula antes de «mercedem» fica; «vitam aeternam» em aposição a «mercedem»."
   },
   {
@@ -520,13 +1019,13 @@
   {
    "bloco": "secao 8 trecho 8",
    "latim": "«Messores (inquit Matth. 13) sunt Angeli.»",
-   "traducao": "“Os ceifadores (diz Mt 13) são os Anjos.”",
+   "traducao": "enviados os apóstolos, mas os anjos. “Os ceifadores (diz Mt 13) são os anjos.”",
    "nota": "«Messores» → «Os ceifadores»; «Angeli» → «Anjos» (com maiúscula conforme o precedente do bloco?). O critério de Marcos põe «anjo» em minúscula, mas «Angeli» está em maiúscula no latim; mantive «Anjos» como a edição. Dúvida em G."
   },
   {
    "bloco": "secao 8 trecho 10",
    "latim": "jubente nobis Verbo divino extollere ac sublimare considerationes et cogitationes deorsum consistentes nec valentes erigi, nisi elevantes illas Jesu",
-   "traducao": "mandando-nos o Verbo divino elevar e sublimar as considerações e pensamentos que estão em baixo e não podem erguer-se, a não ser que Jesus os eleve",
+   "traducao": "mandando-nos o Verbo divino elevar e sublimar as considerações e pensamentos que estão em baixo e não podem erguer-se, senão elevando-os a Jesus",
    "nota": "«nisi elevantes illas Jesu» → «a não ser que Jesus os eleve»: «Jesu» dativo? Traduzi «Jesus» como sujeito; dúvida em G."
   },
   {
@@ -550,13 +1049,13 @@
   {
    "bloco": "secao 9 trecho 4",
    "latim": "Cujus igitur gratia haec verba non dicunt Evangelistae? Ut discas quoniam multa magnorum transcurrerunt, a fine vero totum ostenderunt",
-   "traducao": "Por que razão, pois, os Evangelistas não dizem estas palavras? Para que aprendas que passaram por alto muitas coisas grandes, mas pelo fim mostraram o todo",
+   "traducao": "Por que razão, pois, os evangelistas não dizem estas palavras? Para que aprendas que passaram por alto muitas coisas grandes, mas pelo fim mostraram o todo",
    "nota": "«Cujus gratia» → «por que razão»; «Evangelistae» → «Evangelistas» (maiúscula como no resto do bloco)."
   },
   {
    "bloco": "secao 9 trecho 7",
    "latim": "Neque enim capaces erant tertiae diei ejus: non enim avidi miraculosum quid cernere, quale qui fuerant in Cana Galilaeae post triduum cum Jesus convivantes.",
-   "traducao": "Não eram, com efeito, capazes do seu terceiro dia: não ávidos de ver algo milagroso, como os que tinham estado em Caná da Galileia, depois de três dias, a banquetear com Jesus.",
+   "traducao": "Não eram, com efeito, capazes do seu terceiro dia: não eram, com efeito, ávidos de ver algo milagroso, como os que tinham estado em Caná da Galileia, depois de três dias, a banquetear com Jesus.",
    "nota": "«cum Jesus» é forma de Parma; li «com Jesus»; «convivantes» → «a banquetear»."
   },
   {
@@ -586,13 +1085,13 @@
   {
    "bloco": "secao 10 trecho 5",
    "latim": "Matth. 23: «Quemnam Prophetarum non persecuti sunt patres vestri?»",
-   "traducao": "Mt 23: “A qual dos Profetas não perseguiram vossos pais?”",
+   "traducao": "Mt 23: “A qual dos profetas não perseguiram vossos pais?”",
    "nota": "«Prophetarum» → «dos Profetas» (maiúscula do latim); não conferido contra a Bíblia."
   },
   {
    "bloco": "secao 10 trecho 5",
    "latim": "Miranda etiam occurrit hujus decreti veracitas, cum pervenerit non tantum ad sanctos Prophetas vilipensos a propriis",
-   "traducao": "Notável é também a veracidade deste decreto, que chegou não só aos santos Profetas desprezados pelos seus",
+   "traducao": "Notável é também a veracidade deste decreto, que chegou não só aos santos profetas desprezados pelos seus",
    "nota": "«Miranda» → «Notável»; «cum pervenerit» → «que chegou»."
   },
   {
@@ -627,9 +1126,9 @@
   },
   {
    "bloco": "secao 11 trecho 3",
-   "latim": "simulque ut ostenderet quod regulus credidit propter miraculum in Cana perpetratum, quamvis ejus non perfectae cognoverit dignitatem",
-   "traducao": "e ao mesmo tempo para mostrar que o oficial régio creu por causa do milagre realizado em Caná, embora não conhecesse a sua dignidade perfeita",
-   "nota": "«ejus non perfectae cognoverit dignitatem» → «não conhecesse a sua dignidade perfeita» (a dignidade de Cristo, «perfectae» concordando com «dignitatem»? Li «perfeita» ligado a «dignidade»; alternativa: «não perfeitamente»); perguntado em G."
+   "latim": "simulque ut ostenderet quod regulus credidit propter miraculum in Cana perpetratum, quamvis ejus non perfecte cognoverit dignitatem",
+   "traducao": "e ao mesmo tempo para mostrar que o oficial régio creu por causa do milagre realizado em Caná, embora não conhecesse perfeitamente a sua dignidade",
+   "nota": "«ejus non perfectae cognoverit dignitatem» → «não conhecesse a sua dignidade perfeita» (a dignidade de Cristo, «perfectae» concordando com «dignitatem»? Li «perfeita» ligado a «dignidade»; alternativa: «não perfeitamente»); perguntado em G. Revisor (ciclo 3): Parma imprime «perfecte», advérbio (o OCR leu «perfectae»), vista na imagem de Parma ampliada; o latim foi corrigido (D6); a tradução segue «perfecte» (R-jo04)."
   },
   {
    "bloco": "secao 11 trecho 5",
@@ -646,7 +1145,7 @@
   {
    "bloco": "secao 11 trecho 10",
    "latim": "Hic superbia nostra retunditur, qui in hominibus non naturam, qua ad imaginem Dei facti sunt, sed honores et divitias veneramur.",
-   "traducao": "Aqui se rebate a nossa soberba, que nos homens veneramos não a natureza, pela qual foram feitos à imagem de Deus, mas as honras e riquezas.",
+   "traducao": "Aqui se rebate a soberba de nós, que nos homens veneramos não a natureza, pela qual foram feitos à imagem de Deus, mas as honras e riquezas.",
    "nota": "«qui ... veneramur» concorda com «nostra»; traduzi «que nos homens veneramos»; perguntado em G."
   },
   {
@@ -850,7 +1349,50 @@
    "le": "quia",
    "traducao": "Que ontem, à hora sétima, a febre o deixou",
    "nota": "«quiu» → «quia»."
+  },
+  {
+   "chave": "l320:649:255",
+   "bloco": "secao 4 trecho 23",
+   "parma": "82",
+   "le": "83",
+   "traducao": "(diz o Sl 83)",
+   "nota": "«82» → «83» (tabela D5, acrescentada pelo revisor no ciclo 3, vista na imagem de Parma ampliada): Sl 83,6 da Vulgata («Ascensiones in corde ejus»); Vivès também imprime «lxxxii»; responde à pergunta G-12 do tradutor."
+  },
+  {
+   "chave": "l320:1233:1275",
+   "bloco": "secao 5 trecho 3",
+   "parma": "59",
+   "le": "49",
+   "traducao": "disse, Gn 49:",
+   "nota": "«59» → «49» (tabela D5, acrescentada pelo revisor no ciclo 3, vista na imagem de Parma ampliada): Gn 49,10; o Gênesis tem 50 capítulos; responde à pergunta G-17 do tradutor."
+  },
+  {
+   "chave": "l320:2144:2412",
+   "bloco": "secao 6 trecho 11",
+   "parma": "85",
+   "le": "83",
+   "traducao": "Oitenta e três questões (questão 64)",
+   "nota": "«85» → «83» (tabela D5, acrescentada pelo revisor no ciclo 3, vista na imagem de Parma ampliada): o livro das 83 questões; responde à pergunta G-18 do tradutor."
+  },
+  {
+   "chave": "l314:1064:1574",
+   "bloco": "secao 7 evangelho",
+   "parma": "ei",
+   "le": "eis",
+   "traducao": "Diz-lhes Jesus: Meu alimento",
+   "nota": "«ei» → «eis» (tabela D5, acrescentada pelo revisor no ciclo 3, vista na imagem de Parma ampliada): «Dicit eis Jesus», Jo 4,34; o trecho de Crisóstomo da mesma seção cita «Dixit eis Jesus»; a tradução já lia «Diz-lhes»."
+  },
+  {
+   "chave": "l323:905:3065",
+   "bloco": "secao 9 trecho 4",
+   "parma": "magistrum",
+   "le": "magistram",
+   "traducao": "repeliram a mestra",
+   "nota": "«magistrum» → «magistram» (tabela D5, acrescentada pelo revisor no ciclo 3, vista na imagem de Parma ampliada): a mestra é a samaritana: segue-se «Et mulieri dicebant»; Vivès também imprime «magistrum»; responde à pergunta G-30 do tradutor."
   }
  ],
- "exames": {}
+ "exames": {
+  "secao 4 trecho 23: algarismos": "O latim traz «Psal 82)» e a tradução traz «Sl 83»: lido «83» pela tabela D5 (l320:649:255), visto na imagem de Parma ampliada pelo revisor (ciclo 3).",
+  "secao 5 trecho 3: algarismos": "O latim traz «Gen. 59» e a tradução traz «Gn 49»: lido «49» pela tabela D5 (l320:1233:1275), visto na imagem de Parma ampliada pelo revisor (ciclo 3)."
+ }
 }

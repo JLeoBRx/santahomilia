@@ -1,0 +1,454 @@
+@capitulo 5 | Parma p. 314–326
+@lingua pt-BR
+@original latim/jo05.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 3, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo05.json
+
+@secao 1 | Vulgata Jo 5,1-13 | atual Jo 5,1-13 | Parma p. 314 (Evangelho), p. 314–316 (comentário)
+
+@evangelho
+Depois disto, havia um dia de festa dos judeus, e Jesus subiu a Jerusalém. Há, porém, em Jerusalém uma piscina probática, que em hebraico se chama Betsaida, com cinco pórticos. Neles jazia uma grande multidão de enfermos, cegos, coxos, ressequidos, esperando o movimento da água. Um anjo do Senhor, porém, descia a seu tempo à piscina, e a água era movida. E o que primeiro descia à piscina depois do movimento da água, ficava são de qualquer enfermidade que o detivesse. Havia ali, porém, um certo homem que tinha trinta e oito anos na sua enfermidade. Quando Jesus o viu jazendo e conheceu que já tinha muito tempo, diz-lhe: Queres ser são? Respondeu-lhe o enfermo: Senhor, não tenho homem que, quando a água for agitada, me lance na piscina. Enquanto eu vou, com efeito, outro desce antes de mim. Diz-lhe Jesus: Levanta-te, toma o teu leito e anda. E logo aquele homem ficou são, e tomou o seu leito e andava. Era, porém, sábado naquele dia. Diziam, pois, os judeus àquele que fora curado: É sábado, não te é lícito tomar o teu leito. Respondeu-lhes: O que me fez são, ele me disse: Toma o teu leito e anda. Perguntaram-lhe, pois: Quem é aquele homem que te disse: Toma o teu leito e anda? Aquele, porém, que ficara são, não sabia quem era. Jesus, com efeito, tinha-se esquivado da multidão que estava no lugar.
+
+@trecho Agostinho | Sobre a concórdia dos Evangelistas (liv. 4, cap. 10)
+Depois do milagre feito na Galileia, volta dali a Jerusalém: por isso se diz: Depois disto, havia um dia de festa dos judeus, e Jesus subiu a Jerusalém.
+
+@trecho Crisóstomo | hom. 35
+Parece-me que o dia de festa era o de Pentecostes. Jesus subia a Jerusalém sempre nos dias de festa, para que, celebrando com eles os dias de festa, não parecesse contrário à lei, e por isso atraísse pelos sinais e pela doutrina a multidão simples: sobretudo nos dias de festa, com efeito, acorriam os que moravam perto.
+
+@ligacao
+Segue-se: Há, porém, em Jerusalém uma piscina probática, que em hebraico se chama Betsaida, com cinco pórticos.
+
+@trecho Alcuíno
+Probaton, em grego, diz-se ovelha: piscina probática diz-se, pois, pecuária, onde os sacerdotes lavavam os cadáveres das vítimas.
+
+@trecho Crisóstomo | mesma hom.
+Convinha que fosse dado o batismo, purificador dos pecados, cuja imagem foi prefigurada na piscina e em muitas outras coisas. E primeiro Deus deu a água que purifica as sujeiras dos corpos e as manchas não existentes, mas supostas, por exemplo as que vêm do funeral, e as da lepra, e as de outras tais; depois faz que diversas enfermidades sejam curadas pelas águas: por isso se segue: Neles jazia uma grande multidão de enfermos, cegos, coxos, ressequidos, esperando o movimento da água. Querendo Deus, com efeito, levar mais de perto ao dom do batismo, não só limpa já as manchas, mas também sara as doenças: assim como os ministros que estão perto do rei são mais ilustres do que os que estão longe; assim também se faz nas figuras. Não curava, porém, a natureza das águas simplesmente; isto, com efeito, seria sempre; mas na descida do anjo: por isso se segue: Um anjo do Senhor, porém, descia a seu tempo à piscina, e a água era movida. Assim também nos batizados a água não opera simplesmente; mas quando receber a graça do Espírito Santo, então desfaz todos os pecados. O anjo, com efeito, descendo, agitava a água, e punha nela o poder sanativo; para que os judeus aprendam que muito mais o Senhor dos anjos pode sarar todas as doenças da alma. Mas então a enfermidade se tornava impedimento a quem queria ser curado: acrescenta-se, com efeito: E o que primeiro descia à piscina depois do movimento da água, ficava são de qualquer enfermidade que o detivesse. Agora, porém, cada um pode aproximar-se: não é, com efeito, o anjo que agita a água, mas o Senhor dos anjos, que opera tudo. Mas ainda que o orbe da terra inteiro venha, a graça não se consome, mas permanece semelhante: assim como os raios do sol iluminam por cada dia, e não se consomem, nem pela muita largueza se torna menor a luz do sol; assim também, e muito mais, a ação do Espírito Santo em nada diminui pela multidão dos que dela se apossam. Isto, porém, se fazia, a saber, que um só fosse curado depois do movimento da água; para que os que tinham aprendido que na água se curavam as doenças do corpo, exercitados nisto por muito tempo, cressem facilmente que também as doenças da alma a água pode sarar.
+
+@trecho Agostinho | tratado 17
+É mais, porém, que Cristo tenha sarado os vícios das almas do que tenha sarado as enfermidades dos corpos que haviam de morrer. Mas porque a própria alma não conhecia aquele por quem havia de ser sarada, e tinha olhos na carne, com que visse as coisas corporais, e ainda não tinha no coração com que conhecesse ocultamente a Deus; fez o que podia ser visto, para que fosse sarada naquilo em que não podia ser visto. Entrou no lugar onde jazia a multidão dos enfermos, dos quais escolheu um para sarar, do qual se acrescenta: Havia ali, porém, um certo homem que tinha trinta e oito anos na sua enfermidade.
+
+@trecho Crisóstomo | hom. 36
+Não o sarou, porém, logo no princípio; mas primeiro o fez familiar a si, fazendo, pela pergunta, caminho para a fé futura. Não exige a fé, porém, como fez com os cegos, dizendo, Mt 9: “Credes que posso fazer isto?” porque este ainda não sabia manifestamente quem era. Uns, com efeito, conhecendo o poder dele por outros, ouviam convenientemente estas coisas; outros, porém, ainda não o conhecendo, mas que haviam de conhecê-lo pelos sinais, são inquiridos sobre a fé depois dos milagres: por isso se segue: Quando Jesus o viu jazendo, e conheceu que já tinha muito tempo, diz-lhe, Queres ser são? Não pergunta isto para aprender (isto, com efeito, seria supérfluo), mas para mostrar a paciência daquele que, tendo trinta e oito anos, esperando a cada ano ser arrancado da doença, ficava sentado, e não desistia; e para que conheçamos por que causa, deixando outros, veio a este. E não diz, Queres, curar-te-ei? ainda não imaginava, com efeito, aquele algo de grande sobre Cristo. Não se perturbou, porém, com a pergunta, nem disse, Vieste injuriar-me, quando perguntas se quero ser são; mas responde com mansidão: segue-se, com efeito: Respondeu-lhe o enfermo: Senhor, não tenho homem que, quando a água for agitada, me lance na piscina: enquanto eu vou, com efeito, outro desce antes de mim. Não sabia quem era o que perguntava, nem que o havia de curar; julgava, porém, talvez que Cristo lhe seria útil para lançá-lo na água. Mas Cristo mostra que pode fazer tudo pela palavra: por isso se segue: Diz-lhe Jesus: Levanta-te, toma o teu leito, e anda.
+
+@trecho Agostinho | no lugar citado
+Disse três coisas; mas levanta-te não foi mandato de obra, mas operação de saúde; ao são, porém, mandou duas: Toma o teu leito, e anda.
+
+@trecho Crisóstomo | hom. 36 sobre João
+Considera a superabundância da divina sabedoria. Não só sara, mas manda também levar o leito: para tornar crível o milagre, e para que ninguém julgue que foi fantasia o que se fez. Não poderiam, com efeito, levar o leitinho, se os membros não estivessem muito certa e vigorosamente compactados. Ouvindo, porém, o enfermo que com autoridade e como quem manda disse, Levanta-te, toma o teu leito, não zombou dizendo, O anjo desce e agita a água, e só cura um; tu, porém, sendo homem, esperas, por um só preceito, poder mais que os anjos? Mas ouviu e não descreu daquele que mandou, e ficou são; por isso se segue: E logo aquele homem ficou são, e tomou o seu leito, e andava.
+
+@trecho Beda
+Prova-se, com efeito, que há muita distância entre a cura do Senhor e a que é feita pelos médicos: aquela, a saber, cumpre-se pela voz de quem manda, e logo; esta, porém, realiza-se por muitos intervalos de tempo, às vezes.
+
+@trecho Crisóstomo | hom. 36
+Isto, pois, é admirável; o que se segue, porém, será muito maior: no princípio, com efeito, sem ninguém molestar, persuadir-se não é tão admirável como o fato de que, depois, enfurecendo-se os judeus e acusando, obedeceu a Cristo, como o evangelista mostra em seguida, dizendo: Era, porém, sábado naquele dia. Dizem, pois, os judeus àquele que fora curado: É sábado; não te é lícito tomar o teu leito.
+
+@trecho Agostinho | tratado 17
+Não caluniavam o Senhor por ter sarado no sábado; porque ele poderia responder-lhes que, se o jumento de alguém caísse num poço, certamente no dia de sábado o tiraria e salvaria; mas àquele que levava o seu leito; como se dissessem: Se a saúde não devia ser adiada, acaso também a obra devia ser mandada? Mas ele opunha aos caluniadores o autor da sua saúde: por isso se segue: Respondeu-lhes: O que me fez são, ele me disse: Toma o teu leito e anda; como se dissesse: Por que não receberia o mandato daquele de quem recebera a saúde?
+
+@trecho Crisóstomo | hom. 36
+Sem dúvida, se quisesse ser maligno, poderia dizer: Se é crime, acusai aquele que mandou, e deporei o leitinho; mas teria também ocultado a cura; sabia, com efeito, que não o repreendiam tanto pela violação do sábado quanto pela cura da enfermidade. Mas nem isto ocultou nem pediu perdão: mas em voz clara confessou o benefício. Eles, porém, perguntaram com malignidade: por isso se acrescenta: Perguntaram-lhe, pois: Quem é aquele homem que te disse: Toma o teu leito, e anda? Não dizem, Quem é que te fez são? mas põem no meio o que se julgava transgressão. Segue-se: Aquele, porém, que ficara são, não sabia quem era. Jesus, porém, tinha-se esquivado da multidão que estava no lugar. E primeiro para que, estando ele ausente, o testemunho se tornasse insuspeito: quem alcançara a saúde era, com efeito, testemunha idônea do benefício; depois para não fazer que o furor deles se acendesse mais. A só vista, com efeito, daquele de quem se tem inveja, lança nos invejosos não pequena centelha. Por isso, retirando-se, permitiu que o seu feito fosse examinado por eles. Alguns julgam que este paralítico é o que está posto em Mateus; mas não é: aquele, com efeito, tinha muitos que cuidavam dele e o levavam: este, porém, nenhum. Mas também o lugar de ambos é diverso.
+
+@trecho Agostinho | tratado 17
+Se, com efeito, considerarmos com coração medíocre e engenho humano o que faz este milagre; quanto ao poder, não fez algo grande; e quanto à benignidade, fez pouco. Tantos jaziam, e um foi curado, quando podia levantar todos com uma só palavra. Que se deve, pois, entender, senão que aquele poder e bondade agiam mais para que as almas entendessem nos seus feitos o que importa à salvação sempiterna, do que para que os corpos merecessem a salvação temporal? Naqueles feitos, com efeito, tudo o que foi sarado temporalmente, nos membros mortais no fim desfaleceu; a alma que creu fez a passagem à vida eterna. Esta piscina e aquela água parecem-me ter significado o povo dos judeus: que, com efeito, o povo seja significado pelo nome de águas, indica-nos abertamente o Apocalipse de João.
+
+@trecho Beda | sobre o cap. 5 de João
+Bem, porém, se descreve que a piscina era probática. Aquele povo, com efeito, é significado pelo nome de ovelha, segundo aquilo do Sl 94: “Nós, teu povo, e ovelhas do teu rebanho.”
+
+@trecho Agostinho | tratado 17
+Aquela água, pois, isto é, aquele povo, era fechada pelos cinco livros de Moisés como por cinco pórticos; mas aqueles livros revelavam os enfermos, não os sanavam: a lei, com efeito, convencia os pecadores, não os absolvia.
+
+@trecho Beda
+Enfim, muitos gêneros de enfermos jaziam nela: cegos, a saber, os que carecem da luz da ciência; coxos, que não têm forças para cumprir o que se manda; ressequidos, que carecem da gordura do amor supremo.
+
+@trecho Agostinho | tratado 17
+Cristo veio, porém, ao povo dos judeus, e, fazendo coisas grandes, ensinando coisas úteis, perturbou os pecadores, isto é, a água, com a sua presença, e excitou-os à sua paixão. Mas perturbou ocultamente: “se, com efeito, tivessem conhecido, jamais teriam crucificado o Senhor da glória:” 1Cor 2. De repente, com efeito, parecia a água perturbada, e aquele por quem era perturbada não era visto. Descer, pois, à água perturbada é crer humildemente na paixão do Senhor. Ali era sarado um só, significando a unidade da Igreja; depois, quem quer que viesse não era sarado: porque quem quer que esteja fora da unidade não poderá ser sarado. Ai daqueles que odeiam a unidade, e fazem partido para si entre os homens. Tinha, porém, trinta e oito anos na enfermidade o que foi sarado: este número, com efeito, pertence mais à languidez do que à saúde. O número quarenta, com efeito, sagrado, nos é recomendado numa certa perfeição: porque a lei foi dada em dez preceitos, e devia ser pregada por todo o mundo, que se recomenda por quatro partes: o dez, porém, multiplicado por quatro, chega ao quarenta. Ou porque pelo Evangelho, que tem quatro livros, a lei se cumpre. Se, pois, o número quarenta tem a perfeição da lei, e a lei não se cumpre senão no duplo preceito da caridade, que admira que estivesse enfermo quem tinha quarenta, menos dois? Era-lhe necessário um homem para a saúde, mas aquele homem que também é Deus: e porque o achou jazendo com dois a menos, mandando duas coisas, cumpriu o que faltava. Nos dois mandatos do Senhor, com efeito, significaram-se os dois preceitos da caridade. O amor de Deus é anterior na ordem do preceituar, o amor do próximo, porém, é anterior na ordem do fazer. Diz, pois, Toma o teu leito; como se dissesse: Quando eras enfermo, o teu próximo te levava: ficaste são, leva o teu próximo. Diz também, Anda. Mas aonde caminhas senão ao Senhor teu Deus?
+
+@trecho Beda | cap. 5, num. 30
+Que é, com efeito, dizer, Levanta-te e anda, senão esforça-te por te erguer do torpor e da indolência em que antes jazias, e por progredir nas boas obras? Toma o teu leito, isto é, o teu próximo, por quem és levado, e suporta-o tu também com paciência.
+
+@trecho Agostinho | tratado 17
+Leva, pois, aquele com quem andas, para chegares àquele com quem desejas ficar. Aquele, porém, ainda não conhecia Jesus, porque também nós cremos naquele a quem não vemos; e para não ser visto esquiva-se da multidão. Em certa solidão da intenção Deus é visto, a multidão tem estrépito; esta visão deseja o segredo.
+
+@secao 2 | Vulgata Jo 5,14-18 | atual Jo 5,14-18 | Parma p. 314 (Evangelho), p. 316–318 (comentário)
+
+@evangelho
+Depois, Jesus encontrou-o no templo, e disse-lhe: Eis que ficaste são: já não queiras pecar mais, para que não te aconteça algo pior. Foi-se aquele homem, e anunciou aos judeus que Jesus era quem o fizera são. Por isso perseguiam os judeus a Jesus, porque fazia estas coisas no sábado. Jesus, porém, respondeu-lhes: Meu Pai até agora opera, e eu opero. Por isso, pois, procuravam mais os judeus matá-lo, porque não só violava o sábado, mas dizia também que Deus era seu Pai, fazendo-se igual a Deus.
+
+@trecho Crisóstomo | hom. 37 sobre João
+O homem curado não se retirou para as feiras, nem se entregou ao prazer ou à vanglória; mas conversava no templo, o que é sinal de máxima religião: por isso se diz: Depois, Jesus encontrou-o no templo.
+
+@trecho Agostinho | tratado 17
+O Senhor Jesus, com efeito, via-o também na multidão, e no templo. Aquele enfermo, porém, não reconhece Jesus na multidão, reconhece-o no templo, no lugar sagrado.
+
+@trecho Alcuíno
+Porque, se queremos conhecer a graça do Criador, e chegar à sua visão, deve-se fugir da multidão de pensamentos e afetos depravados; devem evitar-se os conventículos dos depravados; deve-se fugir para o templo, para que nos esforcemos por tornar-nos nós mesmos templo de Deus, a quem Deus se digne visitar e nos quais se digne morar.
+
+@ligacao
+Segue-se: E disse-lhe: Eis que ficaste são; já não queiras pecar mais, para que não te aconteça algo pior.
+
+@trecho Crisóstomo | hom. 37
+Onde primeiro aprendemos que dos pecados lhe nasceu a doença: porque, como muitas vezes temos a alma enferma em nós insensivelmente, o corpo, porém, ainda que receba pequena lesão, fazemos todo esforço para ser livrados da enfermidade; por isso Deus castiga o corpo pelas coisas que a alma cometeu; segundo, porém, que é verdadeira a palavra da geena; terceiro, que é longo e infinito o suplício. Dizem, com efeito, alguns: Acaso, porque em breve momento de tempo fui adúltero, sou torturado imortalmente? Vê que este, por tanto tempo, era atormentado pelos pecados: não se julgam, com efeito, os pecados pela medida do tempo, mas pela própria natureza dos delitos. Com estas coisas, porém, aprendemos também que, se sofremos grave pena pelos pecados anteriores, e depois cairmos nos mesmos, padeceremos mais graves; e isto convenientemente: quem, com efeito, nem pelo suplício se fez melhor, insensível quanto ao mais e desprezador, será levado a maior tormento. Se, porém, aqui nem todos são atormentados pelos pecados, não nos tranquilizemos: não sofrermos aqui nada pelos pecados é sinal de maior suplício futuro ali. Nem todas as doenças, porém, vêm dos pecados, mas muitas. Algumas, com efeito, vêm da preguiça, outras por provação, como em Jó. Mas por que Cristo faz menção dos pecados a este paralítico? Alguns, detraindo este paralítico, dizem que foi acusador de Cristo, e por isso ouviu estas coisas; que dirão, pois, do paralítico que está em Mateus cap. 9? também àquele foi dito: “São-te perdoados os teus pecados.” Nem Cristo o acusa dos pecados passados, mas só o previne para o futuro. Curando, pois, outros, não se lembra dos pecados: porque a estes paralíticos as doenças vieram dos pecados, a outros, porém, da fraqueza natural. Ou por estes admoesta todos os outros. Com estas coisas há também que dizer que viu haver nesta alma muita paciência, e como a quem podia receber a admoestação o admoesta. Deu-lhe, porém, um sinal da própria divindade: dizendo, com efeito, Não peques mais, mostra que sabe todos os delitos que por ele foram cometidos.
+
+@trecho Agostinho | tratado 17
+Agora, porém, aquele, depois que viu Jesus, e o reconheceu como autor da sua salvação, não foi preguiçoso em evangelizar aquele que vira: por isso se segue: Foi-se aquele homem, e anunciou aos judeus que Jesus era quem o fizera são.
+
+@trecho Crisóstomo | hom. 37 sobre João
+Não era tão insensível que, depois de tão grande benefício e admoestação, dissesse isto com mente maligna. Se, com efeito, quisesse detrair, calando a saúde, teria dito a transgressão; mas isto não fez: não disse, com efeito, que Jesus é quem disse, Toma o teu leito, o que parecia aos judeus ser crime; mas disse: Que Jesus é quem me fez são.
+
+@trecho Agostinho | tratado 18
+Assim, pois, aquele anunciava e aqueles enfureciam-se: por isso se segue: Por isso perseguiam os judeus a Jesus, porque fazia isto no sábado. Estava, com efeito, manifesta uma obra corporal feita diante dos olhos dos judeus, não a saúde do corpo, mas o transporte do leito, que não parecia tão necessário como a saúde. Abertamente, pois, diz o Senhor que o sacramento do sábado, e o sinal de observar um só dia, foi dado aos judeus por um tempo; o cumprimento do próprio sacramento, porém, veio nele, quando se segue: Jesus, porém, respondeu-lhes: Meu Pai até agora opera, e eu opero; como se dissesse: Não julgueis que no sábado meu Pai descansou de modo que dali não opere; mas assim como ele mesmo agora opera sem trabalho, opero também eu. Mas por isso foi dito que Deus descansou, porque já não criava nenhuma criatura depois que todas as coisas foram acabadas. O descanso, porém, a Escritura o chamou assim para nos advertir de que depois das boas obras haveríamos de descansar. E assim como Deus, depois que fez o homem à sua imagem e semelhança, e acabou todas as suas obras muito boas, descansou no sétimo dia; assim também não esperes descanso para ti, senão quando tiveres voltado à semelhança em que foste feito, que perdeste pelo pecado; e senão quando tiveres operado o bem.
+
+@trecho Agostinho
+4 sobre o Gênesis à letra (cap. 1). Pode-se, pois, dizer com probabilidade que o sábado foi preceituado aos judeus para ser guardado, em sombra do futuro, que significaria o descanso espiritual; o qual Deus, com o exemplo do seu descanso, prometia, por significação arcana, aos fiéis que fazem boas obras.
+
+@trecho Agostinho | sobre João
+Será, com efeito, o sábado deste século quando tiverem passado seis idades, como seis dias do século: então virá o descanso que é prometido aos santos.
+
+@trecho Agostinho
+4 sobre o Gênesis à letra (cap. 12). Deste descanso o próprio Senhor Jesus confirmou o mistério com a sua sepultura: no próprio dia de sábado, com efeito, descansou no sepulcro, depois de no sexto dia ter consumado as suas obras, quando disse, abaixo em 19, Está consumado. Que há, pois, de admirar se Deus, querendo anunciar de antemão também deste modo este dia em que Cristo havia de descansar na sepultura, descansou das suas obras em um dia, para depois operar a ordem dos séculos? Pode-se também entender que Deus descansou de criar os gêneros da criatura, porque depois já não criou nenhum gênero novo. Depois, porém, até agora e adiante opera a administração dos mesmos gêneros, que então foram instituídos, não de modo que no próprio dia sétimo ao menos o seu poder cessasse do governo do céu, da terra e de todas as coisas que criara; de outro modo, imediatamente se desfariam: o poder do criador é, com efeito, causa de subsistir de toda criatura; que, se alguma vez cessasse de reger as coisas que foram criadas, ao mesmo tempo cessaria a espécie delas, e toda a natureza desabaria. Pois não é como a estrutura das casas, da qual alguém, depois de a construir, se afasta, e, cessando ele, a obra permanece de pé; assim o mundo não pode ficar de pé quase nem num piscar de olhos, se Deus lhe subtrair o seu governo. Por isso o que diz o Senhor, Meu Pai até agora opera, mostra uma certa continuação da sua obra, que contém e administra toda a criatura. De outro modo se poderia entender, se dissesse, E agora opera; onde não seria necessário que recebêssemos a continuação da obra. De outro modo, porém, obriga a entender, quando diz, Até agora, desde aquele momento em que, ao criar todas as coisas, operou.
+
+@trecho Agostinho | sobre João (tratado 17)
+Logo, como se dissesse aos judeus: Por que esperais que eu não opere no sábado? O dia do sábado foi preceituado a vós como significação de mim. Atendeis às obras de Deus, por mim foram feitas todas as coisas. O Pai operou a luz; mas disse que se fizesse. Se disse, operou pelo Verbo, e o seu Verbo sou eu. Meu Pai também então operou quando fez o mundo, e até agora opera quando rege o mundo: logo, também por mim fez quando fez, e por mim rege quando rege.
+
+@trecho Crisóstomo | hom. 37
+E certamente Cristo, quando convinha escusar os discípulos, punha no meio Davi, conservo deles; quando, porém, a acusação era sobre ele mesmo, refugia-se no Pai. Deve-se considerar também que não escusa só como homem, nem só como Deus: mas ora de um modo, ora de outro. Queria, com efeito, que ambas as coisas fossem cridas, tanto a dispensação da condescendência como a dignidade da divindade. Por isso aqui mostra a igualdade de si com o Pai, tanto ao dizê-lo Pai singularmente (diz, com efeito, Meu Pai) quanto ao fazer as mesmas coisas que ele (diz, com efeito, E eu opero): por isso se segue: Por isso, pois, procuravam mais os judeus matá-lo, porque não só violava o sábado, mas dizia também que Deus era seu Pai.
+
+@trecho Agostinho | tratado 18
+Não de qualquer modo, mas porque se fez igual a Deus: todos, com efeito, dizemos a Deus, “Pai nosso, que estás nos céus:” Mt 6. Lemos também que os judeus disseram, Is 63: “Sendo tu nosso pai.” Logo, não se irritavam aqui porque dizia que Deus era seu Pai, mas porque de modo muito diverso do que os homens.
+
+@trecho Agostinho | Sobre a concórdia dos Evangelistas (liv. 4, cap. 10)
+Dizendo, com efeito, Meu Pai até agora opera, e eu opero; quis que se entendesse que lhe era igual; mostrando que é consequente que, porque o Pai opera, também o Filho opere: porque o Pai não opera sem o Filho.
+
+@trecho Crisóstomo | hom. 37
+Se, porém, não fosse Filho por natureza, nem da mesma substância, esta escusa seria maior que a acusação. Não poderá, com efeito, escapar o prefeito que transgride a lei régia, se, acusado, se escusar dizendo que também o rei violou a lei. Mas porque a dignidade do Filho é igual à do Pai, por isso a escusa é perfeita. Assim, pois, como o Pai que opera no sábado foi absolvido do crime, assim também o Filho.
+
+@trecho Agostinho | tratado 17
+Eis que os judeus entendem o que os arianos não entendem: os arianos, com efeito, dizem o Filho desigual ao Pai, e daí a heresia fustiga a Igreja.
+
+@trecho Crisóstomo | hom. 37
+Os que, porém, não querem receber isto com boa mente, dizem que Cristo não se fez igual a Deus, mas que os judeus o suspeitavam; mas a isto cheguemos por aquilo que foi dito acima. É manifesto, com efeito, que os judeus perseguiam Cristo, e que violava o sábado, e que dizia que Deus era seu Pai: por isso também o que se acrescenta em seguida, Fazendo-se igual a Deus, adere em verdade ao que foi dito antes.
+
+@trecho Hilário | 7 da Trindade (antes do meio)
+É, com efeito, uma explicação do evangelista, que demonstra a causa por que os judeus queriam matar o Senhor.
+
+@trecho Crisóstomo | hom. 37
+E, de novo, se ele mesmo quisesse afirmar isto, mas os judeus o suspeitavam em vão; o Senhor não teria deixado a mente deles no erro, mas a teria corrigido: nem o evangelista teria calado isto; como acima, em 2, sobre o que foi dito, Destruí este templo.
+
+@trecho Agostinho | tratado 17
+Contudo os judeus não entenderam que Cristo era o Filho de Deus; mas entenderam, nas palavras de Cristo, que era recomendado um Filho de Deus tal que era igual a Deus. Porque, pois, não sabiam, contudo reconheciam que era anunciado tal; por isso diz, Fazendo-se igual a Deus. Ele, porém, não se fazia igual, mas aquele o gerara igual.
+
+@secao 3 | Vulgata Jo 5,19-20 | atual Jo 5,19-20 | Parma p. 314 (Evangelho), p. 318–320 (comentário)
+
+@evangelho
+Respondeu, pois, Jesus, e disse-lhes: Em verdade, em verdade vos digo: o Filho não pode fazer nada por si mesmo, a não ser o que tiver visto o Pai fazer: tudo o que, com efeito, aquele fizer, isto também o Filho faz semelhantemente. O Pai, com efeito, ama o Filho, e mostra-lhe todas as coisas que ele mesmo faz, e mostrar-lhe-á obras maiores do que estas, para que vós vos admireis.
+
+@trecho Hilário | 7 da Trindade (antes do meio)
+À culpa que lhe era objetada, de ter violado o sábado, tinha dito: Meu Pai até agora opera, e eu opero: para que se entendesse que ele o tomara para si pela autoridade do exemplo; significando, contudo, que o que ele mesmo fazia devia ser entendido como obra do Pai, porque ele mesmo operava em si, operando o Pai: e de novo, contra aquela inveja, por se ter igualado a Deus pela usurpação do nome de Pai, querendo também confirmar o nascimento e professar o poder da natureza, respondeu: por isso se diz: Respondeu, pois, Jesus, e disse-lhes: Em verdade, em verdade vos digo: o Filho não pode fazer nada por si mesmo, a não ser o que tiver visto o Pai fazer.
+
+@trecho Agostinho | tratado 20
+Alguns que querem ser tidos por cristãos, os hereges arianos, dizendo que o próprio Filho de Deus, que assumiu a carne, é menor do que o Pai, tomam destas palavras causa de calúnia, e nos respondem: Vedes que o Senhor Jesus, ao advertir que os judeus se moviam por isto, porque se fazia igual ao Pai Deus, acrescentou tais palavras, para mostrar que não era igual: quem, com efeito, não pode, dizem, fazer nada por si, a não ser o que tiver visto o Pai fazer, certamente é menor, não igual. Mas se o Verbo era Deus, e é Deus maior e Deus menor; cultuamos dois Deuses, não um só Deus.
+
+@trecho Hilário
+7 da Trindade (antes do meio). Para que, pois, aquela igualação pelo nome e pela natureza do Filho não tirasse a fé do nascimento, diz que o Filho nada pode fazer por si.
+
+@trecho Agostinho | tratado 18
+Como se dissesse: Por que vos escandalizastes de que eu tenha dito Deus o meu Pai, e de que me tenha feito igual a Deus? Sou igual de modo que ele me gerou, não que ele seja por mim, mas eu seja por ele. Para o Filho, o ser é o mesmo que o poder. Porque, pois, a substância do Filho vem do Pai, por isso o poder do Filho vem do Pai: porque, pois, o Filho não é por si; por isso não pode por si. Assim, pois, o Filho não pode fazer nada por si, a não ser o que tiver visto o Pai fazer: porque o ver do Filho é ter nascido do Pai; não é uma a sua visão e outra a sua substância: tudo o que é, vem do Pai.
+
+@trecho Hilário | Da Trindade (antes do meio)
+Para que, porém, permanecesse salutar, no Pai e no Filho, a ordem da nossa confissão, mostrou a natureza do nascimento, que o poder de realizar não receberia por incrementos de forças concedidas a cada obra, mas tomaria do conhecimento; tomaria, porém, não de algum exemplo de obra corporal, de modo que o que o Pai fizera antes, isto depois o Filho haveria de fazer; mas, tendo o Filho nascido do Pai, pela consciência, em si, da virtude e da natureza paterna, atestou que o Filho nada pode fazer senão o que tivesse visto o Pai fazer. Deus, com efeito, não vê por modos corporais; mas toda a sua visão está na virtude da natureza.
+
+@trecho Agostinho | 2 da Trindade (cap. 1)
+Se, porém, aceitarmos que isto foi dito porque, na forma assumida da criatura, o Filho é menor; seguir-se-á que primeiro o Pai andou sobre as águas, e as outras coisas que o Filho, aparecendo em carne, fez entre os homens, para que o Filho possa fazê-las. Quem, porém, ainda que delirante, sentiria isto?
+
+@trecho Agostinho | sobre João (tratado 20)
+Contudo aquele andar da carne sobre o mar era feito pelo Pai por meio do Filho. Quando, com efeito, a carne andava, e a divindade do Filho governava, o Pai não estava ausente, dizendo o Filho, abaixo em 14, O Pai que permanece em mim faz ele mesmo as obras. Quando, pois, tinha dito: O Filho não pode fazer nada por si: para que por acaso não se insinuasse um entendimento carnal, de modo que o homem fizesse para si como que dois artífices, um mestre, outro discípulo; de modo que, como aquele fez a arca, este faça outra, acrescentou: Tudo o que, com efeito, aquele fizer, isto também o Filho faz semelhantemente. Não diz, Tudo o que o Pai faz, o Filho faz outras coisas semelhantes; mas estas mesmas. O mundo o Pai, o mundo o Filho, o mundo o Espírito Santo. Se um só Deus é o Pai e o Filho e o Espírito Santo, um só mundo foi feito pelo Pai por meio do Filho no Espírito Santo. Estas mesmas coisas, pois, faz. Acrescenta, porém, semelhantemente, para que outro erro não nascesse no ânimo. Parece, com efeito, que o corpo faz o mesmo que o ânimo, mas não semelhantemente: o ânimo, com efeito, manda ao corpo: o corpo é visível, o ânimo invisível. Para que o servo fizesse algo, fê-lo por mando do senhor: o mesmo foi feito por ambos; mas acaso semelhantemente? Assim não são o Pai e o Filho; mas estas mesmas coisas faz, e faz semelhantemente; para que entendamos que com semelhante poder faz o Filho as mesmas coisas que o Pai faz. Igual, pois, ao Pai é o Filho.
+
+@trecho Hilário | 7 da Trindade (antes do meio)
+Ou de outro modo. Todas as coisas e as mesmas falou para mostrar o poder da natureza. A natureza é, pois, a mesma, sendo da natureza poder as mesmas coisas todas. Onde, porém, todas as mesmas coisas se fazem semelhantemente por meio do Filho, a semelhança das obras excluiu a solidão de quem opera. Esta é, pois, a inteligência do verdadeiro nascimento e da nossa fé, porque, sob esta única significação, testemunham tanto as coisas semelhantemente feitas o nascimento, como as mesmas coisas feitas a natureza.
+
+@trecho Crisóstomo | hom. 37
+Ou de outro modo, tudo. O que se diz, O Filho não pode fazer nada por si mesmo, deve-se entender que nada contrário ao Pai, nada alheio a ele pode fazer. Por isso, porém, não diz que nada contrário faz, mas que não pode fazer, para daí mostrar a indissemelhança e a certeza da paridade. Não mostra, com efeito, esta palavra a fraqueza do Filho, mas a sua muita virtude. Assim como, com efeito, quando dizemos, É impossível que Deus peque, não acusamos a sua fraqueza, mas atestamos uma certa virtude inefável dele; assim também, quando diz o Filho, Não posso fazer nada por mim mesmo, diz isto, porque é impossível que ele faça algo contrário ao Pai.
+
+@trecho Agostinho | Contra o sermão dos arianos (cap. 14)
+Isto, porém, não é de quem desfalece, mas de quem permanece naquilo em que nasceu do Pai; e é tão louvável o onipotente não poder mudar-se, quanto é louvável que o onipotente não possa morrer. Poderia, com efeito, o Filho fazer o que não visse o Pai fazer, se pudesse fazer o que o Pai não faz por ele; isto é, se pudesse pecar: nem convinha à natureza imutavelmente boa que é gerada do Pai. Isto, porém, porque não pode, não pode não por fraqueza, mas por poder.
+
+@trecho Crisóstomo | hom. 37
+Às coisas que foram ditas, porém, atesta o que se segue: Tudo o que, com efeito, aquele fizer, isto também o Filho faz semelhantemente. Se, com efeito, o Pai faz todas as coisas por si mesmo, também o Filho faz por si mesmo, para que isto que diz, semelhantemente, permaneça; vês como a inteligência é excelsa, as palavras, porém, de humildade. Se, com efeito, produz algumas palavras mais humildes, não te admires: porque, como o perseguiam ouvindo coisas excelsas, e o julgavam contrário a Deus, suavizou um pouco pelas palavras.
+
+@trecho Agostinho | tratado 21
+Tendo, pois, dito que também ele faz as mesmas coisas, e semelhantemente as que faz o Pai, acrescenta: O Pai, com efeito, ama o Filho, e mostra-lhe todas as coisas que ele mesmo faz. Ao que acima disse, A não ser o que tiver visto o Pai fazer, parece pertencer também que lhe mostra todas as coisas que ele mesmo faz. Mas de novo o pensamento mortal se perturba: dirá, com efeito, alguém: À parte faz o Pai, para que o Filho possa ver o que faz; como se um artífice ensinasse ao filho a sua arte, e lhe mostrasse tudo o que faz, para que ele mesmo possa fazer o que tiver visto o pai fazer. Quando, pois, o Pai faz, o Filho não faz, para que o Filho possa ver o que o Pai faz. Ora, se firme e inabalavelmente sustentamos que por meio do Filho o Pai faz todas as coisas, antes de fazer mostra ao Filho. Onde mostra, aliás, o Pai ao Filho o que faz, senão no próprio Filho, por quem faz? Se, com efeito, o Pai fizesse a modo de exemplo, e o Filho atendesse às mãos do Pai como faz, onde está aquela inseparabilidade da Trindade? Não, pois, fazendo mostra o Pai ao Filho, mas mostrando faz por meio do Filho. Vê, com efeito, o Filho o Pai que mostra antes que algo se faça, e da demonstração do Pai, e da visão do Filho, faz-se o que é feito pelo Pai por meio do Filho. Mas dirás: Mostro ao meu filho o que quero fazer, e ele faz, e eu por meio dele. Mas dirás palavras ao teu filho. Mas o próprio Filho é o Verbo do Pai. Acaso, pois, falaria por meio do Verbo ao Verbo? Ou porque o Filho é Verbo grande, haveria entre o Pai e o Filho palavras menores que passariam, e um som qualquer, e como que uma criatura temporal sairia da boca do Pai, e feriria o ouvido do Filho? Remove todas as coisas corporais: vê a simplicidade, se és simples; se não podes compreender o que é Deus, compreende ao menos o que Deus não é. Aproveitarás muito, se não sentires de Deus outra coisa além do que é. Na tua mente vê o que quero dizer: nela vejo a memória e o pensamento. Mostra a tua memória ao teu pensamento Cartago, e o que nela havia antes que atendesses, mostra ao pensamento voltado para si. Eis que se fez da memória a demonstração, fez-se no pensamento a visão, e nenhuma palavra ocorreu no meio, nenhum sinal foi dado do corpo; mas contudo tudo o que reténs na memória, de fora recebeste. O que o Pai mostra ao Filho, não recebeu de fora: tudo se faz dentro; porque nada das criaturas existiria fora, se o Pai não o tivesse feito por meio do Filho: e o Pai fê-la, mostrando, porque por meio do Filho que vê a fez. Assim, pois, o Pai que mostra gera a visão do Filho, como o Pai gera o Filho. A demonstração, com efeito, gera a visão, não a visão a demonstração. Se, porém, pudéssemos olhar mais pura e perfeitamente, talvez achássemos que nem uma coisa é o Pai e outra a sua demonstração, nem uma coisa o Filho e outra a sua visão.
+
+@trecho Hilário
+7 da Trindade (antes do meio). Não se deve, pois, crer que, por ignorância, o Deus unigênito tenha necessitado da doutrina da demonstração. A demonstração das obras, com efeito, nada mais nos infunde aqui senão a fé do nascimento, para crermos que o Filho subsiste do Deus Pai que subsiste.
+
+@trecho Agostinho | tratado 21
+Ver o Pai, com efeito, é para ele ser Filho. Assim, pois, o Pai mostra ao Filho todas as coisas que faz, para que o Filho veja todas pelo Pai. Vendo, com efeito, nasceu, e é por aquele de quem tem o ver que lhe vem o ser, e ter nascido, e permanecer.
+
+@trecho Hilário | 7 da Trindade (antes do meio)
+Não procedeu, porém, o discurso celeste sem cautela, para que por acaso, sob a ocasião de um dito ambíguo, não se insinuasse a significação de natureza diversa. Disse, com efeito, que foram antes mostradas ao Senhor as obras do Pai, do que acrescentada à operação delas a natureza do poder, para que a própria demonstração fosse ensinada como nascimento, ao qual, pelo amor do Pai, fosse natural o conhecimento das obras paternas que quisesse que por ele se realizassem.
+
+@trecho Agostinho | tratado 21
+Mas eis que aquele a quem dissemos coeterno ao Pai, que vê o Pai, e vendo existe, de novo nos nomeia tempos: segue-se, com efeito: E mostrar-lhe-á obras maiores do que estas. Se, porém, mostrará, isto é, há de mostrar, ainda não mostrou; e então há de mostrar ao Filho quando também a estes; segue-se, com efeito, Para que vós vos admireis. E isto é difícil de ver, como o Pai eterno, como que temporalmente, mostra alguma vez ao Filho coeterno, que sabe todas as coisas que estão junto do Pai. Quais sejam, porém, aquelas coisas maiores, é fácil entender pelo que se acrescenta: Assim como, com efeito, o Pai ressuscita os mortos e os vivifica, assim também o Filho vivifica os que quer. Obras maiores, com efeito, é ressuscitar mortos, do que sarar enfermos. Mas quem pouco antes falava como Deus, começou a falar como homem. Mostrará, com efeito, como que temporalmente ao homem feito no tempo obras maiores, isto é, a ressurreição dos corpos. (Tratado 23). Os corpos, com efeito, ressurgirão pela dispensação humana; mas as almas ressurgirão pela substância de Deus: pela participação de Deus, com efeito, a alma é bem-aventurada, não pela participação da alma bem-aventurada. Assim como, com efeito, a alma, que é inferior a Deus, faz viver aquilo que é inferior a ela mesma, isto é, o corpo, assim não faz a mesma alma viver bem-aventuradamente senão aquilo que é superior à própria alma, a saber, Deus. Por isso também foi dito antes que o Pai ama o Filho, e mostra-lhe as coisas que ele mesmo faz. Mostra, com efeito, o Pai ao Filho para que as almas sejam ressuscitadas, porque pelo Pai e pelo Filho são ressuscitadas, e não podem viver senão se a vida delas é Deus. Ou o Pai há de mostrar a nós, não a ele: por isso acrescenta: Para que vós vos admireis: no que expôs o que quis dizer: E mostrar-lhe-á obras maiores do que estas. Mas por que não disse, Mostrar-vos-á, mas ao Filho? Porque também nós somos membros do Filho, e ele mesmo aprende de certo modo nos seus membros, como também padece em nós: assim como, com efeito, disse, Mt 25: “O que a um dos meus menores destes, a mim o destes;” assim, se for interrogado por nós, Quando serás o que aprende, ensinando tu todas as coisas? responde: Quando um dos meus menores aprende, eu aprendo.
+
+@secao 4 | Vulgata Jo 5,21-23 | atual Jo 5,21-23 | Parma p. 314 (Evangelho), p. 320–321 (comentário)
+
+@evangelho
+Assim como, com efeito, o Pai ressuscita os mortos e os vivifica, assim também o Filho vivifica os que quer. Pois o Pai não julga ninguém; mas todo o juízo deu ao Filho, para que todos honrem o Filho como honram o Pai. Quem não honra o Filho, não honra o Pai que o enviou.
+
+@trecho Agostinho | tratado 21
+Como tinha dito que o Pai há de mostrar ao Filho obras maiores do que estas, prossegue dizendo quais são as maiores, e diz: Assim como, com efeito, o Pai ressuscita os mortos e os vivifica, assim também o Filho vivifica os que quer. Claramente estas são maiores: é, com efeito, muito mais que um morto ressuscite do que um enfermo convalesça. Não entendamos isto, porém, de modo que julguemos que uns são ressuscitados pelo Pai, outros pelo Filho; mas os mesmos que o Pai ressuscita e vivifica, esses também o Filho ressuscita e vivifica. E para que alguém não dissesse: O Pai ressuscita os mortos por meio do Filho, aquele como poderoso, este como quem faz algo por poder alheio, como ministro; assinalou o poder do Filho dizendo: O Filho vivifica os que quer. Tende aqui não só o poder do Filho, mas também a vontade. Igual, com efeito, é o poder do Pai e do Filho, e a vontade: o Pai, com efeito, não quer outra coisa do que quer o Filho; mas, como neles há uma só substância, assim há uma só vontade.
+
+@trecho Hilário
+7 da Trindade (antes do meio). Querer é, com efeito, liberdade da natureza, que subsiste na liberdade, com a vontade do arbítrio, para a bem-aventurança da virtude perfeita.
+
+@trecho Agostinho | tratado 21
+Mas quem são estes mortos que o Pai e o Filho vivificam? Quer insinuar-nos a ressurreição dos mortos que todos esperamos, não aquela que alguns tiveram, para que os outros cressem: ressuscitou, com efeito, Lázaro, que haveria de morrer. Tendo, pois, dito: Assim como, com efeito, o Pai ressuscita os mortos e os vivifica; para que não entendêssemos aquela ressurreição dos mortos que fez para o milagre, não para a vida eterna, acrescentou: Pois o Pai não julga ninguém etc.: para mostrar que falara daquela ressurreição dos mortos que será no juízo. (Tratado 23). Ou de outro modo, foi dito da ressurreição das almas: Assim como o Pai ressuscita os mortos etc. Da ressurreição dos corpos, porém, diz assim: Pois o Pai não julga ninguém etc. A ressurreição das almas, com efeito, faz-se pela substância do Pai e do Filho, e por isso o Pai e o Filho a operam juntos: a ressurreição dos corpos, porém, faz-se pela dispensação da humanidade, não coeterna ao Pai. (Tratado 21). Mas vê como a palavra de Cristo leva a nossa mente para cá e para lá, e não a deixa permanecer num só lugar da carne; para que, revolvendo-a, a exercite, exercitando-a, a purifique, purificando-a, nos encha, tornados capazes. Pouco antes dizia, com efeito, que o Pai mostra ao Filho tudo o que faz. Eu via como que o Pai fazendo, e o Filho esperando: agora vejo de novo o Filho fazendo, o Pai folgando.
+
+@trecho Agostinho
+1 da Trindade (cap. 13). Não foi dito, com efeito, Todo o juízo deu ao Filho, segundo aquele modo de falar com que se diz: Mas deu ao Filho ter a vida em si mesmo; para significar que assim gerou o Filho. Se, com efeito, assim se dissesse, não se diria certamente: O Pai não julga ninguém: segundo isto, com efeito, que o Pai gerou o Filho igual, julga com ele. Segundo isto, pois, foi dito que no juízo não aparecerá a forma de Deus, mas a forma do Filho do homem; não porque não julgará aquele que deu todo o juízo ao Filho, dizendo dele o Filho, abaixo em 8: Há quem procure e julgue; mas assim foi dito, O Pai não julga ninguém, como se se dissesse: Ninguém verá o Pai no juízo, mas todos o Filho, porque é Filho do homem, para poder ser visto também pelos ímpios, já que também estes “verão aquele a quem traspassaram” Zc 12.
+
+@trecho Hilário | 7 da Trindade (antes do meio)
+Ou de outro modo. Tendo dito, E o Filho vivifica os que quer, para que não parecesse que não tinha em si a natureza do nascimento, mas que subsistia antes por direito de um poder não nascido, acrescentou logo: Pois o Pai não julga ninguém, mas todo o juízo deu ao Filho. E no fato de ter sido dado todo o juízo, demonstra-se o nascimento da natureza: porque só a natureza sem diferença pode ter todas as coisas, e o nascimento não pode ter algo se não lhe for dado.
+
+@trecho Crisóstomo | hom. 38
+Assim como, com efeito, deu a vida, isto é, gerou-o vivente, assim deu o juízo, isto é, gerou-o juiz. Deu, com efeito, está posto aqui, para que não suspeites que ele é ingênito, nem julgues que há dois pais. Diz, porém, Todo o juízo, porque é senhor tanto de punir como de honrar, como quiser.
+
+@trecho Hilário
+7 da Trindade (cerca do meio). Foi-lhe, com efeito, dado todo o juízo, porque vivifica os que quer. Nem pode parecer subtraído ao Pai o juízo, não julgando ele mesmo, porque o juízo do Filho vem do juízo paterno. Por ele, com efeito, foi dado todo o juízo: mas a causa do juízo dado não é calada: segue-se, com efeito: Para que todos honrem o Filho, como honram o Pai.
+
+@trecho Crisóstomo | hom. 38
+Para que, com efeito, ouvindo que tem o Pai por autor, não julgues haver dessemelhança de substância e diminuição de honra; une a honra do Filho à honra do Pai, mostrando ser a mesma a honra do Pai e do Filho. Mas acaso o diremos Pai? Longe disso: quem, com efeito, o diz Pai, não honra ainda o Filho como Pai, mas confunde tudo.
+
+@trecho Agostinho
+E antes, com efeito, o Filho parecia como servo, o Pai era honrado como Deus. Aparecerá o Filho igual ao Pai: para que todos honrem o Filho, como honram o Pai. Mas e se se acham os que honram o Pai, e não honram o Filho? Não pode ser: por isso se segue: Quem não honra o Filho, não honra o Pai que o enviou. Uma coisa é, com efeito, quando te é recomendado Deus, porque é Deus, e outra quando te é recomendado Deus, porque é Pai. Quando te é recomendado Deus criador, recomenda-se-te um certo espírito onipotente, sumo, eterno, invisível, imutável; quando, porém, te é recomendado porque é Pai, nada mais te é recomendado senão o Filho: porque não pode ser dito Pai, se não tem Filho. Mas se acaso honras o Pai como maior, o Filho como menor, ali tiras a honra do Pai, onde dás menor honra ao Filho. Que te parece, com efeito, outra coisa, a ti que assim sentes, senão que o Pai ou não quis ou não pôde gerar o Filho igual a si? Se não quis, teve inveja; se não pôde, desfaleceu. (Tratado 53) Ou de outro modo. O que se diz, Para que todos honrem o Filho como honram o Pai, refere-se à ressurreição das almas, que o Filho opera como o Pai; mas por causa da ressurreição dos corpos se acrescenta: Quem não honra o Filho, não honra o Pai que o enviou. Não disse, Como: é honrado, com efeito, o homem Cristo, mas não como o Pai Deus. (Tratado 21). Mas diz alguém: O Filho foi enviado, e o Pai é maior, porque enviou. Afasta-te da carne: ouve o envio, não a separação. As coisas humanas enganam os homens, as divinas purificam; embora as próprias coisas humanas deem testemunho contra si; como se alguém quisesse pedir uma esposa, e não pudesse por si, envia um amigo maior que a peça. E contudo atende quanto isto é diverso nas coisas humanas: acaso o homem vai junto com aquele que envia? O Pai, porém, que enviou o Filho, não se afastou do Filho, dizendo ele, abaixo em 16: Não estou só, porque o Pai está comigo.
+
+@trecho Agostinho | Da Trindade (cap. 21)
+Não se diz, porém, que o Filho foi enviado pelo próprio fato de ter nascido do Pai; mas ou porque apareceu a este mundo, o Verbo feito carne: por isso diz no mesmo lugar: Saí do Pai, e vim a este mundo: ou porque é percebido no tempo pela mente de alguém, como foi dito, Sb 9: “Envia-a, para que esteja comigo, e comigo trabalhe.”
+
+@trecho Hilário | 7 da Trindade (cerca do meio)
+Estão, pois, encerradas todas as coisas contra os engenhos do furor herético. É Filho, porque nada faz por si; é Deus, porque tudo o que o Pai faz, ele também faz o mesmo; são um, porque se igualam em honra: não é o próprio Pai, porque foi enviado.
+
+@secao 5 | Vulgata Jo 5,24-24 | atual Jo 5,24-24 | Parma p. 314 (Evangelho), p. 321 (comentário)
+
+@evangelho
+Em verdade, em verdade vos digo, que quem ouve a minha palavra, e crê naquele que me enviou, tem a vida eterna; e não vem a juízo, mas passará da morte para a vida.
+
+@trecho Glosa
+Tendo dito que o Filho vivifica os que quer, mostra em seguida como se chega à vida por meio do Filho, dizendo: Em verdade, em verdade vos digo, que quem ouve a minha palavra, e crê naquele que me enviou, tem a vida eterna.
+
+@trecho Agostinho | tratado 21
+Se no ouvir e no crer está a vida eterna, muito mais no entender. Mas o grau da piedade é a fé, o fruto da fé, o entendimento. E não disse Em mim; mas crê naquele que me enviou. Por que ouve a tua palavra, e crê em outro? Que quis dizer, senão que a palavra dele está em mim? E que é, Ouve a minha palavra, senão ouve-me? Crê, porém, naquele que me enviou: porque, quando crê nele, crê no Verbo dele, crê em mim, porque eu sou o Verbo do Pai.
+
+@trecho Crisóstomo | hom. 38
+Ou então, não disse: Quem ouve os meus discursos, e crê em mim: teriam julgado, com efeito, isto ser ostentação e jactância supérflua de palavras. Dizendo, porém, Crê naquele que me enviou, tornava aceitável o seu discurso. Por duas coisas, com efeito, torna aceitável o seu discurso: tanto por crer no Pai aquele que o ouve, como por alcançar ele muitos bens: por isso se segue: E não vem a juízo.
+
+@trecho Agostinho | tratado 22
+Mas quem é este? Haverá alguém melhor que o Apóstolo Paulo, que diz, 2Cor 5: “Convém que todos nós compareçamos diante do tribunal de Cristo? Algumas vezes, pois, o juízo se diz pena, outras vezes o juízo se diz discernimento. Logo, segundo o juízo de discernimento convém que todos nós compareçamos diante do tribunal de Cristo; segundo o juízo de condenação se diz aqui, Não vem a juízo; isto é, não vem à condenação. Segue-se: Mas passou da morte para a vida. Não passa agora, mas já passou da morte da infidelidade à vida da fé, da morte da iniquidade à vida da justiça. Ou de outro modo. Para que não julgasses que, crendo, não morrerás segundo a carne, saibas que hás de pagar a morte que deves pelo suplício de Adão. Recebeu, com efeito, aquele, em quem então todos fomos: “Morrerás de morte:” Gn 2: nem podes escapar à sentença divina. Mas, quando tiveres pago a morte do homem velho, receberás a vida do homem novo, e farás a passagem da morte para a vida: “Para que vida? Para a eterna: os mortos, com efeito, havendo de ressurgir no fim do século, passarão para a vida eterna: esta vida, com efeito, nem se deve chamar vida, porque não é verdadeira vida senão a que é eterna.
+
+@trecho Agostinho | Sobre as palavras do Senhor (serm. 64)
+Vemos, porém, os homens amadores da vida presente, temporal e que há de acabar, trabalhar tanto por ela que, quando vem o medo da morte, fazem tudo o que podem, não para tirar a morte, mas para adiá-la. Se, pois, com tanto trabalho, com tanto cuidado se faz para viver um pouco mais; como se deve agir para viver sempre? E se se dizem prudentes os que por todos os modos fazem para adiar a morte e viver poucos dias; quão estultos são os que vivem de modo que percam o dia eterno?
+
+@secao 6 | Vulgata Jo 5,25-26 | atual Jo 5,25-26 | Parma p. 314 (Evangelho), p. 321–322 (comentário)
+
+@evangelho
+Em verdade vos digo, que vem a hora, e agora é, em que os mortos ouvirão a voz do Filho de Deus, e os que a ouvirem viverão. Assim como, com efeito, o Pai tem a vida em si mesmo, assim deu também ao Filho ter a vida em si mesmo.
+
+@trecho Agostinho | tratado 23
+Poderia alguém dizer: Pelo Pai é vivificado aquele que nele crê. E tu? Não vivificas? Vê que também o Filho vivifica os que quer: por isso diz: Em verdade, em verdade vos digo, que vem a hora, e agora é, em que os mortos ouvirão a voz do Filho de Deus, e os que a ouvirem viverão.
+
+@trecho Crisóstomo | hom. 38
+Dizendo, porém, Vem a hora, para que por acaso não suspeites um tempo longo, acrescentou, E agora é. Assim como, com efeito, na ressurreição futura seremos ressuscitados ouvindo a voz que ordena, assim também agora se faz.
+
+@trecho Teofilato
+Isto, com efeito, disse a respeito daqueles que havia de ressuscitar dentre os mortos, a saber, a filha do chefe da sinagoga, o filho da viúva e Lázaro.
+
+@trecho Agostinho | tratado 22
+Ou de outro modo. Para que por acaso, porque disse, Passa da morte para a vida, não entendamos isto na ressurreição futura, querendo mostrar como passa quem crê, acrescenta: Em verdade, em verdade vos digo, que vem a hora. Que hora? E agora é, em que os mortos ouvirão a voz do Filho de Deus, e os que a ouvirem viverão. Não diz, Porque vivem, ouvem, mas ouvindo revivem. Que é, com efeito, ouvirão, senão obedecerão? Os que, com efeito, creem, e agem segundo a verdadeira fé, vivem, e não são mortos; os que, porém, ou não creem, ou creem mal vivendo e não tendo caridade, devem antes ser tidos por mortos. E contudo esta hora ainda se está passando, e até o fim do século esta mesma hora é uma só, como diz João, 1Jo 2: “É a última hora.”
+
+@trecho Agostinho | Sobre as palavras do Senhor (serm. 64)
+Quando os mortos, isto é, os infiéis, ouvirem a voz do Filho de Deus, isto é, o Evangelho; e os que a ouvirem, isto é, os que obedecerem, viverão; isto é, serão justificados, e já não serão infiéis.
+
+@trecho Agostinho | sobre João (tratado 22)
+Mas perguntará alguém: Tem o Filho a vida de que vivam os que creem? Ouve-o dizer: Assim como, com efeito, o Pai tem a vida em si mesmo, assim deu também ao Filho ter a vida em si mesmo. O seu viver, com efeito, está nele, não vem de outra parte, não é alheio; não como se fosse partícipe da vida, que não é o que ele mesmo é; mas tem a vida em si mesmo, de modo que ele mesmo seja para si a própria vida. E tu? A alma estava morta. Ouve o Pai por meio do Filho: levanta-te, para receberes nele a vida, que não tens em ti, nele que tem a vida em si mesmo; e assim se faz a primeira ressurreição. Esta vida, com efeito, que é o Pai e o Filho, pertence à alma. O corpo, com efeito, não sente aquela vida da sabedoria, mas a mente racional.
+
+@trecho Hilário | Sobre os Sínodos (def. 6)
+Encurralados pelas autoridades das Escrituras, os hereges costumam atribuir ao Filho só isto, que seja semelhante ao Pai somente em poder; tiram-lhe, porém, a semelhança de natureza; não entendendo que não há semelhança de poder senão por semelhança de natureza: nunca, com efeito, a natureza inferior alcança o poder de uma natureza superior e melhor que ela. Não se pode negar, porém, que o Filho de Deus possa o mesmo, tendo dito: Tudo o que o Pai faz, o Filho também o faz semelhantemente. Mas à semelhança de poder sucede a semelhança de natureza, quando disse: Assim como o Pai tem a vida em si mesmo, assim também deu ao Filho ter a vida em si mesmo. Na vida há significação de natureza e de essência; a qual, assim como se tem, assim se ensina que foi dada para ter. O que, com efeito, é vida em ambos, isto se significa como essência em ambos; e a vida que é gerada da vida, isto é, a essência que nasce da essência, enquanto nasce não dessemelhante, a saber, porque a vida vem da vida, conserva em si a natureza indissemelhante de sua origem.
+
+@trecho Agostinho | 15 da Trindade (cap. 27)
+Entende-se, porém, que o Pai não deu a vida ao Filho já existente sem vida; mas gerou-o sem tempo de tal modo que a vida que o Pai deu ao Filho, gerando-o, é coeterna à vida daquele que a deu.
+
+@trecho Hilário | 7 da Trindade (cerca do meio)
+O que nasceu vivo do vivo tem a perfeição do nascimento sem novidade de natureza: não é, com efeito, novo o que se gera do vivo no vivo, porque a vida não foi buscada do nada para o nascimento; e à vida que toma o nascimento da vida, é necessário, pela unidade da natureza e pelo sacramento do nascimento perfeito, que viva no vivente e tenha em si a vida vivente. E, de fato, a fraqueza da natureza humana é composta de coisas díspares, e é mantida para a vida por coisas inanimadas, e não vive logo o que nela é gerado, nem vive todo da vida, havendo nela muitas coisas que, sem sentido da natureza, quando crescem, se secam. Em Deus, porém, tudo o que é vive: Deus, com efeito, é vida, e da vida nada pode ser senão o vivo.
+
+@trecho Agostinho | tratado 22
+Logo, o que se diz, Deu ao Filho, é como se se dissesse, gerou o Filho: gerando, com efeito, deu. Como deu para que fosse, assim deu para que a vida fosse nele mesmo, de modo que não necessitasse de vida de outra parte; mas ele mesmo fosse a plenitude da vida de que viveriam os outros que creem, enquanto vivessem. Que diferença há? Que aquele deu, este recebeu.
+
+@trecho Crisóstomo | hom. 38
+Vês a indissemelhança, mostrando a diferença em uma só coisa, em ser este Pai, aquele, porém, Filho.
+
+@trecho Hilário | Sobre os Sínodos (cerca do princípio, no lugar citado)
+Distingue-se, com efeito, a pessoa de quem recebe e de quem dá: não se pode, com efeito, entender que o mesmo e um só tenha recebido de si quem deu: porque um é vivente para si, outro professa viver por um autor.
+
+@secao 7 | Vulgata Jo 5,27-29 | atual Jo 5,27-29 | Parma p. 314 (Evangelho), p. 322–323 (comentário)
+
+@evangelho
+E deu-lhe poder de fazer juízo, porque é Filho do homem. Não vos admireis disto: porque vem a hora em que todos os que estão nos sepulcros ouvirão a voz do Filho de Deus, e sairão os que fizeram o bem, para a ressurreição da vida; os que, porém, fizeram o mal, para a ressurreição do juízo.
+
+@trecho Teofilato
+Não só o Pai deu ao Filho que vivifique, mas também que faça juízo: por isso diz: E deu-lhe poder de fazer juízo.
+
+@trecho Crisóstomo | hom. 38
+Por que motivo, porém, se volta continuamente em torno disto o juízo, digo, a ressurreição e a vida? Porque estas são, mais que todas, as coisas que podem levar à fé até o ouvinte difícil. Quem, com efeito, está persuadido de que ressurgirá, e pagará ao Filho a pena do que cometeu; ainda que não veja mais nada, recebendo este sinal correrá, tornando benigno para si o juiz. Segue-se: Porque é Filho do homem, não vos admireis disto. Paulo de Samosata, certamente, não o diz assim; mas assim: Deu-lhe poder de fazer juízo, porque é Filho do homem. Mas isto assim dito não tem nenhuma conveniência: não recebeu, com efeito, o juízo porque é homem: pois quem impede que todos os homens sejam juízes? Mas porque é Filho do Deus inefável, por isso é também juiz. Assim, pois, deve-se ler: Porque é Filho do homem, não vos admireis disto: como aos ouvintes parecia, com efeito, que isto obstava às coisas que se diziam: porque julgavam que Cristo nada mais era que um puro homem; as coisas, porém, que se diziam eram maiores do que segundo o homem, e até do que segundo o anjo; e eram só de Deus: por isso, dissolvendo esta opinião, disse: Não vos admireis de que seja Filho do homem: e acrescenta a causa por que não se há de admirar, dizendo: Porque vem a hora em que todos os que estão nos sepulcros ouvirão a voz do Filho de Deus. E por que não disse: Não vos admireis, porque é Filho do homem: pois também ele mesmo é Filho de Deus? Se pôs a ressurreição, dizendo como que uma obra que era própria de Deus, dá aos ouvintes concluir daí o resto, que era Deus, e Filho de Deus. Pois os que ligam argumentos, quando, pondo as partes, demonstraram nobremente o que se busca, muitas vezes não induzem eles mesmos a conclusão, mas, tornando mais clara a vitória, deixam que aquele que contradiz profira por eles a sentença. Assim, pois, lembrando acima a ressurreição de Lázaro, calou sobre o juízo: não ressuscitou, com efeito, Lázaro por causa do juízo: introduzindo, porém, a ressurreição universal, pôs o juízo: por isso se segue: E sairão os que fizeram o bem, para a ressurreição da vida; os que, porém, fizeram o mal, para a ressurreição do juízo. Porque, com efeito, tinha dito acima: Quem ouve o meu discurso e crê naquele que me enviou, não vem a juízo: para que ninguém julgue que o crer basta para a salvação, acrescentou estas coisas também sobre a vida, ao dizer: E os que fizeram o bem.... e os que fizeram o mal.
+
+@trecho Agostinho | tratado 22 sobre João
+Ou de outro modo. Enquanto o Verbo estava no princípio junto de Deus, deu-lhe ter a vida em si mesmo; mas porque o Verbo se fez carne da Virgem Maria, feito homem é Filho do homem; e porque é Filho do homem, recebeu poder de fazer juízo, que será no fim do século e ali será a ressurreição dos corpos dos mortos. As almas, pois, Deus ressuscita por meio de Cristo Filho de Deus, os corpos ressuscita por meio do mesmo Filho do homem: por isso se acrescenta: Porque é Filho do homem: pois enquanto é Filho de Deus, sempre teve.
+
+@trecho Agostinho | Sobre as palavras do Senhor (serm. 64)
+Para o juízo, com efeito, virá a forma de homem; julgará aquela forma que foi julgada: sentará como juiz o que estava de pé sob o juiz, condenará os réus aquele que falsamente foi acusado como réu. Era justo, com efeito, que os que haviam de ser julgados vissem o juiz: os que haviam de ser julgados eram, porém, bons e maus: restava que no juízo a forma de servo fosse mostrada aos bons e aos maus, a forma de Deus fosse reservada só aos bons. “Bem-aventurados, com efeito, os limpos de coração, porque eles verão a Deus:” Mt 5.
+
+@trecho Agostinho | tratado 22 sobre João
+Todos, porém, os que instituíram a seita de alguma religião, ainda que falsa, não puderam negar a ressurreição das mentes; mas muitos negaram a ressurreição da carne; e, se tu não a disseres, Senhor Jesus, que oporemos aos contraditores? Para mostrá-la acrescenta: Não vos admireis disto, a saber, que deu poder ao Filho do homem de fazer juízo, porque vem a hora.
+
+@trecho Agostinho | Sobre as palavras do Senhor (serm. 64)
+Aqui não acrescenta, E agora é, porque esta hora será no fim do século. Não vos admireis, digo, de que tenha dito: Convém que os homens sejam julgados por um homem; mas quais homens? Não só os que achar vivos: por isso se segue: Porque vem a hora em que todos os que estão nos sepulcros.
+
+@trecho Agostinho | sobre João (tratado 22)
+Que há mais evidente? Os corpos estão nos sepulcros, não as almas. Acima também, quando dizia, Vem a hora, e acrescentava, E agora é, acrescentou, Em que os mortos ouvirão a voz do Filho de Deus. Não disse, Todos os mortos: quis, com efeito, que se entendessem os mortos iníquos; mas nem todos os iníquos obedecem ao Evangelho; no fim, porém, todos os que estão nos sepulcros ouvirão a sua voz, e sairão. Não quis dizer, E viverão, o que disse acima, onde quis que se entendesse a vida eterna e bem-aventurada, que não terão todos os que saírem dos sepulcros. Recebeste certamente o poder de julgar, porque és Filho do homem. Ressurgirão os corpos: dize algo do próprio juízo, e ouvi isto: Os que fizeram o bem, para a ressurreição da vida, a saber, viver com os anjos de Deus; os que agiram mal, para a ressurreição do juízo. Aqui pôs o juízo no lugar da pena.
+
+@secao 8 | Vulgata Jo 5,30-30 | atual Jo 5,30-30 | Parma p. 314 (Evangelho), p. 323 (comentário)
+
+@evangelho
+Não posso eu fazer nada por mim mesmo, mas como ouço, julgo; e o meu juízo é justo: porque não busco a minha vontade, mas a vontade daquele que me enviou, o Pai.
+
+@trecho Agostinho | tratado 22
+Íamos dizer a Cristo: Tu julgarás, e o Pai não julgará: acaso não julgarás, pois, segundo o Pai? E por isso acrescentou: Não posso eu fazer nada por mim.
+
+@trecho Crisóstomo | hom. 38
+Isto é: não vereis que de mim se faça nada alheio nem dessemelhante ao que quer o Pai; mas como ouço, julgo: no que nada mais mostra senão que é impossível que ele queira outra coisa que o que o Pai quer: isto é: julgo assim como se fosse o próprio Pai quem julgasse.
+
+@trecho Agostinho | tratado 23
+Quando se tratava da ressurreição das almas, não dizia, Ouço, mas Vejo. Ouço, com efeito, diz agora, como o império do Pai que ordena. Já, pois, fala como homem, em que o Pai é maior.
+
+@trecho Agostinho | Contra o sermão dos arianos (cap. 13)
+Ou de outro modo. Diz o Filho, Como ouço, julgo, ou pela sujeição humana, porque é filho do homem, ou segundo aquela natureza imutável e simples que é de tal modo do Filho que contudo lhe vem do Pai: na qual natureza não é uma coisa ouvir, outra ver, por aquele de quem lhe vem o próprio ser. (No mesmo sermão, cap. 17). E por isso julga como ouve: porque, assim como foi gerado o Verbo, de modo que o mesmo Verbo seja a verdade, assim julga segundo a verdade. (No mesmo sermão, cap. 18). Segue-se: E o meu juízo é justo: porque não busco a minha vontade, mas a vontade daquele que me enviou, o Pai. Isto, com efeito, dizendo, quis referir a nossa intenção àquele homem que, buscando a sua vontade, não a daquele por quem foi feito, não teve justo juízo de si mesmo: mas foi feito sobre ele um juízo justo. Ele, com efeito, fazendo a sua vontade, não a de Deus, não acreditou que haveria de morrer; mas este juízo dele não foi justo. Enfim fez, e morreu: porque é justo o juízo de Deus, juízo que faz o Filho de Deus, não buscando a sua vontade, sendo também Filho do homem: não porque dele, ao julgar, não haja nenhuma vontade, mas porque a sua vontade não é própria de tal modo que seja alheia à vontade do Pai.
+
+@trecho Agostinho | sobre João (tratado 22)
+Não busco eu a minha vontade própria, isto é, do Filho do homem, que resista a Deus: os homens, com efeito, fazem a sua vontade, não a de Deus, quando fazem o que querem, não o que Deus manda. Quando, porém, fazem o que querem de modo que contudo sigam a vontade de Deus, não fazem a sua vontade. Ou por isso diz o Filho: Não busco a minha vontade: porque Cristo não é de si, mas é de seu Pai.
+
+@trecho Crisóstomo | hom. 38
+Mostra, com efeito, que não há outra vontade do Pai além da sua, mas uma só de ambos. Se, porém, fala isto de modo mais humano, não te admires: julgavam, com efeito, que ele ainda era puro homem. Daí, pois, disse que o seu juízo era justo, donde qualquer outro, escusando-se, o teria dito: quem, com efeito, quer estabelecer as suas coisas, cairá em suspeita de corrupção da justiça; quem, porém, não se apoia nas suas, que ocasião terá de julgar injustamente?
+
+@trecho Agostinho | tratado 21
+O Filho único diz, Não busco a minha vontade: e os homens querem fazer a sua vontade. Façamos, pois, a vontade do Pai, de Cristo e do Espírito Santo: porque deles há uma só vontade, um só poder, uma só majestade.
+
+@secao 9 | Vulgata Jo 5,31-40 | atual Jo 5,31-40 | Parma p. 314 (Evangelho), p. 323–325 (comentário)
+
+@evangelho
+Se eu dou testemunho de mim mesmo, o meu testemunho não é verdadeiro. Outro é o que dá testemunho de mim; e sei que é verdadeiro o testemunho que ele dá de mim. Vós enviastes a João, e ele deu testemunho à verdade. Eu, porém, não recebo testemunho de homem; mas digo estas coisas para que vós sejais salvos. Aquele era uma lâmpada que ardia e luzia. Vós, porém, quisestes por uma hora exultar na sua luz. Eu, porém, tenho um testemunho maior do que o de João: as obras, com efeito, que o Pai me deu para que eu as realize, essas mesmas obras que eu faço, dão testemunho de mim, de que o Pai me enviou. E o Pai que me enviou, ele mesmo deu testemunho de mim. Nunca ouvistes a sua voz, nem vistes a sua figura. E a sua palavra não a tendes permanecendo em vós, porque àquele que ele enviou, a esse vós não credes. Examinai as Escrituras: porque vós pensais ter nelas a vida eterna: e elas são as que dão testemunho de mim. E não quereis vir a mim, para terdes a vida.
+
+@trecho Crisóstomo | hom. 39
+Como Cristo tinha enunciado grandes coisas de si, das quais não fora dita a demonstração; para confirmação das coisas que foram ditas, introduz uma objeção a elas, dizendo: Se eu dou testemunho de mim, o meu testemunho não é verdadeiro. Quem, porém, não se perturbará logo, ouvindo Cristo dizer isto? Pois em muitos lugares aparece que deu testemunho de si mesmo. Se, pois, todas estas coisas são falsas, que esperança de salvação teremos? Donde acharemos a verdade, dizendo a própria verdade: O meu testemunho não é verdadeiro? Isto, pois, que diz, Não é verdadeiro, não o dizia quanto à sua dignidade, mas quanto à suspeita deles. Podiam, com efeito, os judeus replicar-lhe: Não te cremos: ninguém, com efeito, que dá testemunho de si é jamais digno de fé. Depois, após a objeção, dá outras respostas manifestas e irrefragáveis, introduzindo três testemunhas das coisas que foram ditas: as obras que foram feitas por ele, o testemunho do Pai e a pregação de João: e põe primeiro o menor, a saber, o de João: por isso diz: Outro é o que dá testemunho de mim; e sei que é verdadeiro o testemunho que ele dá de mim.
+
+@trecho Agostinho | Sobre as palavras do Senhor (serm. 43)
+Sabia, com efeito, ele mesmo que era verdadeiro o seu testemunho sobre si; mas por causa dos fracos e por causa dos incrédulos o sol buscava lâmpadas: o fulgor do sol, com efeito, a vista enferma deles não podia suportar; por isso foi buscado João para dar testemunho à verdade. Os mártires, acaso não são testemunhas de Cristo, para darem testemunho à verdade? Mas, se examinamos com mais diligência, quando os mártires dão testemunho dele, ele mesmo dá testemunho de si: ele mesmo, com efeito, habita nos mártires, para que deem testemunho à verdade.
+
+@trecho Alcuíno
+Ou de outro modo. Porque Cristo era Deus e homem, mostra a propriedade de uma e outra natureza: ora falando segundo o que assumiu dos homens: ora segundo a majestade da divindade. O que, pois, diz, Se dou testemunho de mim mesmo, o meu testemunho não é verdadeiro, deve ser tomado da parte da humanidade: e o sentido é: Se eu, homem, dou testemunho de mim, a saber, sem Deus, o meu testemunho não é verdadeiro: por isso se segue: Outro é o que dá testemunho de mim. O Pai, com efeito, dá testemunho de Cristo, porque no batismo foi ouvida a voz do Pai, e no monte, quando Cristo se transfigurou. Segue-se: E sei que é verdadeiro o testemunho dele. Deus, com efeito, é a verdade: logo, o testemunho da verdade que outra coisa pode ser senão verdadeiro?
+
+@trecho Crisóstomo | hom. 39
+Mas segundo o entendimento anterior poderiam eles dizer: Se o teu testemunho não é verdadeiro, como dizes: Sei que é verdadeiro o testemunho de João? por isso responde à suspeita deles dizendo: Vós enviastes a João, e ele deu testemunho à verdade; como se dissesse: Não teríeis enviado a João, se não o julgásseis digno de fé. E, o que certamente é maior, não enviaram a ele para interrogá-lo sobre Cristo, mas sobre ele mesmo. Os que, com efeito, foram enviados, não disseram: Que dizes de Cristo; mas Tu quem és?.... Que dizes de ti mesmo? acima 1. Tão grande admiração tinham do homem.
+
+@trecho Alcuíno
+Aquele, porém, deu testemunho, não a si, mas à verdade; assim como o amigo da verdade deu testemunho à verdade que é Cristo. O Senhor, porém, não refuta o testemunho de João, que foi verdadeiramente necessário; mas mostra que os homens não devem dirigir-se a João de modo que já não julguem que só Cristo lhes é necessário: por isso acrescenta: Eu, porém, não recebi testemunho de homem.
+
+@trecho Beda
+Porque não necessito. João, porém, ainda que tenha dado testemunho, não o deu para que Cristo crescesse, mas para fazer avançar os homens ao conhecimento dele.
+
+@trecho Crisóstomo | hom. 39
+O testemunho de João era também testemunho de Deus: aprendendo dele, com efeito, disse o que disse. Mas, para que não dissessem: Donde é manifesto que aprendeu de Deus o que aprendeu? corrigiu a suspeita deles, dizendo: Mas digo isto para que vós sejais salvos; como se dissesse: Eu, certamente, sendo Deus, não necessitava de tal testemunho humano: mas porque a ele mais atendeis, e o julgais mais que todos digno de fé, a mim, porém, nem fazendo milagres crestes; por isso vos lembro o testemunho dele: para que não dissessem: Que há, pois, se ele disse; nós, porém, não o aceitamos? mostrou que não aceitaram o que por ele foi dito: por isso se segue: Aquele era uma lâmpada que ardia e luzia: Vós, porém, quisestes por uma hora exultar na sua luz. Isto, porém, que diz, Por uma hora, mostra a facilidade de crer, e quão depressa se afastaram dele: o que, se não tivessem feito, depressa os teria conduzido a Jesus. Chamando-o lâmpada, mostra que não tinha de si a luz, mas da graça do Espírito Santo.
+
+@trecho Alcuíno
+João, com efeito, era uma lâmpada iluminada por Cristo luz, ardendo em fé e amor, luzindo em palavra e ação: que foi enviado adiante, para confundir os inimigos de Cristo: segundo aquilo do Sl 131: “Preparei uma lâmpada ao meu Cristo: aos seus inimigos revestirei de confusão.”
+
+@trecho Crisóstomo | hom. 39
+Conduzo-vos, pois, a João não como quem necessita do testemunho dele, mas para que vós sejais salvos: pois tenho testemunho maior do que o de João; e é isto que se segue: Eu, porém, tenho um testemunho maior do que o de João. Isto, porém, é o que vem das obras: por isso se segue: As obras, com efeito, que o Pai me deu para que eu as realize, essas mesmas obras que eu faço, dão testemunho de mim, de que o Pai me enviou.
+
+@trecho Alcuíno
+O que ilumina os cegos, abre os ouvidos, solta a boca dos mudos, expulsa os demônios, ressuscita os mortos: estas obras dão testemunho de Cristo.
+
+@trecho Hilário | 6 da Trindade (cerca do meio)
+O Deus Unigênito, com efeito, ensina que é Filho não só pelo testemunho do homem, mas também pelo do poder: as suas obras, com efeito, que faz, atestam que foi enviado pelo Pai. Assim, a obediência do Filho e a autoridade paterna são ensinadas no enviado. Mas porque as obras não bastam, nas coisas críveis, para o testemunho, segue-se: E o Pai que me enviou, ele mesmo dá testemunho de mim. Desatai os volumes evangélicos, e percorrei toda a obra deles: nenhum outro testemunho do Pai sobre o Filho consta nos livros, senão que este é seu Filho. Que calúnia se introduz hoje, de que seja adoção de nome, de que Deus seja mentiroso, de que os nomes sejam vãos?
+
+@trecho Beda | sobre o cap. 5 de João
+O envio, porém, deve entender-se como a encarnação dele. Enfim, mostra que Deus é incorpóreo, e que não pode ser visto por olhos corporais e visíveis; por isso se segue: Nunca ouvistes a sua voz, nem vistes a sua figura.
+
+@trecho Alcuíno
+Poderiam, com efeito, os judeus dizer: Nós costumamos ouvir a voz do Senhor no Sinai, e o vimos em figura de fogo. Se, pois, Deus dá testemunho de ti, nós entenderíamos a voz do Senhor. Contra isto diz: Eu tenho testemunho do Pai, embora não entendais: porque vós nunca ouvistes a sua voz, nem vistes a sua figura.
+
+@trecho Crisóstomo | hom. 39
+Como, pois, diz Moisés, Dt 4: “Se alguma vez aconteceu coisa semelhante, que o povo ouvisse a voz de Deus que falava do meio do fogo, como tu ouviste e viste?” Diz-se também que o viram Isaías e muitos outros. Que é, pois, o que diz agora Cristo? Introduz-os em uma doutrina filosófica, mostrando pouco a pouco que nem voz nem figura há em Deus; mas que está acima das figuras e das falas tais. Como, com efeito, disse, Não ouvistes a sua voz, por isso não indica que emita voz, mas não audível; assim dizendo, Nem vistes a sua figura, não diz que tenha figura sensível e visível, mas que nada disso há em Deus.
+
+@trecho Alcuíno
+Não pode, com efeito, ser ouvido por ouvidos carnais, mas por entendimento espiritual, pela graça do Espírito Santo. Não tinham, pois, ouvido a voz espiritual, porque não queriam amá-lo e obedecer aos seus preceitos; nem viram a sua figura, porque não pode ser visto por olhos exteriores, mas pela fé e pelo amor.
+
+@trecho Crisóstomo | hom. 39
+Mas nem era possível dizerem que tinham recebido e guardavam os seus preceitos; e por isso acrescenta: E a sua palavra não a tendes permanecendo em vós, isto é, os preceitos de Deus, a Lei e os Profetas: ainda que Deus os constituiu, não estão junto de vós: e se as Escrituras ensinam por toda parte que creiais em mim, vós, porém, não credes, é manifesto que o seu discurso vos falta. E por isso acrescenta: Porque àquele que ele enviou, a esse vós não credes.
+
+@trecho Alcuíno
+Ou de outro modo. A palavra que estava no princípio, não a têm permanecendo em si os que desprezam reter na memória e cumprir na obra a palavra de Deus que ouvem. Tinha dito, pois, que tinha testemunho de João, das obras, do Pai; acrescenta também o testemunho da lei que foi dada por Moisés, dizendo: Examinai as Escrituras, nas quais pensais ter a vida eterna; e elas são as que dão testemunho de mim: como se dissesse: Vós pensais ter nas Escrituras a vida eterna, e a mim, como contrário a Moisés, repudiais; pelo testemunho do próprio Moisés podeis entender que sou Deus, se examinais diligentemente as próprias Escrituras. Toda a Escritura, com efeito, dá testemunho de Cristo, seja por figuras, seja pelos profetas, seja pelos ministérios dos anjos. Mas os judeus não creram nestas coisas sobre Cristo; e por isso não podem ter a vida eterna: por isso se segue: E não quereis vir a mim, para terdes a vida; como se dissesse: As Escrituras dão testemunho; e contudo por tantos testemunhos não quereis vir a mim; isto é, não quereis crer em mim, e buscar de mim a verdadeira salvação.
+
+@trecho Crisóstomo | hom. 39
+Ou de outro modo pode-se continuar. Poderiam eles dizer: Como, se não ouvimos a sua voz, Deus deu testemunho de ti? E por isso diz: Examinai as Escrituras, mostrando que por elas Deus deu testemunho dele: pois deu testemunho no Jordão, e no monte. Mas a voz feita no monte certamente não ouviram; a feita no Jordão, porém, ouviram, mas não atenderam. Por isso os envia às Escrituras, mostrando que também o testemunho do Pai está ali. (Hom. 40). Não os enviava, porém, à leitura simples das Escrituras, mas ao exame apurado; porque as coisas que dele se diziam nas Escrituras, estavam encobertas por cima; nem eram expressas na superfície, mas guardavam-se como um tesouro escondido. Não diz, porém, Nas quais tendes a vida eterna; mas nas quais julgais tê-la; mostrando que não colhiam grande e nobre fruto das Escrituras, julgando-se salvos só pela leitura, estando privados da fé; por isso acrescenta: E não quereis vir a mim: porque não queriam crer nele.
+
+@trecho Beda | sobre o cap. 5 de João
+Que vir se ponha por crer, mostra o Salmista dizendo, Sl 33: “Aproximai-vos dele e sereis iluminados. Acrescenta, porém, Para terdes a vida: se, com efeito, a alma que peca morre, eles estavam mortos na alma e na mente. Prometia-lhes, pois, a vida da alma, ou da felicidade eterna.
+
+@secao 10 | Vulgata Jo 5,41-47 | atual Jo 5,41-47 | Parma p. 314 (Evangelho), p. 325–326 (comentário)
+
+@evangelho
+Não recebo claridade dos homens; mas conheci-vos, que não tendes em vós o amor de Deus. Eu vim em nome de meu Pai, e não me recebestes. Se outro vier em seu próprio nome, a esse recebereis. Como podeis vós crer, vós que recebeis glória uns dos outros, e não buscais a glória que vem só de Deus? Não penseis que eu vos hei de acusar junto ao Pai. Há quem vos acuse, Moisés, em quem vós esperais. Se, com efeito, cresseis em Moisés, creríeis talvez também em mim: de mim, com efeito, escreveu ele. Se, porém, não credes nos escritos dele, como crereis nas minhas palavras?
+
+@trecho Crisóstomo | hom. 40
+Como o Senhor acima fez menção de João, do testemunho de Deus e das suas obras, para atraí-los a si; era provável que muitos suspeitassem que dizia estas coisas amando a glória dos homens; e por isso diz contra isto: Não recebo claridade do homem; isto é, não necessito. A minha natureza, com efeito, não é tal que necessite da glória que vem dos homens. Se, com efeito, o sol não recebe acréscimo da luz da lâmpada, muito mais eu não necessito da glória humana.
+
+@trecho Alcuíno
+Ou então, não recebo claridade dos homens; isto é, não busco o louvor humano: não vim, com efeito, para receber honra carnal dos homens, mas para dar aos homens a honra espiritual. Não digo, pois, isto para buscar a minha glória, mas compadeço-me de vós que errais, e quero reconduzir-vos ao caminho da verdade: por isso diz: Mas conheci-vos, que não tendes em vós o amor de Deus
+
+@trecho Crisóstomo | hom. 40
+Como se dissesse: Por isso disse isto, para vos convencer de que não me perseguis por amor de Deus: pois ele mesmo dá testemunho de mim, tanto pelas obras como pelas Escrituras. Convinha, pois, que, assim como me rejeitáveis, julgando-me contrário a Deus, assim agora viésseis a mim, se amásseis a Deus; mas não amais. Mostra isto, porém, não só pelas coisas presentes, mas também pelas futuras, dizendo: Eu vim em nome de meu Pai, e não me recebestes: Se outro vier em seu próprio nome, a esse recebereis. Por isso diz que veio em nome do Pai, para cortar toda ocasião de indevoção.
+
+@trecho Alcuíno
+Como se dissesse: Por isso vim ao mundo, para que por mim seja glorificado o nome do Pai, porque ao Pai atribuo tudo. Não tinham, pois, o amor de Deus, porque não queriam receber aquele que viera fazer a vontade do Pai. O Anticristo, porém, virá em nome não do Pai, mas seu, para buscar não a glória do Pai, mas a sua. Porque, com efeito, os judeus não quiseram receber Cristo, será conveniente à pena deste pecado que recebam o Anticristo; para que os que não querem crer na verdade, creiam na mentira.
+
+@trecho Agostinho | Sobre as palavras do Senhor (serm. 45, do meio)
+Mas ouçamos também a João. “Ouvistes que o Anticristo vem, e agora muitos anticristos se fizeram.” 1Jo 2. Que é, porém, o que temes no Anticristo, senão que honrará o seu nome e desprezará o nome do Senhor? Que outra coisa faz quem diz, Eu justifico, senão: se nós não formos bons, vós perecestes? Logo a minha vida dependerá de ti, e a minha salvação será atada a ti. Acaso esqueci o meu fundamento? Não era Cristo a pedra?
+
+@trecho Crisóstomo | hom. 40
+Assim, pois, põe a demonstração irrefragável da indevoção deles: como se dissesse: Se me perseguísseis como amantes de Deus, muito mais deveríeis fazer isto contra o Anticristo: ele, com efeito, não diz que foi enviado pelo Pai, nem que vem segundo a vontade dele; mas, ao contrário, arrebatando as coisas que não lhe convêm, dirá que é Deus sobre todas as coisas. É manifesto, pois, que a perseguição com que perseguiam Cristo era de inveja e de ódio a Deus. Depois põe a causa da infidelidade deles, dizendo: Como podeis vós crer, vós que recebeis glória uns dos outros; e não buscais a glória que vem só de Deus? Daí, com efeito, mostra de novo que não visavam às coisas que são de Deus, mas queriam defender a sua própria paixão.
+
+@trecho Alcuíno
+Grande vício é, pois, a jactância e a ambição do louvor humano, que quer que se julgue de si o que de si não tem. Por isso, com efeito, não podem crer, porque a mente soberba deles deseja ser louvada e elevar-se acima dos outros.
+
+@trecho Beda
+Este vício, porém, não se pode evitar melhor do que voltando às nossas consciências, e considerando que somos pó; e se achamos que há em nós algum bem, atribuí-lo não a nós, mas a Deus. Somos instruídos também a mostrar-nos sempre tais quais desejamos ser vistos pelos outros. Enfim, poderiam eles responder: Logo nos acusarás junto ao Pai? e por isso, antecipando-se à pergunta deles, acrescenta: Não penseis que eu vos hei de acusar junto ao Pai.
+
+@trecho Crisóstomo | hom. 40
+A saber, porque não vim condenar, mas salvar. Há quem vos acuse, Moisés, em quem vós esperais. Como, com efeito, acima disse das Escrituras, Nas quais pensais ter a vida eterna; assim também diz de Moisés, Em quem vós esperais, apanhando-os em toda parte pelas suas próprias coisas. Mas dirão: Como nos acusará ele? Que tens tu de comum com Moisés, tu que violaste o sábado? e por isso acrescenta: Se, com efeito, cresseis em Moisés, creríeis talvez também em mim: de mim, com efeito, escreveu ele. Estas coisas têm o seu fundamento no que foi dito antes: como, com efeito, se chegou a confessar que vim de Deus, pelas obras, pela voz de João, pelo testemunho do Pai, é manifesto que Moisés os acusará: pois disse: Se vier alguém fazendo sinais e conduzindo a Deus, e predizendo as coisas futuras com verdade, convém obedecer-lhe. Cristo, porém, fez tudo isto; e não creram nele.
+
+@trecho Alcuíno
+Pôs, porém, talvez, ao nosso modo, não porque haja dúvida em Deus. Escreveu, porém, Moisés sobre Cristo, dizendo, Dt 18: “Deus vos suscitará um profeta dentre os vossos irmãos: ouvi-lo-eis como a mim mesmo.”
+
+@trecho Agostinho | Contra Fausto (liv. 16, cap. 9)
+Mas tudo o que escreveu Moisés é sobre Cristo, isto é, pertence inteiramente a Cristo, seja porque o anuncia de antemão por figuras de coisas feitas ou ditas, seja porque recomenda a sua graça e glória.
+
+@ligacao
+Segue-se: Se, porém, não credes nos escritos dele, como crereis nas minhas palavras?
+
+@trecho Teofilato
+Como se dissesse: Ele mesmo também escreveu, e deixou junto de vós os livros, para que, se por acaso vos esquecêsseis, pudésseis lembrar-vos facilmente; e como não crestes nos escritos, como crereis nas minhas palavras não escritas?
+
+@trecho Alcuíno
+Disto também se colige que os que negligenciam cumprir os preceitos da lei, que proíbem a rapina e outros males, não podem cumprir os ditos do Evangelho, que são mais perfeitos e mais sutis.
+
+@trecho Crisóstomo | hom. 40
+E certamente, se atendessem às coisas que se diziam, convinha perguntar, e aprender dele quais são aquelas coisas que Moisés escreveu sobre ele; mas calam-se: tal é, com efeito, a malícia, que qualquer coisa que alguém diga ou faça permanece conservando o seu próprio veneno.

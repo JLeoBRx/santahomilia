@@ -1634,7 +1634,7 @@ l320:540:3562	eum	imagem
 l320:511:3777	14	imagem	
 l320:2568:598	33	imagem	o 3 de Parma tem o alto reto e nenhuma haste
 l320:2466:937	14	imagem	
-l320:2144:2412	85	imagem	Parma imprime «lib. 85 Quaest.», com a haste do 5; mais acima imprime «lib. 83 quaest.», e a obra é o livro das 83 questões
+l320:2144:2412	85	imagem	Parma imprime «lib. 85 Quaest.», com a haste do 5; a leitura é «83»: mais acima Parma imprime «lib. 83 quaest.», e a obra é o livro das 83 questões
 l320:2692:3094	14	imagem	
 l321:126:2657	14	imagem	
 l321:2084:2091	33	imagem	o 3 de Parma tem o alto reto e nenhuma haste
@@ -1815,7 +1815,7 @@ l320:904:479	fatigata	imagem
 l320:1172:594	15	imagem	o 5 de Parma tem a haste
 l320:1336:948	spernet	imagem	
 l320:669:1274	prophetizans	imagem	
-l320:1233:1275	59	imagem	Parma imprime «Gen. 59», com a haste do 5; o lugar é Gn 49,10 («Non auferetur sceptrum de Juda»)
+l320:1233:1275	59	imagem	Parma imprime «Gen. 59», com a haste do 5; a leitura é «49» («Non deficiet Princeps de Juda», Gn 49,10; na Vulgata, «Non auferetur sceptrum de Juda»; o Gênesis tem 50 capítulos)
 l320:1347:1511	tom	imagem	
 l320:267:1560	14	imagem	
 l320:492:1785	praedicabatur	imagem	
@@ -1962,7 +1962,7 @@ l319:474:2032	=32).	imagem	o 3 de Parma tem o alto reto e nenhuma haste; parênt
 l320:963:423	=32).	imagem	o 3 de Parma tem o alto reto e nenhuma haste; parêntese de fecho, como na imagem
 l320:484:1843	=64).	imagem	parêntese de fecho, como na imagem
 l323:390:2381	=34).	imagem	o 3 de Parma tem o alto reto e nenhuma haste; parêntese de fecho, como na imagem
-l320:649:255	=82)	imagem	parêntese de fecho, como na imagem
+l320:649:255	=82)	imagem	Parma imprime «Psal 82)», com o parêntese de fecho, como na imagem; a leitura é «83» («Ascensiones in corde ejus», Sl 83,6 da Vulgata), assim também Vivès («lxxxii»)
 l318:1184:482	=83	imagem	o 3 de Parma tem o alto reto e nenhuma haste; a imagem não tem ponto depois do número
 l315:1452:857	=(hom.	imagem	parêntese de abertura da indicação, perdido pelo OCR
 l317:180:1701	=(tract.	imagem	parêntese de abertura da indicação, perdido pelo OCR
@@ -2043,7 +2043,7 @@ l332:1936:661	cum	imagem
 l332:2262:2464	38	imagem	o 3 de Parma tem o alto reto e nenhuma haste
 l333:835:1326	16	imagem	o 1 saiu gasto na impressão
 l333:1040:1781	7	imagem	
-l333:786:3480	6	imagem	
+l333:786:3480	6	imagem	Parma imprime «2 Corinth. 6»; a leitura é «5» («Omnes enim nos manifestari oportet ante tribunal Christi», 2 Cor 5,10)
 l333:2037:1724	23	imagem	o 3 de Parma tem o alto reto e nenhuma haste
 l333:1573:3258	1	imagem	
 l333:2263:3539	22	imagem	
@@ -2052,7 +2052,7 @@ l334:2052:3151	22	imagem
 l335:681:751	5	imagem	o 5 de Parma tem a haste
 l335:1287:749	22	imagem	
 l335:729:1601	22	imagem	
-l335:548:2793	58	imagem	
+l335:548:2793	38	imagem	como na imagem, vista ampliada: «hom. 38 )»; a decisão anterior desta chave lia «58»; achado na revisão do ciclo 3 de João (tarefa 2-03)
 l335:862:2566	22	imagem	
 l335:418:3414	=13).	imagem	o 3 de Parma tem o alto reto e nenhuma haste; parêntese de fecho, como na imagem
 l335:447:3130	=23).	imagem	o 3 de Parma tem o alto reto e nenhuma haste; parêntese de fecho, como na imagem
@@ -2212,7 +2212,7 @@ l332:626:2294	Trinit	imagem
 l332:783:3091	Tract	imagem	
 l332:1332:3501	coaeternam	imagem	
 l332:507:3717	exercendo	imagem	
-l332:2010:875	19	imagem	
+l332:2010:875	19	imagem	Parma imprime «infra 19»; a leitura é «8» («Est qui quaerat et judicet», Jo 8,50)
 l332:1902:1726	38	imagem	
 l332:1580:2304	paterno	imagem	
 l332:2649:2587	∅	imagem	começo de «complicat», dividida no fim da linha
@@ -10729,3 +10729,21 @@ l382:821:202	=erexit:	imagem	como na imagem, vista ampliada: Parma imprime «ere
 l382:694:250	=judicium	imagem	como na imagem, vista ampliada: Parma imprime «in judicium», com minúscula, como no Evangelho da seção; achado na revisão do ciclo 2 de João (tarefa 2-03)
 l377:1171:3269	=quam	imagem	Parma imprime «quam»; a leitura é «quem» («Hic est filius vester, quem vos dicitis», como cita Crisóstomo no comentário da mesma seção, «sed quem dicitis quia natus est caecus»); Vivès imprime também «quam»
 l302:247:3907	ut	imagem	como na imagem, vista ampliada: Parma imprime «super text. ut supra», como «Utraque» na mesma linha; o OCR leu «tit»; achado na revisão do ciclo 2 de João (tarefa 2-03)
+l314:577:220	eo	imagem	como na imagem, vista ampliada: «fiet in eo fons»; o OCR leu «co»; achado na revisão do ciclo 3 de João (tarefa 2-03)
+l314:261:1216	quaeris	imagem	como na imagem, vista ampliada: «quaeris, aut quid loqueris»; o OCR leu «quaeri,»; achado na revisão do ciclo 3 de João (tarefa 2-03)
+l323:1529:230	=dixerunt	imagem	como na imagem, vista ampliada: «non dixerunt hi», sem sinal depois de «dixerunt»; o OCR leu «dixerunt!»; achado na revisão do ciclo 3 de João (tarefa 2-03)
+l314:1635:1261	=sanaret	imagem	como na imagem, vista ampliada: «et sanaret Filium ejus:», sem ponto depois de «sanaret»; o ponto veio da leitura pela Vulgata; achado na revisão do ciclo 3 de João (tarefa 2-03)
+l324:2601:991	perfecte	imagem	como na imagem, vista ampliada: «non perfecte» (advérbio), como em jo03 (l304:315:3549); o OCR leu «perfectae»; achado na revisão do ciclo 3 de João (tarefa 2-03)
+l325:2393:1949	=Nisi	imagem	como na imagem, vista ampliada: «Illud autem, Nisi signa», sem sinal depois de «Nisi»; o OCR leu «JVis?»; achado na revisão do ciclo 3 de João (tarefa 2-03)
+l328:1615:3029	=«Dimittuntur	imagem	aspas como na imagem, vista ampliada: «« Dimittuntur tibi peccata tua. »»; o OCR perdeu a aspa de abertura; achado na revisão do ciclo 3 de João (tarefa 2-03)
+l330:1593:3553	Ideo	imagem	como na imagem, vista ampliada: «facere potest. / Ideo autem non dicit», com maiúscula; achado na revisão do ciclo 3 de João (tarefa 2-03)
+l332:2649:3819	Quid	imagem	como na imagem, vista ampliada: «das Filio. Quid enim»; as leituras traziam «Qvid»; achado na revisão do ciclo 3 de João (tarefa 2-03)
+l333:1845:251	=venit;	imagem	como na imagem, vista ampliada: «non venit; idest», sem «!»; o OCR leu «veni!;»; achado na revisão do ciclo 3 de João (tarefa 2-03)
+l335:174:189	=est:	imagem	como na imagem, vista ampliada: «est: nam secundum»; o texto votado não tinha os dois-pontos; achado na revisão do ciclo 3 de João (tarefa 2-03)
+l335:1017:2623	=judicabit:	imagem	como na imagem, vista ampliada: «Pater non judicabit: non-/ne ergo»; o OCR leu «judica», e o texto votado não tinha os dois-pontos; achado na revisão do ciclo 3 de João (tarefa 2-03)
+l336:823:577	in	imagem	como na imagem, vista ampliada: «habitat in martyribus»; as leituras traziam «jn»; achado na revisão do ciclo 3 de João (tarefa 2-03)
+l336:1190:3478	=?	imagem	como na imagem, vista ampliada: «non suscepimus ? ostendit», sem ponto depois do «?»; o OCR leu «?.»; achado na revisão do ciclo 3 de João (tarefa 2-03)
+l337:1221:541	non	imagem	como na imagem, vista ampliada: «huic vos non creditis»; o OCR leu «ion»; achado na revisão do ciclo 3 de João (tarefa 2-03)
+l314:1064:1574	=ei	imagem	Parma imprime «Dicit ei Jesus»; a leitura é «eis» («Dicit eis Jesus: Meus cibus est», Jo 4,34; o trecho de Crisóstomo da mesma seção cita «Dixit eis Jesus»)
+l323:905:3065	=magistrum	imagem	Parma imprime «magistrum»; a leitura é «magistram» (a mestra é a samaritana: segue-se «Et mulieri dicebant»), assim também Vivès
+l316:2060:2748	=?	imagem	como na imagem, vista ampliada: «vivam ? Augustinus», sem ponto depois do «?»; o OCR leu «?.»; achado na revisão do ciclo 3 de João (tarefa 2-03)
