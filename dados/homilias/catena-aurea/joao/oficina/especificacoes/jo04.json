@@ -390,6 +390,156 @@
    "latim": "«Ascensiones (inquit Psal 82) in corde ejus in convalle plorationis»",
    "traducao": "“As ascensões (diz o Sl 82) no seu coração, no vale das lágrimas”",
    "nota": "O latim traz «Psal 82»; mantive «Sl 82». A numeração da Vulgata para este versículo é 83; registrei em G."
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "latim": "Ego sum qui loquor tecum.",
+   "traducao": "Eu sou, que falo contigo.",
+   "nota": "O Evangelho de Parma não tem vírgula; «Ego sum qui loquor» → «Eu sou, que falo»: a vírgula separa o predicado (a pessoa de «sou»); alternativa: «Eu, que falo contigo, sou»."
+  },
+  {
+   "bloco": "secao 5 trecho 2",
+   "latim": "Unctus latine, graece Christus est, hebraice Messias est.",
+   "traducao": "Ungido, em latim; em grego, é Cristo; em hebraico, é Messias.",
+   "nota": "«Unctus latine» → «Ungido, em latim»; o sujeito de «est» fica subentendido."
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "latim": "Sed unde erat Samaritanis expectare Christi adventum?",
+   "traducao": "Mas donde os samaritanos esperavam a vinda de Cristo?",
+   "nota": "«unde erat Samaritanis expectare» → «donde os samaritanos esperavam»; dativo de posse com infinitivo."
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "latim": "Gen. 59: «Non deficiet Princeps de Juda, nec dux de femore eius, donec veniat qui mittendus est.»",
+   "traducao": "Gn 59: “Não faltará o Príncipe de Judá, nem o chefe da sua coxa, até que venha aquele que há de ser enviado.”",
+   "nota": "O latim traz «Gen. 59» (a profecia de Jacó é Gn 49,10); mantive «Gn 59» como o latim, e perguntei em G; «femore» → «coxa»; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "latim": "Deut. 18: «Prophetam vobis suscitabit Deus de fratribus vestris.»",
+   "traducao": "Dt 18: “Deus vos suscitará um profeta dentre os vossos irmãos.”",
+   "nota": "«Deus» → «Deus», sem trocar por outra palavra."
+  },
+  {
+   "bloco": "secao 5 trecho 5",
+   "latim": "Fortasse autem ut intelligentibus indicaret quinque corporis sensus, quinque virorum nomine significari",
+   "traducao": "Talvez, porém, para indicar aos que entendem que os cinco sentidos do corpo são significados pelo nome de cinco varões",
+   "nota": "«Fortasse» sem verbo no subjuntivo adiante → «Talvez»; «virorum» → «varões»."
+  },
+  {
+   "bloco": "secao 6 trecho 3",
+   "latim": "Erant eruditi discipulorum ordinem observare: ita eum timebant et venerabantur.",
+   "traducao": "Eram instruídos a observar a ordem de discípulos: tanto o temiam e veneravam.",
+   "nota": "«ordinem observare» → «observar a ordem»."
+  },
+  {
+   "bloco": "secao 6 trecho 4",
+   "latim": "ad eam inflammans per verba ut, amphora dimissa, iret in civitatem relatura concivibus",
+   "traducao": "inflamando-a por palavras para que, deixada a ânfora, fosse à cidade a relatar aos concidadãos",
+   "nota": "«relatura» → «a relatar»."
+  },
+  {
+   "bloco": "secao 6 trecho 4",
+   "latim": "non curans de corporeo ac viliori propter utilitatem plurium. Interest quoque nostra",
+   "traducao": "não se importando com o corpóreo e mais vil, por causa da utilidade de muitos. Convém também a nós",
+   "nota": "«interest nostra» → «convém a nós»."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "latim": "Quaecumque autem fecit mulier, erat contubernium quinque conjugum, et post illos conversatio cum sexto non proprio viro; quem deserens et septimo adhaerens, lagenam derelinquit jam pudica.",
+   "traducao": "Tudo quanto fez a mulher, era o convívio de cinco cônjuges, e depois deles a convivência com um sexto, não próprio varão; a quem deixando e aderindo a um sétimo, abandona a vasilha já pudica.",
+   "nota": "«lagenam» → «vasilha»; «viro» → «varão» (não esposo próprio); «quem» → «a quem»."
+  },
+  {
+   "bloco": "secao 6 trecho 9",
+   "latim": "Primo vocat hominem, ne si diceret Christum, auditores irascerentur et nollent exire.",
+   "traducao": "Primeiro chama-o homem, para que, se dissesse Cristo, os ouvintes não se irassem e não quisessem sair.",
+   "nota": "«ne si diceret ... irascerentur» → «para que, se dissesse, ... não se irassem»."
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "latim": "non enim coram aliquo advena sibi propinabant escas",
+   "traducao": "não se serviam, com efeito, de alimentos diante de algum estrangeiro",
+   "nota": "«propinabant escas» → «serviam-se de alimentos»."
+  },
+  {
+   "bloco": "secao 7 trecho 11",
+   "latim": "Siquidem simplicius quis asseret, quoniam opus est jussum mandantis; puta si dicant aedificantes vel fodientes se perficere opus ejus qui conduxit eos.",
+   "traducao": "Se, com efeito, alguém afirmar mais simplesmente que a obra é a ordem de quem manda; por exemplo, se dissessem os que edificam ou cavam que cumprem a obra daquele que os contratou.",
+   "nota": "«Siquidem ... asseret» sem apódose no latim; traduzi à letra."
+  },
+  {
+   "bloco": "secao 7 trecho 12",
+   "latim": "nostram naturam in seipso sine peccato ostendens in omni opera perfectam et incorruptam",
+   "traducao": "mostrando em si mesmo sem pecado a nossa natureza perfeita e incorrupta em toda obra",
+   "nota": "«in omni opera» é forma de Parma («opera» ablativo ao invés de «opere»); li «em toda obra». Dúvida em G."
+  },
+  {
+   "bloco": "secao 7 trecho 13",
+   "latim": "Mystice autem post poculi negotium, ac disciplinam distinctionis aquarum, consequens erat et de cibo disceptare.",
+   "traducao": "Misticamente, porém, depois do assunto da taça, e da disciplina da distinção das águas, era consequente discutir também sobre o alimento.",
+   "nota": "«poculi negotium» → «o assunto da taça»."
+  },
+  {
+   "bloco": "secao 7 trecho 13",
+   "latim": "Quaecumque ergo reperiunt discipuli, his jugiter proponunt verbum alere",
+   "traducao": "Tudo quanto, pois, os discípulos encontram, com isto propõem sempre alimentar o verbo",
+   "nota": "«verbum» → «verbo» (minúscula) = a palavra de Deus."
+  },
+  {
+   "bloco": "secao 7 trecho 13",
+   "latim": "nam horum hoc quidem plurimi, hoc autem paucioris indiget nutrimenti, dissimilis capedinis entia",
+   "traducao": "destas, com efeito, uns precisam de mais, outros de menos nutrimento, sendo de dessemelhante capacidade",
+   "nota": "«capedinis» → «capacidade» (sem precedente; forma estranha); perguntado em G."
+  },
+  {
+   "bloco": "secao 8 evangelho",
+   "latim": "Et ui metit, mercedem accipit",
+   "traducao": "E o que ceifa recebe salário",
+   "nota": "«ui» → «Et qui metit» (tabela D5, l314:1416:1802): lido «Et qui metit»."
+  },
+  {
+   "bloco": "secao 8 trecho 3",
+   "latim": "Oculos autem hic dicit et eos qui mentis, et eos qui corporis etenim videbant de reliquo multitudinem Samaritanorum venientem.",
+   "traducao": "Olhos, porém, diz aqui tanto os da mente como os do corpo; viam, com efeito, quanto ao mais, a multidão dos samaritanos que vinha.",
+   "nota": "Parma não põe pontuação antes de «etenim»; pus ponto e vírgula; G."
+  },
+  {
+   "bloco": "secao 8 trecho 6",
+   "latim": "Disparis enim temporis labores habuerunt Apostoli et Prophetae; sed gaudio pariter perfruentur, mercedem simul accepturi sunt vitam aeternam.",
+   "traducao": "De tempo desigual, com efeito, foram os trabalhos dos Apóstolos e dos Profetas; mas usufruirão igualmente da alegria, hão de receber ao mesmo tempo o salário, a vida eterna.",
+   "nota": "«Disparis temporis labores habuerunt» → «De tempo desigual ... foram os trabalhos»; a vírgula antes de «mercedem» fica; «vitam aeternam» em aposição a «mercedem»."
+  },
+  {
+   "bloco": "secao 8 trecho 8",
+   "latim": "Christum Duminum sequebantur",
+   "traducao": "seguiam a Cristo Senhor",
+   "nota": "«Duminum» → «Dominum» (tabela D5, l322:924:2248)."
+  },
+  {
+   "bloco": "secao 8 trecho 8",
+   "latim": "«Messores (inquit Matth. 13) sunt Angeli.»",
+   "traducao": "“Os ceifadores (diz Mt 13) são os Anjos.”",
+   "nota": "«Messores» → «Os ceifadores»; «Angeli» → «Anjos» (com maiúscula conforme o precedente do bloco?). O critério de Marcos põe «anjo» em minúscula, mas «Angeli» está em maiúscula no latim; mantive «Anjos» como a edição. Dúvida em G."
+  },
+  {
+   "bloco": "secao 8 trecho 10",
+   "latim": "jubente nobis Verbo divino extollere ac sublimare considerationes et cogitationes deorsum consistentes nec valentes erigi, nisi elevantes illas Jesu",
+   "traducao": "mandando-nos o Verbo divino elevar e sublimar as considerações e pensamentos que estão em baixo e não podem erguer-se, a não ser que Jesus os eleve",
+   "nota": "«nisi elevantes illas Jesu» → «a não ser que Jesus os eleve»: «Jesu» dativo? Traduzi «Jesus» como sujeito; dúvida em G."
+  },
+  {
+   "bloco": "secao 8 trecho 10",
+   "latim": "praesto existente levantibus oculos ratione, quae de quolibet est, ut quisquis fulgorem prospiciat profusae ubilibet veritatis",
+   "traducao": "estando à mão, para os que levantam os olhos, a razão que há de cada coisa, de modo que qualquer um contemple o fulgor da verdade difundida por toda parte",
+   "nota": "«levantibus» (forma de Parma por «levantibus») → «os que levantam»."
+  },
+  {
+   "bloco": "secao 8 trecho 10",
+   "latim": "Quod autem simul ferens et metens gaudeat",
+   "traducao": "Quanto a alegrar-se ao mesmo tempo o que semeia e o que ceifa",
+   "nota": "«ferens» → «serens» (tabela D5, l322:2408:2757): «o que semeia»."
   }
  ],
  "erros_de_parma": [
@@ -464,6 +614,30 @@
    "le": "adoratores",
    "traducao": "que os verdadeiros adoradores não adoram localmente",
    "nota": "«adoraratores» → «adoratores»."
+  },
+  {
+   "chave": "l314:1416:1802",
+   "bloco": "secao 8 evangelho",
+   "parma": "ui",
+   "le": "Et qui metit",
+   "traducao": "E o que ceifa recebe salário",
+   "nota": "«ui» → «Et qui metit»."
+  },
+  {
+   "chave": "l322:924:2248",
+   "bloco": "secao 8 trecho 8",
+   "parma": "Duminum",
+   "le": "Dominum",
+   "traducao": "seguiam a Cristo Senhor",
+   "nota": "«Duminum» → «Dominum»."
+  },
+  {
+   "chave": "l322:2408:2757",
+   "bloco": "secao 8 trecho 10",
+   "parma": "ferens",
+   "le": "serens",
+   "traducao": "o que semeia e o que ceifa, será quando",
+   "nota": "«ferens» → «serens»."
   }
  ],
  "exames": {}

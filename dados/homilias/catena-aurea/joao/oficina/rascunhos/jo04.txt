@@ -3,7 +3,7 @@
 @original latim/jo04.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 3, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo04.json
-@parcial secoes 1-4
+@parcial secoes 1-8
 
 @secao 1 | Vulgata Jo 4,1-6 | atual Jo 4,1-6 | Parma p. 301 (Evangelho), p. 302–303 (comentário)
 
@@ -255,3 +255,149 @@ Ou então, porque muitos julgavam adorar a Deus segundo o espírito, isto é, a 
 
 @trecho Agostinho | tratado 15
 Procuravas talvez um monte para orar, para estares mais próximo de Deus; mas o próprio que habita nas alturas se aproxima dos humildes: desce, pois, para subires. “As ascensões (diz o Sl 82) no seu coração, no vale das lágrimas”; que tem humildade. No templo queres orar? Ora em ti; mas sê primeiro templo de Deus.
+
+@secao 5 | Vulgata Jo 4,25-26 | atual Jo 4,25-26 | Parma p. 302 (Evangelho), p. 308 (comentário)
+
+@evangelho
+Diz-lhe a mulher: Sei que o Messias vem, que se chama Cristo. Quando, pois, ele vier, anunciar-nos-á tudo. Diz-lhe Jesus: Eu sou, que falo contigo.
+
+@trecho Crisóstomo | hom. 32
+A mulher, fatigada pela altura das coisas que foram ditas, ficou atônita: por isso se segue: Diz-lhe a mulher: Sei que o Messias vem, que se chama Cristo.
+
+@trecho Agostinho | tratado 15
+Ungido, em latim; em grego, é Cristo; em hebraico, é Messias. Sabia, pois, quem a poderia ensinar; mas ainda não reconhecia o que já ensinava: por isso acrescenta: Quando, pois, ele vier, anunciar-nos-á tudo; como se dissesse: Agora os judeus contendem sobre o templo, nós sobre o monte: quando, pois, ele vier, desprezará o monte, e destruirá o templo, e nos ensinará a saber adorar em espírito e verdade.
+
+@trecho Crisóstomo | mesma hom.
+Mas donde os samaritanos esperavam a vinda de Cristo? Aceitando a lei de Moisés, souberam-no pelos próprios escritos de Moisés: Jacó, com efeito, profetizando de Cristo, disse Gn 59: “Não faltará o Príncipe de Judá, nem o chefe da sua coxa, até que venha aquele que há de ser enviado.” Mas também Moisés diz em Dt 18: “Deus vos suscitará um profeta dentre os vossos irmãos.”
+
+@trecho Orígenes | tomo 14
+Não se deve ignorar, com efeito, que, assim como dos judeus se levantou Jesus, dizendo-se Cristo não só em palavra, mas mostrando-o; assim dos samaritanos um certo Dositeu de nome afirmava que ele era o Cristo que era anunciado.
+
+@trecho Agostinho | Oitenta e três questões (questão 64)
+Talvez, porém, para indicar aos que entendem que os cinco sentidos do corpo são significados pelo nome de cinco varões; depois de cinco respostas carnais, que acima estão patentes na letra, na sexta resposta nomeia Cristo.
+
+@trecho Crisóstomo | hom. 32
+Cristo, porém, quanto ao mais, revela-se à mulher: por isso se segue: Diz-lhe Jesus: Eu sou, que falo contigo. E certamente, se no princípio tivesse dito isto à mulher, parecer-lhe-ia que falava por vaidade; agora, porém, reconduzindo-a pouco a pouco à memória de Cristo, oportunamente se revelou. E certamente aos judeus que perguntavam, abaixo em 10: Se tu és o Cristo, dize-nos claramente, não se revelou manifestamente: porque não perguntavam para aprender, mas para injuriar: esta, porém, falava com mente simples.
+
+@secao 6 | Vulgata Jo 4,27-30 | atual Jo 4,27-30 | Parma p. 302 (Evangelho), p. 308 (comentário)
+
+@evangelho
+E logo vieram os seus discípulos, e admiravam-se de que falasse com uma mulher. Ninguém, contudo, lhe disse: Que procuras, ou que falas com ela? A mulher deixou, pois, a sua hídria, e foi à cidade, e diz àqueles homens: Vinde, e vede um homem, que me disse tudo quanto fiz. Acaso é ele o Cristo? Saíram, pois, da cidade, e vinham a ele.
+
+@trecho Crisóstomo | hom. 32
+Terminada a doutrina, e convenientemente a tempo, os discípulos acorreram: por isso se diz: E logo vieram os seus discípulos, e admiravam-se de que falasse com uma mulher. Admiravam, com efeito, a superabundante mansidão e humildade de Cristo, porque, sendo tão ilustre, suportou falar com tanta humildade a uma mulher pobre e samaritana.
+
+@trecho Agostinho | tratado 15
+Porque, a saber, procurava a perdida aquele que viera procurar o que tinha perecido, isto admiravam eles: admiravam, com efeito, o bem, e não suspeitavam o mal.
+
+@trecho Crisóstomo | mesma hom.
+Mas, contudo, admirados, não perguntaram a causa: por isso se acrescenta: Ninguém, contudo, lhe disse: Que procuras, ou que falas com ela? Eram instruídos a observar a ordem de discípulos: tanto o temiam e veneravam. E sem dúvida em outro lugar parecem perguntar com confiança, porque era-lhes necessário examinar o que lhes pertencia; aqui, porém, nada lhes pertencia do que se fazia.
+
+@trecho Orígenes | tomo 14 sobre João
+E quase como a um certo Apóstolo, serve-se desta mulher para com os cidadãos, inflamando-a por palavras para que, deixada a ânfora, fosse à cidade a relatar aos concidadãos; por isso se segue: A mulher deixou, pois, a hídria, não se importando com o corpóreo e mais vil, por causa da utilidade de muitos. Convém também a nós, omitidas e negligenciadas as coisas corpóreas, esforçar-nos por repartir com os outros os bens adquiridos.
+
+@trecho Agostinho | tratado 15
+Chama-se com nome grego, como se se dissesse aquário, porque em grego a água se chama hydor.
+
+@trecho Crisóstomo | hom. 33
+E assim como os Apóstolos chamados deixaram as redes, assim ela deixa a hídria e fez obra de evangelistas; e não chama só um, mas a cidade inteira: por isso se segue: E foi à cidade, e diz àqueles homens: Vinde, e vede um homem, que me disse tudo quanto fiz.
+
+@trecho Orígenes | tomo 14 sobre João
+Convoca-os, com efeito, para verem um homem que contém uma palavra acima do homem. Tudo quanto fez a mulher, era o convívio de cinco cônjuges, e depois deles a convivência com um sexto, não próprio varão; a quem deixando e aderindo a um sétimo, abandona a vasilha já pudica.
+
+@trecho Crisóstomo | mesma hom.
+Não teve vergonha, porém, de dizer isto. A alma, com efeito, quando for inflamada pelo fogo divino, a nada das coisas que estão na terra, quanto ao mais, olha, nem à glória, nem ao pudor, mas a uma só, a chama que a prende. Queria, porém, não a partir do próprio anúncio levá-los, mas, por audição própria, fazê-los participantes da doutrina de Cristo: por isso disse: Vinde e vede um homem. Não disse, Vinde e crede, mas Vinde e vede, o que era mais leve. Sabia, com efeito, manifestamente que os que só provassem daquela fonte sofreriam o mesmo que ela.
+
+@trecho Alcuíno
+Pouco a pouco, porém, chega a pregar Cristo. Primeiro chama-o homem, para que, se dissesse Cristo, os ouvintes não se irassem e não quisessem sair.
+
+@trecho Crisóstomo | como acima
+Por isso também nem anunciou manifestamente Cristo, nem contudo se calou totalmente; mas disse: Acaso é ele o Cristo? E por isso aceitaram a sua palavra: por isso se segue: Saíram da cidade, e vinham a ele.
+
+@trecho Agostinho | liv. 85 das Questões (questão 64)
+O fato, porém, de que, deixada a hídria, a mulher se foi, não se deve passar por alto negligentemente: a hídria, com efeito, significa o amor deste século, isto é, a cobiça com a qual os homens, da profundeza tenebrosa, cuja imagem o poço traz, isto é, da convivência terrena, tiram o prazer. Convinha, porém, que, crendo em Cristo, renunciasse ao século, e, deixada a hídria, demonstrasse que deixara a cobiça secular.
+
+@trecho Agostinho | sobre João (tratado 15)
+Lançou fora, pois, a cobiça, e apressou-se a anunciar a verdade. Aprendam os que querem evangelizar a lançar primeiro a hídria ao poço.
+
+@trecho Orígenes | tomo 14 sobre João
+Feita também a mulher receptáculo de honesta disciplina, depõe, tendo em pouco, as coisas que primeiro apreciava.
+
+@secao 7 | Vulgata Jo 4,31-34 | atual Jo 4,31-34 | Parma p. 302 (Evangelho), p. 308–309 (comentário)
+
+@evangelho
+Entretanto, rogavam-lhe os seus discípulos, dizendo: Rabi, come. Ele, porém, disse-lhes: Eu tenho um alimento para comer, que vós não sabeis. Diziam, pois, os discípulos uns aos outros: Acaso alguém lhe trouxe de comer? Diz-lhes Jesus: Meu alimento é que eu faça a vontade daquele que me enviou, que eu cumpra a sua obra.
+
+@trecho Agostinho | tratado 15
+Os seus discípulos tinham ido comprar alimentos, e tinham vindo; ofereciam-nos a Cristo: por isso se diz: Entretanto, rogavam-lhe os seus discípulos, dizendo: Rabi, come.
+
+@trecho Crisóstomo | hom. 33
+Vendo-o, com efeito, fatigado do caminho e do calor que fazia, rogavam-lhe com a sua voz comum: isto, com efeito, não era temeridade, mas cuidado de amor para com o mestre.
+
+@trecho Orígenes | tomo 14
+Julgam que seria oportuno o tempo para o almoço, que era entre a partida da mulher para a cidade e a chegada dos samaritanos a ele: não se serviam, com efeito, de alimentos diante de algum estrangeiro. Por isso foi bem posto Entretanto.
+
+@trecho Teofilato
+O Senhor, porém, sabendo que a samaritana traria a cidade inteira a ele, isto significou aos discípulos: por isso se segue: Ele, porém, disse-lhes: Eu tenho um alimento para comer que vós não sabeis.
+
+@trecho Crisóstomo | hom. 33
+A salvação dos homens chamou aqui alimento, mostrando quanto desejo tem da nossa salvação: assim como para nós é desejável comer, assim para ele salvar-nos. Tu, porém, observa que não revela logo, mas em toda parte lança o ouvinte na questão, para que, começando a procurar o que se diz e trabalhando, receba com maior desejo.
+
+@trecho Teofilato
+Diz, porém, Que vós não sabeis; isto é, não sabeis que chamo alimento a salvação dos homens; ou não sabeis que os samaritanos hão de crer, e serão salvos. Os discípulos, porém, ainda duvidavam: por isso se segue: Diziam, pois, os discípulos uns aos outros: Acaso alguém lhe trouxe de comer?
+
+@trecho Agostinho | tratado 15
+Que admira se aquela mulher não entendia a água? Eis que os discípulos não entendem o alimento.
+
+@trecho Crisóstomo | hom. 33
+E certamente prestam ao mestre a reverência e a honra costumadas, falando uns com os outros, mas sem presumir interrogá-lo.
+
+@trecho Teofilato
+Neste, porém, que dizem os discípulos, Acaso alguém lhe trouxe de comer? deve-se considerar que o Senhor costumava receber alimentos oferecidos por outros, não porque precisasse de ministério alheio, ele que dá o alimento a toda carne, mas para que os que o levavam alcançassem mérito, e ao mesmo tempo dando exemplo de não se envergonhar da pobreza, nem julgar pesado ser nutrido por outros: é próprio, com efeito, e necessário aos doutores ter outros por procuradores dos alimentos, para que, eles mesmos não se preocupando com nada, providenciem solícitos o ministério da palavra.
+
+@trecho Agostinho | tratado 15
+O Senhor, porém, ouviu os pensamentos dos discípulos, e os instrui como mestre, não por rodeio, como a mulher, mas abertamente: por isso se segue: Disse-lhes Jesus: Meu alimento é que eu faça a vontade daquele que me enviou.
+
+@trecho Orígenes | tomo 14
+Alimento idôneo ao Filho de Deus, quando se faz autor da vontade paterna, protestando querer em si mesmo o que estava no Pai. Só o Filho, porém, é capaz da obra perfeita da vontade paterna; os demais santos nada fazem além da vontade divina. Torna plena e íntegra a vontade de Deus aquele que disse: Meu alimento é que eu faça a vontade daquele que me enviou: mostra-se, com efeito, o seu alimento próprio. O que seja, porém, querer do Pai, insinua o discurso seguinte: Que eu cumpra a sua obra. Se, com efeito, alguém afirmar mais simplesmente que a obra é a ordem de quem manda; por exemplo, se dissessem os que edificam ou cavam que cumprem a obra daquele que os contratou. Mas se por Cristo é cumprida a obra de Deus, resta que, antes de ser cumprida, estava diminuída. Como, porém, estava diminuída a obra, sendo de Deus? A perfeição da obra, com efeito, é a perfeição da natureza racional: para a perfeição desta obra, quando estava imperfeita, acedeu o Verbo feito carne. Quando, com efeito, o homem de certo modo foi perfeito, por transgressão tornou-se imperfeito; e por isso foi enviado o Salvador, primeiro para cumprir a vontade daquele que o enviou; segundo, para consumar a obra de Deus, para que cada um se torne perfeito para o uso do alimento sólido.
+
+@trecho Teofilato
+Cumpriu também a obra de Deus, a saber, o homem, o Filho de Deus, mostrando em si mesmo sem pecado a nossa natureza perfeita e incorrupta em toda obra. Cumpriu também a obra de Deus, a saber, a lei: porque Cristo, fim da lei, fazendo-a cessar, cumpridas todas as coisas que nela havia, reconduziu do culto corporal ao espiritual.
+
+@trecho Orígenes | no lugar citado
+Misticamente, porém, depois do assunto da taça, e da disciplina da distinção das águas, era consequente discutir também sobre o alimento. A samaritana, pedida a bebida, não tinha taça digna para oferecer a Jesus; os discípulos, porém, encontrando humildes legumes entre os estrangeiros, ofereceram-lhos, rogando-lhe que comesse. E atende se talvez temem que o verbo de Deus, não fortalecido por alimentos próprios, desfaleça neles. Tudo quanto, pois, os discípulos encontram, com isto propõem sempre alimentar o verbo, para que, corroborado e robustecido, persevere junto dos que o nutrem. Assim como, porém, os corpos necessitados de alimento, nem se nutrem dos mesmos, nem a mesma quantidade de alimentos basta a todos; assim se deve entender também nas coisas que estão acima do corpo: destas, com efeito, uns precisam de mais, outros de menos nutrimento, sendo de dessemelhante capacidade. Mas nem a qualidade das palavras que alimentam e das intenções contemplativas ou operações é a mesma para todos: os recém-nascidos, com efeito, apetecem o leite racional; o alimento sólido é dos perfeitos. Veraz é, pois, Jesus que diz: Eu tenho um alimento para comer que vós não sabeis. Sempre, com efeito, quem preside aos fracos e aos incapazes de ver as mesmas coisas que os fortes, pode dizer isto.
+
+@secao 8 | Vulgata Jo 4,35-38 | atual Jo 4,35-38 | Parma p. 302 (Evangelho), p. 309–310 (comentário)
+
+@evangelho
+Acaso não dizeis vós que ainda faltam quatro meses, e vem a ceifa? Eis que vos digo; levantai os vossos olhos, e vede as regiões, que já estão brancas para a ceifa. E o que ceifa recebe salário, e junta fruto para a vida eterna: para que também o que semeia se alegre ao mesmo tempo, e o que ceifa. Nisto, com efeito, é verdadeiro o ditado, que um é o que semeia, e outro é o que ceifa. Eu vos enviei a ceifar o que vós não trabalhastes. Outros trabalharam, e vós entrastes nos seus trabalhos,
+
+@trecho Crisóstomo | hom. 33
+Qual seja a vontade do Pai, interpreta daí em diante, dizendo: Acaso não dizeis vós que ainda faltam quatro meses e vem a ceifa?
+
+@trecho Teofilato
+A saber, a material. Eu, porém, vos digo que a ceifa inteligível está presente: dizia isto, com efeito, por causa dos samaritanos que vinham a ele: por isso acrescenta: Levantai os vossos olhos, e vede as regiões, que já estão brancas para a ceifa.
+
+@trecho Crisóstomo | mesma hom.
+De novo, com nomes costumados, reconduz-os à contemplação das maiores coisas. Região e ceifa indicam aqui a multidão das almas, que estão preparadas para receber a pregação. Olhos, porém, diz aqui tanto os da mente como os do corpo; viam, com efeito, quanto ao mais, a multidão dos samaritanos que vinha. Estas preparações dos homens chama convenientemente regiões brancas; assim como as espigas, quando se tornarem brancas, estão preparadas para a ceifa, assim também estes estão preparados para a salvação. Mas por que não diz manifestamente que os homens estão preparados para receber o verbo? Por duas razões: uma, para que o discurso se torne mais manifesto, e ponha mais diante dos olhos as coisas que se dizem; outra, para que a narração seja mais doce e mais duradoura a memória do que se diz.
+
+@trecho Agostinho | tratado 15
+Fervia, porém, na obra e apressava-se a enviar operários: por isso se acrescenta: E o que ceifa recebe salário, e junta fruto para a vida eterna; para que também o que semeia se alegre ao mesmo tempo, e o que ceifa.
+
+@trecho Crisóstomo | mesma hom.
+Pelo que aqui diz, separa as coisas terrenas das celestes: assim como acima dissera da água, que quem bebe esta água não terá sede; assim aqui diz: O que ceifa junta fruto para a vida eterna: e de novo: O que semeia se alegre ao mesmo tempo, e o que ceifa. Os Profetas, com efeito, são os que semeiam; mas não eles ceifaram, mas os Apóstolos: porque, com efeito, dirá abaixo que um semeia e outro ceifa; para que ninguém julgue que os Profetas que semeiam sejam privados do salário, introduz algo estranho e alheio às coisas sensíveis: nas coisas sensíveis, com efeito, se acontecer que um semeie e outro ceife, não se alegram ao mesmo tempo, mas entristecem-se os que semeiam, como quem trabalha para outros; alegram-se, porém, só os que ceifam: aqui, porém, não é assim; mas também os que semeiam sem ceifar se alegram ao mesmo tempo com os que ceifam, porque participam no salário.
+
+@trecho Agostinho | mesmo tratado
+De tempo desigual, com efeito, foram os trabalhos dos Apóstolos e dos Profetas; mas usufruirão igualmente da alegria, hão de receber ao mesmo tempo o salário, a vida eterna.
+
+@trecho Crisóstomo | hom. citada
+A isto que dissera, porém, introduz um ditado: por isso acrescenta: Nisto, com efeito, é verdadeiro o ditado, que um é o que semeia, e outro o que ceifa. Isto se dizia vulgarmente, quando alguns sustentavam os trabalhos, e outros colhiam os frutos. Mas também aqui este discurso tem sobretudo verdade: porque os Profetas trabalharam, mas vós colheis os frutos dos trabalhos deles: por isso acrescenta: Eu vos enviei a ceifar o que vós não trabalhastes.
+
+@trecho Agostinho | mesmo tratado
+Que é, pois? Enviou ceifadores, não semeadores? Ali, pois, devem ser enviados ceifadores onde já os Profetas tinham pregado. Lede os trabalhos deles, e em todos os seus trabalhos há profecia de Cristo: logo, já na Judeia a ceifa estava preparada quando tantos milhares de homens ofereciam os preços das suas coisas, e, pondo-os aos pés dos Apóstolos, de ombros livres dos fardos seculares, seguiam a Cristo Senhor. Dessa mesma ceifa foram lançados poucos grãos, e semearam o orbe da terra; e surge outra ceifa, que há de ser ceifada no fim do século; para ceifá-la não serão enviados os Apóstolos, mas os Anjos. “Os ceifadores (diz Mt 13) são os Anjos.”
+
+@trecho Crisóstomo | mesma hom.
+Diz, pois: Eu vos enviei a ceifar o que vós não trabalhastes; como se dissesse: Onde o trabalho é menor, maior, porém, o deleite, para isto vos reservou; e o que era mais laborioso, isto foi dos Profetas, a saber, lançar as sementes: por isso acrescenta: Outros trabalharam, e vós entrastes nos seus trabalhos. Por tudo isto quer mostrar que a vontade dos Profetas era que os homens se aproximassem dele. E isto a lei ordenava: e por isso eles semearam, para fazer este fruto. Mostra também que ele os enviou, e que é grande o parentesco do Novo com o Antigo Testamento.
+
+@trecho Orígenes | tomo 15 sobre João, no capítulo cujo texto é Acaso não dizeis vós?
+Ou de outro modo, tudo. Como não seria inconveniente alegorizar isto, Levantai os vossos olhos etc.; o que, porém, se diz, Acaso não dizeis vós que são quatro meses e vem a ceifa, não tratar segundo a alegoria? Julgamos, pois, que há algo assim no que dizem os discípulos: São quatro meses e vem a ceifa. A maior parte dos discípulos do Verbo, com efeito, notando que a verdade seria incompreensível à natureza humana, quando conjeturaram que há outra vida além da presente, que está sujeita à corrupção dos quatro elementos como de quatro meses, julgam que só depois desta vida há conhecimento da verdade. Dizem, pois, os discípulos, das ceifas, que são o termo das obras que conduzem à verdade, que acontecem depois da quaternidade iminente. Refutando, porém, tal opinião como não sã, diz o Verbo encarnado aos que suspeitam tais coisas: Acaso não dizeis: que ainda faltam quatro meses e vem a ceifa? Eu, porém, digo isto: Levantai os vossos olhos. Em muitos lugares da Escritura divina isto se lê; mandando-nos o Verbo divino elevar e sublimar as considerações e pensamentos que estão em baixo e não podem erguer-se, a não ser que Jesus os eleve: ninguém, com efeito, que persiste nas paixões e vive carnalmente, observa este mandamento proposto. Por isso quem é tal não verá as regiões, se estão brancas para a ceifa. Embranquecem, com efeito, as regiões para a ceifa quando está presente o Verbo de Deus fecundando cada região da Escritura na sua vinda: e também todas as coisas sensíveis são como regiões brancas preparadas para a ceifa, estando à mão, para os que levantam os olhos, a razão que há de cada coisa, de modo que qualquer um contemple o fulgor da verdade difundida por toda parte. (E tratado 16). Quem, porém, ceifa as ditas ceifas, tem dupla vantagem no ceifar: uma, enquanto recebe o prêmio: por isso se diz: E o que ceifa recebe salário; o que julgo dito por causa das futuras remunerações; outra, o que se segue, E junta fruto para a vida eterna, denota um certo bom hábito do intelecto, que é fruto vindo da própria especulação. Julgo, porém, que em qualquer doutrina semeia quem excogita os princípios, que outros, recebendo e tratando, se puderem exprimir algo de novo, juntando, tornam-se, pela graça da sua invenção, causa para os pósteros de, ceifando, recolherem como frutos maduros. Quanto mais convém contemplar isto na arte das artes? Com efeito, os semeadores são Moisés e os Profetas, que precederam a vinda de Cristo; os ceifadores, porém, são os Apóstolos, que receberam Cristo e perscrutaram a sua glória. A semente era, porém, toda a razão segundo a revelação do mistério, obscurecido pelo silêncio nos tempos passados: as regiões, isto é, as Escrituras legais e proféticas, ainda não tinham embranquecido para os que de modo algum foram capazes da vinda do Verbo. Quanto a alegrar-se ao mesmo tempo o que semeia e o que ceifa, será quando houver privação de tristeza e angústia no século futuro. Quando também Jesus se transfigurou em glória, ao mesmo tempo com os ceifadores Pedro, Tiago e João, Moisés e Elias, semeadores, igualmente se alegram ao ver a glória do Filho de Deus. Atende, porém, se isto que digo, um e outro, pode entender-se por causa de uma e outra conduta de vida em que os homens foram justificados: de modo que se possa dizer um cultor da lei, outro do Evangelho: e contudo exultam ao mesmo tempo, quando o mesmo fim é posto por um só Deus, por um só Cristo, num só Espírito Santo. Aos trabalhos, porém, dos Profetas e de Moisés vieram os Apóstolos, instruídos por Jesus, ceifando, e recolhendo nos celeiros o intelecto da alma escondido nas suas Escrituras: e sempre os que devidamente recebem a disciplina levam os trabalhos dos anteriores a maior evidência, não só os que lançaram as sementes são trabalhadores.
