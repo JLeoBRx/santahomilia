@@ -1,0 +1,470 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 trecho 5",
+   "latim": "sed relatores volentes erigere eos qui audiebant, in invidiam, ita annuntiabant",
+   "traducao": "mas os relatores, querendo erguer à inveja os que ouviam, anunciavam assim",
+   "nota": "«in invidiam» liga-se a «erigere» (erguer à inveja); «relatores» → «relatores»."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "latim": "Luc. 3: «Ipse vos baptizabit in Spiritu sancto et igne.»",
+   "traducao": "Lc 3: “Ele vos batizará no Espírito Santo e no fogo.”",
+   "nota": "Referência na forma brasileira; aspas «» → “”; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "latim": "sed ex media parte",
+   "traducao": "mas pela metade",
+   "nota": "«ex media parte» → «pela metade»."
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "latim": "venerabantur tamen Deum qui a monte Samaritanos seipsos vocabant",
+   "traducao": "veneravam, contudo, a Deus os que, pelo monte, se chamavam samaritanos",
+   "nota": "O latim traz «qui ... vocabant» (sujeito do verbo «veneravam»); li «qui» como sujeito, e «a monte» → «pelo monte». Dúvida em G."
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "latim": "Ad quem igitur ipsius regionis locum Dominus verterit, Evangelista ostendit",
+   "traducao": "A que lugar dessa região, pois, o Senhor se dirigiu, o evangelista mostra",
+   "nota": "«verterit» (perfeito do subjuntivo, interrogativa indireta) → «se dirigiu»."
+  },
+  {
+   "bloco": "secao 1 trecho 12",
+   "latim": "Genesi 48: «Do tibi partem unam extra fratres tuos, quam tuli de manu Amorrhaei, in gladio et arcu meo:»",
+   "traducao": "Gn 48: “Dou-te uma parte além dos teus irmãos, que tomei da mão do amorreu, com a minha espada e o meu arco:”",
+   "nota": "Referência na forma brasileira; os dois-pontos antes do fecho das aspas ficam como no latim; «Amorrhaei» → «do amorreu» (minúscula); não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 1 trecho 15",
+   "latim": "non subjugalibus utitur, sed ita difficulter incedit ut ex itinere fatigetur",
+   "traducao": "não usa de animais de carga, mas caminha tão dificultosamente que se fatiga do caminho",
+   "nota": "«subjugalibus» → «animais de carga»; «ita ... ut» → «tão ... que»."
+  },
+  {
+   "bloco": "secao 1 trecho 17",
+   "latim": "Non in throno aut pulvinari, sed simpliciter ut contingebat super terram.",
+   "traducao": "Não em trono ou almofada, mas simplesmente como acontecia, sobre a terra.",
+   "nota": "«pulvinari» → «almofada»."
+  },
+  {
+   "bloco": "secao 1 trecho 19",
+   "latim": "idest fidelitatem eorum qui eum reprobaverunt",
+   "traducao": "isto é, a infidelidade dos que o reprovaram",
+   "nota": "«fidelitatem» → «infidelitatem» (tabela D5, l315:1784:1422)."
+  },
+  {
+   "bloco": "secao 1 trecho 19",
+   "latim": "Praedium autem non tam Joseph quam Christo arbitror derelictum, cujus figuram Joseph portaverit; quem vere sol adorat et luna et omnes stellae.",
+   "traducao": "A propriedade, porém, julgo que foi deixada não tanto a José quanto a Cristo, cuja figura José trazia; a quem verdadeiramente o sol adora, e a lua e todas as estrelas.",
+   "nota": "«cujus figuram Joseph portaverit»: «cujus» liga-se a Cristo, «figuram» é objeto, José é sujeito; «quem» liga-se a José, ou a Cristo? Li Cristo (figura de quem José trazia). Dúvida em G."
+  },
+  {
+   "bloco": "secao 1 trecho 21",
+   "latim": "intelligere mundi hujus infirmas partes, idest terrenas",
+   "traducao": "entender as partes ínfimas deste mundo, isto é, as terrenas",
+   "nota": "«infirmas» → «infimas» (tabela D5, l315:2429:2790)."
+  },
+  {
+   "bloco": "secao 2 trecho 2",
+   "latim": "Pertinet autem ad imaginem rei, quod ab alienigenis venit",
+   "traducao": "Pertence, porém, à imagem da coisa que ela venha de estrangeiros",
+   "nota": "«quod ... venit» sujeito → «que ela venha»; indicativo no latim, mas sujeito do verbo «pertinet»; alternativa: «o fato de vir de estrangeiros»."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "latim": "Congrue autem disputatio ad mulierem a siti sumpsit occasionem",
+   "traducao": "Convenientemente, porém, a conversa tomou da sede a ocasião para com a mulher",
+   "nota": "«disputatio» → «conversa»; «a siti sumpsit» → «tomou da sede»."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "collocutores et secutores Domini orbis terrarum, Maxime autem qui ex humilibus sunt",
+   "traducao": "interlocutores e seguidores do Senhor do orbe da terra. Sobretudo, porém, os que são de condição humilde",
+   "nota": "«Domini orbis terrarum» → «do Senhor do orbe da terra»; a vírgula de Parma antes de «Maxime» (maiúscula) vira ponto, como a maiúscula pede; dúvida em G."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "Mulier ergo audiens, Da mihi bibere, valde sapienter ad formandam interrogationem eum qui a Christo accepit sermonem",
+   "traducao": "A mulher, pois, ouvindo, Dá-me de beber, muito sabiamente, para formar a pergunta, àquele que de Cristo recebeu a palavra",
+   "nota": "«ad formandam interrogationem» gerundivo → «para formar a pergunta»; «sermonem» → «palavra» (fala); a frase não tem verbo principal; mantida à letra; dúvida em G."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "Etsi enim oportebat custodire Jesum, ut non couteretur illi; non tamen oportebat illam custodire.",
+   "traducao": "Ainda que convinha, com efeito, que Jesus se guardasse de comunicar-se com ela; não convinha, contudo, que ela se guardasse.",
+   "nota": "«oportebat custodire Jesum» → «convinha que Jesus se guardasse»; «ut non couteretur» → «de comunicar-se»."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "latim": "quia indifferens erat de reliquo tales observantias praeterire",
+   "traducao": "porque era indiferente, quanto ao mais, passar por tais observâncias",
+   "nota": "«de reliquo» → «quanto ao mais»."
+  },
+  {
+   "bloco": "secao 2 trecho 8",
+   "latim": "Si scires donum Dei, et quis est qui dicit, Da mihi, tu forsitan petisses",
+   "traducao": "Se conhecesses o dom de Deus, e quem é o que diz, Dá-me de beber, tu talvez lhe terias pedido",
+   "nota": "«Da mihi, tu forsitan» → «Da mihi bibere, tu forsitan» (tabela D5, l316:1675:432)."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "latim": "ipsum autem Salvatorem jubet Pater poscere. ut det illi",
+   "traducao": "ao próprio Salvador, porém, manda o Pai pedir, para que lhe dê",
+   "nota": "«poscere.» → «poscere,» (tabela D5, l316:2323:669): o ponto vira vírgula."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "latim": "Psal. 2: «Postula a me, et dabo tibi gentes hereditatem tuam.»",
+   "traducao": "Sl 2: “Pede-me, e dar-te-ei as nações por herança tua.”",
+   "nota": "«Psal.» → «Sl»; «gentes» → «as nações»; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "latim": "Luc. 11: «Petite et dabitur vobis.»",
+   "traducao": "Lc 11: “Pedi, e vos será dado.”",
+   "nota": "Referência brasileira; «Petite» → «Pedi»."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "latim": "Et ideo signanter dicit: Petisses et dedisset tibi.",
+   "traducao": "E por isso diz significativamente: Terias pedido, e ele te teria dado.",
+   "nota": "«signanter» → «significativamente»."
+  },
+  {
+   "bloco": "secao 2 trecho 11",
+   "latim": "nec ad se illud unde manabat admiserit, sed in rupto meatu tamquam a fontis tramite separata fuerit",
+   "traducao": "e não tiver admitido a si aquilo donde brotava, mas, em conduto rompido, como que separada do curso da fonte",
+   "nota": "«nec ... admiserit» e «separata fuerit»: sujeito é a água; «rupto meatu» → «conduto rompido»."
+  },
+  {
+   "bloco": "secao 2 trecho 12",
+   "latim": "Per ignis quidem appellationem erectivam et calidum gratiae, et consumptivum peccatorum aenigmatice insinuat",
+   "traducao": "Pelo nome de fogo insinua enigmaticamente o ardor erguedor da graça, e consumidor dos pecados",
+   "nota": "«erectivam» e «consumptivum» → «erguedor» e «consumidor»; «calidum» → «ardor»; sem precedente."
+  },
+  {
+   "bloco": "secao 2 trecho 13",
+   "latim": "ascensiones in corde suo disponens",
+   "traducao": "dispondo ascensões no seu coração",
+   "nota": "«ascensiones» → «ascensões» (alusão a Sl 83,6)."
+  },
+  {
+   "bloco": "secao 2 trecho 15",
+   "latim": "tu non fers: de hac ergo aqua viva mihi dare non potes, quoniam hauritorium non habes",
+   "traducao": "e eu levo com que tirar e tu não levas",
+   "nota": "«huriam» → «hauriam» (tabela D5, l316:2612:2924): «unde huriam» → «com que tirar»."
+  },
+  {
+   "bloco": "secao 2 trecho 16",
+   "latim": "alium autem meliorem non est te habere, nisi confitearis te ipsum majorem esse Jacob",
+   "traducao": "outra melhor, porém, não é possível que tenhas, a não ser que confesses que tu mesmo és maior do que Jacó",
+   "nota": "«non est te habere» → «não é possível que tenhas»."
+  },
+  {
+   "bloco": "secao 3 trecho 1",
+   "latim": "Non autem ab accusatione, sed ex supereminentia comparationem facit",
+   "traducao": "Faz a comparação não por acusação, mas por superioridade",
+   "nota": "Ordem do português adaptada; «supereminentia» → «superioridade»."
+  },
+  {
+   "bloco": "secao 3 trecho 2",
+   "latim": "Promittebat ergo venam quamdam in satietatem Spiritus sancti.",
+   "traducao": "Prometia, pois, uma veia, para a saciedade do Espírito Santo.",
+   "nota": "«venam» → «veia»; «in satietatem» → «para a saciedade»; a nota de Parma (3) traz «Al. saginam quamdam in societatem»; mantive o texto."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "latim": "nam primum quidem aestimavit eum iniquum quemdam esse Judaeum",
+   "traducao": "primeiro, com efeito, julgou-o um certo judeu iníquo",
+   "nota": "«iniquum» → «iníquo» (alternativa: «injusto»)."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "latim": "Dederat autem Deus aliquando servo suo Eliae ut. per dies quadraginta",
+   "traducao": "Deus tinha dado, aliás, uma vez, ao seu servo Elias, que por quarenta dias",
+   "nota": "«ut.» → «ut» (tabela D5, l317:2580:339): o ponto sai; «ut» traduzido «que» (consecutiva)."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "latim": "«Venite ad me omnes qui laboratis et onerati estis, et ego vos reficiam:» Matth. 11.",
+   "traducao": "“Vinde a mim todos os que trabalhais e estais carregados, e eu vos aliviarei:” Mt 11.",
+   "nota": "Aspas «» → “”; os dois-pontos antes do fecho ficam; «reficiam» → «aliviarei»; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "latim": "Per virum suum ei volebat aquam illam dare. An quia non intelligebat, per virum suum eam volebat docere? forte sicut Apostolus dicit",
+   "traducao": "Por meio do seu varão queria dar-lhe aquela água. Ou porque não entendia, por meio do seu varão queria ensiná-la? talvez como diz o Apóstolo",
+   "nota": "«An» → «Ou»; «forte» → «talvez», sem verbo no subjuntivo; a nota de Parma (4) diz «Al. omittitur forte»."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "latim": "1 Corinth. 14: «Si quae volunt discere, domi viros suos interrogent.»",
+   "traducao": "1Cor 14: “Se querem aprender algo, interroguem em casa os seus varões.”",
+   "nota": "Referência brasileira; «viros» → «varões»; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "latim": "«Nos sensum Christi habemus:» 1 Corinth. 2.",
+   "traducao": "“Nós temos o sentido de Cristo:” 1Cor 2.",
+   "nota": "Aspas e dois-pontos mantidos; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "latim": "Volebat autem mulier sine aqua Jacob, angelicam et super hominem discere veritatem",
+   "traducao": "Queria a mulher, porém, sem a água de Jacó, aprender a verdade angélica e acima do homem",
+   "nota": "«super hominem» → «acima do homem»."
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "latim": "non reliquendos illos quinque libros, sed spiritualiter intelligendos",
+   "traducao": "não para deixá-los, mas para serem entendidos espiritualmente",
+   "nota": "«reliquendos» → «relinquendos» (tabela D5, l318:1068:1331): «não deixando aqueles cinco livros»."
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "latim": "Sed quoniam non credens Christo, adhuc illorum quinque virorum, idest quinque librorum, copulatione tenebatur, potest movere quomodo dici potuerit",
+   "traducao": "Mas porque, não crendo em Cristo, ainda era mantida pela união com aqueles cinco varões, isto é, os cinco livros, pode mover como se pôde dizer",
+   "nota": "Sujeito de «potest movere» é a objeção; traduzi à letra."
+  },
+  {
+   "bloco": "secao 3 trecho 11",
+   "latim": "error ille non erat legitimus vir, sed adulter",
+   "traducao": "aquele erro não era varão legítimo, mas adúltero",
+   "nota": "«vir» → «varão» (no sentido de marido simbólico)."
+  },
+  {
+   "bloco": "secao 3 trecho 12",
+   "latim": "Ubi autem decebat confutari a Jesu putatum Samaritanae virum, non esse virum, nisi apud fontem Jacob?",
+   "traducao": "Onde, porém, convinha que o varão suposto da samaritana fosse refutado por Jesus como não sendo varão, senão junto à fonte de Jacó?",
+   "nota": "«decebat confutari» → «convinha que fosse refutado»; «putatum virum» → «varão suposto»."
+  },
+  {
+   "bloco": "secao 4 trecho 1",
+   "latim": "Mulier autem a Christo reprehensa, non contristata est, neque dimittens fugit; sed admiratur magis, et immoratur",
+   "traducao": "A mulher, porém, repreendida por Cristo, não se entristeceu, nem foi-se embora; mas admira-se mais, e demora-se",
+   "nota": "«dimittens fugit» → «foi-se embora»."
+  },
+  {
+   "bloco": "secao 4 trecho 1",
+   "latim": "In hoc quod mihi occulta dicis, ostenderis Propheta esse.",
+   "traducao": "Por me dizeres as coisas ocultas, mostras-te profeta.",
+   "nota": "«ostenderis» (perfeito do subjuntivo como futuro) → «mostras-te»."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "latim": "Matth. 13: «Non est Propheta sine honore nisi in patria sua.»",
+   "traducao": "Mt 13: “Não há profeta sem honra senão na sua pátria.”",
+   "nota": "Referência brasileira; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 4 trecho 4",
+   "latim": "Et incipit quaerere quod illam solet movere",
+   "traducao": "E começa a perguntar o que costuma movê-la",
+   "nota": "«quaerere» → «perguntar»."
+  },
+  {
+   "bloco": "secao 4 trecho 5",
+   "latim": "Quod autem dicit, Patres nostri, eos qui circa Abraham sunt intelligit: etenim illic ajunt filium suum obtulisse.",
+   "traducao": "O que, porém, diz, Nossos pais, entende os que estão em torno de Abraão: dizem, com efeito, que ali ele ofereceu o seu filho.",
+   "nota": "«circa Abraham» → «em torno de Abraão»; «ajunt» → «dizem»."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "latim": "Verum, quia udaei, a quibus salus processit",
+   "traducao": "Em verdade, porque os judeus, de quem procedeu a salvação",
+   "nota": "«udaei» → «Judaei» (tabela D5, l318:2047:1561)."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "latim": "exemplum sunt opinantium sanos sermones, Samaritani vero diversimode opinantium",
+   "traducao": "são exemplo dos que opinam sãs palavras, os samaritanos, porém, dos que opinam diversamente",
+   "nota": "«sermones» → «palavras» (fala/discurso); «sanos» → «sãs»."
+  },
+  {
+   "bloco": "secao 4 trecho 7",
+   "latim": "Sed qui tentant, assimilantur his qui sine navi pelagus tentant transire; qui parum quidem natare sufficiunt, ultra vero procedentes cito merguntur.",
+   "traducao": "Mas os que tentam são semelhantes aos que tentam atravessar o mar sem navio; que bastam para nadar um pouco, mas, indo além, logo se afogam.",
+   "nota": "«sufficiunt» → «bastam»; «merguntur» → «se afogam»."
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "latim": "sed «nisi credideritis non intelligetis:» Isa. 7.",
+   "traducao": "mas “se não crerdes, não entendereis:” Is 7.",
+   "nota": "Aspas, dois-pontos e referência brasileira; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 4 trecho 11",
+   "latim": "Quod dico vos, quantum ad vocem, Samaritani, quantum ad anagogem, qui erga Scripturas alienae sunt opinionis.",
+   "traducao": "O que diz vós, quanto à palavra, são os samaritanos, quanto à anagogia, os que são de opinião alheia quanto às Escrituras.",
+   "nota": "«vox» → «palavra» (voz, o termo); «anagogem» → «anagogia». A nota de Parma (2) traz outra redação (Nicolai); mantive o texto de Parma."
+  },
+  {
+   "bloco": "secao 4 trecho 12",
+   "latim": "Rom. 9: «Ex quibus est Christus secundum carnem.»",
+   "traducao": "Rm 9: “Dos quais é Cristo segundo a carne.”",
+   "nota": "Referência brasileira; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 4 trecho 12",
+   "latim": "sed ipsum quod est apud nos, a Judaeis orationis principium habuit",
+   "traducao": "mas o que há em nós mesmo, dos judeus teve princípio da oração",
+   "nota": "Frase obscura; «ipsum quod est apud nos» → «o que há em nós mesmo»; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 13",
+   "latim": "Multum igitur dedit Judaeis, ex quorum persona dixerat: Nos adoramus quod scimus sed non ex persona Judaeorum reproborum",
+   "traducao": "Muito, pois, deu aos judeus, em cuja pessoa tinha dito: Nós adoramos o que sabemos, mas não em pessoa dos judeus reprovados",
+   "nota": "«ex persona» → «em pessoa de»; falta pontuação antes de «sed» no latim; mantida."
+  },
+  {
+   "bloco": "secao 4 trecho 14",
+   "latim": "Sic igitur superabundantius vobis habent Judaei, o mulier, in modo adorationis",
+   "traducao": "Assim, pois, mais abundantemente têm, ó mulher, os judeus a vosso respeito, quanto ao modo de adoração",
+   "nota": "«superabundantius vobis habent» → «mais abundantemente têm ... a vosso respeito»; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 15",
+   "latim": "Rom. 1: «Cui servio in spiritu meo.»",
+   "traducao": "Rm 1: “A quem sirvo em meu espírito.”",
+   "nota": "Referência brasileira; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 4 trecho 16",
+   "latim": "Bis autem scribitur, Venit hora: et primo quidem non adest, Et nunc est.",
+   "traducao": "Escreve-se, porém, duas vezes, Vem a hora: e a primeira vez não está presente, E agora é.",
+   "nota": "A nota (7) de Parma dá a leitura de Nicolai, mais clara; mantive o texto de Parma."
+  },
+  {
+   "bloco": "secao 4 trecho 16",
+   "latim": "quae civitas esse dicitur a Christo celsi Principis",
+   "traducao": "cidade que se diz ser de Cristo, o Príncipe altíssimo",
+   "nota": "«a Christo celsi Principis»: li «a Christo» como «de Cristo» e «celsi Principis» em aposição a Cristo; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 16",
+   "latim": "Cum autem venerit temporis complementum, tunc nequaquam pensandum verum cultum Hierosolymis, idest in praesenti Ecclesia, amplius pertractari",
+   "traducao": "Quando, porém, vier a plenitude do tempo, então de modo algum se deve considerar que o verdadeiro culto seja tratado mais em Jerusalém, isto é, na Igreja presente",
+   "nota": "«nequaquam pensandum ... pertractari» → «de modo algum se deve considerar que ... seja tratado»; alcance da negação."
+  },
+  {
+   "bloco": "secao 4 trecho 16",
+   "latim": "Cum autem haec hora evenerit, Patri aliquis in filium deputatur. Eapropter non dictum est, Adorabitis Deum, sed adorabitis Patrem.",
+   "traducao": "Quando, porém, esta hora tiver chegado, alguém é atribuído ao Pai no Filho. Por isso não foi dito, Adorareis a Deus, mas adorareis o Pai.",
+   "nota": "«in filium» com minúscula no latim; «Filho» com maiúscula em português (Cristo); perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 20",
+   "latim": "2 Corinth. 3: «Ubi spiritus Domini, ibi libertas.»",
+   "traducao": "2Cor 3: “Onde está o Espírito do Senhor, aí está a liberdade.”",
+   "nota": "Referência brasileira; «spiritus» minúscula no latim, «Espírito» na tradução (o Espírito do Senhor); não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 4 trecho 22",
+   "latim": "quia veri adoraratores non localiter, sed spiritualiter adorant",
+   "traducao": "que os verdadeiros adoradores não adoram localmente, mas espiritualmente",
+   "nota": "«adoraratores» → «adoratores» (tabela D5, l319:2470:3564)."
+  },
+  {
+   "bloco": "secao 4 trecho 22",
+   "latim": "Rom. 8: «Qui spiritu Dei aguntur, hi filii sunt Dei;»",
+   "traducao": "Rm 8: “Os que são guiados pelo Espírito de Deus, estes são filhos de Deus;”",
+   "nota": "Aspas e ponto e vírgula antes do fecho ficam; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 4 trecho 22",
+   "latim": "quia vero veritas, veros",
+   "traducao": "porque, porém, é a verdade, verdadeiros",
+   "nota": "Elíptica; traduzi à letra."
+  },
+  {
+   "bloco": "secao 4 trecho 23",
+   "latim": "Quaerebas montem forte ad orandum, ut Deo esses propinquior",
+   "traducao": "Procuravas talvez um monte para orar, para estares mais próximo de Deus",
+   "nota": "«forte» (advérbio) → «talvez» sem verbo no subjuntivo a seguir; «ut ... esses» → «para estares»."
+  },
+  {
+   "bloco": "secao 4 trecho 23",
+   "latim": "«Ascensiones (inquit Psal 82) in corde ejus in convalle plorationis»",
+   "traducao": "“As ascensões (diz o Sl 82) no seu coração, no vale das lágrimas”",
+   "nota": "O latim traz «Psal 82»; mantive «Sl 82». A numeração da Vulgata para este versículo é 83; registrei em G."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l315:1784:1422",
+   "bloco": "secao 1 trecho 19",
+   "parma": "fidelitatem",
+   "le": "infidelitatem",
+   "traducao": "isto é, a infidelidade dos que o reprovaram",
+   "nota": "«fidelitatem» → «infidelitatem»."
+  },
+  {
+   "chave": "l315:2429:2790",
+   "bloco": "secao 1 trecho 21",
+   "parma": "infirmas",
+   "le": "infimas",
+   "traducao": "entender as partes ínfimas deste mundo",
+   "nota": "«infirmas» → «infimas»."
+  },
+  {
+   "chave": "l316:1675:432",
+   "bloco": "secao 2 trecho 8",
+   "parma": "Da mihi, tu forsitan",
+   "le": "Da mihi bibere, tu forsitan",
+   "traducao": "Dá-me de beber, tu talvez lhe terias pedido",
+   "nota": "«Da mihi, tu forsitan» → «Da mihi bibere, tu forsitan»."
+  },
+  {
+   "chave": "l316:2323:669",
+   "bloco": "secao 2 trecho 9",
+   "parma": "poscere.",
+   "le": "poscere,",
+   "traducao": "manda o Pai pedir, para que lhe dê",
+   "nota": "«poscere.» → «poscere,»."
+  },
+  {
+   "chave": "l316:2612:2924",
+   "bloco": "secao 2 trecho 15",
+   "parma": "huriam",
+   "le": "hauriam",
+   "traducao": "e eu levo com que tirar e tu não levas",
+   "nota": "«huriam» → «hauriam»."
+  },
+  {
+   "chave": "l317:2580:339",
+   "bloco": "secao 3 trecho 6",
+   "parma": "ut.",
+   "le": "ut",
+   "traducao": "que por quarenta dias",
+   "nota": "«ut.» → «ut»."
+  },
+  {
+   "chave": "l318:1068:1331",
+   "bloco": "secao 3 trecho 10",
+   "parma": "reliquendos",
+   "le": "relinquendos",
+   "traducao": "mas para serem entendidos espiritualmente",
+   "nota": "«reliquendos» → «relinquendos»."
+  },
+  {
+   "chave": "l318:2047:1561",
+   "bloco": "secao 4 trecho 6",
+   "parma": "udaei",
+   "le": "Judaei",
+   "traducao": "Em verdade, porque os judeus, de quem procedeu a salvação",
+   "nota": "«udaei» → «Judaei»."
+  },
+  {
+   "chave": "l319:2470:3564",
+   "bloco": "secao 4 trecho 22",
+   "parma": "adoraratores",
+   "le": "adoratores",
+   "traducao": "que os verdadeiros adoradores não adoram localmente",
+   "nota": "«adoraratores» → «adoratores»."
+  }
+ ],
+ "exames": {}
+}

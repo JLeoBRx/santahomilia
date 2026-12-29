@@ -1,0 +1,257 @@
+@capitulo 4 | Parma p. 301–313
+@lingua pt-BR
+@original latim/jo04.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 3, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo04.json
+@parcial secoes 1-4
+
+@secao 1 | Vulgata Jo 4,1-6 | atual Jo 4,1-6 | Parma p. 301 (Evangelho), p. 302–303 (comentário)
+
+@evangelho
+Quando, pois, Jesus conheceu que os fariseus tinham ouvido que Jesus faz mais discípulos e batiza mais do que João; embora Jesus não batizasse, mas os seus discípulos, deixou a Judeia, e foi de novo à Galileia. Convinha, porém, que ele passasse pelo meio da Samaria. Veio, pois, a uma cidade da Samaria que se chama Sicar, junto à propriedade que Jacó deu a José, seu filho. Estava ali a fonte de Jacó; Jesus, porém, fatigado do caminho, sentava-se assim sobre a fonte: era, porém, quase a hora sexta.
+
+@trecho Glosa
+Depois que o evangelista mostrou como João reprimiu a inveja dos seus discípulos, que tinham concebido pelo progresso da doutrina de Cristo; mostra aqui como Cristo se esquivou da malícia dos fariseus, que contra ele, pela mesma causa, eram movidos pelo zelo da inveja: por isso se diz: Quando, pois, Jesus conheceu que os fariseus tinham ouvido.
+
+@trecho Agostinho | sobre João, tratado 15
+Certamente o Senhor, se soubesse que os fariseus tinham conhecido dele que fazia mais discípulos, e que batizava mais, de modo que isso lhes valesse para a salvação de o seguirem, não deixaria a terra da Judeia, mas ficaria ali por causa deles; porque, porém, conheceu a ciência deles, e ao mesmo tempo a inveja, porque não aprenderam isso para o seguirem, mas para o perseguirem, foi-se dali. Podia, de fato, mesmo presente, não ser detido por eles, se não quisesse; mas em toda coisa que fez como homem, dava exemplo aos homens que haviam de crer nele, de que todo servo de Deus não peca se se retirar para outro lugar, vendo o furor dos que o perseguem. Fez, pois, isso aquele bom mestre, para ensinar, não para temer.
+
+@trecho Crisóstomo | hom. 30
+Fez isso também para mitigar a inveja deles. É conveniente também que ele o tenha feito, para que não se descresse da dispensação da carne: se, com efeito, retido tivesse fugido, a verdade da carne teria caído em suspeita.
+
+@trecho Agostinho | no lugar citado
+Talvez, porém, mova isto que foi dito, Batizava mais do que João; e depois se acrescentou, Embora Jesus não batizasse. Que é, pois? Foi dito falso, e foi corrigido?
+
+@trecho Crisóstomo | hom. 30
+Não batizava, porém, o próprio Cristo; mas os relatores, querendo erguer à inveja os que ouviam, anunciavam assim, a saber, que Cristo batizava mais do que João. Mas por que causa ele mesmo não batizava, João predisse dizendo, Lc 3: “Ele vos batizará no Espírito Santo e no fogo.” Ainda não dava, porém, o Espírito Santo: convenientemente, pois, nem batizava. Os discípulos, porém, o faziam, querendo levar muitos à doutrina salutar: para que, com efeito, não congregassem sempre, andando em volta, os que haviam de crer, como fez com Simão e o irmão, por isso instituíram batizar. Nada mais tinha, com efeito, o batismo dos discípulos do que o batismo de João: ambos eram, com efeito, desprovidos da graça que vem do Espírito; e para ambos havia uma só causa, a saber, levar a Cristo os que eram batizados.
+
+@trecho Agostinho | acima
+Ou de outro modo. Ambas as coisas são verdadeiras: porque Jesus batizava e não batizava: batizava, com efeito, porque ele mesmo purificava; não batizava, porque ele mesmo não mergulhava. Os discípulos prestavam o ministério do corpo; ele prestava o auxílio da majestade, de quem foi dito, acima em 1: Este é o que batiza.
+
+@trecho Alcuíno
+Costuma-se, porém, perguntar se no batismo dos discípulos de Cristo era dado o Espírito Santo, quando se diz abaixo em 7, O Espírito Santo ainda não tinha sido dado, porque Jesus ainda não fora glorificado. Mas deve-se saber que o Espírito era dado, embora não com aquela manifestação com que, depois da ascensão, foi dado em línguas de fogo; porque, assim como o próprio Cristo, no homem que trazia, sempre tinha o Espírito, mas contudo depois desceu visivelmente sobre ele batizado o Espírito em espécie de pomba; assim, antes da vinda manifesta e visível do Espírito Santo, quaisquer santos puderam tê-lo ocultamente.
+
+@trecho Agostinho | a Seleuciano (carta 108)
+Entendemos, porém, que os discípulos de Cristo já tinham sido batizados ou pelo batismo de João, como alguns julgam, ou, o que é mais crível, pelo batismo de Cristo: não faltou, com efeito, ao ministério de batizar, para ter servos batizados por quem batizasse os demais, ele que não faltou ao ministério daquela humildade, quando lhes lavou os pés.
+
+@trecho Crisóstomo | hom. 30 sobre João
+Retirando-se, porém, Cristo da Judeia, adere de novo aos mesmos a quem antes: por isso se acrescenta: E foi de novo à Galileia. Assim como os Apóstolos, expulsos pelos judeus, foram aos gentios; assim também Cristo se aproxima dos samaritanos; mas, retirando dos judeus toda escusa, não vai a eles principalmente, mas como de passagem; o que o evangelista mostra ocultamente, dizendo: Convinha, porém, que ele passasse pelo meio da Samaria. Toma, porém, esta denominação, porque o monte da Samaria se chamava Somer, daquele que o possuiu; mas os que ali habitavam outrora não se chamavam samaritanos, mas israelitas. Com o tempo, porém, ofenderam a Deus, e o rei dos assírios não permitiu que continuassem a morar ali; mas levou-os para a Babilônia e para os medos; na Samaria, porém, fez habitar gentios trazidos de diversos lugares. Querendo Deus mostrar que não entregou os judeus por fraqueza, mas por causa dos pecados dos que foram entregues; enviou aos bárbaros leões, que os dilaceravam. Anunciadas estas coisas ao rei, envia um sacerdote para lhes transmitir as leis de Deus. Mas contudo nem assim cessaram totalmente da impiedade, mas pela metade. Com efeito, com o tempo voltaram de novo aos ídolos, veneravam, contudo, a Deus os que, pelo monte, se chamavam samaritanos.
+
+@trecho Beda
+Por isso, porém, convinha que ele passasse pela Samaria, porque está situada entre a Judeia e a Galileia. A Samaria é, porém, cidade de insigne província da Palestina, a tal ponto que toda a região a ela associada se chama Samaria. A que lugar dessa região, pois, o Senhor se dirigiu, o evangelista mostra: por isso se diz: Veio, pois, a uma cidade da Samaria, que se chama Sicar.
+
+@trecho Crisóstomo | mesma hom.
+Aquele lugar era onde, por causa de Dina, Levi e Simeão fizeram grave matança.
+
+@trecho Teofilato
+Depois que os filhos de Jacó tornaram deserta aquela cidade, matando os siquemitas, esta cidade deserta, com o tempo, Jacó a deu em sorte a José: por isso se diz em Gn 48: “Dou-te uma parte além dos teus irmãos, que tomei da mão do amorreu, com a minha espada e o meu arco:” e é isto que se acrescenta: Junto à propriedade que Jacó deu a José, seu filho.
+
+@ligacao
+Segue-se: Estava ali a fonte de Jacó.
+
+@trecho Agostinho | sobre João, tratado 15
+Era um poço; mas todo poço é fonte, nem toda fonte é poço: onde, com efeito, a água brota da terra, e serve aos que tiram, chama-se fonte: mas se está à mão e à superfície, chama-se só fonte; se, porém, está no alto e na profundeza, chama-se assim poço sem perder o nome de fonte.
+
+@trecho Teofilato
+Por que, porém, o evangelista faz menção da propriedade e da fonte? Primeiro, para que, quando ouvires a mulher dizer que nosso pai Jacó nos deu esta fonte, não te admires; segundo, pela lembrança da fonte e da propriedade somos instruídos de que as coisas que os Patriarcas, por causa da fé que tinham em Deus, alcançaram, os judeus, por causa da sua impiedade, perderam, e os lugares deles foram entregues aos gentios: por isso nada de novo acontece agora, o fato de os gentios, em vez dos judeus, terem alcançado o reino dos céus.
+
+@trecho Crisóstomo | hom. 30 sobre João
+Cristo, pois, aproximando-se da Samaria, rejeitando a vida fácil e deliciosa, e seguindo a laboriosa, não usa de animais de carga, mas caminha tão dificultosamente que se fatiga do caminho; instruindo-nos a estarmos tão alheios ao supérfluo que retiremos de nós muitas coisas necessárias; e isto o evangelista mostra, dizendo: Jesus, pois, fatigado do caminho.
+
+@trecho Agostinho | mesmo tratado
+Encontramos Jesus forte e fraco: forte, porque no princípio era o Verbo; fraco, porque o Verbo se fez carne. Assim, pois, o fraco Jesus, fatigado do caminho, sentava-se sobre a fonte.
+
+@trecho Crisóstomo | mesma hom.
+Como se dissesse: Não em trono ou almofada, mas simplesmente como acontecia, sobre a terra. O sentar-se, porém, fez-se por causa do trabalho, e para esperar os discípulos, e por causa do calor para refrescar o corpo junto à fonte: por isso se segue: Era, porém, quase a hora sexta.
+
+@trecho Teofilato
+E para que ninguém acusasse o Senhor de ter vindo à Samaria, quando proibira isso aos seus discípulos; por isso diz que se sentava perto daquele lugar, a saber, cansado do caminho.
+
+@trecho Alcuíno
+Misticamente, porém, o Senhor deixou a Judeia, isto é, a infidelidade dos que o reprovaram, e pelos Apóstolos foi à Galileia, isto é, à volubilidade deste mundo, ensinando os seus a transmigrar dos vícios às virtudes. A propriedade, porém, julgo que foi deixada não tanto a José quanto a Cristo, cuja figura José trazia; a quem verdadeiramente o sol adora, e a lua e todas as estrelas. A esta propriedade veio o Senhor, para que os samaritanos, que desejavam reivindicar para si a herança do Patriarca Israel, reconhecessem, e se convertessem a Cristo, que foi feito herdeiro legítimo do Patriarca.
+
+@trecho Agostinho | tratado 15
+O caminho dele é, porém, a carne assumida por nós: aquele que está em toda parte, aonde vai, senão porque não viria a nós se não assumisse a forma da carne visível? Por isso, fatigado do caminho, que é senão fatigado na carne? Por que, pois, a hora sexta? Porque na sexta idade do século. Conta como uma hora uma idade, de Adão até Noé; a segunda, de Noé até Abraão; a terceira, de Abraão até Davi; a quarta, de Davi até a transmigração de Babilônia; a quinta, até o batismo de João: daí se passa a sexta.
+
+@trecho Agostinho | Oitenta e três questões (questão 65)
+À hora sexta, pois, nosso Senhor veio ao poço. Vejo no poço a profundeza tenebrosa. Sou advertido, pois, a entender as partes ínfimas deste mundo, isto é, as terrenas, aonde veio o Senhor Jesus à hora sexta, isto é, na sexta idade do gênero humano, como na velhice do homem velho, de que somos mandados despir-nos para nos revestirmos do novo: a sexta idade, com efeito, é a velhice: porque a primeira é a infância, a segunda a meninice, a terceira a adolescência, a quarta a juventude, a quinta a madureza. À hora sexta também veio o Senhor ao poço, isto é, ao meio-dia, de onde já começa este sol visível a declinar para o ocaso: porque, chamados nós por Cristo, a delícia das coisas visíveis diminui, para que o homem interior, recreado pelo amor das invisíveis, volte à luz interior, que jamais se apaga. O fato de que se sentou significa humildade; ou, porque costumam sentar-se os doutores, denuncia a pessoa do mestre.
+
+@secao 2 | Vulgata Jo 4,7-12 | atual Jo 4,7-12 | Parma p. 301 (Evangelho), p. 303–305 (comentário)
+
+@evangelho
+Veio, porém, uma mulher da Samaria tirar água. Disse-lhe Jesus: Dá-me de beber. Os seus discípulos, com efeito, tinham ido à cidade comprar alimentos. Diz-lhe, pois, aquela mulher samaritana: Como tu, sendo judeu, pedes de beber a mim, que sou mulher samaritana? Os judeus, com efeito, não se comunicam com os samaritanos. Respondeu Jesus, e disse-lhe: Se conhecesses o dom de Deus, e quem é o que te diz, Dá-me de beber; tu talvez lhe terias pedido, e ele te teria dado: água viva. Diz-lhe a mulher: Senhor, nem tens com que tirar, e o poço é fundo. Donde, pois, tens a água viva? Acaso és tu maior do que nosso pai Jacó, que nos deu o poço; e dele bebeu ele mesmo, e os seus filhos, e os seus rebanhos?
+
+@trecho Crisóstomo | hom. 30 sobre João
+Para que ninguém diga que ele contraria o seu preceito, falando aos samaritanos, o evangelista pôs muitas causas da sua conversa com a mulher: não veio, com efeito, de antemão para isto, para falar aos samaritanos; mas, porque não veio por isso, não convinha expulsar quem se aproximava: diz-se, com efeito: Veio uma mulher da Samaria tirar água. Vê que mostra também que a mulher saía à água por causa do calor.
+
+@trecho Agostinho | tratado 15
+Esta mulher, porém, é figura da Igreja, não justificada, mas já a justificar-se. Pertence, porém, à imagem da coisa que ela venha de estrangeiros: os samaritanos, com efeito, eram estrangeiros, embora habitassem terras vizinhas: a Igreja havia de vir, com efeito, dos gentios, e alheia à raça dos judeus.
+
+@trecho Teofilato
+Convenientemente, porém, a conversa tomou da sede a ocasião para com a mulher: segue-se, com efeito: Disse-lhe Jesus: Dá-me de beber: porque, segundo a humanidade, tinha sede, tanto por causa do trabalho como por causa do calor.
+
+@trecho Agostinho | Oitenta e três questões (questão 64)
+Tinha sede também Jesus da fé daquela mulher: tem sede, com efeito, da fé daqueles por quem derramou o sangue.
+
+@trecho Crisóstomo | hom. 30 sobre João
+Aprendemos, porém, do Senhor não só a firme robustez nos caminhos, mas também o descuido com os alimentos: os seus discípulos, com efeito, não levavam provisões: por isso, com efeito, acrescenta: Os seus discípulos, porém, tinham ido à cidade comprar alimentos. Daqui o evangelista mostra também Cristo humilde, por ser deixado sozinho. E sem dúvida podia, se quisesse, ou não mandar todos, ou, enquanto eles se iam, ter outros ministros; mas não quis: com efeito, assim acostumou os discípulos a calcar toda soberba. Mas talvez diga alguém: Que há de grande se os discípulos eram humildes, sendo pescadores e fabricantes de tendas? Mas, de repente, tornaram-se mais reverenciados por todos, interlocutores e seguidores do Senhor do orbe da terra. Sobretudo, porém, os que são de condição humilde, quando alguma vez assumem dignidades, mais facilmente se elevam à soberba, por se haverem sem experiência diante de tão grande honra. Retendo, pois, o Senhor os discípulos na mesma humildade, instruía-os a que em tudo se contivessem. A mulher, pois, ouvindo, Dá-me de beber, muito sabiamente, para formar a pergunta, àquele que de Cristo recebeu a palavra: por isso se segue: Diz-lhe, pois, a mulher: Como tu, sendo judeu, pedes de beber a mim, que sou mulher samaritana? Julgou-o judeu, com efeito, pela aparência e pela fala. Considera, porém, como a mulher era indagadora. Ainda que convinha, com efeito, que Jesus se guardasse de comunicar-se com ela; não convinha, contudo, que ela se guardasse. O evangelista, com efeito, não disse que os samaritanos não se comunicavam com os judeus, mas acrescenta: Os judeus, com efeito, não se comunicam com os samaritanos. Os judeus, pois, voltando do cativeiro, tinham-se com zelotipia para com os samaritanos, como para com estrangeiros e agressores. Nem usavam todas as Escrituras: aceitando, com efeito, só as que são de Moisés, não tinham muito cuidado dos Profetas. Procuravam também introduzir-se na nobreza judaica: por isso também os judeus os abominavam, com todos os gentios.
+
+@trecho Agostinho | tratado 13
+E de modo algum os judeus usavam dos vasos deles. E porque a mulher trazia consigo um vasinho, com que tirasse água; admirou-se por isso de que um judeu lhe pedisse de beber, o que os judeus não costumavam fazer.
+
+@trecho Crisóstomo
+Mas como Cristo pediu a ela de beber, não consentindo a lei? Se, porém, alguém disser que ele previa que ela não daria; antes, por isso, nem convinha pedir. Deve-se dizer, pois, que pediu porque era indiferente, quanto ao mais, passar por tais observâncias.
+
+@trecho Agostinho | tratado 13
+Aquele, porém, que pedia de beber, tinha sede da fé da própria mulher: por isso se segue: Respondeu Jesus, e disse-lhe: Se conhecesses o dom de Deus, e quem é o que diz, Dá-me de beber, tu talvez lhe terias pedido, e ele te teria dado água viva.
+
+@trecho Orígenes | tomo 14 sobre João
+É, com efeito, como que uma doutrina, que ninguém recebe o dom divino dos que não o procuram: ao próprio Salvador, porém, manda o Pai pedir, para que lhe dê, segundo aquilo do Sl 2: “Pede-me, e dar-te-ei as nações por herança tua.” E o próprio Salvador diz, Lc 11: “Pedi, e vos será dado.” E por isso diz significativamente: Terias pedido, e ele te teria dado.
+
+@trecho Agostinho | Oitenta e três questões (questão 64)
+Aqui, porém, mostra-lhe que não pedira tal água qual ela mesma tinha entendido; mas porque ele sabia a fé dela, desejava dar ao que tinha sede o Espírito Santo. Esta, com efeito, entendemos corretamente como a água viva, que é o dom de Deus, como ele mesmo diz, Se conhecesses o dom.
+
+@trecho Agostinho
+Sobre João (tratado 15). Chama-se, com efeito, vulgarmente água viva aquela que sai da fonte: aquela, com efeito, que se recolhe da chuva em reservatórios ou cisternas, não se diz água viva: e se tiver brotado da fonte, e parada ficar recolhida em algum lugar, e não tiver admitido a si aquilo donde brotava, mas, em conduto rompido, como que separada do curso da fonte, não se diz água viva.
+
+@trecho Crisóstomo | hom. 30
+A graça do Espírito Santo, com efeito, a Escritura ora chama fogo, ora água; mostrando que estes nomes não são representativos da substância, mas da ação. Pelo nome de fogo insinua enigmaticamente o ardor erguedor da graça, e consumidor dos pecados; pela denominação de água, porém, mostra a purificação que vem do Espírito, e o grande refrigério para as mentes que o recebem.
+
+@trecho Teofilato
+A graça do Espírito Santo, pois, chamou água viva, isto é, vivificante, refrescante e motora. A graça do Espírito Santo, com efeito, move sempre aquele que opera o bem, dispondo ascensões no seu coração.
+
+@trecho Crisóstomo | mesma hom.
+De novo, porém, o Senhor a ergueu da humilde suspeita, que o julgava um dos muitos: dando-lhe, com efeito, muita honra, chama-o Senhor: segue-se, com efeito: Diz-lhe a mulher: Senhor, nem tens com que tirar, e o poço é fundo: donde, pois, tens a água viva?.
+
+@trecho Agostinho | tratado 15
+Vede como entendeu a água viva, a saber, a água que estava naquela fonte; como se dissesse: Tu queres dar-me água viva, e eu levo com que tirar e tu não levas: desta água viva, pois, não podes dar-me, porque não tens balde. Acaso prometes outra fonte? Mas acaso és tu maior do que nosso pai Jacó, que nos deu o poço, e dele bebeu ele mesmo, e os seus filhos e os seus rebanhos?
+
+@trecho Crisóstomo | hom. 30
+Como se dissesse. Não podes dizer que Jacó nos deu esta fonte, e ele mesmo usou de outra: ele mesmo e os seus, com efeito, bebiam dela: o que não seria, se tivesse tido outra melhor. Desta fonte, pois, não pode dar: outra melhor, porém, não é possível que tenhas, a não ser que confesses que tu mesmo és maior do que Jacó. Donde, pois, tens a água que prometes dar-nos?
+
+@trecho Teofilato
+O que, porém, diz, E os seus rebanhos, é indicativo da abundância das águas: como se dissesse; Não só é suave a água, de modo que Jacó dela bebesse e os seus filhos; mas é também tão abundante que basta a tão grande multidão de rebanhos do Patriarca.
+
+@trecho Crisóstomo | mesma hom.
+Vê, porém, como se introduziu na nobreza judaica. Os samaritanos, com efeito, diziam que Abraão era o seu progenitor, como proveniente da Caldeia; mas também chamavam Jacó pai, como sendo seu neto.
+
+@trecho Beda
+Ou então, chama Jacó seu pai, porque ela vivera sob a lei de Moisés, e possuía a propriedade que Jacó dera a José, seu filho.
+
+@trecho Orígenes | tomo 14
+Misticamente, porém, a fonte de Jacó são as Escrituras; já que os instruídos nas Escrituras bebem como Jacó e os seus filhos; os simples, porém, e rudes bebem ao modo dos rebanhos de Jacó.
+
+@secao 3 | Vulgata Jo 4,13-18 | atual Jo 4,13-18 | Parma p. 301–302 (Evangelho), p. 305–306 (comentário)
+
+@evangelho
+Respondeu Jesus, e disse-lhe: Todo o que beber desta água, terá sede de novo; o que, porém, beber da água que eu lhe der, não terá sede para sempre; mas a água que eu lhe der, tornar-se-á nele fonte de água a jorrar para a vida eterna. Diz-lhe a mulher: Senhor, dá-me esta água, para que eu não tenha sede, nem venha aqui tirar. Diz-lhe Jesus: Vai, chama teu varão, e vem aqui. Respondeu a mulher, e disse: Não tenho varão. Diz-lhe Jesus: Disseste bem, Que não tenho varão: cinco varões, com efeito, tiveste, e o que tens agora, não é teu varão. Isto disseste com verdade.
+
+@trecho Crisóstomo | hom. 31
+Como a mulher tinha perguntado: Acaso és maior do que nosso pai Jacó? ele não disse, Sou maior, para não parecer gloriar-se; mas por aquilo que acrescenta, mostra isto: segue-se, com efeito: Respondeu Jesus, e disse-lhe: Todo o que beber desta água, terá sede de novo: o que, porém, beber da água que eu lhe der, não terá sede para sempre; como se dissesse: Se Jacó foi admirável, porque deu esta água; se eu te der outra muito melhor do que esta, que dirás? Faz a comparação não por acusação, mas por superioridade: não diz, com efeito, que esta água é vil e desprezível: mas põe o que a natureza atesta, a saber, que todo o que bebe desta água, terá sede de novo.
+
+@trecho Agostinho | tratado 15
+O que é verdadeiro também da água sensível, e daquela que essa água significa: a água no poço é, com efeito, o prazer do século na profundeza tenebrosa: aqui a tiram os homens com a hídria das cobiças: quem não tiver mandado adiante a cobiça, não pode chegar ao prazer. Quando alguém chega ao prazer deste século, acaso não terá sede de novo? Logo, quem beber desta água, terá sede de novo. Se, porém, receber de mim a água, não terá sede para sempre: como, com efeito, terão sede os que se embriagarão da abundância da casa de Deus? Prometia, pois, uma veia, para a saciedade do Espírito Santo.
+
+@trecho Crisóstomo | hom. 31
+Esta excelência desta água, a saber, que quem dela beber não terá sede para sempre, mostra-a pelo que se segue: segue-se, com efeito: Mas a água que eu lhe der, tornar-se-á nele fonte de água a jorrar para a vida eterna; como se dissesse: Assim como quem tem a fonte posta dentro de si de modo algum será afetado pela sede; assim também quem tem esta água, a saber, a que eu lhe der.
+
+@trecho Teofilato
+A água que eu dou, com efeito, multiplica-se sempre: as sementes, com efeito, e o princípio do bem, os santos recebem por graça; eles mesmos, porém, negociam e operam para o aumento dele.
+
+@trecho Crisóstomo | hom. 31
+Vê, porém, como a mulher é conduzida pouco a pouco à altura das doutrinas: primeiro, com efeito, julgou-o um certo judeu iníquo; depois, ouvindo a água viva, suspeitou que se dizia isto da sensível; depois, aprendendo que eram espirituais as coisas que se diziam, acreditou que a água pode tirar a necessidade da sede; ainda não sabia, porém, qual era esta água, mas procurava-a, julgando-a superior às sensíveis: por isso se acrescenta: Diz-lhe a mulher; Senhor, dá-me esta água, para que eu não tenha sede nem venha aqui tirar. E assim o antepõe ao Patriarca Jacó, de quem tinha tão grande opinião.
+
+@trecho Agostinho | tratado 15
+Ou de outro modo. Aquela mulher ainda sabe a carne: deliciou-se de não ter sede, e julgava que isso lhe era prometido pelo Senhor segundo a carne. Deus tinha dado, aliás, uma vez, ao seu servo Elias, que por quarenta dias nem tivesse fome nem sede: quem pôde dar isso por quarenta dias, não podia dar sempre? Deliciada, porém, com tal dádiva, pede que lhe desse a água viva: por isso se segue: Diz-lhe a mulher: Senhor, dá-me esta água, para que eu não tenha sede, nem venha aqui tirar. À labuta, com efeito, a necessidade a forçava, e a labuta a fraqueza recusava: oxalá ouvisse: “Vinde a mim todos os que trabalhais e estais carregados, e eu vos aliviarei:” Mt 11. Isto, com efeito, dizia Jesus, para que já não trabalhasse; mas ela ainda não entendia. Por fim, quis o Senhor que entendesse: por isso se segue: Diz-lhe Jesus: Vai, chama teu varão, e vem aqui. Que é isto? Por meio do seu varão queria dar-lhe aquela água. Ou porque não entendia, por meio do seu varão queria ensiná-la? talvez como diz o Apóstolo das mulheres, 1Cor 14: “Se querem aprender algo, interroguem em casa os seus varões.” Mas isso se diz onde não está Jesus para ensinar; quando, porém, o próprio Senhor estava presente, que necessidade havia de falar-lhe por meio do varão? Acaso falava por meio do varão a Maria, que se sentou aos seus pés?
+
+@trecho Crisóstomo | hom. 31 sobre João
+Como, pois, a mulher insistia, procurando receber a água prometida, diz-lhe Jesus: Chama teu varão; como mostrando que convém que ele também participe nisto. Ela, porém, apressando-se a receber, e ocultando a torpeza da coisa, julgava ainda que falava a um homem: por isso se segue: Respondeu a mulher, e disse: Não tenho varão. Ouvindo isto, Cristo, oportunamente, quanto ao mais, introduz a repreensão: enumera, com efeito, os varões anteriores, e repreende o que agora se ocultava; por isso se segue: Diz-lhe Jesus: Disseste bem, Que não tenho varão.
+
+@trecho Agostinho | tratado 15
+Entendas que, na verdade, aquela mulher não tinha então varão; mas usava de não sei que varão não legítimo: por isso lhe fala convenientemente os mistérios, dizendo: Cinco varões tiveste.
+
+@trecho Orígenes | tomo 13 sobre João
+Vê, porém, se é possível que a fonte de Jacó sejam misticamente as Escrituras inteiras, a água de Jesus, porém, aquilo por causa do qual foram escritas; o que não é lícito a todos perscrutar: porque o que está escrito, ditaram-no homens; o que, porém, o olho não viu nem o ouvido ouviu, nem subiu ao coração do homem, não se pode reduzir a escritos; mas da fonte de água a jorrar para a vida eterna, isto é, do Espírito Santo, as disciplinas se patenteiam aos que ainda não trazem o coração humano, mas podem dizer: “Nós temos o sentido de Cristo:” 1Cor 2. Quem, pois, não recebe a profundeza das palavras, ainda que por pouco tenha repousado, de novo, insistindo, duvidará; quem, porém, bebe da água de Cristo, avança até que a fonte de todas as coisas procuradas brote nele, jorrando as águas para cima, e voando a sua mente à consequência desta água, para a vida eterna. Queria a mulher, porém, sem a água de Jacó, aprender a verdade angélica e acima do homem: nem os Anjos, com efeito, precisam da fonte de Jacó para beber; mas cada um tem em si a fonte de água que jorra para a vida eterna, vinda do próprio Verbo: e é isto que se acrescenta: Diz-lhe a mulher: Senhor, dá-me esta água. Mas é impossível aqui receber a água que é dada pelo Verbo sem a que se tira da fonte de Jacó: por isso, à samaritana que pede água, Jesus parece dizer que a dá não senão na fonte de Jacó: por isso se segue: Diz-lhe Jesus: Vai, chama teu varão, e vem aqui. Se, com efeito, temos sede, é adequado tomar primeiro as taças da fonte de Jacó; segundo o Apóstolo, porém, o varão da alma é a lei.
+
+@trecho Agostinho | Oitenta e três questões (questão 64)
+Alguns tomam, porém, os cinco varões como os cinco livros que foram ministrados por Moisés. O que, porém, foi dito, E o que tens agora, não é teu varão, entendem que o Senhor o disse de si mesmo, para que seja este o sentido: Primeiro serviste aos cinco livros de Moisés como a cinco varões; agora, porém, o que tens, isto é, o que ouves, não é teu varão, porque ainda não creste nele. Mas porque, não crendo em Cristo, ainda era mantida pela união com aqueles cinco varões, isto é, os cinco livros, pode mover como se pôde dizer, Cinco varões tiveste, como se agora já não os tivesse. Depois, como se pode entender que o homem se afaste daqueles cinco livros para passar a Cristo, quando quem crê em Cristo abraça muito mais ávido aqueles cinco livros, não para deixá-los, mas para serem entendidos espiritualmente? Há, pois, outro entendimento.
+
+@trecho Agostinho | sobre João (tratado 15)
+Vendo, com efeito, Jesus que a mulher não entendia, e querendo que entendesse, diz: Chama teu varão; isto é, apresenta o teu intelecto: quando, com efeito, a vida estiver ordenada, o intelecto rege a alma, pertencendo à própria alma: não é, com efeito, outra coisa senão a alma, mas algo da alma é o intelecto. Isto mesmo da alma, que se chama intelecto e mente, é iluminado pela luz superior. Tal luz falava com a mulher, e nela o intelecto não estava presente: logo o Senhor, como se dissesse: Quero iluminar, e não está presente aquele a quem: Chama, diz, teu varão; isto é, traz o intelecto, por meio do qual sejas ensinada, por quem sejas regida: e ainda ela, não chamado aquele varão, não entende. Parece-me, porém, que os cinco varões anteriores da alma podemos tomá-los como os cinco sentidos do corpo: antes, com efeito, de poder alguém usar da razão, não é regido senão pelos sentidos da carne; mas quando a alma começa a ser capaz de razão, ou é regida pela mente sábia, ou pelo erro; mas o erro não rege, perde. Depois, pois, daqueles cinco sentidos, aquela mulher ainda errava: aquele erro não era varão legítimo, mas adúltero. Diz, pois, o Senhor: Tira este adúltero, que te corrompe, e chama teu varão, para que me entendas.
+
+@trecho Orígenes | tomo 13
+Onde, porém, convinha que o varão suposto da samaritana fosse refutado por Jesus como não sendo varão, senão junto à fonte de Jacó? Pode-se também entender, se o varão da alma é a lei, que a samaritana, segundo a aceitação adequada das palavras da lei, se submetia ao rito dos infiéis como a um varão ilegítimo. É, porém, chamada de volta ao Verbo da verdade, que havia de ressurgir dos mortos, para não mais morrer.
+
+@secao 4 | Vulgata Jo 4,19-24 | atual Jo 4,19-24 | Parma p. 302 (Evangelho), p. 306–308 (comentário)
+
+@evangelho
+Diz-lhe a mulher: Senhor, vejo que és profeta. Nossos pais adoraram neste monte; e vós dizeis que em Jerusalém está o lugar onde se deve adorar. Diz-lhe Jesus: Mulher, crê em mim, que vem a hora em que nem neste monte, nem em Jerusalém adorareis o Pai. Vós adorais o que não sabeis; nós adoramos o que sabemos: porque a salvação vem dos judeus. Mas vem a hora, e agora é, em que os verdadeiros adoradores adorarão o Pai em espírito e verdade: pois também o Pai procura tais que o adorem. Deus é espírito; e os que o adoram, em espírito e verdade convém que adorem.
+
+@trecho Crisóstomo | hom. 31
+A mulher, porém, repreendida por Cristo, não se entristeceu, nem foi-se embora; mas admira-se mais, e demora-se: por isso se diz: Diz-lhe a mulher: Senhor, vejo que és profeta; como se dissesse: Por me dizeres as coisas ocultas, mostras-te profeta.
+
+@trecho Agostinho | tratado 15
+Ainda que o varão começou a vir a ela, não veio ainda plenamente: julgava o Senhor profeta. Era, com efeito, também profeta: pois de si mesmo diz em Mt 13: “Não há profeta sem honra senão na sua pátria.”
+
+@trecho Crisóstomo | mesma hom.
+Depois, porque suspeitou isto, nada mundano lhe perguntou: nem sobre a saúde do corpo, nem sobre os vícios; não se incomoda com ter sede, solícita pela doutrina.
+
+@trecho Agostinho | mesmo tratado
+E começa a perguntar o que costuma movê-la, dizendo: Nossos pais adoraram neste monte; e vós dizeis que em Jerusalém está o lugar onde se deve adorar. Houvera, com efeito, contenda entre samaritanos e judeus: porque os judeus adoravam a Deus no templo construído por Salomão; e por isso se gabavam de serem melhores: aos quais os samaritanos diziam: Como vos gabais de que tendes um templo que nós não temos? Acaso nossos pais, que agradaram a Deus, adoraram naquele templo? Melhor, pois, rogamos a Deus neste monte, onde nossos pais adoraram a Deus.
+
+@trecho Crisóstomo | mesma hom.
+O que, porém, diz, Nossos pais, entende os que estão em torno de Abraão: dizem, com efeito, que ali ele ofereceu o seu filho.
+
+@trecho Orígenes | tomo 13
+Ou então, os samaritanos, reputando santo o monte que se chama Garizim, junto do qual Jacó habitou, adoram nele a Deus; mas os judeus, julgando sagrado o monte Sião, pensam que aquele lugar foi escolhido por Deus. Em verdade, porque os judeus, de quem procedeu a salvação, são exemplo dos que opinam sãs palavras, os samaritanos, porém, dos que opinam diversamente; convenientemente os samaritanos significam Garizim, que se chama distinção, ou divisão; os judeus, Sião, que é atalaia.
+
+@trecho Crisóstomo | hom. 31
+Cristo, porém, não resolve a questão imediatamente, mas leva a mulher a coisas mais altas; das quais não lhe falou antes, até que ela confessou que é profeta, para que ouça com muita certeza o que se diz daí em diante: por isso se segue: Diz-lhe Jesus: Mulher, crê em mim, que vem a hora em que nem neste monte nem em Jerusalém adorareis o Pai. Diz, porém, Crê em mim, porque em toda parte nos é necessária a fé, mãe dos bens, que é remédio da salvação, sem a qual nada de grande é possível possuir. Mas os que tentam são semelhantes aos que tentam atravessar o mar sem navio; que bastam para nadar um pouco, mas, indo além, logo se afogam.
+
+@trecho Agostinho | tratado 15
+Com razão, porém, já presente o varão, ouve a mulher, Crê em mim. Já está, com efeito, em ti quem creia: começaste a estar presente pelo intelecto, mas “se não crerdes, não entendereis:” Is 7.
+
+@trecho Alcuíno
+O que, porém, diz, Vem a hora, diz o tempo da doutrina evangélica, que já estava iminente, quando, tirada toda sombra das figuras, a verdade, em luz pura, havia de iluminar as mentes dos que creem.
+
+@trecho Crisóstomo | hom. 32
+Era supérfluo, porém, a Cristo ensinar por que os pais adoravam no monte e os judeus em Jerusalém: por isso se calou; contudo, indicou mais reverentes os judeus, não pelo lugar, mas pelo conhecimento: por isso acrescenta: Vós adorais o que não sabeis, nós adoramos o que sabemos: porque a salvação vem dos judeus.
+
+@trecho Orígenes | tomo 14 sobre João
+O que diz vós, quanto à palavra, são os samaritanos, quanto à anagogia, os que são de opinião alheia quanto às Escrituras. Nós também, quanto à palavra, judeus, quanto à alegoria, porém, eu o Verbo, e os que verdadeiramente são formados segundo mim, obtendo a salvação dos ditos judeus.
+
+@trecho Crisóstomo | hom. 32 sobre João
+Os samaritanos adoravam o que não sabiam, porque julgavam Deus local e particular, nada imaginando dele mais do que dos ídolos; e por isso misturaram o culto de Deus com o culto dos demônios: os judeus, porém, tinham sido livrados desta suspeita: sabiam, com efeito, que ele é Deus do orbe da terra: por isso disse: Nós adoramos o que sabemos. Conta-se, porém, a si mesmo entre os judeus segundo a opinião da mulher, falando como profeta judeu que era: por isso disse, Adoramos; embora seja manifesto que ele é quem é adorado por todos. Por isto, porém, que diz, Porque a salvação vem dos judeus, nada mais mostra senão que ao orbe da terra dali vieram coisas salutares. Conhecer, com efeito, a Deus e detestar os ídolos, dali teve princípio, e todas as outras doutrinas; mas o que há em nós mesmo, dos judeus teve princípio da oração. A sua presença também chama salvação: que diz vir dos judeus, segundo aquilo do Apóstolo, Rm 9: “Dos quais é Cristo segundo a carne.” Vê como aplaude o Antigo Testamento, que mostra raiz dos bens, demonstrando que em tudo ele mesmo não é contrário à lei.
+
+@trecho Agostinho | sobre João, tratado 15
+Muito, pois, deu aos judeus, em cuja pessoa tinha dito: Nós adoramos o que sabemos, mas não em pessoa dos judeus reprovados, mas de quais tinham sido os Apóstolos, quais tinham sido os Profetas, quais tinham sido todos aqueles santos que puseram aos pés dos Apóstolos os preços das suas coisas.
+
+@trecho Crisóstomo | hom. 32
+Assim, pois, mais abundantemente têm, ó mulher, os judeus a vosso respeito, quanto ao modo de adoração; contudo também este modo de adoração, quanto ao mais, terá fim: por isso acrescenta: Mas vem a hora, e agora é, em que os verdadeiros adoradores adorarão o Pai em espírito e verdade. Porque, com efeito, os Profetas muitos anos antes predisseram muitas coisas, por isso disse, E agora é: para que não julgues que esta profecia é tal que se cumpra depois de muito tempo: a coisa já está iminente e às portas. Disse, porém, Verdadeiros adoradores, para distinguir dos falsos: porque há alguns falsos adoradores, que na oração buscam as coisas temporais e caducas; ou que não cessam de agir contra o que oram.
+
+@trecho Crisóstomo | como acima
+Ou então, dizendo verdadeiros, exclui com os samaritanos os judeus. Ainda que, com efeito, os judeus fossem melhores do que eles, contudo são muito menores do que os futuros, como a figura em relação à verdade. São, pois, verdadeiros adoradores os que nem circunscrevem a Deus no lugar, e cultuam a Deus em espírito: por isso também Paulo diz em Rm 1: “A quem sirvo em meu espírito.”
+
+@trecho Orígenes | no lugar citado
+Escreve-se, porém, duas vezes, Vem a hora: e a primeira vez não está presente, E agora é. E julgo que a primeira indica a adoração fora do corpo, futura na perfeição; a segunda, a que se faz na vida presente, perfeita quanto é lícito à natureza humana avançar. Quando, pois, vier a hora de que fala o Senhor, deve-se evitar o monte dos samaritanos, e em Sião, onde está Jerusalém, deve-se adorar a Deus, cidade que se diz ser de Cristo, o Príncipe altíssimo: e esta é a Igreja, onde o sacro oferecimento, as vítimas espirituais, são oferecidas aos olhares divinos por aqueles que entenderam a lei espiritual. Quando, porém, vier a plenitude do tempo, então de modo algum se deve considerar que o verdadeiro culto seja tratado mais em Jerusalém, isto é, na Igreja presente: nem os Anjos, com efeito, em Jerusalém cultuam o Pai: assim também os que alcançaram a semelhança dos judeus, melhor do que os que estão em Jerusalém, cultuam o Pai. Quando, porém, esta hora tiver chegado, alguém é atribuído ao Pai no Filho. Por isso não foi dito, Adorareis a Deus, mas adorareis o Pai. Mas na presente cultuam o Pai em espírito e verdade os verdadeiros adoradores.
+
+@trecho Crisóstomo | hom. 32
+Diz, pois, isto da Igreja, na qual está a verdadeira adoração e conveniente a Deus: por isso acrescenta: Pois também o Pai procura tais que o adorem. E se outrora queria que se demorassem nas coisas antigas, concedeu-lhes a figura; fez isto, porém, condescendendo com eles, para que por isso fossem levados à verdade.
+
+@trecho Orígenes | tomo 14
+Se, porém, o Pai procura, procura por Jesus, que veio procurar e salvar o que tinha perecido: instruindo-os, faz verdadeiros cultores. O que, porém, se acrescenta, Deus é espírito, suspeito que foi daqui extraído porque nos conduz à vida verdadeira: também pela vida corporal, com efeito, somos vivificados por um espírito.
+
+@trecho Crisóstomo | hom. 32
+Ou então, indica que Deus é incorpóreo. Convém, pois, que também o seu culto seja incorpóreo, isto é, por meio da alma: e que lhe ofereçamos a pureza do intelecto; por isso acrescenta: E os que o adoram, em espírito e verdade convém que adorem. Porque, com efeito, os judeus negligenciavam a alma, mas dedicavam muito zelo ao corpo, purificando-o por todos os modos; por isso diz, porque não pela purificação do corpo, mas pelo incorpóreo que há em nós, isto é, o intelecto, que chama espírito, Deus incorpóreo é cultuado.
+
+@trecho Hilário | 2 da Trindade (perto do fim)
+Ou então, quando ensinou que Deus espírito se deve adorar em espírito, mostrou também a liberdade e a ciência dos adoradores e a infinidade do adorado, segundo aquilo do Apóstolo, 2Cor 3: “Onde está o Espírito do Senhor, aí está a liberdade.”
+
+@trecho Crisóstomo | hom. 32
+Em verdade, porém, convém adorar: porque as coisas anteriores eram figura, a saber, a circuncisão, os holocaustos e os incensos; agora, porém, tudo é verdade.
+
+@trecho Teofilato
+Ou então, porque muitos julgavam adorar a Deus segundo o espírito, isto é, a alma, não tendo dele reta opinião, como os hereges; por isso acrescentou, E verdade. Talvez também diga alguém que as duas partes da filosofia, que são segundo nós, insinua nas coisas ditas, a saber, a ação e a contemplação: pelo espírito, com efeito, insinua a ativa, segundo o Apóstolo, Rm 8: “Os que são guiados pelo Espírito de Deus, estes são filhos de Deus;” pela verdade, porém, a contemplativa. Ou de outro modo. Era opinião dos samaritanos que Deus fosse encerrado em lugar, e que neste lugar se devia adorar a Deus: contra os quais diz que os verdadeiros adoradores não adoram localmente, mas espiritualmente. Aos judeus, porém, todas as coisas eram sob figura e sombra; e por isso diz que os verdadeiros adoradores não adorarão em figura, mas em verdade: porque, com efeito, Deus é espírito, procura adoradores espirituais: porque, porém, é a verdade, verdadeiros.
+
+@trecho Agostinho | tratado 15
+Procuravas talvez um monte para orar, para estares mais próximo de Deus; mas o próprio que habita nas alturas se aproxima dos humildes: desce, pois, para subires. “As ascensões (diz o Sl 82) no seu coração, no vale das lágrimas”; que tem humildade. No templo queres orar? Ora em ti; mas sê primeiro templo de Deus.
