@@ -459,9 +459,9 @@
   },
   {
    "bloco": "secao 5 trecho 6",
-   "latim": "Quoniam. scilicet hoc maxime erat",
+   "latim": "Quoniam scilicet hoc maxime erat",
    "traducao": "Porque, a saber, isto era o que mais mostrava",
-   "nota": "O ponto depois de «Quoniam» (antes de «scilicet», minúscula) → vírgula; leitura pelo sentido; «scilicet» → «a saber». Dúvida em G."
+   "nota": "O ponto depois de «Quoniam» (antes de «scilicet», minúscula) → vírgula; leitura pelo sentido; «scilicet» → «a saber». Dúvida em G. Revisor (ciclo 2): Parma imprime «Quoniam scilicet», sem ponto, vista na imagem de Parma ampliada; o latim foi corrigido (D6); a tradução fica."
   },
   {
    "bloco": "secao 5 trecho 7",
@@ -513,15 +513,15 @@
   },
   {
    "bloco": "secao 5 trecho 15",
-   "latim": "Ideo autem corpus Domini templum. intelligitur",
+   "latim": "Ideo autem corpus Domini templum intelligitur",
    "traducao": "Por isso, porém, entende-se que o corpo do Senhor é templo",
-   "nota": "O ponto depois de «templum» no meio da frase, antes de «intelligitur» (minúscula): li sem ponto; «intelligitur» → «entende-se que ... é». Dúvida em G."
+   "nota": "O ponto depois de «templum» no meio da frase, antes de «intelligitur» (minúscula): li sem ponto; «intelligitur» → «entende-se que ... é». Dúvida em G. Revisor (ciclo 2): entre «templum» e «intelligitur» há só uma mancha à meia altura, não um ponto, vista na imagem de Parma ampliada; o latim foi corrigido (D6); a tradução fica."
   },
   {
    "bloco": "secao 5 trecho 16",
-   "latim": "alterum vero, quod majus erat, scilicet quod Deus erat qvi in illo corpore habitabat",
+   "latim": "alterum vero, quod majus erat, scilicet quod Deus erat qui in illo corpore habitabat",
    "traducao": "outra, que era maior, a saber, que era Deus aquele que habitava naquele corpo",
-   "nota": "«qvi» em Parma por «qui»: li «qui» (o v por u); dúvida em G. «scilicet» → «a saber»."
+   "nota": "«qvi» em Parma por «qui»: li «qui» (o v por u); dúvida em G. «scilicet» → «a saber». Revisor (ciclo 2): Parma imprime «qui», vista na imagem de Parma ampliada; o latim foi corrigido (D6); a tradução fica."
   },
   {
    "bloco": "secao 5 trecho 18",
@@ -537,9 +537,9 @@
   },
   {
    "bloco": "secao 6 trecho 1",
-   "latim": "vnde dicitur: Cum autem esset Hierosolymis",
+   "latim": "unde dicitur: Cum autem esset Hierosolymis",
    "traducao": "por isso se diz: Estando, porém, em Jerusalém",
-   "nota": "«vnde» em Parma por «unde» (v por u); li «unde» → «por isso». Dúvida em G."
+   "nota": "«vnde» em Parma por «unde» (v por u); li «unde» → «por isso». Dúvida em G. Revisor (ciclo 2): Parma imprime «unde», vista na imagem de Parma ampliada; o latim foi corrigido (D6); a tradução fica."
   },
   {
    "bloco": "secao 6 trecho 4",

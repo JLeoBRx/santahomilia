@@ -81,9 +81,9 @@
   },
   {
    "bloco": "secao 1 trecho 13",
-   "latim": "Non autem erat timendum ne Siloe sumeret hanc gloriam multi enim lavantes ibi oculos, nullo tali beneficio sunt potiti.",
+   "latim": "Non autem erat timendum ne Siloe sumeret hanc gloriam: multi enim lavantes ibi oculos, nullo tali beneficio sunt potiti.",
    "traducao": "Não se devia, porém, temer que Siloé tomasse esta glória: muitos, com efeito, lavando ali os olhos, não alcançaram nenhum tal benefício.",
-   "nota": "Parma não põe pontuação entre «gloriam» e «multi»; pus dois-pontos. «potiti sunt» → «alcançaram»."
+   "nota": "Parma não põe pontuação entre «gloriam» e «multi»; pus dois-pontos. «potiti sunt» → «alcançaram». Revisor (ciclo 2): Parma imprime «hanc gloriam: multi», com dois-pontos, vista na imagem de Parma ampliada; o latim foi corrigido (D6); a tradução fica."
   },
   {
    "bloco": "secao 1 trecho 13",
@@ -147,9 +147,9 @@
   },
   {
    "bloco": "secao 2 trecho 8",
-   "latim": "et sic contrarium passi sunt ejus quod volebant duxerunt enim eum ut negaturum, sed ab eo certius didicerunt.",
+   "latim": "et sic contrarium passi sunt ejus quod volebant: duxerunt enim eum ut negaturum, sed ab eo certius didicerunt.",
    "traducao": "e assim padeceram o contrário do que queriam: levaram-no, com efeito, como quem havia de negar, mas dele aprenderam com mais certeza.",
-   "nota": "Parma não põe pontuação antes de «duxerunt»; pus dois-pontos. «ut negaturum» → «como quem havia de negar»."
+   "nota": "Parma não põe pontuação antes de «duxerunt»; pus dois-pontos. «ut negaturum» → «como quem havia de negar». Revisor (ciclo 2): Parma imprime «quod volebant:», com dois-pontos, vista na imagem de Parma ampliada; o latim foi corrigido (D6); a tradução fica."
   },
   {
    "bloco": "secao 2 trecho 9",
@@ -159,9 +159,9 @@
   },
   {
    "bloco": "secao 2 trecho 10",
-   "latim": "hi quidem propter improbilitatem. alii vero propter amorem principatus.",
+   "latim": "hi quidem propter improbilitatem, alii vero propter amorem principatus.",
    "traducao": "uns, de fato, por improbidade, outros, porém, por amor do principado.",
-   "nota": "Parma põe ponto antes de «alii» (minúscula): li vírgula; «improbilitatem» (forma de Parma; «improbitatem»?) → «improbidade»; dúvida em G."
+   "nota": "Parma põe ponto antes de «alii» (minúscula): li vírgula; «improbilitatem» (forma de Parma; «improbitatem»?) → «improbidade»; dúvida em G. Revisor (ciclo 2): Parma imprime «improbilitatem, alii», com vírgula, vista na imagem de Parma ampliada; o latim foi corrigido (D6) (a forma «improbilitatem» é de Parma e fica); a tradução fica."
   },
   {
    "bloco": "secao 2 trecho 12",
@@ -225,15 +225,15 @@
   },
   {
    "bloco": "secao 4 evangelho",
-   "latim": "Da gloriam Deo. Nos scimus quia hic homo peccator est, Dixit ergo eis ille",
+   "latim": "Da gloriam Deo. Nos scimus quia hic homo peccator est. Dixit ergo eis ille",
    "traducao": "Dá glória a Deus. Nós sabemos que este homem é pecador, Disse-lhes, pois, ele",
-   "nota": "«Da gloriam Deo» → «Dá glória a Deus»; Parma põe vírgula depois de «est» onde o Evangelho pede ponto; mantive a vírgula (vírgula de Parma); «quia hic homo peccator est» → «que este homem é pecador» (completiva)."
+   "nota": "«Da gloriam Deo» → «Dá glória a Deus»; Parma põe vírgula depois de «est» onde o Evangelho pede ponto; mantive a vírgula (vírgula de Parma); «quia hic homo peccator est» → «que este homem é pecador» (completiva). Revisor (ciclo 2): Parma imprime «peccator est. Dixit», com ponto, e «Nos scimus quia Moysi locutus est Deus», com «Moysi», que a colação tinha perdido, vista na imagem de Parma ampliada; o latim foi corrigido (D6); a tradução põe o ponto e «a Moisés» (R-jo09)."
   },
   {
    "bloco": "secao 4 trecho 1",
-   "latim": "Quia parentes miserunt pharisaeos ad illum qui curatus est, rursus vocaverunt eum secundo unde dicitur",
+   "latim": "Quia parentes miserunt pharisaeos ad illum qui curatus est, rursus vocaverunt eum secundo: unde dicitur",
    "traducao": "Como os pais enviaram os fariseus àquele que foi curado, chamaram-no de novo uma segunda vez: por isso se diz",
-   "nota": "Parma não põe pontuação antes de «unde»; pus dois-pontos. «Quia» causal → «Como»; «miserunt» → «enviaram» (os pais remeteram aos fariseus)."
+   "nota": "Parma não põe pontuação antes de «unde»; pus dois-pontos. «Quia» causal → «Como»; «miserunt» → «enviaram» (os pais remeteram aos fariseus). Revisor (ciclo 2): Parma imprime «secundo: unde», com dois-pontos, vista na imagem de Parma ampliada; o latim foi corrigido (D6); a tradução fica."
   },
   {
    "bloco": "secao 4 trecho 4",
@@ -381,6 +381,14 @@
   }
  ],
  "erros_de_parma": [
+  {
+   "chave": "l377:1171:3269",
+   "bloco": "secao 3 evangelho",
+   "parma": "quam",
+   "le": "quem",
+   "traducao": "É este o vosso filho, que vós dizeis que nasceu cego?",
+   "nota": "«quam» → «quem» (tabela D5, acrescentada pelo revisor no ciclo 2, vista na imagem de Parma ampliada): «Hic est filius vester, quem vos dicitis», como cita Crisóstomo no comentário da seção; responde à pergunta G-09 do tradutor."
+  },
   {
    "chave": "l380:1385:3034",
    "bloco": "secao 3 trecho 5",

@@ -15,9 +15,9 @@
   },
   {
    "bloco": "secao 1 trecho 5",
-   "latim": "ut perfectae Deum verum crederet",
+   "latim": "ut perfecte Deum verum crederet",
    "traducao": "que cresse perfeitamente em Deus verdadeiro",
-   "nota": "«perfectae» não tem função na frase (seria genitivo ou dativo feminino sem substantivo); li o advérbio «perfecte». O Vivès traz «perfecte» neste lugar; o Arquivo e o Tesseract não foram achados nesta frase. Não conferi na imagem; vai para G."
+   "nota": "«perfectae» não tem função na frase (seria genitivo ou dativo feminino sem substantivo); li o advérbio «perfecte». O Vivès traz «perfecte» neste lugar; o Arquivo e o Tesseract não foram achados nesta frase. Não conferi na imagem; vai para G. Revisor (ciclo 2): Parma imprime «perfecte», advérbio (o OCR leu «perfectae»), vista na imagem de Parma ampliada; o latim foi corrigido (D6); a tradução segue «perfecte» (R-jo03)."
   },
   {
    "bloco": "secao 2 trecho 1",
@@ -249,9 +249,9 @@
   },
   {
    "bloco": "secao 8 evangelho",
-   "latim": "Erat autem et Joannes baptizans in Ennon juxta Salim, quia aquae multae erant illic",
+   "latim": "Erat autem et Joannes baptizans in Aennon juxta Salim, quia aquae multae erant illic",
    "traducao": "Havia também João batizando em Enon, junto a Salim, porque ali havia muitas águas",
-   "nota": "«Ennon» → «Enon» (nome de lugar, forma portuguesa); em Beda o latim traz «Aennon»; «illic» → «ali»; «quia» causal → «porque»."
+   "nota": "«Ennon» → «Enon» (nome de lugar, forma portuguesa); em Beda o latim traz «Aennon»; «illic» → «ali»; «quia» causal → «porque». Revisor (ciclo 2): Parma imprime «Ænnon», com o Æ inicial que o OCR perdeu, vista na imagem de Parma ampliada; o latim foi corrigido (D6); a tradução fica «Enon»."
   },
   {
    "bloco": "secao 8 trecho 6",
@@ -327,9 +327,9 @@
   },
   {
    "bloco": "secao 9 trecho 16",
-   "latim": "Sic enim venit ille ut dimitteret peccata, et homo confiteretur etenim confessio hominis, humilitas hominis, miseratio Dei, altitudo Dei.",
+   "latim": "Sic enim venit ille ut dimitteret peccata, et homo confiteretur: etenim confessio hominis, humilitas hominis, miseratio Dei, altitudo Dei.",
    "traducao": "Assim, com efeito, veio ele para que perdoasse os pecados, e o homem confessasse; pois a confissão do homem é humildade do homem, misericórdia de Deus, altura de Deus.",
-   "nota": "«ut dimitteret ... et homo confiteretur» → duas finais coordenadas: «para que perdoasse ... e o homem confessasse»; «etenim» sem pontuação em Parma: «pois» precedido de ponto e vírgula; «est» omitido nos quatro predicados, completado por «é» (sintaxe)."
+   "nota": "«ut dimitteret ... et homo confiteretur» → duas finais coordenadas: «para que perdoasse ... e o homem confessasse»; «etenim» sem pontuação em Parma: «pois» precedido de ponto e vírgula; «est» omitido nos quatro predicados, completado por «é» (sintaxe). Revisor (ciclo 2): Parma imprime «confite-/retur: etenim», com dois-pontos, vista na imagem de Parma ampliada; o latim foi corrigido (D6); a tradução põe os dois-pontos (R-jo03)."
   },
   {
    "bloco": "secao 9 trecho 6",
@@ -405,9 +405,9 @@
   },
   {
    "bloco": "secao 11 trecho 5",
-   "latim": "Quid autem?. Ipsum Joannem nonne Deus misit?",
+   "latim": "Quid autem? Ipsum Joannem nonne Deus misit?",
    "traducao": "Que, porém? A João mesmo, acaso Deus não o enviou?",
-   "nota": "Parma imprime «?.» (ponto de interrogação seguido de ponto); li «?»; «Ipsum Joannem» objeto: «A João mesmo» com «o» no verbo; «nonne» → «acaso ... não»."
+   "nota": "Parma imprime «?.» (ponto de interrogação seguido de ponto); li «?»; «Ipsum Joannem» objeto: «A João mesmo» com «o» no verbo; «nonne» → «acaso ... não». Revisor (ciclo 2): Parma imprime «autem ? Ipsum», sem ponto, vista na imagem de Parma ampliada; o latim foi corrigido (D6); a tradução fica."
   },
   {
    "bloco": "secao 11 trecho 11",
