@@ -507,7 +507,7 @@
      {
       "id": "2-03",
       "titulo": "Ciclos de tradução (jo01 completo a jo21), com revisão e correções aplicadas pelo revisor",
-      "estado": "em andamento: ciclos 1 e 2 concluídos e aprovados; ciclo 3 autorizado",
+      "estado": "em andamento: ciclos 1 e 2 concluídos e aprovados; ciclo 3 concluído, aguarda a avaliação do responsável",
       "plano": "joao/oficina/revisao.md, «Plano dos lotes», na ordem do calendário: ciclo 1, jo01 (seções 5 a 27, calibragem); ciclo 2, jo03, jo02 e jo09; ciclo 3, jo04 e jo05; ciclo 4, jo07 e jo12; ciclo 5, jo08 e jo11; ciclo 6, jo13, jo18 e jo19; ciclo 7, jo20, jo21 e jo06; ciclo 8, jo10, jo14 e jo15; ciclo 9, jo16 e jo17. Cada lote depende da autorização do responsável.",
       "ciclos": [
        {
@@ -560,8 +560,26 @@
        {
         "ciclo": 3,
         "capitulos": "jo04 e jo05",
-        "estado": "autorizado; aguarda a entrega do tradutor",
-        "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 29/12/2026 (UTC), à pergunta «Aprova o ciclo 2 (jo03, jo02, jo09) e autoriza o ciclo 3 (jo04, jo05)?»"
+        "estado": "concluído; aguarda a avaliação do responsável: jo04 e jo05 entregues, revistos e fechados; os dois capítulos estão em joao/portugues/",
+        "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 29/12/2026 (UTC), à pergunta «Aprova o ciclo 2 (jo03, jo02, jo09) e autoriza o ciclo 3 (jo04, jo05)?»",
+        "entregas": [
+         {
+          "capitulo": "jo04",
+          "entregue": "2026-12-29, pelo tradutor da oficina (commits 8c54d80 e d731616, parciais, e da9bfc3, do capítulo; entrega do lote em f6a02fb: rascunho, especificação e diário de trabalho em joao/oficina/)",
+          "revisao": "2026-12-29, pelo revisor: APROVADO PARA FECHAMENTO com 84 correções (R-jo04-01 a R-jo04-84) aplicadas pelo revisor com «aplicar-revisao», 36 delas de caixa; perguntas jo04-G-01 a jo04-G-39 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org), ampliada, e falhas do latim corrigidas pela regra D6 (joao/oficina/revisao.md, revisão do ciclo 3)",
+          "fechamento": "2026-12-29: joao/portugues/jo04.txt; conferência em joao/revisao-traducao/jo04.json (169 blocos, 0 erros, 2 avisos examinados; 84 mudanças, 116 dúvidas, 24 erros de Parma); entrada no diário oficial (joao/DIARIO-DA-TRADUCAO.md)"
+         },
+         {
+          "capitulo": "jo05",
+          "entregue": "2026-12-29, pelo tradutor da oficina (commits f8de5b8, 5655caa, 01bc072 e a248157, parciais, e 691b420, do capítulo; entrega do lote em f6a02fb: rascunho, especificação e diário de trabalho em joao/oficina/)",
+          "revisao": "2026-12-29, pelo revisor: APROVADO PARA FECHAMENTO com 84 correções (R-jo05-01 a R-jo05-84) aplicadas pelo revisor com «aplicar-revisao», 11 delas de caixa; perguntas jo05-G-01 a jo05-G-40 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org), ampliada, e falhas do latim corrigidas pela regra D6 (joao/oficina/revisao.md, revisão do ciclo 3)",
+          "fechamento": "2026-12-29: joao/portugues/jo05.txt; conferência em joao/revisao-traducao/jo05.json (143 blocos, 0 erros, 3 avisos examinados; 84 mudanças, 101 dúvidas, 15 erros de Parma); entrada no diário oficial (joao/DIARIO-DA-TRADUCAO.md)"
+         }
+        ],
+        "correcoes_do_latim": "Regra D6, na revisão do ciclo 3 (29/12/2026), cada caso visto na imagem de Parma ampliada: 17 decisões de leitura em joao/revisao/decisoes.tsv (7 em jo04, 10 em jo05): letras lidas mal pelo OCR, sinais que Parma não imprime («?.», «!», um ponto e um «?» soltos), sinais que o OCR perdeu (dois-pontos e uma aspa de abertura), uma caixa e o número de uma indicação («hom. 38», onde uma decisão anterior dava «58»; a nota da nova o diz). Sete erros de impressão novos de Parma (D5) entraram em joao/revisao/erros-de-parma.tsv (219 linhas), com as decisões de leitura correspondentes: «Psal 82)» (83), «Gen. 59» (49), «lib. 85 Quaest.» (83), «Dicit ei Jesus» (eis), «magistrum» (magistram), «infra 19» (8) e «2 Corinth. 6» (5). O latim foi gerado de novo (colacao_joao.py gerar: 10.742 decisões, 0 dúvidas pendentes). Relatadas em joao/oficina/revisao.md, revisão do ciclo 3, e no diário oficial, com a página.",
+        "tabelas": "Formas de indicação do ciclo («in cap. cujus text. est X», «circa med.», «a med.», «de Synodis», «in sermone contra Arianos», «ad Seleucianum», «homil. N in Evang.», e «lib. 85 Quaest.» como erro de impressão) e termos fixados (claridade, também no Evangelho de Jo 5,41; chefe da sinagoga; oficial régio; a caixa de anjo, profeta, apóstolos, patriarca, evangelista e centurião pelo critério de Marcos; «quoniam» que abre fala) postos nas tabelas de joao/TRADUCAO.md.",
+        "motivos_corrigidos": "Antes do fecho, uma conferência das citações latinas dos motivos das correções com o latim de trabalho achou quatro motivos com o latim citado de memória (R-jo04-01; R-jo05-24, 40 e 60); foram corrigidos na especificação, e nenhum mudou a leitura.",
+        "para_o_fecho_da_etapa_2": "Duas uniformizações ficam para o fecho da Etapa 2, porque tocam capítulos já aprovados: a caixa de «Apóstolos», «Profetas» e «Evangelista» que a busca ainda acha com maiúscula fora das exceções em jo01, jo02, jo03 e jo09; e o «Quoniam» que abre fala, que jo03 traduz «Que» (R-jo03-11) e o ciclo 3 não traduz."
        }
       ]
      },

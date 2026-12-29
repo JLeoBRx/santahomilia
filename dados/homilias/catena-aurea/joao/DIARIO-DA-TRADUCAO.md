@@ -2860,7 +2860,7 @@ Conferido na imagem; sem mudança no latim:
 Tarefa 2-03, ciclo 3: capítulo traduzido pelo tradutor da oficina em 29/12/2026 (diário de
 trabalho em `oficina/diario-do-tradutor.md`, seção jo04; commits 8c54d80 e d731616
 (parciais) e da9bfc3 (entrega)) e revisto pelo revisor em 29/12/2026, com as correções
-`R-jo04-01` a `R-jo04-83` (`oficina/revisao.md`). Conferência em
+`R-jo04-01` a `R-jo04-84` (`oficina/revisao.md`). Conferência em
 `revisao-traducao/jo04.json` (169 blocos, 0 erros; 2 avisos examinados; 116 dúvidas, 24
 erros de Parma).
 
@@ -2975,7 +2975,8 @@ Conferido na imagem; sem mudança no latim:
 ### Correções da revisão
 
 - **secao 1 trecho 13** — «está no alto e na profundeza» → «está em lugar fundo e na
-  profundeza». R-jo04-01 (revisor): «in alto»: em lugar fundo, oposto a «in superficie»
+  profundeza». R-jo04-01 (revisor): «in alto»: em lugar fundo, oposto a «in promptu et
+  superficie»
 - **secao 2 trecho 2** — «mas já a justificar-se» → «mas já a ser justificada». R-jo04-02
   (revisor): «justificandae»: passivo
 - **secao 2 trecho 5** — «àquele que de Cristo recebeu a palavra» → «a palavra que de Cristo
@@ -3228,6 +3229,9 @@ Conferido na imagem; sem mudança no latim:
   R-jo04-83 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos,
   patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título
   «Sobre a concórdia dos Evangelistas» (jo04-G-26)
+- **secao 4 trecho 7** — «hom. 31 Cristo, porém, não resolve» → «mesma hom. Cristo, porém,
+  não resolve». R-jo04-84 (revisor): Parma imprime «homil. ead.»: «mesma hom.» (tabela); o
+  número não está na indicação
 
 ### Escolhas, bloco a bloco
 
@@ -3684,7 +3688,7 @@ Conferido na imagem; sem mudança no latim:
 Tarefa 2-03, ciclo 3: capítulo traduzido pelo tradutor da oficina em 29/12/2026 (diário de
 trabalho em `oficina/diario-do-tradutor.md`, seção jo05; commits f8de5b8, 5655caa, 01bc072 e
 a248157 (parciais) e 691b420 (entrega)) e revisto pelo revisor em 29/12/2026, com as
-correções `R-jo05-01` a `R-jo05-79` (`oficina/revisao.md`). Conferência em
+correções `R-jo05-01` a `R-jo05-84` (`oficina/revisao.md`). Conferência em
 `revisao-traducao/jo05.json` (143 blocos, 0 erros; 3 avisos examinados; 101 dúvidas, 15
 erros de Parma).
 
@@ -3842,7 +3846,7 @@ Conferido na imagem; sem mudança no latim:
   o juízo». R-jo05-23 (revisor): construção
 - **secao 4 trecho 5** — «porque a natureza sozinha pode ter todas as coisas sem diferença»
   → «porque só a natureza sem diferença pode ter todas as coisas». R-jo05-24 (revisor):
-  «sine differentia» vai com «natura»
+  «sola … indifferens» vai com «natura»
 - **secao 4 trecho 9** — «onde dás menor ao Filho» → «onde dás menor honra ao Filho».
   R-jo05-25 (revisor): falta o substantivo
 - **secao 4 trecho 10** — «como foi dito Sb 9:» → «como foi dito, Sb 9:». R-jo05-26
@@ -3877,10 +3881,10 @@ Conferido na imagem; sem mudança no latim:
   R-jo05-38 (revisor): construção
 - **secao 6 trecho 7** — «Concluídos pelas autoridades das Escrituras» → «Encurralados pelas
   autoridades das Escrituras». R-jo05-39 (revisor): «conclusi»
-- **secao 4 trecho 11** — «Estão, pois, concluídas todas as coisas contra» → «Estão, pois,
-  encerradas todas as coisas contra». R-jo05-40 (revisor): «conclusa»
-- **secao 6 trecho 9** — «O que nasceu do vivo vivo, tem» → «O que nasceu vivo do vivo tem».
-  R-jo05-41 (revisor): ordem
+- **secao 4 trecho 11** — «Estão, pois, concluídas todas as coisas contra» → «(perto do
+  meio) Estão, pois, encerradas todas as coisas contra». R-jo05-40 (revisor): «Conclusa»
+- **secao 6 trecho 9** — «O que nasceu do vivo vivo, tem» → «(perto do meio) O que nasceu
+  vivo do vivo tem». R-jo05-41 (revisor): ordem
 - **secao 6 trecho 9** — «dispares» → «díspares». R-jo05-42 (revisor): acento
 - **secao 7 trecho 3** — «Porque é Filho do homem pois enquanto» → «Porque é Filho do homem:
   pois enquanto». R-jo05-43 (revisor): Parma imprime «est: nam»; visto na imagem de Parma
@@ -3925,7 +3929,7 @@ Conferido na imagem; sem mudança no latim:
   (revisor): Parma imprime «suscepimus ? ostendit», sem ponto; visto na imagem de Parma
   ampliada; latim corrigido (D6)
 - **secao 9 trecho 11** — «Que se objeta hoje à calúnia, de que» → «Que calúnia se introduz
-  hoje, de que». R-jo05-60 (revisor): «quid calumniae»: genitivo partitivo (G-34)
+  hoje, de que». R-jo05-60 (revisor): «Quid … calumniae»: genitivo partitivo (G-34)
 - **secao 9 trecho 17** — «como se dissesse As Escrituras» → «como se dissesse: As
   Escrituras». R-jo05-61 (revisor): pontuação
 - **secao 10 trecho 4** — «crer à verdade, creiam à mentira» → «crer na verdade, creiam na
@@ -3993,6 +3997,17 @@ Conferido na imagem; sem mudança no latim:
   homens;». R-jo05-79 (revisor): «claritas» é «claridade», como fixado em jo01, e o lema
   citado nos trechos 1 e 2 segue o Evangelho (TRADUCAO.md); o Evangelho distingue
   «claritatem» (5,41) de «gloriam» (5,44) (G-37)
+- **secao 4 trecho 11** — «(cerca do meio) Estão, pois,» → «(perto do meio) Estão, pois,».
+  R-jo05-80 (revisor): «circa med.»: «perto do meio», como «circa princ.» e «circa finem» na
+  tabela
+- **secao 6 trecho 9** — «(cerca do meio) O que nasceu» → «(perto do meio) O que nasceu».
+  R-jo05-81 (revisor): «circa med.»: «perto do meio», como na tabela
+- **secao 6 trecho 12** — «(cerca do princípio, no lugar citado)» → «(perto do início, no
+  lugar citado)». R-jo05-82 (revisor): «circa princ.»: «perto do início» (tabela)
+- **secao 9 trecho 11** — «(cerca do meio) O Deus Unigênito» → «(perto do meio) O Deus
+  Unigênito». R-jo05-83 (revisor): «circa med.»: «perto do meio», como na tabela
+- **secao 10 trecho 5** — «(serm. 45, do meio)» → «(serm. 45, a partir do meio)». R-jo05-84
+  (revisor): «a med.»: «a partir do meio» (tabela: «a med. illius»)
 
 ### Escolhas, bloco a bloco
 

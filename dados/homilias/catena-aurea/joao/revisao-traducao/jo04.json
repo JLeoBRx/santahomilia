@@ -6,7 +6,7 @@
  "original": "latim/jo04.txt",
  "traducao": "portugues/jo04.txt",
  "sha256_original": "ac418f06231cdf6a3175ab7b180563226df7b99f7326b0313f87432f92db4469",
- "sha256_traducao": "ff251a14a6fc0b16dc417d63ee7ec0f775842555ae2d8ef7f6a878486b9f8236",
+ "sha256_traducao": "afa4d24c137bc7935ee1ddfa46a34455bc8c17ad1058fae3a8d2079a84251f14",
  "blocos_conferidos": [
   "secao 1 evangelho",
   "secao 1 trecho 1",
@@ -183,7 +183,7 @@
    "bloco": "secao 1 trecho 13",
    "antes": "está no alto e na profundeza",
    "depois": "está em lugar fundo e na profundeza",
-   "motivo": "R-jo04-01 (revisor): «in alto»: em lugar fundo, oposto a «in superficie»"
+   "motivo": "R-jo04-01 (revisor): «in alto»: em lugar fundo, oposto a «in promptu et superficie»"
   },
   {
    "bloco": "secao 2 trecho 2",
@@ -676,6 +676,12 @@
    "antes": "santos Profetas desprezados",
    "depois": "santos profetas desprezados",
    "motivo": "R-jo04-83 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 4 trecho 7",
+   "antes": "hom. 31\nCristo, porém, não resolve",
+   "depois": "mesma hom.\nCristo, porém, não resolve",
+   "motivo": "R-jo04-84 (revisor): Parma imprime «homil. ead.»: «mesma hom.» (tabela); o número não está na indicação"
   }
  ],
  "duvidas_de_traducao": [

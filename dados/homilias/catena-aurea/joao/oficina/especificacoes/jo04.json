@@ -4,7 +4,7 @@
    "bloco": "secao 1 trecho 13",
    "antes": "está no alto e na profundeza",
    "depois": "está em lugar fundo e na profundeza",
-   "motivo": "R-jo04-01 (revisor): «in alto»: em lugar fundo, oposto a «in superficie»"
+   "motivo": "R-jo04-01 (revisor): «in alto»: em lugar fundo, oposto a «in promptu et superficie»"
   },
   {
    "bloco": "secao 2 trecho 2",
@@ -497,6 +497,12 @@
    "antes": "santos Profetas desprezados",
    "depois": "santos profetas desprezados",
    "motivo": "R-jo04-83 (revisor): minúscula pelo critério de Marcos (anjo, profeta, apóstolos, patriarca, evangelista); ficam «a Lei e os Profetas», «o Apóstolo» (Paulo) e o título «Sobre a concórdia dos Evangelistas» (jo04-G-26)"
+  },
+  {
+   "bloco": "secao 4 trecho 7",
+   "antes": "hom. 31\nCristo, porém, não resolve",
+   "depois": "mesma hom.\nCristo, porém, não resolve",
+   "motivo": "R-jo04-84 (revisor): Parma imprime «homil. ead.»: «mesma hom.» (tabela); o número não está na indicação"
   }
  ],
  "duvidas": [

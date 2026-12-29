@@ -142,7 +142,7 @@
    "bloco": "secao 4 trecho 5",
    "antes": "porque a natureza sozinha pode ter todas as coisas sem diferença",
    "depois": "porque só a natureza sem diferença pode ter todas as coisas",
-   "motivo": "R-jo05-24 (revisor): «sine differentia» vai com «natura»"
+   "motivo": "R-jo05-24 (revisor): «sola … indifferens» vai com «natura»"
   },
   {
    "bloco": "secao 4 trecho 9",
@@ -237,13 +237,13 @@
   {
    "bloco": "secao 4 trecho 11",
    "antes": "Estão, pois, concluídas todas as coisas contra",
-   "depois": "Estão, pois, encerradas todas as coisas contra",
-   "motivo": "R-jo05-40 (revisor): «conclusa»"
+   "depois": "(perto do meio)\nEstão, pois, encerradas todas as coisas contra",
+   "motivo": "R-jo05-40 (revisor): «Conclusa»"
   },
   {
    "bloco": "secao 6 trecho 9",
    "antes": "O que nasceu do vivo vivo, tem",
-   "depois": "O que nasceu vivo do vivo tem",
+   "depois": "(perto do meio)\nO que nasceu vivo do vivo tem",
    "motivo": "R-jo05-41 (revisor): ordem"
   },
   {
@@ -358,7 +358,7 @@
    "bloco": "secao 9 trecho 11",
    "antes": "Que se objeta hoje à calúnia, de que",
    "depois": "Que calúnia se introduz hoje, de que",
-   "motivo": "R-jo05-60 (revisor): «quid calumniae»: genitivo partitivo (G-34)"
+   "motivo": "R-jo05-60 (revisor): «Quid … calumniae»: genitivo partitivo (G-34)"
   },
   {
    "bloco": "secao 9 trecho 17",
@@ -473,6 +473,36 @@
    "antes": "Não recebo glória dos homens;",
    "depois": "Não recebo claridade dos homens;",
    "motivo": "R-jo05-79 (revisor): «claritas» é «claridade», como fixado em jo01, e o lema citado nos trechos 1 e 2 segue o Evangelho (TRADUCAO.md); o Evangelho distingue «claritatem» (5,41) de «gloriam» (5,44) (G-37)"
+  },
+  {
+   "bloco": "secao 4 trecho 11",
+   "antes": "(cerca do meio)\nEstão, pois,",
+   "depois": "(perto do meio)\nEstão, pois,",
+   "motivo": "R-jo05-80 (revisor): «circa med.»: «perto do meio», como «circa princ.» e «circa finem» na tabela"
+  },
+  {
+   "bloco": "secao 6 trecho 9",
+   "antes": "(cerca do meio)\nO que nasceu",
+   "depois": "(perto do meio)\nO que nasceu",
+   "motivo": "R-jo05-81 (revisor): «circa med.»: «perto do meio», como na tabela"
+  },
+  {
+   "bloco": "secao 6 trecho 12",
+   "antes": "(cerca do princípio, no lugar citado)",
+   "depois": "(perto do início, no lugar citado)",
+   "motivo": "R-jo05-82 (revisor): «circa princ.»: «perto do início» (tabela)"
+  },
+  {
+   "bloco": "secao 9 trecho 11",
+   "antes": "(cerca do meio)\nO Deus Unigênito",
+   "depois": "(perto do meio)\nO Deus Unigênito",
+   "motivo": "R-jo05-83 (revisor): «circa med.»: «perto do meio», como na tabela"
+  },
+  {
+   "bloco": "secao 10 trecho 5",
+   "antes": "(serm. 45, do meio)",
+   "depois": "(serm. 45, a partir do meio)",
+   "motivo": "R-jo05-84 (revisor): «a med.»: «a partir do meio» (tabela: «a med. illius»)"
   }
  ],
  "duvidas": [

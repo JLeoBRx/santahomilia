@@ -190,6 +190,14 @@ ponto final, salvo o de abreviatura; nada se omite e nada se acrescenta). João 
 | in nov. codd. N | nos códices novos, N (R-jo09-31) |
 | in Ecclesiastica Historia | na História eclesiástica (R-jo02-27) |
 | Matth. N super illud «X» | Mt N, sobre o passo: “X” (R-jo02-31) |
+| tom. N in Joan. in cap. cujus text. est X | tomo N sobre João, no capítulo cujo texto é: X (R-jo04-30) |
+| lib. 85 Quaest. | erro de impressão de Parma (D5): Oitenta e três questões (R-jo04-23) |
+| circa med. | perto do meio, como «circa princ.» e «circa finem» (R-jo05-80) |
+| serm. N a med. | serm. N, a partir do meio (R-jo05-84) |
+| in lib. de Synodis (in defin. N), de Synod. | Sobre os Sínodos (def. N) (jo05-G-22), Sobre os Sínodos |
+| in sermone contra Arianos (cap. N) | Contra o sermão dos arianos (cap. N), a forma de «contra ser. Arian.» (ciclo 3) |
+| ad Seleucianum (epist. N) | a Seleuciano (carta N) (ciclo 3) |
+| homil. N in Evang. | hom. N sobre os Evangelhos (ciclo 3) |
 
 Uma forma de João que não esteja aqui nem em Marcos: o tradutor a fixa no primeiro lugar
 em que aparece, pelas regras acima, e a registra no diário; o revisor a confirma e a põe
@@ -250,6 +258,11 @@ O glossário de Marcos vale. Termos de João fixados no piloto e confirmados pel
 | natatoria | piscina (o Evangelho de Jo 9) |
 | Ænnon, Salim, Siloe, Cana, Capharnaum | Enon (nos três lugares; R-jo03-21), Salim, Siloé, Caná, Cafarnaum (ciclo 2) |
 | Naaman, Eliseus, Isaac, Macedonius, Tatianus, Marcion, Gamaliel | Naamã, Eliseu, Isaac, Macedônio, Taciano, Marcião, Gamaliel (ciclo 2) |
+| claritas | claridade (jo01), também no Evangelho: «Claritatem ab hominibus non accipio» → «Não recebo claridade dos homens» (Jo 5,41), onde o Evangelho distingue «claritatem» de «gloriam» (glória) (R-jo05-79) |
+| archisynagogus | chefe da sinagoga, como em Marcos (R-jo05-36) |
+| regulus | oficial régio (ciclo 3) |
+| Angelus, Propheta, Apostoli, Patriarcha, Evangelista, Centurio | anjo, profeta, apóstolos, patriarca, evangelista, centurião, com minúscula (critério de Marcos), qualquer que seja a caixa do latim; com maiúscula só «a Lei e os Profetas», «o Apóstolo» (Paulo) e os títulos de obra (R-jo04-48 a 83, R-jo05-68 a 78) |
+| quoniam (abre uma fala citada) | não se traduz: os dois-pontos fazem o seu papel («replicar-lhe: Não te cremos», R-jo05-53) |
 
 Termos próprios de João que o piloto ainda não encontrou (por exemplo Paraclitus,
 clarificare e claritas, manere e mansio): o tradutor os fixa no primeiro capítulo em que
