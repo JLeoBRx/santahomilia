@@ -318,6 +318,108 @@
    "latim": "Sed cum nec lapides levarent, nec blasphemarent; cujus gratia occultatus est?",
    "traducao": "Mas, como nem levantavam pedras, nem blasfemavam, por causa de quê se ocultou?",
    "nota": "«cujus gratia» → «por causa de quê»."
+  },
+  {
+   "bloco": "secao 6 evangelho",
+   "latim": "Domine, quis credidit auditui nostro, et brachium Domini cui revelatum est?",
+   "traducao": "Senhor, quem creu à nossa audição, e a quem foi revelado o braço do Senhor?",
+   "nota": "«auditui nostro» → «à nossa audição» (à letra); alternativa: «ao que ouviu de nós»; «cui revelatum est» → «a quem foi revelado»."
+  },
+  {
+   "bloco": "secao 6 evangelho",
+   "latim": "sed propter non confitebantur, ut de synagoga non ejicerentur.",
+   "traducao": "mas por causa não confessavam, para não serem expulsos da sinagoga.",
+   "nota": "O Evangelho do bloco traz «sed propter non confitebantur», sem palavra depois de «propter»; o trecho 12 de Crisóstomo cita «propter Pharisaeos non confitebantur»; não acrescentei nada; perguntado em G."
+  },
+  {
+   "bloco": "secao 6 trecho 3",
+   "latim": "Ne quis autem dicat: Cujus gratia venit Christus, non noverant, quod non ei intenderent",
+   "traducao": "Para que alguém não diga: Por causa de quê veio Cristo, não sabiam, porque não lhe davam atenção",
+   "nota": "«Cujus gratia» → «Por causa de quê»; «quod non ei intenderent» (subjuntivo causal) → «porque não lhe davam atenção»."
+  },
+  {
+   "bloco": "secao 6 trecho 5",
+   "latim": "Si enim aliquis homo tanta potestate praevaleret ut sine ullo motu corporis sui, quod diceret, verbum fieret ejus, brachium ejus esset.",
+   "traducao": "Se, com efeito, algum homem prevalecesse com tanto poder que, sem nenhum movimento do seu corpo, o que dissesse se fizesse palavra sua, seria o seu braço.",
+   "nota": "«quod diceret, verbum fieret ejus» → «o que dissesse se fizesse palavra sua»: li «verbum» como predicativo; o Arquivo e o Tesseract trazem a mesma forma; perguntado em G."
+  },
+  {
+   "bloco": "secao 6 trecho 6",
+   "latim": "Quod ergo dixit, Ut sermo Isaiae Prophetae impleretur, ly ut non causale est, sed eventus",
+   "traducao": "Quanto ao que disse, Para que se cumprisse o discurso de Isaías, o ut não é causal, mas de resultado",
+   "nota": "«ly ut» (em que «ly» é o artigo escolástico que marca a palavra como termo): traduzi «o ut»; a palavra «ut» fica em latim, porque é a palavra comentada; as três testemunhas trazem «ly ut»; perguntado em G; «eventus» → «de resultado»."
+  },
+  {
+   "bloco": "secao 6 trecho 9",
+   "latim": "quia scilicet excaecavit oculos eorum, ei induravit cor eorum.",
+   "traducao": "a saber, que lhes cegou os olhos, e endureceu o coração deles.",
+   "nota": "«ei» → «et» (tabela D5, l405:792:669); a mesma citação aparece no Evangelho do bloco com «et»."
+  },
+  {
+   "bloco": "secao 6 trecho 9",
+   "latim": "Sed hoc etiam eorum. voluntatem meruisse respondeo.",
+   "traducao": "Mas respondo que também isto a vontade deles mereceu.",
+   "nota": "Ponto antes de minúscula («eorum. voluntatem»); a nota (5) de Parma traz «Al. sed hoc est etiam eorum voluntatem meminisse respondendo.»; li «voluntatem eorum ... meruisse» («que a vontade deles mereceu também isto»); o Tesseract traz «eorum. voluntatem»; perguntado em G."
+  },
+  {
+   "bloco": "secao 6 trecho 10",
+   "latim": "secundum illud Oseae 4: «Oblitus es legis Dei tui; obliviscar et ego tui.»",
+   "traducao": "segundo aquilo de Os 4: “Esqueceste a lei do teu Deus; também eu me esquecerei de ti.”",
+   "nota": "«Oseae 4» → «Os 4»; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 6 trecho 10",
+   "latim": "Neque enim derelinquit nos nisi voluerimus nos",
+   "traducao": "Com efeito, não nos abandona, a não ser que nós mesmos o queiramos",
+   "nota": "«voluerimus nos» → «nós mesmos o queiramos»."
+  },
+  {
+   "bloco": "secao 6 trecho 11",
+   "latim": "Nemo ergo vos fallat eorum qui dicunt invisibilem Patrem et visibilem Filium, qui putant eum esse creaturam",
+   "traducao": "Que ninguém vos engane, daqueles que dizem que o Pai é invisível e o Filho visível, que julgam que ele é criatura",
+   "nota": "«fallat eorum qui dicunt» → «engane, daqueles que dizem» (genitivo partitivo); o segundo «qui putant» liga-se aos mesmos."
+  },
+  {
+   "bloco": "secao 6 trecho 12",
+   "latim": "hoc scilicet, «Vidi Deum sedentem,» Isai. 6: et quod audivit vocem dicentem, ibid.: «Quem mittam, et quis ibit nobis?»",
+   "traducao": "a saber, “Vi a Deus sentado,” Is 6: e que ouviu a voz que dizia, ibid.: “Quem enviarei, e quem irá por nós?”",
+   "nota": "«hoc scilicet» → «a saber» (omiti o pronome «isto» porque a citação vem a seguir; alternativa: «isto, a saber,»); «Isai. 6» → «Is 6»; «Vidi Deum» (e não «Dominum») → «Vi a Deus»; «ibid.» ficou; as vírgulas e os dois-pontos dentro das aspas são de Parma."
+  },
+  {
+   "bloco": "secao 7 evangelho",
+   "latim": "Sermo quem locutus sum, ille judicabit eum in novissimo die",
+   "traducao": "O discurso que falei, esse o julgará no último dia",
+   "nota": "«Sermo» → «discurso» (glossário), como em Jo 12,38 (seção 6); alternativa: «A palavra»; «in novissimo die» → «no último dia»."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "Nam si putaverit eum habere filios secundum gratiam, non autem habere Filium aequalem sibi atque coaeternum; nec credit in Patrem qui eum misit, quia non est hoc Pater qui eum misit.",
+   "traducao": "Pois se julgar que ele tem filhos segundo a graça, mas não tem um Filho igual a si e coeterno; nem crê no Pai que o enviou, porque não é este o Pai que o enviou.",
+   "nota": "Sujeito de «putaverit» não expresso (quem crê); li «eum» como o Pai; a frase tem ponto e vírgula no meio; traduzi à letra; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "latim": "Volens autem ostendere quoniam non est credere in Patrem, non credentem in eum",
+   "traducao": "Querendo, porém, mostrar que não é crer no Pai não crer nele",
+   "nota": "«non est credere in Patrem, non credentem in eum» → «não é crer no Pai não crer nele»."
+  },
+  {
+   "bloco": "secao 7 trecho 9",
+   "latim": "Ideo autem judicat verbum quod locutus est Filius. quia non ex se locutus est Filius",
+   "traducao": "Julga, pois, a palavra que o Filho falou, porque o Filho não falou por si",
+   "nota": "Ponto antes de minúscula («Filius. quia»): pus vírgula e liguei a causal; «verbum» minúsculo → «palavra», «Verbum Patris» → «Verbo do Pai»; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 10",
+   "latim": "Verba enim quae modo locutus sum, in ordine stabunt accusatoris omnem tollentia excusationem",
+   "traducao": "Com efeito, as palavras que agora falei permanecerão na ordem do acusador, tirando toda a desculpa",
+   "nota": "«in ordine stabunt accusatoris» → «permanecerão na ordem do acusador» (à letra); «tollentia» → «tirando»."
+  },
+  {
+   "bloco": "secao 7 trecho 11",
+   "latim": "Dicitur autem mandatum datum, quia? non est a seipso, cui dicitur datum",
+   "traducao": "Diz-se, porém, mandamento dado, porque? não é por si mesmo aquele a quem se diz dado",
+   "nota": "O «?» depois de «quia» é de Parma (o Tesseract traz «quia?» também); mantido; perguntado em G."
   }
  ],
  "erros_de_parma": [
@@ -392,7 +494,25 @@
    "le": "ab",
    "traducao": "Não dos que começaram a crer e a amar",
    "nota": "«ah» → «ab»."
+  },
+  {
+   "chave": "l405:733:322",
+   "bloco": "secao 6 trecho 8",
+   "parma": "Evaugelista",
+   "le": "Evangelista",
+   "traducao": "Mas o evangelista diz, Não podiam",
+   "nota": "«Evaugelista» → «Evangelista»."
+  },
+  {
+   "chave": "l405:792:669",
+   "bloco": "secao 6 trecho 9",
+   "parma": "ei",
+   "le": "et",
+   "traducao": "a saber, que lhes cegou os olhos, e endureceu o coração deles",
+   "nota": "«ei» → «et»."
   }
  ],
- "exames": {}
+ "exames": {
+  "secao 6 trecho 6: latim": "A palavra latina «ut» fica em latim porque é a palavra que o comentário discute («o ut não é causal, mas de resultado»); é a conjunção comentada, não uma palavra deixada sem tradução. As três testemunhas trazem «ly ut»."
+ }
 }

@@ -3,7 +3,6 @@
 @original latim/jo12.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 4, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo12.json
-@parcial secoes 1-5
 
 @secao 1 | Vulgata Jo 12,1-11 | atual Jo 12,1-11 | Parma p. 386 (Evangelho), p. 387–388 (comentário)
 
@@ -317,3 +316,100 @@ Não dos que começaram a crer e a amar, mas dos que viam e invejavam. Quando, p
 
 @trecho Crisóstomo | mesma hom.
 Mas, como nem levantavam pedras, nem blasfemavam, por causa de quê se ocultou? Pois, tendo perscrutado os corações, conhecia o furor que neles se enfurecia, e não esperou que chegassem à obra; mas oculta-se, mitigando a inveja deles.
+
+@secao 6 | Vulgata Jo 12,37-43 | atual Jo 12,37-43 | Parma p. 387 (Evangelho), p. 392–393 (comentário)
+
+@evangelho
+Tendo, porém, feito tantos sinais diante deles, não criam nele, para que se cumprisse o discurso de Isaías, que disse: Senhor, quem creu à nossa audição, e a quem foi revelado o braço do Senhor? Por isso não podiam crer, porque Isaías disse também de novo: Cegou-lhes os olhos, e endureceu-lhes o coração, para que não vejam com os olhos, e não entendam com o coração, e se convertam, e eu os cure. Isaías disse isto quando viu a glória dele; e falou dele. Contudo, também dos príncipes muitos creram nele; mas por causa não confessavam, para não serem expulsos da sinagoga. Amaram, pois, a glória dos homens mais do que a glória de Deus.
+
+@trecho Crisóstomo | hom. 67
+Conhecia o Senhor o ânimo fervente dos judeus, que meditava a matança; e por isso ocultou-se: e isto o evangelista insinuou ocultamente, acrescentando: Tendo, porém, feito tantos sinais diante deles, não creram nele.
+
+@trecho Teofilato
+Não foi, porém, de pequena iniquidade não crer em tão grandes sinais: recorda, com efeito, aqueles sinais que foram postos acima.
+
+@trecho Crisóstomo | hom. citada
+Para que alguém não diga: Por causa de quê veio Cristo, não sabiam, porque não lhe davam atenção: por isso, para excluir isto, traz também os profetas que o sabiam: por isso se segue: Para que se cumprisse o discurso de Isaías, que disse: Senhor, quem creu à nossa audição, e a quem foi revelado o braço do Senhor?
+
+@trecho Alcuíno
+Pôs Quem pela raridade: porque, o que os santos profetas ouviram de Deus e pregaram ao povo, pouquíssimos creram.
+
+@trecho Agostinho | tratado 53
+Mostra, porém, suficientemente que o braço do Senhor é chamado o próprio Filho de Deus: não que Deus Pai seja delimitado por uma figura de carne humana; mas porque todas as coisas foram feitas por ele, por isso foi dito braço do Senhor. Se, com efeito, algum homem prevalecesse com tanto poder que, sem nenhum movimento do seu corpo, o que dissesse se fizesse palavra sua, seria o seu braço. Não se abre, porém, ocasião de erro aos que dizem que só o Pai existe, se o seu braço é o Filho (pois não são duas pessoas, mas uma só, o homem e o seu braço), não entendendo como as palavras são transferidas de umas coisas para outras por alguma semelhança. Alguns, porém, murmuram entre si: Que culpa foi a dos judeus, se era necessário que se cumprisse o discurso de Isaías? Aos quais respondemos que Deus, conhecedor prévio das coisas futuras, predisse pelo profeta a infidelidade dos judeus, não a fez: pois Deus não obriga ninguém a pecar por já conhecer os pecados futuros dos homens: com efeito, previu os pecados deles, não os seus. Fizeram, pois, os judeus o pecado que aquele a quem nada se oculta predisse que haviam de fazer.
+
+@trecho Crisóstomo | mesma hom.
+Quanto ao que disse, Para que se cumprisse o discurso de Isaías, o ut não é causal, mas de resultado: pois não é porque Isaías o disse que não creram; mas porque não haviam de crer, por isso Isaías o diz.
+
+@trecho Agostinho | tratado 53
+Mas o que se segue torna mais profunda a questão: acrescenta, com efeito, e diz: Por isso não podiam crer, porque Isaías disse também de novo: Cegou-lhes os olhos, e endureceu-lhes o coração, para que não vejam com os olhos e não entendam com o coração, e se convertam e eu os cure. Se, com efeito, não podiam crer, que pecado é o do homem que não faz o que não pode fazer? E, o que é mais grave, a causa é referida a Deus, visto que ele mesmo lhes cegou os olhos e lhes endureceu o coração: com efeito, isto não se diz nem ao menos do diabo, mas de Deus. Mas por que não podiam crer? Respondo: Porque não queriam. Pois assim como o fato de que o Senhor não pode negar-se a si mesmo é louvor da vontade divina; assim o fato de que eles não podiam crer é culpa da vontade humana.
+
+@trecho Crisóstomo | como acima
+Isto também se guarda no costume comum, como quando alguém diz, Não posso amá-lo: chama de impotência a veemência da vontade. Mas o evangelista diz, Não podiam, para mostrar que é impossível que o profeta minta: contudo, não por isso era impossível que eles cressem: pois não teria predito isto, se haviam de crer.
+
+@trecho Agostinho | tratado 53
+Mas outra causa, dizes, diz o profeta, não a vontade deles: a saber, que lhes cegou os olhos, e endureceu o coração deles. Mas respondo que também isto a vontade deles mereceu. Assim, com efeito, cega e endurece Deus desamparando e não ajudando; o que pode fazer por um juízo oculto, não pode por um iníquo.
+
+@trecho Crisóstomo | mesma hom.
+Com efeito, não nos abandona, a não ser que nós mesmos o queiramos, segundo aquilo de Os 4: “Esqueceste a lei do teu Deus; também eu me esquecerei de ti.” Diz isto mostrando que nós começamos o abandono e nos tornamos a causa da perdição. Pois assim como o sol ofende uma vista enferma, não por natureza própria; assim sucede nos que não atendem aos discursos de Deus. A Escritura, porém, aterrando os ouvintes, diz, Cegou e endureceu.
+
+@trecho Agostinho | tratado 53
+Quanto ao que acrescentou, E se convertam e eu os cure, se se deve subentender Não, isto é, que não se convertam, pois a conversão é da graça dele: ou acaso também isto se deve entender feito pela misericórdia do remédio do alto, de modo que, porque queriam estabelecer soberbamente a sua justiça, ainda fossem abandonados e cegados, para que tropeçassem na pedra do tropeço, e o seu rosto se enchesse de ignomínia, e, humilhados, buscassem não a sua justiça, pela qual se ensoberbece o soberbo, mas a justiça de Deus, pela qual é justificado o ímpio? Isto, com efeito, aproveitou para o bem a muitos deles, que, compungidos pelo seu crime, depois creram em Cristo. Segue-se: Isaías disse isto quando viu a glória dele, e falou dele. Viu-a, porém, não como é, mas de um certo modo significativo, como devia ser formada a visão do profeta. Que ninguém vos engane, daqueles que dizem que o Pai é invisível e o Filho visível, que julgam que ele é criatura: pois na forma de Deus, na qual é igual ao Pai, também o Filho é invisível: para ser visto, porém, pelos homens, tomou a forma de servo. Mostrou-se também, antes de assumir a carne, aos olhos dos homens, como quis, na criatura sujeita, não como é.
+
+@trecho Crisóstomo | hom. 67
+Chama aqui glória à visão de quem estava sentado num trono excelso, e às outras coisas que ali se dizem: por isso se segue: E falou dele, a saber, “Vi a Deus sentado,” Is 6: e que ouviu a voz que dizia, ibid.: “Quem enviarei, e quem irá por nós?” Segue-se: Contudo, dos príncipes muitos creram nele; mas por causa dos fariseus não confessavam, para não serem expulsos da sinagoga. Amaram, pois, mais a glória dos homens do que a glória de Deus.
+
+@trecho Alcuíno
+A glória de Deus é confessar publicamente a Cristo; a glória dos homens é gloriar-se nas coisas mundanas.
+
+@trecho Agostinho | como acima
+Reprovou, pois, o evangelista aqueles que, se neste passo da fé avançassem pelo amor, superariam, avançando, as coisas que são da glória humana.
+
+@secao 7 | Vulgata Jo 12,44-50 | atual Jo 12,44-50 | Parma p. 387 (Evangelho), p. 393–394 (comentário)
+
+@evangelho
+Jesus, porém, clamou, e disse: Quem crê em mim, não crê em mim, mas naquele que me enviou. E quem me vê, vê aquele que me enviou. Eu vim ao mundo como luz, para que todo aquele que crê em mim não permaneça nas trevas. E se alguém ouvir as minhas palavras e não as guardar, eu não o julgo. Pois não vim para julgar o mundo, mas para salvar o mundo. Quem me despreza e não recebe as minhas palavras, tem quem o julgue. O discurso que falei, esse o julgará no último dia: porque eu não falei por mim mesmo; mas o Pai que me enviou, ele mesmo me deu mandamento do que diga e do que fale. E sei que o seu mandamento é a vida eterna. As coisas, pois, que eu falo, como me disse o Pai, assim falo.
+
+@trecho Crisóstomo | hom. 68
+Porque o amor da glória humana impedia os príncipes que criam de confessar, o Senhor fala contra isto a eles: por isso se diz:
+
+@ligacao
+Jesus, porém, clamou, e disse: Quem crê em mim, não crê em mim, mas naquele que me enviou; como se dissesse: Por que temeis crer em mim? A fé chega a Deus por mim.
+
+@trecho Agostinho | tratado 54
+Porque, com efeito, aparecia como homem aos homens, enquanto Deus ficava oculto; para que não julgassem que ele era apenas isto que viam, querendo ser crido tal e tão grande como é o Pai; diz: Quem crê em mim, não crê em mim, isto é, naquilo que vê, mas naquele que me enviou, isto é, no Pai. Pois se julgar que ele tem filhos segundo a graça, mas não tem um Filho igual a si e coeterno; nem crê no Pai que o enviou, porque não é este o Pai que o enviou. Para que, porém, não julgassem que ele quis dar a entender assim o Pai como gerador de muitos filhos por graça, e não do Verbo único igual a si; logo acrescentou: Quem me vê, vê aquele que me enviou; como se dissesse: A tal ponto nada distingue entre ele e mim, que quem me vê, vê aquele que me enviou. Os seus apóstolos certamente o próprio Senhor enviou; contudo nunca algum deles ousaria dizer, Quem crê em mim. Cremos, com efeito, ao apóstolo, mas não cremos no apóstolo. O Filho, porém, unigênito, diz com razão: Quem crê em mim, não crê em mim, mas crê naquele que me enviou: onde não tirou de si a fé de quem crê, mas não quis que quem crê permanecesse na forma de servo.
+
+@trecho Crisóstomo | mesma hom.
+Ou então, diz: Quem crê em mim, não crê em mim, mas naquele que me enviou; como se dissesse: Quem recebe a água de um rio, não recebe a que é do rio, mas a que é da fonte. Querendo, porém, mostrar que não é crer no Pai não crer nele, acrescenta: Quem me vê, vê aquele que me enviou. Que então? Deus é corpo? De modo algum; mas a consideração do verdadeiro, que se faz pelo intelecto, aqui se chama visão. Depois mostra o conhecimento que é do Pai, no que acrescenta: Eu vim ao mundo como luz: pois como o Pai se chama luz, usa aqui por toda parte deste nome. Luz, porém, aqui chamou-se a si mesmo, porque arranca do erro e dissolve as trevas intelectuais: por isso acrescenta: Para que todo aquele que crê em mim não permaneça nas trevas.
+
+@trecho Agostinho | mesmo tratado
+No que manifesta suficientemente que todos se acharam nas trevas. Mas para que não permaneçam naquelas trevas em que foram achados, devem crer na luz que veio ao mundo. Disse em certo lugar aos seus discípulos (Mt 5): “Vós sois a luz do mundo;” contudo não lhes disse: Vós, luz, viestes ao mundo, para que todo aquele que crê em vós não permaneça nas trevas. São, pois, luzes todos os santos; mas, crendo, são iluminados por aquele de quem, se alguém se afastar, fica entenebrecido.
+
+@trecho Crisóstomo | mesma hom.
+Para que não julguem, porém, que por fraqueza deixa ilesos os que o desprezam, acrescenta: E se alguém ouvir as minhas palavras e não as guardar, eu não o julgo.
+
+@trecho Agostinho | tratado 54
+Deve-se entender, Agora não o julgo; já que em outro lugar, acima, 5, diz: O Pai deu todo o julgamento ao Filho. Por que, porém, agora não julga, mostra, acrescentando: Pois não vim para julgar o mundo, mas para salvar o mundo; isto é, para fazer salvo o mundo. Agora, pois, é tempo de misericórdia, depois será de julgamento.
+
+@trecho Crisóstomo | mesma hom.
+Depois, para que por isso não se tornem mais preguiçosos, acrescenta um julgamento terrível: Quem me despreza e não recebe as minhas palavras, tem quem o julgue.
+
+@trecho Agostinho | tratado 54
+Não disse, Eu não o julgo no último dia: isto, com efeito, seria contrário àquela sentença, Todo o julgamento deu ao Filho. Aos que esperavam, porém, quem seria aquele, acrescentou em seguida: O discurso que falei, esse o julgará no último dia. Manifestou suficientemente que ele mesmo julgará no último dia: com efeito, falou de si mesmo, anunciou-se a si mesmo. De um modo, pois, serão julgados os que não ouviram, de outro os que ouviram e desprezaram.
+
+@trecho Agostinho | 1 da Trindade (cap. 12)
+Julga, pois, a palavra que o Filho falou, porque o Filho não falou por si: por isso se segue: Porque eu não falei por mim mesmo: pelo que quis que se entendesse, Eu não nasci de mim. Pergunto, pois, como entendemos, Eu não julgarei, mas a palavra que falei julgará; sendo ele mesmo o Verbo do Pai que fala. Ou assim. Eu não julgarei por poder humano porque sou Filho do homem, mas julgarei pelo poder do Verbo de Deus, porque sou Filho de Deus.
+
+@trecho Crisóstomo | hom. 68
+Ou de outro modo. Eu não o julgo; isto é, não sou a causa da perdição dele; mas ele mesmo, que despreza as minhas palavras. Com efeito, as palavras que agora falei permanecerão na ordem do acusador, tirando toda a desculpa; e isto é o que acrescenta: O discurso que falei, esse o julgará. E que discurso? Porque eu não falei por mim mesmo; mas o Pai que me enviou, ele mesmo me deu mandamento do que diga, e do que fale. Todas estas coisas, pois, eram ditas por causa deles, para que não tenham desculpa.
+
+@trecho Agostinho | tratado 54
+O mandamento, porém, o Pai o deu, não porque o Filho não o tenha; mas na sabedoria do Pai, que é o Verbo do Pai, todos os mandamentos são do Pai. Diz-se, porém, mandamento dado, porque? não é por si mesmo aquele a quem se diz dado; e isto é dar ao Filho aquilo sem o qual o Filho nunca foi, que é gerar o Filho que nunca não foi.
+
+@trecho Teofilato
+Como, com efeito, o Filho é o Verbo do Pai, e revela por inteiro o que está na mente do Pai, diz que recebeu mandamento do que há de dizer, e do que fale. Assim também a nossa palavra, se queremos confessar a verdade, profere o que a mente sugere.
+
+@ligacao
+Segue-se; E sei que o seu mandamento é a vida eterna.
+
+@trecho Agostinho | tratado 54
+Se, pois, o próprio Filho é a vida eterna, e a vida eterna é o mandamento do Pai; que outra coisa se disse senão que, Eu sou o mandamento do Pai? Por isso também o que acrescenta, As coisas, pois, que eu falo, como me disse o Pai, assim falo, não entendamos disse-me, como se tivesse falado por palavras ao Verbo único. Disse, pois, o Pai ao Filho aquilo sem o qual o Filho nunca foi, assim como deu a vida ao Filho: não porque ignorasse ou não tivesse, mas porque ele mesmo era o Filho. Que é, porém, Como me disse, assim falo, senão: Falo o Verbo? Assim aquele disse como verdadeiro, assim este fala como a verdade; ora, o verdadeiro gerou a verdade: que diria, então, já à verdade? Pois não era imperfeita a verdade, à qual fosse acrescentado algo de verdadeiro.
