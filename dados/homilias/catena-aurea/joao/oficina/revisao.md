@@ -93,25 +93,35 @@ Da revisão de jo01, seções 5 a 27 (29/12/2026; revisão completa abaixo):
 - Antes de ler uma forma estranha como erro, procurar a grafia medieval: «dieta» é «diaeta», o regime de vida.
 - Quando o latim traz um sinal solto ou uma aspa sem par, perguntar (como se fez) e não corrigir; o revisor confere na imagem. Neste ciclo 14 desses casos eram falhas do OCR, e as aspas soltas, quase sempre, uma aspa de abertura perdida ou uma letra quebrada.
 
+## Lições do ciclo 2 de João (valem desde o ciclo 3)
+
+Da revisão de jo03, jo02 e jo09 (29/12/2026; revisão completa abaixo):
+
+- Conferir cada indicação com as tabelas antes de traduzir: «ubi supra» é «no lugar citado» e «ut supra» é «como acima», e as duas não se trocam; «lib. 83 Quaest.» é a obra «Oitenta e três questões», não o livro 83; «homil.» é «hom.» e «tr.» é «tratado»; os parênteses de fora saem, e «super illud, X» é «sobre o passo: X»; as aspas das citações dentro da indicação também são “ ”. Uma forma nova vai para o diário, e o revisor a põe na tabela.
+- Ligar cada termo ao seu verbo antes de escolher a construção: «quod alii credant» é objeto de «respondet» (o que outros creiam); «juvandos» é gerundivo, objeto de «consolaturum»; «Deum verum» é predicativo de «crederet»; «quia» depois de «mirari» e de «scire» é «de que» e «que»; «oportet» é impessoal; um ablativo absoluto não é o sujeito da frase.
+- Quando uma frase latina obscura tem chamada de nota de Parma, ler a nota antes de traduzir (as notas tiradas do texto estão em `revisao/notas-tiradas.tsv`, por página): em jo09 a nota dá a leitura de Nicolai, «Ita forte quid etc.», e mostra que «forte» é adjetivo.
+- Escolher o sentido pelo contexto nas palavras de dois sentidos: «forte» (talvez, ou forte), «continuo» (logo), «remisse» (com moderação), «praestigium» (sortilégio), «commoti» (perturbados), «iterato» (de novo); o mesmo verbo latino, no mesmo passo, fica o mesmo verbo em português («arguistis … arguet»).
+- O lema citado no comentário segue o bloco do Evangelho só quando o comentário cita o mesmo texto: em jo03, seção 10, o Evangelho de Parma não tem «de terra est», e o «et» fica «também»; a ligação, que cita a Vulgata inteira, fica com «e».
+- Comparar o Evangelho de cada seção com o texto que o comentário cita: em jo09 a colação tinha perdido «Moysi» («Nos scimus quia Moysi locutus est Deus»), e o comentário o supõe. Uma palavra que parece faltar no latim se pergunta, como um sinal solto.
+
 ## Próxima tarefa
 
-**Ciclo 2 (jo03, jo02, jo09): autorizado pelo responsável em 29/12/2026.** O
-ciclo 1 (jo01, seções 5 a 27) foi entregue em 28/12/2026, revisto e fechado pelo
-revisor em 29/12/2026 (revisão abaixo) e aprovado pelo responsável no mesmo dia:
-jo01 inteiro está em `portugues/jo01.txt`. O tradutor:
+**Ciclo 3 (jo04, jo05): aguarda a autorização do responsável.** O ciclo 2
+(jo03, jo02, jo09) foi entregue em 29/12/2026, revisto e fechado pelo revisor
+no mesmo dia (revisão abaixo): os três capítulos estão em `portugues/`.
+Autorizado o ciclo 3, o tradutor:
 
-1. lê as lições acima, as de Marcos, as do piloto e as do ciclo 1, e a revisão
-   do ciclo 1 (abaixo), com as respostas às suas perguntas;
-2. traduz os capítulos na ordem do plano, jo03, jo02 e jo09, um por vez e
-   completo, cada um do zero: rascunho em `oficina/rascunhos/joNN.txt`,
-   especificação em `oficina/especificacoes/joNN.json` e seção `## joNN` no
-   diário de trabalho, com as partes A a H (`INSTRUCOES-TRADUTOR.md`, seções
-   5, 7, 8 e 11);
+1. lê as lições acima, as de Marcos, as do piloto e as dos ciclos 1 e 2, e a
+   revisão do ciclo 2 (abaixo), com as respostas às suas perguntas;
+2. traduz os capítulos na ordem do plano, jo04 e jo05, um por vez e completo,
+   cada um do zero: rascunho em `oficina/rascunhos/joNN.txt`, especificação em
+   `oficina/especificacoes/joNN.json` e seção `## joNN` no diário de trabalho,
+   com as partes A a H (`INSTRUCOES-TRADUTOR.md`, seções 5, 7, 8 e 11);
 3. faz commits intermediários `@parcial` a cada três ou quatro seções e, ao fim
    de cada capítulo, o commit do capítulo;
 4. entrega o lote com `medir-rascunho`, `verificar-espec` e `verificar-diario`
    em 0 e os testes em `fail 0`, com o commit «Catena João 2-03 (oficina):
-   lote jo03, jo02 e jo09 entregue para revisão (ciclo 2)», e para.
+   lote jo04 e jo05 entregue para revisão (ciclo 3)», e para.
 
 ## Revisões
 
@@ -260,3 +270,88 @@ jo01 inteiro está em `portugues/jo01.txt`. O tradutor:
 - jo01-G-127: aceita: o teste do piloto foi mudado pelo revisor: confere o hash das seções 1 a 4, e o capítulo inteiro tem a sua conferência.
 
 **Lições.** Na seção «Lições do ciclo 1 de João (valem desde o ciclo 2)», acima.
+
+### Revisão do ciclo 2, jo03, jo02 e jo09 — 2026-12-29
+
+**Entrega.** O tradutor entregou o lote em 29/12/2026, com seis commits parciais (d4703a4, ac4ea7c, 7dc94d5, 5c102b1, 2c2a59a, 67f282c), um commit por capítulo (c250a0a, 89870cc, ebfe590) e o commit de entrega (d9a7dc9), e parou como mandam as instruções. Só arquivos da oficina mudaram (os três rascunhos, as três especificações e o diário de trabalho).
+
+**Verificações.** Na entrega (refeitas pelo revisor no commit d9a7dc9): `medir-rascunho` com 145, 104 e 84 blocos, 0 erros e 0 avisos; `verificar-espec` com 0 problemas; `verificar-diario` com 0 citações fora dos textos; testes: 918 aprovados, 0 reprovados. As especificações trazem 72, 92 e 63 dúvidas e 7, 5 e 4 erros de Parma; as perguntas G são 44, 22 e 15.
+
+**Leitura.** Os três capítulos lidos ao lado do latim, bloco a bloco, e as leituras duvidosas conferidas na imagem de Parma (archive.org, p. 284 a 301 e 365 a 370), ampliada. A tradução é completa e fiel na maior parte, e o tradutor perguntou o que devia perguntar. Os erros que ficaram são sobretudo de construção, como no ciclo 1: termos mal ligados ao verbo («quod alii credant», «juvandos», «Deum verum», «qui» que retoma a serpente, «Dies … erat Christus»), «quia» completivo lido como causal, palavras de dois sentidos tomadas no sentido errado («forte», «continuo», «remisse», «praestigio»), e indicações que não seguem as tabelas («ubi supra» e «ut supra» trocados, «liv. 83 das Questões», «homil.» e «tr.» sem a forma curta).
+
+**Veredito: APROVADO PARA FECHAMENTO**, com 94 correções aplicadas pelo revisor (`aplicar-revisao`: `R-jo03-01` a `R-jo03-31`, `R-jo02-01` a `R-jo02-32`, `R-jo09-01` a `R-jo09-31`) e as notas das dúvidas que citavam o latim antigo completadas na especificação. Os três capítulos fechados pelo revisor: `portugues/jo03.txt`, `portugues/jo02.txt` e `portugues/jo09.txt`, conferências em `revisao-traducao/` (0 erros, 0 avisos) e entradas no diário oficial (`DIARIO-DA-TRADUCAO.md`). Depois das correções, `verificar-diario` acusa 24, 30 e 33 citações do diário de trabalho que já não estão no texto: é o esperado. Numa conferência das citações latinas dos motivos com o latim de trabalho, sete motivos traziam o latim citado de memória e foram corrigidos na especificação antes do fecho (R-jo03-07, 13, 14, 19, 22 e 23; R-jo02-05); a primeira forma está no commit 590832a. Um deles mudou a leitura (R-jo03-31, acima, G-14).
+
+**Correções do latim de trabalho (regra D6) e erro de Parma novo (D5).** 22 decisões de leitura em `revisao/decisoes.tsv` (6 em jo03, 6 em jo02, 10 em jo09), cada uma vista na imagem ampliada e listada no diário oficial com a página: uma palavra perdida pela colação («Moysi», em jo09, seção 4, Evangelho: o OCR novo juntou «quia-Moysi»); letras lidas mal pelo OCR («perfectae», «Ennon» duas vezes, «Al», «qvi», «vnde», «e!», «tit» por «ut»); sinais que Parma não imprime («?.» duas vezes, «Quoniam.», «templum.»), um sinal trocado («est,» por «est.») e sinais que o OCR perdeu (dois-pontos em «confiteretur», «gloriam», «volebant», «secundo», «erexit»); a caixa de «judicium»; e «improbilitatem,» com vírgula, que muda uma decisão anterior (a nota antiga fica na nova). Um erro de impressão novo, «quam» por «quem» (jo09, seção 3, Evangelho), entrou na tabela D5 (agora 212 linhas) com a decisão de leitura correspondente, e o teste da tabela foi ajustado. O latim foi gerado de novo (`colacao_joao.py gerar`: 10.724 decisões, 0 dúvidas pendentes).
+
+**O que se conferiu e fica.** Os sinais e formas de Parma que a tradução segue sem mudar o latim estão listados no diário oficial, em cada capítulo, sob «O que fica como Parma imprime». A ligação de jo03, seção 10, que cita «et de terra loquitur» com a Vulgata inteira, fica com «e» (G-39).
+
+**Tabelas de João.** As formas de indicação deste ciclo foram postas na tabela de `TRADUCAO.md` (com a distinção de «ubi supra» e «ut supra»), e os termos e nomes fixados, no glossário de João (arquitriclino, hídrias, metretas, triclínio, agonoteta, matemáticos e fado, milagres, dinheiro e bronzes, persigna-se, penhor, sortilégio, piscina, Enon e os nomes de pessoa).
+
+**Perguntas do tradutor (G).**
+
+- jo03-G-01: aceita: Parma imprime «Rabbi. scimus», com ponto (vista na imagem); a tradução lê com vírgula (lição 4 do piloto).
+- jo03-G-02: corrigida: Parma imprime «perfecte» (vista na imagem); latim corrigido (D6); «Deum verum» é predicativo: «que o cresse perfeitamente Deus verdadeiro» (R-jo03-02).
+- jo03-G-03 a 05: aceitas.
+- jo03-G-06: corrigida: Parma imprime «incarnatus ? alii», sem ponto (D6); a vírgula sai da tradução (R-jo03-05).
+- jo03-G-07: aceita.
+- jo03-G-08: corrigida: «Sobre o batismo dos párvulos», o título que a edição dá («de Bapt. par.») (R-jo03-07).
+- jo03-G-09: aceita.
+- jo03-G-10: aceita: Parma imprime «procedat ALCUINUS», sem ponto (vista na imagem).
+- jo03-G-11: corrigida: «loquitur» é terceira pessoa: «aquilo que ele fala» (R-jo03-12).
+- jo03-G-12 e 13: aceitas.
+- jo03-G-14: corrigida: «quod alii credant» é relativo com subjuntivo, objeto de «respondet»: «responde o que outros creiam, se estes não creem, àquilo que lhe foi perguntado» (R-jo03-13 e R-jo03-31; o motivo de R-jo03-13 citava «ut» e foi corrigido na especificação).
+- jo03-G-15 e 16: aceitas.
+- jo03-G-17: corrigida: o relativo «qui» retoma a serpente, e a frase foi ordenada para mostrá-lo (R-jo03-17).
+- jo03-G-18: corrigida: a vírgula sai também aqui; o lema segue o Evangelho (R-jo03-18).
+- jo03-G-19 a 28: aceitas.
+- jo03-G-29: corrigida: Parma imprime «Ænnon» no Evangelho e na citação de Beda, onde o OCR tinha lido «Ennon» (vista na imagem; D6 nos dois); o terceiro lugar («Aennon, hebraice aqua») já estava certo; a tradução dá «Enon» nos três (R-jo03-21).
+- jo03-G-30 e 31: aceitas.
+- jo03-G-32: corrigida: o sujeito é o Senhor, da frase anterior, e «solum» o restringe: «Não só ele, porém, foi batizado por ele» (R-jo03-23).
+- jo03-G-33: corrigida: «eadem tibi audet»: «ousa as mesmas coisas que tu» (R-jo03-24).
+- jo03-G-34: aceita: Parma imprime «Christus. sed», com ponto (vista na imagem).
+- jo03-G-35: corrigida: «ele o Verbo» (R-jo03-26).
+- jo03-G-36: aceita.
+- jo03-G-37: «arrham» → «penhor», aceita; «praehonorare», corrigida: «convém honrá-lo mais do que a mim» (R-jo03-25).
+- jo03-G-38: corrigida: Parma imprime «confite-/retur:», com dois-pontos (vista na imagem; D6); a tradução põe os dois-pontos (R-jo03-27).
+- jo03-G-39: corrigida: Parma imprime assim (vista na imagem); o Evangelho fica como a edição o dá, e o «et» é «também»: «o que é da terra, também da terra fala» (R-jo03-28). A ligação da seção, que cita a Vulgata inteira, fica com «e».
+- jo03-G-40 a 43: aceitas (41: o capítulo acaba em «irae», sem aspa e sem ponto, vista na imagem; a tradução fecha a frase).
+- jo03-G-44: corrigida no latim: Parma imprime «autem ? Ipsum», sem ponto (D6); a tradução já dava «?».
+
+- jo02-G-01: corrigida: o «?» vai com a citação, e saem os parênteses de fora: «no lugar citado, sobre o passo: Que há entre mim e ti, mulher?» (R-jo02-03 e R-jo02-25).
+- jo02-G-02: aceita: o ponto de «praeconiis. Evangelistarum» é de Parma (vista na imagem); lê-se sem ele (lição 4).
+- jo02-G-03: aceita.
+- jo02-G-04: aceita: «matemáticos» e «fado» entram no glossário de João.
+- jo02-G-05: corrigida: «quibus … credita est»: «a quem foi confiado» (R-jo02-05).
+- jo02-G-06: aceita: «lectorum» é genitivo de «lectus», leito; não há dúvida.
+- jo02-G-07: aceita: «virtutes» → «milagres»; «aestas» por «aetas» é erro de Parma da tabela D5.
+- jo02-G-08: corrigida: «juvandos ibi» é gerundivo, objeto de «consolaturum», como «suscipientes» e «animam»: «e os que ali haviam de ser ajudados» (R-jo02-30); «animam quae illum Spiritu sancto concepit» fica à letra, sem acréscimo, como o tradutor fez.
+- jo02-G-09 e 10: aceitas.
+- jo02-G-11: aceita: «Neque non solum eos ejecit» é de Parma (vista na imagem).
+- jo02-G-12: aceita: «illius temporis Quid», sem sinal em Parma (vista na imagem); a tradução põe o ponto.
+- jo02-G-13: corrigida: «pondera» é plural: «os pesos do bronze como indignos de serem retidos» (R-jo02-13).
+- jo02-G-14: aceita: «dinheiro» no Evangelho e «bronzes» em Orígenes.
+- jo02-G-15: aceita: «eum» é objeto de «provocare», e «cessare» tem aqui o sentido de «fazer cessar», que o contexto pede («prohibere eum volentes»).
+- jo02-G-16: corrigida no latim: Parma imprime «Quoniam scilicet», sem ponto (vista na imagem; D6).
+- jo02-G-17: corrigida: as aspas trocadas são de Parma (vista na imagem) e ficam no mesmo lugar; «membra de membro» é «membros de membro» (R-jo02-17).
+- jo02-G-18: corrigida: Parma imprime «At ille dicebat de templo» e «templum intelligitur», sem ponto (vista na imagem; D6 nos dois); a indicação passa a «Mas ele dizia do templo» (R-jo02-20).
+- jo02-G-19: corrigida no latim: Parma imprime «qui» (vista na imagem; D6).
+- jo02-G-20: corrigida: «anatoli», como a edição imprime (R-jo02-19).
+- jo02-G-21: corrigida no latim: Parma imprime «unde» (vista na imagem; D6).
+- jo02-G-22: corrigida: «signat se» é «persigna-se» (R-jo02-22).
+
+- jo09-G-01: aceita: Parma não imprime ponto depois de «nasceretur», só um espaço largo (vista na imagem); a tradução põe o ponto.
+- jo09-G-02: aceita: Parma imprime «ad natatoriae» (vista na imagem); a tradução segue o Evangelho da seção, «Vai, lava-te» (R-jo09-07).
+- jo09-G-03 e 04: aceitas.
+- jo09-G-05: corrigida no latim: Parma imprime «et» (vista na imagem; D6).
+- jo09-G-06: aceita.
+- jo09-G-07: corrigida no latim: Parma imprime «improbilitatem, alii», com vírgula (vista ampliada quatro vezes; D6); a nota da decisão anterior, da conferência com o Corpus Thomisticum, que dava ponto, fica na nota da nova; «improbilitatem» é a forma de Parma e fica.
+- jo09-G-08: aceita.
+- jo09-G-09: corrigida: Parma imprime «quam» (vista na imagem), e é erro de impressão: a leitura é «quem», como cita Crisóstomo na mesma seção. Entra na tabela D5 (`l377:1171:3269`, p. 365), com a decisão de leitura e a entrada na especificação.
+- jo09-G-10: aceita: «aetatem habeo» já está na tabela D5; a tradução segue a leitura da tabela.
+- jo09-G-11: corrigida: «forte» é adjetivo, e a nota (1) de Parma, ao pé da p. 368, dá a leitura de Nicolai, «Ita forte quid etc.»: «Tão forte coisa é a verdade, tão fraca é a mentira» (R-jo09-23).
+- jo09-G-12: aceita.
+- jo09-G-13: aceita: Parma não imprime sinal depois de «Jesus» e imprime «peccatum. Nunc» (vista na imagem); a tradução põe os dois-pontos.
+- jo09-G-14: aceita: Parma imprime «sequebantur, erexit:» (vista na imagem).
+- jo09-G-15: aceita.
+
+**Lições.** Na seção «Lições do ciclo 2 de João (valem desde o ciclo 3)», acima.

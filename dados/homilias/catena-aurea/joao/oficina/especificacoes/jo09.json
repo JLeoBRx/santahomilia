@@ -173,6 +173,18 @@
    "antes": "ficaram comovidos",
    "depois": "ficaram perturbados",
    "motivo": "R-jo09-29 (revisor): «commoti sunt»"
+  },
+  {
+   "bloco": "secao 1 trecho 16",
+   "antes": "| no lugar citado\nO gênero humano é",
+   "depois": "| como acima\nO gênero humano é",
+   "motivo": "R-jo09-30 (revisor): a edição dá «ut supra»: «como acima» (tabela de Marcos)"
+  },
+  {
+   "bloco": "secao 1 trecho 17",
+   "antes": "nos códices novos 12",
+   "depois": "nos códices novos, 12",
+   "motivo": "R-jo09-31 (revisor): a vírgula de «nos exemplares novos, 20» (jo01, jo03)"
   }
  ],
  "duvidas": [
@@ -269,7 +281,7 @@
   {
    "bloco": "secao 1 trecho 17",
    "latim": "Gregorius | 8 Mor. (cap. 21 in nov. codd. 12).",
-   "traducao": "8 dos Morais (cap. 21, nos códices novos 12)",
+   "traducao": "8 dos Morais (cap. 21, nos códices novos, 12)",
    "nota": "«in nov. codd.» → «nos códices novos» (precedente: «in nov. exempl.» → «nos exemplares novos»); sem precedente para «codd.»; em G."
   },
   {

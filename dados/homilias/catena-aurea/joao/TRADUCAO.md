@@ -173,6 +173,23 @@ ponto final, salvo o de abreviatura; nada se omite e nada se acrescenta). João 
 | hom. N inter hiemales de sanctis | hom. N entre as de inverno, sobre os santos (jo01-G-105) |
 | in homil. N de sanct. temp. hiem.; hom. N temp. hiem. in vig. S. Andreae | hom. N sobre os santos, do tempo de inverno; hom. N, do tempo de inverno, na vigília de santo André (jo01-G-114) |
 | non remote a princ. | não longe do início (forma de Marcos; jo01-G-92) |
+| ubi supra · ut supra | no lugar citado · como acima (tabela de Marcos; as duas não se trocam: revisão do ciclo 2) |
+| ubi sup. ad verba «X» | no lugar citado, sobre as palavras: “X” (R-jo02-32) |
+| loc. cit. super illud, X | no lugar citado, sobre o passo: X (R-jo02-25) |
+| hoc loco | neste lugar (ciclo 2) |
+| ibidem sparsim, tract. N sparsim | no mesmo lugar, aqui e ali; tratado N, aqui e ali (ciclo 2) |
+| circa princ., circa finem, ante finem | perto do início, perto do fim, antes do fim (ciclo 2) |
+| non procul a princ., non remote ante finem | não longe do início, não longe antes do fim (ciclo 2) |
+| par. a med., par. a fine Comment. | pouco depois do meio, pouco antes do fim do Comentário (ciclo 2) |
+| super text. X, tit. X, in tit. X | sobre o texto: X, título: X, no título: X (ciclo 2) |
+| super text. ut supra | sobre o texto, como acima (R-jo02-28) |
+| homil. in octav. Pentec., hom. dom. 1 post Epiph., in hom. inventionis sanctae crucis | hom. na oitava de Pentecostes, hom. do domingo 1 depois da Epifania, hom. na invenção da santa cruz (ciclo 2) |
+| lib. 1 de Bapt. par. | liv. 1 Sobre o batismo dos párvulos (R-jo03-07) |
+| in epist. (N) ad Evagrium | na carta (N) a Evágrio (ciclo 2) |
+| in praef. Moral. | no prefácio dos Morais (ciclo 2) |
+| in nov. codd. N | nos códices novos, N (R-jo09-31) |
+| in Ecclesiastica Historia | na História eclesiástica (R-jo02-27) |
+| Matth. N super illud «X» | Mt N, sobre o passo: “X” (R-jo02-31) |
 
 Uma forma de João que não esteja aqui nem em Marcos: o tradutor a fixa no primeiro lugar
 em que aparece, pelas regras acima, e a registra no diário; o revisor a confirma e a põe
@@ -222,6 +239,17 @@ O glossário de Marcos vale. Termos de João fixados no piloto e confirmados pel
 | Dei genitrix | Mãe de Deus (jo01-G-56) |
 | zelotype | com zelotipia (jo01-G-112) |
 | Bethabora, Bethsaida, Nathanael, Cephas, Joanna («filius Joanna»), Rabbi | Betabara, Betsaida, Natanael, Cefas, Joana, Rabi (jo01-G-89, G-111, G-113, G-120) |
+| architriclinus, hydriae, metretae, triclinium | arquitriclino, hídrias, metretas, triclínio (ciclo 2) |
+| agonotheta | agonoteta (ciclo 2) |
+| mathematici, fatum | matemáticos, fado (jo02-G-04) |
+| virtutes (os sinais de Cristo) | milagres (jo02-G-07) |
+| aes (no Evangelho), aera (Orígenes) | dinheiro, bronzes (jo02-G-14) |
+| signat se | persigna-se (R-jo02-22; jo02-G-22) |
+| arrha | penhor (jo03-G-37) |
+| praestigium | sortilégio (R-jo09-20) |
+| natatoria | piscina (o Evangelho de Jo 9) |
+| Ænnon, Salim, Siloe, Cana, Capharnaum | Enon (nos três lugares; R-jo03-21), Salim, Siloé, Caná, Cafarnaum (ciclo 2) |
+| Naaman, Eliseus, Isaac, Macedonius, Tatianus, Marcion, Gamaliel | Naamã, Eliseu, Isaac, Macedônio, Taciano, Marcião, Gamaliel (ciclo 2) |
 
 Termos próprios de João que o piloto ainda não encontrou (por exemplo Paraclitus,
 clarificare e claritas, manere e mansio): o tradutor os fixa no primeiro capítulo em que

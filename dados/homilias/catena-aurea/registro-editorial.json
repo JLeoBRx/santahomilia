@@ -530,8 +530,36 @@
        {
         "ciclo": 2,
         "capitulos": "jo03, jo02 e jo09",
-        "estado": "autorizado; aguarda a entrega do tradutor",
-        "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 29/12/2026 (UTC), à pergunta «Aprova o ciclo 1 (Jo 1) e autoriza o ciclo 2 (jo03, jo02, jo09)?»"
+        "estado": "concluído: jo03, jo02 e jo09 entregues, revistos e fechados pelo revisor; aguarda a aprovação do responsável",
+        "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 29/12/2026 (UTC), à pergunta «Aprova o ciclo 1 (Jo 1) e autoriza o ciclo 2 (jo03, jo02, jo09)?»",
+        "entregas": [
+         {
+          "capitulo": "jo03",
+          "entregue": "2026-12-29, pelo tradutor da oficina (commits d4703a4 e ac4ea7c, parciais, e c250a0a, do capítulo; entrega do lote em d9a7dc9: rascunho, especificação e diário de trabalho em joao/oficina/)",
+          "revisao": "2026-12-29, pelo revisor: APROVADO PARA FECHAMENTO com 31 correções (R-jo03-01 a R-jo03-31) aplicadas pelo revisor com «aplicar-revisao»; perguntas G decididas; leituras duvidosas conferidas na imagem de Parma (archive.org), ampliada, e falhas do latim corrigidas pela regra D6 (joao/oficina/revisao.md, revisão do ciclo 2)",
+          "fechamento": "2026-12-29: joao/portugues/jo03.txt; conferência em joao/revisao-traducao/jo03.json (145 blocos, 0 erros, 0 avisos; 31 mudanças, 72 dúvidas, 7 erros de Parma); entrada no diário oficial (joao/DIARIO-DA-TRADUCAO.md)"
+         },
+         {
+          "capitulo": "jo02",
+          "entregue": "2026-12-29, pelo tradutor da oficina (commits 7dc94d5 e 5c102b1, parciais, e 89870cc, do capítulo; entrega do lote em d9a7dc9: rascunho, especificação e diário de trabalho em joao/oficina/)",
+          "revisao": "2026-12-29, pelo revisor: APROVADO PARA FECHAMENTO com 32 correções (R-jo02-01 a R-jo02-32) aplicadas pelo revisor com «aplicar-revisao»; perguntas G decididas; leituras duvidosas conferidas na imagem de Parma (archive.org), ampliada, e falhas do latim corrigidas pela regra D6 (joao/oficina/revisao.md, revisão do ciclo 2)",
+          "fechamento": "2026-12-29: joao/portugues/jo02.txt; conferência em joao/revisao-traducao/jo02.json (104 blocos, 0 erros, 0 avisos; 32 mudanças, 92 dúvidas, 5 erros de Parma); entrada no diário oficial (joao/DIARIO-DA-TRADUCAO.md)"
+         },
+         {
+          "capitulo": "jo09",
+          "entregue": "2026-12-29, pelo tradutor da oficina (commits 2c2a59a e 67f282c, parciais, e ebfe590, do capítulo; entrega do lote em d9a7dc9: rascunho, especificação e diário de trabalho em joao/oficina/)",
+          "revisao": "2026-12-29, pelo revisor: APROVADO PARA FECHAMENTO com 31 correções (R-jo09-01 a R-jo09-31) aplicadas pelo revisor com «aplicar-revisao»; perguntas G decididas; leituras duvidosas conferidas na imagem de Parma (archive.org), ampliada, e falhas do latim corrigidas pela regra D6 (joao/oficina/revisao.md, revisão do ciclo 2)",
+          "fechamento": "2026-12-29: joao/portugues/jo09.txt; conferência em joao/revisao-traducao/jo09.json (84 blocos, 0 erros, 0 avisos; 31 mudanças, 63 dúvidas, 5 erros de Parma); entrada no diário oficial (joao/DIARIO-DA-TRADUCAO.md)"
+         }
+        ],
+        "correcoes_do_latim": "Regra D6, na revisão do ciclo 2 (29/12/2026), cada caso visto na imagem de Parma ampliada: 21 decisões de leitura em joao/revisao/decisoes.tsv (6 em jo03, 6 em jo02, 9 em jo09): uma palavra perdida pela colação («Moysi», jo09, seção 4, Evangelho), letras lidas mal pelo OCR (entre elas «tit» por «ut» numa indicação de Orígenes), sinais que Parma não imprime, um sinal trocado, sinais que o OCR perdeu e uma caixa; uma delas («improbilitatem,», com vírgula) muda uma decisão anterior, cuja nota fica na nova. Um erro de impressão novo de Parma (D5), «quam» por «quem» (jo09, seção 3, Evangelho, p. 365), entrou em joao/revisao/erros-de-parma.tsv (212 linhas), com a decisão de leitura correspondente. O latim foi gerado de novo (colacao_joao.py gerar: 10.724 decisões, 0 dúvidas pendentes). Relatadas em joao/oficina/revisao.md, revisão do ciclo 2, e no diário oficial, com a página.",
+        "tabelas": "Formas de indicação do ciclo (com a distinção de «ubi supra» e «ut supra», que estavam trocados em três lugares) e termos e nomes fixados (arquitriclino, hídrias, metretas, triclínio, agonoteta, matemáticos, fado, milagres, dinheiro e bronzes, persigna-se, penhor, sortilégio, piscina, Enon e os nomes de pessoa) postos nas tabelas de joao/TRADUCAO.md.",
+        "motivos_corrigidos": "Antes do fecho, uma conferência das citações latinas dos motivos das correções com o latim de trabalho achou sete motivos com o latim citado de memória (R-jo03-07, 13, 14, 19, 22 e 23; R-jo02-05); foram corrigidos na especificação (a primeira forma está no commit 590832a), e um deles mudou a leitura (R-jo03-31)."
+       },
+       {
+        "ciclo": 3,
+        "capitulos": "jo04 e jo05",
+        "estado": "proposto; aguarda a autorização do responsável"
        }
       ]
      },

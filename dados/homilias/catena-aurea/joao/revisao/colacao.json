@@ -68,8 +68,8 @@
  "estatisticas": {
   "so_a_base": 901,
   "unanime": 144969,
-  "decisao": 10723,
-  "maioria": 31060,
+  "decisao": 10724,
+  "maioria": 31059,
   "consenso_das_tres": 289,
   "consenso_de_letras": 323,
   "lexico": 5304,
@@ -87,8 +87,8 @@
   "tirada": 252
  },
  "decisoes": {
-  "registradas": 10723,
-  "aplicadas": 10723,
+  "registradas": 10724,
+  "aplicadas": 10724,
   "sem_lugar": []
  },
  "duvidas_pendentes": 0,

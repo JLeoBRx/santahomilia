@@ -40,7 +40,7 @@
    "bloco": "secao 2 trecho 8",
    "antes": "liv. 1 Sobre o batismo, par. (cap. 30)",
    "depois": "liv. 1 Sobre o batismo dos párvulos (cap. 30)",
-   "motivo": "R-jo03-07 (revisor): «de Bapt. parv.»: Sobre o batismo dos párvulos (G-08)"
+   "motivo": "R-jo03-07 (revisor): «de Bapt. par.» (parvulorum): Sobre o batismo dos párvulos (G-08)"
   },
   {
    "bloco": "secao 2 trecho 10",
@@ -75,14 +75,14 @@
   {
    "bloco": "secao 4 trecho 1",
    "antes": "responde que outros creem, se estes não creem, àquilo que foi interrogado",
-   "depois": "responde, para que outros creiam, se estes não creem, àquilo que lhe foi perguntado",
-   "motivo": "R-jo03-13 (revisor): «ut alii credant»: final, no subjuntivo (G-14)"
+   "depois": "responde o que outros creiam, se estes não creem, àquilo que lhe foi perguntado",
+   "motivo": "R-jo03-13 (revisor): «quod alii credant» (o motivo dizia «ut»; leitura substituída por R-jo03-31) (G-14)"
   },
   {
    "bloco": "secao 4 trecho 8",
    "antes": "é causa da origem do concebido do Espírito",
    "depois": "é causa da origem concebida do Espírito",
-   "motivo": "R-jo03-14 (revisor): «conceptae originis»"
+   "motivo": "R-jo03-14 (revisor): «conceptae de Spiritu originis»"
   },
   {
    "bloco": "secao 4 trecho 9",
@@ -112,7 +112,7 @@
    "bloco": "secao 7 trecho 6",
    "antes": "faz, com efeito, muitas coisas e mais graves",
    "depois": "faz, com efeito, muito mais coisas e mais graves",
-   "motivo": "R-jo03-19 (revisor): «multo plura»"
+   "motivo": "R-jo03-19 (revisor): «multo enim plura»"
   },
   {
    "bloco": "secao 7 trecho 10",
@@ -130,13 +130,13 @@
    "bloco": "secao 8 trecho 7",
    "antes": "usam vogais no meio das letras",
    "depois": "usam letras vogais no meio",
-   "motivo": "R-jo03-22 (revisor): «vocalibus literis»"
+   "motivo": "R-jo03-22 (revisor): «vocalibus in medio literis»"
   },
   {
    "bloco": "secao 8 trecho 11",
    "antes": "Não só foi batizado por ele,",
    "depois": "Não só ele, porém, foi batizado por ele,",
-   "motivo": "R-jo03-23 (revisor): «Non solum autem ipse»: falta o sujeito (G-32)"
+   "motivo": "R-jo03-23 (revisor): «Non solum autem baptizatus est ab eo»: o sujeito é o Senhor, da frase anterior («ut Dominus baptizaretur»), e «solum» o restringe (G-32)"
   },
   {
    "bloco": "secao 8 trecho 14",
@@ -179,6 +179,12 @@
    "antes": "querendo antes aterrar",
    "depois": "querendo aterrar mais",
    "motivo": "R-jo03-30 (revisor): «magis terrere»"
+  },
+  {
+   "bloco": "secao 4 trecho 1",
+   "antes": "responde, para que outros creiam, se estes não creem,",
+   "depois": "responde o que outros creiam, se estes não creem,",
+   "motivo": "R-jo03-31 (revisor): «respondet quod alii credant»: relativo com subjuntivo, objeto de «respondet» (responde aquilo que os outros creiam); substitui a leitura final de R-jo03-13, cujo motivo citava «ut» em vez de «quod» (G-14)"
   }
  ],
  "duvidas": [
@@ -287,7 +293,7 @@
   {
    "bloco": "secao 4 trecho 1",
    "latim": "respondet quod alii credant, si illi non credunt ad illud quod interrogatus est",
-   "traducao": "responde, para que outros creiam, se estes não creem, àquilo que lhe foi perguntado",
+   "traducao": "responde o que outros creiam, se estes não creem, àquilo que lhe foi perguntado",
    "nota": "«credant» subjuntivo na oração dependente de «respondet quod»; «alii ... illi» → «outros ... estes»; «ad illud quod interrogatus est» → «àquilo que foi interrogado»: o complemento de «credant». Frase dura; traduzi à letra e vai para G."
   },
   {

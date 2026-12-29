@@ -74,7 +74,8 @@ registra o que você entregou.
 revisor no piloto (tarefa 2-01) e aprovadas pelo responsável em 27/12/2026; as
 seções 5 a 27 foram o ciclo 1 (tarefa 2-03), revisto e fechado pelo revisor em
 29/12/2026 e aprovado pelo responsável no mesmo dia. O capítulo inteiro está em
-`portugues/jo01.txt`. Não o altere.
+`portugues/jo01.txt`. Não o altere. Também estão fechados pelo revisor jo03,
+jo02 e jo09 (ciclo 2, 29/12/2026), em `portugues/`: não os altere.
 
 ## 3. Regras que não se quebram
 
@@ -128,8 +129,8 @@ Leia por inteiro, nesta ordem:
    «era»), Verbo, verbo e palavras, os quatro autores novos, as indicações de
    João, o glossário de João e a nota de tradução de Jo 1,1-2.
 3. `DIARIO-DA-TRADUCAO.md` (de João): as «Escolhas gerais» e as entradas do
-   piloto (jo00 e jo01, seções 1 a 4) e a do ciclo 1 (jo01, seções 5 a 27). São
-   o modelo de profundidade e de tom. E
+   piloto (jo00 e jo01, seções 1 a 4), a do ciclo 1 (jo01, seções 5 a 27) e as
+   do ciclo 2 (jo03, jo02, jo09). São o modelo de profundidade e de tom. E
    as «Escolhas gerais» de `../marcos/DIARIO-DA-TRADUCAO.md`.
 4. `portugues/jo00.txt` ao lado de `latim/jo00.txt`, e `portugues/jo01.txt` ao
    lado de `latim/jo01.txt` (o capítulo 1 inteiro, revisto): como o método fica

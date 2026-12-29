@@ -15,7 +15,7 @@
   {
    "bloco": "secao 1 trecho 11",
    "antes": "no lugar citado (sobre: Que há entre mim e ti, mulher)?",
-   "depois": "no lugar citado (sobre: Que há entre mim e ti, mulher?)",
+   "depois": "no lugar citado, sobre o passo: Que há entre mim e ti, mulher?",
    "motivo": "R-jo02-03 (revisor): o «?» é da citação; Parma o imprime fora do parêntese (G-01)"
   },
   {
@@ -28,7 +28,7 @@
    "bloco": "secao 2 trecho 8",
    "antes": "os que, porém, têm confiado o serviço dos banquetes",
    "depois": "aqueles, porém, a quem foi confiado o serviço dos banquetes",
-   "motivo": "R-jo02-05 (revisor): «quibus … commissum est» (G-05)"
+   "motivo": "R-jo02-05 (revisor): «quibus ministratio conviviorum credita est» (G-05)"
   },
   {
    "bloco": "secao 2 trecho 16",
@@ -137,6 +137,60 @@
    "antes": "que só plasmou os corações",
    "depois": "o único que plasmou os corações",
    "motivo": "R-jo02-23 (revisor): «qui solus corda plasmavit»"
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "antes": "| como acima\nÉ digno de se perguntar",
+   "depois": "| no lugar citado\nÉ digno de se perguntar",
+   "motivo": "R-jo02-24 (revisor): a edição dá «ubi supra»: «no lugar citado» (tabela de Marcos); «como acima» é «ut supra»"
+  },
+  {
+   "bloco": "secao 1 trecho 11",
+   "antes": "no lugar citado (sobre: Que há entre mim e ti, mulher?)",
+   "depois": "no lugar citado, sobre o passo: Que há entre mim e ti, mulher?",
+   "motivo": "R-jo02-25 (revisor): sem os parênteses de fora, e «super illud, X» = «sobre o passo: X» (tabela de Marcos), como em «tomo 10 sobre João, sobre o passo: Mas ele dizia do templo»"
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "antes": "| como acima\nPorque, porém, a Palestina",
+   "depois": "| no lugar citado\nPorque, porém, a Palestina",
+   "motivo": "R-jo02-26 (revisor): a edição dá «ubi supra»: «no lugar citado» (tabela de Marcos)"
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "antes": "na História Eclesiástica",
+   "depois": "na História eclesiástica",
+   "motivo": "R-jo02-27 (revisor): a forma da tabela de João («Da História eclesiástica»)"
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "antes": "sobre o texto: título acima",
+   "depois": "sobre o texto, como acima",
+   "motivo": "R-jo02-28 (revisor): Parma imprime «super text. ut supra»; o OCR leu «tit» (latim corrigido, D6)"
+  },
+  {
+   "bloco": "secao 5 trecho 12",
+   "antes": "liv. 83 das Questões (questão 36)",
+   "depois": "Oitenta e três questões (questão 36)",
+   "motivo": "R-jo02-29 (revisor): «lib. 83 Quaest.» é a obra de Agostinho, não o livro 83 (tabelas de Marcos e de João)"
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "antes": "e para ajudar ali.",
+   "depois": "e os que ali haviam de ser ajudados.",
+   "motivo": "R-jo02-30 (revisor): «juvandos ibi»: gerundivo no acusativo plural, objeto de «consolaturum», como «suscipientes» e «animam» (G-08)"
+  },
+  {
+   "bloco": "secao 4 trecho 1",
+   "antes": "sobre o passo: «Jesus entrou no templo»",
+   "depois": "sobre o passo: “Jesus entrou no templo”",
+   "motivo": "R-jo02-31 (revisor): as aspas portuguesas são “ ” (regra de Marcos), também nas indicações"
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "antes": "sobre as palavras: «E expulsava a todos os que vendiam»",
+   "depois": "sobre as palavras: “E expulsava a todos os que vendiam”",
+   "motivo": "R-jo02-32 (revisor): as aspas portuguesas são “ ” (regra de Marcos), também nas indicações"
   }
  ],
  "duvidas": [
@@ -413,7 +467,7 @@
   {
    "bloco": "secao 3 trecho 10",
    "latim": "consolaturum in futuris fructibus et in agrorum multitudine suscipientes disciplinam ejus, et animam quae illum Spiritu sancto concepit, et juvandos ibi",
-   "traducao": "para consolar nos frutos futuros e na multidão de campos os que recebem a disciplina dele, e a alma que o concebeu pelo Espírito Santo, e para ajudar ali",
+   "traducao": "para consolar nos frutos futuros e na multidão de campos os que recebem a disciplina dele, e a alma que o concebeu pelo Espírito Santo, e os que ali haviam de ser ajudados.",
    "nota": "Particípio futuro «consolaturum» (ligado a «Salvatorem») → «para consolar»; «suscipientes» objeto de «consolaturum»: «os que recebem»; «juvandos» (gerundivo) → «para ajudar»; o latim é obscuro («animam quae illum ... concepit» = a Virgem); traduzi à letra. Pergunta em G."
   },
   {
@@ -431,7 +485,7 @@
   {
    "bloco": "secao 4 trecho 1",
    "latim": "«Intravit Jesus in templum»",
-   "traducao": "«Jesus entrou no templo»",
+   "traducao": "sobre o passo: “Jesus entrou no templo”",
    "nota": "A indicação traz aspas «» dentro dela, mantidas como «»; o conteúdo é uma citação do Evangelho; a regra da ferramenta pede o mesmo número de aspas."
   },
   {

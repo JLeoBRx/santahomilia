@@ -30,7 +30,7 @@ Que há, porém, de admirar, se foi àquela casa às núpcias aquele que veio a 
 @trecho Beda | sobre João cap. 2, sobre o passo: No terceiro dia fizeram-se núpcias
 Nem carece de mistério que se refira que as núpcias se fizeram no terceiro dia. O primeiro tempo do século, antes da lei, pelo exemplo dos Patriarcas; o segundo, sob a lei, pelos escritos dos Profetas; o terceiro, sob a graça, pelos pregões dos evangelistas, como à luz do terceiro dia, resplandeceu ao mundo, no qual o Senhor, nascido na carne, apareceu. Mas também o fato de que em Caná da Galileia, isto é, em zelo de transmigração, se diga que as mesmas núpcias se fizeram, denuncia tipicamente que são sobretudo dignos da graça de Cristo os que fervem em zelo de piedosa devoção, e sabem transmigrar dos vícios às virtudes, das coisas terrenas às eternas. Estando, porém, o Senhor à mesa nas núpcias, faltou o vinho, para que, feito por ele um vinho melhor, se manifestasse a glória de Deus oculto no homem: por isso se segue: E faltando o vinho, diz a mãe de Jesus a ele: Não têm vinho.
 
-@trecho Crisóstomo | como acima
+@trecho Crisóstomo | no lugar citado
 É digno de se perguntar, porém, de onde veio à mente da mãe imaginar algo grande do filho: pois ainda não tinha feito milagre: segue-se, com efeito: Fez Jesus este princípio dos sinais. Mas começava a ser revelado também por João, e pelas coisas que dissera aos discípulos; mas antes de todas estas coisas a própria concepção, e as coisas que se fizeram depois do nascimento, impuseram-lhe a máxima estima acerca do menino: por isso Lucas diz, cap. 2: “Maria conservava todas estas palavras, conferindo-as no seu coração.” Por que causa, pois, não o incitou antes ao milagre? Pois antes conversava como um de muitos: por isso a mãe não presumia dizer-lhe tal coisa; mas porque ouviu o que João testemunhou dele, e que já tinha discípulos, quanto ao resto pede com confiança.
 
 @trecho Alcuíno
@@ -42,7 +42,7 @@ Segue-se: E Jesus lhe diz: Que há entre mim e ti, mulher?
 @trecho Agostinho | tratado 8, aqui e ali
 Alguns, detraindo o Evangelho, e dizendo que Jesus não nasceu da Virgem Maria, daqui tentam tomar argumento do seu erro, para dizerem: Como era mãe dele aquela a quem disse: Que há entre mim e ti, mulher? Mas quem narrou isto, para que creiamos que o Senhor disse isto? Certamente João Evangelista. Ora, ele mesmo disse: E estava ali a mãe de Jesus. Por que isto, senão porque ambas as coisas são verdadeiras? Mas acaso foi por isso às núpcias, para ensinar que as mães sejam desprezadas?
 
-@trecho Crisóstomo | no lugar citado (sobre: Que há entre mim e ti, mulher?)
+@trecho Crisóstomo | no lugar citado, sobre o passo: Que há entre mim e ti, mulher?
 Mas que venerava muito a mãe, ouve Lucas narrando como era sujeito aos pais. Pois onde, de fato, os pais em nada impedem as coisas que são segundo Deus, é devido sujeitar-se a eles; quando, porém, pedem algo fora do tempo devido, e nos separam das coisas espirituais, não te enganes por isso.
 
 @trecho Agostinho | O Símbolo (liv. 2 cap. 4)
@@ -68,7 +68,7 @@ Como se dissesse: Embora pareça negar, contudo fará: sabia, com efeito, a mãe
 @trecho Alcuíno
 Eram, porém, vasos preparados para receber águas segundo a purificação dos judeus, porque, entre outras tradições dos fariseus, observavam também isto: lavar-se com frequência.
 
-@trecho Crisóstomo | como acima
+@trecho Crisóstomo | no lugar citado
 Porque, porém, a Palestina é sem águas, e não se podia achar em muitos lugares fontes e poços; enchiam as hídrias de água, para não correrem aos rios, se alguma vez se tornassem imundos; mas tivessem de perto o meio de purificação. Para que, porém, alguns dos infiéis não suspeitassem que, ficando borra dentro, e depois lançada a água, se tivesse feito um vinho sutilíssimo, por isso diz segundo a purificação dos judeus, mostrando que aqueles vasos nunca tinham sido receptáculos de vinho.
 
 @trecho Agostinho | tratado 9, aqui e ali
@@ -133,7 +133,7 @@ Chamam-se, pois, irmãos do Senhor os parentes de Maria ou de José, não filhos
 @trecho Agostinho | Harmonia dos evangelistas (liv. 2. cap. 17)
 O que, porém, diz, E os seus discípulos, é incerto se já lhe tinham aderido também Pedro e André, e os filhos de Zebedeu. Mateus, com efeito, narra primeiro que ele veio e habitou em Cafarnaum, e depois que os chamou dos barcos, pescando. Ou acaso Mateus recapitulou o que tinha omitido? porque sem nenhuma diferença do tempo seguinte disse no cap. 4: “Andando junto ao mar da Galileia, viu dois irmãos:” ou antes foram outros discípulos? A Escritura evangélica e apostólica, com efeito, não só chama discípulos dele àqueles doze, mas a todos os que, crendo em Deus, eram instruídos para o reino dos céus pelo magistério dele. (cap. 18). Isto também se deve indagar: como diz aqui que, antes de João Batista ter sido lançado no cárcere, Jesus veio à Galileia: ao passo que Mateus diz, cap. 4: “Quando, porém, ouviu que João fora entregue, retirou-se para a Galileia:” e semelhantemente também Marcos. Lucas também nada diz, de fato, de João entregue; mas depois do batismo e da tentação de Cristo diz que ele foi à Galileia, como esses dois. Daí se entende que os três evangelistas não narraram coisas contrárias a João Evangelista, mas omitiram a primeira vinda do Senhor à Galileia depois de batizado, quando ali converteu a água em vinho.
 
-@trecho Eusébio | na História Eclesiástica (liv. 3, cap. 24)
+@trecho Eusébio | na História eclesiástica (liv. 3, cap. 24)
 Quando, com efeito, o conhecimento dos três Evangelhos chegou a João Evangelista, diz-se que aprovou a fé e a verdade das coisas ditas; viu, contudo, que faltavam algumas, e sobretudo as que o Senhor fizera no primeiro tempo da sua pregação: é certo, com efeito, que nos três primeiros Evangelhos parecem conter-se somente as coisas que nele se fizeram no ano em que João Batista foi encerrado no cárcere, ou punido. E por isso se diz que João Apóstolo, rogado, escreveu as coisas do Salvador que os primeiros tinham omitido, antes da entrega de João. Daí, se alguém considerar diligentemente, achará que os Evangelhos não discordam; mas que as coisas que João escreve foram feitas em outro tempo, e as que os outros, em outro.
 
 @trecho Crisóstomo | hom. 22
@@ -152,7 +152,7 @@ Segue-se: E subiu a Jerusalém.
 Lê-se nos Evangelhos que Jesus subiu duas vezes a Jerusalém: uma, no primeiro ano da pregação, enquanto João ainda não tinha sido lançado no cárcere; desta subida se trata agora: e outra, naquele ano em que havia de padecer. Deu-nos, porém, o Senhor exemplo de com quanto cuidado devemos submeter-nos aos mandamentos divinos. Se, com efeito, o próprio Filho de Deus cumpria os decretos da lei por ele dada, celebrando as solenidades com os demais homens; com quanto empenho de boas obras devem os servos antecipar e celebrar as solenidades?
 
 @trecho Orígenes | tomo 10 sobre João, no título: Depois desceu a Cafarnaum
-Misticamente, porém, quando se fez o preparativo das núpcias em Caná da Galileia, desceu, junto com a mãe, os irmãos e os discípulos, a Cafarnaum, que se interpreta campo de consolação. Convinha, com efeito, depois da alegria do vinho, que o Salvador subisse ao campo de consolação junto com a mãe e os discípulos, para consolar nos frutos futuros e na multidão de campos os que recebem a disciplina dele, e a alma que o concebeu pelo Espírito Santo, e para ajudar ali. Há, com efeito, alguns que frutificam, aos quais o próprio Senhor desce junto com os ministros da palavra e os discípulos, ajudando tais, estando presente a sua mãe. Parece, porém, que os que foram conduzidos a Cafarnaum não conseguem ter em si uma presença duradoura de Jesus: porque a iluminação que vem de muitas doutrinas, o pequeno campo de inferior consolação não a comporta, ele que é capaz de poucas.
+Misticamente, porém, quando se fez o preparativo das núpcias em Caná da Galileia, desceu, junto com a mãe, os irmãos e os discípulos, a Cafarnaum, que se interpreta campo de consolação. Convinha, com efeito, depois da alegria do vinho, que o Salvador subisse ao campo de consolação junto com a mãe e os discípulos, para consolar nos frutos futuros e na multidão de campos os que recebem a disciplina dele, e a alma que o concebeu pelo Espírito Santo, e os que ali haviam de ser ajudados. Há, com efeito, alguns que frutificam, aos quais o próprio Senhor desce junto com os ministros da palavra e os discípulos, ajudando tais, estando presente a sua mãe. Parece, porém, que os que foram conduzidos a Cafarnaum não conseguem ter em si uma presença duradoura de Jesus: porque a iluminação que vem de muitas doutrinas, o pequeno campo de inferior consolação não a comporta, ele que é capaz de poucas.
 
 @trecho Alcuíno
 Ou então, Cafarnaum é uma aldeia belíssima, e significa o mundo, no qual o Verbo do Pai desceu.
@@ -168,13 +168,13 @@ Jerusalém é, porém, cidade do grande rei, como o próprio Salvador diz, à qu
 @evangelho
 E achou no templo vendedores de ovelhas, de bois e de pombas, e cambistas sentados. E tendo feito como que um açoite de cordas, expulsou a todos do templo, também as ovelhas e os bois; e derramou o dinheiro dos cambistas e derrubou as mesas. E aos que vendiam as pombas disse: Tirai isto daqui, e não façais da casa de meu Pai casa de negócio. Lembraram-se, porém, os seus discípulos de que está escrito: O zelo da tua casa me devorou.
 
-@trecho Beda | Mt 21, sobre o passo: «Jesus entrou no templo»
+@trecho Beda | Mt 21, sobre o passo: “Jesus entrou no templo”
 O Senhor, chegando a Jerusalém, foi logo ao templo para orar, dando-nos exemplo de que, para onde quer que nos apressemos, entremos primeiro na casa de Deus, para suplicar ao Senhor: por isso se diz: E achou no templo vendedores de bois, de ovelhas e de pombas.
 
 @trecho Agostinho | tratado 10
 Tais sacrifícios foram dados àquele povo, com efeito, por causa da sua carnalidade, pelos quais fosse retido para não resvalar aos ídolos; e imolavam bois, ovelhas e pombas.
 
-@trecho Beda | no lugar citado, sobre as palavras: «E expulsava a todos os que vendiam»
+@trecho Beda | no lugar citado, sobre as palavras: “E expulsava a todos os que vendiam”
 Mas porque os que vinham de longe não podiam levar consigo as coisas que se mandava imolar ao Senhor, levavam o preço delas: por isso, aproveitada a ocasião, os escribas e fariseus instituíram que estes animais se vendessem no templo, para que os que vinham comprassem e oferecessem, e as mesmas coisas oferecidas eles mesmos as vendessem a outros; e assim acumulassem os seus lucros. Por isso também os cambistas se sentavam para isto à mesa, para que, entre compradores e vendedores das vítimas, houvesse dinheiro pronto: por isso se acrescenta, E cambistas sentados. O Senhor, porém, não querendo que houvesse algo de negócio terreno em sua casa, nem mesmo daquele que se julgasse honesto, expulsou para fora todos os negociantes.
 
 @trecho Agostinho | tratado 10
@@ -263,7 +263,7 @@ Ressuscitou-o, de fato, também o Pai, a quem diz no Sl 40: “Levanta-me, e ret
 @trecho Crisóstomo | como acima
 Por que razão, porém, lhes dá o sinal da ressurreição? Porque, a saber, isto era o que mais mostrava que ele não era puro homem: poder erigir triunfo contra a morte, e dissolver depressa a longa tirania dela.
 
-@trecho Orígenes | hom. 12 sobre João, sobre o texto: título acima
+@trecho Orígenes | hom. 12 sobre João, sobre o texto, como acima
 Ambas as coisas, porém, a saber, o corpo de Jesus e o templo, parecem-me ser modelo da Igreja, porque se constrói de pedras vivas para casa espiritual, para sacerdócio santo, e por isso 1Cor 12:” Vós sois corpo de Cristo e “membros de membro.” Embora, porém, pareça dissolver-se a estrutura das pedras e dissipar-se todos os ossos de Cristo pelas adversidades das tribulações; será contudo reconstruído o templo, e ressuscitará no terceiro dia, que estará presente no novo céu e na nova terra. Assim como, com efeito, aquele corpo sensível de Cristo foi crucificado e sepultado, e depois ressuscitou; assim também o corpo total dos santos de Cristo foi concrucificado com Cristo: cada um deles, com efeito, em nenhuma outra coisa se gloria senão na cruz de Cristo, pela qual ele mesmo foi crucificado para o mundo. Mas também foi consepultado com Cristo e ressuscitou com ele, porque anda em certa novidade de vida. Mas segundo a ressurreição bem-aventurada ainda não ressuscitou: por isso não está escrito, Ao terceiro dia o restaurarei, mas em três dias: completa-se, com efeito, a sua ereção em todos os três dias.
 
 @trecho Teofilato
@@ -278,7 +278,7 @@ Ou então, alguém diz que o cômputo dos quarenta e seis anos surge desde que D
 @trecho Agostinho | Da Trindade (cap. 5)
 Ou então, este número convém aptamente à perfeição do corpo do Senhor; quarenta e seis vezes seis fazem duzentos e setenta e seis; número que completa nove meses e seis dias. Essa mesma perfeição do corpo do Senhor acha-se levada a termo para o parto em tantos dias, como a autoridade da Igreja o guarda, recebendo-o transmitido pelos maiores. Crê-se, com efeito, que foi concebido a oito das calendas de abril, em que também padeceu; diz-se, porém, que nasceu a oito das calendas de janeiro. Desse dia, pois, até este, computados, acham-se duzentos e setenta e seis dias, que têm o número seis quarenta e seis vezes.
 
-@trecho Agostinho | liv. 83 das Questões (questão 36)
+@trecho Agostinho | Oitenta e três questões (questão 36)
 Diz-se também que a concepção humana procede e se aperfeiçoa assim: nos primeiros seis dias tem como que semelhança de leite, nos nove dias seguintes converte-se em sangue, depois, em doze dias, solidifica-se, nos dezoito dias restantes forma-se até os lineamentos perfeitos de todos os membros; e no tempo restante até o tempo do parto aumenta em grandeza. Seis, porém, e nove, e doze, e dezoito, reunidos em um só, fazem quarenta e cinco: acrescentado, pois, um, fazem quarenta e seis; os quais, se forem multiplicados pelo próprio número seis, que tem a cabeça desta ordenação, fazem duzentos e setenta e seis, isto é, nove meses e seis dias. Não é, pois, absurdo que se diga que foi fabricado em quarenta e seis anos o templo, que significava o corpo dele; para que quantos anos houve na fabricação do templo, tantos dias houvesse na perfeição do corpo do Senhor.
 
 @trecho Agostinho | sobre João (tratado 10, não longe antes do fim)
