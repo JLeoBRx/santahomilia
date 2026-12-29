@@ -408,6 +408,150 @@
    "latim": "«ligate illi manus et pedes.»",
    "traducao": "“atai-lhe as mãos e os pés.”",
    "nota": "Aspas «» → “”; «Matth. 23» → «Mt 23» (a citação é de Mt 22,13 na Vulgata; a edição diz 23; não conferido contra a Bíblia)."
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "latim": "Quod signum ostendis nobis, quia haec facis?",
+   "traducao": "Que sinal nos mostras, para fazeres estas coisas?",
+   "nota": "«quia haec facis» → «para fazeres estas coisas»: «quia» causal-final; a Vulgata portuguesa traz «para fazeres estas coisas»; alternativa: «já que fazes estas coisas»."
+  },
+  {
+   "bloco": "secao 5 trecho 2",
+   "latim": "Non autem illius prophetiae meminerant; sed signum petebant, simul quidem de suo turpi lucro impedito dolentes, simul autem et per hoc prohibere eum volentes",
+   "traducao": "Não se lembravam, porém, daquela profecia; mas pediam um sinal, em parte sofrendo pelo seu torpe lucro impedido, em parte também querendo por isso impedi-lo",
+   "nota": "«simul quidem ... simul autem» → «em parte ... em parte»; «de suo turpi lucro impedito» → «pelo seu torpe lucro impedido»; «eum» → «-lo» (Cristo)."
+  },
+  {
+   "bloco": "secao 5 trecho 2",
+   "latim": "opinantur enim eum aut provocare ad miracula, aut cessare ab his quae fiebant",
+   "traducao": "julgam, com efeito, que ou o provocam aos milagres, ou o fazem cessar do que se fazia",
+   "nota": "«eum ... provocare ... aut cessare» (acusativo com infinitivo): literalmente «que ele ou provoque aos milagres ou cesse do que se fazia»; traduzi pelo sentido: «que ou o provocam aos milagres, ou o fazem cessar», com os judeus como sujeito. Os dois infinitivos: «provocare» (ativo) e «cessare» (ativo, intransitivo): a leitura literal seria «que ele ou os provoca ... ou cessa». Dúvida em G."
+  },
+  {
+   "bloco": "secao 5 trecho 2",
+   "latim": "«Generatio mala et adultera signum quaerit, et signum non dabitur ei, nisi signum Jonae Prophetae.»",
+   "traducao": "“A geração má e adúltera busca um sinal, e sinal não lhe será dado, senão o sinal de Jonas, o Profeta.”",
+   "nota": "Aspas «» → “”; «Prophetae» → «o Profeta» (maiúscula de Parma, como Jonas na citação); Mt 12,39; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 5 trecho 2",
+   "latim": "Non autem is utique qui non petentes praeoccupat, et signa dat, hic petentes avertisset, nisi mentem eorum cognovisset dolosam",
+   "traducao": "Aquele, porém, que de modo algum, antecipando-se aos que não pedem, dá também sinais, não teria repelido os que pedem, se não conhecesse a mente dolosa deles",
+   "nota": "«is qui ... hic» → «Aquele ... que»; a negação «non ... avertisset» recai sobre «repelido»; «cognovisset» irreal do passado → «se não conhecesse» (a combinação do português)."
+  },
+  {
+   "bloco": "secao 5 trecho 4",
+   "latim": "Nequaquam tamen illos ad homicidium provocat dicens, Solvite; sed hoc eis affectantibus non sibi esse absconditum demonstrat.",
+   "traducao": "De modo algum, contudo, os provoca ao homicídio dizendo, Destruí; mas demonstra que isto não lhe estava escondido, a eles que o desejavam.",
+   "nota": "«affectantibus» → «que o desejavam» (objeto: o homicídio); «non sibi esse absconditum» → «que isto não lhe estava escondido»."
+  },
+  {
+   "bloco": "secao 5 trecho 4",
+   "latim": "Audiant autem Ariani, quomodo Dominus mortis destructor dixit, Excitabo, virtute videlicet propria.",
+   "traducao": "Ouçam, porém, os arianos, como o Senhor, destruidor da morte, disse, Levantarei, isto é, por virtude própria.",
+   "nota": "«videlicet» → «isto é»; «virtute» → «virtude» (força própria; 1.ª regra: o mesmo termo de 2.ª-seção «virtutis» → «poder»; aqui «virtude» pois o contexto é divindade); alternativa: «poder próprio»."
+  },
+  {
+   "bloco": "secao 5 trecho 5",
+   "latim": "«Excita me, et reddam illis.»",
+   "traducao": "“Levanta-me, e retribuir-lhes-ei.”",
+   "nota": "Aspas «» → “”; «in Psalm. 40» → «no Sl 40»; «reddam» → «retribuir-lhes-ei»."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "Quoniam. scilicet hoc maxime erat",
+   "traducao": "Porque, a saber, isto era o que mais mostrava",
+   "nota": "O ponto depois de «Quoniam» (antes de «scilicet», minúscula) → vírgula; leitura pelo sentido; «scilicet» → «a saber». Dúvida em G."
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "latim": "Vos estis corpus Christi et «membra de membro.»",
+   "traducao": "Vós sois corpo de Cristo e “membros de um membro.”",
+   "nota": "Pontuação das aspas em Parma desencontrada: «1 Cor. 12:» Vos estis corpus Christi et «membra de membro.»» (fecha, abre, fecha); mantive a mesma ordem das marcas: ” “ ”; «membra de membro» → «membros de um membro» (1Cor 12,27; Rm 12,5: «membra»); não conferido. Dúvida em G."
+  },
+  {
+   "bloco": "secao 5 trecho 9",
+   "latim": "non de prima aedificatione, quae a Salomone septem annis perfecta est, sed de reaedificatione, quae facta est sub Zorobabel per quadraginta et sex annos impedientibus inimicis, respondebant",
+   "traducao": "respondiam não sobre a primeira edificação, que foi concluída por Salomão em sete anos, mas sobre a reedificação, que se fez sob Zorobabel durante quarenta e seis anos, impedindo os inimigos",
+   "nota": "Ablativo absoluto «impedientibus inimicis» → «impedindo os inimigos»; «Zorobabel» → «Zorobabel» (sem precedente em portugues/)."
+  },
+  {
+   "bloco": "secao 5 trecho 10",
+   "latim": "propter quatuor elementa mundi, ae senarium propter hoc quod homo sexto die creatus est",
+   "traducao": "por causa dos quatro elementos do mundo, e o seis por causa de que o homem foi criado no sexto dia",
+   "nota": "«ae» → «ac» (tabela D5, l302:2698:2205): «ac senarium» → «e o seis»."
+  },
+  {
+   "bloco": "secao 5 trecho 11",
+   "latim": "Octavo enim Kalendas Aprilis conceptus creditur, quo et passus; natus autem traditur octavo kalendas Januarii.",
+   "traducao": "Crê-se, com efeito, que foi concebido a oito das calendas de abril, em que também padeceu; diz-se, porém, que nasceu a oito das calendas de janeiro.",
+   "nota": "«octavo Kalendas» → «a oito das calendas» (25 de março; 25 de dezembro); «Kalendas» e «kalendas» ambas minúsculas em português; sem precedente."
+  },
+  {
+   "bloco": "secao 5 trecho 13",
+   "latim": "invenitur quadragintasex annis aedificatum templum",
+   "traducao": "aí se acha edificado o templo em quarenta e seis anos",
+   "nota": "«quadragintasex» → «quadraginta sex» (tabela D5, l303:1227:967): «quarenta e seis». Também «et sic habet quadragintasex» fica «quarenta e seis»."
+  },
+  {
+   "bloco": "secao 5 trecho 13",
+   "latim": "anatoli, quod est oriens, dysis, quod est occidens, arctos, quod est septemtrio, mesembria, quod est meridies",
+   "traducao": "anatolê, que é oriente, dysis, que é ocidente, arctos, que é setentrião, mesembria, que é meio-dia",
+   "nota": "Os nomes gregos fora do latim: «anatoli» → «anatolê» (como o grego); em G, alternativa «anatoli» (forma de Parma). «septemtrio» → «setentrião»; «meridies» → «meio-dia»."
+  },
+  {
+   "bloco": "secao 5 trecho 14",
+   "latim": "Ex hoc autem Apollinarius contractionem sumit, volens ostendere, quod caro Christi esset inanimata",
+   "traducao": "Daqui, porém, Apolinário toma a contração, querendo mostrar que a carne de Cristo era inanimada",
+   "nota": "«contractionem» → «a contração» (sem precedente; alternativa: «o argumento»); «Apollinarius» → «Apolinário»."
+  },
+  {
+   "bloco": "secao 5 trecho 14",
+   "latim": "«Non derelinques animam meam in inferno.»",
+   "traducao": "“Não deixarás a minha alma no inferno.”",
+   "nota": "Aspas «» → “”; «in inferno» → «no inferno»; Sl 15,10."
+  },
+  {
+   "bloco": "secao 5 trecho 15",
+   "latim": "Ideo autem corpus Domini templum. intelligitur",
+   "traducao": "Por isso, porém, entende-se que o corpo do Senhor é templo",
+   "nota": "O ponto depois de «templum» no meio da frase, antes de «intelligitur» (minúscula): li sem ponto; «intelligitur» → «entende-se que ... é». Dúvida em G."
+  },
+  {
+   "bloco": "secao 5 trecho 16",
+   "latim": "alterum vero, quod majus erat, scilicet quod Deus erat qvi in illo corpore habitabat",
+   "traducao": "outra, que era maior, a saber, que era Deus aquele que habitava naquele corpo",
+   "nota": "«qvi» em Parma por «qui»: li «qui» (o v por u); dúvida em G. «scilicet» → «a saber»."
+  },
+  {
+   "bloco": "secao 5 trecho 18",
+   "latim": "Secundum anagogem vero, complementum fidei attingemus in magna resurrectione totius corporis Jesu",
+   "traducao": "Segundo a anagogia, porém, alcançaremos o complemento da fé na grande ressurreição de todo o corpo de Jesus",
+   "nota": "«anagogem» → «anagogia» (acusativo grego em Parma; sem precedente)."
+  },
+  {
+   "bloco": "secao 5 trecho 18",
+   "latim": "cum fides quae est ex specie, multum differat ab ea quae est per speculum in aenigmate",
+   "traducao": "porque a fé que é pela aparência difere muito da que é por espelho em enigma",
+   "nota": "«cum ... differat» → «porque ... difere» (causal); «ex specie» → «pela aparência» (alternativa: «pela visão»); 1Cor 13,12."
+  },
+  {
+   "bloco": "secao 6 trecho 1",
+   "latim": "vnde dicitur: Cum autem esset Hierosolymis",
+   "traducao": "por isso se diz: Estando, porém, em Jerusalém",
+   "nota": "«vnde» em Parma por «unde» (v por u); li «unde» → «por isso». Dúvida em G."
+  },
+  {
+   "bloco": "secao 6 trecho 4",
+   "latim": "Sed tales sunt omnes catechumeni. Si dixerimus catechumeno, Credis Christo? respondet, Credo, et signat se.",
+   "traducao": "Mas tais são todos os catecúmenos. Se dissermos ao catecúmeno, Crês em Cristo? responde, Creio, e faz o sinal da cruz.",
+   "nota": "«signat se» → «faz o sinal da cruz» (rito); sem precedente em portugues/; alternativa: «se persigna»."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "latim": "«Priusquam gallus cantet, ter me negabis.»",
+   "traducao": "“Antes que o galo cante, três vezes me negarás.”",
+   "nota": "Aspas «» → “”; Lc 22,34."
   }
  ],
  "erros_de_parma": [
@@ -434,6 +578,22 @@
    "le": "eum",
    "traducao": "diz que ele foi à Galileia",
    "nota": "«cum» → «eum» (leitura «dicit eum iisse»)."
+  },
+  {
+   "chave": "l302:2698:2205",
+   "bloco": "secao 5 trecho 10",
+   "parma": "ae",
+   "le": "ac",
+   "traducao": "por causa dos quatro elementos do mundo, e o seis por causa de que o homem foi criado no sexto dia",
+   "nota": "«ae» → «ac» (leitura «ac senarium»)."
+  },
+  {
+   "chave": "l303:1227:967",
+   "bloco": "secao 5 trecho 13",
+   "parma": "quadragintasex",
+   "le": "quadraginta sex",
+   "traducao": "aí se acha edificado o templo em quarenta e seis anos",
+   "nota": "«quadragintasex» → «quadraginta sex», junto em Parma por quebra de linha."
   }
  ],
  "exames": {}
