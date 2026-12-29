@@ -3,7 +3,7 @@
 @original latim/jo05.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 3, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo05.json
-@parcial secoes 1-3
+@parcial secoes 1-5
 
 @secao 1 | Vulgata Jo 5,1-13 | atual Jo 5,1-13 | Parma p. 314 (Evangelho), p. 314–316 (comentário)
 
@@ -190,3 +190,61 @@ Não procedeu, porém, o discurso celeste sem cautela, para que por acaso, sob a
 
 @trecho Agostinho | tratado 21
 Mas eis que aquele a quem dissemos coeterno ao Pai, que vê o Pai, e vendo existe, de novo nos nomeia tempos: segue-se, com efeito: E mostrar-lhe-á obras maiores do que estas. Se, porém, mostrará, isto é, há de mostrar, ainda não mostrou; e então há de mostrar ao Filho quando também a estes; segue-se, com efeito, Para que vós vos admireis. E isto é difícil de ver, como o Pai eterno, como que temporalmente, mostra alguma vez ao Filho coeterno, que sabe todas as coisas que estão junto do Pai. Quais sejam, porém, aquelas coisas maiores, é fácil entender pelo que se acrescenta: Assim como, com efeito, o Pai ressuscita os mortos e os vivifica, assim também o Filho vivifica os que quer. Obras maiores, com efeito, é ressuscitar mortos, do que sarar enfermos. Mas quem pouco antes falava como Deus, começou a falar como homem. Mostrará, com efeito, como que temporalmente ao homem feito no tempo obras maiores, isto é, a ressurreição dos corpos. (Tratado 23). Os corpos, com efeito, ressurgirão pela dispensação humana; mas as almas ressurgirão pela substância de Deus: pela participação de Deus, com efeito, a alma é bem-aventurada, não pela participação da alma bem-aventurada. Assim como, com efeito, a alma, que é inferior a Deus, faz viver aquilo que ela mesma é inferior, isto é, o corpo, assim não faz a mesma alma viver bem-aventuradamente senão aquilo que a própria alma é superior, a saber, Deus. Por isso também foi dito antes que o Pai ama o Filho, e mostra-lhe as coisas que ele mesmo faz. Mostra, com efeito, o Pai ao Filho para que as almas sejam ressuscitadas, porque pelo Pai e pelo Filho são ressuscitadas, e não podem viver senão se a vida delas é Deus. Ou o Pai há de mostrar a nós, não a ele: por isso acrescenta: Para que vós vos admireis: no que expôs o que quis dizer: E mostrar-lhe-á obras maiores do que estas. Mas por que não disse, Mostrar-vos-á, mas ao Filho? Porque também nós somos membros do Filho, e ele mesmo aprende de certo modo nos seus membros, como também padece em nós: assim como, com efeito, disse Mt 25, “O que a um dos meus menores destes, a mim o destes;” assim, se for interrogado por nós, Quando serás o que aprende, ensinando tu todas as coisas? responde: Quando um dos meus menores aprende, eu aprendo.
+
+@secao 4 | Vulgata Jo 5,21-23 | atual Jo 5,21-23 | Parma p. 314 (Evangelho), p. 320–321 (comentário)
+
+@evangelho
+Assim como, com efeito, o Pai ressuscita os mortos e os vivifica, assim também o Filho vivifica os que quer. Pois o Pai não julga ninguém; mas todo o juízo deu ao Filho, para que todos honrem o Filho como honram o Pai. Quem não honra o Filho, não honra o Pai que o enviou.
+
+@trecho Agostinho | tratado 21
+Como tinha dito que o Pai há de mostrar ao Filho obras maiores do que estas, prossegue dizendo quais são as maiores, e diz: Assim como, com efeito, o Pai ressuscita os mortos e os vivifica, assim também o Filho vivifica os que quer. Claramente estas são maiores: é, com efeito, muito mais que um morto ressuscite do que um enfermo convalesça. Não entendamos isto, porém, de modo que julguemos que uns são ressuscitados pelo Pai, outros pelo Filho; mas os mesmos que o Pai ressuscita e vivifica, esses também o Filho ressuscita e vivifica. E para que alguém não dissesse: O Pai ressuscita os mortos por meio do Filho, aquele como poderoso, este como quem faz algo por poder alheio, como ministro; assinalou o poder do Filho dizendo: O Filho vivifica os que quer. Tende aqui não só o poder do Filho, mas também a vontade. Igual, com efeito, é o poder do Pai e do Filho, e a vontade: o Pai, com efeito, não quer outra coisa que o Filho; mas, como neles há uma só substância, assim há uma só vontade.
+
+@trecho Hilário
+7 da Trindade (antes do meio). Querer é, com efeito, liberdade da natureza, que subsiste na liberdade, com a vontade do arbítrio, para a bem-aventurança da virtude perfeita.
+
+@trecho Agostinho | tratado 21
+Mas quem são estes mortos que vivificam o Pai e o Filho? Quer insinuar-nos a ressurreição dos mortos que todos esperamos, não aquela que alguns tiveram, para que os outros cressem: ressuscitou, com efeito, Lázaro, que haveria de morrer. Tendo, pois, dito: Assim como, com efeito, o Pai ressuscita os mortos e os vivifica; para que não entendêssemos aquela ressurreição dos mortos que fez para o milagre, não para a vida eterna, acrescentou: Pois o Pai não julga ninguém etc.: para mostrar que falara daquela ressurreição dos mortos que será no juízo. (Tratado 23). Ou de outro modo, foi dito da ressurreição das almas: Assim como o Pai ressuscita os mortos etc. Da ressurreição dos corpos, porém, diz assim: Pois o Pai não julga ninguém etc. A ressurreição das almas, com efeito, faz-se pela substância do Pai e do Filho, e por isso o Pai e o Filho a operam juntos: a ressurreição dos corpos, porém, faz-se pela dispensação da humanidade, não coeterna ao Pai. (Tratado 21). Mas vê como a palavra de Cristo leva a nossa mente para cá e para lá, e não a deixa permanecer num só lugar da carne; para que, revolvendo-a, a exercite, exercitando-a, a purifique, purificando-a, a encha, tornada capaz. Pouco antes dizia, com efeito, que o Pai mostra ao Filho tudo o que faz. Eu via como que o Pai fazendo, e o Filho esperando: agora vejo de novo o Filho fazendo, o Pai folgando.
+
+@trecho Agostinho
+1 da Trindade (cap. 13). Não foi dito, com efeito, Todo o juízo deu ao Filho, segundo aquele modo de falar com que se diz: Mas deu ao Filho ter a vida em si mesmo; para significar que assim gerou o Filho. Se, com efeito, assim se dissesse, não se diria certamente: O Pai não julga ninguém: segundo isto, com efeito, que o Pai gerou o Filho igual, julga com ele. Segundo isto, pois, foi dito que no juízo não aparecerá a forma de Deus, mas a forma do Filho do homem; não porque não julgará aquele que deu todo o juízo ao Filho, dizendo dele o Filho, abaixo em 19: Há quem procure e julgue; mas assim foi dito, O Pai não julga ninguém, como se se dissesse: Ninguém verá o Pai no juízo, mas todos o Filho, porque é Filho do homem, para poder ser visto também pelos ímpios, já que também estes “verão aquele a quem traspassaram” Zc 12.
+
+@trecho Hilário | 7 da Trindade (antes do meio)
+Ou de outro modo. Tendo dito, E o Filho vivifica os que quer, para que não parecesse que não tinha em si a natureza do nascimento, mas que subsistia antes por direito de um poder não nascido, acrescentou logo: Pois o Pai não julga ninguém, mas todo o juízo deu ao Filho. E em que foi dado todo o juízo, demonstra-se o nascimento da natureza: porque a natureza sozinha pode ter todas as coisas sem diferença, e o nascimento não pode ter algo se não lhe for dado.
+
+@trecho Crisóstomo | hom. 38
+Assim como, com efeito, deu a vida, isto é, gerou-o vivente, assim deu o juízo, isto é, gerou-o juiz. Deu, com efeito, está posto aqui, para que não suspeites que ele é ingênito, nem julgues que há dois pais. Diz, porém, Todo o juízo, porque é senhor tanto de punir como de honrar, como quiser.
+
+@trecho Hilário
+7 da Trindade (cerca do meio). Foi-lhe, com efeito, dado todo o juízo, porque vivifica os que quer. Nem pode parecer subtraído ao Pai o juízo, não julgando ele mesmo, porque o juízo do Filho vem do juízo paterno. Por ele, com efeito, foi dado todo o juízo: mas a causa do juízo dado não é calada: segue-se, com efeito: Para que todos honrem o Filho, como honram o Pai.
+
+@trecho Crisóstomo | hom. 38
+Para que, com efeito, ouvindo que tem o Pai por autor, não julgues haver dessemelhança de substância e diminuição de honra; une a honra do Filho à honra do Pai, mostrando ser a mesma a honra do Pai e do Filho. Mas acaso o diremos Pai? Longe disso: quem, com efeito, o diz Pai, não honra ainda o Filho como Pai, mas confunde tudo.
+
+@trecho Agostinho
+E antes, com efeito, o Filho parecia como servo, o Pai era honrado como Deus. Aparecerá o Filho igual ao Pai: para que todos honrem o Filho, como honram o Pai. Mas e se se acham os que honram o Pai, e não honram o Filho? Não pode ser: por isso se segue: Quem não honra o Filho, não honra o Pai que o enviou. Uma coisa é, com efeito, quando te é recomendado Deus, porque é Deus, e outra quando te é recomendado Deus, porque é Pai. Quando te é recomendado Deus criador, recomenda-se-te um certo espírito onipotente, sumo, eterno, invisível, imutável; quando, porém, te é recomendado porque é Pai, nada mais te é recomendado senão o Filho: porque não pode ser dito Pai, se não tem Filho. Mas se acaso honras o Pai como maior, o Filho como menor, ali tiras a honra do Pai, onde dás menor ao Filho. Que te parece, com efeito, outra coisa, a ti que assim sentes, senão que o Pai ou não quis ou não pôde gerar o Filho igual a si? Se não quis, teve inveja; se não pôde, desfaleceu. (Tratado 53) Ou de outro modo. O que se diz, Para que todos honrem o Filho como honram o Pai, refere-se à ressurreição das almas, que o Filho opera como o Pai; mas por causa da ressurreição dos corpos se acrescenta: Quem não honra o Filho, não honra o Pai que o enviou. Não disse, Como: é honrado, com efeito, o homem Cristo, mas não como o Pai Deus. (Tratado 21). Mas diz alguém: O Filho foi enviado, e o Pai é maior, porque enviou. Afasta-te da carne: ouve o envio, não a separação. As coisas humanas enganam os homens, as divinas purificam; embora as próprias coisas humanas deem testemunho contra si; como se alguém quisesse pedir uma esposa, e não pudesse por si, envia um amigo maior que a peça. E contudo atende quanto isto é diverso nas coisas humanas: acaso o homem vai junto com aquele que envia? O Pai, porém, que enviou o Filho, não se afastou do Filho, dizendo ele, abaixo em 16: Não estou só, porque o Pai está comigo.
+
+@trecho Agostinho | Da Trindade (cap. 21)
+Não se diz, porém, que o Filho foi enviado pelo próprio fato de ter nascido do Pai; mas ou porque apareceu a este mundo, o Verbo feito carne: por isso diz no mesmo lugar: Saí do Pai, e vim a este mundo: ou porque é percebido no tempo pela mente de alguém, como foi dito Sb 9: “Envia-a, para que esteja comigo, e comigo trabalhe.”
+
+@trecho Hilário | 7 da Trindade (cerca do meio)
+Estão, pois, concluídas todas as coisas contra os engenhos do furor herético. É Filho, porque nada faz por si; é Deus, porque tudo o que o Pai faz, ele também faz o mesmo; são um, porque se igualam em honra: não é o próprio Pai, porque foi enviado.
+
+@secao 5 | Vulgata Jo 5,24-24 | atual Jo 5,24-24 | Parma p. 314 (Evangelho), p. 321 (comentário)
+
+@evangelho
+Em verdade, em verdade vos digo, que quem ouve a minha palavra, e crê naquele que me enviou, tem a vida eterna; e não vem a juízo, mas passará da morte para a vida.
+
+@trecho Glosa
+Tendo dito que o Filho vivifica os que quer, mostra em seguida como se chega à vida por meio do Filho, dizendo: Em verdade, em verdade vos digo, que quem ouve a minha palavra, e crê naquele que me enviou, tem a vida eterna.
+
+@trecho Agostinho | tratado 21
+Se no ouvir e no crer está a vida eterna, muito mais no entender. Mas o grau da piedade é a fé, o fruto da fé, o entendimento. E não disse Em mim; mas crê naquele que me enviou. Por que ouve a tua palavra, e crê em outro? Que quis dizer, senão que a palavra dele está em mim? E que é, Ouve a minha palavra, senão ouve-me? Crê, porém, naquele que me enviou: porque, quando crê nele, crê no Verbo dele, crê em mim, porque eu sou o Verbo do Pai.
+
+@trecho Crisóstomo | hom. 38
+Ou então, não disse: Quem ouve os meus discursos, e crê em mim: teriam julgado, com efeito, isto ser ostentação e jactância supérflua de palavras, Dizendo, porém, Crê naquele que me enviou, tornava aceitável o seu discurso. De duas coisas, com efeito, torna aceitável o seu discurso: e em que se crê no Pai por aquele que o ouve, e em que alcançará muitos bens: por isso se segue: E não vem a juízo.
+
+@trecho Agostinho | tratado 22
+Mas quem é este? Haverá alguém melhor que o Apóstolo Paulo, que diz, 2Cor 6: “Convém que todos nós compareçamos diante do tribunal de Cristo? Algumas vezes, pois, o juízo se diz pena, outras vezes o juízo se diz discernimento. Logo, segundo o juízo de discernimento convém que todos nós compareçamos diante do tribunal de Cristo; segundo o juízo de condenação se diz aqui, Não vem a juízo!; isto é, não vem à condenação. Segue-se: Mas passou da morte para a vida. Não passa agora, mas já passou da morte da infidelidade à vida da fé, da morte da iniquidade à vida da justiça. Ou de outro modo Para que não julgasses que, crendo, não morrerás segundo a carne, saibas que hás de pagar a morte que deves ao suplício de Adão. Recebeu, com efeito, aquele, em quem então todos fomos: “Morrerás de morte:” Gn 2: nem podes escapar à sentença divina. Mas, quando tiveres pago a morte do homem velho, receberás a vida do homem novo, e farás a passagem da morte para a vida: “Para que vida? Para a eterna: hão de ressurgir, com efeito, no fim do século, e os mortos passarão para a vida eterna: esta vida, com efeito, nem se deve chamar vida, porque não é verdadeira vida senão a que é eterna.
+
+@trecho Agostinho | Sobre as palavras do Senhor (serm. 64)
+Vemos, porém, os homens amadores da vida presente, temporal e que há de acabar, trabalhar tanto por ela que, quando vem o medo da morte, fazem tudo o que podem, não para tirá-la, mas para adiá-la a morte. Se, pois, com tanto trabalho, com tanto cuidado se faz para viver um pouco mais; como se deve agir para viver sempre? E se se dizem prudentes os que por todos os modos fazem para adiar a morte e viver poucos dias; quão estultos são os que vivem de modo que percam o dia eterno?
