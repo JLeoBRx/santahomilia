@@ -1,5 +1,228 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "secao 1 evangelho",
+   "antes": "Fizeram-lhe, pois, ali uma ceia",
+   "depois": "Fizeram-lhe, porém, ali uma ceia",
+   "motivo": "R-jo12-01 (revisor): «Fecerunt autem ei caenam ibi»: «autem» é «porém»"
+  },
+  {
+   "bloco": "secao 1 trecho 2",
+   "antes": "Fizeram-lhe, pois, ali uma ceia",
+   "depois": "Fizeram-lhe, porém, ali uma ceia",
+   "motivo": "R-jo12-02 (revisor): «Fecerunt autem ei caenam ibi», como no evangelho"
+  },
+  {
+   "bloco": "secao 1 trecho 1",
+   "antes": "estreitamente 1 na memória",
+   "depois": "estreitamente na memória",
+   "motivo": "R-jo12-03 (revisor): G-02: o «1» é a chamada da nota dos editores («Al. artius, forte altius»); D6 a tira do latim, como as outras chamadas (vista na imagem ampliada)"
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "antes": "Agostinho | tratado 80",
+   "depois": "Agostinho | tratado 50",
+   "motivo": "R-jo12-04 (revisor): D5: Parma imprime «tract. 80»; a leitura é «50», o tratado de Jo 12,1-11 e das indicações vizinhas (Vivès também «lxxx»)"
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "antes": "pístico?, isto é",
+   "depois": "pístico, isto é",
+   "motivo": "R-jo12-05 (revisor): G-04: D6: Parma imprime «Vel pistici, idest», sem «?» (visto na imagem ampliada)"
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "antes": "comemorar isto só daquele",
+   "depois": "mencionar isto só daquele",
+   "motivo": "R-jo12-06 (revisor): «commemorare» é aqui «fazer menção», «mencionar», não celebrar a memória"
+  },
+  {
+   "bloco": "secao 1 trecho 13",
+   "antes": "às mesas.”.",
+   "depois": "às mesas.”",
+   "motivo": "R-jo12-07 (revisor): ponto repetido depois das aspas"
+  },
+  {
+   "bloco": "secao 1 trecho 15",
+   "antes": "que ela, prevenida pela rápida ressurreição, não poderia",
+   "depois": "que ela, antecipada pela rápida ressurreição, não poderia",
+   "motivo": "R-jo12-08 (revisor): G-07: «celeri resurrectione praeventa»: a ressurreição veio antes dela; «prevenida» em português de hoje é «avisada»"
+  },
+  {
+   "bloco": "secao 1 trecho 21",
+   "antes": "A ceia dominical, porém,",
+   "depois": "A ceia do Senhor, porém,",
+   "motivo": "R-jo12-09 (revisor): «Coena autem dominica»: é a ceia do Senhor; «dominical» em português de hoje é do domingo"
+  },
+  {
+   "bloco": "secao 1 trecho 22",
+   "antes": "Rm 2.",
+   "depois": "Rm 1.",
+   "motivo": "R-jo12-10 (revisor): D5: Parma imprime «Roman. 2»; a leitura é «1» («Justus ex fide vivit», Rm 1,17)"
+  },
+  {
+   "bloco": "secao 2 trecho 2",
+   "antes": "ramos de palmeiras. etc.",
+   "depois": "ramos de palmeiras etc.",
+   "motivo": "R-jo12-11 (revisor): G-11: D6: Parma imprime «ramos palmarum etc.», sem ponto antes de «etc.» (visto na imagem ampliada)"
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "antes": "É, porém, composto do corrompido e do íntegro:",
+   "depois": "É, porém, composta de uma palavra corrompida e de outra íntegra:",
+   "motivo": "R-jo12-12 (revisor): G-12: Beda fala da palavra «Hosanna», composta de «hosi» (corrompida) e «anna» (íntegra); como em Marcos"
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "antes": "ele que diz, acima, 5:",
+   "depois": "ele que diz, acima em 5:",
+   "motivo": "R-jo12-13 (revisor): forma dos capítulos fechados: «supra N» → «acima em N»"
+  },
+  {
+   "bloco": "secao 2 trecho 6",
+   "antes": "aquilo, porém, é dominical",
+   "depois": "aquilo, porém, é senhorial",
+   "motivo": "R-jo12-14 (revisor): «dominicum» opõe-se a «servile»: é próprio do senhor; «dominical» em português de hoje é do domingo"
+  },
+  {
+   "bloco": "secao 2 trecho 11",
+   "antes": "não o entendiam, naquele em quem se cumpriam",
+   "depois": "não entendiam aquele em quem se cumpriam",
+   "motivo": "R-jo12-15 (revisor): «eum non intelligebant in quo implebantur»: «eum» é o antecedente de «in quo»; não entendiam aquele em quem se cumpria o que liam"
+  },
+  {
+   "bloco": "secao 2 trecho 12",
+   "antes": "o que mostra (2) pelo jumento",
+   "depois": "o que mostra pelo jumento",
+   "motivo": "R-jo12-16 (revisor): G-13: o «(2)» é a chamada da nota dos editores («Al. ostenditur»); D6 a tira do latim, como as outras chamadas (vista na imagem ampliada)"
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "antes": "muito fruto, Quem ama",
+   "depois": "muito fruto. Quem ama",
+   "motivo": "R-jo12-17 (revisor): G-16: D6: Parma imprime «multum fructum affert. Qui», com ponto (visto na imagem ampliada)"
+  },
+  {
+   "bloco": "secao 3 trecho 2",
+   "antes": "Estando perto, para que daí em diante se tornassem prosélitos",
+   "depois": "Estando perto de, daí em diante, se tornarem prosélitos",
+   "motivo": "R-jo12-18 (revisor): «Prope existentes ut de cetero proselyti fierent»: «prope … ut» é «estar perto de», não finalidade"
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "antes": "caindo na terra, morrer, permanece",
+   "depois": "caindo na terra, não morrer, permanece",
+   "motivo": "R-jo12-19 (revisor): «nisi … mortuum fuerit»: faltava a negação"
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "antes": "faz os desejos dela inconvenientes",
+   "depois": "realiza os desejos inconvenientes dela",
+   "motivo": "R-jo12-20 (revisor): «desideria ejus inconvenientia facit»: «inconvenientia» qualifica os desejos; «facere» os desejos é realizá-los"
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "antes": "nem nos deleitamos em ver o rosto",
+   "depois": "nem nos deleitamos em ver o seu aspecto",
+   "motivo": "R-jo12-21 (revisor): «visum videre» (Parma, como Vivès): «visus» é o aspecto de quem odiamos; «rosto» punha uma palavra que o latim não tem"
+  },
+  {
+   "bloco": "secao 3 trecho 11",
+   "antes": "Mas vê que, a ti, não se insinue o querer",
+   "depois": "Mas vê que não te sobrevenha o querer",
+   "motivo": "R-jo12-22 (revisor): G-21: «Sed vide ne tibi subrepat»: «subrepere» é sobrevir às escondidas; o dativo «tibi» fica no pronome"
+  },
+  {
+   "bloco": "secao 3 trecho 12",
+   "antes": "e acerca da que é pela consecução por obras",
+   "depois": "e acerca do seguimento pelas obras",
+   "motivo": "R-jo12-23 (revisor): G-22: «de assecutione per opera»: «assecutio» é aqui o seguir (o texto continua com «sequi»), não a consecução"
+  },
+  {
+   "bloco": "secao 3 trecho 13",
+   "antes": "não só pelas coisas que pertencem à misericórdia corporal, mas fazendo todas as obras boas",
+   "depois": "não fazendo só as coisas que pertencem à misericórdia corporal, mas todas as obras boas",
+   "motivo": "R-jo12-24 (revisor): «non ea tantum quae ad misericordiam pertinent corporalem, sed omnia opera bona propter Christum faciens»: o particípio «faciens» rege os dois membros; o «pelas» não está no latim"
+  },
+  {
+   "bloco": "secao 3 trecho 15",
+   "antes": "onde está o Unigênito?",
+   "depois": "onde está o único?",
+   "motivo": "R-jo12-25 (revisor): «ut sit ubi est unicus»: Agostinho opõe o único aos adotados; «Unigênito» é outra palavra («unigenitus»)"
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "antes": "acima, 11,",
+   "depois": "acima em 11,",
+   "motivo": "R-jo12-26 (revisor): forma dos capítulos fechados: «supra N» → «acima em N»"
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "antes": "ministrando a criatura racional",
+   "depois": "por ministério da criatura racional",
+   "motivo": "R-jo12-27 (revisor): «rationali creatura administrante» é ablativo absoluto: pelo ministério da criatura racional (o anjo)"
+  },
+  {
+   "bloco": "secao 4 trecho 13",
+   "antes": "alguém: Que o diabo é lançado fora",
+   "depois": "alguém: Porque o diabo é lançado fora",
+   "motivo": "R-jo12-28 (revisor): G-28: «Quia diabolus ejicitur foras, jam fidelium neminem tentat?»: «quia» é causal (porque o diabo é lançado fora, já não tenta?)"
+  },
+  {
+   "bloco": "secao 4 trecho 13",
+   "antes": "2Cor 7:",
+   "depois": "2Cor 5:",
+   "motivo": "R-jo12-29 (revisor): D5: Parma imprime «2 Corinth. 7»; a leitura é «5» («Deus erat in Christo, mundum reconcilians sibi», 2Cor 5,19)"
+  },
+  {
+   "bloco": "secao 5 trecho 1",
+   "antes": "Agostinho | tratado 62",
+   "depois": "Agostinho | tratado 52",
+   "motivo": "R-jo12-30 (revisor): D5: Parma imprime «tract. 62»; a leitura é «52», o tratado de Jo 12,34 e das indicações vizinhas (Vivès também «lxii»)"
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "antes": "Não foi, pois, a obscuridade destas palavras que a sabedoria infusa lhes abriu, mas a consciência estimulada.",
+   "depois": "Não lhes abriu, pois, a obscuridade destas palavras a sabedoria infundida, mas a consciência estimulada.",
+   "motivo": "R-jo12-31 (revisor): «Non ergo eis verborum istorum obscuritatem aperuit infusa sapientia, sed stimulata conscientia»: o sujeito de «aperuit» é «sapientia» e «conscientia»; o objeto é «obscuritatem»"
+  },
+  {
+   "bloco": "secao 6 evangelho",
+   "antes": "mas por causa não confessavam",
+   "depois": "mas por causa dos fariseus não confessavam",
+   "motivo": "R-jo12-32 (revisor): D6: Parma imprime «sed propter pharisaeos non confitebantur»; o OCR juntou as palavras e o texto votado perdera «pharisaeos» (visto na imagem ampliada)"
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "antes": "A tal ponto nada distingue entre ele e mim",
+   "depois": "A tal ponto não há diferença alguma entre ele e mim",
+   "motivo": "R-jo12-33 (revisor): «Usque adeo nihil distat inter eum et me»: «distat» é «dista», «há diferença»; «distingue» pedia um sujeito"
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "antes": "que não é crer no Pai não crer nele",
+   "depois": "que não é possível crer no Pai sem crer nele",
+   "motivo": "R-jo12-34 (revisor): «non est credere in Patrem, non credentem in eum»: «non est» com infinitivo é «não é possível»; o particípio «non credentem» é «sem crer»"
+  },
+  {
+   "bloco": "secao 7 trecho 6",
+   "antes": "acima, 5,",
+   "depois": "acima em 5,",
+   "motivo": "R-jo12-35 (revisor): forma dos capítulos fechados: «supra N» → «acima em N»"
+  },
+  {
+   "bloco": "secao 7 trecho 10",
+   "antes": "permanecerão na ordem do acusador",
+   "depois": "ficarão no lugar do acusador",
+   "motivo": "R-jo12-36 (revisor): «in ordine stabunt accusatoris»: «ordo» é aqui o lugar, o papel do acusador; «stabunt» é «ficarão»"
+  },
+  {
+   "bloco": "secao 7 trecho 11",
+   "antes": "porque? não é",
+   "depois": "porque não é",
+   "motivo": "R-jo12-37 (revisor): D6: Parma imprime «datum. quia non est», sem «?» (visto na imagem ampliada)"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "secao 1 evangelho",
@@ -28,7 +251,7 @@
   {
    "bloco": "secao 1 trecho 13",
    "latim": "secundum quod dicunt Apostoli in Actibus cap. 6: «Non est aequum nos derelinquere verbum Dei, et ministrare mensis.».",
-   "traducao": "segundo o que dizem os apóstolos em Atos 6: “Não é justo que deixemos a palavra de Deus e sirvamos às mesas.”.",
+   "traducao": "segundo o que dizem os apóstolos em Atos 6: “Não é justo que deixemos a palavra de Deus e sirvamos às mesas.”",
    "nota": "«Apostoli» → «apóstolos» (minúscula); «in Actibus cap. 6» → «em Atos 6» (a referência está dentro do texto); o ponto depois das aspas é de Parma; «verbum» minúsculo → «palavra»."
   },
   {
@@ -40,7 +263,7 @@
   {
    "bloco": "secao 1 trecho 15",
    "latim": "ideo Mariae, cui ad unctionem mortui corporis multum desideranti pervenire non liceret, donatum sit viventi adhuc impendere obsequium, quod post mortem celeri resurrectione praeventa nequiret.",
-   "traducao": "por isso, a Maria, a quem, desejando muito, não seria permitido chegar à unção do corpo morto, foi concedido prestar ao ainda vivo o obséquio que ela, prevenida pela rápida ressurreição, não poderia prestar depois da morte.",
+   "traducao": "por isso, a Maria, a quem, desejando muito, não seria permitido chegar à unção do corpo morto, foi concedido prestar ao ainda vivo o obséquio que ela, antecipada pela rápida ressurreição, não poderia prestar depois da morte.",
    "nota": "Função dos casos: «Mariae» dativo (a quem foi concedido); «cui ... desideranti» dativo (a quem não seria permitido); «viventi adhuc» dativo, ligado a «impendere» (a Cristo ainda vivo); «praeventa» nominativo feminino, concordando com Maria. Perguntado em G."
   },
   {
@@ -70,7 +293,7 @@
   {
    "bloco": "secao 1 trecho 22",
    "latim": "Quaerebas operari justitiam? «Justus ex fide vivit:» Roman. 2.",
-   "traducao": "Procuravas operar a justiça? “O justo vive da fé:” Rm 2.",
+   "traducao": "Procuravas operar a justiça? “O justo vive da fé:” Rm 1.",
    "nota": "O texto de Rm 2 não traz «Justus ex fide vivit» (é Rm 1,17); traduzi o número do latim, «Rm 2», sem corrigir; perguntado em G."
   },
   {
@@ -111,9 +334,9 @@
   },
   {
    "bloco": "secao 3 evangelho",
-   "latim": "si autem mortuum fuerit, multam fructum affert, Qui amat animam suam, perdet eam",
-   "traducao": "se, porém, morrer, produz muito fruto, Quem ama a sua alma, a perderá",
-   "nota": "«multam fructum» (feminino com «fructum», masculino): o Tesseract traz «multam fructum», o Vivès e o Arquivo não foram achados nesta frase; o trecho 5 de Agostinho cita «multum fructum affert»; traduzi «muito fruto». A vírgula antes de «Qui» é de Parma; perguntado em G."
+   "latim": "si autem mortuum fuerit, multum fructum affert. Qui amat animam suam, perdet eam",
+   "traducao": "se, porém, morrer, produz muito fruto. Quem ama a sua alma, a perderá",
+   "nota": "«multam fructum» (feminino com «fructum», masculino): o Tesseract traz «multam fructum», o Vivès e o Arquivo não foram achados nesta frase; o trecho 5 de Agostinho cita «multum fructum affert»; traduzi «muito fruto». A vírgula antes de «Qui» é de Parma; perguntado em G. Revisor (ciclo 4): Parma imprime «multum fructum affert. Qui», visto na imagem de Parma ampliada; o latim foi corrigido (D6); a tradução põe o ponto (R-jo12)."
   },
   {
    "bloco": "secao 3 evangelho",
@@ -135,14 +358,14 @@
   },
   {
    "bloco": "secao 3 trecho 9",
-   "latim": "Amat autem animam suam in hoc mundo qui desideria ejus inconvenientia facit; odit autem eam qui non caedit ei noxia concupiscenti.",
-   "traducao": "Ama, porém, a sua alma neste mundo aquele que faz os desejos dela inconvenientes; odeia-a, porém, aquele que não cede a ela quando deseja coisas nocivas.",
-   "nota": "«caedit» → li «cedit» («cede»): o Vivès traz «cedit» e o Tesseract «eedit»; a linha não está na tabela D5; perguntado em G; «inconvenientia facit» → «faz os desejos dela inconvenientes» (à letra)."
+   "latim": "Amat autem animam suam in hoc mundo qui desideria ejus inconvenientia facit; odit autem eam qui non cedit ei noxia concupiscenti.",
+   "traducao": "Ama, porém, a sua alma neste mundo aquele que realiza os desejos inconvenientes dela; odeia-a, porém, aquele que não cede a ela quando deseja coisas nocivas.",
+   "nota": "«caedit» → li «cedit» («cede»): o Vivès traz «cedit» e o Tesseract «eedit»; a linha não está na tabela D5; perguntado em G; «inconvenientia facit» → «faz os desejos dela inconvenientes» (à letra). Revisor (ciclo 4): Parma imprime «cedit» (o OCR leu «eedit»), visto na imagem de Parma ampliada; o latim foi corrigido (D6); a tradução já lia «ceder»."
   },
   {
    "bloco": "secao 3 trecho 11",
    "latim": "Sed vide ne tibi. subrepat ut teipsum interimere velis",
-   "traducao": "Mas vê que, a ti, não se insinue o querer matar-te a ti mesmo",
+   "traducao": "Mas vê que não te sobrevenha o querer matar-te a ti mesmo",
    "nota": "Ponto antes de minúscula («tibi. subrepat»); li «ne tibi subrepat» e pus vírgulas; «ut ... velis» → «o querer»; perguntado em G."
   },
   {
@@ -160,7 +383,7 @@
   {
    "bloco": "secao 3 trecho 12",
    "latim": "De morte hoc dicit, et de ea quae per opera assecutione",
-   "traducao": "Diz isto acerca da morte, e acerca da que é pela consecução por obras",
+   "traducao": "Diz isto acerca da morte, e acerca do seguimento pelas obras",
    "nota": "«de ea quae per opera assecutione» não tem verbo; o Vivès traz uma marca de nota depois de «assecutione» («Al. assequitur. Nicolai autem addit verbum est.»); traduzi sem verbo; perguntado em G."
   },
   {
@@ -195,9 +418,9 @@
   },
   {
    "bloco": "secao 4 trecho 4",
-   "latim": "Accessit forte hora terribilis proponitur optio aut faciendae iniquitatis, aut subeundae passionis: turbatur anima infirma",
+   "latim": "Accessit forte hora terribilis: proponitur optio aut faciendae iniquitatis, aut subeundae passionis: turbatur anima infirma",
    "traducao": "Talvez tenha chegado a hora terrível: propõe-se a opção ou de fazer a iniquidade ou de sofrer a paixão: perturba-se a alma fraca",
-   "nota": "Falta pontuação depois de «terribilis»; pus dois-pontos; «forte» em afirmação → «Talvez» + subjuntivo; «faciendae ... subeundae» (gerundivos) → «de fazer ... de sofrer»; perguntado em G."
+   "nota": "Falta pontuação depois de «terribilis»; pus dois-pontos; «forte» em afirmação → «Talvez» + subjuntivo; «faciendae ... subeundae» (gerundivos) → «de fazer ... de sofrer»; perguntado em G. Revisor (ciclo 4): Parma imprime «terribilis: proponitur», visto na imagem de Parma ampliada; o latim foi corrigido (D6)."
   },
   {
    "bloco": "secao 4 trecho 6",
@@ -238,7 +461,7 @@
   {
    "bloco": "secao 4 trecho 13",
    "latim": "ideo dicit Apostolus, 2 Corinth. 7: «Deus erat in Christo, mundum reconcilians sibi.»",
-   "traducao": "por isso diz o Apóstolo, 2Cor 7: “Deus estava em Cristo, reconciliando consigo o mundo.”",
+   "traducao": "por isso diz o Apóstolo, 2Cor 5: “Deus estava em Cristo, reconciliando consigo o mundo.”",
    "nota": "O texto citado é 2Cor 5,19; traduzi o número do latim, «2Cor 7», sem corrigir; perguntado em G; «Apostolus» → «Apóstolo» (Paulo)."
   },
   {
@@ -250,7 +473,7 @@
   {
    "bloco": "secao 4 trecho 13",
    "latim": "Quid ergo ait quispiam: Quia diabolus ejicitur foras, jam fidelium neminem tentat?",
-   "traducao": "Que diz, então, alguém: Que o diabo é lançado fora, já não tenta nenhum dos fiéis?",
+   "traducao": "Que diz, então, alguém: Porque o diabo é lançado fora, já não tenta nenhum dos fiéis?",
    "nota": "«Quia» que abre a fala → «Que» (lição); alternativa: «Porque»; perguntado em G."
   },
   {
@@ -327,9 +550,9 @@
   },
   {
    "bloco": "secao 6 evangelho",
-   "latim": "sed propter non confitebantur, ut de synagoga non ejicerentur.",
-   "traducao": "mas por causa não confessavam, para não serem expulsos da sinagoga.",
-   "nota": "O Evangelho do bloco traz «sed propter non confitebantur», sem palavra depois de «propter»; o trecho 12 de Crisóstomo cita «propter Pharisaeos non confitebantur»; não acrescentei nada; perguntado em G."
+   "latim": "sed propter pharisaeos non confitebantur, ut de synagoga non ejicerentur.",
+   "traducao": "mas por causa dos fariseus não confessavam, para não serem expulsos da sinagoga.",
+   "nota": "O Evangelho do bloco traz «sed propter non confitebantur», sem palavra depois de «propter»; o trecho 12 de Crisóstomo cita «propter Pharisaeos non confitebantur»; não acrescentei nada; perguntado em G. Revisor (ciclo 4): Parma imprime «propter pharisaeos» (o OCR juntou as duas palavras e o texto votado perdeu a segunda), visto na imagem de Parma ampliada; o latim foi corrigido (D6); a tradução põe «por causa dos fariseus» (R-jo12)."
   },
   {
    "bloco": "secao 6 trecho 3",
@@ -400,7 +623,7 @@
   {
    "bloco": "secao 7 trecho 3",
    "latim": "Volens autem ostendere quoniam non est credere in Patrem, non credentem in eum",
-   "traducao": "Querendo, porém, mostrar que não é crer no Pai não crer nele",
+   "traducao": "Querendo, porém, mostrar que não é possível crer no Pai sem crer nele",
    "nota": "«non est credere in Patrem, non credentem in eum» → «não é crer no Pai não crer nele»."
   },
   {
@@ -412,14 +635,14 @@
   {
    "bloco": "secao 7 trecho 10",
    "latim": "Verba enim quae modo locutus sum, in ordine stabunt accusatoris omnem tollentia excusationem",
-   "traducao": "Com efeito, as palavras que agora falei permanecerão na ordem do acusador, tirando toda a desculpa",
+   "traducao": "Com efeito, as palavras que agora falei ficarão no lugar do acusador, tirando toda a desculpa",
    "nota": "«in ordine stabunt accusatoris» → «permanecerão na ordem do acusador» (à letra); «tollentia» → «tirando»."
   },
   {
    "bloco": "secao 7 trecho 11",
-   "latim": "Dicitur autem mandatum datum, quia? non est a seipso, cui dicitur datum",
-   "traducao": "Diz-se, porém, mandamento dado, porque? não é por si mesmo aquele a quem se diz dado",
-   "nota": "O «?» depois de «quia» é de Parma (o Tesseract traz «quia?» também); mantido; perguntado em G."
+   "latim": "Dicitur autem mandatum datum. quia non est a seipso, cui dicitur datum",
+   "traducao": "Diz-se, porém, mandamento dado, porque não é por si mesmo aquele a quem se diz dado",
+   "nota": "O «?» depois de «quia» é de Parma (o Tesseract traz «quia?» também); mantido; perguntado em G. Revisor (ciclo 4): Parma imprime «datum. quia non», sem «?», visto na imagem de Parma ampliada; o latim foi corrigido (D6); a tradução tira o «?» (R-jo12)."
   }
  ],
  "erros_de_parma": [
@@ -510,9 +733,43 @@
    "le": "et",
    "traducao": "a saber, que lhes cegou os olhos, e endureceu o coração deles",
    "nota": "«ei» → «et»."
+  },
+  {
+   "chave": "l399:787:2801",
+   "bloco": "secao 1 trecho 5",
+   "parma": "80",
+   "le": "50",
+   "traducao": "Agostinho | tratado 50",
+   "nota": "«80» → «50» (tabela D5, acrescentada pelo revisor no ciclo 4, vista na imagem de Parma ampliada): Jo 12,1-11 está no tratado 50, como as indicações vizinhas; Vivès também imprime «lxxx»."
+  },
+  {
+   "chave": "l400:1990:911",
+   "bloco": "secao 1 trecho 22",
+   "parma": "2",
+   "le": "1",
+   "traducao": "Rm 1.",
+   "nota": "«2» → «1» (tabela D5, acrescentada pelo revisor no ciclo 4, vista na imagem de Parma ampliada): «Justus ex fide vivit», Rm 1,17; responde à pergunta G-10 do tradutor."
+  },
+  {
+   "chave": "l403:2119:1060",
+   "bloco": "secao 4 trecho 13",
+   "parma": "7",
+   "le": "5",
+   "traducao": "2Cor 5:",
+   "nota": "«7» → «5» (tabela D5, acrescentada pelo revisor no ciclo 4, vista na imagem de Parma ampliada): «Deus erat in Christo, mundum reconcilians sibi», 2Cor 5,19; Vivès também imprime «vii»."
+  },
+  {
+   "chave": "l404:858:198",
+   "bloco": "secao 5 trecho 1",
+   "parma": "62",
+   "le": "52",
+   "traducao": "Agostinho | tratado 52",
+   "nota": "«62» → «52» (tabela D5, acrescentada pelo revisor no ciclo 4, vista na imagem de Parma ampliada): Jo 12,34 está no tratado 52 (o tratado 62 é sobre Jo 13), como as indicações vizinhas; Vivès também imprime «lxii»."
   }
  ],
  "exames": {
-  "secao 6 trecho 6: latim": "A palavra latina «ut» fica em latim porque é a palavra que o comentário discute («o ut não é causal, mas de resultado»); é a conjunção comentada, não uma palavra deixada sem tradução. As três testemunhas trazem «ly ut»."
+  "secao 6 trecho 6: latim": "A palavra latina «ut» fica em latim porque é a palavra que o comentário discute («o ut não é causal, mas de resultado»); é a conjunção comentada, não uma palavra deixada sem tradução. As três testemunhas trazem «ly ut».",
+  "secao 1 trecho 22: algarismos": "O latim traz «Roman. 2.» e a tradução traz «Rm 1»: lido «1» pela tabela D5 (l400:1990:911), visto na imagem de Parma ampliada pelo revisor (ciclo 4).",
+  "secao 4 trecho 13: algarismos": "O latim traz «2 Corinth. 7» e a tradução traz «2Cor 5»: lido «5» pela tabela D5 (l403:2119:1060), visto na imagem de Parma ampliada pelo revisor (ciclo 4)."
  }
 }

@@ -507,8 +507,8 @@
      {
       "id": "2-03",
       "titulo": "Ciclos de tradução (jo01 completo a jo21), com revisão e correções aplicadas pelo revisor",
-      "estado": "em andamento: ciclos 1, 2 e 3 concluídos e aprovados; ciclo 4 autorizado",
-      "plano": "joao/oficina/revisao.md, «Plano dos lotes», na ordem do calendário: ciclo 1, jo01 (seções 5 a 27, calibragem); ciclo 2, jo03, jo02 e jo09; ciclo 3, jo04 e jo05; ciclo 4, jo07 e jo12; ciclo 5, jo08 e jo11; ciclo 6, jo13, jo18 e jo19; ciclo 7, jo20, jo21 e jo06; ciclo 8, jo10, jo14 e jo15; ciclo 9, jo16 e jo17. Cada lote depende da autorização do responsável.",
+      "estado": "em andamento: ciclos 1, 2 e 3 concluídos e aprovados; ciclo 4 concluído, aguarda a avaliação do responsável",
+      "plano": "joao/oficina/revisao.md, «Plano dos lotes», na ordem do calendário: ciclo 1, jo01 (seções 5 a 27, calibragem); ciclo 2, jo03, jo02 e jo09; ciclo 3, jo04 e jo05; ciclo 4, jo07 e jo12; ciclo 5, jo08, jo11, jo13 e jo18; ciclo 6, jo19, jo20, jo21 e jo06; ciclo 7, jo10, jo14, jo15, jo16 e jo17. Cada lote depende da autorização do responsável. Os ciclos 5 a 7 foram refeitos na revisão do ciclo 4 (29/12/2026), a pedido do responsável («Vmaos fazer rodadas com quantidade maiores para evitar eu ter que repassar muitas etapas»): os cinco ciclos do plano original (5 a 9) passaram a três, com cerca de 32.000 a 37.000 palavras latinas cada um; o plano original fica em «plano_original» e no caderno do revisor.",
       "ciclos": [
        {
         "ciclo": 1,
@@ -585,10 +585,31 @@
        {
         "ciclo": 4,
         "capitulos": "jo07 e jo12",
-        "estado": "autorizado; aguarda a entrega do tradutor",
-        "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 29/12/2026 (UTC), à pergunta «Aprova o ciclo 3 (jo04, jo05) e autoriza o ciclo 4 (jo07, jo12)?»"
+        "estado": "concluído; aguarda a avaliação do responsável: jo07 e jo12 entregues, revistos e fechados; os dois capítulos estão em joao/portugues/",
+        "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 29/12/2026 (UTC), à pergunta «Aprova o ciclo 3 (jo04, jo05) e autoriza o ciclo 4 (jo07, jo12)?»",
+        "entregas": [
+         {
+          "capitulo": "jo07",
+          "entregue": "2026-12-29, pelo tradutor da oficina (commits fba562a, 9e968de e d6fbe9c, parciais, e 7a1ea5f, do capítulo; entrega do lote em 5e940d3: rascunho, especificação e diário de trabalho em joao/oficina/)",
+          "revisao": "2026-12-29, pelo revisor: APROVADO PARA FECHAMENTO com 36 correções (R-jo07-01 a R-jo07-36) aplicadas pelo revisor com «aplicar-revisao»; perguntas jo07-G-01 a jo07-G-44 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org), ampliada, e falhas do latim corrigidas pela regra D6 (joao/oficina/revisao.md, revisão do ciclo 4)",
+          "fechamento": "2026-12-29: joao/portugues/jo07.txt; conferência em joao/revisao-traducao/jo07.json (151 blocos, 0 erros, 2 avisos examinados; 36 mudanças, 85 dúvidas, 21 erros de Parma); entrada no diário oficial (joao/DIARIO-DA-TRADUCAO.md)"
+         },
+         {
+          "capitulo": "jo12",
+          "entregue": "2026-12-29, pelo tradutor da oficina (commits a4fc33e e 413b678, parciais, e 4c8e83e, do capítulo; entrega do lote em 5e940d3: rascunho, especificação e diário de trabalho em joao/oficina/)",
+          "revisao": "2026-12-29, pelo revisor: APROVADO PARA FECHAMENTO com 37 correções (R-jo12-01 a R-jo12-37) aplicadas pelo revisor com «aplicar-revisao»; perguntas jo12-G-01 a jo12-G-48 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org), ampliada, e falhas do latim corrigidas pela regra D6 (joao/oficina/revisao.md, revisão do ciclo 4)",
+          "fechamento": "2026-12-29: joao/portugues/jo12.txt; conferência em joao/revisao-traducao/jo12.json (132 blocos, 0 erros, 3 avisos examinados; 37 mudanças, 70 dúvidas, 15 erros de Parma); entrada no diário oficial (joao/DIARIO-DA-TRADUCAO.md)"
+         }
+        ],
+        "correcoes_do_latim": "Regra D6, na revisão do ciclo 4 (29/12/2026), cada caso visto na imagem de Parma ampliada: 27 decisões de leitura em joao/revisao/decisoes.tsv (11 em jo07, 16 em jo12): leituras do OCR e sinais que Parma não imprime («Seducit?», «interficere?.», «nesciat!?», «pistici?,», «palmarum. etc.», «(, tract.», «multam … affert,», «caedit», «ausus,», «sunt,», «Alii.», «datum, quia?»), sinais que o texto votado perdeu (sete dois-pontos, um «?» e um ponto), uma palavra perdida («propter pharisaeos», que o OCR juntou numa só) e as chamadas de nota dos editores «1» e «(2)», tiradas do texto (a decisão anterior da chave de «(2)» a mantinha; a nota da nova o diz). Oito erros de impressão novos de Parma (D5) entraram em joao/revisao/erros-de-parma.tsv (227 linhas), com as decisões de leitura correspondentes: os tratados «27» (28), «33» (30), «80» (50) e «62» (52); «Prov. 3» (5), «Roman. 2» (1) e «2 Corinth. 7» (5); e uma omissão que a própria Parma reconhece na nota 1 da p. 343 («In occulto,» → «In occulto, sed quasi in occulto,», que Nicolai acrescenta). Cinco dessas chaves já tinham decisão de leitura, e a nota antiga ficou na nova. O latim foi gerado de novo (colacao_joao.py gerar: 10.770 decisões, 0 dúvidas pendentes). Relatadas em joao/oficina/revisao.md, revisão do ciclo 4, e no diário oficial, com a página.",
+        "tabelas": "Formas de indicação do ciclo («tract. ut supra», «tract. cit.», «in Prologo Genes.») e termos fixados («quia» que abre fala; clarificar e clarificação; escenopégia; ministro e ministros; «semen David», descendência; «dominicus», do Senhor ou senhorial; «unicus», único) postos nas tabelas de joao/TRADUCAO.md.",
+        "motivos_corrigidos": "Antes de aplicar, as citações latinas dos motivos foram conferidas com o latim de trabalho: catorze, todas de jo12, estavam de memória e foram corrigidas; duas correções anotadas caíram porque a tradução já estava certa (jo12, seção 4, trecho 12, e seção 5, trecho 6), e três caíram ao conferir com a tabela D5, porque a tradução já seguia a leitura certa (jo07, seção 7, trecho 18; jo12, seção 1, trecho 20, e seção 3, trecho 13).",
+        "limitacoes": "jo12, seção 1, trecho 7: a indicação «cap. 89» do livro 2 da Harmonia dos evangelistas fica como Parma imprime, embora o livro 2 tenha 80 capítulos e o trecho seguinte de Agostinho traga «cap. 79»: o número certo não foi confirmado. jo07, seção 6, trecho 17: «seipsos; Quis» não foi conferido na imagem e fica como está.",
+        "para_o_fecho_da_etapa_2": "Um deslize da revisão do ciclo 3: jo04 (uma vez) e jo05 (duas vezes) trazem «Sobre a concórdia dos Evangelistas», e a tabela de Marcos dá «Harmonia dos evangelistas» para «de cons. Evang.»; fica para o fecho da Etapa 2, com as uniformizações do ciclo 3, porque toca capítulos já aprovados. O exemplo da lição do ciclo 3 que dava a forma errada foi corrigido no caderno do revisor.",
+        "plano_refeito": "A pedido do responsável, durante a revisão do ciclo 4 («Vmaos fazer rodadas com quantidade maiores para evitar eu ter que repassar muitas etapas»), os ciclos 5 a 9 do plano original passaram a três: ciclo 5, jo08, jo11, jo13 e jo18 (cerca de 36.850 palavras latinas); ciclo 6, jo19, jo20, jo21 e jo06 (cerca de 31.650); ciclo 7, jo10, jo14, jo15, jo16 e jo17 (cerca de 36.500). O teste do plano passou a contar sete ciclos."
        }
-      ]
+      ],
+      "plano_original": "joao/oficina/revisao.md, «Plano dos lotes», na ordem do calendário: ciclo 1, jo01 (seções 5 a 27, calibragem); ciclo 2, jo03, jo02 e jo09; ciclo 3, jo04 e jo05; ciclo 4, jo07 e jo12; ciclo 5, jo08 e jo11; ciclo 6, jo13, jo18 e jo19; ciclo 7, jo20, jo21 e jo06; ciclo 8, jo10, jo14 e jo15; ciclo 9, jo16 e jo17. Cada lote depende da autorização do responsável. (plano da tarefa 2-02, de 27/12/2026; os ciclos 5 a 9 foram refeitos na revisão do ciclo 4: ver «plano»)"
      },
      {
       "id": "2-04",

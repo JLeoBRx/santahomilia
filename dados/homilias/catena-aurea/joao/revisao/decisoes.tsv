@@ -3049,7 +3049,7 @@ l356:2076:475	48	imagem
 l356:2011:986	11	imagem	
 l356:2227:3600	48	imagem	
 l357:1147:1565	30	imagem	o 3 de Parma tem o alto reto e nenhuma haste
-l357:762:2588	33	imagem	o 3 de Parma tem o alto reto e nenhuma haste
+l357:762:2588	33	imagem	o 3 de Parma tem o alto reto e nenhuma haste; Parma imprime «tract. 33»; a leitura é «30», o tratado das indicações vizinhas (Vivès também «xxxiii»)
 l357:941:3776	48	imagem	
 l357:2387:546	30	imagem	o 3 de Parma tem o alto reto e nenhuma haste
 l357:2041:3607	31	imagem	o 3 de Parma tem o alto reto e nenhuma haste
@@ -3081,14 +3081,14 @@ l359:2013:3727	cum	imagem
 l359:1894:3433	32	imagem	o 3 de Parma tem o alto reto e nenhuma haste
 l360:438:576	=32).	imagem	o 3 de Parma tem o alto reto e nenhuma haste; parêntese de fecho, como na imagem
 l360:597:1370	=5,	imagem	o 5 de Parma tem a haste
-l360:821:1600	3	imagem	o 3 de Parma tem o alto reto e nenhuma haste
+l360:821:1600	3	imagem	o 3 de Parma tem o alto reto e nenhuma haste; Parma imprime «Prov. 3»; a leitura é «5» («Deriventur fontes tui foras, et in plateis aquas tuas divide», Pr 5,16); Vivès também «iii»
 l360:1344:1602	32	imagem	o 3 de Parma tem o alto reto e nenhuma haste
 l360:1182:2756	cum	imagem	
 l360:459:3650	=32).	imagem	o 3 de Parma tem o alto reto e nenhuma haste; parêntese de fecho, como na imagem
 l360:2118:746	=1,	imagem	
 l360:2533:1540	33	imagem	o 3 de Parma tem o alto reto e nenhuma haste
 l360:2697:2845	=32,	imagem	o 3 de Parma tem o alto reto e nenhuma haste
-l361:1028:269	=Alii.	imagem	
+l361:1028:269	=Alii,	imagem	como na imagem, vista ampliada: «Alii, scilicet», com vírgula; o texto votado trazia ponto; achado na revisão do ciclo 4 de João (tarefa 2-03)
 l360:2278:3702	33	imagem	o 3 de Parma tem o alto reto e nenhuma haste
 l361:152:2092	eum	imagem	
 l361:166:3787	∅	imagem	resto de «homo», dividida no fim da linha
@@ -5342,14 +5342,14 @@ l398:1619:2869	3	imagem
 l399:348:473	=eum,	imagem	como na imagem
 l399:1554:283	7	imagem	
 l398:1622:3917	=5.	imagem	o 5 de Parma tem a haste
-l399:994:1380	1	imagem	
+l399:994:1380	∅	imagem	como na imagem, vista ampliada: chamada «(1)» da nota dos editores («Al. artius, forte altius»), tirada como as outras notas; achado na revisão do ciclo 4 de João (tarefa 2-03)
 l399:2412:1323	=79).	imagem	como na imagem
 l400:555:1535	=23:	imagem	o 3 de Parma tem o alto reto e nenhuma haste
-l400:1990:911	=2.	imagem	Parma imprime «Roman. 2.»; a citação «Justus ex fide vivit» é de Rm 1,17 (que a toma de Hab 2,4); achado na conferência com o Corpus Thomisticum
+l400:1990:911	=2.	imagem	Parma imprime «Roman. 2.»; a citação «Justus ex fide vivit» é de Rm 1,17 (que a toma de Hab 2,4); achado na conferência com o Corpus Thomisticum; Parma imprime «Roman. 2»; a leitura é «1» («Justus ex fide vivit», Rm 1,17)
 l400:2175:3584	5	imagem	
 l401:356:2187	=65	imagem	o 5 de Parma tem a haste
 l401:181:2537	eum	imagem	
-l401:982:3145	=(2)	imagem	chamada de nota dos editores, como na imagem
+l401:982:3145	∅	imagem	como na imagem, vista ampliada: chamada «(2)» da nota dos editores («Al. ostenditur»), tirada como as outras notas; achado na revisão do ciclo 4 de João (tarefa 2-03); a decisão anterior desta chave («=(2)») mantinha a chamada no texto, com a nota «chamada de nota dos editores, como na imagem»
 l401:1910:890	=cum	imagem	Parma imprime «cum»; a leitura é «eum» («ecce mundus totus post eum abiit», Jo 12,19); a decisão anterior só dizia «como na imagem»; achado na conferência com o Corpus Thomisticum
 l401:2559:885	51	imagem	
 l401:2427:1052	=65).	imagem	o 5 de Parma tem a haste
@@ -5364,7 +5364,7 @@ l402:2226:2341	52	imagem
 l403:1168:1855	28	imagem	
 l403:383:2549	cum	imagem	
 l403:2549:3444	66	imagem	
-l404:858:198	=62).	imagem	como na imagem
+l404:858:198	=62).	imagem	como na imagem; Parma imprime «tract. 62»; a leitura é «52», o tratado das indicações vizinhas (Vivès também «lxii»)
 l404:429:3661	67	imagem	
 l404:1561:1673	=53	imagem	o 3 de Parma tem o alto reto e nenhuma haste
 l404:1646:709	5	imagem	
@@ -10747,3 +10747,31 @@ l337:1221:541	non	imagem	como na imagem, vista ampliada: «huic vos non creditis
 l314:1064:1574	=ei	imagem	Parma imprime «Dicit ei Jesus»; a leitura é «eis» («Dicit eis Jesus: Meus cibus est», Jo 4,34; o trecho de Crisóstomo da mesma seção cita «Dixit eis Jesus»)
 l323:905:3065	=magistrum	imagem	Parma imprime «magistrum»; a leitura é «magistram» (a mestra é a samaritana: segue-se «Et mulieri dicebant»), assim também Vivès
 l316:2060:2748	=?	imagem	como na imagem, vista ampliada: «vivam ? Augustinus», sem ponto depois do «?»; o OCR leu «?.»; achado na revisão do ciclo 3 de João (tarefa 2-03)
+l355:1586:3329	=Seducit	imagem	como na imagem, vista ampliada: «Seducit turbas:», sem «?»; o OCR leu «Seduci?»; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l356:1238:3151	revelavit:	imagem	como na imagem, vista ampliada: «Dominus haec revelavit:»; o texto votado não tinha os dois-pontos; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l357:889:2701	patribus:	imagem	como na imagem, vista ampliada: «sed ex patribus: Abraham»; o texto votado não tinha os dois-pontos; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l357:1247:985	=?	imagem	como na imagem, vista ampliada: «quis te quaerit interficere ? Ei»; o texto votado perdeu o «?»; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l358:651:294	=?	imagem	como na imagem, vista ampliada: «interficere ? Ecce», sem ponto depois do «?»; o texto votado trazia «?.»; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l358:1101:2749	gerebat:	imagem	como na imagem, vista ampliada: «quam gerebat: secun-/dum»; o texto votado não tinha os dois-pontos; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l358:1694:1837	=nesciat?	imagem	como na imagem, vista ampliada: «non nesciat? Si», sem «!»; o OCR leu «nescia!?»; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l358:2567:2685	sequitur:	imagem	como na imagem, vista ampliada: «unde sequitur: Quaerebant»; o texto votado não tinha os dois-pontos; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l360:509:3322	eum.	imagem	como na imagem, vista ampliada: «credentes in eum. Quem dicit»; o texto votado trazia vírgula; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l361:651:3505	=sunt	imagem	como na imagem, vista ampliada: «allocutione sunt capti,», sem vírgula depois de «sunt»; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l399:971:1386	∅	imagem	como na imagem, vista ampliada: chamada «(1)» da nota dos editores («Al. artius, forte altius»), tirada como as outras notas; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l399:1082:2915	=pistici,	imagem	como na imagem, vista ampliada: «Vel pistici, idest», sem «?»; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l400:1018:2392	interficerent:	imagem	como na imagem, vista ampliada: «ut Lazarum interficerent: unde»; o texto votado não tinha os dois-pontos; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l400:2210:2437	∅	imagem	como na imagem, vista ampliada: «ramos palmarum etc.», sem ponto antes de «etc.»; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l401:2382:875	=(	imagem	como na imagem, vista ampliada: «( tract. 51 )», sem vírgula; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l398:1692:3235	multum	imagem	como na imagem, vista ampliada: «multum fructum affert.»; o texto votado trazia «multam»; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l398:2020:3230	=affert.	imagem	como na imagem, vista ampliada: «multum fructum affert. Qui», com ponto; o texto votado trazia vírgula; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l401:1734:2755	existenti:	imagem	como na imagem, vista ampliada: «Quasi priori existenti: audiverat»; o texto votado não tinha os dois-pontos; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l402:854:2119	cedit	imagem	como na imagem, vista ampliada: «qui non cedit ei noxia»; o OCR leu «eedit», e o texto votado trazia «caedit»; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l403:1283:335	terribilis:	imagem	como na imagem, vista ampliada: «hora ter-/ribilis: proponitur»; o texto votado não tinha os dois-pontos; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l403:2422:2380	=ausus	imagem	como na imagem, vista ampliada: «in Christum ausus est,», sem vírgula depois de «ausus»; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l399:789:781	=propter pharisaeos	imagem	como na imagem, vista ampliada: «sed propter pharisaeos non con-/fitebantur»; o OCR juntou «propter-pharisaeos», e o texto votado perdeu a segunda palavra; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l406:2459:301	=datum.	imagem	como na imagem, vista ampliada: «mandatum datum. quia», com ponto; o texto votado trazia vírgula; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l406:2643:301	=quia	imagem	como na imagem, vista ampliada: «datum. quia / non est a seipso», sem «?»; achado na revisão do ciclo 4 de João (tarefa 2-03)
+l355:2063:2307	27	imagem	Parma imprime «tract. 27»; a leitura é «28», o tratado das indicações vizinhas (Vivès também «xxvii»)
+l355:1835:266	occulto	imagem	Parma imprime «Non autem dixit. In occulto, ut ostendat»; a leitura é «In occulto, sed quasi in occulto, ut ostendat»: a nota 1 de Parma (p. 343) diz que Nicolai acrescenta, muito bem, «sed, quasi in occulto», palavras que talvez os tipógrafos tivessem omitido por descuido
+l399:787:2801	80	imagem	Parma imprime «tract. 80»; a leitura é «50», o tratado das indicações vizinhas (Vivès também «lxxx»)
+l403:2119:1060	7	imagem	Parma imprime «2 Corinth. 7»; a leitura é «5» («Deus erat in Christo, mundum reconcilians sibi», 2 Cor 5,19); Vivès também «vii»

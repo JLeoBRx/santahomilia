@@ -22,15 +22,31 @@ Cada lote depende da autorização do responsável.
 | 2 | jo03, jo02, jo09 | cerca de 20.300 | jo03: 9/1/2027 (6); jo02: 28/2 (3); jo09: 7/3 (1) | |
 | 3 | jo04, jo05 | cerca de 22.100 | jo04: 8/3 (1); jo05: 9/3 (3) | Quaresma, 4ª semana |
 | 4 | jo07, jo12 | cerca de 15.000 | jo07: 12/3 (3); jo12: 14/3 (5) | jo12 também no Domingo de Ramos (B) e na Semana Santa |
-| 5 | jo08, jo11 | cerca de 21.100 | jo08: 15/3 (4); jo11: 20/3 (1) | Quaresma, 5ª semana |
-| 6 | jo13, jo18, jo19 | cerca de 22.700 | jo13: 23/3 (3); jo18 e jo19: 26/3 (2 cada) | Semana Santa (a Paixão de Sexta-feira Santa é Jo 18–19) |
-| 7 | jo20, jo21, jo06 | cerca de 24.600 | jo20: 28/3 (7); jo21: 2/4 (3); jo06: 9/4 (12) | Páscoa e Tempo Pascal |
-| 8 | jo10, jo14, jo15 | cerca de 21.800 | jo10: 18/4 (3); jo14: 23/4 (5); jo15: 25/4 (7) | Tempo Pascal |
-| 9 | jo16, jo17 | cerca de 14.700 | jo16: 4/5 (6); jo17: 11/5 (3) | Tempo Pascal; último lote |
+| 5 | jo08, jo11, jo13, jo18 | cerca de 36.850 | jo08: 15/3 (4); jo11: 20/3 (1); jo13: 23/3 (3); jo18: 26/3 (2) | Quaresma, 5ª semana, e Semana Santa |
+| 6 | jo19, jo20, jo21, jo06 | cerca de 31.650 | jo19: 26/3 (2); jo20: 28/3 (7); jo21: 2/4 (3); jo06: 9/4 (12) | Sexta-feira Santa (a Paixão é Jo 18–19), Páscoa e Tempo Pascal |
+| 7 | jo10, jo14, jo15, jo16, jo17 | cerca de 36.500 | jo10: 18/4 (3); jo14: 23/4 (5); jo15: 25/4 (7); jo16: 4/5 (6); jo17: 11/5 (3) | Tempo Pascal; último lote |
 
-São cerca de 182.000 palavras latinas nos nove ciclos, mais as 3.700 do piloto
+São cerca de 182.000 palavras latinas nos sete ciclos, mais as 3.700 do piloto
 (jo00 e jo01, seções 1 a 4). O capítulo 1 é o maior de João; o ciclo 1 é só
 ele.
+
+**Plano refeito na revisão do ciclo 4 (29/12/2026).** Durante a revisão do
+ciclo 4, o responsável pediu rodadas maiores («Vmaos fazer rodadas com
+quantidade maiores para evitar eu ter que repassar muitas etapas»). Os ciclos 1
+a 4 ficam como foram feitos; os ciclos 5 a 9 do plano original passaram a três
+ciclos (5 a 7), na mesma ordem do calendário, com cerca de 32.000 a 37.000
+palavras latinas cada um, mais do dobro do ciclo 4. O tradutor traduz um
+capítulo por vez, como antes, e entrega o lote inteiro de uma vez. O plano
+original dos ciclos 5 a 9 (tarefa 2-02, 27/12/2026) fica registrado aqui:
+
+- ciclo 5: jo08 e jo11, cerca de 21.100 palavras (Quaresma, 5ª semana);
+- ciclo 6: jo13, jo18 e jo19, cerca de 22.700 (Semana Santa);
+- ciclo 7: jo20, jo21 e jo06, cerca de 24.600 (Páscoa e Tempo Pascal);
+- ciclo 8: jo10, jo14 e jo15, cerca de 21.800 (Tempo Pascal);
+- ciclo 9: jo16 e jo17, cerca de 14.700 (Tempo Pascal; último lote).
+
+As palavras do plano original contavam também as linhas `@` (cabeçalhos e
+indicações); as do plano novo, como pede o caderno, contam só o texto.
 
 ## Lições herdadas de Marcos (valem desde o ciclo 1)
 
@@ -110,30 +126,45 @@ Da revisão de jo04 e jo05 (29/12/2026; revisão completa abaixo):
 
 - Ligar cada termo ao seu verbo continua o erro mais frequente (lição do ciclo 2): «eum … sermonem» (a palavra que recebeu), «a Christo» com passivo (por Cristo), «vobis» como termo de comparação (do que vós), «docentem» (aquele que a ensinava), «factos» no plural (tornados capazes), «Quid … calumniae» (que calúnia), «actus est falso reus» («reum agere», acusar), «noxas dabit» (pagará a pena).
 - Os números das citações: quando o capítulo que Parma imprime não combina com o texto citado (Sl 82 por 83, Gn 59 por 49, «infra 19» por 8, 2Cor 6 por 5, «lib. 85 Quaest.» por 83), a tradução não copia o número em silêncio: pergunta em G, com o texto citado. O revisor confere na imagem e registra o erro de impressão (D5). Neste ciclo, dois desses números não foram perguntados.
-- A caixa segue o critério de Marcos: anjo, profeta, apóstolos, patriarca, evangelista e centurião com minúscula; com maiúscula, só «a Lei e os Profetas», «o Apóstolo» (Paulo) e os títulos de obra («Sobre a concórdia dos Evangelistas»). A maiúscula do latim («Angeli», «Prophetae») não decide. Foram 47 correções neste ciclo.
+- A caixa segue o critério de Marcos: anjo, profeta, apóstolos, patriarca, evangelista e centurião com minúscula; com maiúscula, só «a Lei e os Profetas», «o Apóstolo» (Paulo) e os títulos de obra («Harmonia dos evangelistas», na forma da tabela de Marcos; corrigido na revisão do ciclo 4: este exemplo dava «Sobre a concórdia dos Evangelistas», forma que a revisão do ciclo 3 deixou passar em jo04 e jo05 e que vai para o fecho da Etapa 2). A maiúscula do latim («Angeli», «Prophetae») não decide. Foram 47 correções neste ciclo.
 - Um termo fixado vale também no Evangelho, e o lema citado no comentário segue o Evangelho: «claritas» é «claridade», como em jo01, também em Jo 5,41, onde o Evangelho distingue «claritatem» de «gloriam» (R-jo05-79).
 - «Quoniam» que só abre uma fala citada não se traduz: os dois-pontos fazem o seu papel («replicar-lhe: Não te cremos»; «como dizes: Sei que é verdadeiro»).
 - Cada indicação com as tabelas, também as fórmulas de lugar: «circa med.» é «perto do meio», como «circa princ.» é «perto do início»; «a med.» é «a partir do meio»; «homil. ead.» é «mesma hom.», sem número, ainda que o número se saiba.
 - Sinais estranhos no latim de trabalho («?.», «!», «!;», o ponto antes de minúscula, um «?» solto) se perguntam sempre em G, com a chave: neste ciclo, oito deles eram do OCR e foram corrigidos no latim pela imagem; o «?.» de «saeculorum? (5).» é o ponto da chamada de nota tirada do texto.
 
+## Lições do ciclo 4 de João (valem desde o ciclo 5)
+
+Da revisão de jo07 e jo12 (29/12/2026; revisão completa abaixo):
+
+- Ligar cada termo ao seu verbo continua o erro mais frequente (lições dos ciclos 2 e 3): o sujeito do infinitivo («Constat autem plus amare hominem interiorem»: é o homem interior que ama mais), a interrogativa indireta como sujeito («quid sit ipse, nescitur»: não se sabe o que ele é), o ablativo absoluto («Bibito … liquore»: bebido este líquido; «rationali creatura administrante»: por ministério da criatura racional), «causa» com genitivo (por causa do exemplo), «prope … ut» (estar perto de), «non est» com infinitivo (não é possível), um particípio que rege dois membros («non ea tantum … sed omnia opera bona … faciens»), «eum … in quo» (aquele em quem) e um sujeito e um objeto trocados («Gloriam Christi crucem vocat»: chama glória à cruz). E uma negação faltou: «nisi … mortuum fuerit» é «se … não morrer».
+- Os números das indicações de Agostinho se conferem com as vizinhas: um tratado cobre uma passagem seguida de João, e um número que salta (27 entre os 28, 33 entre os 30, 80 entre os 50, 62 entre os 52) é erro de impressão; pergunta-se em G, como os capítulos bíblicos (lição do ciclo 3). Neste ciclo foram sete números errados (quatro tratados e Pr 3, Rm 2 e 2Cor 7) e só dois foram perguntados.
+- «Quia» que só abre uma fala citada também não se traduz, como «quoniam» (lição do ciclo 3): «diziam: É bom».
+- As chamadas das notas dos editores de Parma («1», «(2)») não são texto: não passam à tradução. Se o latim de trabalho as traz, pergunta-se em G (o revisor as tira do latim, D6).
+- Quando o trecho cita o lema com letra diferente da do Evangelho (sem «eis», «Dicit» no presente, «qui» por «quia»), a tradução segue o trecho; a regra de traduzir o lema citado como no Evangelho vale para o que é igual.
+- Palavras portuguesas que enganam: «dominicus» não é «dominical» (de domingo), mas «do Senhor» ou «senhorial»; «praeventa» não é «prevenida» (avisada); «commemorare» é «mencionar»; «unicus» é «único», não «Unigênito»; «semen David» é a descendência de Davi.
+- «supra N» e «infra N» são «acima em N» e «abaixo em N», a forma dos capítulos fechados, nunca «acima, N» nem «adiante, N» (sete correções neste ciclo).
+- Os sinais estranhos foram bem perguntados: das 24 leituras do latim corrigidas pela imagem neste ciclo, 22 estavam nas perguntas G (faltaram «revelavit sequitur» e «ausus, est»). Continue assim, com a chave quando a souber.
+
 ## Próxima tarefa
 
-**Ciclo 4 (jo07, jo12): autorizado pelo responsável em 29/12/2026.** O ciclo 3
-(jo04, jo05) foi entregue em 29/12/2026, revisto e fechado pelo revisor no
-mesmo dia (revisão abaixo) e aprovado pelo responsável: os dois capítulos
-estão em `portugues/`. O tradutor:
+**Ciclo 5 (jo08, jo11, jo13, jo18): aguarda a autorização do responsável.** O
+ciclo 4 (jo07, jo12) foi entregue em 29/12/2026, revisto e fechado pelo
+revisor no mesmo dia (revisão abaixo) e aguarda a avaliação do responsável: os
+dois capítulos estão em `portugues/`. O plano foi refeito em ciclos maiores
+(acima). Autorizado o ciclo 5, o tradutor:
 
-1. lê as lições acima, as de Marcos, as do piloto e as dos ciclos 1, 2 e 3, e a
-   revisão do ciclo 3 (abaixo), com as respostas às suas perguntas;
-2. traduz os capítulos na ordem do plano, jo07 e jo12, um por vez e completo,
-   cada um do zero: rascunho em `oficina/rascunhos/joNN.txt`, especificação em
-   `oficina/especificacoes/joNN.json` e seção `## joNN` no diário de trabalho,
-   com as partes A a H (`INSTRUCOES-TRADUTOR.md`, seções 5, 7, 8 e 11);
+1. lê as lições acima, as de Marcos, as do piloto e as dos ciclos 1 a 4, e a
+   revisão do ciclo 4 (abaixo), com as respostas às suas perguntas;
+2. traduz os capítulos na ordem do plano, jo08, jo11, jo13 e jo18, um por vez e
+   completo, cada um do zero: rascunho em `oficina/rascunhos/joNN.txt`,
+   especificação em `oficina/especificacoes/joNN.json` e seção `## joNN` no
+   diário de trabalho, com as partes A a H (`INSTRUCOES-TRADUTOR.md`, seções
+   5, 7, 8 e 11);
 3. faz commits intermediários `@parcial` a cada três ou quatro seções e, ao fim
    de cada capítulo, o commit do capítulo;
 4. entrega o lote com `medir-rascunho`, `verificar-espec` e `verificar-diario`
    em 0 e os testes em `fail 0`, com o commit «Catena João 2-03 (oficina):
-   lote jo07 e jo12 entregue para revisão (ciclo 4)», e para.
+   lote jo08, jo11, jo13 e jo18 entregue para revisão (ciclo 5)», e para.
 
 ## Revisões
 
@@ -451,3 +482,108 @@ estão em `portugues/`. O tradutor:
 - jo05-G-38: aceita.
 - jo05-G-39: corrigida: Parma imprime «nisi boni fuerimus, peristis (1)?» (vista na imagem), e a sua nota 1 traz a mesma leitura: «se nós não formos bons, vós perecestes?» (R-jo05-63).
 - jo05-G-40: corrigida: Parma imprime «Deus»; «audietis» é futuro: «Deus vos suscitará um profeta dentre os vossos irmãos: ouvi-lo-eis como a mim mesmo» (R-jo05-67).
+
+### Revisão do ciclo 4, jo07 e jo12 — 2026-12-29
+
+**Entrega.** O tradutor entregou o lote em 29/12/2026, com cinco commits parciais (fba562a, 9e968de, d6fbe9c, a4fc33e, 413b678), um commit por capítulo (7a1ea5f, 4c8e83e) e o commit de entrega (5e940d3), e parou como mandam as instruções. Só arquivos da oficina mudaram (os dois rascunhos, as duas especificações e o diário de trabalho).
+
+**Verificações.** Na entrega: `medir-rascunho` com 151 e 132 blocos, 0 erros e 1 aviso em cada capítulo, examinado na especificação; `verificar-espec` com 0 problemas; `verificar-diario` com 0 citações fora dos textos; testes: 923 aprovados, 0 reprovados. As especificações trazem 85 e 70 dúvidas e 17 e 11 erros de Parma; as perguntas G são 44 e 48.
+
+**Leitura.** Os dois capítulos lidos ao lado do latim, bloco a bloco, e as leituras duvidosas conferidas na imagem de Parma (archive.org, p. 341 a 350 e 386 a 394), ampliada. A tradução é completa e fiel na maior parte, e as perguntas G foram boas: das 24 leituras do latim corrigidas pela imagem, 22 estavam nelas. Os erros são, como nos ciclos anteriores, sobretudo de construção (sujeito e objeto trocados, um sujeito de infinitivo, ablativos absolutos, uma negação que faltou); depois, os números das indicações e das citações que Parma imprime errados e que não foram perguntados; a forma «acima, N» e «adiante, N» em lugar de «acima em N» e «abaixo em N»; e algumas palavras portuguesas que enganam («dominical», «prevenida», «comemorar»).
+
+**Veredito: APROVADO PARA FECHAMENTO**, com 73 correções aplicadas pelo revisor (`aplicar-revisao`: `R-jo07-01` a `R-jo07-36`, `R-jo12-01` a `R-jo12-37`) e as notas das dúvidas que citavam o latim antigo completadas na especificação. Os dois capítulos fechados pelo revisor: `portugues/jo07.txt` e `portugues/jo12.txt`, conferências em `revisao-traducao/` (0 erros; 2 e 3 avisos examinados: um de frases e um de palavra latina, já examinados pelo tradutor, e três de algarismos dos erros de impressão) e entradas no diário oficial (`DIARIO-DA-TRADUCAO.md`). Depois das correções, `verificar-diario` acusa 41 citações do diário de trabalho em cada capítulo que já não estão no texto: é o esperado. Antes de aplicar, as citações latinas dos motivos foram conferidas com o latim de trabalho: catorze, todas de jo12, estavam de memória e foram corrigidas, e duas correções anotadas caíram, porque a tradução já estava certa (jo12, seção 4, trecho 12, «Ad aliud enim instat vox Patris», e seção 5, trecho 6, «Hic dicit tempus totum praesentis vitae»). Outras três correções anotadas na leitura caíram ao conferir com a tabela D5: a tradução já seguia a leitura certa (jo07, seção 7, trecho 18, «clarificatio»; jo12, seção 1, trecho 20, «quidem»; jo12, seção 3, trecho 13, «Si quis mihi ministrat»).
+
+**Correções do latim de trabalho (regra D6) e erros de Parma novos (D5).** 35 decisões de leitura em `revisao/decisoes.tsv`, cada uma vista na imagem ampliada e listada no diário oficial com a página. Leituras do OCR e sinais que Parma não imprime: «Seducit?», «interficere?.», «nesciat!?», «pistici?,», «palmarum. etc.», «(, tract.», «multam … affert,», «caedit», «ausus,», «sunt,», «Alii.», «datum, quia?»; sinais que o texto votado perdeu: os dois-pontos de «revelavit», «patribus», «gerebat», «sequitur», «interficerent», «existenti» e «terribilis», o «?» de «interficere ? Ei», o ponto de «eum. Quem»; uma palavra perdida: «propter pharisaeos», que o OCR juntou numa só; e as chamadas de nota dos editores «1» e «(2)», tiradas do texto como as outras (a decisão anterior da chave de «(2)» a mantinha, e a nota da nova o diz). Oito erros de impressão novos entraram na tabela D5 (agora 227 linhas): os tratados «27» (28), «33» (30), «80» (50) e «62» (52); «Prov. 3» (5), «Roman. 2» (1) e «2 Corinth. 7» (5); e uma omissão que a própria Parma reconhece: em jo07, seção 2, trecho 3, Parma imprime «Non autem dixit. In occulto, ut ostendat», e a sua nota 1 da p. 343 diz que Nicolai acrescenta, muito bem, «sed, quasi in occulto», palavras que talvez os tipógrafos tivessem omitido por descuido; a tradução segue a leitura completa (R-jo07-06). Cinco dessas chaves já tinham decisão de leitura, e a nota antiga ficou na nova. Os testes da tabela foram ajustados (227 linhas; 10 omissões e repetições). O latim foi gerado de novo (`colacao_joao.py gerar`: 10.770 decisões, 0 dúvidas pendentes).
+
+**O que se conferiu e fica.** Os sinais e formas de Parma que a tradução segue sem mudar o latim estão listados no diário oficial, em cada capítulo, sob «O que fica como Parma imprime». Duas limitações: em jo12, seção 1, trecho 7, a indicação «cap. 89» do livro 2 da Harmonia dos evangelistas fica como Parma imprime, embora o livro 2 tenha 80 capítulos e o trecho seguinte de Agostinho, sobre a mesma unção, traga «cap. 79»: o número certo não foi confirmado; e em jo07, seção 6, trecho 17, «seipsos; Quis» não foi conferido na imagem (o recorte saiu cortado) e fica como está.
+
+**Para o fecho da Etapa 2.** Um deslize da revisão do ciclo 3: jo04 (seção da linha 491) e jo05 (linhas 12 e 119) trazem «Sobre a concórdia dos Evangelistas», e a tabela de Marcos dá «Harmonia dos evangelistas» para «de cons. Evang.», como em jo00, jo01, jo02 e jo12. Fica para o fecho, com as outras uniformizações, porque toca capítulos já aprovados; o exemplo da lição do ciclo 3, que dava a forma errada, foi corrigido acima.
+
+**Plano.** A pedido do responsável, os ciclos 5 a 9 passaram a três ciclos maiores (5 a 7); o plano original fica registrado no «Plano dos lotes».
+
+**Tabelas de João.** As formas de indicação deste ciclo foram postas na tabela de `TRADUCAO.md` («tract. ut supra», «tract. cit.», «in Prologo Genes.»), e os termos fixados, no glossário (clarificar e clarificação; escenopégia; ministro e ministros; «quia» que abre fala; descendência; «dominicus»).
+
+**Perguntas do tradutor (G).**
+
+- jo07-G-01: aceita: «escenopégia» (o trecho 6 explica a palavra); entra no glossário.
+- jo07-G-02: aceita: Parma imprime «in eum Dicit», sem sinal (vista na imagem); o ponto do português fica.
+- jo07-G-03: aceita: Parma e Vivès imprimem assim, sem o termo grego; a tradução fica.
+- jo07-G-04: aceita.
+- jo07-G-05: aceita: Parma imprime o ponto e vírgula (vista na imagem).
+- jo07-G-06: aceita: Parma imprime «in occulto Judaei», sem sinal (vista na imagem); o ponto do português fica. No trecho 3 da mesma seção há uma omissão de Parma, que a sua nota reconhece: «Em oculto, mas: Como que em oculto» (D5; R-jo07-06).
+- jo07-G-07: aceita.
+- jo07-G-08: corrigida no latim: Parma imprime «Seducit turbas:», sem «?» (vista na imagem; D6) (R-jo07-08).
+- jo07-G-09: corrigida: a ordem: «da multidão, a saber, aquela pela qual se dizia que ele era bom» (R-jo07-07).
+- jo07-G-10: aceita: depois de «medium» a imagem mostra um ponto alto, duvidoso, que fica no latim; a vírgula do português fica. «traditione» já está na tabela D5 («tardatione»), e a tradução lê «tardança».
+- jo07-G-11: aceita.
+- jo07-G-12: corrigida: «causa» com genitivo: «era por causa do exemplo; isto, por causa do poder» (R-jo07-09).
+- jo07-G-13: aceita: Parma imprime «quaestio Quae», sem sinal (vista na imagem); o ponto do português fica.
+- jo07-G-14 e 15: aceitas.
+- jo07-G-16: aceita: Parma imprime «interficere ? Ei» (vista na imagem); o «?» que o texto votado tinha perdido foi reposto no latim (D6), e o acréscimo do tradutor está certo.
+- jo07-G-17: aceita.
+- jo07-G-18: aceita: Parma imprime «patribus: Abraham» (vista na imagem; os dois-pontos foram repostos no latim, D6); o ponto do português fica.
+- jo07-G-19: aceita.
+- jo07-G-20: corrigida no latim: Parma imprime «interficere ? Ecce», sem ponto (vista na imagem; D6) (R-jo07-14).
+- jo07-G-21: aceita.
+- jo07-G-22: aceita: Parma imprime «unde sequitur. Clamabat», com ponto (vista na imagem), e «gerebat: secundum», com os dois-pontos que o texto votado tinha perdido (D6); a pontuação do português fica.
+- jo07-G-23: aceita.
+- jo07-G-24: aceita: Parma imprime «esse Ubique», sem sinal (vista na imagem).
+- jo07-G-25: «eum. idcirco»: Parma imprime o ponto (vista na imagem), que fica no latim; a tradução não o passa. «nesciat!?»: corrigida no latim: Parma imprime «non nesciat?» (vista na imagem; D6) (R-jo07-18).
+- jo07-G-26: corrigida no latim: Parma imprime «sequitur: Quaerebant» (vista na imagem; D6); a tradução já tinha os dois-pontos.
+- jo07-G-27: aceita: «ministros»; entra no glossário.
+- jo07-G-28: aceita: Parma imprime «in eum Turba», sem sinal (vista na imagem).
+- jo07-G-29: corrigida: a alternativa: «Disse que ia para lá, de onde nunca se afastou» (R-jo07-21).
+- jo07-G-30: aceita.
+- jo07-G-31: corrigida: «Para onde eu vou, a respeito do seio do Pai» (R-jo07-23).
+- jo07-G-32: corrigida: «fazer uma pausa» (R-jo07-25); o «:» do fim do bloco fica.
+- jo07-G-33: a indicação: aceita, entra na tabela. O número: erro de impressão (D5), vista na imagem: «Pr 5» (R-jo07-26). Quando o número não combina com o texto citado, a tradução põe a pergunta e espera; não copia o número.
+- jo07-G-34: corrigida: a alternativa: «Bebido, porém, este líquido, revive a consciência purificada, e, sorvendo, terá uma fonte» (R-jo07-27).
+- jo07-G-35: corrigida no latim: Parma imprime «in eum. Quem» (vista na imagem; D6), no trecho 12; o ponto do português fica.
+- jo07-G-36: aceita: clarificar e clarificação, como claridade; «glorificare» é «glorificar»; entra no glossário.
+- jo07-G-37: corrigida: a alternativa: «Chama glória de Cristo à cruz» (R-jo07-28).
+- jo07-G-38: aceita.
+- jo07-G-39: corrigida no latim: Parma imprime «Alii, scilicet» (vista na imagem; D6); «populus» já pela tabela D5.
+- jo07-G-40: corrigida: a alternativa: «a beber espiritualmente aquela sede» (R-jo07-31).
+- jo07-G-41: aceita.
+- jo07-G-42: Parma imprime «sunt capti,», sem vírgula depois de «sunt» (vista na imagem; D6); as outras vírgulas são de Parma e ficam no latim; a tradução sem elas fica.
+- jo07-G-43: aceita: Parma imprime «ut non videant» (vista na imagem), e fica; a tradução segue o latim. A indicação do trecho 17 passa a «abaixo em 9» (R-jo07-34).
+- jo07-G-44: aceita: a indicação dentro do texto fica no lugar e à letra.
+- jo12-G-01: aceita.
+- jo12-G-02: corrigida: o «1» é a chamada da nota dos editores; sai do latim (D6) e da tradução (R-jo12-03).
+- jo12-G-03: aceita.
+- jo12-G-04: corrigida no latim: Parma imprime «Vel pistici, idest», sem «?» (vista na imagem; D6) (R-jo12-05).
+- jo12-G-05 e 06: aceitas.
+- jo12-G-07: aceita a ligação; «praeventa» passa a «antecipada» (R-jo12-08).
+- jo12-G-08: aceita.
+- jo12-G-09: Parma imprime «interficerent: unde» (vista na imagem; D6); o ponto e vírgula do português fica.
+- jo12-G-10: corrigida: erro de impressão (D5), vista na imagem: «Rm 1» (R-jo12-10).
+- jo12-G-11: corrigida no latim: Parma imprime «palmarum etc.», sem ponto (vista na imagem; D6) (R-jo12-11).
+- jo12-G-12: corrigida: como em Marcos: «É, porém, composta de uma palavra corrompida e de outra íntegra» (R-jo12-12).
+- jo12-G-13: corrigida: o «(2)» é a chamada da nota dos editores; sai do latim (D6) e da tradução (R-jo12-16).
+- jo12-G-14: corrigida no latim: Parma imprime «( tract. 51 )», sem vírgula (vista na imagem; D6); a tradução já estava certa.
+- jo12-G-15: aceita.
+- jo12-G-16: corrigida no latim: Parma imprime «multum fructum affert. Qui» (vista na imagem; D6) (R-jo12-17).
+- jo12-G-17: aceita.
+- jo12-G-18: Parma imprime «existenti: audiverat» (vista na imagem; D6); a tradução fica.
+- jo12-G-19: aceita.
+- jo12-G-20: corrigida no latim: Parma imprime «cedit» (vista na imagem; D6); a tradução já lia «cede».
+- jo12-G-21: corrigida: a alternativa: «Mas vê que não te sobrevenha o querer matar-te a ti mesmo» (R-jo12-22). O ponto de «tibi.» não foi conferido na imagem; fica no latim, e a tradução não o passa.
+- jo12-G-22: corrigida: «e acerca do seguimento pelas obras» (R-jo12-23).
+- jo12-G-23 a 25: aceitas.
+- jo12-G-26: Parma imprime «terribilis: proponitur» (vista na imagem; D6); a tradução fica.
+- jo12-G-27: aceita.
+- jo12-G-28: «scilicet.»: Parma imprime o ponto (vista na imagem); a vírgula do português fica. «Quia» é causal: «Porque o diabo é lançado fora» (R-jo12-28). E «2Cor 5», erro de impressão (D5) (R-jo12-29).
+- jo12-G-29: aceita: Parma imprime «dicat. Qualiter» (vista na imagem); os dois-pontos do português ficam.
+- jo12-G-30 a 33: aceitas.
+- jo12-G-34: aceitas as duas formas; entram na tabela.
+- jo12-G-35 a 37: aceitas.
+- jo12-G-38: aceita: Parma imprime «sanem eos Haec», sem sinal (vista na imagem).
+- jo12-G-39: corrigida no latim: Parma imprime «propter pharisaeos» (vista na imagem; D6): «mas por causa dos fariseus não confessavam» (R-jo12-32). Faltou a palavra no latim de trabalho; a pergunta estava certa.
+- jo12-G-40: aceita: Parma imprime esta ordem (vista na imagem), como Vivès.
+- jo12-G-41: aceita.
+- jo12-G-42: aceita: Parma imprime «eorum. voluntatem» (vista na imagem); a tradução não passa o ponto.
+- jo12-G-43: aceita: «Deum» é a leitura do comentador, em Parma e em Vivès, e fica.
+- jo12-G-44 e 45: aceitas.
+- jo12-G-46: aceita: Parma imprime «nomine Lucem», sem sinal (vista na imagem).
+- jo12-G-47: aceita: Parma imprime «Filius. quia» (vista na imagem); a vírgula do português fica.
+- jo12-G-48: corrigida no latim: Parma imprime «datum. quia», sem «?» (vista na imagem; D6) (R-jo12-37).

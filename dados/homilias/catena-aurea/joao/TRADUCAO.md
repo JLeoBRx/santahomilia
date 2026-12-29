@@ -198,6 +198,9 @@ ponto final, salvo o de abreviatura; nada se omite e nada se acrescenta). João 
 | in sermone contra Arianos (cap. N) | Contra o sermão dos arianos (cap. N), a forma de «contra ser. Arian.» (ciclo 3) |
 | ad Seleucianum (epist. N) | a Seleuciano (carta N) (ciclo 3) |
 | homil. N in Evang. | hom. N sobre os Evangelhos (ciclo 3) |
+| tract. ut supra | tratado, como acima (jo12-G-34) |
+| tract. cit. | tratado citado, como «hom. cit.» → «hom. citada» (jo12-G-34) |
+| in Prologo Genes. | no Prólogo do Gênesis (jo07-G-33) |
 
 Uma forma de João que não esteja aqui nem em Marcos: o tradutor a fixa no primeiro lugar
 em que aparece, pelas regras acima, e a registra no diário; o revisor a confirma e a põe
@@ -263,6 +266,13 @@ O glossário de Marcos vale. Termos de João fixados no piloto e confirmados pel
 | regulus | oficial régio (ciclo 3) |
 | Angelus, Propheta, Apostoli, Patriarcha, Evangelista, Centurio | anjo, profeta, apóstolos, patriarca, evangelista, centurião, com minúscula (critério de Marcos), qualquer que seja a caixa do latim; com maiúscula só «a Lei e os Profetas», «o Apóstolo» (Paulo) e os títulos de obra (R-jo04-48 a 83, R-jo05-68 a 78) |
 | quoniam (abre uma fala citada) | não se traduz: os dois-pontos fazem o seu papel («replicar-lhe: Não te cremos», R-jo05-53) |
+| quia (abre uma fala citada) | não se traduz, como «quoniam»: «Quidam enim dicebant, quia bonus est» → «uns, com efeito, diziam: É bom» (R-jo07-02 e 03) |
+| clarificare, clarificatio | clarificar, clarificação, como «claritas» → «claridade»; «glorificare», «glorificatus» → «glorificar», «glorificado», onde o latim traz esta palavra (jo07-G-36; jo12-G-15 e G-24) |
+| scenopegia | escenopégia (jo07-G-01) |
+| minister, ministri | ministro, ministros (jo07-G-27; jo12-G-17) |
+| semen David | descendência: «ex semine David» → «da descendência de Davi» (R-jo07-29 a 32); onde o comentário joga com a semente e o filho (Orígenes sobre Jo 8,37-39: «semen Abrahae», «seminalibus rationibus», «filius»), a escolha se pergunta em G |
+| dominicus, dominica (coena), dominicum | do Senhor, senhorial; não «dominical», que em português de hoje é do domingo (R-jo12-09 e 14) |
+| unicus (oposto a adoptatus) | único; «Unigênito» é só para «unigenitus» (R-jo12-25) |
 
 Termos próprios de João que o piloto ainda não encontrou (por exemplo Paraclitus,
 clarificare e claritas, manere e mansio): o tradutor os fixa no primeiro capítulo em que

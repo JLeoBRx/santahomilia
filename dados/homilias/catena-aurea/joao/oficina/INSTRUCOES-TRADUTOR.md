@@ -76,8 +76,9 @@ seções 5 a 27 foram o ciclo 1 (tarefa 2-03), revisto e fechado pelo revisor em
 29/12/2026 e aprovado pelo responsável no mesmo dia. O capítulo inteiro está em
 `portugues/jo01.txt`. Não o altere. Também estão fechados jo03, jo02 e jo09
 (ciclo 2, revisto e fechado pelo revisor e aprovado pelo responsável em
-29/12/2026) e jo04 e jo05 (ciclo 3, revisto e fechado pelo revisor e aprovado
-pelo responsável em 29/12/2026), em `portugues/`: não os altere.
+29/12/2026), jo04 e jo05 (ciclo 3, revisto e fechado pelo revisor e aprovado
+pelo responsável em 29/12/2026) e jo07 e jo12 (ciclo 4, revisto e fechado pelo
+revisor em 29/12/2026), em `portugues/`: não os altere.
 
 ## 3. Regras que não se quebram
 
@@ -132,7 +133,8 @@ Leia por inteiro, nesta ordem:
    João, o glossário de João e a nota de tradução de Jo 1,1-2.
 3. `DIARIO-DA-TRADUCAO.md` (de João): as «Escolhas gerais» e as entradas do
    piloto (jo00 e jo01, seções 1 a 4), a do ciclo 1 (jo01, seções 5 a 27), as
-   do ciclo 2 (jo03, jo02, jo09) e as do ciclo 3 (jo04, jo05). São o modelo de
+   do ciclo 2 (jo03, jo02, jo09), as do ciclo 3 (jo04, jo05) e as do ciclo 4
+   (jo07, jo12). São o modelo de
    profundidade e de tom. E
    as «Escolhas gerais» de `../marcos/DIARIO-DA-TRADUCAO.md`.
 4. `portugues/jo00.txt` ao lado de `latim/jo00.txt`, e `portugues/jo01.txt` ao
@@ -458,7 +460,10 @@ omitida, trecho inteiro mal entendido). Nesse caso:
 O responsável autoriza lotes de capítulos (o plano está em
 `oficina/revisao.md`; por decisão do responsável, os capítulos vão na ordem do
 calendário, a partir do Natal de 2026). Você traduz os capítulos do lote
-seguidos, e o revisor revisa o lote de uma vez.
+seguidos, e o revisor revisa o lote de uma vez. Desde o ciclo 5, a pedido do
+responsável, os lotes são maiores (quatro ou cinco capítulos, de 32.000 a
+37.000 palavras latinas): o método não muda, e os commits `@parcial` a cada
+três ou quatro seções são o ponto de retomada se o trabalho for interrompido.
 
 1. **Ordem.** Primeiro, leia em `oficina/revisao.md` as lições da revisão do
    lote anterior; elas valem para todo o lote. Depois, a devolução pendente, se

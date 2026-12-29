@@ -184,7 +184,7 @@ describe('Catena Aurea, João, Etapa 1: tabela conferida e erros de Parma (1-04)
     const erros = fs.readFileSync(path.join(C, 'joao/revisao/erros-de-parma.tsv'), 'utf8').split('\n').filter((l) => l);
     assert.equal(erros[0], 'chave\tcapitulo\tpagina\tgrau\tparma\ta_traducao_le\tcontexto\tnota_da_decisao\tobservacao');
     const linhas = erros.slice(1).map((l) => l.split('\t'));
-    assert.equal(linhas.length, 219);
+    assert.equal(linhas.length, 227);
     const dec = new Map(fs.readFileSync(path.join(C, 'joao/revisao/decisoes.tsv'), 'utf8').split('\n')
       .filter((l) => l && !l.startsWith('#')).slice(1).map((l) => l.split('\t')).map((c) => [c[0], c[3]]));
     const so = (t) => t.replace(/\s+/g, ' ');
@@ -200,7 +200,7 @@ describe('Catena Aurea, João, Etapa 1: tabela conferida e erros de Parma (1-04)
     const fora = [...dec].filter(([k, n]) => /a leitura é/.test(n || '') && !linhas.some((c) => c[0] === k)).map(([k]) => k).sort();
     assert.deepEqual(fora, ['l402:782:3485', 'l405:203:3731', 'l447:1267:822']);
     // as omissões e repetições de Parma, com a leitura escrita à mão
-    assert.equal(linhas.filter((c) => /^(omissão|repetição)/.test(c[8])).length, 9);
+    assert.equal(linhas.filter((c) => /^(omissão|repetição)/.test(c[8])).length, 10);
   });
 
   test('a conferência com o Corpus Thomisticum fica no projeto só como programa: as páginas e a saída ficam fora (D8)', () => {
@@ -597,7 +597,7 @@ describe('Catena Aurea, João, Etapa 2 (tradução)', { skip: !fs.existsSync(pat
     assert.ok(!/\bmc\d\d\b/.test(I.replace(/mc02/g, '')), 'código de Marcos nas instruções de João');
     // o plano: cada capítulo de João (jo01 a jo21) num só ciclo, e as palavras de cada ciclo conferem com o latim
     const plano = fs.readFileSync(path.join(J, 'oficina', 'revisao.md'), 'utf8').split('\n').filter((l) => /^\| \d+ \|/.test(l));
-    assert.equal(plano.length, 9);
+    assert.equal(plano.length, 7);
     const palavras = (t) => t.split('\n').filter((l) => !l.startsWith('@')).join(' ').split(/\s+/).filter(Boolean).length;
     const vistos = [];
     for (const l of plano) {
