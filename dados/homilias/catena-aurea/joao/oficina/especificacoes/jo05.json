@@ -1,0 +1,240 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 trecho 4",
+   "latim": "Sic enim et in baptizatis non simpliciter aqua operatur; sed cum Spiritus sancti acceperit gratiam, tunc omnia solvit peccata.",
+   "traducao": "Assim também nos batizados a água não opera simplesmente; mas quando receber a graça do Espírito Santo, então desfaz todos os pecados.",
+   "nota": "«cum acceperit» → «quando receber» (sujeito: o batizado)."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "latim": "fecit quod videri poterat, ut sanaretur unde videri non poterat",
+   "traducao": "fez o que podia ser visto, para que fosse sarada naquilo em que não podia ser visto",
+   "nota": "«unde» → «naquilo em que» (a alma sarada pelo que não se vê); perguntado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "Matth. 9: «Creditis quia possum hoc facere?»",
+   "traducao": "Mt 9: “Credes que posso fazer isto?”",
+   "nota": "«Creditis» (plural, «vós credes») → «Credes»; precedente: nenhum."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "Hunc cum vidisset Jesus Jacentem, et cognovisset quia multum jam tempus haberet",
+   "traducao": "Quando Jesus o viu jazendo, e conheceu que já tinha muito tempo",
+   "nota": "«Jacentem» com maiúscula no latim; traduzi «jazendo» em minúscula."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "opinabatur autem fortasse utilem sibi fore Christum ad mittendum eum in aquam",
+   "traducao": "julgava, porém, talvez que Cristo lhe seria útil para lançá-lo na água",
+   "nota": "«fortasse» com indicativo/infinitivo → «talvez»; sem subjuntivo possível depois de «julgava... que»; mantive o indicativo do condicional."
+  },
+  {
+   "bloco": "secao 1 trecho 13",
+   "latim": "Si quidem mediocri corde et humano ingenio consideremus hoc miraculum facientem",
+   "traducao": "Se, com efeito, considerarmos com coração medíocre e engenho humano o que faz este milagre",
+   "nota": "«Si quidem» → «Se, com efeito»; «hoc miraculum facientem» é acusativo ligado a «consideremus» e «facientem» (o que faz o milagre); li «o que faz este milagre»; perguntado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 13",
+   "latim": "Quid ergo intelligendum est, nisi quia potestas illa et bonitas magis agebat quid animae in factis ejus pro salute sempiterna intelligerent, quam quid pro temporali salute corpora mererentur?",
+   "traducao": "Que se deve, pois, entender, senão que aquele poder e bondade agiam mais para que as almas entendessem nos seus feitos o que importa à salvação sempiterna, do que para que os corpos merecessem a salvação temporal?",
+   "nota": "«quid intelligerent ... quam quid mererentur» → «o que ... do que ...» com fim."
+  },
+  {
+   "bloco": "secao 1 trecho 14",
+   "latim": "secundum illud Psalmi 94: «Nos populus tuus, et oves gregis tui.»",
+   "traducao": "segundo aquilo do Sl 94: “Nós somos o teu povo, e as ovelhas do teu rebanho.”",
+   "nota": "«Psalmi 94» → «Sl 94»; o latim traz «Nos populus tuus» sem verbo; o português pede «somos»; registrei em G."
+  },
+  {
+   "bloco": "secao 1 trecho 17",
+   "latim": "«si enim cognovissent, nunquam gloriae Dominum crucifixissent:» 1 Corinth. 2.",
+   "traducao": "“se, com efeito, tivessem conhecido, jamais teriam crucificado o Senhor da glória:” 1Cor 2.",
+   "nota": "Aspas e dois-pontos mantidos; referência brasileira; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 1 trecho 18",
+   "latim": "Quid enim est dicere, Surge et ambula, nisi a torpore et ignavia, in quibus prius jacebas, erigere, et in bonis operibus proficere stude?",
+   "traducao": "Que é, com efeito, dizer, Levanta-te e anda, senão esforça-te por te erguer do torpor e da indolência em que antes jazias, e por progredir nas boas obras?",
+   "nota": "«stude» (imperativo) com «erigere» e «proficere» → «esforça-te por te erguer ... e por progredir»."
+  },
+  {
+   "bloco": "secao 2 trecho 1",
+   "latim": "Postea invenit cum Jesus in templo.",
+   "traducao": "Depois, Jesus encontrou-o no templo.",
+   "nota": "«cum» → «eum» (tabela D5, l328:2428:599): «encontrou-o»."
+  },
+  {
+   "bloco": "secao 2 trecho 2",
+   "latim": "Dominus quidem Jesus et in turba eum videbat, et in templo.",
+   "traducao": "O Senhor Jesus, com efeito, via-o também na multidão, e no templo.",
+   "nota": "«et ... et» → «também ... e»."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "latim": "ut nosipsos templum Dei studeamus facere, quos Deus invisere et in quibus manere dignetur",
+   "traducao": "para que nos esforcemos por tornar-nos nós mesmos templo de Deus, a quem Deus se digne visitar e nos quais se digne morar",
+   "nota": "«quos ... et in quibus» → «a quem ... e nos quais» (os mesmos antecedentes: «nós»); concordância: «a quem Deus ... visitar» (ligado a «nosipsos»)."
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "latim": "quia enim saepius animam in nobis aegrotantem insensibiliter habemus, corpus autem, et si parvam susceperit laesionem, omne facimus studium, ut ab infirmitate liberemur",
+   "traducao": "porque, como muitas vezes temos a alma enferma em nós insensivelmente, o corpo, porém, ainda que receba pequena lesão, fazemos todo esforço para ser livrados da enfermidade",
+   "nota": "«ut liberemur» → «para ser livrados» (sujeito «nós»; o infinitivo pessoal «sermos livrados» soaria pesado)."
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "latim": "secundo vero quod verus est gehennae sermo; tertio quod longum est et infinitum supplicium",
+   "traducao": "segundo, porém, que é verdadeira a palavra da geena; terceiro, que é longo e infinito o suplício",
+   "nota": "«sermo» → «palavra» (discurso); «gehennae» → «da geena»."
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "latim": "qui enim neque supplicio factus est melior, ut insensibilis de reliquo et contemptor, ad majus ducetur tormentum",
+   "traducao": "quem, com efeito, nem pelo suplício se fez melhor, insensível quanto ao mais e desprezador, será levado a maior tormento",
+   "nota": "«ut» comparativo/modal → «insensível»."
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "latim": "Neque enim sicut structuram aedium cum fabricaverit quis abscedit, atque illo cessante stat opus ejus; ita mundus vix ictu oculi stare potest",
+   "traducao": "Pois, assim como quando alguém constrói a estrutura de casas se afasta, e, cessando ele, a obra permanece de pé; assim o mundo não pode ficar de pé quase nem num piscar de olhos",
+   "nota": "«vix ictu oculi» → «quase nem num piscar de olhos»; construção comparativa."
+  },
+  {
+   "bloco": "secao 2 trecho 13",
+   "latim": "«Pater noster qui es in caelis:» Matth. 6.",
+   "traducao": "“Pai nosso, que estás nos céus:” Mt 6.",
+   "nota": "Aspas e dois-pontos mantidos; referência brasileira."
+  },
+  {
+   "bloco": "secao 2 trecho 13",
+   "latim": "Isai. 63: «Cum tu sis pater noster.»",
+   "traducao": "Is 63: “Sendo tu nosso pai.”",
+   "nota": "«Cum tu sis» → «Sendo tu»; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 2 trecho 17",
+   "latim": "dicunt quod Christus non fecit se aequalem Deo, sed Judaei hoc suspicabantur; sed ad hoc per ea quae supra dicta sunt superveniamus",
+   "traducao": "dizem que Cristo não se fez igual a Deus, mas que os judeus o suspeitavam; mas a isto cheguemos por aquilo que foi dito acima",
+   "nota": "«superveniamus» → «cheguemos»."
+  },
+  {
+   "bloco": "secao 3 trecho 1",
+   "latim": "significans tamen hoc quod ipse ageret, Patris opus esse intelligendum, quia ipse in se operaretur operante",
+   "traducao": "significando, contudo, que o que ele mesmo fazia devia ser entendido como obra do Pai, porque ele mesmo operava em si, operando o Pai",
+   "nota": "«operaretur operante» → «operava em si, operando o Pai» (ablativo absoluto)."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "latim": "Ita sum aequalis, ut ille me genuerit, non ut ille a me, sed ego ab illo sim.",
+   "traducao": "Sou igual de modo que ele me gerou, não que ele seja por mim, mas eu seja por ele.",
+   "nota": "«ut ... genuerit» consecutivo → «de modo que me gerou»; «ut ille a me ... sim» → «que ele seja por mim, mas eu seja por ele»."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "latim": "Ut autem maneret salutaris in Patre et Filio confessionis nostrae ordo, naturam nativitatis ostendit, quae potestatem efficiendi non per incrementa indultarum ad unumquodque opus virium sumeret",
+   "traducao": "Para que, porém, permanecesse salutar, no Pai e no Filho, a ordem da nossa confissão, mostrou a natureza do nascimento, que o poder de realizar não receberia por incrementos de forças concedidas a cada obra",
+   "nota": "«quae ... sumeret» relativo com subjuntivo → «que ... não receberia»; «virium» → «de forças»."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "latim": "Quis autem vel delirus ista sentiat?",
+   "traducao": "Quem, porém, nem sequer delirando, sentiria isto?",
+   "nota": "«vel delirus» → «nem sequer delirando»."
+  },
+  {
+   "bloco": "secao 3 trecho 7",
+   "latim": "Mundum Pater, mundum Filius, mundum Spiritus sanctus, Si unus Deus Pater et Filius et Spiritus sanctus, unus mundus factus a Patre per Filium in Spiritu sancto.",
+   "traducao": "O mundo o Pai, o mundo o Filho, o mundo o Espírito Santo, se um só Deus é o Pai e o Filho e o Espírito Santo, um só mundo foi feito pelo Pai por meio do Filho no Espírito Santo.",
+   "nota": "Parma põe «Si» maiúsculo depois de vírgula; traduzi «se»; «unus Deus» → «um só Deus»."
+  },
+  {
+   "bloco": "secao 3 trecho 8",
+   "latim": "quia sub una hac significatione testantur et similiter facta nativitatem, et eadem facta naturam",
+   "traducao": "porque, sob esta única significação, testemunham tanto as coisas semelhantemente feitas o nascimento, como as mesmas coisas feitas a natureza",
+   "nota": "«similiter facta» e «eadem facta» → «as coisas semelhantemente feitas» e «as mesmas coisas feitas»."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "latim": "nihil alienum ab eo facere potest. ideo autem non dicit quoniam nihil contrarium facit",
+   "traducao": "nada alheio a ele pode fazer, por isso, porém, não diz que nada contrário faz",
+   "nota": "«potest.» → «potest,» (tabela D5, l330:2626:3495): o ponto vira vírgula."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "latim": "ut hinc ostendat indissimilitudinem et certitudinem parilitatis",
+   "traducao": "para daí mostrar a indissemelhança e a certeza da paridade",
+   "nota": "«indissimilitudinem» → «indissemelhança» (forma sem precedente); «parilitatis» → «paridade»."
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "latim": "Hoc autem quia non potest, non deficienter non potest, sed potenter.",
+   "traducao": "Isto, porém, porque não pode, não pode não por fraqueza, mas por poder.",
+   "nota": "«deficienter» → «por fraqueza»; «potenter» → «por poder»."
+  },
+  {
+   "bloco": "secao 3 trecho 11",
+   "latim": "ut hoc quod dicit similiter, maneat; vides qualiter intelligentia est excelsa, humilitatis autem verba",
+   "traducao": "para que isto que diz, semelhantemente, permaneça; vês como a inteligência é excelsa, as palavras, porém, de humildade",
+   "nota": "«intelligentia» → «inteligência»; «humilitatis verba» → «palavras de humildade»."
+  },
+  {
+   "bloco": "secao 3 trecho 11",
+   "latim": "parum per verba remisit",
+   "traducao": "suavizou um pouco pelas palavras",
+   "nota": "«remisit» → «suavizou»."
+  },
+  {
+   "bloco": "secao 3 trecho 12",
+   "latim": "Pater quae demonstrat Filio, non accepit extrinsecus: intus totum agitur",
+   "traducao": "O que o Pai mostra ao Filho, não recebeu de fora: tudo se faz dentro",
+   "nota": "«Pater quae demonstrat» → «O que o Pai mostra»."
+  },
+  {
+   "bloco": "secao 3 trecho 12",
+   "latim": "et eam Pater demonstrando fecit, quia per Filium videntem fecit",
+   "traducao": "e o Pai fê-la, mostrando, porque por meio do Filho que vê a fez",
+   "nota": "«eam» sem antecedente claro (talvez «creaturam»); traduzi «fê-la»; perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 15",
+   "latim": "Demonstrata enim potius opera Patris esse ait Domino, quam ad operationem eorum naturam virtutis adjectam",
+   "traducao": "Disse, com efeito, que foram antes mostradas ao Senhor as obras do Pai, do que acrescentada à operação delas a natureza do poder",
+   "nota": "Frase obscura; li «Domino» como dativo («ao Senhor»); perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 16",
+   "latim": "Majora enim opera sicut mortuos suscitare, quam languidos sanare.",
+   "traducao": "Obras maiores, com efeito, é ressuscitar mortos, do que sarar enfermos.",
+   "nota": "Frase elíptica sem verbo no latim; o verbo «é» vem do português; sem acrescentar palavra latina."
+  },
+  {
+   "bloco": "secao 3 trecho 16",
+   "latim": "sicut enim dixit Matth. 25, «Quod uni ex minimis meis dedistis, mihi dedistis;»",
+   "traducao": "assim como, com efeito, disse Mt 25, “O que a um dos meus menores destes, a mim o destes;”",
+   "nota": "Aspas e ponto e vírgula antes do fecho ficam; não conferido contra a Bíblia."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l328:2428:599",
+   "bloco": "secao 2 trecho 1",
+   "parma": "cum",
+   "le": "eum",
+   "traducao": "Depois, Jesus encontrou-o no templo",
+   "nota": "«cum» → «eum»."
+  },
+  {
+   "chave": "l330:2626:3495",
+   "bloco": "secao 3 trecho 9",
+   "parma": "potest.",
+   "le": "potest,",
+   "traducao": "nada alheio a ele pode fazer, por isso, porém, não diz que nada contrário faz",
+   "nota": "«potest.» → «potest,»."
+  }
+ ],
+ "exames": {}
+}
