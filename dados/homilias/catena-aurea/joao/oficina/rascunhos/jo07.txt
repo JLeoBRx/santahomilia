@@ -3,7 +3,7 @@
 @original latim/jo07.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 3, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo07.json
-@parcial secoes 1-5
+@parcial secoes 1-7
 
 @secao 1 | Vulgata Jo 7,1-8 | atual Jo 7,1-8 | Parma p. 341 (Evangelho), p. 342–343 (comentário)
 
@@ -257,3 +257,121 @@ Irritaram, porém, os judeus as coisas que se diziam, por ter dito, A quem vós 
 
 @trecho Agostinho | tratado 31
 Isto é, porque não queria: o Senhor, com efeito, não nasceu sob o destino. Isto nem de ti se deve crer: quanto menos daquele por quem foste feito? Se a tua hora é a vontade dele, a hora dele que é senão a sua vontade? Não disse, pois, a hora em que seria forçado a morrer, mas aquela em que se dignaria ser morto.
+
+@secao 6 | Vulgata Jo 7,31-36 | atual Jo 7,31-36 | Parma p. 341 (Evangelho), p. 346–347 (comentário)
+
+@evangelho
+Da multidão, porém, muitos creram nele; e diziam: Quando vier o Cristo, acaso fará mais sinais do que os que este faz? Ouviram os fariseus a multidão murmurando estas coisas a respeito dele; e os príncipes e os fariseus enviaram ministros, para prenderem Jesus. Disse-lhes, pois, Jesus: Ainda um pouco de tempo estou convosco, e vou àquele que me enviou. Procurar-me-eis e não me achareis; e onde eu estou, vós não podeis vir. Disseram, pois, os judeus entre si: Aonde irá este, que o não acharemos? Acaso irá para a dispersão dos gentios, e para ensinar os gentios? Que discurso é este que disse: Procurar-me-eis e não me achareis; e onde estou eu, vós não podeis vir?
+
+@trecho Agostinho | tratado 31
+Aos humildes e pobres o Senhor salvava: por isso se diz: Da multidão, porém, muitos creram nele. A multidão, com efeito, que viu depressa a sua doença, reconheceu também sem demora o remédio dele.
+
+@trecho Crisóstomo | hom. 49 sobre João
+Contudo, nem nestes havia fé sã; mas, ao modo da multidão, diziam coisas vulgares: segue-se, com efeito: E diziam: Quando vier o Cristo, acaso fará mais sinais do que os que este faz? Dizer, com efeito, Quando vier o Cristo, era próprio dos que não creem firmemente que este é o Cristo. Ou então, dizer isto também é mostrar que ele não é o Cristo; como se dissessem: Acaso aquele, quando vier, não será melhor e fará mais sinais? Os mais grosseiros, com efeito, são levados não pela doutrina, mas pelos sinais.
+
+@trecho Agostinho | tratado 31
+Ou então, entendem: Se não houver dois, este é o Cristo. Os príncipes, porém, enlouqueciam: e por isso não só não reconheciam o médico, mas queriam até matá-lo: por isso se segue: Ouviram os fariseus a multidão murmurando estas coisas a respeito dele, e os príncipes e os fariseus enviaram ministros para o prender.
+
+@trecho Crisóstomo | mesma hom.
+Falou, é verdade, muitas coisas acima, mas nada de tal fizeram; o que, com efeito, mais os mordia, era isto: que as multidões, a saber, glorificavam Cristo. A violação do sábado, porém, era causa aparente, que, a saber, alegavam. E eles mesmos, certamente, não ousavam prender Cristo, temendo o perigo; enviam, porém, ministros, como expostos aos perigos.
+
+@trecho Agostinho | tratado 31
+Porque, pois, não podiam prender quem não queria, foram enviados para ouvir quem ensinava: segue-se, com efeito: Disse-lhes, pois, Jesus: Ainda um pouco de tempo estou convosco.
+
+@trecho Crisóstomo | mesma hom.
+Diz palavras cheias de humildade; como se dissesse: Por que vos apressais a matar-me? Esperai um pequeno tempo.
+
+@trecho Agostinho | tratado 31
+O que, pois, quereis fazer, haveis de fazê-lo, mas não agora, porque agora não quero: devo, com efeito, cumprir a minha dispensação, e assim chegar à paixão.
+
+@trecho Crisóstomo | como acima
+Por isto, pois, aterrou a multidão mais audaz, mas à mais estudiosa tornava mais ávida de ouvir, como se tivesse sido deixado um pequeno tempo, no qual pudessem desfrutar desta doutrina. Não disse, porém, simplesmente: Aqui estou, mas estou convosco; como se dissesse: Ainda que me persigais, não cessarei, contudo, de dispensar as coisas que são em vosso favor, e de ensinar e advertir-vos das coisas que são para a salvação. O que, porém, acrescenta, E vou àquele que me enviou, bastava para os aterrar.
+
+@trecho Teofilato
+Como quem haveria de queixar-se deles ao Pai: porque, se cobriram de opróbrios o enviado, não há dúvida de que fizeram injúria também a quem o enviou.
+
+@trecho Beda
+Diz, porém, Vou àquele que me enviou; como se dissesse: Retornando, subo ao Pai, que me mandou encarnar-me. Disse que ia para aquele de quem nunca se afastou.
+
+@trecho Crisóstomo | como acima
+Que, porém, tinham necessidade dele, manifesta-o por isto que diz: Procurar-me-eis, e não me achareis. Mas onde o procuraram os judeus? Diz Lucas que as mulheres se lamentavam por ele. É provável, porém, que também muitos outros tenham padecido isto; e sobretudo, enquanto a cidade era tomada, que se lembrassem de Cristo e dos seus milagres, e tenham procurado a sua presença.
+
+@trecho Agostinho | tratado 31
+Ou então, aqui já predisse a sua ressurreição: porque o haviam de procurar, compungidos, depois da ressurreição. Não quiseram, com efeito, reconhecê-lo presente, e depois o procuraram quando viram uma multidão crendo nele: por isso muitos, compungidos, disseram, Que faremos? Viram, com efeito, Cristo morrendo por causa do crime deles, e creram em Cristo perdoando os seus crimes, e até que bebessem o sangue que derramaram, desesperaram da sua salvação.
+
+@trecho Crisóstomo | hom. 49
+Depois, para que ninguém julgue que ele se vai pela morte de modo comum, acrescenta: E onde eu estou, vós não podeis vir. Se, porém, permanecesse na morte, poderiam ir até ele: para lá, com efeito, todos nós vamos.
+
+@trecho Agostinho | mesmo tratado
+Não disse, porém, Onde estarei, mas Onde estou: sempre, com efeito, estava ali Cristo, para onde havia de voltar; assim voltou, para não nos abandonar. Estava, com efeito, Cristo segundo a carne visível na terra, segundo a majestade invisível no céu e na terra. Não disse, porém, Não podereis, mas não podeis vir: eram então tais que não podiam. Para que saibais, pois, que isto não foi dito para desesperação, também a seus discípulos disse algo semelhante: Para onde eu vou, vós não podeis vir. Por fim, expôs isto a Pedro, dizendo, adiante, 13: Para onde eu vou, não podes seguir-me agora, mas seguir-me-ás depois.
+
+@trecho Crisóstomo | mesma hom.
+Todas estas coisas, porém, aduziu querendo atraí-los: pois o pouco tempo que restava, e o ser ele desejável depois da partida, e o não poder mais ser achado, bastavam para persuadi-los a aproximar-se dele. Por isto, porém, que diz, Vou àquele que me enviou, mostra que nenhuma lesão lhe é feita pelas insídias deles, e que a sua paixão lhe é voluntária. Padeceram, porém, os próprios judeus algo com as coisas que foram ditas, e perguntam entre si aonde deve ir; o que não era próprio dos que desejavam ser libertados por ele. Segue-se, com efeito: Disseram, pois, os judeus entre si: Aonde irá este, que o não acharemos? Acaso irá para a dispersão dos gentios, e para ensinar os gentios? Assim, com efeito, chamavam os gentios, como que exprobrando-os e gloriando-se grandemente em si mesmos: porque os gentios estavam disseminados por toda parte, e imperfeitamente misturados uns com os outros. Mas este opróbrio sofreram-no depois eles mesmos, porque por toda parte foram dispersos. Antigamente, porém, toda a nação estava reunida em um só lugar; mas, como os judeus já estivessem misturados aos gentios em toda a terra, não diria: Para onde eu vou, vós não podeis vir: se por isto tivesse entendido os gentios.
+
+@trecho Agostinho | tratado 31
+O Senhor, porém, tinha dito, Para onde eu vou, do seio do Pai. Isto, pois, eles de modo algum entenderam; e contudo, com esta ocasião, predisseram a nossa salvação, que o Senhor iria aos gentios, não pela presença do corpo, mas contudo com os seus pés; enviou, com efeito, a nós os seus membros, e fez-nos seus membros.
+
+@trecho Crisóstomo | mesma hom.
+Não disseram, porém, que iria aos gentios para os ferir, mas para ensinar. Já tinham, com efeito, abrandado a ira, e tinham dado crédito às coisas que foram ditas. De modo algum, porém, se não tivessem acreditado, teriam perguntado entre si; Que discurso é este que disse: Procurar-me-eis e não me achareis, e onde eu estou, vós não podeis vir?
+
+@secao 7 | Vulgata Jo 7,37-39 | atual Jo 7,37-39 | Parma p. 341 (Evangelho), p. 347–348 (comentário)
+
+@evangelho
+No último dia, porém, o grande da festividade, estava Jesus de pé e clamava, dizendo: Se alguém tem sede, venha a mim e beba. Quem crê em mim, como diz a Escritura, rios de água viva correrão do seu ventre. Disse isto, porém, do Espírito que haviam de receber os que nele cressem. Ainda não fora, com efeito, dado o Espírito, porque Jesus ainda não fora glorificado.
+
+@trecho Crisóstomo | hom. 50
+Como haviam de retirar-se para casa, celebrada a festividade, o Senhor lhes dá viáticos para a salvação: por isso se diz: No último dia, porém, o grande da festividade, estava Jesus de pé e clamava, dizendo: Se alguém tem sede, venha a mim, e beba.
+
+@trecho Agostinho | tratado 32
+Realizava-se então, com efeito, a festividade que se chama escenopégia, isto é, a construção de tabernáculos.
+
+@trecho Crisóstomo | hom. 50
+A qual se realizava por sete dias: o primeiro dia e o último eram os mais celebrados segundo a lei; e isto significou o evangelista, quando disse, No último dia, o grande da festividade. Os dias intermediários, porém, consumiam-nos mais no prazer. Por isso, pois, não lhes disse isto no primeiro dia, nem no segundo ou no terceiro, para que as coisas ditas não se perdessem, estando eles entregues ao prazer. Clamava, porém, por causa do grande número da multidão.
+
+@trecho Teofilato
+Ao mesmo tempo, certamente, para fazer-se ouvir, e para conceder confiança, e porque a ninguém temia.
+
+@trecho Crisóstomo | hom. 50
+Diz, porém, Se alguém tem sede; como se dissesse: A ninguém atraio por necessidade e violência; mas se alguém tem muito desejo, a este eu chamo.
+
+@trecho Agostinho | tratado 32
+Há, com efeito, uma sede interior, porque há um homem interior. Consta, porém, que se ama mais o homem interior do que o exterior. Se, pois, temos sede, venhamos, não com os pés, mas com os afetos, nem migrando, mas amando.
+
+@trecho Crisóstomo | hom. 50
+Porque, com efeito, fala de uma bebida intelectual, mostra-o por isto que depois acrescenta: Quem crê em mim, como diz a Escritura, rios de água viva correrão do seu ventre. Mas onde diz isto a Escritura? Em lugar nenhum. Que, pois? Quem crê em mim, como diz a Escritura; aqui é preciso fazer uma subdistinção, para que depois se siga, Rios de água viva correrão do seu ventre: mostrando que é preciso ter o conhecimento reto, e não crer nele tanto pelos sinais quanto pelas Escrituras: com efeito, mais acima, no cap. 5, disse: Examinai as Escrituras:
+
+@trecho Jerônimo | no Prólogo do Gênesis
+Ou então, este testemunho foi tomado dos Provérbios, onde, a saber, se diz: “Derivem-se para fora as tuas fontes, e divide as tuas águas nas praças:” Pr 3.
+
+@trecho Agostinho | tratado 32
+O ventre do homem interior é a consciência do seu coração. Bebe, porém, este líquido: revive a consciência purificada, e sorvendo a fonte a terá, e ela mesma será fonte. Qual é a fonte, ou qual é o rio que mana do ventre do homem interior? A benevolência, com a qual quer olhar pelo próximo. Bebem, pois, os que creem no Senhor. Se, porém, quem bebe julga que isto deve bastar só a ele, não flui água viva do seu ventre; se, porém, se apressa a olhar pelo próximo, por isso não seca, porque mana.
+
+@trecho Gregório | sobre Ezequiel (hom. 10)
+Quando, com efeito, da mente dos fiéis escorrem as palavras da santa pregação, é como se da mente dos que creem corressem rios de água viva. As entranhas do ventre, porém, que são senão o interior da mente, isto é, a intenção reta, o santo desejo, a vontade humilde para com Deus e piedosa para com o próximo?
+
+@trecho Crisóstomo | hom. 50
+Diz, porém, rios, e não rio, insinuando ocultamente a abundância e a fartura da graça. Chama água viva à que age sempre. A graça do Espírito, com efeito, quando tiver entrado na mente e se tiver firmado, mana mais que toda fonte, e nem falta, nem se esvazia, nem para: verá isto, sem dúvida, quem olhar para a sabedoria de Estêvão, para a língua de Pedro, para a torrente de Paulo. Nada, com efeito, os detinha, mas como rios, levados com muito ímpeto, iam-se levando tudo consigo.
+
+@trecho Agostinho | tratado 32
+A que bebida, porém, o Senhor tinha convidado, expôs-o o evangelista, e disse: Disse isto, porém, do Espírito que haviam de receber os que nele cressem. Que Espírito diz, senão o Espírito Santo? Pois cada homem tem em si um espírito próprio.
+
+@trecho Alcuíno
+O Espírito Santo, porém, prometeu-o aos apóstolos antes da ascensão; depois da ascensão deu-o em línguas de fogo: daí diz: Que haviam de receber os que nele cressem.
+
+@trecho Agostinho | tratado 32
+Existia, pois, o Espírito de Deus; mas ainda não estava naqueles que tinham crido em Jesus. Assim, com efeito, dispôs não lhes dar este Espírito senão depois da sua ressurreição: por isso se segue: Ainda não fora, com efeito, dado o Espírito, porque Jesus ainda não fora glorificado.
+
+@trecho Crisóstomo | hom. 50
+Os apóstolos, certamente, antes expulsavam demônios pelo espírito, mas pelo poder que vem de Cristo: quando, com efeito, os enviava, não se diz, Deu-lhes o Espírito Santo, mas Deu-lhes poder. Dos profetas, porém, foi confessado por todos que o Espírito Santo lhes era dado; mas esta graça faltara na terra.
+
+@trecho Agostinho | Da Trindade (cap. 20)
+Mas como também de João Batista se disse, Lc 1, “Será cheio do Espírito Santo desde o ventre de sua mãe:” e Zacarias é achado cheio do Espírito Santo, para dizer tais coisas dele; e Maria, do Espírito Santo, para pregar tais coisas do Senhor; Simeão e Ana, do Espírito Santo, para reconhecerem a grandeza de Cristo menino? Como, pois, se entende, senão porque aquela certa doação do Espírito Santo havia de ser depois da clarificação de Cristo, tal como nunca antes fora? Haveria, com efeito, de ter uma certa propriedade no próprio advento, tal como antes nunca houve. Em lugar nenhum, com efeito, lemos que homens falassem em línguas que não conheciam, vindo sobre eles o Espírito Santo, como então se fez, quando convinha que o seu advento fosse demonstrado por sinais sensíveis.
+
+@trecho Agostinho | sobre João (tratado 33)
+Como, pois, também agora se recebe o Espírito Santo, por que ninguém fala em línguas de todas as nações? Porque a própria Igreja já fala em línguas das nações: quem não está nela, nem agora recebe o Espírito Santo. Se amas a unidade, também para ti tem quem quer que nela tenha algo. Tira a inveja, e é teu o que eu tenho. O rancor separa, a caridade une: tem-na, e terás tudo: porque sem ela de nada te servirá tudo o que puderes ter. “A caridade de Deus foi derramada em nossos corações pelo Espírito Santo, que nos foi dado:” Rm 5. Por que, pois, quis o Senhor dar o Espírito Santo depois da sua ressurreição? A saber, para que, para a nossa ressurreição, a caridade se inflamasse, se separasse do amor do século, e corresse toda para Deus. Quem, com efeito, disse: Quem crê em mim, venha e beba, e rios de água viva correrão do seu ventre, prometeu a vida eterna, onde nada temamos, onde não morramos. Porque, pois, tal é o que prometeu aos que fervem na caridade do Espírito Santo; por isso não quis dar o próprio Espírito senão quando fosse glorificado, para mostrar no seu corpo a vida que agora não temos, mas esperamos na ressurreição.
+
+@trecho Agostinho
+Contra Fausto (liv. 32, cap. 17). Se, pois, esta era a causa de ainda não se dar o Espírito Santo, porque Jesus ainda não fora glorificado; sem dúvida a clarificação de Jesus já era causa para que logo fosse dado. Os catafrígios, porém, disseram ter recebido o prometido Paráclito, e daí se desviaram da fé católica. Os maniqueus também afirmam que o que se diz sobre a promessa do Espírito Santo foi predito a respeito de Maniqueu, como se, a saber, antes não tivesse sido dado o Espírito.
+
+@trecho Crisóstomo | hom. 50
+Ou de outro modo. Chama de cruz a glória de Cristo: porque, com efeito, éramos inimigos, e o dom é dado não aos inimigos, mas aos amigos; convinha que primeiro fosse oferecida a hóstia, e dissolvida a inimizade na carne, e então, feitos amigos de Deus, recebêssemos o dom.
