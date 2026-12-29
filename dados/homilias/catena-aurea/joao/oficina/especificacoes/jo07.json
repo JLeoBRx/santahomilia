@@ -432,6 +432,84 @@
    "latim": "oportebat prius offerri hostiam, et inimicitiam in carne dissolvi, et tunc factos Dei amicos suscipere donum.",
    "traducao": "convinha que primeiro fosse oferecida a hóstia, e dissolvida a inimizade na carne, e então, feitos amigos de Deus, recebêssemos o dom.",
    "nota": "«oportebat» + infinitivos → «convinha que ... fosse»; «suscipere» muda o sujeito para «nós»: «recebêssemos»."
+  },
+  {
+   "bloco": "secao 8 evangelho",
+   "latim": "qui venit ad Jesum nocte, qui unde erat ex ipsis",
+   "traducao": "aquele que foi a Jesus de noite, o qual era um deles",
+   "nota": "«unde» → «unus» (tabela D5, l354:620:411; Jo 7,50: «qui unus erat ex ipsis»): «o qual era um deles»; o Vivès e o Tesseract trazem «qui unde erat ex ipsis», como Parma."
+  },
+  {
+   "bloco": "secao 8 evangelho",
+   "latim": "Venerunt ergo ministri ad pontifices et Pharisaeos; et dixerunt eis illi: Quare non adduxistis illum?",
+   "traducao": "Vieram, pois, os ministros aos pontífices e fariseus; e estes lhes disseram: Por que não o trouxestes?",
+   "nota": "«pontifices» → «pontífices» (sem precedente em portugues/; alternativa: «sumos sacerdotes»); «illi» → «estes» (os pontífices e fariseus); «Quare» → «Por que»."
+  },
+  {
+   "bloco": "secao 8 trecho 2",
+   "latim": "Qui scilicet expectabatur. Alii. scilicet populis, dicebant, hic est Christus.",
+   "traducao": "O qual, a saber, era esperado. Outros, a saber, o povo, diziam, este é o Cristo.",
+   "nota": "«populis,» → «populus» (tabela D5, l361:145:327): «Alii, scilicet populus, dicebant»; «Alii. scilicet» tem ponto antes de minúscula → vírgula; «Qui» relativo retoma «Propheta» → «O qual»; perguntado em G."
+  },
+  {
+   "bloco": "secao 8 trecho 3",
+   "latim": "Jam isti sitim illam spiritualiter haurire coeperant, jam sitim infidelitatis deposuerant",
+   "traducao": "Estes já tinham começado a saciar espiritualmente aquela sede, já tinham deposto a sede da infidelidade",
+   "nota": "«sitim haurire» → «saciar a sede» (leitura pelo sentido; literal: «beber»); perguntado em G."
+  },
+  {
+   "bloco": "secao 8 trecho 3",
+   "latim": "et qui noverant in Nazareth, nutritum, nativitatis locum non attendebant, nec prophetiam, quam legerant, in eo completam credebant.",
+   "traducao": "e os que o sabiam criado em Nazaré, não atendiam ao lugar do nascimento, nem acreditavam cumprida nele a profecia que tinham lido.",
+   "nota": "«noverant ... nutritum» → «o sabiam criado»; a vírgula depois de «nutritum» é de Parma; «nativitatis» → «nascimento» (glossário)."
+  },
+  {
+   "bloco": "secao 8 trecho 4",
+   "latim": "unde non accedunt ad Christum quaerentes, quomodo Scripturae dicunt, quod a Bethlehem oportet venire Christum; tu autem ex Galilaea venisti",
+   "traducao": "por isso não se aproximam de Cristo perguntando como dizem as Escrituras que de Belém é preciso que venha Cristo; tu, porém, vieste da Galileia",
+   "nota": "«quomodo ... dicunt, quod» → «como dizem ... que»; a fala fica sem aspas (como no latim); «oportet» → «é preciso»; perguntado em G."
+  },
+  {
+   "bloco": "secao 8 trecho 4",
+   "latim": "Et quia non diligenter non attendebant his quae dicebantur, neque discendi gratia; propter hoc nihil eis Christus respondit.",
+   "traducao": "E porque não atendiam com diligência às coisas que se diziam, nem por causa de aprender; por isso Cristo nada lhes respondeu.",
+   "nota": "«non diligenter non attendebant» tem duas negações; o Vivès e o Tesseract trazem a mesma forma; li «não atendiam com diligência»; perguntado em G; «discendi gratia» → «por causa de aprender»."
+  },
+  {
+   "bloco": "secao 8 trecho 16",
+   "latim": "Ab argumento autem insipienti contra eos syllogizant",
+   "traducao": "Por um argumento insensato, porém, silogizam contra eles",
+   "nota": "«ab argumento insipienti» → «por um argumento insensato» (meio); «syllogizant» → «silogizam» (sem precedente; ver seção 4)."
+  },
+  {
+   "bloco": "secao 8 trecho 17",
+   "latim": "Qui enim non noverant legem, ipsi credebant in eum qui miserat legem, et eum qui miserat legem, condemnabant illi qui docebant legem; ut impleretur quod Dominus dixerat, infra 9: Ego venit, ut non videant, et videntes caeci fiant.",
+   "traducao": "Os que, com efeito, não conheciam a lei, esses criam naquele que enviara a lei, e aquele que enviara a lei, condenavam-no os que ensinavam a lei; para que se cumprisse o que o Senhor tinha dito, adiante, 9: Eu vim, para que não vejam, e os que veem se façam cegos.",
+   "nota": "«venit,» → «veni» (tabela D5, l361:1889:1738): «Eu vim»; «infra 9» → «adiante, 9»; o texto de Parma traz «ut non videant», que não coincide com Jo 9,39 («ut qui non vident, videant»): traduzi à letra, «para que não vejam»; perguntado em G."
+  },
+  {
+   "bloco": "secao 8 trecho 20",
+   "latim": "Quia vero dixerant quod nullus principium credidit in eum",
+   "traducao": "Como, porém, tinham dito que nenhum dos príncipes creu nele",
+   "nota": "«principium» → «principum» (tabela D5, l361:1984:2193): «nenhum dos príncipes»."
+  },
+  {
+   "bloco": "secao 8 trecho 22",
+   "latim": "22 de Civitate Dei (cap. 1 in fin.). Dicit autem, Lex nostra, de lege quae Dei est, eo quod est ab illo data hominibus.",
+   "traducao": "22 da Cidade de Deus (cap. 1, no fim). Diz, porém, A nossa lei, da lei que é de Deus, porque foi dada por ele aos homens.",
+   "nota": "A indicação está dentro do texto do bloco (sem «|»): «22 de Civitate Dei» → «22 da Cidade de Deus» (precedente: «20 da Cidade de Deus (cap. 19)»), «in fin.» → «no fim»; o texto comenta «Lex nostra» (Jo 7,51) e não combina com A Cidade de Deus 22,1; perguntado em G."
+  },
+  {
+   "bloco": "secao 8 trecho 23",
+   "latim": "Cum autem congruum esset ostendere quod non indiscrete miserunt vocaturi eum, rudius et iracundius utuntur contradictione",
+   "traducao": "Como, porém, fosse conveniente mostrar que não enviaram sem discernimento os que o haviam de chamar, usam de contradição mais grosseira e mais irada",
+   "nota": "«miserunt vocaturi eum» (sem objeto) → «enviaram os que o haviam de chamar»; «indiscrete» → «sem discernimento»."
+  },
+  {
+   "bloco": "secao 8 trecho 26",
+   "latim": "et ideo non solum Messiam, sed nec Prophetam cum credebant.",
+   "traducao": "e por isso não só Messias, mas nem sequer profeta o julgavam.",
+   "nota": "«cum» → «eum» (tabela D5, l361:1739:4019): «o julgavam»; «non solum ... sed nec» → «não só ... mas nem sequer»."
   }
  ],
  "erros_de_parma": [
@@ -530,6 +608,46 @@
    "le": "clarificatio",
    "traducao": "sem dúvida a clarificação de Jesus já era causa para que logo fosse dado",
    "nota": "«clarificato» → «clarificatio»."
+  },
+  {
+   "chave": "l354:620:411",
+   "bloco": "secao 8 evangelho",
+   "parma": "unde",
+   "le": "unus",
+   "traducao": "o qual era um deles",
+   "nota": "«unde» → «unus»."
+  },
+  {
+   "chave": "l361:145:327",
+   "bloco": "secao 8 trecho 2",
+   "parma": "populis,",
+   "le": "populus",
+   "traducao": "Outros, a saber, o povo, diziam",
+   "nota": "«populis,» → «populus»."
+  },
+  {
+   "chave": "l361:1889:1738",
+   "bloco": "secao 8 trecho 17",
+   "parma": "venit,",
+   "le": "veni",
+   "traducao": "Eu vim, para que não vejam",
+   "nota": "«venit,» → «veni»."
+  },
+  {
+   "chave": "l361:1984:2193",
+   "bloco": "secao 8 trecho 20",
+   "parma": "principium",
+   "le": "principum",
+   "traducao": "nenhum dos príncipes creu nele",
+   "nota": "«principium» → «principum»."
+  },
+  {
+   "chave": "l361:1739:4019",
+   "bloco": "secao 8 trecho 26",
+   "parma": "cum",
+   "le": "eum",
+   "traducao": "nem sequer profeta o julgavam",
+   "nota": "«cum» → «eum»."
   }
  ],
  "exames": {

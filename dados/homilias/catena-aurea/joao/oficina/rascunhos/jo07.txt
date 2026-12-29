@@ -1,9 +1,8 @@
 @capitulo 7 | Parma p. 341–350
 @lingua pt-BR
 @original latim/jo07.txt (texto latino de trabalho, Parma, Etapa 1)
-@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 3, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 4, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo07.json
-@parcial secoes 1-7
 
 @secao 1 | Vulgata Jo 7,1-8 | atual Jo 7,1-8 | Parma p. 341 (Evangelho), p. 342–343 (comentário)
 
@@ -375,3 +374,101 @@ Contra Fausto (liv. 32, cap. 17). Se, pois, esta era a causa de ainda não se da
 
 @trecho Crisóstomo | hom. 50
 Ou de outro modo. Chama de cruz a glória de Cristo: porque, com efeito, éramos inimigos, e o dom é dado não aos inimigos, mas aos amigos; convinha que primeiro fosse oferecida a hóstia, e dissolvida a inimizade na carne, e então, feitos amigos de Deus, recebêssemos o dom.
+
+@secao 8 | Vulgata Jo 7,40-53 | atual Jo 7,40-53 | Parma p. 341–342 (Evangelho), p. 348–350 (comentário)
+
+@evangelho
+Daquela multidão, pois, tendo ouvido estes discursos dele, diziam: Este é verdadeiramente o profeta. Outros diziam: Este é o Cristo. Alguns, porém: Acaso vem da Galileia o Cristo? Acaso não diz a Escritura que do descendente de Davi, e de Belém, povoado onde estava Davi, vem o Cristo? Houve, pois, dissensão na multidão por causa dele. Alguns deles, porém, queriam prendê-lo; mas ninguém pôs as mãos sobre ele. Vieram, pois, os ministros aos pontífices e fariseus; e estes lhes disseram: Por que não o trouxestes? Responderam os ministros: Nunca falou assim homem, como este homem fala. Responderam-lhes, pois, os fariseus: Acaso também vós fostes seduzidos? Acaso algum dos príncipes creu nele, ou dos fariseus? Mas esta multidão, que não conhece a lei, são malditos. Disse Nicodemos a eles (aquele que foi a Jesus de noite, o qual era um deles): Acaso a nossa lei julga um homem, se primeiro não o ouvir, e não souber o que faz? Responderam e disseram-lhe: Acaso também tu és galileu? Examina as Escrituras, e vê que da Galileia não surge profeta. E voltaram cada um para a sua casa.
+
+@trecho Agostinho | tratado 33
+Tendo o Senhor convidado os que nele criam a beber o Espírito Santo, nasceu a respeito dele, na multidão, uma dissensão: por isso se diz: Daquela multidão, pois, tendo ouvido estes discursos dele, diziam, Este é verdadeiramente o profeta.
+
+@trecho Teofilato
+O qual, a saber, era esperado. Outros, a saber, o povo, diziam, este é o Cristo.
+
+@trecho Alcuíno
+Estes já tinham começado a saciar espiritualmente aquela sede, já tinham deposto a sede da infidelidade: outros permaneciam na aridez da sua infidelidade; dos quais se acrescenta: Alguns, porém, diziam: Acaso vem da Galileia o Cristo? Acaso não diz a Escritura que do descendente de Davi, e de Belém, povoado onde estava Davi, vem o Cristo? Sabiam, com efeito, o que os profetas tinham predito de Cristo; mas ignoravam que tudo se cumprira nele; e os que o sabiam criado em Nazaré, não atendiam ao lugar do nascimento, nem acreditavam cumprida nele a profecia que tinham lido.
+
+@trecho Crisóstomo | hom. 51
+Mas seja assim, ignoravam o lugar do nascimento: acaso ignoravam também a linhagem? Porque nascera da casa e da família de Davi. Por que, então, diziam: Acaso não vem do descendente de Davi o Cristo? Mas também isto queriam obscurecer pela educação em Nazaré, dizendo tudo com malícia: por isso não se aproximam de Cristo perguntando como dizem as Escrituras que de Belém é preciso que venha Cristo; tu, porém, vieste da Galileia: mas tudo dizem com malícia. E porque não atendiam com diligência às coisas que se diziam, nem por causa de aprender; por isso Cristo nada lhes respondeu. A Natanael, porém, que dizia, acima, 1: De Nazaré pode vir algo de bom? louvou como verdadeiro israelita, porque era investigador da verdade, e diligentemente instruído em todas as coisas antigas.
+
+@ligacao
+Segue-se: Houve, pois, dissensão por causa dele na multidão.
+
+@trecho Teofilato
+Não entre os príncipes: pois os príncipes eram de uma só vontade, a saber, a de não o receberem como Cristo. Os que, pois, eram mais moderados na malícia, opunham-se só com palavras à glória de Cristo; os que, porém, eram piores, desejavam até pôr-lhe as mãos: dos quais se acrescenta: Alguns deles, porém, queriam prendê-lo.
+
+@trecho Crisóstomo | como acima
+O evangelista, porém, acrescentou isto, mostrando que falavam sem procurar a verdade nem querer aprender.
+
+@ligacao
+Segue-se: Mas ninguém pôs as mãos sobre ele.
+
+@trecho Alcuíno
+Porque, a saber, ele mesmo não o permitiu, ele que tinha em seu poder os esforços deles.
+
+@trecho Crisóstomo | mesma hom.
+Isto, porém, bastava para levá-los à compunção; mas não se compungiram: tal maldade, com efeito, não quer crer em ninguém; olha para uma só coisa, para matar aquele a quem arma ciladas.
+
+@trecho Agostinho | como acima
+Os que, porém, tinham sido enviados para o prender, voltaram isentos de crime, e cheios de admiração; dos quais se acrescenta: Vieram, pois, os ministros aos pontífices e fariseus; e estes lhes disseram: Por que não o trouxestes?
+
+@trecho Alcuíno
+Estes, que, querendo apedrejá-lo, não puderam prendê-lo, acusam os ministros porque não o trouxeram.
+
+@trecho Crisóstomo | hom. 51
+Eis que os fariseus e escribas, vendo milagres e lendo as Escrituras, nada adiantaram; os ministros, porém, não tendo nada disso, foram presos por uma só alocução, e indo para o ligar, voltaram ligados pelo milagre. E não disseram, Não pudemos por causa da multidão; mas tornam-se arautos da sabedoria de Cristo: pois se segue: Responderam os ministros: Nunca falou assim homem, como este homem fala.
+
+@trecho Agostinho | mesmo tratado
+Ele, porém, falou assim, porque era Deus e homem.
+
+@trecho Crisóstomo | mesma hom.
+Não só se deve admirar a prudência deles, porque não precisaram de sinais, mas foram presos só pela doutrina: não disseram, com efeito: Nunca homem fez tais milagres; mas nunca falou assim homem: mas também se deve admirar a sua segurança: porque foram aos fariseus, que se opunham a Cristo, e lhes disseram tais coisas. Nem, contudo, ouviram um longo discurso, mas breve: quando, com efeito, a mente não estiver corrompida, não há necessidade de longos discursos.
+
+@trecho Agostinho | no lugar citado
+Os fariseus, contudo, rejeitaram o testemunho deles: pois se segue: Responderam-lhes, pois, os fariseus: Acaso também vós fostes seduzidos? como se dissessem: Vemos que vos deleitastes nos seus discursos.
+
+@trecho Alcuíno
+E, na verdade, tinham sido seduzidos de modo louvável, porque, deixado o mal da infidelidade, passaram à fé.
+
+@trecho Crisóstomo | mesma hom.
+Por um argumento insensato, porém, silogizam contra eles: pois se segue: Acaso algum dos príncipes creu nele, ou dos fariseus? Mas esta multidão, que não conhece a lei, são malditos. Esta é, porém, a acusação deles, porque a multidão certamente creu, e eles não creram.
+
+@trecho Agostinho | mesmo tratado
+Os que, com efeito, não conheciam a lei, esses criam naquele que enviara a lei, e aquele que enviara a lei, condenavam-no os que ensinavam a lei; para que se cumprisse o que o Senhor tinha dito, adiante, 9: Eu vim, para que não vejam, e os que veem se façam cegos.
+
+@trecho Crisóstomo | mesma hom.
+Como, pois, são malditos aqueles que são persuadidos pela lei? Antes sois vós os malditos, que não observastes a lei.
+
+@trecho Teofilato
+Por isso, porém, os fariseus respondem aos ministros suave e brandamente, porque receavam que, talvez, fossem inteiramente separados deles e se juntassem a Cristo.
+
+@trecho Crisóstomo | mesma hom.
+Como, porém, tinham dito que nenhum dos príncipes creu nele, para excluir isto acrescenta-se: Disse Nicodemos a eles (aquele que foi a Jesus de noite) que era um deles.
+
+@trecho Agostinho | como acima
+Ele não era incrédulo, certamente, mas tímido: por isso, com efeito, tinha ido de noite à luz, porque queria ser iluminado, e temia ser conhecido. Este, pois, respondeu aos judeus: Acaso a nossa lei julga um homem, se primeiro não o ouvir, e não souber o que faz? Acreditava, com efeito, que, se apenas quisessem ouvi-lo com paciência, talvez se tornassem semelhantes àqueles que foram enviados para o prender e preferiram crer. Aqueles perversos, porém, queriam ser antes condenadores do que conhecedores.
+
+@trecho Agostinho
+22 da Cidade de Deus (cap. 1, no fim). Diz, porém, A nossa lei, da lei que é de Deus, porque foi dada por ele aos homens.
+
+@trecho Crisóstomo | mesma hom.
+Nicodemos, porém, mostra que eles nem conhecem a lei, nem fazem o que é da lei. Como, porém, fosse conveniente mostrar que não enviaram sem discernimento os que o haviam de chamar, usam de contradição mais grosseira e mais irada: pois se segue: Responderam, e disseram-lhe: Acaso também tu és galileu?
+
+@trecho Agostinho | mesmo tratado
+Isto é, como seduzido por um galileu. O Senhor, com efeito, era chamado galileu, porque os pais dele eram da cidade de Nazaré: pelo lado de Maria disse pais, não segundo a semente viril.
+
+@trecho Crisóstomo | no lugar citado
+Depois, injuriosamente, como se ele não soubesse, apresentaram as Escrituras: Examina as Escrituras, e vê que da Galileia não surge profeta; como se dissessem: Vai, e aprende.
+
+@trecho Alcuíno
+Não atendiam, com efeito, ao lugar onde nasceu, mas onde convivia; e por isso não só Messias, mas nem sequer profeta o julgavam.
+
+@trecho Agostinho | mesmo tratado
+É verdade que da Galileia não surge profeta, mas dali surgiu o Senhor dos profetas.
+
+@ligacao
+Segue-se: E voltaram cada um para a sua casa.
+
+@trecho Alcuíno
+Sem nenhum negócio concluído, vazios de fé, e por isso privados da utilidade, voltaram para a casa da sua infidelidade e impiedade.
