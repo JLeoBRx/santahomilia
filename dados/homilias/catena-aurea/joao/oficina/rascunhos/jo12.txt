@@ -3,7 +3,7 @@
 @original latim/jo12.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 4, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo12.json
-@parcial secoes 1-3
+@parcial secoes 1-5
 
 @secao 1 | Vulgata Jo 12,1-11 | atual Jo 12,1-11 | Parma p. 386 (Evangelho), p. 387–388 (comentário)
 
@@ -43,7 +43,7 @@ Quanto ao que outros dizem, que os discípulos murmuraram acerca do derramamento
 @trecho Alcuíno
 Levava por ofício, levava embora por furto.
 
-@trecho Agostinho | sobre João (tratado 50)
+@trecho Agostinho | tratado 50 sobre João
 Não pereceu Judas então, quando recebeu dos judeus dinheiro para entregar o Senhor: já era ladrão, seguia o Senhor perdido, não de coração, mas de corpo. Quis, porém, o Senhor, com isso, advertir-nos de que toleremos os maus, para que não dividamos o corpo de Cristo. Quem furta algo da Igreja é comparado a Judas perdido. Tolera, bom, o mau, para que venhas ao prêmio dos bons, para que não sejas lançado no castigo dos maus. Recebei o exemplo do Senhor, que vivia na terra. Por que teve a bolsa aquele a quem os anjos serviam, senão porque a sua Igreja haveria de ter a bolsa? Por que admitiu ladrões, senão para que a sua Igreja, enquanto sofre os ladrões, os tolerasse? Mas aquele, que costumava tirar dinheiro da bolsa, não hesitou, recebido o dinheiro, em vender o próprio Senhor.
 
 @trecho Crisóstomo | hom. 64 sobre João
@@ -93,7 +93,7 @@ No dia seguinte, porém, uma grande multidão, que tinha vindo para a festa, ten
 @trecho Crisóstomo | hom. 64
 O preceito da lei era que, na décima lua do primeiro mês, o cordeiro ou o cabrito fosse encerrado em casa até a décima quarta lua do mesmo mês, quando era imolado à tarde: por isso também o verdadeiro cordeiro, escolhido de todo o rebanho sem mancha, para ser imolado pela santificação do povo, cinco dias antes, isto é, na décima lua, subiu a Jerusalém.
 
-@trecho Agostinho | sobre João (tratado 51)
+@trecho Agostinho | tratado 51 sobre João
 Quanto fruto, porém, tenha aparecido da sua pregação, e quão grande rebanho de ovelhas, das que tinham perecido da casa de Israel, tenha ouvido a voz do pastor, deve-se atender por isto que se diz: No dia seguinte, porém, uma grande multidão, que tinha vindo para a festa, tendo ouvido que Jesus vinha a Jerusalém, tomou ramos de palmeiras. etc. Os ramos de palmeiras são louvores, significando a vitória com que o Senhor havia de superar a morte morrendo, e triunfar com o troféu da cruz sobre o diabo, príncipe da morte.
 
 @trecho Crisóstomo | hom. 65
@@ -164,7 +164,7 @@ Segue-se: Veio Filipe, e diz a André.
 @trecho Crisóstomo | hom. 65 sobre João, perto do meio
 Como a quem era o primeiro: ouvira, com efeito, Mt 10: “Não vades pelo caminho dos gentios:” por isso, comunicando-o com o condiscípulo, refere ao mestre: por isso se segue: André, de novo, e Filipe dizem a Jesus.
 
-@trecho Agostinho | sobre João (tratado 52), perto do meio
+@trecho Agostinho | tratado 52 sobre João, perto do meio
 Ouçamos, pois, a voz da pedra angular: por isso se segue: Jesus, porém, respondeu-lhes, dizendo: Veio a hora de ser clarificado o Filho do homem. Talvez alguém julgue que ele disse que foi glorificado por isto, porque os gentios queriam vê-lo. Não é assim; mas via que os gentios, depois da sua paixão e ressurreição, haviam de crer em todas as nações. Por ocasião, pois, destes gentios que desejavam vê-lo, anuncia a futura plenitude dos gentios, e promete estar já presente a hora da sua glorificação, a qual realizada nos céus, os gentios haviam de crer, segundo aquilo do Sl 56 e 107: “Exalta-te sobre os céus, ó Deus, e sobre toda a terra seja a tua glória.” Mas era preciso que a humildade da paixão precedesse a altura da glorificação: por isso acrescentou: Em verdade, em verdade vos digo: se o grão de trigo, caindo na terra, morrer, permanece ele só; se, porém, morrer, produz muito fruto. Dizia, porém, que ele era o grão que devia ser mortificado na infidelidade dos judeus, e multiplicado na fé dos povos.
 
 @trecho Beda
@@ -202,3 +202,118 @@ Por isto entende-se que ele expôs o que tinha dito acima, Ali estará também o
 
 @trecho Crisóstomo | como acima
 Não disse, porém, Eu o honrarei, mas o meu Pai: pois ainda não tinham dele uma opinião condigna, mas maior do Pai.
+
+@secao 4 | Vulgata Jo 12,27-33 | atual Jo 12,27-33 | Parma p. 386 (Evangelho), p. 390–391 (comentário)
+
+@evangelho
+Agora a minha alma está perturbada. E que direi? Pai, salva-me desta hora. Mas por isso vim a esta hora. Pai, clarifica o teu nome. Veio, pois, uma voz do céu, dizendo: E clarifiquei, e de novo clarificarei. A multidão, pois, que estava presente e tinha ouvido, dizia que tinha havido um trovão. Outros, porém, diziam: Um anjo lhe falou. Respondeu Jesus e disse: Não foi por causa de mim que veio esta voz, mas por causa de vós. Agora é o julgamento do mundo; agora o príncipe deste mundo será lançado fora. E eu, se for elevado da terra, atrairei todas as coisas a mim mesmo. Dizia isto, porém, significando de que morte havia de morrer.
+
+@trecho Crisóstomo | hom. 66
+Porque o Senhor tinha exortado os discípulos à paixão; para que não digam que ele, estando fora das dores humanas, facilmente filosofa sobre a morte, e nos admoesta, porque ele mesmo está sem perigo; mostra que também ele está em agonia, e contudo, por causa da utilidade, não recusa a morte: por isso diz: Agora a minha alma está perturbada.
+
+@trecho Agostinho | tratado 52
+Ouço: Quem neste mundo odeia a sua alma, guarda-a para a vida eterna; e inflamo-me por desprezar o mundo; e aos meus olhos nada é todo o vapor desta vida, por mais longo que tenha sido; pelo amor das coisas eternas todas as temporais se tornam vis para mim: e de novo ouço o Senhor dizendo: Agora a minha alma está perturbada. Mandas a minha alma seguir; mas vejo perturbada a tua alma: que fundamento procurarei, se a pedra sucumbe? Reconheço, Senhor, a tua misericórdia: pois tu, que te perturbas por vontade de caridade, consolas a muitos no teu corpo, que se perturbam pela necessidade da sua fraqueza, para que não pereçam desesperando. Em si, pois, a nossa cabeça assumiu o afeto dos seus membros; e por isso não foi perturbado por alguém; mas, como foi dito dele, acima, 11, perturbou-se a si mesmo.
+
+@trecho Crisóstomo | mesma hom.
+Aproximando-se, com efeito, daí em diante da cruz, mostra o que é humano, e a natureza que não quer morrer, mas aderente à vida presente, mostrando que não estava fora das paixões humanas: pois assim como ter fome não é crime, assim também não o é desejar a vida presente. Cristo, porém, tinha um corpo limpo de pecado, não isento das necessidades naturais. Isto, pois, é da dispensação, não da divindade.
+
+@trecho Agostinho | como acima
+Enfim, o homem que quer seguir, ouça em que hora deve seguir. Talvez tenha chegado a hora terrível: propõe-se a opção ou de fazer a iniquidade ou de sofrer a paixão: perturba-se a alma fraca: ouve, pois, o que acrescenta: E que direi?
+
+@trecho Beda
+Isto é, que outra coisa senão que os meus membros sejam instruídos? Pai, salva-me desta hora.
+
+@trecho Agostinho | tratado 52
+Ensinou-te a quem invocar, cuja vontade antepor à tua vontade. Não te pareça, por isso, que ele desconfia do alto, porque quer que tu avances desde o princípio. Assumiu a fraqueza do homem para ensinar o contristado a dizer: Não o que eu quero, mas o que tu queres; por isso se acrescenta: Mas por isso vim a esta hora. Pai, glorifica o teu nome, a saber, na sua paixão e ressurreição.
+
+@trecho Crisóstomo | hom. citada
+Como se dissesse: Não tenho o que dizer, buscando a libertação: pois por isso vim a esta hora; como se dissesse: Ainda que nos perturbemos e soframos tumulto, não fujamos da morte: porque eu, agora perturbado, não digo que fuja, é preciso, com efeito, suportar o que sobrevém; não digo, Livra-me desta hora; mas digo o contrário, a saber, clarifica o teu nome. Mostra, com efeito, que morre pela verdade, chamando a isto glória de Deus: e isto aconteceu: com efeito, havia de suceder que, depois da cruz, o orbe terrestre se convertesse, e conhecesse o nome de Deus, e o venerasse, não só do Pai, mas também do Filho. Mas, contudo, cala isto.
+
+@ligacao
+Segue-se: Veio, pois, uma voz do céu, dizendo: E clarifiquei, e de novo clarificarei.
+
+@trecho Gregório | 28 dos Morais (cap. 2)
+Com palavras desta espécie fala Deus por meio de um anjo, quando nada se mostra em imagem, mas se ouvem as palavras de uma voz superior: e sem dúvida, falando de coisas celestes, formou as suas palavras que quis que fossem ouvidas pelos homens, ministrando a criatura racional.
+
+@trecho Agostinho | tratado 52
+Diz, porém, Clarifiquei, antes de fazer o mundo, e de novo clarificarei, quando ressurgir dos mortos. Ou de outro modo. Clarifiquei, quando nasceu da Virgem, quando fez muitos milagres, quando, descendo o Espírito Santo em forma de pomba, foi mostrado; e de novo clarificarei, quando ressurgir dos mortos, quando for exaltado sobre os céus Deus e sobre toda a terra a sua glória.
+
+@ligacao
+Segue-se: A multidão, pois, que estava presente e tinha ouvido, dizia que tinha havido um trovão.
+
+@trecho Crisóstomo | hom. 66
+Manifesta, com efeito, e bem significativa era a voz: mas logo se evolou deles, como de pessoas mais grosseiras e carnais e preguiçosas. E estes, na verdade, só retiveram o som; outros, porém, sabiam que a voz era articulada; mas o que significava, ainda não; dos quais se acrescenta: Outros diziam: Um anjo lhe falou.
+
+@ligacao
+Segue-se: Respondeu Jesus, e disse: Não foi por causa de mim que veio esta voz, mas por causa de vós.
+
+@trecho Agostinho | mesmo tratado
+Aqui mostra que por aquela voz não foi indicado a ele o que já sabia, mas àqueles a quem era preciso indicá-lo. Assim como, porém, aquela voz não foi feita por causa dele, mas por causa deles; assim a sua alma não se perturbou por causa dele, mas por causa deles.
+
+@trecho Crisóstomo | como acima
+Com efeito, a voz do Pai visa àquilo outro que sempre diziam, que ele não é de Deus: pois quem é glorificado por Deus, como não é de Deus? Aqui vê que as coisas humildes foram feitas por causa deles, não como se o Filho precisasse de auxílio. Como, pois, disse, Clarificarei, mostra em seguida também o modo da glória: pois se segue: Agora é o julgamento do mundo.
+
+@trecho Agostinho | tratado 52
+O julgamento, com efeito, que se espera no fim, será de prêmios e penas eternas. Diz-se também julgamento, não de condenação, mas de discernimento: a isto chamava aqui julgamento, a saber o discernimento, e a expulsão do diabo dos seus remidos: por isso se segue: Agora o príncipe deste mundo será lançado fora. Longe de nós julgar que o diabo foi chamado príncipe do mundo de modo a crermos que ele pode dominar o céu e a terra; mas mundo se chama nos homens maus, que estão espalhados por todo o orbe terrestre. Assim, pois, foi dito, Príncipe deste mundo, isto é, príncipe dos homens maus, que habitam no mundo. Chama-se também mundo nos bons, que igualmente estão espalhados por todo o orbe terrestre; por isso diz o Apóstolo, 2Cor 7: “Deus estava em Cristo, reconciliando consigo o mundo.” Estes são aqueles de cujos corações o príncipe do mundo será lançado fora. Previa, com efeito, o Senhor que, depois da sua paixão e glorificação, em todo o mundo muitos povos haviam de crer, em cujos corações o diabo estava dentro, o qual, quando por fé o renunciam, é lançado fora. Mas acaso dos corações dos antigos justos não foi lançado fora? Como, pois, foi dito, Agora será lançado fora? senão porque o que então se fez em pouquíssimos homens, predisse-se que agora, em muitos e grandes povos, haveria de ser já em breve. Que diz, então, alguém: Que o diabo é lançado fora, já não tenta nenhum dos fiéis? Antes, não cessa de tentar; mas uma coisa é reinar por dentro, outra combater por fora.
+
+@trecho Crisóstomo | hom. 66
+Mas que julgamento é este pelo qual o diabo é lançado fora, farei isso manifesto por um exemplo. Seja alguém que reclame dos devedores, e fira, e lance em cadeias: depois, pela mesma demência, leve ao mesmo cárcere também aquele que nada deve: este pagará a pena também das coisas que fez aos outros. Assim também se fez em Cristo: das coisas, com efeito, que o diabo fez contra nós, pelas que ousou contra Cristo, sofrerá a pena. E para que alguém não diga: Como será lançado fora, se te vencer? acrescenta: E eu, se for elevado da terra, atrairei todas as coisas a mim mesmo. Como, com efeito, é vencido quem também atrai os outros? Isto, porém, foi mais do que dizer, Ressurgirei. Pois se tivesse dito isto, não estaria ainda manifesto que atrairia; dizendo, porém, Atrairei, mostra ambas as coisas.
+
+@trecho Agostinho | tratado 52
+Mas que coisas todas atrai, senão aquelas de que o diabo é lançado fora? Não disse, porém, Todos, mas todas as coisas: pois a fé não é de todos. Não referiu isto, portanto, à universalidade dos homens, mas à integridade da criatura, isto é, espírito e alma e corpo; àquilo, a saber, pelo que entendemos, pelo que vivemos, pelo que somos visíveis: ou, se por todas as coisas se devem entender os próprios homens, podemos dizer que são todos os predestinados à salvação, ou certamente todos os gêneros de homens, segundo as inumeráveis diferenças pelas quais os homens se distinguem entre si, exceto só os pecados.
+
+@trecho Crisóstomo | hom. 66
+Como, pois, disse acima que o Pai atrai? Porque, a saber, atraindo o Filho, o Pai atrai. Diz, porém, Atrairei, como a detidos por um tirano, e por si mesmos incapazes de se aproximar e de fugir das mãos dele.
+
+@trecho Agostinho | mesmo tratado
+Mas se for elevado, diz, da terra; isto é, quando for elevado; pois não duvida que há de ser o que veio cumprir: pois chamou a sua elevação à paixão na cruz: por isso o evangelista acrescenta: Disse isto, porém, significando de que morte havia de morrer.
+
+@secao 5 | Vulgata Jo 12,34-36 | atual Jo 12,34-36 | Parma p. 386–387 (Evangelho), p. 392 (comentário)
+
+@evangelho
+Respondeu-lhe a multidão: Nós ouvimos da lei que o Cristo permanece para sempre: e como dizes tu: É preciso que seja elevado o Filho do homem? E quem é este Filho do homem? Disse-lhes, pois, Jesus: Ainda um pouco de luz está em vós. Andai enquanto tendes a luz, para que as trevas não vos apanhem: e quem anda nas trevas não sabe para onde vai. Enquanto tendes a luz, crede na luz, para que sejais filhos da luz. Jesus disse isto, e retirou-se, e escondeu-se deles.
+
+@trecho Agostinho | tratado 62
+Tendo entendido os judeus que o Senhor falara da sua morte, propõem-lhe uma questão: como dizia que haveria de morrer: por isso se diz: Respondeu-lhe a multidão: Nós ouvimos da lei que o Cristo permanece para sempre: como dizes tu, É preciso que seja elevado o Filho do homem? Guardaram de memória que o Senhor dizia assiduamente ser o Filho do homem; pois neste lugar disse, Se for elevado o Filho do homem; mas acima tinha dito: Veio a hora de ser clarificado o Filho do homem. Retendo, pois, isto nos ânimos, dizem: Se o Cristo permanece para sempre, como será elevado da terra; isto é, como morrerá pela paixão da cruz?
+
+@trecho Crisóstomo | hom. 67
+Daqui se vê que entendiam muitas das coisas que se diziam em parábolas: pois, como ele se antecipou discutindo sobre a morte, os que aqui ouviam a elevação suspeitaram isto.
+
+@trecho Agostinho | mesmo tratado
+Ou então, entendiam que ele dissera isto a respeito do que pensavam fazer. Não foi, pois, a obscuridade destas palavras que a sabedoria infusa lhes abriu, mas a consciência estimulada.
+
+@trecho Crisóstomo | mesma hom.
+E vê como interrogam com malícia: com efeito, não disseram, Nós ouvimos da lei que o Cristo nada sofre: pois em muitos lugares das Escrituras a paixão e a ressurreição são postas juntas; mas que permanece para sempre: e sem dúvida isto não era contrário, pois à imortalidade não foi feito impedimento pela paixão. Mas julgaram mostrar com isto que ele não é o Cristo, porque o Cristo permanece para sempre. Depois acrescentam: Quem é este Filho do homem? E isto com malícia; como se dissessem: Não digas que por ódio a ti dizemos isto: eis que não conhecemos de quem falas. Mas Cristo respondeu, mostrando que a paixão não impede que ele permaneça para sempre: por isso se acrescenta: Disse-lhes, pois, Jesus: Ainda um pouco de luz está em vós; como se dissesse: Ainda por pouco tempo eu, luz, estou convosco; mostrando com isto que a sua morte é uma transmigração: pois a luz solar não é destruída, mas, retirando-se um pouco, aparece de novo.
+
+@trecho Agostinho | tratado, como acima
+Ou de outro modo. Há um pouco de luz em vós, pelo fato de entenderdes que o Cristo permanece para sempre: andai, pois, aproximai-vos, entendei tudo, tanto que Cristo haverá de morrer, como que viverá para sempre, enquanto tendes a luz.
+
+@trecho Crisóstomo | mesma hom.
+Aqui chama de tempo o todo da vida presente, tanto antes da cruz como depois da cruz: pois muitos, depois da cruz, creram nele.
+
+@ligacao
+Para que as trevas não vos apanhem.
+
+@trecho Agostinho | mesmo tratado
+Se, a saber, acreditardes de tal modo na eternidade de Cristo que negueis nele a humildade da morte.
+
+@ligacao
+Segue-se: E quem anda nas trevas não sabe para onde vai.
+
+@trecho Crisóstomo | mesma hom.
+Quantas coisas, enfim, fazem agora os judeus, e não sabem o que fazem; mas, como quem anda nas trevas, julgam que seguem o caminho reto, mas vão pelo contrário: por isso acrescenta: Enquanto tendes a luz, crede na luz.
+
+@trecho Agostinho | tratado citado
+Isto é, enquanto tendes algo de verdadeiro, crede na verdade, para que renasçais para a verdade: por isso se segue: Para que sejais filhos da luz.
+
+@trecho Crisóstomo | hom. 67
+Isto equivale a: filhos meus. No princípio, porém, o evangelista diz que nasceram de Deus, isto é, do Pai; aqui, porém, ele mesmo é dito gerá-los, para que aprendas que é uma só a ação do Pai e do Filho.
+
+@ligacao
+Segue-se: Jesus disse isto, e retirou-se e escondeu-se deles.
+
+@trecho Agostinho | mesmo tratado
+Não dos que começaram a crer e a amar, mas dos que viam e invejavam. Quando, porém, se escondeu, proveu à nossa fraqueza, não derrogou o seu poder.
+
+@trecho Crisóstomo | mesma hom.
+Mas, como nem levantavam pedras, nem blasfemavam, por causa de quê se ocultou? Pois, tendo perscrutado os corações, conhecia o furor que neles se enfurecia, e não esperou que chegassem à obra; mas oculta-se, mitigando a inveja deles.

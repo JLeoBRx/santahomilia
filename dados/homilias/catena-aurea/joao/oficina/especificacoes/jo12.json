@@ -174,6 +174,150 @@
    "latim": "Gratis ametur, et operis quo ministratur illi, pretium sit esse cum illo.",
    "traducao": "Seja amado gratuitamente, e o prêmio da obra com que se lhe serve seja estar com ele.",
    "nota": "A nota de Parma diz «Melius forte Nicolai, Gratis ametur, ut operi»; traduzi a forma do texto; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "latim": "Pater clarifica nomen tuum. Venit ergo vox de caelo dicens: Et clarificavi, et iterum clarificabo.",
+   "traducao": "Pai, clarifica o teu nome. Veio, pois, uma voz do céu, dizendo: E clarifiquei, e de novo clarificarei.",
+   "nota": "«clarifica ... clarificavi ... clarificabo» → «clarifica ... clarifiquei ... clarificarei» (termo fixado em jo07, seção 7; alternativa: «glorifica»); no trecho 6 Agostinho cita o mesmo versículo com «glorifica»; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "latim": "Turba ergo quae stabat et audierat, dicebat tonitruum esse factum.",
+   "traducao": "A multidão, pois, que estava presente e tinha ouvido, dizia que tinha havido um trovão.",
+   "nota": "«stabat» → «estava presente» (à letra «estava de pé»); «tonitruum esse factum» → «que tinha havido um trovão»; «tonitruum» → «trovão» (sem precedente exato)."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "latim": "Audio, Qui in hoc mundo odit animam suam, in vitam aeternam custodit eam; et mundum contemnere accendor; et in conspectu meo nihil est vitae hujus totus, quantumlibet fuerit prolixus, vapor",
+   "traducao": "Ouço: Quem neste mundo odeia a sua alma, guarda-a para a vida eterna; e inflamo-me por desprezar o mundo; e aos meus olhos nada é todo o vapor desta vida, por mais longo que tenha sido",
+   "nota": "«totus ... vapor»: o latim põe «totus» antes de «quantumlibet fuerit prolixus» e «vapor» no fim; li «todo o vapor desta vida» como o sujeito de «nihil est»; perguntado em G; «quantumlibet fuerit prolixus» → «por mais longo que tenha sido»."
+  },
+  {
+   "bloco": "secao 4 trecho 4",
+   "latim": "Accessit forte hora terribilis proponitur optio aut faciendae iniquitatis, aut subeundae passionis: turbatur anima infirma",
+   "traducao": "Talvez tenha chegado a hora terrível: propõe-se a opção ou de fazer a iniquidade ou de sofrer a paixão: perturba-se a alma fraca",
+   "nota": "Falta pontuação depois de «terribilis»; pus dois-pontos; «forte» em afirmação → «Talvez» + subjuntivo; «faciendae ... subeundae» (gerundivos) → «de fazer ... de sofrer»; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "latim": "Non ideo tibi videatur ex alto diffidere, quia te vult ab initio proficere.",
+   "traducao": "Não te pareça, por isso, que ele desconfia do alto, porque quer que tu avances desde o princípio.",
+   "nota": "Traduzi o texto de Parma; a nota (1) de Parma diz «Corrigit P. Nicolai sic. Non ideo tibi videatur ex alto deficere, quia te vult ab imo proficere.»; o Vivès traz «diffidere ... ab initio»; perguntado em G; «ex alto» → «do alto»."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "latim": "Pater, glorifica nomen tuum, in sua scilicet passione et resurrectione.",
+   "traducao": "Pai, glorifica o teu nome, a saber, na sua paixão e ressurreição.",
+   "nota": "Agostinho cita «glorifica» onde o Evangelho do bloco traz «clarifica»; traduzi «glorifica» (glorificare fixado); perguntado em G; «scilicet» → «a saber»."
+  },
+  {
+   "bloco": "secao 4 trecho 7",
+   "latim": "futurum enim erat ut post crucem converteretur orbis terrarum, et cognosceret nomen Dei, et coleret, non solum Patris, sed etiam Filii.",
+   "traducao": "com efeito, havia de suceder que, depois da cruz, o orbe terrestre se convertesse, e conhecesse o nome de Deus, e o venerasse, não só do Pai, mas também do Filho.",
+   "nota": "«orbis terrarum» → «o orbe terrestre» (sem precedente); «coleret» → «venerasse»."
+  },
+  {
+   "bloco": "secao 4 trecho 12",
+   "latim": "Ad aliud enim instat vox Patris quod semper dicebant, quoniam non est ex Deo",
+   "traducao": "Com efeito, a voz do Pai visa àquilo outro que sempre diziam, que ele não é de Deus",
+   "nota": "«instat» → «visa»; «quoniam» depois de «dicebant» → «que»."
+  },
+  {
+   "bloco": "secao 4 trecho 12",
+   "latim": "Ubi vide quod humilia propter eos facta sunt, non quasi Filio auxilio indigente.",
+   "traducao": "Aqui vê que as coisas humildes foram feitas por causa deles, não como se o Filho precisasse de auxílio.",
+   "nota": "«Ubi vide» → «Aqui vê» («ubi» como «nisto»); «quasi ... indigente» → «como se ... precisasse»."
+  },
+  {
+   "bloco": "secao 4 trecho 13",
+   "latim": "hoc vocabat hic judicium, discretionem scilicet. et a suis redemptis diaboli expulsionem",
+   "traducao": "a isto chamava aqui julgamento, a saber o discernimento, e a expulsão do diabo dos seus remidos",
+   "nota": "Ponto antes de minúscula («scilicet. et»): pus vírgula; liguei «et ... expulsionem» a «judicium»; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 13",
+   "latim": "ideo dicit Apostolus, 2 Corinth. 7: «Deus erat in Christo, mundum reconcilians sibi.»",
+   "traducao": "por isso diz o Apóstolo, 2Cor 7: “Deus estava em Cristo, reconciliando consigo o mundo.”",
+   "nota": "O texto citado é 2Cor 5,19; traduzi o número do latim, «2Cor 7», sem corrigir; perguntado em G; «Apostolus» → «Apóstolo» (Paulo)."
+  },
+  {
+   "bloco": "secao 4 trecho 13",
+   "latim": "nisi quia tunc quod in hominibus paucissimis factum est, nunc in multis magnisque populis jam mox futurum esse praedictum est",
+   "traducao": "senão porque o que então se fez em pouquíssimos homens, predisse-se que agora, em muitos e grandes povos, haveria de ser já em breve",
+   "nota": "Ordem mudada para ligar «praedictum est» a «futurum esse»; «jam mox» → «já em breve»."
+  },
+  {
+   "bloco": "secao 4 trecho 13",
+   "latim": "Quid ergo ait quispiam: Quia diabolus ejicitur foras, jam fidelium neminem tentat?",
+   "traducao": "Que diz, então, alguém: Que o diabo é lançado fora, já não tenta nenhum dos fiéis?",
+   "nota": "«Quia» que abre a fala → «Que» (lição); alternativa: «Porque»; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 15",
+   "latim": "Sed quae omnia trahit, nisi ex quibus diabolus ejicitur foras?",
+   "traducao": "Mas que coisas todas atrai, senão aquelas de que o diabo é lançado fora?",
+   "nota": "«quae omnia» → «que coisas todas»; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 15",
+   "latim": "aut si omnia ipsi homines intelligendi sunt omnia praedestinata ad salutem possumus dicere",
+   "traducao": "ou, se por todas as coisas se devem entender os próprios homens, podemos dizer que são todos os predestinados à salvação",
+   "nota": "Falta pontuação depois de «intelligendi sunt»: pus vírgulas; «omnia praedestinata» → «todos os predestinados» (concordância em neutro); perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 15",
+   "latim": "ad illud scilicet quod intelligimus, quod vivimus, quod visibiles sumus",
+   "traducao": "àquilo, a saber, pelo que entendemos, pelo que vivemos, pelo que somos visíveis",
+   "nota": "«quod» → «pelo que» (acusativo de relação)."
+  },
+  {
+   "bloco": "secao 4 trecho 17",
+   "latim": "nam exaltationem suam dixit in cruce passionem: unde Evangelista subdit",
+   "traducao": "pois chamou a sua elevação à paixão na cruz: por isso o evangelista acrescenta",
+   "nota": "«exaltationem suam dixit ... passionem» → «chamou a sua elevação à paixão na cruz»; «Evangelista» → «evangelista»."
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "latim": "Adhuc modicum lumen in vobis est.",
+   "traducao": "Ainda um pouco de luz está em vós.",
+   "nota": "«modicum lumen»: Agostinho (trecho 5) lê «um pouco de luz», e Crisóstomo (trecho 4) lê «por pouco tempo» («parvo tempore»); traduzi «um pouco de luz», que deixa as duas leituras; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "latim": "ut non vos tenebrae comprehendant",
+   "traducao": "para que as trevas não vos apanhem",
+   "nota": "«comprehendant» → «apanhem» (surpreendam), e não «compreendam» como em jo01 (Jo 1,5), porque aqui o objeto são as pessoas; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 2",
+   "latim": "Hinc est videre quoniam multa eorum quae parabolice dicebantur, intelligebant: quia enim praevenit de morte disputans, audientes hic exaltationem, suspicati sunt hoc.",
+   "traducao": "Daqui se vê que entendiam muitas das coisas que se diziam em parábolas: pois, como ele se antecipou discutindo sobre a morte, os que aqui ouviam a elevação suspeitaram isto.",
+   "nota": "«praevenit ... disputans» → «se antecipou discutindo»; «audientes» → «os que ouviam»; a frase não foi achada nas testemunhas; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "Hic dicit tempus totum praesentis vitae et ante crucem et post crucem",
+   "traducao": "Aqui chama de tempo o todo da vida presente, tanto antes da cruz como depois da cruz",
+   "nota": "«tempus totum praesentis vitae» → «o todo da vida presente»."
+  },
+  {
+   "bloco": "secao 5 trecho 10",
+   "latim": "Quod est filii mei. In principio autem Evangelista dicit, quod ex Deo nati sunt, hoc est ex Patre; hic autem ipse dicitur hos generare, ut discas quoniam una est actio Patris et Filii.",
+   "traducao": "Isto equivale a: filhos meus. No princípio, porém, o evangelista diz que nasceram de Deus, isto é, do Pai; aqui, porém, ele mesmo é dito gerá-los, para que aprendas que é uma só a ação do Pai e do Filho.",
+   "nota": "«Quod est» → «Isto equivale a» (não é «idest»); «In principio» → «No princípio» (início do Evangelho, Jo 1,13); «hoc est» → «isto é»."
+  },
+  {
+   "bloco": "secao 5 trecho 11",
+   "latim": "Non ah eis qui credere et diligere coeperunt, sed ab eis qui videbant et invidebant.",
+   "traducao": "Não dos que começaram a crer e a amar, mas dos que viam e invejavam.",
+   "nota": "«ah» → «ab» (tabela D5, l404:1564:200): «dos»; o bloco não tem verbo (a frase continua a de «abscondit se ab eis»)."
+  },
+  {
+   "bloco": "secao 5 trecho 12",
+   "latim": "Sed cum nec lapides levarent, nec blasphemarent; cujus gratia occultatus est?",
+   "traducao": "Mas, como nem levantavam pedras, nem blasfemavam, por causa de quê se ocultou?",
+   "nota": "«cujus gratia» → «por causa de quê»."
   }
  ],
  "erros_de_parma": [
@@ -240,6 +384,14 @@
    "le": "Si quis mihi ministrat",
    "traducao": "quando diz: Se alguém me serve",
    "nota": "«Si quis ministrat» → «Si quis mihi ministrat»."
+  },
+  {
+   "chave": "l404:1564:200",
+   "bloco": "secao 5 trecho 11",
+   "parma": "ah",
+   "le": "ab",
+   "traducao": "Não dos que começaram a crer e a amar",
+   "nota": "«ah» → «ab»."
   }
  ],
  "exames": {}
