@@ -507,7 +507,7 @@
      {
       "id": "2-03",
       "titulo": "Ciclos de tradução (jo01 completo a jo21), com revisão e correções aplicadas pelo revisor",
-      "estado": "em andamento: ciclo 1 concluído e aprovado; ciclo 2 autorizado",
+      "estado": "em andamento: ciclos 1 e 2 concluídos e aprovados; ciclo 3 autorizado",
       "plano": "joao/oficina/revisao.md, «Plano dos lotes», na ordem do calendário: ciclo 1, jo01 (seções 5 a 27, calibragem); ciclo 2, jo03, jo02 e jo09; ciclo 3, jo04 e jo05; ciclo 4, jo07 e jo12; ciclo 5, jo08 e jo11; ciclo 6, jo13, jo18 e jo19; ciclo 7, jo20, jo21 e jo06; ciclo 8, jo10, jo14 e jo15; ciclo 9, jo16 e jo17. Cada lote depende da autorização do responsável.",
       "ciclos": [
        {
@@ -530,7 +530,7 @@
        {
         "ciclo": 2,
         "capitulos": "jo03, jo02 e jo09",
-        "estado": "concluído: jo03, jo02 e jo09 entregues, revistos e fechados pelo revisor; aguarda a aprovação do responsável",
+        "estado": "concluído e aprovado pelo responsável: jo03, jo02 e jo09 entregues, revistos e fechados; os três capítulos estão em joao/portugues/",
         "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 29/12/2026 (UTC), à pergunta «Aprova o ciclo 1 (Jo 1) e autoriza o ciclo 2 (jo03, jo02, jo09)?»",
         "entregas": [
          {
@@ -554,12 +554,14 @@
         ],
         "correcoes_do_latim": "Regra D6, na revisão do ciclo 2 (29/12/2026), cada caso visto na imagem de Parma ampliada: 21 decisões de leitura em joao/revisao/decisoes.tsv (6 em jo03, 6 em jo02, 9 em jo09): uma palavra perdida pela colação («Moysi», jo09, seção 4, Evangelho), letras lidas mal pelo OCR (entre elas «tit» por «ut» numa indicação de Orígenes), sinais que Parma não imprime, um sinal trocado, sinais que o OCR perdeu e uma caixa; uma delas («improbilitatem,», com vírgula) muda uma decisão anterior, cuja nota fica na nova. Um erro de impressão novo de Parma (D5), «quam» por «quem» (jo09, seção 3, Evangelho, p. 365), entrou em joao/revisao/erros-de-parma.tsv (212 linhas), com a decisão de leitura correspondente. O latim foi gerado de novo (colacao_joao.py gerar: 10.724 decisões, 0 dúvidas pendentes). Relatadas em joao/oficina/revisao.md, revisão do ciclo 2, e no diário oficial, com a página.",
         "tabelas": "Formas de indicação do ciclo (com a distinção de «ubi supra» e «ut supra», que estavam trocados em três lugares) e termos e nomes fixados (arquitriclino, hídrias, metretas, triclínio, agonoteta, matemáticos, fado, milagres, dinheiro e bronzes, persigna-se, penhor, sortilégio, piscina, Enon e os nomes de pessoa) postos nas tabelas de joao/TRADUCAO.md.",
-        "motivos_corrigidos": "Antes do fecho, uma conferência das citações latinas dos motivos das correções com o latim de trabalho achou sete motivos com o latim citado de memória (R-jo03-07, 13, 14, 19, 22 e 23; R-jo02-05); foram corrigidos na especificação (a primeira forma está no commit 590832a), e um deles mudou a leitura (R-jo03-31)."
+        "motivos_corrigidos": "Antes do fecho, uma conferência das citações latinas dos motivos das correções com o latim de trabalho achou sete motivos com o latim citado de memória (R-jo03-07, 13, 14, 19, 22 e 23; R-jo02-05); foram corrigidos na especificação (a primeira forma está no commit 590832a), e um deles mudou a leitura (R-jo03-31).",
+        "aprovacao": "«Aprovar e autorizar», resposta do responsável, em 29/12/2026 (UTC), à pergunta «Aprova o ciclo 2 (jo03, jo02, jo09) e autoriza o ciclo 3 (jo04, jo05)?»"
        },
        {
         "ciclo": 3,
         "capitulos": "jo04 e jo05",
-        "estado": "proposto; aguarda a autorização do responsável"
+        "estado": "autorizado; aguarda a entrega do tradutor",
+        "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 29/12/2026 (UTC), à pergunta «Aprova o ciclo 2 (jo03, jo02, jo09) e autoriza o ciclo 3 (jo04, jo05)?»"
        }
       ]
      },

@@ -74,8 +74,9 @@ registra o que você entregou.
 revisor no piloto (tarefa 2-01) e aprovadas pelo responsável em 27/12/2026; as
 seções 5 a 27 foram o ciclo 1 (tarefa 2-03), revisto e fechado pelo revisor em
 29/12/2026 e aprovado pelo responsável no mesmo dia. O capítulo inteiro está em
-`portugues/jo01.txt`. Não o altere. Também estão fechados pelo revisor jo03,
-jo02 e jo09 (ciclo 2, 29/12/2026), em `portugues/`: não os altere.
+`portugues/jo01.txt`. Não o altere. Também estão fechados jo03, jo02 e jo09
+(ciclo 2, revisto e fechado pelo revisor e aprovado pelo responsável em
+29/12/2026), em `portugues/`: não os altere.
 
 ## 3. Regras que não se quebram
 
@@ -439,8 +440,8 @@ omitida, trecho inteiro mal entendido). Nesse caso:
 ## 10. Commits
 
 - **Mensagem:** em português, começando por «Catena João 2-03 (oficina):»,
-  seguida do que foi feito. Exemplo: «Catena João 2-03 (oficina): jo03
-  entregue para revisão (ciclo 2)».
+  seguida do que foi feito. Exemplo: «Catena João 2-03 (oficina): jo04
+  entregue para revisão (ciclo 3)».
 - **Antes de cada commit, confira o diff:**
   - que só mudou `joao/oficina/` (`git diff --cached --stat`);
   - que não há caminhos da máquina, e-mails ou identificadores de modelo:
