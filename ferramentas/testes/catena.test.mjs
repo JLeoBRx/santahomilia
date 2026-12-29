@@ -561,13 +561,15 @@ describe('Catena Aurea, João, Etapa 2 (tradução)', { skip: !fs.existsSync(pat
     assert.match(nota, /^\*\*Nota de tradução\.\*\* Em Jo 1,1-2 a tradução diz «era» nas quatro frases/);
     assert.match(nota, /Não diz «estava junto de Deus»/);
     // cada citação está, letra por letra, no texto traduzido, e cada autor citado é o do trecho
-    const pt = fs.readFileSync(path.join(J, 'oficina', 'rascunhos', 'jo01.txt'), 'utf8').replace(/\s+/g, ' ');
+    // jo01 está no rascunho até o fechamento do ciclo 1 e em portugues/ depois dele
+    const PJ1 = [path.join(J, 'oficina', 'rascunhos', 'jo01.txt'), path.join(J, 'portugues', 'jo01.txt')].find((x) => fs.existsSync(x));
+    const pt = fs.readFileSync(PJ1, 'utf8').replace(/\s+/g, ' ');
     for (const c of ['Mas que tem de comum o era com o fez?', 'Pois o verbo ser tem dupla significação', 'por isso também se chama substantivo.', 'De que modo, porém, põe o verbo substantivo era?']) {
       assert.ok(nota.includes(c), c);
       assert.ok(pt.includes(c), c);
     }
     for (const [a, c] of [['@trecho Crisóstomo | hom. 2 sobre João', 'Mas que tem de comum o era com o fez?'], ['@trecho Orígenes | hom. 2, sobre diversos lugares', 'Pois o verbo ser tem dupla significação'], ['@trecho Alcuíno', 'De que modo, porém, põe o verbo substantivo era?']]) {
-      const bloco = fs.readFileSync(path.join(J, 'oficina', 'rascunhos', 'jo01.txt'), 'utf8').split(/\n\n+/).filter((b) => b.split('\n')[0] === a && b.replace(/\s+/g, ' ').includes(c));
+      const bloco = fs.readFileSync(PJ1, 'utf8').split(/\n\n+/).filter((b) => b.split('\n')[0] === a && b.replace(/\s+/g, ' ').includes(c));
       assert.equal(bloco.length, 1, a);
     }
     // a limitação da primeira versão fica escrita, com a conferência que a resolveu: a nota cita o texto litúrgico da CNBB
@@ -611,7 +613,11 @@ describe('Catena Aurea, João, Etapa 2 (tradução)', { skip: !fs.existsSync(pat
       assert.ok(Math.abs(n - soma) <= 50, `${caps}: ${n} no plano, ${soma} no latim`);
     }
     assert.deepEqual([...vistos].sort(), Array.from({ length: 21 }, (_, i) => `jo${String(i + 1).padStart(2, '0')}`));
-    assert.match(fs.readFileSync(path.join(J, 'oficina', 'revisao.md'), 'utf8'), /\*\*Ciclo 1 \(jo01, seções 5 a 27\): (aguarda a autorização do responsável|autorizado pelo responsável em 27\/12\/2026)\.\*\*/);
+    // a próxima tarefa nomeia um ciclo do plano, aguardando autorização ou autorizado; os ciclos anteriores têm a sua revisão
+    const cad = fs.readFileSync(path.join(J, 'oficina', 'revisao.md'), 'utf8');
+    const prox = cad.match(/\*\*Ciclo (\d+) \([^)]*\): (aguarda a autorização do responsável|autorizado pelo responsável em \d\d\/\d\d\/\d{4})\.\*\*/);
+    assert.ok(prox, 'próxima tarefa');
+    for (let k = 1; k < Number(prox[1]); k++) assert.match(cad, new RegExp('^### Revisão do ciclo ' + k + ', ', 'm'), 'revisão do ciclo ' + k);
     // o ciclo 1 foi autorizado pelo responsável
     assert.match(e.tarefas[2].ciclos[0].autorizacao, /^«Sim, pode seguir», resposta do responsável, em 27\/12\/2026/);
     // os avisos das fórmulas do começo do bloco (lição 2 do fecho de Marcos)
@@ -680,16 +686,17 @@ describe('Catena Aurea, João, Etapa 2 (tradução)', { skip: !fs.existsSync(pat
     });
   }
 
-  test('o piloto de jo01 (seções 1 a 4) é rascunho parcial com especificação, e registra os três erros de Parma do trecho', () => {
+  test('o piloto de jo01 (seções 1 a 4) continua como foi aprovado, com especificação e os três erros de Parma do trecho', () => {
     const RD = path.join(J, 'oficina', 'rascunhos');
     const p1 = [path.join(RD, 'jo01.txt'), path.join(J, 'portugues', 'jo01.txt')].find((x) => fs.existsSync(x));
     assert.ok(p1, 'o piloto de jo01 está no rascunho ou na tradução conferida');
     const r1 = fs.readFileSync(p1, 'utf8');
     const E1 = JSON.parse(fs.readFileSync(path.join(J, 'oficina', 'especificacoes', 'jo01.json'), 'utf8'));
-    if (p1.startsWith(RD)) {
-      assert.match(r1, /^@parcial secoes 1-4$/m);
-      assert.ok(!fs.existsSync(path.join(J, 'portugues', 'jo01.txt')));
-    }
+    // as seções 1 a 4 são as do piloto aprovado pelo responsável em 27/12/2026 (o rascunho no commit a76934b), letra por letra;
+    // o tradutor do ciclo 1 continuou o arquivo a partir da seção 5
+    const s14 = r1.slice(r1.indexOf('\n@secao 1 |') + 1, r1.indexOf('\n@secao 5 |') > 0 ? r1.indexOf('\n@secao 5 |') : undefined).replace(/\n+$/, '');
+    assert.equal(sha(s14), 'e8e7c4eeb7c554c9becaddd72a28b3c56212f5b8f37072c25c3525ec2271e5de');
+    if (p1.startsWith(RD)) assert.ok(!fs.existsSync(path.join(J, 'portugues', 'jo01.txt')));
     // os erros registrados são da tabela, com a mesma leitura; os três das seções 1 a 4 estão lá
     const d5 = D5.filter((e) => e.capitulo === '1');
     for (const e of E1.erros_de_parma) assert.equal(e.le, d5.find((x) => x.chave === e.chave).a_traducao_le, e.chave);

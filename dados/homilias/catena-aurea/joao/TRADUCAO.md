@@ -159,6 +159,20 @@ ponto final, salvo o de abreviatura; nada se omite e nada se acrescenta). João 
 | lib. et cap. eodem | mesmo livro e capítulo |
 | Ex Eccle. Historia (no texto) | Da História eclesiástica |
 | Ex Gestis Concilii ephesini (no texto) | Das Atas do Concílio de Éfeso |
+| super Joan. tom. N | sobre João tomo N (ciclo 1, jo01-G-08) |
+| a med. illius | a partir do meio dela (jo01-G-26) |
+| lib. N Moral., N Moral. | liv. N dos Morais, N dos Morais (como «N de Trin.») |
+| vel in nov. exemp., vel nov. exemp., in novis exempl. | ou nos exemplares novos, nos exemplares novos (forma de Marcos, «in nov. exempl.»; R-jo01-118, 119, 121) |
+| al. (entre dois números: «cap. 38 al. 28») | al., como a edição o dá (regra de Marcos; R-jo01-120) |
+| ad Paulinam (epist. N, cap. N) | a Paulina (carta N, cap. N) (jo01-G-68) |
+| de pec. mer. et rem. | Sobre os méritos e a remissão dos pecados (jo01-G-36) |
+| Enchirid. | Enquirídio (jo01-G-36) |
+| contra ser. Arian. | Contra o sermão dos arianos (jo01-G-53) |
+| de Agone christiano | Sobre a luta cristã (jo01-G-99) |
+| in hom. in vig. S. Andreae, hom. in vig. S. Andreae Apost. | hom. na vigília de santo André, … santo André Apóstolo (jo01-G-102) |
+| hom. N inter hiemales de sanctis | hom. N entre as de inverno, sobre os santos (jo01-G-105) |
+| in homil. N de sanct. temp. hiem.; hom. N temp. hiem. in vig. S. Andreae | hom. N sobre os santos, do tempo de inverno; hom. N, do tempo de inverno, na vigília de santo André (jo01-G-114) |
+| non remote a princ. | não longe do início (forma de Marcos; jo01-G-92) |
 
 Uma forma de João que não esteja aqui nem em Marcos: o tradutor a fixa no primeiro lugar
 em que aparece, pelas regras acima, e a registra no diário; o revisor a confirma e a põe
@@ -166,7 +180,7 @@ nesta tabela.
 
 ## Glossário de João (fixo)
 
-O glossário de Marcos vale. Termos de João fixados no piloto:
+O glossário de Marcos vale. Termos de João fixados no piloto e confirmados pelo revisor nos ciclos:
 
 | Latim | Português |
 |---|---|
@@ -200,6 +214,14 @@ O glossário de Marcos vale. Termos de João fixados no piloto:
 | dispensatio | dispensação |
 | sacramentum (Hilário: «sacramenti tanti») | mistério (critério de Marcos: sentido oculto) |
 | Theologus | teólogo |
+| vir | varão, regra do glossário de Marcos, também nas citações do Evangelho («ex voluntate viri» → «da vontade do varão»); «marido» só quando é o esposo («super virum», «pro marito») (ciclo 1) |
+| conservus | conservo (ciclo 1) |
+| diaeta, dieta | dieta, o regime de vida (Parma imprime «dieta»; não é «dicta») (ciclo 1) |
+| documentum | prova, ou doutrina quando é o ensinamento (ciclo 1) |
+| innatus (o Pai) | não nascido (jo01-G-06) |
+| Dei genitrix | Mãe de Deus (jo01-G-56) |
+| zelotype | com zelotipia (jo01-G-112) |
+| Bethabora, Bethsaida, Nathanael, Cephas, Joanna («filius Joanna»), Rabbi | Betabara, Betsaida, Natanael, Cefas, Joana, Rabi (jo01-G-89, G-111, G-113, G-120) |
 
 Termos próprios de João que o piloto ainda não encontrou (por exemplo Paraclitus,
 clarificare e claritas, manere e mansio): o tradutor os fixa no primeiro capítulo em que

@@ -507,14 +507,24 @@
      {
       "id": "2-03",
       "titulo": "Ciclos de tradução (jo01 completo a jo21), com revisão e correções aplicadas pelo revisor",
-      "estado": "em andamento: ciclo 1 autorizado",
+      "estado": "em andamento: ciclo 1 entregue, revisto e fechado; aguarda a aprovação do responsável e a autorização do ciclo 2",
       "plano": "joao/oficina/revisao.md, «Plano dos lotes», na ordem do calendário: ciclo 1, jo01 (seções 5 a 27, calibragem); ciclo 2, jo03, jo02 e jo09; ciclo 3, jo04 e jo05; ciclo 4, jo07 e jo12; ciclo 5, jo08 e jo11; ciclo 6, jo13, jo18 e jo19; ciclo 7, jo20, jo21 e jo06; ciclo 8, jo10, jo14 e jo15; ciclo 9, jo16 e jo17. Cada lote depende da autorização do responsável.",
       "ciclos": [
        {
         "ciclo": 1,
         "capitulos": "jo01 (seções 5 a 27)",
-        "estado": "autorizado; aguarda a entrega do tradutor",
-        "autorizacao": "«Sim, pode seguir», resposta do responsável, em 27/12/2026 (UTC), à pergunta «Autoriza o ciclo 1 da tradução de João (o resto de Jo 1)?»"
+        "estado": "entregue, revisto e fechado; aguarda a aprovação do responsável",
+        "autorizacao": "«Sim, pode seguir», resposta do responsável, em 27/12/2026 (UTC), à pergunta «Autoriza o ciclo 1 da tradução de João (o resto de Jo 1)?»",
+        "entregas": [
+         {
+          "capitulo": "jo01 (seções 5 a 27; o capítulo inteiro fica fechado com as seções 1 a 4 do piloto)",
+          "entregue": "2026-12-28, pelo tradutor da oficina (commits d6dee48, 4f1a99d, a94ac97, d981e14, 387076f e 164e9d0, parciais, e c97d318, de entrega: rascunho, especificação e diário de trabalho em joao/oficina/)",
+          "revisao": "2026-12-29, pelo revisor: APROVADO PARA FECHAMENTO com 121 correções (R-jo01-01 a R-jo01-121) aplicadas pelo revisor com «aplicar-revisao»; perguntas jo01-G-01 a jo01-G-127 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org), ampliada três vezes, e falhas do latim corrigidas pela regra D6; notas de 10 dúvidas completadas com a correção do latim; lições do ciclo 1 para os ciclos seguintes (joao/oficina/revisao.md)",
+          "fechamento": "2026-12-29: joao/portugues/jo01.txt (seções 1 a 27); conferência em joao/revisao-traducao/jo01.json (328 blocos, 0 erros, 5 avisos examinados; 121 mudanças, 217 dúvidas, 24 erros de Parma); entrada no diário oficial (joao/DIARIO-DA-TRADUCAO.md)"
+         }
+        ],
+        "correcoes_do_latim": "Regra D6, na revisão do ciclo 1 (29/12/2026), cada caso visto na imagem de Parma ampliada três vezes: 14 decisões de leitura em joao/revisao/decisoes.tsv (aspas de abertura perdidas pelo OCR, sinais que Parma não imprime, letras e caixa); nenhuma palavra reposta e nenhum erro de impressão novo. O latim de jo01 foi gerado de novo (colacao_joao.py gerar: 10.703 decisões, 0 dúvidas pendentes), e a diferença de palavras são exatamente as 14. Relatadas em joao/oficina/revisao.md, revisão do ciclo 1, e no diário oficial, com a página.",
+        "tabelas": "Formas de indicação novas confirmadas pelo revisor e termos fixados no ciclo (vir → varão, conservus → conservo, dieta, documentum, innatus, Dei genitrix, zelotype, nomes de lugar e de pessoa) postos nas tabelas de joao/TRADUCAO.md."
        }
       ]
      },
