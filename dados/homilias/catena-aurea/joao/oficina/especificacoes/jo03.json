@@ -132,6 +132,168 @@
    "latim": "«Nostra conversatio in caelis est.»",
    "traducao": "“A nossa conversação está nos céus.”",
    "nota": "Aspas do latim → “”; «conversatio» → «conversação» (Vulgata portuguesa); «Philipp. 3» → «Fl 3». Não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "latim": "eo significandi modo quo per efficientem id quod efficitur significatur",
+   "traducao": "no modo de significar em que pelo que efetua se significa o que é efetuado",
+   "nota": "Função dos casos: «eo ... modo» ablativo de modo, «quo» relativo ablativo do mesmo «modo»; «per efficientem» («pelo que efetua», o agente: a serpente) e «id quod efficitur» («o que é efetuado»: a morte). A serpente, causa da morte, significa a morte. Traduzi à letra sem acrescentar."
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "latim": "A serpente quippe mors venit, qui peccatum, quo mori meretur, homini persuasit",
+   "traducao": "Da serpente, com efeito, veio a morte, que persuadiu ao homem o pecado, pelo qual merece morrer",
+   "nota": "«A serpente» ablativo de origem («Da serpente»); o relativo «qui» é masculino e concorda com «serpente» (masculino em latim, «serpens»), não com «mors» (feminino): a serpente persuadiu o pecado. Em português «que persuadiu» fica ambíguo com «a morte», que também precede; vai para G. «quo» é relativo ablativo de «peccatum»: «pelo qual». «mori meretur» → «merece morrer»."
+  },
+  {
+   "bloco": "secao 5 trecho 4",
+   "latim": "Sed in hoc devictum se invenit: non enim potuit in cruce Dominum contristare ut crucifigentes odiret",
+   "traducao": "Mas nisto se achou vencido: não pôde, com efeito, na cruz entristecer o Senhor para que odiasse os que o crucificavam",
+   "nota": "Sujeito de «invenit» e de «potuit»: o diabo (o que «illum qui eum tradidit morti»); «Dominum» objeto de «contristare»; sujeito de «odiret»: o Senhor («crucifigentes» objeto)."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "Ut omnis qui credit in cum, non pereat",
+   "traducao": "Para que todo aquele que crê nele, não pereça",
+   "nota": "«cum» → «eum» (tabela D5, l308:1229:1080): «in eum» → «nele». A vírgula de Parma entre sujeito e verbo fica, porque está dentro de uma citação do lema que o trecho reproduz como Parma o dá (alternativa: tirar a vírgula)."
+  },
+  {
+   "bloco": "secao 6 trecho 1",
+   "latim": "sed habeat vitam; quasi dicat",
+   "traducao": "mas tenha a vida eterna; como se dissesse",
+   "nota": "Parma imprime «habeat vitam;» e a tabela D5 (l308:1179:2321) lê «habeat vitam aeternam;» (a citação do lema leva «aeternam»). Traduzi «tenha a vida eterna»."
+  },
+  {
+   "bloco": "secao 6 trecho 1",
+   "latim": "etenim et Patri hoc videtur",
+   "traducao": "pois também ao Pai isto parece bom",
+   "nota": "«videtur» com dativo («Patri») → «parece»; completei «bom» (predicado do «parece»), porque «parece» sozinho não fecha em português; é a única palavra acrescentada. Vai para G; alternativa: «pois também ao Pai assim parece»."
+  },
+  {
+   "bloco": "secao 6 trecho 1",
+   "latim": "pro servis indevotis Filium dederit",
+   "traducao": "que deu o Filho por servos indevotos",
+   "nota": "«indevotis» → «indevotos» (forma que o latim dá: «sem devoção»); alternativa: «ingratos»."
+  },
+  {
+   "bloco": "secao 6 trecho 2",
+   "latim": "Sed si dilectionis hinc fides est creaturam creaturae praestitisse, non facit magni meriti fidem vilis et spernenda jactura",
+   "traducao": "Mas se a fé do amor consiste nisto, em ter prestado uma criatura a uma criatura, uma perda vil e desprezível não faz fé de grande mérito",
+   "nota": "Função dos casos: «dilectionis» genitivo de «fides»; «creaturam» acusativo e «creaturae» dativo, sujeito e complemento do infinitivo «praestitisse» (aqui: ter prestado uma criatura a uma criatura); «magni meriti» genitivo de qualidade de «fidem»; «jactura» sujeito de «facit». Frase obscura; traduzi à letra. Vai para G."
+  },
+  {
+   "bloco": "secao 6 trecho 3",
+   "latim": "qui passibiliter patiebatur, non natura propria, sed carne propria",
+   "traducao": "que sofria de modo passível, não por natureza própria, mas pela carne própria",
+   "nota": "«passibiliter» → «de modo passível» (o glossário só dá «passível», «impassivelmente», «impassibilidade»); alternativa: «passivelmente». «natura propria» ablativo de causa: «por natureza própria»."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "latim": "«omnes enim peccaverunt et egent gratia Dei.» Rom. 3.",
+   "traducao": "“todos, com efeito, pecaram e carecem da graça de Deus.” Rm 3.",
+   "nota": "Aspas «» → “”; «Rom. 3.» → «Rm 3.» (forma brasileira; não conferido contra a Bíblia); «egent» + ablativo: «carecem de»."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "latim": "«Confitentur (inquit ad Tit. 1) se nosse Deum, factis autem negant.»",
+   "traducao": "“Confessam (diz, Tt 1) conhecer a Deus, mas pelas obras o negam.”",
+   "nota": "Parêntese dentro das aspas mantido (um «(» e um «)»); «inquit ad Tit. 1» → «diz, Tt 1» (forma brasileira de «ad Tit.»); alternativa: «diz a Tt 1»; «se nosse Deum» → «conhecer a Deus»."
+  },
+  {
+   "bloco": "secao 6 trecho 13",
+   "latim": "per virtutem sacramenti et offerentium responsionem",
+   "traducao": "pela virtude do sacramento e pela resposta dos que as oferecem",
+   "nota": "«sacramenti» → «sacramento» (o batismo, rito); «virtutem» → «virtude» (força do sacramento); «offerentium» → «dos que as oferecem» (as crianças: acusativo plural omitido, completado por «as», pronome sem palavra nova)."
+  },
+  {
+   "bloco": "secao 7 evangelho",
+   "latim": "ut manifestentur opera ejus quia in Deo sunt facta",
+   "traducao": "para que se manifestem as suas obras, porque foram feitas em Deus",
+   "nota": "Parma não põe vírgula antes de «quia»; pus vírgula, que em português marca a causal; o «quia» pode ser também «que» («manifestem que as suas obras foram feitas em Deus»); vai para G."
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "latim": "de qua, supra 1, Evangelista dixit: Erat lux vera",
+   "traducao": "da qual o evangelista disse acima em 1: Era a luz verdadeira",
+   "nota": "Sinal de fonte «supra 1» → «acima em 1» (como «infra 12»); «Evangelista» → «o evangelista» (minúscula, regra). Jo 1,9 não conferido."
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "latim": "nullus enim tenebras praehonorat luci",
+   "traducao": "ninguém, com efeito, honra mais as trevas do que a luz",
+   "nota": "«praehonorat» (honrar antes, preferir em honra): «honra mais ... do que»; «luci» dativo de comparação-preferência."
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "latim": "Quia vero quidam sunt ita molles ad eos qui pro virtute sunt labores, ut usque ad ultimum velint adhaerere malitiae",
+   "traducao": "Porque, porém, alguns são tão moles para os trabalhos que são pela virtude, que querem aderir à malícia até o fim",
+   "nota": "«ad eos qui pro virtute sunt labores» → «para os trabalhos que são pela virtude» (relativo com antecedente «labores» no fim); «ita ... ut» → «tão ... que»."
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "latim": "in horum injuriam subdit",
+   "traducao": "em injúria destes acrescenta",
+   "nota": "«in injuriam» → «em injúria de» (contra os que querem permanecer na malícia); alternativa: «para injúria deles»."
+  },
+  {
+   "bloco": "secao 7 trecho 5",
+   "latim": "10 Confess. (cap. 23).",
+   "traducao": "10 das Confissões (cap. 23).",
+   "nota": "A indicação está no corpo do texto (o autor Agostinho não traz indicação no cabeçalho); traduzi no texto como «10 das Confissões (cap. 23).»; nenhuma forma na tabela. Vai para G."
+  },
+  {
+   "bloco": "secao 7 trecho 8",
+   "latim": "nisi prius inscribat sibi ipsi viam rectam",
+   "traducao": "a não ser que antes inscreva para si mesmo o caminho reto",
+   "nota": "«inscribat» → «inscreva» (à letra); alternativa: «trace»."
+  },
+  {
+   "bloco": "secao 8 evangelho",
+   "latim": "Erat autem et Joannes baptizans in Ennon juxta Salim, quia aquae multae erant illic",
+   "traducao": "Havia também João batizando em Enon, junto a Salim, porque ali havia muitas águas",
+   "nota": "«Ennon» → «Enon» (nome de lugar, forma portuguesa); em Beda o latim traz «Aennon»; «illic» → «ali»; «quia» causal → «porque»."
+  },
+  {
+   "bloco": "secao 8 trecho 6",
+   "latim": "Salim oppidum est juxta Jordanem situm, ubi olim Melchisedech regnavit",
+   "traducao": "Salim é uma povoação situada junto ao Jordão, onde outrora reinou Melquisedec",
+   "nota": "«oppidum» → «povoação» (sem precedente; alternativas: «cidade», «vila»); «Melchisedech» → «Melquisedec» (forma de Marcos, mc00)."
+  },
+  {
+   "bloco": "secao 8 trecho 7",
+   "latim": "et pro voluntate lectorum ae regionum varietate",
+   "traducao": "e, conforme a vontade dos leitores e a variedade das regiões",
+   "nota": "«ae» → «ac» (tabela D5, l310:900:3681): «lectorum ac regionum varietate»; «pro voluntate» → «conforme a vontade»."
+  },
+  {
+   "bloco": "secao 8 trecho 7",
+   "latim": "in epist. (126) ad Evagrium.",
+   "traducao": "na carta (126) a Evágrio",
+   "nota": "«in epist.» → «na carta»; «ad Evagrium» → «a Evágrio» (nome sem precedente nos capítulos); a tabela só traz «ad Paulinam (epist. N)» → «a Paulina (carta N)». Vai para G."
+  },
+  {
+   "bloco": "secao 8 trecho 11",
+   "latim": "Non solum autem baptizatus est ab eo, ne baptismus Joannis melior baptismate Domini videretur.",
+   "traducao": "Não só foi batizado por ele, para que o batismo de João não parecesse melhor que o batismo do Senhor.",
+   "nota": "A frase termina sem o «mas também» esperado depois de «Non solum»; traduzi à letra. Nenhuma testemunha foi achada com a frase; não conferi na imagem. Vai para G."
+  },
+  {
+   "bloco": "secao 8 trecho 12",
+   "latim": "Quoniam enim ipsi quaestionem moverunt, sed non Judaeis Evangelista occulte monstrat",
+   "traducao": "Que, com efeito, eles mesmos moveram a questão, e não os judeus, o evangelista mostra ocultamente",
+   "nota": "«Quoniam» abre a oração completiva-sujeito de «monstrat» («Que ... eles mesmos moveram a questão»); «ipsi» = os discípulos de João; «sed non Judaeis» → «e não os judeus»."
+  },
+  {
+   "bloco": "secao 8 trecho 14",
+   "latim": "Hoc est, Quem tu baptizasti. Non autem dixerunt, Quem tu baptizasti: quia coacti essent et vocis ejus meminisse quae super eum est delata",
+   "traducao": "Isto é: Aquele que tu batizaste. Não disseram, porém, Aquele que tu batizaste: porque teriam sido forçados a lembrar também a voz que sobre ele foi enviada",
+   "nota": "O latim repete «Quem tu baptizasti» antes e depois de «Non autem dixerunt»; traduzi as duas vezes igual («Aquele que tu batizaste»). O primeiro é a explicação de «Qui erat tecum»; o segundo, o que não disseram. «coacti essent» (consecutiva irreal) → «teriam sido forçados». Nenhuma testemunha foi achada com a frase; não conferi na imagem."
+  },
+  {
+   "bloco": "secao 8 trecho 14",
+   "latim": "Quem tu clarum ostendisti, et circumspectum fecisti, eadem tibi audet",
+   "traducao": "Aquele que tu mostraste claro e fizeste notável, ousa as mesmas coisas para ti",
+   "nota": "«eadem tibi audet»: «eadem» acusativo neutro plural, «tibi» dativo. Obscuro: pode ser «ousa as mesmas coisas que tu» ou «ousa as mesmas coisas contra ti»; o Tesseract traz «eadem tibi audet» (Arquivo e Vivès não achados). Traduzi à letra («para ti»). Não conferi na imagem. Vai para G."
   }
  ],
  "erros_de_parma": [
@@ -166,6 +328,30 @@
    "le": "monte",
    "traducao": "do monte aos vales",
    "nota": "«mente» → «monte»."
+  },
+  {
+   "chave": "l308:1229:1080",
+   "bloco": "secao 5 trecho 6",
+   "parma": "cum,",
+   "le": "eum",
+   "traducao": "Para que todo aquele que crê nele, não pereça",
+   "nota": "«cum» → «eum»: «in eum»."
+  },
+  {
+   "chave": "l308:1179:2321",
+   "bloco": "secao 6 trecho 1",
+   "parma": "habeat vitam;",
+   "le": "habeat vitam aeternam;",
+   "traducao": "mas tenha a vida eterna; como se dissesse",
+   "nota": "Parma imprime «habeat vitam;»; leitura «habeat vitam aeternam;»."
+  },
+  {
+   "chave": "l310:900:3681",
+   "bloco": "secao 8 trecho 7",
+   "parma": "ae",
+   "le": "ac",
+   "traducao": "e a variedade das regiões",
+   "nota": "«ae» → «ac»: «lectorum ac regionum varietate»."
   }
  ],
  "exames": {}

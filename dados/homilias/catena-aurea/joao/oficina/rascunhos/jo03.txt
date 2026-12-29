@@ -3,7 +3,7 @@
 @original latim/jo03.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 2, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo03.json
-@parcial secoes 1-4
+@parcial secoes 1-8
 
 @secao 1 | Vulgata Jo 3,1-3 | atual Jo 3,1-3 | Parma p. 292 (Evangelho), p. 292–293 (comentário)
 
@@ -79,7 +79,7 @@ Mas quem de nós não vê, por exemplo, o vento sul indo do meio-dia ao norte, o
 O Espírito Santo é, pois, aquele que sopra onde quer, porque ele tem em seu poder de quem ilumine o coração com a graça da sua visita. E ouves a sua voz, quando, estando tu presente, fala aquele que está cheio do Espírito Santo.
 
 @trecho Agostinho | tratado 12
-Soa o Salmo, soa o Evangelho, soa o discurso divino, a voz é do espírito. Diz, pois, isto, porque pela palavra e pelo mistério está presente invisivelmente o Espírito Santo, para que nasçamos.
+Soa o Salmo, soa o Evangelho, soa o discurso divino, a voz é do espírito. Diz, pois, isto, porque pela palavra e pelo sacramento está presente invisivelmente o Espírito Santo, para que nasçamos.
 
 @trecho Alcuíno
 Portanto, não sabes de onde vem nem para onde vai: porque, ainda que o Espírito, estando tu presente, tenha enchido a alguém por uma hora, não se pode ver como entrou nele, ou como saiu; porque a natureza é invisível.
@@ -162,3 +162,167 @@ Admiras-te de que aqui estivesse no céu? Tais fez os seus discípulos. Ouve Pau
 
 @trecho Crisóstomo | mesma hom.
 Vê, porém, que o que parece muito elevado é indigno da sua grandeza: não está, com efeito, só no céu, mas em toda parte; e tudo enche. Mas ainda fala à fraqueza do ouvinte, querendo reconduzi-lo pouco a pouco.
+
+@secao 5 | Vulgata Jo 3,14-15 | atual Jo 3,14-15 | Parma p. 292 (Evangelho), p. 295–296 (comentário)
+
+@evangelho
+E assim como Moisés exaltou a serpente no deserto, assim importa que seja exaltado o Filho do homem; para que todo aquele que crê nele não pereça, mas tenha a vida eterna.
+
+@trecho Crisóstomo | hom. 26 sobre João, no lugar citado
+Tendo dito o benefício do batismo, introduz a causa dele, isto é, a cruz, dizendo: E assim como Moisés exaltou a serpente no deserto, assim importa que seja exaltado o Filho do homem.
+
+@trecho Beda
+Conduz o mestre da lei mosaica ao sentido espiritual da mesma lei, recordando a velha história, e expondo-a como feita em figura da sua paixão e da salvação humana.
+
+@trecho Agostinho | Sobre os méritos e a remissão dos pecados (cap. 32)
+Pelas investidas, com efeito, das serpentes muitos morriam no deserto; e assim Moisés, por preceito do Senhor, exaltou no deserto uma serpente de bronze: vendo-a, eram curados continuamente. A serpente exaltada é a morte de Cristo, no modo de significar em que pelo que efetua se significa o que é efetuado. Da serpente, com efeito, veio a morte, que persuadiu ao homem o pecado, pelo qual merece morrer; o Senhor, porém, não transferiu para a sua carne o pecado como o veneno da serpente, mas a morte, para que houvesse, na semelhança da carne do pecado, a pena sem a culpa: de modo que, na carne do pecado, se desfizessem a pena e a culpa.
+
+@trecho Teofilato | neste lugar
+Vejas, pois, a figura em confronto com a verdade: ali, com efeito, a semelhança da serpente tem a espécie, de fato, da fera, mas não tem veneno; assim também aqui Cristo, livre do pecado, veio em semelhança da carne do pecado. Ao ouvires, porém, ser exaltado, entendas a suspensão no alto, para que santificasse o ar aquele que tinha santificado a terra andando nela: entendas também pela exaltação a glória: pois aquela altura da cruz fez-se glória de Cristo: naquilo, com efeito, em que quis ser julgado, nisto julgou o príncipe deste mundo. Adão, com efeito, morreu justamente, porque pecou; o Senhor, porém, injustamente, porque não cometeu pecado. Depois, pois, que injustamente sofreu a morte, superou aquele que o entregou à morte, e assim libertou Adão da morte. Mas nisto se achou vencido: não pôde, com efeito, na cruz entristecer o Senhor para que odiasse os que o crucificavam; mas antes os amava, e orava por eles. Assim, pois, a cruz de Cristo fez-se a sua exaltação e glória.
+
+@trecho Crisóstomo | mesma hom.
+Por isso também não disse, Importa que seja pendurado o Filho do homem, mas Exaltado, porque isto parecia mais honroso: por isso, tanto por causa do ouvinte como por causa da figura, pôs isto; para que aprendas que as coisas velhas são aparentadas com as novas; depois, para que conheças que não foi à paixão contra a vontade; e ainda para que aprendas que daí nasce a salvação para muitos.
+
+@trecho Agostinho | mesmo livro e capítulo
+Assim, pois, como então quem contemplava a serpente exaltada era curado do veneno e libertado da morte; assim agora quem se conforma à semelhança da morte de Cristo pela fé e pelo seu batismo, é libertado do pecado pela justificação e da morte pela ressurreição: isto é, com efeito, o que diz: Para que todo aquele que crê nele, não pereça, mas tenha a vida eterna. Que necessidade há, pois, de que a criança se conforme à morte de Cristo pelo batismo, se não foi de modo algum envenenada pela mordedura da serpente?
+
+@trecho Crisóstomo | mesma hom.
+Atende, porém, que pôs a paixão obscuramente, para que, por suas palavras, o ouvinte não se entristecesse; o fruto da paixão, porém, pôs manifestamente. Se, com efeito, os que creem no crucificado não perecem; muito mais não perece o que foi crucificado.
+
+@trecho Agostinho | tratado 12
+Isto, porém, é o que há de diferente entre a imagem figurada e a própria coisa: aqueles eram curados da morte para a vida temporal; estes, porém, para que tenham a vida eterna.
+
+@secao 6 | Vulgata Jo 3,16-18 | atual Jo 3,16-18 | Parma p. 292 (Evangelho), p. 296–297 (comentário)
+
+@evangelho
+Assim, com efeito, Deus amou o mundo, de modo que deu o seu Filho unigênito; para que todo aquele que crê nele não pereça, mas tenha a vida eterna. Não enviou, com efeito, Deus o seu Filho ao mundo para que julgue o mundo, mas para que o mundo seja salvo por ele. Quem crê nele não é julgado: quem, porém, não crê, já está julgado; porque não crê no nome do Filho unigênito de Deus.
+
+@trecho Crisóstomo | mesma hom.
+Porque tinha dito: Importa que seja exaltado o Filho do homem, com o que ocultamente significou a morte; para que o ouvinte não se entristecesse com estas palavras, suspeitando dele algo humano, e julgando que a morte dele não é salutar; isto reconduz à retidão, dizendo ser Filho de Deus aquele que é dado à morte, e a morte dele causa da vida eterna: por isso diz: Assim, com efeito, Deus amou o mundo, de modo que deu o seu Filho unigênito: para que todo aquele que crê nele não pereça, mas tenha a vida eterna; como se dissesse: Não te admires de que eu deva ser exaltado, para que vós sejais salvos: pois também ao Pai isto parece bom; ele que de tal modo nos amou, que deu o Filho por servos indevotos. Dizendo, porém, Assim Deus amou o mundo, indica a grande intensidade do amor. Grande, com efeito, e infinita é a distância: aquele que é imortal, que é sem princípio, que é grandeza infinita, amou os que são da terra e da cinza, cheios de infinitos pecados. Mas também as coisas que depois disto põe são demonstrativas de grande amor: não deu, com efeito, um servo, nem um anjo, nem um arcanjo, mas o seu Filho. De novo, se tivesse muitos filhos e tivesse dado um, isto seria também o máximo; agora, porém, deu o Filho único; por isso acrescenta, Unigênito.
+
+@trecho Hilário | 6 da Trindade (antes do fim)
+Mas se a fé do amor consiste nisto, em ter prestado uma criatura a uma criatura, uma perda vil e desprezível não faz fé de grande mérito. Preciosas, porém, são as coisas que recomendam a caridade, e as coisas grandes se avaliam por grandes. Deus, amando o mundo, deu o Filho não adotivo, mas seu e unigênito. Aqui há propriedade, há nascimento, há verdade; não há criação, não há adoção, não há falsidade: aqui está a fé do amor e da caridade, de modo que, para a salvação do mundo, tivesse prestado o seu Filho e unigênito.
+
+@trecho Teofilato | neste lugar
+Parece-me, porém, que, assim como disse acima que o Filho do homem desceu do céu, embora a carne não tenha descido do céu, mas por causa da única pessoa em Cristo atribui ao homem as coisas que são de Deus; também agora, ao contrário, apropria ao Verbo de Deus as coisas que são do homem: pois Deus, Filho de Deus, permaneceu impassível; mas porque era um só, segundo a hipóstase, o Filho de Deus e o homem que sustentou a paixão; diz-se ser dado à morte o Filho, que sofria de modo passível, não por natureza própria, mas pela carne própria. Há, porém, uma grandíssima utilidade que se seguiu de tal doação, que excede a mente humana: segue-se, com efeito: Para que todo aquele que crê nele não pereça, mas tenha a vida eterna. O Antigo Testamento, com efeito, prometia aos que o guardavam a longura de dias; o Evangelho, porém, a vida eterna e indissolúvel.
+
+@trecho Agostinho
+Deve-se notar, porém, que repete do Filho de Deus unigênito as mesmas coisas que tinha dito de antemão do Filho do homem exaltado na cruz, dizendo: Para que todo aquele que crê nele: porque o mesmo Redentor e Criador nosso, Filho de Deus existindo antes dos séculos, fez-se Filho do homem no fim dos séculos; para que quem pela potência da sua divindade nos tinha criado para fruirmos a bem-aventurança da vida perene, ele mesmo pela fragilidade da nossa humanidade nos restaurasse para recebermos a vida que perdemos.
+
+@trecho Alcuíno
+Verdadeiramente, porém, pelo Filho de Deus terá o mundo a vida, porque não veio ao mundo por outra causa senão para salvar o mundo: por isso se segue: Não enviou, com efeito, Deus o seu Filho para que julgue o mundo, mas para que o mundo seja salvo por ele.
+
+@trecho Agostinho | tratado 12
+Por que, com efeito, foi chamado Salvador do mundo, senão para salvar o mundo? Portanto, no que depende do médico, veio sanar o doente. Mata-se a si mesmo quem não quer observar os preceitos do médico, ou os despreza.
+
+@trecho Crisóstomo | hom. 27
+Mas porque isto diz, muitos dos preguiçosos, na grandeza dos pecados e na superabundância da negligência, abusando da misericórdia de Deus, dizem: Não há geena, não há suplício: Deus nos perdoa todos os pecados. Mas deve-se considerar que são duas as vindas de Cristo: a que já se fez, e a que será. E a primeira, de fato, fez-se não para julgar as coisas feitas por nós, mas para perdoar. A segunda, porém, não para perdoar, mas para julgar. Da primeira, pois, diz: Não vim para julgar o mundo: porque, com efeito, é clemente, não faz juízo, mas por ora a remissão de todos os pecados, pelo batismo primeiro e depois pela penitência: porque, se não tivesse feito deste modo, todos juntos estariam perdidos: “todos, com efeito, pecaram e carecem da graça de Deus.” Rm 3. Para que, pois, ninguém cresse pecar impunemente, acrescenta a pena do que não crê. Quem crê nele não é julgado. Quem crê, diz, não quem investiga. Que, pois, se tem uma vida imunda? Sobretudo, de fato, diz Paulo que tais não são fiéis: “Confessam (diz, Tt 1) conhecer a Deus, mas pelas obras o negam.” Mas isto significa aquilo: que, segundo isto, quem crê não é julgado; mas sofrerá pena mais grave pelas obras; não será atormentado, porém, por causa da infidelidade.
+
+@trecho Alcuíno
+Mas quem crê nele e adere a ele como o membro à cabeça, não será julgado.
+
+@trecho Agostinho | tratado 22
+Que esperavas, porém, que haveria de dizer daquele que não crê, senão que é julgado? Mas vê o que diz: Quem, porém, não crê, já está julgado. Ainda não apareceu o juízo, mas já se fez o juízo. Conhece, com efeito, o Senhor os que são seus; conhece os que permanecem para a coroa e os que permanecem para a chama.
+
+@trecho Crisóstomo | hom. 27
+Ou diz isto porque o próprio descrer é suplício do impenitente: estar, com efeito, fora da luz, também em si mesmo, é o máximo suplício. Ou anuncia de antemão o que será. Assim como, com efeito, quem mata um homem, ainda que não tenha sido ainda condenado pela sentença do juiz, foi contudo condenado pela natureza do fato; assim também quem é incrédulo; como também Adão, no dia em que comeu da árvore, morreu.
+
+@trecho Gregório | liv. 26 dos Morais (cap. 24, nos exemplares novos, 20)
+Ou de outro modo. No juízo final alguns não são julgados e perecem, dos quais aqui se diz: Quem não crê já está julgado. Não se discute, com efeito, então a causa dos que se retiram da vista do juiz severo já com a condenação da sua infidelidade. Os que retêm, porém, a profissão da fé, mas não têm as obras da profissão, são arguidos para que pereçam. Os que, porém, nem sequer mantiveram os sacramentos da fé, não ouvem na última apreciação a repreensão do juiz: porque, prejulgados nas trevas da sua infidelidade, não merecem ser arguidos pela invectiva daquele que tinham desprezado. O príncipe, com efeito, regendo uma república terrena, pune de um modo o cidadão que delinque no interior, e de outro o inimigo que se rebela no exterior. Naquele consulta as suas leis; contra o inimigo, porém, move guerras, e retribui os tormentos dignos da sua malícia; do mal dele, porém, não indaga o que a lei tenha: pois não é necessário que seja morto pela lei quem nunca pôde ser retido pela lei.
+
+@trecho Alcuíno
+Por que, porém, é julgado quem não crê, indica a causa dizendo: Porque não crê no nome do Filho unigênito de Deus. Neste nome, com efeito, só há salvação. Deus não tem muitos filhos que possam salvar; tem este unigênito, por quem salva.
+
+@trecho Agostinho | Sobre os méritos e a remissão dos pecados, liv. 1 (cap. 33)
+Onde, pois, pomos as crianças batizadas, senão entre os que creram? Isto, com efeito, lhes é adquirido pela virtude do sacramento e pela resposta dos que as oferecem; e por isso, os que não foram batizados, estabelecemos entre os que não creram.
+
+@secao 7 | Vulgata Jo 3,19-21 | atual Jo 3,19-21 | Parma p. 292 (Evangelho), p. 297–298 (comentário)
+
+@evangelho
+Este é, porém, o juízo: que a luz veio ao mundo, e os homens amaram mais as trevas do que a luz: eram, com efeito, más as suas obras. Todo aquele, com efeito, que age mal odeia a luz, e não vem à luz, para que não sejam arguidas as suas obras; quem, porém, faz a verdade, vem à luz, para que se manifestem as suas obras, porque foram feitas em Deus.
+
+@trecho Alcuíno
+Dá a causa por que não creram, e por que são justamente condenados, dizendo: Este é, porém, o juízo: que a luz veio ao mundo.
+
+@trecho Crisóstomo | hom. 27
+Como se dissesse: Acaso eles a buscaram ou se esforçaram para encontrá-la? A própria luz veio a eles, e eles não lhe saíram ao encontro: por isso se segue: E os homens amaram mais as trevas do que a luz. Aqui os priva de toda desculpa quanto ao resto: veio, com efeito, para arrancar das trevas e conduzir à luz. Quem, pois, se compadecerá daquele que não quer ir à luz?
+
+@trecho Beda | sobre: A luz veio ao mundo
+A si mesmo chama luz, da qual o evangelista disse acima em 1: Era a luz verdadeira. Trevas, porém, chama os pecados. Depois, porque parecia a muitos incrível o que foi dito (ninguém, com efeito, honra mais as trevas do que a luz), acrescenta a causa por que sofreram isto, dizendo: Eram, com efeito, más as suas obras. E se, de fato, tivesse vindo para o juízo, isto teria alguma razão: quem, com efeito, é cônscio de males, costuma fugir do juiz; mas ao que perdoa correm os que delinquiram. Convinha, pois, que os que eram cônscios, em si mesmos, de muitos pecados, corressem sobretudo a Cristo que vinha para perdoar; o que também se fez em muitos: pois os publicanos e pecadores, vindo, recostavam-se com Jesus. Porque, porém, alguns são tão moles para os trabalhos que são pela virtude, que querem aderir à malícia até o fim; em injúria destes acrescenta: Todo aquele que age mal odeia a luz: o que, de fato, se disse dos que escolhem permanecer na malícia.
+
+@trecho Alcuíno
+Porque todo aquele que age mal odeia a luz; isto é, quem está na intenção de pecar, a quem agrada o pecado, odeia a luz, que descobre o pecado.
+
+@trecho Agostinho
+10 das Confissões (cap. 23). Porque não querem ser enganados e querem enganar, amam-na quando ela se indica a si mesma, e odeiam-na quando a própria luz os indica. Daí lhes será retribuído que os manifeste contra a vontade deles, e que ela mesma não lhes seja manifesta. Amam, pois, a verdade que brilha, odeiam-na quando os repreende: por isso se segue: E não vem à luz, para que não sejam arguidas as suas obras.
+
+@trecho Crisóstomo | hom. 27 sobre João
+Aquele, com efeito, que vive no paganismo, ninguém o repreende, porque tem deuses tais, e demonstra obras dignas das doutrinas; os que, porém, são de Cristo e vivem mal, são acusados por todos os retos. Se, porém, há gentios que vivem retamente, isto manifestamente não sei. Não me digas, com efeito, os que são, por natureza, mansos e honestos; isto, com efeito, não é virtude; mas dize aquele que sofre violência das paixões, e vive sabiamente; mas não o tens decerto. Se, com efeito, o anúncio do reino e as ameaças da geena e tantas outras provas mal retêm os homens na virtude, sem serem persuadidos por nenhuma destas coisas passarão além da virtude. Se, porém, fingem hipocrisia, fazem-no por causa da glória; por isso, quando puderem ocultar-se, não deixarão de usar dos maus desejos. Que utilidade há também em que alguém seja sóbrio e não roube, mas seja servo da vã glória? Isto, com efeito, não é viver retamente. O servo da vã glória, com efeito, não é menor que o fornicador: faz, com efeito, muitas coisas e mais graves. Se, porém, alguns vivem retamente entre os gentios, isto não se opõe a este discurso: porque não acontece com frequência, mas raramente.
+
+@trecho Beda
+Moralmente, também amam mais as trevas do que a luz aqueles que perseguem com ódios e detrações os seus pregadores que bem ensinam.
+
+@ligacao
+Segue-se: Quem, porém, faz a verdade, vem à luz, para que se manifestem as suas obras, porque foram feitas em Deus.
+
+@trecho Crisóstomo | hom. 27
+Não diz isto, porém, dos que foram feitos cristãos desde o início; mas só dos que, vindos dos gentios ou dos judeus, haviam de ser transpostos à fé reta. Mostra, com efeito, que ninguém, vivendo no erro, escolherá vir à fé, a não ser que antes inscreva para si mesmo o caminho reto.
+
+@trecho Agostinho | Sobre os méritos e a remissão dos pecados (liv. 1, cap. 53)
+Diz, porém, feitas em Deus as obras daquele que vem à luz: porque entende que a sua justificação não pertence aos seus méritos, mas à graça de Deus.
+
+@trecho Agostinho | sobre João (tratado 12)
+Mas se Deus achou más todas as obras, como é que alguns fizeram a verdade e vieram à luz, isto é, a Cristo? Mas amaram (diz acima) as trevas mais do que a luz: ali pôs a força. Muitos amaram os seus pecados, muitos os confessaram. Deus acusa os teus pecados: se tu também os acusas, unes-te a Deus. Convém que odeies em ti a tua obra, e ames em ti a obra de Deus. O início das boas obras é a confissão das obras más: e então fazes a verdade, porque não te afagas, não te lisonjeias. Vens, porém, à luz, porque isto mesmo, que o teu pecado te desagradou, não te desagradaria se Deus não te iluminasse, e a sua verdade não te mostrasse. Faz, porém, alguém a verdade da confissão, e vem à luz nas boas obras, também por causa daquelas coisas que parecem ser pecados pequenos da língua, ou dos pensamentos, ou da demora em coisas permitidas; porque os muitos pecados pequenos, se são negligenciados, matam. Pequenas são as gotas que enchem o rio; pequenos são os grãos de areia; mas se se impõe muita areia, a areia comprime e oprime. Isto faz a sentina negligenciada, o que faz a onda que irrompe pouco a pouco. Pela sentina entra; mas, entrando por muito tempo e não sendo esgotada, afunda a nave. Que é, porém, esgotar, senão agir com boas obras para que os pecados não esmaguem, gemendo, jejuando, dando, perdoando?
+
+@secao 8 | Vulgata Jo 3,22-26 | atual Jo 3,22-26 | Parma p. 292 (Evangelho), p. 298–299 (comentário)
+
+@evangelho
+Depois disto veio Jesus e os seus discípulos à terra da Judeia, e ali se demorava com eles, e batizava. Havia também João batizando em Enon, junto a Salim, porque ali havia muitas águas; e vinham e eram batizados: ainda não tinha sido, com efeito, João lançado no cárcere. Houve, porém, uma questão dos discípulos de João com os judeus sobre a purificação. E foram a João, e lhe disseram: Rabi, aquele que estava contigo além do Jordão, a quem deste testemunho, eis que este batiza, e todos vão a ele.
+
+@trecho Crisóstomo | hom. 28 sobre João
+Nada mais aberto nem mais forte do que a verdade; ela não quer ocultar-se, nem teme o perigo, nem treme diante de ciladas, nem deseja a glória que vem de muitos, a nenhuma das coisas humanas sujeita: por isso também o Senhor subia a Jerusalém nas solenidades, não se ostentando, nem amando a honra, mas para propor a muitos as suas doutrinas e a utilidade dos milagres. Depois que, porém, as solenidades se dissolviam, vinha com frequência ao Jordão, porque também ali acorriam as multidões: por isso se diz: Depois disto veio Jesus e os seus discípulos à terra da Judeia, e ali se demorava com eles.
+
+@trecho Beda
+Diz, porém, Depois disto, não logo depois da disputa com Nicodemos, que se fez em Jerusalém, mas, passado um espaço de tempo, voltou da Galileia à Judeia.
+
+@trecho Alcuíno
+Pela Judeia, de fato, são significados os que confessam, a quem Cristo visita: onde, com efeito, há confissão dos pecados ou dos louvores divinos, ali vem Cristo e os seus discípulos, isto é, a sua doutrina e iluminação, e ali se demora purificando dos vícios: por isso se segue: E ali se demorava com eles, e batizava.
+
+@trecho Crisóstomo | mesma hom.
+Como, porém, o evangelista diz depois que Jesus não batizava, mas os seus discípulos, é manifesto que também aqui diz isto: que só os discípulos batizavam.
+
+@trecho Agostinho | tratado 13
+Batizado, porém, o Senhor, batizava, não com o batismo com que foi batizado: foi batizado, com efeito, por um servo, mostrando o caminho da humildade, e conduzindo ao batismo do Senhor, isto é, ao seu. Batizava, com efeito, Jesus como Senhor, como Filho de Deus.
+
+@trecho Beda
+Já batizando Cristo, ainda batiza João: porque ainda permanece a sombra, e não deve cessar o Precursor até que a verdade se manifeste: por isso se segue: Havia também João batizando em Enon, junto a Salim. Aennon, em hebraico, é água: por isso, como que abrindo a interpretação do nome, acrescenta: Porque ali havia muitas águas. Salim é uma povoação situada junto ao Jordão, onde outrora reinou Melquisedec.
+
+@trecho Jerônimo | na carta (126) a Evágrio
+Nem importa se se diz Salem ou Salim, uma vez que os hebreus muito raramente usam vogais no meio das letras, e, conforme a vontade dos leitores e a variedade das regiões, as mesmas palavras se proferem com sons e acentos diversos.
+
+@ligacao
+Segue-se: E vinham, e eram batizados.
+
+@trecho Beda
+Quanto aproveita aos catecúmenos ainda não batizados a doutrina da fé, tanto aproveitou o batismo de João antes do batismo de Cristo: porque, assim como ele pregava a penitência e anunciava o batismo de Cristo, e atraía ao conhecimento da verdade que apareceu ao mundo; assim os ministros da Igreja primeiro instruem os que vêm à fé, depois lhes arguem os pecados, em seguida prometem no batismo de Cristo a remissão, e assim os atraem ao conhecimento e ao amor da verdade.
+
+@trecho Crisóstomo | mesma hom.
+Batizando, porém, os discípulos de Jesus, não cessou João de batizar até o encarceramento; o que o evangelista significa quando acrescenta: Ainda não tinha sido, com efeito, João lançado no cárcere.
+
+@trecho Beda
+Eis que nota abertamente os feitos de Cristo antes de João encarcerado; os quais os outros omitiram, começando pelos que se fizeram depois que João foi lançado no cárcere.
+
+@trecho Agostinho | tratado 13
+Por que, porém, batizava João? Porque convinha que o Senhor fosse batizado. Não só foi batizado por ele, para que o batismo de João não parecesse melhor que o batismo do Senhor.
+
+@trecho Crisóstomo | hom. 28 sobre João
+Mas por causa de quê batizava até então? Se, com efeito, tivesse cessado, julgar-se-ia que o fazia por zelo ou ira; mas, persistindo, não adquiria glória para si mesmo, mas enviava os ouvintes a Cristo. E fazia isto com muito mais eficácia do que os discípulos de Cristo, porque o seu testemunho era insuspeitável, e tinha maior glória diante de todos; por isso também ainda batizava, para não lançar os seus discípulos em maior zelo. Estimo, porém, que também por isso foi permitida a morte de João, e, tirado ele do meio, Jesus começou a pregar sobretudo, para que a afeição de toda a multidão passasse a Cristo, e não se dividisse mais pelas opiniões que havia sobre ambos. Com zelotipia, com efeito, estando os discípulos de João para com os discípulos de Cristo e para com o próprio Cristo, porque viram os discípulos de Cristo batizando, começaram a dizer aos que eram batizados, como se o batismo de João tivesse algo maior que o batismo dos discípulos de Cristo: por isso se acrescenta: Houve, pois, uma questão dos discípulos de João com os judeus sobre a purificação. Que, com efeito, eles mesmos moveram a questão, e não os judeus, o evangelista mostra ocultamente, não dizendo que o judeu perguntou, mas que se fez a questão dos discípulos de João.
+
+@trecho Agostinho | tratado 13
+Entendas, pois, que os judeus disseram que Cristo era maior, e que se devia acorrer ao batismo dele; aqueles, porém, ainda não entendendo, defendiam o batismo de João. Chegou-se, pois, ao próprio João, para que resolvesse a questão: por isso se segue: E foram a João, e lhe disseram: Rabi, aquele que estava contigo além do Jordão.... eis que batiza.
+
+@trecho Crisóstomo | mesma hom.
+Isto é: Aquele que tu batizaste. Não disseram, porém, Aquele que tu batizaste: porque teriam sido forçados a lembrar também a voz que sobre ele foi enviada; mas dizem, Que estava contigo, como quem tinha a ordem de discípulo, nada tendo mais que nós, agora, separando-se de ti, batiza. Acrescentam, porém, A quem também deste testemunho; como se dissessem: Aquele que tu mostraste claro e fizeste notável, ousa as mesmas coisas para ti; e isto é o que dizem. Eis que este batiza. Não julgavam, porém, excitá-lo só nisto, mas também em que, quanto ao resto, o que era deles era reprovado: por isso acrescentam: E todos vão a ele.
+
+@trecho Alcuíno
+Como se dissessem: Deixado tu, todos correm ao batismo daquele que tu batizaste.
