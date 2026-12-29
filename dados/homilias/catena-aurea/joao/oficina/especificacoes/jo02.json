@@ -1,5 +1,144 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "secao 1 trecho 3",
+   "antes": "Foi também convidado Jesus e os seus discípulos às núpcias",
+   "depois": "Foi também convidado Jesus, e os seus discípulos, para as núpcias",
+   "motivo": "R-jo02-01 (revisor): o lema segue o bloco do Evangelho"
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "antes": "convidado já adulto",
+   "depois": "convidado já jovem",
+   "motivo": "R-jo02-02 (revisor): «juvenis»"
+  },
+  {
+   "bloco": "secao 1 trecho 11",
+   "antes": "no lugar citado (sobre: Que há entre mim e ti, mulher)?",
+   "depois": "no lugar citado (sobre: Que há entre mim e ti, mulher?)",
+   "motivo": "R-jo02-03 (revisor): o «?» é da citação; Parma o imprime fora do parêntese (G-01)"
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "antes": "mas que as mesmas comportassem duas, as que também três",
+   "depois": "mas que as mesmas comportassem duas e também três",
+   "motivo": "R-jo02-04 (revisor): construção"
+  },
+  {
+   "bloco": "secao 2 trecho 8",
+   "antes": "os que, porém, têm confiado o serviço dos banquetes",
+   "depois": "aqueles, porém, a quem foi confiado o serviço dos banquetes",
+   "motivo": "R-jo02-05 (revisor): «quibus … commissum est» (G-05)"
+  },
+  {
+   "bloco": "secao 2 trecho 16",
+   "antes": "sobre: As núpcias foram feitas em Caná da Galileia",
+   "depois": "sobre: Fizeram-se núpcias em Caná da Galileia",
+   "motivo": "R-jo02-06 (revisor): a indicação cita o lema como no Evangelho"
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "antes": "não se tinham de modo algum para Cristo",
+   "depois": "não estavam bem dispostos para com Cristo",
+   "motivo": "R-jo02-07 (revisor): «non sane se habebant ad Christum»"
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "antes": "homil. 22",
+   "depois": "hom. 22",
+   "motivo": "R-jo02-08 (revisor): forma das indicações (tabela de Marcos: «homil.» = «hom.»)"
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "antes": "exemplo de quanta solicitude devemos nos submeter",
+   "depois": "exemplo de com quanto cuidado devemos submeter-nos",
+   "motivo": "R-jo02-09 (revisor): construção"
+  },
+  {
+   "bloco": "secao 4 trecho 5",
+   "antes": "As ovelhas também e os bois e o dinheiro dos cambistas derramou, e as mesas derrubou,",
+   "depois": "Também as ovelhas e os bois, e derramou o dinheiro dos cambistas, e derrubou as mesas,",
+   "motivo": "R-jo02-10 (revisor): o lema segue o bloco do Evangelho"
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "antes": "Consideremos, porém, que não pareça enorme que",
+   "depois": "Consideremos, porém, se acaso não parece desmedido que",
+   "motivo": "R-jo02-11 (revisor): «ne forte enorme videatur»"
+  },
+  {
+   "bloco": "secao 4 trecho 7",
+   "antes": "não uma vez, mas repetidamente",
+   "depois": "não uma vez, mas de novo",
+   "motivo": "R-jo02-12 (revisor): «iterato»"
+  },
+  {
+   "bloco": "secao 4 trecho 17",
+   "antes": "espalha o peso do bronze como indigno de ser retido",
+   "depois": "espalha os pesos do bronze como indignos de serem retidos",
+   "motivo": "R-jo02-13 (revisor): «pondera»: plural (G-13)"
+  },
+  {
+   "bloco": "secao 4 trecho 17",
+   "antes": "e derrubou as mesas postas",
+   "depois": "e derruba as mesas postas",
+   "motivo": "R-jo02-14 (revisor): «subvertit»: presente, como os verbos em volta"
+  },
+  {
+   "bloco": "secao 4 trecho 21",
+   "antes": "Dão dinheiro a juros no templo",
+   "depois": "Emprestam dinheiro no templo",
+   "motivo": "R-jo02-15 (revisor): «nummos mutuo dant»"
+  },
+  {
+   "bloco": "secao 5 trecho 2",
+   "antes": "Aquele, porém, que de modo algum, antecipando-se aos que não pedem, dá também sinais, não teria repelido os que pedem,",
+   "depois": "Aquele, porém, que se antecipa aos que não pedem e dá sinais, decerto não teria repelido aqui os que pedem,",
+   "motivo": "R-jo02-16 (revisor): «is utique qui non petentes praeoccupat, et signa dat, hic petentes avertisset»"
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "antes": "e “membros de um membro.”",
+   "depois": "e “membros de membro.”",
+   "motivo": "R-jo02-17 (revisor): «membra de membro» (1Cor 12,27); as aspas ficam onde Parma as imprime, como a verificação pede (G-17)"
+  },
+  {
+   "bloco": "secao 5 trecho 11",
+   "antes": "como recebendo o que foi transmitido pelos maiores, guarda a autoridade da Igreja",
+   "depois": "como a autoridade da Igreja o guarda, recebendo-o transmitido pelos maiores",
+   "motivo": "R-jo02-18 (revisor): construção: «Ecclesiae custodit auctoritas»"
+  },
+  {
+   "bloco": "secao 5 trecho 13",
+   "antes": "anatolê",
+   "depois": "anatoli",
+   "motivo": "R-jo02-19 (revisor): como a edição imprime (G-20)"
+  },
+  {
+   "bloco": "secao 5 trecho 15",
+   "antes": "sobre o passo: Al ille dicebat de templo",
+   "depois": "sobre o passo: Mas ele dizia do templo",
+   "motivo": "R-jo02-20 (revisor): Parma imprime «At ille dicebat de templo» (latim corrigido, D6; G-18)"
+  },
+  {
+   "bloco": "secao 5 trecho 18",
+   "antes": "a fé que é pela aparência",
+   "depois": "a fé que é pela visão",
+   "motivo": "R-jo02-21 (revisor): «ex specie»"
+  },
+  {
+   "bloco": "secao 6 trecho 4",
+   "antes": "e faz o sinal da cruz",
+   "depois": "e persigna-se",
+   "motivo": "R-jo02-22 (revisor): «signat se» (G-22)"
+  },
+  {
+   "bloco": "secao 6 trecho 6",
+   "antes": "que só plasmou os corações",
+   "depois": "o único que plasmou os corações",
+   "motivo": "R-jo02-23 (revisor): «qui solus corda plasmavit»"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "secao 1 trecho 2",
@@ -28,7 +167,7 @@
   {
    "bloco": "secao 1 trecho 5",
    "latim": "e prophetico viduae Annae ore mox natus benedicitur; a nuptiarum celebratoribus jam juvenis invitatus, has praesentia suae virtutis honorat.",
-   "traducao": "foi, pela boca profética da viúva Ana, logo depois de nascido, bendito; convidado já adulto pelos celebrantes das núpcias, honra-as com a presença do seu poder.",
+   "traducao": "foi, pela boca profética da viúva Ana, logo depois de nascido, bendito; convidado já jovem pelos celebrantes das núpcias, honra-as com a presença do seu poder.",
    "nota": "Duas orações com o mesmo sujeito (Cristo), em «foi bendito» com traço do latim (benedicitur, presente); traduzi «foi ... bendito» (presente histórico); «juvenis» → «adulto»; «has» → «as» (as núpcias)."
   },
   {
@@ -112,7 +251,7 @@
   {
    "bloco": "secao 2 trecho 5",
    "latim": "non ita accipiendum est quod aliae binas, aliae ternas; sed eaedem ipsae caperent binas quae etiam ternas.",
-   "traducao": "não se deve entender que umas fossem de duas, outras de três; mas que as mesmas comportassem duas, as que também três.",
+   "traducao": "não se deve entender que umas fossem de duas, outras de três; mas que as mesmas comportassem duas e também três.",
    "nota": "«aliae ... aliae» → «umas ... outras»; elipse do verbo nas completivas; «eaedem ipsae ... quae etiam» → «as mesmas ... as que também»."
   },
   {
@@ -136,7 +275,7 @@
   {
    "bloco": "secao 2 trecho 8",
    "latim": "hi autem quibus ministratio conviviorum credita est, maxime vigiles sunt, unum opus habentes ut ornate et ordinate omnia disponantur",
-   "traducao": "os que, porém, têm confiado o serviço dos banquetes são sumamente vigilantes, tendo uma só tarefa: que tudo se disponha com ornato e ordem",
+   "traducao": "aqueles, porém, a quem foi confiado o serviço dos banquetes são sumamente vigilantes, tendo uma só tarefa: que tudo se disponha com ornato e ordem",
    "nota": "«hi quibus ministratio credita est» → «os a quem foi confiado o serviço»; traduzi com o verbo no ativo de «têm confiado» (leitura menos exata: alternativa «aqueles a quem foi confiado»); «ut omnia disponantur» → «que tudo se disponha»."
   },
   {
@@ -256,7 +395,7 @@
   {
    "bloco": "secao 3 trecho 6",
    "latim": "qui enim civitatem habitabant illam, non sane se habebant ad Christum, sed erant valde corrupti",
-   "traducao": "pois os que habitavam aquela cidade não se tinham de modo algum para Cristo, mas eram muito corruptos",
+   "traducao": "pois os que habitavam aquela cidade não estavam bem dispostos para com Cristo, mas eram muito corruptos",
    "nota": "«non sane se habebant ad Christum» → «não se tinham de modo algum para Cristo» (não se comportavam bem para com ele); frase obscura; traduzi à letra."
   },
   {
@@ -322,7 +461,7 @@
   {
    "bloco": "secao 4 trecho 6",
    "latim": "Consideremus autem, ne forte enorme videatur quod Dei Filius captis funiculis parat sibi flagellum ad ejiciendum de templo.",
-   "traducao": "Consideremos, porém, que não pareça enorme que o Filho de Deus, tomadas cordas, prepare para si um açoite para expulsar do templo.",
+   "traducao": "Consideremos, porém, se acaso não parece desmedido que o Filho de Deus, tomadas cordas, prepare para si um açoite para expulsar do templo.",
    "nota": "«ne forte» → «que não» (receio: «que não pareça»); «captis funiculis» → «tomadas cordas»; «parat» presente de «Dei Filius» (sujeito)."
   },
   {
@@ -394,13 +533,13 @@
   {
    "bloco": "secao 4 trecho 17",
    "latim": "et spargit aeris pondera velut indigna in domo Dei retineri",
-   "traducao": "e espalha o peso do bronze como indigno de ser retido na casa de Deus",
+   "traducao": "e espalha os pesos do bronze como indignos de serem retidos na casa de Deus",
    "nota": "«aeris pondera» → «o peso do bronze» (plural pondera: «os pesos»; traduzi «o peso»); «indigna» (neutro plural) concorda com «pondera»: «como indigno» em singular, por «o peso»; alternativa: «os pesos do bronze como indignos». Em G."
   },
   {
    "bloco": "secao 4 trecho 21",
    "latim": "Nummos mutuo dant in templo qui aperte terrenis rebus in Ecclesia deserviunt.",
-   "traducao": "Dão dinheiro a juros no templo os que abertamente servem às coisas terrenas na Igreja.",
+   "traducao": "Emprestam dinheiro no templo os que abertamente servem às coisas terrenas na Igreja.",
    "nota": "«mutuo dant» → «dão a juros» (emprestam); «Nummos» → «dinheiro»."
   },
   {
@@ -436,7 +575,7 @@
   {
    "bloco": "secao 5 trecho 2",
    "latim": "Non autem is utique qui non petentes praeoccupat, et signa dat, hic petentes avertisset, nisi mentem eorum cognovisset dolosam",
-   "traducao": "Aquele, porém, que de modo algum, antecipando-se aos que não pedem, dá também sinais, não teria repelido os que pedem, se não conhecesse a mente dolosa deles",
+   "traducao": "Aquele, porém, que se antecipa aos que não pedem e dá sinais, decerto não teria repelido aqui os que pedem, se não conhecesse a mente dolosa deles",
    "nota": "«is qui ... hic» → «Aquele ... que»; a negação «non ... avertisset» recai sobre «repelido»; «cognovisset» irreal do passado → «se não conhecesse» (a combinação do português)."
   },
   {
@@ -466,7 +605,7 @@
   {
    "bloco": "secao 5 trecho 7",
    "latim": "Vos estis corpus Christi et «membra de membro.»",
-   "traducao": "Vós sois corpo de Cristo e “membros de um membro.”",
+   "traducao": "Vós sois corpo de Cristo e “membros de membro.”",
    "nota": "Pontuação das aspas em Parma desencontrada: «1 Cor. 12:» Vos estis corpus Christi et «membra de membro.»» (fecha, abre, fecha); mantive a mesma ordem das marcas: ” “ ”; «membra de membro» → «membros de um membro» (1Cor 12,27; Rm 12,5: «membra»); não conferido. Dúvida em G."
   },
   {
@@ -496,7 +635,7 @@
   {
    "bloco": "secao 5 trecho 13",
    "latim": "anatoli, quod est oriens, dysis, quod est occidens, arctos, quod est septemtrio, mesembria, quod est meridies",
-   "traducao": "anatolê, que é oriente, dysis, que é ocidente, arctos, que é setentrião, mesembria, que é meio-dia",
+   "traducao": "anatoli, que é oriente, dysis, que é ocidente, arctos, que é setentrião, mesembria, que é meio-dia",
    "nota": "Os nomes gregos fora do latim: «anatoli» → «anatolê» (como o grego); em G, alternativa «anatoli» (forma de Parma). «septemtrio» → «setentrião»; «meridies» → «meio-dia»."
   },
   {
@@ -532,7 +671,7 @@
   {
    "bloco": "secao 5 trecho 18",
    "latim": "cum fides quae est ex specie, multum differat ab ea quae est per speculum in aenigmate",
-   "traducao": "porque a fé que é pela aparência difere muito da que é por espelho em enigma",
+   "traducao": "porque a fé que é pela visão difere muito da que é por espelho em enigma",
    "nota": "«cum ... differat» → «porque ... difere» (causal); «ex specie» → «pela aparência» (alternativa: «pela visão»); 1Cor 13,12."
   },
   {
@@ -544,7 +683,7 @@
   {
    "bloco": "secao 6 trecho 4",
    "latim": "Sed tales sunt omnes catechumeni. Si dixerimus catechumeno, Credis Christo? respondet, Credo, et signat se.",
-   "traducao": "Mas tais são todos os catecúmenos. Se dissermos ao catecúmeno, Crês em Cristo? responde, Creio, e faz o sinal da cruz.",
+   "traducao": "Mas tais são todos os catecúmenos. Se dissermos ao catecúmeno, Crês em Cristo? responde, Creio, e persigna-se.",
    "nota": "«signat se» → «faz o sinal da cruz» (rito); sem precedente em portugues/; alternativa: «se persigna»."
   },
   {

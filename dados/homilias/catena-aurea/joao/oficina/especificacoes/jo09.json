@@ -1,5 +1,180 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "secao 1 trecho 4",
+   "antes": "aquele fora resolvido em paralisia",
+   "depois": "aquele fora tolhido pela paralisia",
+   "motivo": "R-jo09-01 (revisor): «paralysi resolutus»"
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "antes": "para ser punido sem retratação",
+   "depois": "para ser punido sem revogação",
+   "motivo": "R-jo09-02 (revisor): «sine retractatione»"
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "antes": "convém que eu me manifeste a mim mesmo, e faça as coisas que me manifestem ao Pai, fazendo as mesmas",
+   "depois": "convém que eu me manifeste, e faça as coisas que me mostrem fazendo as mesmas coisas que o Pai",
+   "motivo": "R-jo09-03 (revisor): «manifestare meipsum … quae manifestent me Patri eadem facientem»"
+  },
+  {
+   "bloco": "secao 1 trecho 11",
+   "antes": "enquanto é lícito crer nos homens em mim",
+   "depois": "enquanto é lícito aos homens crer em mim",
+   "motivo": "R-jo09-04 (revisor): «licet credere hominibus»"
+  },
+  {
+   "bloco": "secao 1 trecho 11",
+   "antes": "exteriores” Ali",
+   "depois": "exteriores.” Ali",
+   "motivo": "R-jo09-05 (revisor): Parma não tem sinal depois da citação; a tradução fecha a frase"
+  },
+  {
+   "bloco": "secao 1 trecho 12",
+   "antes": "este é o dia, aqui está Cristo",
+   "depois": "este é o dia, este é Cristo",
+   "motivo": "R-jo09-06 (revisor): «hic est dies, hic est Christus»"
+  },
+  {
+   "bloco": "secao 1 trecho 13",
+   "antes": "Vai, lava na piscina de Siloé",
+   "depois": "Vai, lava-te na piscina de Siloé",
+   "motivo": "R-jo09-07 (revisor): o lema segue o bloco do Evangelho; Parma imprime «ad natatoriae» (G-02)"
+  },
+  {
+   "bloco": "secao 2 trecho 1",
+   "antes": "O cego, com efeito, indo por longo caminho,",
+   "depois": "Indo, com efeito, o cego por longo caminho,",
+   "motivo": "R-jo09-08 (revisor): ablativo absoluto: o cego não é o sujeito da frase"
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "antes": "meditando a morte;",
+   "depois": "tramando matá-lo;",
+   "motivo": "R-jo09-09 (revisor): «occisionem meditantes»"
+  },
+  {
+   "bloco": "secao 2 trecho 11",
+   "antes": "Era dia, com efeito, Cristo, que divide",
+   "depois": "O dia, com efeito, era Cristo, que divide",
+   "motivo": "R-jo09-10 (revisor): «Dies enim erat Christus»"
+  },
+  {
+   "bloco": "secao 2 trecho 12",
+   "antes": "usam de advocacia",
+   "depois": "fazem de advogados",
+   "motivo": "R-jo09-11 (revisor): «advocatione uti»"
+  },
+  {
+   "bloco": "secao 3 trecho 2",
+   "antes": "tr. 44",
+   "depois": "tratado 44",
+   "motivo": "R-jo09-12 (revisor): forma das indicações"
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "antes": "ou o que primeiro, que fora cego",
+   "depois": "ou o primeiro ponto, que fora cego",
+   "motivo": "R-jo09-13 (revisor): construção"
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "antes": "Sabemos que é cego de nascença, mas falando.",
+   "depois": "Conhecemo-lo cego de nascença, mas que fala.",
+   "motivo": "R-jo09-14 (revisor): «Caecum a nativitate novimus, sed loquentem»"
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "antes": "pecador, Disse-lhes",
+   "depois": "pecador. Disse-lhes",
+   "motivo": "R-jo09-15 (revisor): Parma imprime «peccator est. Dixit» (latim corrigido, D6)"
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "antes": "Nós sabemos que Deus falou; este",
+   "depois": "Nós sabemos que Deus falou a Moisés; este",
+   "motivo": "R-jo09-16 (revisor): Parma imprime «Nos scimus quia Moysi locutus est Deus»; a colação tinha perdido «Moysi» (latim corrigido, D6)"
+  },
+  {
+   "bloco": "secao 4 trecho 1",
+   "antes": "homil. 57",
+   "depois": "hom. 57",
+   "motivo": "R-jo09-17 (revisor): forma das indicações (tabela de Marcos: «homil.» = «hom.»)"
+  },
+  {
+   "bloco": "secao 4 trecho 4",
+   "antes": "não o repreendestes",
+   "depois": "não o arguistes",
+   "motivo": "R-jo09-18 (revisor): «arguistis … arguet»: o mesmo verbo"
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "antes": "homil. 57",
+   "depois": "hom. 57",
+   "motivo": "R-jo09-19 (revisor): forma das indicações (tabela de Marcos: «homil.» = «hom.»)"
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "antes": "por algum prestígio",
+   "depois": "por algum sortilégio",
+   "motivo": "R-jo09-20 (revisor): «praestigio»: ilusão, sortilégio"
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "antes": "falava com negligência",
+   "depois": "falava com moderação",
+   "motivo": "R-jo09-21 (revisor): «remisse»"
+  },
+  {
+   "bloco": "secao 4 trecho 7",
+   "antes": "e de cego vendo, não suportando cegos",
+   "depois": "e, de cego feito vidente, não suportando os cegos",
+   "motivo": "R-jo09-22 (revisor): construção"
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "antes": "Assim, talvez, que coisa é a verdade, tão fraca é a mentira",
+   "depois": "Tão forte coisa é a verdade, tão fraca é a mentira",
+   "motivo": "R-jo09-23 (revisor): «forte» é adjetivo; a nota de Parma lê com Nicolai «Ita forte quid etc.» (G-11)"
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "antes": "saberíeis, porque por Moisés",
+   "depois": "saberíeis que por Moisés",
+   "motivo": "R-jo09-24 (revisor): «quia» completivo"
+  },
+  {
+   "bloco": "secao 4 trecho 19",
+   "antes": "Costuma, com efeito, o costume dos maiores desdenhar de aprender",
+   "depois": "É costume, com efeito, dos maiores desdenhar aprender",
+   "motivo": "R-jo09-25 (revisor): «Solet … consuetudo»: sem repetir a palavra"
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "antes": "homil. 58",
+   "depois": "hom. 58",
+   "motivo": "R-jo09-26 (revisor): forma das indicações (tabela de Marcos: «homil.» = «hom.»)"
+  },
+  {
+   "bloco": "secao 5 trecho 4",
+   "antes": "a sanidade",
+   "depois": "a saúde",
+   "motivo": "R-jo09-27 (revisor): «sanitatem»"
+  },
+  {
+   "bloco": "secao 5 trecho 5",
+   "antes": "queres ver qual crença?",
+   "depois": "queres ver como o crê?",
+   "motivo": "R-jo09-28 (revisor): «vis videre qualem credat?»"
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "antes": "ficaram comovidos",
+   "depois": "ficaram perturbados",
+   "motivo": "R-jo09-29 (revisor): «commoti sunt»"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "secao 1 trecho 1",
@@ -46,13 +221,13 @@
   {
    "bloco": "secao 1 trecho 11",
    "latim": "Addidit autem, Donec dies est; idest, donec licet credere hominibus in me",
-   "traducao": "Acrescentou, porém, Enquanto é dia; isto é, enquanto é lícito crer nos homens em mim",
+   "traducao": "Acrescentou, porém, Enquanto é dia; isto é, enquanto é lícito aos homens crer em mim",
    "nota": "«credere hominibus in me» → «crer nos homens em mim» (os homens podem crer em mim)."
   },
   {
    "bloco": "secao 1 trecho 11",
    "latim": "«Projicite eum in tenebras exteriores»",
-   "traducao": "“Lançai-o nas trevas exteriores”",
+   "traducao": "“Lançai-o nas trevas exteriores.” Ali",
    "nota": "Aspas «» → “”; Parma não põe ponto final depois da citação; mantive sem ponto; Mt 22,13."
   },
   {
@@ -64,7 +239,7 @@
   {
    "bloco": "secao 1 trecho 13",
    "latim": "Vade, et lava ad natatoriae Siloe",
-   "traducao": "Vai, lava na piscina de Siloé",
+   "traducao": "Vai, lava-te na piscina de Siloé",
    "nota": "Parma traz «ad natatoriae Siloe» (preposição «ad» com genitivo, em vez de «in natatoria»); traduzi «na piscina de Siloé» (forma do Evangelho). Dúvida em G."
   },
   {
@@ -124,7 +299,7 @@
   {
    "bloco": "secao 2 trecho 1",
    "latim": "Caeco enim per longam viam eunte diligentes inspectores facti ex inopinabilitate ejus quod viderant, non ultra poterant dicere, Non est hic.",
-   "traducao": "O cego, com efeito, indo por longo caminho, feitos inspetores diligentes pela inopinabilidade do que tinham visto, não podiam mais dizer, Não é este.",
+   "traducao": "Indo, com efeito, o cego por longo caminho, feitos inspetores diligentes pela inopinabilidade do que tinham visto, não podiam mais dizer, Não é este.",
    "nota": "Ablativo absoluto «Caeco ... eunte» → «O cego indo por longo caminho»; «facti» (nominativo: os vizinhos) → «feitos inspetores diligentes»; frase obscura; traduzi à letra."
   },
   {
@@ -172,7 +347,7 @@
   {
    "bloco": "secao 2 trecho 12",
    "latim": "ut non videantur ipsi advocatione uti",
-   "traducao": "para que não pareça que eles mesmos usam de advocacia",
+   "traducao": "para que não pareça que eles mesmos fazem de advogados",
    "nota": "«advocatione» → «advocacia» (sem precedente; alternativa: «intercessão»)."
   },
   {
@@ -208,7 +383,7 @@
   {
    "bloco": "secao 3 trecho 4",
    "latim": "Quasi dicant: Aut hoc falsum est quod nunc videat, aut primum quod caecus fuerit",
-   "traducao": "Como se dissessem: Ou é falso que agora veja, ou o que primeiro, que fora cego",
+   "traducao": "Como se dissessem: Ou é falso que agora veja, ou o primeiro ponto, que fora cego",
    "nota": "«quod ... videat», «quod ... fuerit» → «que ... veja», «que fora cego»; a segunda oração fica elíptica («ou o que primeiro»); traduzi sem completar."
   },
   {
@@ -220,13 +395,13 @@
   {
    "bloco": "secao 3 trecho 6",
    "latim": "Quasi dicant: Juste cogeremur loqui pro infante, quia ipse pro se loqui non posset. Caecum a nativitate novimus, sed loquentem.",
-   "traducao": "Como se dissessem: Justamente seríamos obrigados a falar por um infante, porque ele mesmo não poderia falar por si. Sabemos que é cego de nascença, mas falando.",
+   "traducao": "Como se dissessem: Justamente seríamos obrigados a falar por um infante, porque ele mesmo não poderia falar por si. Conhecemo-lo cego de nascença, mas que fala.",
    "nota": "«cogeremur» → «seríamos obrigados»; «loquentem» → «falando» (particípio: sabemos que, cego de nascença, fala); «novimus» → «sabemos»."
   },
   {
    "bloco": "secao 4 evangelho",
    "latim": "Da gloriam Deo. Nos scimus quia hic homo peccator est. Dixit ergo eis ille",
-   "traducao": "Dá glória a Deus. Nós sabemos que este homem é pecador, Disse-lhes, pois, ele",
+   "traducao": "Dá glória a Deus. Nós sabemos que este homem é pecador. Disse-lhes, pois, ele",
    "nota": "«Da gloriam Deo» → «Dá glória a Deus»; Parma põe vírgula depois de «est» onde o Evangelho pede ponto; mantive a vírgula (vírgula de Parma); «quia hic homo peccator est» → «que este homem é pecador» (completiva). Revisor (ciclo 2): Parma imprime «peccator est. Dixit», com ponto, e «Nos scimus quia Moysi locutus est Deus», com «Moysi», que a colação tinha perdido, vista na imagem de Parma ampliada; o latim foi corrigido (D6); a tradução põe o ponto e «a Moisés» (R-jo09)."
   },
   {
@@ -238,7 +413,7 @@
   {
    "bloco": "secao 4 trecho 4",
    "latim": "Qualiter ergo non arguistis eum dicentem, supra 8: Quis ex vobis arguet me de peccato?",
-   "traducao": "Como, pois, não o repreendestes quando dizia, acima em 8: Quem de vós me arguirá de pecado?",
+   "traducao": "Como, pois, não o arguistes quando dizia, acima em 8: Quem de vós me arguirá de pecado?",
    "nota": "«supra 8» → «acima em 8» (Jo 8,46); «arguistis» → «repreendestes» (Aug «arguet» → «arguirá»; mesmo verbo com sentidos próximos: repreender/arguir)."
   },
   {
@@ -250,13 +425,13 @@
   {
    "bloco": "secao 4 trecho 6",
    "latim": "hoc est, numquid praestigio aliquo? Non enim dixerunt, Qualiter vidisti? Sed Qualiter aperuit oculos tibi?",
-   "traducao": "isto é, acaso por algum prestígio? Não disseram, com efeito, Como viste? Mas Como te abriu os olhos?",
+   "traducao": "isto é, acaso por algum sortilégio? Não disseram, com efeito, Como viste? Mas Como te abriu os olhos?",
    "nota": "«hoc est» → «isto é»; «praestigio» → «prestígio» (sentido de ilusão); alternativa: «por algum embuste»."
   },
   {
    "bloco": "secao 4 trecho 7",
    "latim": "Jam video, sed non invideo. Haec loquebatur jam stomachans adversus duritiam Judaeorum, et ex caeco videns, non ferens caecos.",
-   "traducao": "Já vejo, mas não invejo. Isto dizia já irritado contra a dureza dos judeus, e de cego vendo, não suportando cegos.",
+   "traducao": "Já vejo, mas não invejo. Isto dizia já irritado contra a dureza dos judeus, e, de cego feito vidente, não suportando os cegos.",
    "nota": "«stomachans» → «irritado»; «videns» e «ferens» → particípios."
   },
   {
@@ -268,7 +443,7 @@
   {
    "bloco": "secao 4 trecho 8",
    "latim": "Itaque forte quid est veritas, ita imbecille mendacium",
-   "traducao": "Assim, talvez, que coisa é a verdade, tão fraca é a mentira",
+   "traducao": "Tão forte coisa é a verdade, tão fraca é a mentira",
    "nota": "Frase sem verbo e com marca de nota «(1)» nas testemunhas (Arquivo, Vivès e Tesseract trazem «forte quid (1) est»); traduzi à letra, sem completar. «forte» → «talvez»; sem subjuntivo possível; dúvida em G."
   },
   {
@@ -280,7 +455,7 @@
   {
    "bloco": "secao 4 trecho 9",
    "latim": "Sed tunc sciretis, quia per Moysen praedictus est Deus: habetis enim Dominum dicentem, supra 5: Si crederetis Moysi, crederetis et mihi: de me enim ille scripsit.",
-   "traducao": "Mas então saberíeis, porque por Moisés foi predito Deus: tendes, com efeito, o Senhor que diz, acima em 5: Se creísseis em Moisés, creríeis também em mim: de mim, com efeito, aquele escreveu.",
+   "traducao": "Mas então saberíeis que por Moisés foi predito Deus: tendes, com efeito, o Senhor que diz, acima em 5: Se creísseis em Moisés, creríeis também em mim: de mim, com efeito, aquele escreveu.",
    "nota": "«Si crederetis ... crederetis» → «Se creísseis ... creríeis» (irreal); «de me enim ille scripsit» → «de mim, com efeito, aquele escreveu» (leitura: «aquele escreveu de mim»); traduzi «dele, com efeito, escreveu aquele de mim» não, ver correção: o sujeito é «ille» (Moisés). Ver G."
   },
   {
@@ -340,7 +515,7 @@
   {
    "bloco": "secao 5 trecho 5",
    "latim": "Parum est credere; vis videre qualem credat?",
-   "traducao": "Pouco é crer; queres ver qual crença?",
+   "traducao": "Pouco é crer; queres ver como o crê?",
    "nota": "«qualem credat» → «qual crença» (alternativa: «como crê»); frase breve e obscura; traduzi à letra."
   },
   {

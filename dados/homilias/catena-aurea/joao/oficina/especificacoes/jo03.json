@@ -1,5 +1,186 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "secao 1 trecho 4",
+   "antes": "por isso tem a ver com o assunto que veio de noite",
+   "depois": "por isso vem ao caso que tenha vindo de noite",
+   "motivo": "R-jo03-01 (revisor): «hoc … quod»: vem ao caso o fato de ter vindo de noite"
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "antes": "que cresse perfeitamente em Deus verdadeiro",
+   "depois": "que o cresse perfeitamente Deus verdadeiro",
+   "motivo": "R-jo03-02 (revisor): «ut perfecte Deum verum crederet»: «Deum verum» é predicativo; Parma imprime «perfecte» (latim corrigido, D6; G-02)"
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "antes": "se tu não tiveres nascido de cima, e tiveres recebido em algum lugar",
+   "depois": "se tu não tiveres nascido de cima e recebido em algum lugar",
+   "motivo": "R-jo03-03 (revisor): a negação vale para os dois verbos"
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "antes": "Não te admires, porque te disse:",
+   "depois": "Não te admires de que te disse:",
+   "motivo": "R-jo03-04 (revisor): «quia» completivo depois de «mireris»"
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "antes": "se encarnou?, outros,",
+   "depois": "se encarnou? outros,",
+   "motivo": "R-jo03-05 (revisor): Parma imprime «incarnatus ? alii», sem ponto (latim corrigido, D6; G-06)"
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "antes": "a água restitui já não répteis",
+   "depois": "a água produz já não répteis",
+   "motivo": "R-jo03-06 (revisor): «reddit»: a água produz (Gn 1,20)"
+  },
+  {
+   "bloco": "secao 2 trecho 8",
+   "antes": "liv. 1 Sobre o batismo, par. (cap. 30)",
+   "depois": "liv. 1 Sobre o batismo dos párvulos (cap. 30)",
+   "motivo": "R-jo03-07 (revisor): «de Bapt. parv.»: Sobre o batismo dos párvulos (G-08)"
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "antes": "sendo o Espírito a graça do nascimento dele",
+   "depois": "sendo do Espírito a graça do nascimento dele",
+   "motivo": "R-jo03-08 (revisor): «Spiritus»: genitivo"
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "antes": "Não te admires porque te disse: Importa",
+   "depois": "Não te admires de que te disse, Importa",
+   "motivo": "R-jo03-09 (revisor): «quia» completivo; a vírgula é de Parma"
+  },
+  {
+   "bloco": "secao 2 trecho 14",
+   "antes": "porque a natureza é invisível",
+   "depois": "porque é invisível por natureza",
+   "motivo": "R-jo03-10 (revisor): «natura»: ablativo"
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "antes": "dizemos assim: porque o vimos",
+   "depois": "dizemos assim, Que o vimos",
+   "motivo": "R-jo03-11 (revisor): «quoniam» recitativo («Que»); a vírgula é de Parma"
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "antes": "entendemos aquilo que se diz",
+   "depois": "entendemos aquilo que ele fala",
+   "motivo": "R-jo03-12 (revisor): «loquitur»: terceira pessoa (G-11)"
+  },
+  {
+   "bloco": "secao 4 trecho 1",
+   "antes": "responde que outros creem, se estes não creem, àquilo que foi interrogado",
+   "depois": "responde, para que outros creiam, se estes não creem, àquilo que lhe foi perguntado",
+   "motivo": "R-jo03-13 (revisor): «ut alii credant»: final, no subjuntivo (G-14)"
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "antes": "é causa da origem do concebido do Espírito",
+   "depois": "é causa da origem concebida do Espírito",
+   "motivo": "R-jo03-14 (revisor): «conceptae originis»"
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "antes": "Admiras-te de que aqui estivesse no céu?",
+   "depois": "Admiras-te de que estivesse aqui, no céu.",
+   "motivo": "R-jo03-15 (revisor): a frase é afirmativa em Parma"
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "antes": "eram curados continuamente",
+   "depois": "eram curados imediatamente",
+   "motivo": "R-jo03-16 (revisor): «continuo»: logo, imediatamente"
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "antes": "Da serpente, com efeito, veio a morte, que persuadiu ao homem o pecado, pelo qual merece morrer;",
+   "depois": "Da serpente, com efeito, que persuadiu ao homem o pecado pelo qual merece morrer, veio a morte;",
+   "motivo": "R-jo03-17 (revisor): o relativo retoma a serpente (G-17)"
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "antes": "crê nele, não pereça",
+   "depois": "crê nele não pereça",
+   "motivo": "R-jo03-18 (revisor): o lema segue o bloco do Evangelho (G-18)"
+  },
+  {
+   "bloco": "secao 7 trecho 6",
+   "antes": "faz, com efeito, muitas coisas e mais graves",
+   "depois": "faz, com efeito, muito mais coisas e mais graves",
+   "motivo": "R-jo03-19 (revisor): «multo plura»"
+  },
+  {
+   "bloco": "secao 7 trecho 10",
+   "antes": "Isto faz a sentina negligenciada, o que faz a onda que irrompe pouco a pouco.",
+   "depois": "Isto faz a sentina negligenciada, pouco a pouco, o que faz a onda que irrompe.",
+   "motivo": "R-jo03-20 (revisor): «paulatim» vai com a sentina"
+  },
+  {
+   "bloco": "secao 8 trecho 6",
+   "antes": "Aennon, em hebraico, é água",
+   "depois": "Enon, em hebraico, é água",
+   "motivo": "R-jo03-21 (revisor): o nome fica «Enon» nos três lugares; Parma imprime «Ænnon» (latim corrigido, D6; G-29)"
+  },
+  {
+   "bloco": "secao 8 trecho 7",
+   "antes": "usam vogais no meio das letras",
+   "depois": "usam letras vogais no meio",
+   "motivo": "R-jo03-22 (revisor): «vocalibus literis»"
+  },
+  {
+   "bloco": "secao 8 trecho 11",
+   "antes": "Não só foi batizado por ele,",
+   "depois": "Não só ele, porém, foi batizado por ele,",
+   "motivo": "R-jo03-23 (revisor): «Non solum autem ipse»: falta o sujeito (G-32)"
+  },
+  {
+   "bloco": "secao 8 trecho 14",
+   "antes": "ousa as mesmas coisas para ti",
+   "depois": "ousa as mesmas coisas que tu",
+   "motivo": "R-jo03-24 (revisor): «eadem tibi»: dativo de comparação com «idem» (G-33)"
+  },
+  {
+   "bloco": "secao 9 trecho 3",
+   "antes": "dizei que convém que eu o honre mais que a mim",
+   "depois": "dizei que convém honrá-lo mais do que a mim",
+   "motivo": "R-jo03-25 (revisor): «oportet» impessoal (G-37)"
+  },
+  {
+   "bloco": "secao 9 trecho 10",
+   "antes": "eu o ouvido, ele o verbo",
+   "depois": "eu o ouvido, ele o Verbo",
+   "motivo": "R-jo03-26 (revisor): o Verbo é Cristo (G-35)"
+  },
+  {
+   "bloco": "secao 9 trecho 16",
+   "antes": "e o homem confessasse; pois a confissão",
+   "depois": "e o homem confessasse: pois a confissão",
+   "motivo": "R-jo03-27 (revisor): Parma imprime «confiteretur:» (latim corrigido, D6; G-38)"
+  },
+  {
+   "bloco": "secao 10 evangelho",
+   "antes": "o que é da terra, e da terra fala",
+   "depois": "o que é da terra, também da terra fala",
+   "motivo": "R-jo03-28 (revisor): Parma imprime «qui de terra est, et de terra loquitur», sem «de terra est»: o «et» é «também» (G-39)"
+  },
+  {
+   "bloco": "secao 10 trecho 8",
+   "antes": "aprendemos todas as coisas com certeza",
+   "depois": "aprendemos todas as coisas com a máxima certeza",
+   "motivo": "R-jo03-29 (revisor): «certissime»"
+  },
+  {
+   "bloco": "secao 11 trecho 11",
+   "antes": "querendo antes aterrar",
+   "depois": "querendo aterrar mais",
+   "motivo": "R-jo03-30 (revisor): «magis terrere»"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "secao 1 trecho 3",
@@ -16,7 +197,7 @@
   {
    "bloco": "secao 1 trecho 5",
    "latim": "ut perfecte Deum verum crederet",
-   "traducao": "que cresse perfeitamente em Deus verdadeiro",
+   "traducao": "que o cresse perfeitamente Deus verdadeiro",
    "nota": "«perfectae» não tem função na frase (seria genitivo ou dativo feminino sem substantivo); li o advérbio «perfecte». O Vivès traz «perfecte» neste lugar; o Arquivo e o Tesseract não foram achados nesta frase. Não conferi na imagem; vai para G. Revisor (ciclo 2): Parma imprime «perfecte», advérbio (o OCR leu «perfectae»), vista na imagem de Parma ampliada; o latim foi corrigido (D6); a tradução segue «perfecte» (R-jo03)."
   },
   {
@@ -58,7 +239,7 @@
   {
    "bloco": "secao 2 trecho 8",
    "latim": "lib. 1 de Bapt. par. (cap. 30).",
-   "traducao": "liv. 1 Sobre o batismo, par. (cap. 30)",
+   "traducao": "liv. 1 Sobre o batismo dos párvulos (cap. 30)",
    "nota": "«lib. 1» → «liv. 1»; «de Bapt.» → «Sobre o batismo»; «par.» ficou como a edição dá (não sei se é «parvulorum»); sem forma na tabela. Vai para G."
   },
   {
@@ -94,7 +275,7 @@
   {
    "bloco": "secao 3 trecho 6",
    "latim": "Ego et illi qui modo Spiritu sunt renati, intelligimus illud quod loquitur",
-   "traducao": "Eu e aqueles que agora renasceram do Espírito, entendemos aquilo que se diz",
+   "traducao": "Eu e aqueles que agora renasceram do Espírito, entendemos aquilo que ele fala",
    "nota": "«loquitur» é depoente e a frase «illud quod loquitur» tem sujeito indeterminado na terceira pessoa («aquilo que se diz»); alternativa: «aquilo que ele diz». O verbo em singular depois de «intelligimus» (plural) é como a edição dá."
   },
   {
@@ -106,7 +287,7 @@
   {
    "bloco": "secao 4 trecho 1",
    "latim": "respondet quod alii credant, si illi non credunt ad illud quod interrogatus est",
-   "traducao": "responde que outros creem, se estes não creem, àquilo que foi interrogado",
+   "traducao": "responde, para que outros creiam, se estes não creem, àquilo que lhe foi perguntado",
    "nota": "«credant» subjuntivo na oração dependente de «respondet quod»; «alii ... illi» → «outros ... estes»; «ad illud quod interrogatus est» → «àquilo que foi interrogado»: o complemento de «credant». Frase dura; traduzi à letra e vai para G."
   },
   {
@@ -142,7 +323,7 @@
   {
    "bloco": "secao 5 trecho 3",
    "latim": "A serpente quippe mors venit, qui peccatum, quo mori meretur, homini persuasit",
-   "traducao": "Da serpente, com efeito, veio a morte, que persuadiu ao homem o pecado, pelo qual merece morrer",
+   "traducao": "Da serpente, com efeito, que persuadiu ao homem o pecado pelo qual merece morrer, veio a morte;",
    "nota": "«A serpente» ablativo de origem («Da serpente»); o relativo «qui» é masculino e concorda com «serpente» (masculino em latim, «serpens»), não com «mors» (feminino): a serpente persuadiu o pecado. Em português «que persuadiu» fica ambíguo com «a morte», que também precede; vai para G. «quo» é relativo ablativo de «peccatum»: «pelo qual». «mori meretur» → «merece morrer»."
   },
   {
@@ -154,7 +335,7 @@
   {
    "bloco": "secao 5 trecho 6",
    "latim": "Ut omnis qui credit in cum, non pereat",
-   "traducao": "Para que todo aquele que crê nele, não pereça",
+   "traducao": "Para que todo aquele que crê nele não pereça",
    "nota": "«cum» → «eum» (tabela D5, l308:1229:1080): «in eum» → «nele». A vírgula de Parma entre sujeito e verbo fica, porque está dentro de uma citação do lema que o trecho reproduz como Parma o dá (alternativa: tirar a vírgula)."
   },
   {
@@ -274,7 +455,7 @@
   {
    "bloco": "secao 8 trecho 11",
    "latim": "Non solum autem baptizatus est ab eo, ne baptismus Joannis melior baptismate Domini videretur.",
-   "traducao": "Não só foi batizado por ele, para que o batismo de João não parecesse melhor que o batismo do Senhor.",
+   "traducao": "Não só ele, porém, foi batizado por ele, para que o batismo de João não parecesse melhor que o batismo do Senhor.",
    "nota": "A frase termina sem o «mas também» esperado depois de «Non solum»; traduzi à letra. Nenhuma testemunha foi achada com a frase; não conferi na imagem. Vai para G."
   },
   {
@@ -292,7 +473,7 @@
   {
    "bloco": "secao 8 trecho 14",
    "latim": "Quem tu clarum ostendisti, et circumspectum fecisti, eadem tibi audet",
-   "traducao": "Aquele que tu mostraste claro e fizeste notável, ousa as mesmas coisas para ti",
+   "traducao": "Aquele que tu mostraste claro e fizeste notável, ousa as mesmas coisas que tu",
    "nota": "«eadem tibi audet»: «eadem» acusativo neutro plural, «tibi» dativo. Obscuro: pode ser «ousa as mesmas coisas que tu» ou «ousa as mesmas coisas contra ti»; o Tesseract traz «eadem tibi audet» (Arquivo e Vivès não achados). Traduzi à letra («para ti»). Não conferi na imagem. Vai para G."
   },
   {
@@ -304,7 +485,7 @@
   {
    "bloco": "secao 9 trecho 3",
    "latim": "dicite quoniam illum mihi praehonorare oportet",
-   "traducao": "dizei que convém que eu o honre mais que a mim",
+   "traducao": "dizei que convém honrá-lo mais do que a mim",
    "nota": "«illum mihi praehonorare oportet»: «mihi» dativo de agente, «illum» objeto de «praehonorare»; «praehonorare» → «honrar mais que a mim» (sem precedente); alternativa: «honrar primeiro»."
   },
   {
@@ -316,7 +497,7 @@
   {
    "bloco": "secao 9 trecho 10",
    "latim": "ego auris, ille verbum",
-   "traducao": "eu o ouvido, ele o verbo",
+   "traducao": "eu o ouvido, ele o Verbo",
    "nota": "«verbum» no sentido de Verbo (Cristo, a voz do esposo) mas impresso com minúscula por Parma: «verbo» (TRADUCAO.md: guarda a minúscula). Alternativa: «ele a palavra»."
   },
   {
@@ -328,7 +509,7 @@
   {
    "bloco": "secao 9 trecho 16",
    "latim": "Sic enim venit ille ut dimitteret peccata, et homo confiteretur: etenim confessio hominis, humilitas hominis, miseratio Dei, altitudo Dei.",
-   "traducao": "Assim, com efeito, veio ele para que perdoasse os pecados, e o homem confessasse; pois a confissão do homem é humildade do homem, misericórdia de Deus, altura de Deus.",
+   "traducao": "Assim, com efeito, veio ele para que perdoasse os pecados, e o homem confessasse: pois a confissão do homem é humildade do homem, misericórdia de Deus, altura de Deus.",
    "nota": "«ut dimitteret ... et homo confiteretur» → duas finais coordenadas: «para que perdoasse ... e o homem confessasse»; «etenim» sem pontuação em Parma: «pois» precedido de ponto e vírgula; «est» omitido nos quatro predicados, completado por «é» (sintaxe). Revisor (ciclo 2): Parma imprime «confite-/retur: etenim», com dois-pontos, vista na imagem de Parma ampliada; o latim foi corrigido (D6); a tradução põe os dois-pontos (R-jo03)."
   },
   {
@@ -472,7 +653,7 @@
    "bloco": "secao 5 trecho 6",
    "parma": "cum,",
    "le": "eum",
-   "traducao": "Para que todo aquele que crê nele, não pereça",
+   "traducao": "Para que todo aquele que crê nele não pereça",
    "nota": "«cum» → «eum»: «in eum»."
   },
   {
