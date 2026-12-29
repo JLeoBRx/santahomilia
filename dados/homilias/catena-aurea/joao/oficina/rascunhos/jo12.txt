@@ -1,0 +1,204 @@
+@capitulo 12 | Parma p. 386–394
+@lingua pt-BR
+@original latim/jo12.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 4, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo12.json
+@parcial secoes 1-3
+
+@secao 1 | Vulgata Jo 12,1-11 | atual Jo 12,1-11 | Parma p. 386 (Evangelho), p. 387–388 (comentário)
+
+@evangelho
+Jesus, pois, seis dias antes da Páscoa, veio a Betânia, onde Lázaro tinha morrido, a quem Jesus ressuscitou. Fizeram-lhe, pois, ali uma ceia; e Marta servia; Lázaro, porém, era um dos que estavam à mesa com ele. Maria, pois, tomou uma libra: de unguento de nardo pístico precioso, e ungiu os pés de Jesus, e enxugou os pés dele com os seus cabelos, e a casa encheu-se do odor do unguento. Disse, pois, um dos discípulos dele, Judas Iscariotes, aquele que o havia de entregar: Por que este unguento não foi vendido por trezentos denários, e dado aos necessitados? Disse, porém, isto, não porque lhe importassem os necessitados; mas porque era ladrão e, tendo a bolsa, levava o que se lançava nela. Disse, pois, Jesus: Deixai-a, para que guarde isto para o dia da minha sepultura. Pois sempre tereis os pobres convosco; a mim, porém, nem sempre me tereis. Soube, pois, uma grande multidão de judeus que ele estava ali, e vieram, não só por causa de Jesus, mas para verem Lázaro, a quem ressuscitou dos mortos. Pensaram, porém, os príncipes dos sacerdotes em matar também Lázaro: porque muitos, por causa dele, se afastavam dos judeus e criam em Jesus.
+
+@trecho Alcuíno
+Aproximando-se o tempo em que o Senhor dispôs padecer, aproximou-se ele mesmo do lugar em que quis cumprir a dispensação da mesma paixão: por isso se diz: Jesus, pois, seis dias antes da Páscoa, veio a Betânia. Primeiro veio a Betânia, depois a Jerusalém. A Jerusalém, certamente, para ali padecer; a Betânia, porém, para que a ressurreição de Lázaro se imprimisse mais estreitamente 1 na memória de todos: por isso se acrescenta: Onde Lázaro tinha morrido, a quem Jesus ressuscitou.
+
+@trecho Teofilato
+No décimo dia do mês, porém, os judeus tomam o cordeiro para ser imolado na festa da Páscoa, pois desde então saboreiam de antemão as solenidades da festividade: por isso, no dia que é o nono do mês, e precede o sexto dia antes da Páscoa, banqueteiam-se esplendidamente, e estabelecem este dia como início da festa: daí resulta que também Jesus, indo a Betânia, participasse do banquete: por isso se segue: Fizeram-lhe, pois, ali uma ceia, e Marta servia. Por ter dito, porém, que Marta servia, insinua que na casa dela era o banquete. Mas atende à fidelidade da mulher: com efeito, não impõe o serviço às servas, mas ela mesma o assumiu. Querendo, porém, o evangelista indicar o sinal da verdadeira ressurreição de Lázaro, acrescenta: Lázaro, porém, era um dos que estavam à mesa com ele.
+
+@trecho Agostinho | tratado 50
+Vivia, falava, banqueteava-se; a verdade era mostrada, a infidelidade dos judeus era confundida.
+
+@trecho Crisóstomo | hom. 64
+Maria, porém, não prestava um serviço comum, mas dirigiu a honra só ao Senhor, e não se aproxima como de um homem, mas como de Deus: por isso se segue: Maria, pois, tomou uma libra de unguento de nardo pístico precioso, e ungiu os pés de Jesus, e enxugou com os seus cabelos os pés dele.
+
+@trecho Agostinho | tratado 80
+Quanto ao que diz, Pístico, devemos crer que se trata de algum lugar, de onde vinha este unguento precioso.
+
+@trecho Alcuíno
+Ou então, pístico?, isto é, fiel, não adulterado por espécies estranhas. Esta é aquela mulher que outrora, pecadora, na casa de Simão, veio ao Senhor com um alabastro de unguento.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 2, cap. 89)
+Quanto ao que ela fez de novo em Betânia, é outro fato, que não pertence à narração de Lucas, mas é narrado igualmente por três, a saber, João, Mateus e Marcos. Quanto a Mateus e Marcos dizerem que a cabeça do Senhor foi banhada com aquele unguento, João, porém, que foram os pés; devemos entender que a mulher banhou não só a cabeça, mas também os pés do Senhor. Mateus e Marcos, recapitulando, voltam àquele dia, em Betânia, que era seis dias antes da Páscoa, e narram o que João narra sobre a ceia e o unguento.
+
+@ligacao
+Segue-se: E a casa encheu-se do odor do unguento.
+
+@trecho Agostinho | sobre João (tratado 50)
+Volta a atenção para o Apóstolo, que diz, 2Cor 2: “Para uns somos odor de vida para a vida, para outros somos odor de morte para a morte:” enfim, ouvirás daqui, acerca deste unguento, como era para uns bom odor para a vida, para outros mau odor para a morte: por isso se segue; Disse, pois, um dos seus discípulos, Judas Iscariotes, aquele que o havia de entregar.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 2, cap. 79)
+Quanto ao que outros dizem, que os discípulos murmuraram acerca do derramamento do unguento precioso, João, porém, menciona Judas; julgo que sob o nome dos discípulos foi significado Judas, tendo-se usado o plural pelo singular. Pode-se também entender que os outros discípulos ou sentiram isto, ou disseram, ou lhes foi persuadido, dizendo-o Judas; e que Mateus e Marcos exprimiram também em palavras a vontade de todos; mas Judas disse isso porque era ladrão, os outros por causa do cuidado dos pobres: e que João quis, porém, comemorar isto só daquele, de quem julgou dever dar a conhecer, por esta ocasião, o costume de furtar: pois se segue: Disse, porém, isto, não porque lhe importassem os necessitados; mas porque era ladrão e, tendo a bolsa, levava o que se lançava nela.
+
+@trecho Alcuíno
+Levava por ofício, levava embora por furto.
+
+@trecho Agostinho | sobre João (tratado 50)
+Não pereceu Judas então, quando recebeu dos judeus dinheiro para entregar o Senhor: já era ladrão, seguia o Senhor perdido, não de coração, mas de corpo. Quis, porém, o Senhor, com isso, advertir-nos de que toleremos os maus, para que não dividamos o corpo de Cristo. Quem furta algo da Igreja é comparado a Judas perdido. Tolera, bom, o mau, para que venhas ao prêmio dos bons, para que não sejas lançado no castigo dos maus. Recebei o exemplo do Senhor, que vivia na terra. Por que teve a bolsa aquele a quem os anjos serviam, senão porque a sua Igreja haveria de ter a bolsa? Por que admitiu ladrões, senão para que a sua Igreja, enquanto sofre os ladrões, os tolerasse? Mas aquele, que costumava tirar dinheiro da bolsa, não hesitou, recebido o dinheiro, em vender o próprio Senhor.
+
+@trecho Crisóstomo | hom. 64 sobre João
+Por isso também a ele, sendo ladrão, confiou a bolsa dos pobres, para cortar toda ocasião: pois não teve como dizer que por desejo de dinheiro fez isto; com efeito, tinha, da bolsa, suficiente mitigação da concupiscência.
+
+@trecho Teofilato
+Alguns, porém, confessam que Judas assumiu a administração do dinheiro, como o menor de todos. Pois a administração do dinheiro é inferior à administração da doutrina, segundo o que dizem os apóstolos em Atos 6: “Não é justo que deixemos a palavra de Deus e sirvamos às mesas.”.
+
+@trecho Crisóstomo | hom. 64
+Cristo, porém, usando de muita condescendência para com Judas, não o repreendeu a ele, que assumia, mas apresentou uma desculpa comum; pois se segue: Disse, pois, Jesus: Deixai-a, para que guarde isto para o dia da minha sepultura.
+
+@trecho Alcuíno
+Significa que haveria de morrer, e que devia ser ungido com aromas para a sepultura; por isso, a Maria, a quem, desejando muito, não seria permitido chegar à unção do corpo morto, foi concedido prestar ao ainda vivo o obséquio que ela, prevenida pela rápida ressurreição, não poderia prestar depois da morte.
+
+@trecho Crisóstomo | como acima
+De novo também por causa do traidor se lembrou da sepultura; como se dissesse: Sou pesado e oneroso para ti; mas espera um pouco, e partirei: e isto mostra quando acrescenta: Pois sempre tereis os pobres convosco, a mim, porém, nem sempre me tereis.
+
+@trecho Agostinho | tratado 50
+Falava da presença do seu corpo: pois segundo a sua majestade, segundo a providência, segundo a graça inefável e invisível, cumpre-se o que foi dito por ele em Mt, último: “Eis que eu estou convosco até a consumação do século”. Ou de outro modo. Na pessoa de Judas foram significados os maus na Igreja: se, com efeito, és homem bom, tens Cristo também no presente, pela fé e pelo sacramento, e o terás sempre: porque quando daqui saíres, irás àquele que disse ao ladrão, Lc 23: “Hoje estarás comigo no paraíso.” Se, porém, vives mal, pareces ter Cristo no presente, porque és batizado com o batismo de Cristo, aproximas-te do altar de Cristo: mas vivendo mal não o terás sempre. Não disse, porém, Tens, mas terá, porque um mau significa o corpo dos maus. Segue-se: Soube, pois, uma grande multidão de judeus que ele estava ali, e vieram, não só por causa de Jesus, mas para verem Lázaro, a quem ressuscitou dos mortos. A curiosidade os levou, não a caridade.
+
+@trecho Teofilato
+Pois queriam ser espectadores do ressuscitado, esperando também ponderar algo dos infernos, por relato de Lázaro.
+
+@trecho Agostinho | mesmo tratado
+Como, porém, um milagre tão grande do Senhor fora divulgado com tamanha evidência, de modo que não podiam nem ocultar o que foi feito, nem negá-lo, pensaram em matar Lázaro; por isso se segue: Pensaram, porém, os príncipes dos sacerdotes em matar também Lázaro. Ó cega crueldade! como se o Senhor tivesse podido ressuscitar um morto, e não pudesse ressuscitar um assassinado. Eis que o Senhor fez ambas as coisas: ressuscitou tanto Lázaro morto, como a si mesmo, assassinado.
+
+@trecho Crisóstomo | hom. 65
+Nenhum milagre de Cristo, porém, os fez enfurecer tanto: pois este era mais admirável, e foi feito diante de muitos; e era inesperado ver caminhando e falando um morto de quatro dias. De outro modo, estes pensavam, nas outras ocasiões, em acusá-lo da violação do sábado, e por este caminho atrair as multidões; aqui, porém, como não tinham de que se queixar contra Jesus, fazem um esforço contra Lázaro: e assim também no caso do cego teriam feito isto, se não tivessem a acusação sobre o sábado. De outro modo, porém. Aquele, com efeito, era ignóbil, e o expulsaram do templo; este, porém, é ilustre. Isto também os mordia, que, deixando todos a festividade iminente, vinham a Betânia.
+
+@trecho Alcuíno
+Misticamente, porém, o fato de que veio a Betânia seis dias antes significa que aquele que em seis dias fizera todas as coisas, e no sexto dia criara o homem, na própria sexta idade do mundo, na sexta-feira, na sexta hora, viera redimir o mundo. A ceia dominical, porém, é a fé da Igreja, que opera pela dileção. Marta serve, quando a alma fiel dedica ao Senhor as obras da sua devoção. Lázaro era um dos que estavam à mesa, quando os que, depois da morte dos pecados, foram ressuscitados para a justiça, juntamente com os que permaneceram na sua justiça, exultam com a presença da verdade, e se alimentam com os dons da graça celeste. E bem se celebra em Betânia, que se interpreta casa de obediência: pois a Igreja é a casa da obediência.
+
+@trecho Agostinho | tratado 50
+O unguento com que Maria ungiu os pés de Jesus foi a justiça, por isso foi uma libra. Era, porém, unguento de nardo pístico precioso. Pistis em grego, em latim se diz fé. Procuravas operar a justiça? “O justo vive da fé:” Rm 2. Unge os pés de Jesus vivendo bem, segue as pegadas do Senhor, enxuga-os com os cabelos; se tens coisas supérfluas, dá-as aos pobres, e enxugaste os pés do Senhor: os cabelos, com efeito, parecem ser as coisas supérfluas do corpo.
+
+@trecho Alcuíno
+E deve-se notar que antes ela tinha ungido apenas os pés, aqui, porém, ungiu os pés e a cabeça; ali são designados os rudimentos dos penitentes, aqui a justiça das almas perfeitas. Pela cabeça, com efeito, exprime-se a sublimidade da divindade, pelos pés a humildade da encarnação: ou pela cabeça o próprio Cristo, pelos pés os pobres, que são os seus membros.
+
+@trecho Agostinho | como acima
+A casa, porém, ficou cheia de odor, o mundo ficou cheio de boa fama.
+
+@secao 2 | Vulgata Jo 12,12-19 | atual Jo 12,12-19 | Parma p. 386 (Evangelho), p. 388–389 (comentário)
+
+@evangelho
+No dia seguinte, porém, uma grande multidão, que tinha vindo para a festa, tendo ouvido que Jesus vinha a Jerusalém, tomou ramos de palmeiras, e saiu ao seu encontro, e clamava: Hosana, bendito o que vem em nome do Senhor, rei de Israel. E achou Jesus um jumentinho, e sentou-se sobre ele, como está escrito: Não temas, filha de Sião: eis que o teu rei vem a ti, sentado sobre o filho de uma jumenta. Estas coisas não as conheceram a princípio os seus discípulos; mas quando Jesus foi glorificado, então se lembraram de que estas coisas estavam escritas dele, e de que estas coisas lhe fizeram. Dava, pois, testemunho a multidão que estava com ele, quando chamou Lázaro do monumento, e o ressuscitou dos mortos: por isso também a multidão veio ao seu encontro, porque ouviram que ele fizera este sinal. Os fariseus, pois, disseram entre si: Vedes que nada adiantamos: eis que o mundo todo foi atrás dele.
+
+@trecho Crisóstomo | hom. 64
+O preceito da lei era que, na décima lua do primeiro mês, o cordeiro ou o cabrito fosse encerrado em casa até a décima quarta lua do mesmo mês, quando era imolado à tarde: por isso também o verdadeiro cordeiro, escolhido de todo o rebanho sem mancha, para ser imolado pela santificação do povo, cinco dias antes, isto é, na décima lua, subiu a Jerusalém.
+
+@trecho Agostinho | sobre João (tratado 51)
+Quanto fruto, porém, tenha aparecido da sua pregação, e quão grande rebanho de ovelhas, das que tinham perecido da casa de Israel, tenha ouvido a voz do pastor, deve-se atender por isto que se diz: No dia seguinte, porém, uma grande multidão, que tinha vindo para a festa, tendo ouvido que Jesus vinha a Jerusalém, tomou ramos de palmeiras. etc. Os ramos de palmeiras são louvores, significando a vitória com que o Senhor havia de superar a morte morrendo, e triunfar com o troféu da cruz sobre o diabo, príncipe da morte.
+
+@trecho Crisóstomo | hom. 65
+Mostravam, porém, que, daí em diante, tinham dele uma opinião maior do que de um profeta: por isso se segue: E saíram ao seu encontro, e clamavam: Hosana, bendito o que vem em nome do Senhor, rei de Israel.
+
+@trecho Agostinho | tratado 51
+Hosana é voz de quem suplica, indicando mais um afeto do que significando alguma coisa, como são, na língua latina, as que chamam interjeições.
+
+@trecho Beda
+É, porém, composto do corrompido e do íntegro: Hosi, com efeito, é salva, Anna é interjeição de quem suplica. Hosi, pois, é o corrompido, Anna o íntegro. Bendito o que vem em nome do Senhor, deve-se entender de preferência assim: em nome do Senhor, isto é, em nome de Deus Pai; embora se possa entender também em seu nome, porque ele mesmo também é Senhor: mas as palavras dele dirigem melhor o nosso entendimento, ele que diz, acima, 5: Eu vim em nome do meu Pai. Não perde, de modo algum, a divindade, quando nos ensina a humildade.
+
+@trecho Crisóstomo | hom. 65
+Isto é também o que sobretudo levou todos a crer em Cristo, que não é contrário a Deus; e isto sobretudo erguia o povo, que ele mesmo dizia que viera do Pai. Por estas palavras, pois, concluímos que ele é Deus: pois Hosana se interpreta faze salvos; ora, a Escritura atribui a salvação só a Deus. Depois, porque é verdadeiramente Deus. O que vem, dizem, não O que é conduzido: isto, com efeito, é de certo modo servil, aquilo, porém, é dominical. Também o que dizem, Em nome do Senhor, estende isso mesmo para ele: pois não dizem que ele vem em nome de um servo, mas do Senhor.
+
+@trecho Agostinho | tratado 51
+Que grande coisa foi, porém, para o rei dos séculos tornar-se rei dos homens? Pois Cristo não é rei de Israel para exigir tributo ou para armar com ferro um exército; mas é rei de Israel porque rege as mentes, porque conduz ao reino dos céus. O fato de ter querido ser rei de Israel, portanto, é dignação, não promoção; indício de misericórdia, não aumento de poder: pois aquele que foi chamado na terra rei dos judeus, é nos céus Senhor dos anjos.
+
+@trecho Teofilato
+Os judeus, porém, chamavam-no rei de Israel, como que sonhando um rei sensível: esperavam, com efeito, que se levantasse alguém como rei maior do que segundo a natureza humana, que os salvasse da jurisdição dos romanos. De que modo, porém, o Senhor tenha vindo, mostra o evangelista, acrescentando: E achou Jesus um jumentinho, e sentou-se sobre ele.
+
+@trecho Agostinho | mesmo tratado
+Isto foi dito brevemente: pois, como se fez, lê-se plenissimamente nos outros evangelistas. Entendemos, porém, pelo jumentinho, filho de jumenta, no qual ninguém se sentara (isto, com efeito, se encontra nos outros evangelistas), o povo dos gentios, que não recebera a lei do Senhor; pela jumenta, porém (porque ambos foram levados ao Senhor), a plebe dele, a que vinha do povo de Israel.
+
+@trecho Crisóstomo | hom. 65
+Fez isto, portanto, figurando profeticamente algo: a saber, que devia ter sujeito a si o povo imundo dos gentios; e cumprindo uma certa profecia.
+
+@trecho Agostinho | tratado 51
+A este fato aplica-se, porém, um testemunho profético, para que apareça que os príncipes malignos dos judeus não o entendiam, naquele em quem se cumpriam as coisas que liam: por isso se segue: Como está escrito: Não temas, filha de Sião: eis que o teu rei vem a ti, sentado sobre o filho de uma jumenta. Naquele povo estava a filha de Sião: ela é Jerusalém, que é Sião, à qual se diz: Não o temas, reconhece aquele que é louvado por ti; e não trepides quando ele padece: porque aquele sangue é derramado, pelo qual o teu delito seja apagado, e a vida seja resgatada.
+
+@trecho Crisóstomo | hom. 65
+Ou de outro modo. Porque os reis deles tinham sido injustos, e os tornavam sujeitos às guerras, Confia, diz, este não é tal, mas brando e manso; o que mostra (2) pelo jumento: pois não entrava tendo exército, mas tendo só um jumento. Vê, porém, a sabedoria do evangelista: não se envergonha de divulgar a ignorância anterior: pois se segue: Estas coisas não as conheceram a princípio os seus discípulos, mas quando Jesus foi glorificado.
+
+@trecho Agostinho | como acima
+Isto é, quando mostrou o poder da sua ressurreição, então se lembraram de que estas coisas estavam escritas dele, e de que estas coisas lhe fizeram, isto é, não outras senão as que estavam escritas dele.
+
+@trecho Crisóstomo | hom. citada
+Ignoravam isto, porém, porque ele mesmo não lho revelou: pois os teria escandalizado, se, sendo rei, haveria de padecer tais coisas; e também não teriam acolhido logo o conhecimento do reino do qual aqui se falava: pois teriam julgado que isto se dizia de um reino temporal.
+
+@trecho Teofilato
+Considera, porém, a consequência da paixão. Ressuscitou Lázaro, reservando este milagre por último de todos, e por isso muitíssimos acorriam e criam: por isso se segue: Dava, pois, testemunho a multidão que estava com ele quando chamou Lázaro do monumento, e o ressuscitou dos mortos: por isso também a multidão veio ao seu encontro, porque ouviram que ele fizera este sinal. Desde então, inveja e ciladas: por isso se segue: Os fariseus, porém, diziam entre si: Vedes que nada adiantamos: eis que o mundo todo foi atrás dele.
+
+@trecho Agostinho | tratado 51
+A multidão perturbou a multidão. Por que, porém, a cega multidão tem inveja, porque o mundo foi atrás daquele por quem o mundo foi feito?
+
+@trecho Crisóstomo | hom. 65
+Aqui, com efeito, chamam mundo à multidão. Parece-me, porém, que isto foi dito por aqueles que eram, na verdade, sãos, mas não ousavam declarar-se: por fim, afastavam os outros pelo resultado, como quem tentasse coisas irrealizáveis.
+
+@trecho Teofilato
+Como se dissessem: Por mais que armeis ciladas, tanto mais este cresce, e a sua glória se intensifica: que proveito, pois, há em tantas ciladas?
+
+@secao 3 | Vulgata Jo 12,20-26 | atual Jo 12,20-26 | Parma p. 386 (Evangelho), p. 389–390 (comentário)
+
+@evangelho
+Havia, porém, alguns gentios dos que tinham subido para adorar no dia de festa. Estes, pois, aproximaram-se de Filipe, que era de Betsaida da Galileia, e lhe rogaram, dizendo: Senhor, queremos ver Jesus. Veio Filipe, e diz a André; André, de novo, e Filipe disseram a Jesus; Jesus, porém, respondeu, dizendo: Veio a hora de ser clarificado o Filho do homem. Em verdade, em verdade vos digo: se o grão de trigo, caindo na terra, não morrer, permanece ele só; se, porém, morrer, produz muito fruto, Quem ama a sua alma, a perderá; e quem odeia a sua alma neste mundo, guarda-a para a vida eterna. Se alguém me serve, siga-me; e onde eu estou, ali estará também o meu ministro. Se alguém me servir, o meu Pai o honrará.
+
+@trecho Beda
+O templo do Senhor, situado em Jerusalém, era tão famoso que, nos dias de festa, vinham para lá não só os vizinhos, mas também muitas nações de regiões distantes, como declaram os Atos dos Apóstolos a respeito do eunuco de Candace, rainha dos etíopes. Por este costume, pois, vieram estes gentios para adorar, dos quais se diz: Havia, porém, alguns gentios dos que tinham subido para adorar no dia de festa.
+
+@trecho Crisóstomo | hom. 65 sobre João
+Estando perto, para que daí em diante se tornassem prosélitos. Ouvida, pois, a fama de Cristo, querem vê-lo: por isso se segue: Estes, pois, aproximaram-se de Filipe, que era de Betsaida da Galileia, e lhe rogaram, dizendo: Senhor, queremos ver Jesus.
+
+@trecho Agostinho | tratado 51
+Eis que os judeus querem matá-lo, os gentios vê-lo; mas também aqueles que clamavam, Bendito o que vem em nome do Senhor, eram dos judeus. Eis uns da circuncisão, outros do prepúcio, como duas paredes que vêm de lados diferentes, e se encontram na única fé de Cristo com o beijo da paz.
+
+@ligacao
+Segue-se: Veio Filipe, e diz a André.
+
+@trecho Crisóstomo | hom. 65 sobre João, perto do meio
+Como a quem era o primeiro: ouvira, com efeito, Mt 10: “Não vades pelo caminho dos gentios:” por isso, comunicando-o com o condiscípulo, refere ao mestre: por isso se segue: André, de novo, e Filipe dizem a Jesus.
+
+@trecho Agostinho | sobre João (tratado 52), perto do meio
+Ouçamos, pois, a voz da pedra angular: por isso se segue: Jesus, porém, respondeu-lhes, dizendo: Veio a hora de ser clarificado o Filho do homem. Talvez alguém julgue que ele disse que foi glorificado por isto, porque os gentios queriam vê-lo. Não é assim; mas via que os gentios, depois da sua paixão e ressurreição, haviam de crer em todas as nações. Por ocasião, pois, destes gentios que desejavam vê-lo, anuncia a futura plenitude dos gentios, e promete estar já presente a hora da sua glorificação, a qual realizada nos céus, os gentios haviam de crer, segundo aquilo do Sl 56 e 107: “Exalta-te sobre os céus, ó Deus, e sobre toda a terra seja a tua glória.” Mas era preciso que a humildade da paixão precedesse a altura da glorificação: por isso acrescentou: Em verdade, em verdade vos digo: se o grão de trigo, caindo na terra, morrer, permanece ele só; se, porém, morrer, produz muito fruto. Dizia, porém, que ele era o grão que devia ser mortificado na infidelidade dos judeus, e multiplicado na fé dos povos.
+
+@trecho Beda
+Ele mesmo, com efeito, foi semeado da semente dos patriarcas no campo deste mundo, para que, morrendo, ressurgisse com multiplicação: morreu só, ressurgiu com muitos.
+
+@trecho Crisóstomo | hom. 65 sobre João
+E porque pelos discursos não persuadia tanto, recorre a uma experiência, porque o trigo produz mais fruto quando morrer. Se isto, porém, acontece nas sementes, muito mais em mim. Como, portanto, daí em diante devia enviar os discípulos aos gentios, e vê os gentios precipitando-se para a fé, mostra que era tempo de ele vir à cruz. Com efeito, não os enviou antes aos gentios até que os judeus se ofenderam, até que o crucificaram. E porque previu que os discípulos se entristeceriam com a sua morte, usa de uma superabundância de discurso, dizendo: Não só se não suportardes pacientemente a minha morte, mas também se vós mesmos não morrerdes, nenhum lucro tereis: e isto é o que acrescenta: Quem ama a sua alma, a perderá.
+
+@trecho Agostinho | como acima
+Isto pode ser entendido de dois modos. Quem ama perderá; isto é, se amas, perderás: se desejas conservar a vida em Cristo, não temas a morte por Cristo. Igualmente, de outro modo. Quem ama a sua alma, a perderá. Não a ames nesta vida, para que não a percas na vida eterna. Isto, porém, que disse por último, parece ter mais sentido evangélico; pois se segue: E quem odeia a sua alma neste mundo, guarda-a para a vida eterna. Logo, o que foi dito acima, Quem ama, subentende-se neste mundo.
+
+@trecho Crisóstomo | hom. 66
+Ama, porém, a sua alma neste mundo aquele que faz os desejos dela inconvenientes; odeia-a, porém, aquele que não cede a ela quando deseja coisas nocivas. E não disse, Quem não cede a ela, mas quem a odeia: pois assim como daqueles que são odiados nem suportamos ouvir a voz, nem nos deleitamos em ver o rosto; assim também, quando a alma impõe coisas contrárias que não agradam a Deus, é preciso afastá-la com veemência.
+
+@trecho Teofilato
+Como era, com efeito, muito oneroso ouvir que é preciso odiar a alma, consola com o que acrescenta, Neste mundo, indicando a particularidade do tempo: pois não manda que a alma seja odiada para sempre: e propõe a vantagem quando diz: Guarda-a para a vida eterna.
+
+@trecho Agostinho | tratado 51
+Mas vê que, a ti, não se insinue o querer matar-te a ti mesmo, entendendo assim que deves odiar a tua alma neste mundo; daqui, com efeito, alguns homicidas malignos e perversos se entregam às chamas, se sufocam nas águas, se esmagam por precipitação e perecem. Isto Cristo não ensinou: antes, ao diabo que sugeria o precipício, respondeu, Mt 4; “Vai-te, satanás.” Quando, pois, chegar o ponto decisivo da causa, de modo que se proponha esta condição, ou que se deve agir contra o preceito de Deus, ou que se deve partir desta vida, ameaçando de morte o perseguidor, aí odeies neste mundo a tua alma, para que a guardes para a vida eterna.
+
+@trecho Crisóstomo | hom. citada
+Doce é, com efeito, a vida presente para os que estão apegados a ela: se, porém, alguém olhar para o céu, vendo os bens que lá estão, logo desprezará a vida presente. Quando, com efeito, aparecer o melhor, despreza-se o pior. Induzindo-nos a isto, Cristo acrescenta: Quem me serve, siga-me; isto é, imite-me. Diz isto acerca da morte, e acerca da que é pela consecução por obras: pois convém que aquele que serve siga aquele a quem serve.
+
+@trecho Agostinho | tratado 51
+O que seja, pois, servir a Cristo, reconhecemos nas palavras dele mesmo, quando diz: Se alguém me serve. Servem, pois, a Jesus os que não buscam as coisas que são suas, mas as de Jesus Cristo: isto é, com efeito, Siga-me, ande pelos meus caminhos, não pelos seus: não só pelas coisas que pertencem à misericórdia corporal, mas fazendo todas as obras boas por causa de Cristo, até aquela obra de grande caridade, que é pôr a alma pelos irmãos. Mas com que fruto, com que recompensa? Segue-se: E onde eu estou, ali estará também o meu ministro. Seja amado gratuitamente, e o prêmio da obra com que se lhe serve seja estar com ele.
+
+@trecho Crisóstomo | hom. 66
+Mostra, porém, com isto, que a ressurreição sucederá à morte. Onde estou, porém, diz, porque Cristo estava nos céus antes da ressurreição. Transmigremos, pois, para lá com o ânimo e a mente.
+
+@ligacao
+Segue-se: Se alguém me servir, o meu Pai o honrará.
+
+@trecho Agostinho | mesmo tratado
+Por isto entende-se que ele expôs o que tinha dito acima, Ali estará também o meu ministro: pois que honra maior poderá receber um adotado do que estar onde está o Unigênito?
+
+@trecho Crisóstomo | como acima
+Não disse, porém, Eu o honrarei, mas o meu Pai: pois ainda não tinham dele uma opinião condigna, mas maior do Pai.

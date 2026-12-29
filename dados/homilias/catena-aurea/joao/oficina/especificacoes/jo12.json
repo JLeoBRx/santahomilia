@@ -1,0 +1,246 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 evangelho",
+   "latim": "sed quia fur erat et loculos habens, ea quae mittebantur portabat.",
+   "traducao": "mas porque era ladrão e, tendo a bolsa, levava o que se lançava nela.",
+   "nota": "«loculos» (plural) → «a bolsa» (singular): o português diz «a bolsa»; mesma escolha nos trechos de Agostinho e Crisóstomo; perguntado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 2",
+   "latim": "insinuat quod in illius domo erat convivium",
+   "traducao": "insinua que na casa dela era o banquete",
+   "nota": "«illius» liguei a Marta (o sujeito de «ministrabat»); alternativa: «na casa daquele» (Lázaro); perguntado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "latim": "Quod ergo Matthaeus et Marcus caput Domini unguento illo profusum dicunt",
+   "traducao": "Quanto a Mateus e Marcos dizerem que a cabeça do Senhor foi banhada com aquele unguento",
+   "nota": "«profusum» → «perfusum» (tabela D5, l399:535:3421): «banhada», e depois «banhou» («perfudisse»); «Quod ergo ... dicunt» → «Quanto a ... dizerem» (construção escolhida: oração com infinitivo pessoal)."
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "latim": "Ad Apostolum revoca intentionem, qui dicit, 2 Corinth. 2: «Aliis sumus odor vitae ad vitam, aliis sumus odor mortis ad mortem:»",
+   "traducao": "Volta a atenção para o Apóstolo, que diz, 2Cor 2: “Para uns somos odor de vida para a vida, para outros somos odor de morte para a morte:”",
+   "nota": "«2 Corinth. 2» → «2Cor 2» (forma brasileira); «Apostolum» → «Apóstolo» (Paulo, maiúscula); «revoca intentionem» → «volta a atenção» (imperativo); os dois-pontos antes do fecho das aspas ficam; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 1 trecho 13",
+   "latim": "secundum quod dicunt Apostoli in Actibus cap. 6: «Non est aequum nos derelinquere verbum Dei, et ministrare mensis.».",
+   "traducao": "segundo o que dizem os apóstolos em Atos 6: “Não é justo que deixemos a palavra de Deus e sirvamos às mesas.”.",
+   "nota": "«Apostoli» → «apóstolos» (minúscula); «in Actibus cap. 6» → «em Atos 6» (a referência está dentro do texto); o ponto depois das aspas é de Parma; «verbum» minúsculo → «palavra»."
+  },
+  {
+   "bloco": "secao 1 trecho 14",
+   "latim": "non increpavit eum suscipientem, sed communem intulit excusationem",
+   "traducao": "não o repreendeu a ele, que assumia, mas apresentou uma desculpa comum",
+   "nota": "«suscipientem» sem objeto; li «que assumia» (o encargo da bolsa); perguntado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 15",
+   "latim": "ideo Mariae, cui ad unctionem mortui corporis multum desideranti pervenire non liceret, donatum sit viventi adhuc impendere obsequium, quod post mortem celeri resurrectione praeventa nequiret.",
+   "traducao": "por isso, a Maria, a quem, desejando muito, não seria permitido chegar à unção do corpo morto, foi concedido prestar ao ainda vivo o obséquio que ela, prevenida pela rápida ressurreição, não poderia prestar depois da morte.",
+   "nota": "Função dos casos: «Mariae» dativo (a quem foi concedido); «cui ... desideranti» dativo (a quem não seria permitido); «viventi adhuc» dativo, ligado a «impendere» (a Cristo ainda vivo); «praeventa» nominativo feminino, concordando com Maria. Perguntado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 17",
+   "latim": "impletur quod ab eo dictum est Matth. ult.: «Ecce ego vobiscum sum usque ad consummationem saeculi».",
+   "traducao": "cumpre-se o que foi dito por ele em Mt, último: “Eis que eu estou convosco até a consumação do século”.",
+   "nota": "«Matth. ult.» → «Mt, último» (precedente de Marcos, tabela); «saeculi» → «século»."
+  },
+  {
+   "bloco": "secao 1 trecho 17",
+   "latim": "Non autem dixit, Habes, sed habebit, quia unus malus corpus malorum significat.",
+   "traducao": "Não disse, porém, Tens, mas terá, porque um mau significa o corpo dos maus.",
+   "nota": "«Habes ... habebit» traduzidos à letra (o Evangelho do bloco traz «habebitis»); o Vivès e o Tesseract trazem a mesma forma; perguntado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 20",
+   "latim": "et erat inopinabile, mortuum quatridanum videre ambulantem et loquentem.",
+   "traducao": "e era inesperado ver caminhando e falando um morto de quatro dias.",
+   "nota": "«quatridanum» → «quatriduanum» (tabela D5, l400:465:2905): «de quatro dias»."
+  },
+  {
+   "bloco": "secao 1 trecho 20",
+   "latim": "Ille quidam ignobilis erat, et ejecerunt eum de templo; hic vero clarus.",
+   "traducao": "Aquele, com efeito, era ignóbil, e o expulsaram do templo; este, porém, é ilustre.",
+   "nota": "«quidam» → «quidem» (tabela D5, l400:1246:3248): «Aquele, com efeito, era ignóbil»; «clarus» → «ilustre» (adjetivo; o termo fixado «claridade» é do substantivo)."
+  },
+  {
+   "bloco": "secao 1 trecho 22",
+   "latim": "Quaerebas operari justitiam? «Justus ex fide vivit:» Roman. 2.",
+   "traducao": "Procuravas operar a justiça? “O justo vive da fé:” Rm 2.",
+   "nota": "O texto de Rm 2 não traz «Justus ex fide vivit» (é Rm 1,17); traduzi o número do latim, «Rm 2», sem corrigir; perguntado em G."
+  },
+  {
+   "bloco": "secao 2 trecho 8",
+   "latim": "quasi sensibilem regem somniantes",
+   "traducao": "como que sonhando um rei sensível",
+   "nota": "«sensibilem» → «sensível» (à letra)."
+  },
+  {
+   "bloco": "secao 2 trecho 12",
+   "latim": "Vade autem Evangelistae sapientiam",
+   "traducao": "Vê, porém, a sabedoria do evangelista",
+   "nota": "«Vade» → «Vide» (tabela D5, l401:356:3262): «Vê»; as testemunhas (Arquivo e Tesseract) trazem «Vade», como Parma."
+  },
+  {
+   "bloco": "secao 2 trecho 15",
+   "latim": "Testimonium ergo perhibebat turba, qaae cum eo erat",
+   "traducao": "Dava, pois, testemunho a multidão que estava com ele",
+   "nota": "«qaae» → «quae» (tabela D5, l401:2027:551); o Arquivo e o Tesseract trazem «qaae» também."
+  },
+  {
+   "bloco": "secao 2 trecho 15",
+   "latim": "ecce mundus totus post cum abiit",
+   "traducao": "eis que o mundo todo foi atrás dele",
+   "nota": "«cum» → «eum» (tabela D5, l401:1910:890): «foi atrás dele»; o Arquivo traz «post cum» também; o Evangelho do mesmo bloco traz «post eum»."
+  },
+  {
+   "bloco": "secao 2 trecho 17",
+   "latim": "demum ab eventu deterrebant alios, quasi inconsummabilia tentantes.",
+   "traducao": "por fim, afastavam os outros pelo resultado, como quem tentasse coisas irrealizáveis.",
+   "nota": "«ab eventu» → «pelo resultado»; «inconsummabilia» → «coisas irrealizáveis»."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "latim": "Venit hora ut clarificetur Filius hominis.",
+   "traducao": "Veio a hora de ser clarificado o Filho do homem.",
+   "nota": "«clarificetur» → «seja clarificado» (termo fixado em jo07, seção 7: «clarificar»); perguntado em G."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "latim": "si autem mortuum fuerit, multam fructum affert, Qui amat animam suam, perdet eam",
+   "traducao": "se, porém, morrer, produz muito fruto, Quem ama a sua alma, a perderá",
+   "nota": "«multam fructum» (feminino com «fructum», masculino): o Tesseract traz «multam fructum», o Vivès e o Arquivo não foram achados nesta frase; o trecho 5 de Agostinho cita «multum fructum affert»; traduzi «muito fruto». A vírgula antes de «Qui» é de Parma; perguntado em G."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "latim": "illic et minister meus erit",
+   "traducao": "ali estará também o meu ministro",
+   "nota": "«minister» → «ministro» (como «ministri» → «ministros» em jo07); alternativa: «servo»; perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "latim": "secundum illud Psal. 56 et 107: «Exaltare super caelos Deus, et super omnem terram gloria tua.»",
+   "traducao": "segundo aquilo do Sl 56 e 107: “Exalta-te sobre os céus, ó Deus, e sobre toda a terra seja a tua glória.”",
+   "nota": "«Psal.» → «Sl»; «Exaltare» → «Exalta-te»; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 3 trecho 7",
+   "latim": "videt autem Gentiles praesilientes ad fidem, ostendit quod tempus erat ut ad crucem veniret",
+   "traducao": "e vê os gentios precipitando-se para a fé, mostra que era tempo de ele vir à cruz",
+   "nota": "«praesilientes» → «precipitando-se» (à letra: «saltando adiante»); «videt» no presente, depois de «debebat»; perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "latim": "Amat autem animam suam in hoc mundo qui desideria ejus inconvenientia facit; odit autem eam qui non caedit ei noxia concupiscenti.",
+   "traducao": "Ama, porém, a sua alma neste mundo aquele que faz os desejos dela inconvenientes; odeia-a, porém, aquele que não cede a ela quando deseja coisas nocivas.",
+   "nota": "«caedit» → li «cedit» («cede»): o Vivès traz «cedit» e o Tesseract «eedit»; a linha não está na tabela D5; perguntado em G; «inconvenientia facit» → «faz os desejos dela inconvenientes» (à letra)."
+  },
+  {
+   "bloco": "secao 3 trecho 11",
+   "latim": "Sed vide ne tibi. subrepat ut teipsum interimere velis",
+   "traducao": "Mas vê que, a ti, não se insinue o querer matar-te a ti mesmo",
+   "nota": "Ponto antes de minúscula («tibi. subrepat»); li «ne tibi subrepat» e pus vírgulas; «ut ... velis» → «o querer»; perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 11",
+   "latim": "immo et diabolo praecipitium suggerenti respondit, Matth. 4; «Vade satana.»",
+   "traducao": "antes, ao diabo que sugeria o precipício, respondeu, Mt 4; “Vai-te, satanás.”",
+   "nota": "O ponto e vírgula depois de «Matth. 4» é de Parma e fica; «Vade satana» → «Vai-te, satanás»."
+  },
+  {
+   "bloco": "secao 3 trecho 12",
+   "latim": "Cum enim appareruit melior, contemnitur pejor.",
+   "traducao": "Quando, com efeito, aparecer o melhor, despreza-se o pior.",
+   "nota": "«appareruit» → «apparuerit» (tabela D5, l402:2076:188): «aparecer»."
+  },
+  {
+   "bloco": "secao 3 trecho 12",
+   "latim": "De morte hoc dicit, et de ea quae per opera assecutione",
+   "traducao": "Diz isto acerca da morte, e acerca da que é pela consecução por obras",
+   "nota": "«de ea quae per opera assecutione» não tem verbo; o Vivès traz uma marca de nota depois de «assecutione» («Al. assequitur. Nicolai autem addit verbum est.»); traduzi sem verbo; perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 13",
+   "latim": "cum dicit: Si quis ministrat. Ministrant ergo Jesu",
+   "traducao": "quando diz: Se alguém me serve. Servem, pois, a Jesus",
+   "nota": "«Si quis ministrat» → «Si quis mihi ministrat» (tabela D5, l402:2269:582): «Se alguém me serve»."
+  },
+  {
+   "bloco": "secao 3 trecho 13",
+   "latim": "Gratis ametur, et operis quo ministratur illi, pretium sit esse cum illo.",
+   "traducao": "Seja amado gratuitamente, e o prêmio da obra com que se lhe serve seja estar com ele.",
+   "nota": "A nota de Parma diz «Melius forte Nicolai, Gratis ametur, ut operi»; traduzi a forma do texto; perguntado em G."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l399:535:3421",
+   "bloco": "secao 1 trecho 7",
+   "parma": "profusum",
+   "le": "perfusum",
+   "traducao": "foi banhada com aquele unguento",
+   "nota": "«profusum» → «perfusum»."
+  },
+  {
+   "chave": "l400:465:2905",
+   "bloco": "secao 1 trecho 20",
+   "parma": "quatridanum",
+   "le": "quatriduanum",
+   "traducao": "um morto de quatro dias",
+   "nota": "«quatridanum» → «quatriduanum»."
+  },
+  {
+   "chave": "l400:1246:3248",
+   "bloco": "secao 1 trecho 20",
+   "parma": "quidam",
+   "le": "quidem",
+   "traducao": "Aquele, com efeito, era ignóbil",
+   "nota": "«quidam» → «quidem»."
+  },
+  {
+   "chave": "l401:356:3262",
+   "bloco": "secao 2 trecho 12",
+   "parma": "Vade",
+   "le": "Vide",
+   "traducao": "Vê, porém, a sabedoria do evangelista",
+   "nota": "«Vade» → «Vide»."
+  },
+  {
+   "chave": "l401:2027:551",
+   "bloco": "secao 2 trecho 15",
+   "parma": "qaae",
+   "le": "quae",
+   "traducao": "Dava, pois, testemunho a multidão que estava com ele",
+   "nota": "«qaae» → «quae»."
+  },
+  {
+   "chave": "l401:1910:890",
+   "bloco": "secao 2 evangelho",
+   "parma": "cum",
+   "le": "eum",
+   "traducao": "foi atrás dele",
+   "nota": "«cum» → «eum»."
+  },
+  {
+   "chave": "l402:2076:188",
+   "bloco": "secao 3 trecho 12",
+   "parma": "appareruit",
+   "le": "apparuerit",
+   "traducao": "Quando, com efeito, aparecer o melhor",
+   "nota": "«appareruit» → «apparuerit»."
+  },
+  {
+   "chave": "l402:2269:582",
+   "bloco": "secao 3 trecho 13",
+   "parma": "Si quis ministrat",
+   "le": "Si quis mihi ministrat",
+   "traducao": "quando diz: Se alguém me serve",
+   "nota": "«Si quis ministrat» → «Si quis mihi ministrat»."
+  }
+ ],
+ "exames": {}
+}
