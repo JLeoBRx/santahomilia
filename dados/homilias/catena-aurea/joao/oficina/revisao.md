@@ -95,7 +95,23 @@ Da revisão de jo01, seções 5 a 27 (29/12/2026; revisão completa abaixo):
 
 ## Próxima tarefa
 
-**Ciclo 2 (jo03, jo02, jo09): aguarda a autorização do responsável.** O ciclo 1 (jo01, seções 5 a 27), autorizado em 27/12/2026, foi entregue em 28/12/2026 e revisto e fechado pelo revisor em 29/12/2026 (revisão abaixo): jo01 inteiro está em `portugues/jo01.txt`, com conferência em `revisao-traducao/jo01.json` e entrada no diário oficial. Autorizado o ciclo 2, o tradutor lê as lições acima (as de Marcos, as do piloto e as do ciclo 1), traduz os capítulos na ordem do plano (jo03, jo02, jo09), cada um no seu rascunho, com a sua especificação e a sua seção no diário de trabalho, com commits intermediários `parcial`, e entrega com `medir-rascunho`, `verificar-espec` e `verificar-diario` em 0 e os testes em `fail 0`, e para.
+**Ciclo 2 (jo03, jo02, jo09): autorizado pelo responsável em 29/12/2026.** O
+ciclo 1 (jo01, seções 5 a 27) foi entregue em 28/12/2026, revisto e fechado pelo
+revisor em 29/12/2026 (revisão abaixo) e aprovado pelo responsável no mesmo dia:
+jo01 inteiro está em `portugues/jo01.txt`. O tradutor:
+
+1. lê as lições acima, as de Marcos, as do piloto e as do ciclo 1, e a revisão
+   do ciclo 1 (abaixo), com as respostas às suas perguntas;
+2. traduz os capítulos na ordem do plano, jo03, jo02 e jo09, um por vez e
+   completo, cada um do zero: rascunho em `oficina/rascunhos/joNN.txt`,
+   especificação em `oficina/especificacoes/joNN.json` e seção `## joNN` no
+   diário de trabalho, com as partes A a H (`INSTRUCOES-TRADUTOR.md`, seções
+   5, 7, 8 e 11);
+3. faz commits intermediários `@parcial` a cada três ou quatro seções e, ao fim
+   de cada capítulo, o commit do capítulo;
+4. entrega o lote com `medir-rascunho`, `verificar-espec` e `verificar-diario`
+   em 0 e os testes em `fail 0`, com o commit «Catena João 2-03 (oficina):
+   lote jo03, jo02 e jo09 entregue para revisão (ciclo 2)», e para.
 
 ## Revisões
 

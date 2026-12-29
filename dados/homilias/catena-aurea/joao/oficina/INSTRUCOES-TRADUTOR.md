@@ -70,10 +70,11 @@ a especificação de cada capítulo são do revisor. Não os altere, salvo numa
 devolução (seção 9), e não altere a seção desse capítulo no seu diário: ela
 registra o que você entregou.
 
-**(João) jo01 já está começado.** As seções 1 a 4 de `oficina/rascunhos/jo01.txt`
-(Jo 1,1-2) foram traduzidas pelo revisor no piloto (tarefa 2-01) e aprovadas
-pelo responsável em 27/12/2026. Não as altere: continue o mesmo arquivo a partir
-da seção 5 (a seção 11 deste documento diz como).
+**(João) jo01 está fechado.** As seções 1 a 4 (Jo 1,1-2) foram traduzidas pelo
+revisor no piloto (tarefa 2-01) e aprovadas pelo responsável em 27/12/2026; as
+seções 5 a 27 foram o ciclo 1 (tarefa 2-03), revisto e fechado pelo revisor em
+29/12/2026 e aprovado pelo responsável no mesmo dia. O capítulo inteiro está em
+`portugues/jo01.txt`. Não o altere.
 
 ## 3. Regras que não se quebram
 
@@ -127,12 +128,13 @@ Leia por inteiro, nesta ordem:
    «era»), Verbo, verbo e palavras, os quatro autores novos, as indicações de
    João, o glossário de João e a nota de tradução de Jo 1,1-2.
 3. `DIARIO-DA-TRADUCAO.md` (de João): as «Escolhas gerais» e as entradas do
-   piloto (jo00 e jo01, seções 1 a 4). São o modelo de profundidade e de tom. E
+   piloto (jo00 e jo01, seções 1 a 4) e a do ciclo 1 (jo01, seções 5 a 27). São
+   o modelo de profundidade e de tom. E
    as «Escolhas gerais» de `../marcos/DIARIO-DA-TRADUCAO.md`.
-4. `portugues/jo00.txt` ao lado de `latim/jo00.txt`, e as seções 1 a 4 de
-   `oficina/rascunhos/jo01.txt` ao lado de `latim/jo01.txt`: como o método
-   fica no texto.
-5. `revisao-traducao/jo00.json` e `oficina/especificacoes/jo01.json`: o modelo
+4. `portugues/jo00.txt` ao lado de `latim/jo00.txt`, e `portugues/jo01.txt` ao
+   lado de `latim/jo01.txt` (o capítulo 1 inteiro, revisto): como o método fica
+   no texto.
+5. `revisao-traducao/jo00.json` e `revisao-traducao/jo01.json`: o modelo
    da conferência (as «dúvidas» e os «erros_de_parma»).
 6. `revisao/erros-de-parma.tsv`: os erros de impressão de Parma do capítulo que
    vai traduzir (coluna `capitulo`) e a leitura que a tradução segue
@@ -147,10 +149,12 @@ Leia por inteiro, nesta ordem:
 ## 5. O arquivo traduzido
 
 - **Cabeçalho de metadados** (as linhas antes da primeira linha em branco):
-  copie o de `oficina/rascunhos/jo01.txt` e troque o número do capítulo, as
-  páginas de Parma (iguais às de `@capitulo` no latim), a tarefa, o ciclo e a
-  data em `@traducao`, e o nome do arquivo em `@conferencia`. Não ponha
-  `@parcial` num capítulo completo.
+  copie o de `portugues/jo01.txt` e troque o número do capítulo, as páginas de
+  Parma (iguais às de `@capitulo` no latim) e o nome do arquivo em
+  `@conferencia`; a linha `@traducao` fica «@traducao tradução do projeto Santa
+  Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo N, AAAA-MM-DD); critérios
+  em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md». Não ponha `@parcial` num
+  capítulo completo.
 - **Blocos.** A mesma sequência de blocos do latim, com as mesmas marcas:
   `@secao`, `@evangelho`, `@trecho`, `@ligacao`. Uma linha em branco separa os
   blocos; cada bloco tem o mesmo número de linhas do latim.
@@ -368,7 +372,7 @@ sinais de fonte dentro do texto).
 cada uma, **uma linha por decisão**, numerada:
 
 ```
-- joNN-sN-01 | categoria | LA: «…» | PT: «…» | decisão e motivo | precedente: jo01 (conferido: grep -n "…" oficina/rascunhos/jo01.txt → linha 12) | confiança: alta/média/baixa
+- joNN-sN-01 | categoria | LA: «…» | PT: «…» | decisão e motivo | precedente: jo01 (conferido: grep -n "…" portugues/jo01.txt → linha 12) | confiança: alta/média/baixa
 ```
 
 Categorias: `evangelho`, `lema` (a mesma palavra no Evangelho e nos trechos),
@@ -477,16 +481,12 @@ seguidos, e o revisor revisa o lote de uma vez.
    documento e a tarefa do lote; veja o que já foi entregue com
    `git log --oneline -15` e `ls oficina/rascunhos/`. Não refaça um capítulo
    já entregue.
-8. **(João) jo01.** Continue `oficina/rascunhos/jo01.txt` a partir da seção 5,
-   sem mudar as seções 1 a 4. É o maior capítulo de João (27 seções, cerca de
-   19.700 palavras latinas da seção 5 ao fim): faça os commits intermediários
-   com `@parcial`. No fim, tire a linha `@parcial` e troque a linha
-   `@traducao` por: «@traducao tradução do projeto Santa Homilia, feita do
-   latim (Etapa 2: seções 1 a 4 na tarefa 2-01, piloto, 2026-12-27; seções 5 a
-   27 na tarefa 2-03, ciclo 1, AAAA-MM-DD); critérios em TRADUCAO.md; escolhas
-   em DIARIO-DA-TRADUCAO.md». Acrescente as suas dúvidas e os erros de Parma
-   das seções 5 a 27 à especificação que já existe
-   (`oficina/especificacoes/jo01.json`), sem tirar as do piloto. A sua seção
-   `## jo01` do diário cobre só as seções 5 a 27.
+8. **(João) jo01 — cumprido no ciclo 1.** O ciclo 1 continuou
+   `oficina/rascunhos/jo01.txt` a partir da seção 5, sem mudar as seções 1 a 4
+   do piloto, com commits `@parcial`, e acrescentou as suas dúvidas e erros de
+   Parma à especificação do piloto; o revisor fechou jo01 em 29/12/2026
+   (`portugues/jo01.txt`). Do ciclo 2 em diante, cada capítulo começa do zero:
+   rascunho novo em `oficina/rascunhos/joNN.txt`, especificação nova em
+   `oficina/especificacoes/joNN.json` e seção `## joNN` nova no diário.
 9. **Fim do lote.** Commit «Catena João 2-03 (oficina): lote joNN a joNN
    entregue para revisão (ciclo N)», push, e pare.
