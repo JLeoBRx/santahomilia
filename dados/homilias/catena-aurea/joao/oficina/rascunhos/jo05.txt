@@ -3,7 +3,7 @@
 @original latim/jo05.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 3, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo05.json
-@parcial secoes 1-7
+@parcial secoes 1-9
 
 @secao 1 | Vulgata Jo 5,1-13 | atual Jo 5,1-13 | Parma p. 314 (Evangelho), p. 314–316 (comentário)
 
@@ -315,3 +315,91 @@ Aqui não acrescenta, E agora é, porque esta hora será no fim do século. Não
 
 @trecho Agostinho | sobre João (tratado 22)
 Que há mais evidente? Os corpos estão nos sepulcros, não as almas. Acima também, quando dizia, Vem a hora, e acrescentava, E agora é, acrescentou, Em que os mortos ouvirão a voz do Filho de Deus. Não disse, Todos os mortos: quis, com efeito, que se entendessem os mortos iníquos; mas nem todos os iníquos obedecem ao Evangelho; no fim, porém, todos os que estão nos sepulcros ouvirão a sua voz, e sairão. Não quis dizer, E viverão, o que disse acima, onde quis que se entendesse a vida eterna e bem-aventurada, que não terão todos os que saírem dos sepulcros. Recebeste certamente o poder de julgar, porque és Filho do homem. Ressurgirão os corpos: dize algo do próprio juízo, e ouvi isto: Os que fizeram o bem, para a ressurreição da vida, a saber, viver com os Anjos de Deus; os que agiram mal, para a ressurreição do juízo. Aqui pôs o juízo no lugar da pena.
+
+@secao 8 | Vulgata Jo 5,30-30 | atual Jo 5,30-30 | Parma p. 314 (Evangelho), p. 323 (comentário)
+
+@evangelho
+Não posso eu fazer nada por mim mesmo, mas como ouço, julgo; e o meu juízo é justo: porque não busco a minha vontade, mas a vontade daquele que me enviou, o Pai.
+
+@trecho Agostinho | tratado 22
+Íamos dizer a Cristo. Tu julgarás, e o Pai não julgará acaso não julgarás, pois, segundo o Pai? E por isso acrescentou: Não posso eu fazer nada por mim.
+
+@trecho Crisóstomo | hom. 58
+Isto é: não vereis que de mim se faça nada alheio nem dessemelhante ao que quer o Pai; mas como ouço, julgo: no que nada mais mostra senão que é impossível que ele queira outra coisa que o que o Pai quer: isto é: julgo assim como se fosse o próprio Pai quem julgasse.
+
+@trecho Agostinho | tratado 23
+Quando se tratava da ressurreição das almas, não dizia, Ouço, mas Vejo. Ouço, com efeito, diz agora, como o império do Pai que ordena. Já, pois, fala como homem, em que o Pai é maior.
+
+@trecho Agostinho | Contra o sermão dos arianos (cap. 13)
+Ou de outro modo. Diz o Filho, Como ouço, julgo, ou pela sujeição humana, porque é filho do homem, ou segundo aquela natureza imutável e simples que é de tal modo do Filho que contudo lhe vem do Pai: na qual natureza não é uma coisa ouvir, outra ver, por aquele de quem lhe vem o próprio ser. (No mesmo sermão, cap. 17). E por isso julga como ouve: porque, assim como foi gerado o Verbo, de modo que o mesmo Verbo seja a verdade, assim julga segundo a verdade. (No mesmo sermão, cap. 18). Segue-se: E o meu juízo é justo: porque não busco a minha vontade, mas a vontade daquele que me enviou, o Pai. Isto, com efeito, dizendo, quis referir a nossa intenção àquele homem que, buscando a sua vontade, não a daquele por quem foi feito, não teve justo juízo de si mesmo: mas foi tido por justo o juízo sobre ele. Ele, com efeito, fazendo a sua vontade, não a de Deus, não acreditou que haveria de morrer; mas este juízo dele não foi justo. Enfim fez, e morreu: porque é justo o juízo de Deus, juízo que faz o Filho de Deus, não buscando a sua vontade, sendo também Filho do homem: não porque dele, ao julgar, não haja nenhuma vontade, mas porque a sua vontade não é própria de tal modo que seja alheia à vontade do Pai.
+
+@trecho Agostinho | sobre João (tratado 22)
+Não busco eu a minha vontade própria, isto é, do Filho do homem, que resista a Deus: os homens, com efeito, fazem a sua vontade, não a de Deus, quando fazem o que querem, não o que Deus manda. Quando, porém, fazem o que querem de modo que contudo sigam a vontade de Deus, não fazem a sua vontade. Ou por isso diz o Filho: Não busco a minha vontade: porque Cristo não é de si, mas é de seu Pai.
+
+@trecho Crisóstomo | hom. 38
+Mostra, com efeito, que não há outra vontade do Pai além da sua, mas uma só de ambos. Se, porém, fala isto de modo mais humano, não te admires: julgavam, com efeito, que ele ainda era puro homem. Daí, pois, disse que o seu juízo era justo, donde qualquer outro, escusando-se, o teria dito: quem, com efeito, quer estabelecer as suas coisas, cairá em suspeita de corrupção da justiça; quem, porém, não se apoia nas suas, que ocasião terá de julgar injustamente?
+
+@trecho Agostinho | tratado 21
+O Filho único diz, Não busco a minha vontade: e os homens querem fazer a sua vontade. Façamos, pois, a vontade do Pai, de Cristo e do Espírito Santo: porque deles há uma só vontade, um só poder, uma só majestade.
+
+@secao 9 | Vulgata Jo 5,31-40 | atual Jo 5,31-40 | Parma p. 314 (Evangelho), p. 323–325 (comentário)
+
+@evangelho
+Se eu dou testemunho de mim mesmo, o meu testemunho não é verdadeiro. Outro é o que dá testemunho de mim; e sei que é verdadeiro o testemunho que ele dá de mim. Vós enviastes a João, e ele deu testemunho à verdade. Eu, porém, não recebo testemunho de homem; mas digo estas coisas para que vós sejais salvos. Aquele era uma lâmpada que ardia e luzia. Vós, porém, quisestes por uma hora exultar na sua luz. Eu, porém, tenho um testemunho maior do que o de João: as obras, com efeito, que o Pai me deu para que eu as realize, essas mesmas obras que eu faço, dão testemunho de mim, de que o Pai me enviou. E o Pai que me enviou, ele mesmo deu testemunho de mim. Nunca ouvistes a sua voz, nem vistes a sua figura. E a sua palavra não a tendes permanecendo em vós, porque àquele que ele enviou, a esse vós não credes. Examinai as Escrituras: porque vós pensais ter nelas a vida eterna: e elas são as que dão testemunho de mim. E não quereis vir a mim, para terdes a vida.
+
+@trecho Crisóstomo | hom. 39
+Como Cristo tinha enunciado grandes coisas de si, das quais não fora dita a demonstração; para confirmação das coisas que foram ditas, introduz uma objeção a elas, dizendo: Se eu dou testemunho de mim, o meu testemunho não é verdadeiro. Quem, porém, não se perturbará logo, ouvindo Cristo dizer isto? Pois em muitos lugares aparece que deu testemunho de si mesmo. Se, pois, todas estas coisas são falsas, que esperança de salvação teremos? Donde acharemos a verdade, dizendo a própria verdade: O meu testemunho não é verdadeiro? Isto, pois, que diz, Não é verdadeiro, não o dizia quanto à sua dignidade, mas quanto à suspeita deles. Podiam, com efeito, os judeus replicar-lhe: Porque não te cremos: ninguém, com efeito, que dá testemunho de si é jamais digno de fé. Depois da objeção, dá outras respostas manifestas e irrefragáveis, introduzindo três testemunhas das coisas que foram ditas: as obras que foram feitas por ele, o testemunho do Pai e a pregação de João: e põe primeiro o menor, a saber, o de João: por isso diz: Outro é o que dá testemunho de mim; e sei que é verdadeiro o testemunho que ele dá de mim.
+
+@trecho Agostinho | Sobre as palavras do Senhor (serm. 43)
+Sabia, com efeito, ele mesmo que era verdadeiro o seu testemunho sobre si; mas por causa dos fracos e por causa dos incrédulos o sol buscava lâmpadas: o fulgor do sol, com efeito, a vista enferma deles não podia suportar; por isso foi buscado João para dar testemunho à verdade. Os mártires, acaso não são testemunhas de Cristo, para darem testemunho à verdade? Mas, se examinamos com mais diligência, quando os mártires dão testemunho dele, ele mesmo dá testemunho de si: ele mesmo, com efeito, habita nos mártires, para que deem testemunho à verdade.
+
+@trecho Alcuíno
+Ou de outro modo. Porque Cristo era Deus e homem, mostra a propriedade de uma e outra natureza: ora falando segundo o que assumiu dos homens: ora segundo a majestade da divindade. O que, pois, diz, Se dou testemunho de mim mesmo, o meu testemunho não é verdadeiro, deve ser tomado da parte da humanidade: e o sentido é: Se eu, homem, dou testemunho de mim, a saber, sem Deus, o meu testemunho não é verdadeiro: por isso se segue: Outro é o que dá testemunho de mim. O Pai, com efeito, dá testemunho de Cristo, porque no batismo foi ouvida a voz do Pai, e no monte, transfigurado Cristo. Segue-se: E sei que é verdadeiro o testemunho dele. Deus, com efeito, é a verdade: logo, o testemunho da verdade que outra coisa pode ser senão verdadeiro?
+
+@trecho Crisóstomo | hom. 39
+Mas segundo o entendimento anterior poderiam eles dizer: Se o teu testemunho não é verdadeiro, como dizes, Porque sei que é verdadeiro o testemunho de João? por isso responde à suspeita deles dizendo: Vós enviastes a João, e ele deu testemunho à verdade como se dissesse: Não teríeis enviado a João, se não o julgásseis digno de fé. E, o que certamente é maior, não enviaram a ele para interrogá-lo sobre Cristo, mas sobre ele mesmo. Os que, com efeito, foram enviados, não disseram: Que dizes de Cristo; mas Tu quem és?.... Que dizes de ti mesmo? acima 1. Tão grande admiração tinham do homem.
+
+@trecho Alcuíno
+Aquele, porém, deu testemunho, não a si, mas à verdade; assim como o amigo da verdade deu testemunho à verdade que é Cristo. O Senhor, porém, não refuta o testemunho de João, que foi verdadeiramente necessário; mas mostra que os homens não devem dirigir-se a João de modo que já não julguem que só Cristo lhes é necessário: por isso acrescenta: Eu, porém, não recebo testemunho de homem.
+
+@trecho Beda
+Porque não necessito. João, porém, ainda que tenha dado testemunho, não o deu para que Cristo crescesse, mas para fazer avançar os homens ao conhecimento dele.
+
+@trecho Crisóstomo | hom. 39
+O testemunho de João era também testemunho de Deus: aprendendo dele, com efeito, disse o que disse. Mas, para que não dissessem: Donde é manifesto que aprendeu de Deus o que aprendeu? corrigiu a suspeita deles, dizendo: Mas digo isto para que vós sejais salvos; como se dissesse: Eu, certamente, sendo Deus, não necessitava de tal testemunho humano: mas porque a ele mais atendeis, e o julgais mais que todos digno de fé, a mim, porém, nem fazendo milagres crestes; por isso vos lembro o testemunho dele: para que não dissessem: Que há, pois, se ele disse; nós, porém, não o aceitamos?. mostrou que não aceitaram o que por ele foi dito: por isso se segue: Aquele era uma lâmpada que ardia e luzia: Vós, porém, quisestes por uma hora exultar na sua luz. Isto, porém, que diz, Por uma hora, mostra a facilidade de crer, e quão depressa se afastaram dele: o que, se não tivessem feito, depressa os teria conduzido a Jesus. Chamando-o lâmpada, mostra que não tinha de si a luz, mas da graça do Espírito Santo.
+
+@trecho Alcuíno
+João, com efeito, era uma lâmpada iluminada por Cristo luz, ardendo em fé e amor, luzindo em palavra e ação: que foi enviado adiante, para confundir os inimigos de Cristo: segundo aquilo do Sl 131: “Preparei uma lâmpada ao meu Cristo: aos seus inimigos revestirei de confusão.”
+
+@trecho Crisóstomo | hom. 39
+Conduzo-vos, pois, a João não como quem necessita do testemunho dele, mas para que vós sejais salvos: pois tenho testemunho maior do que o de João; e é isto que se segue: Eu, porém, tenho um testemunho maior do que o de João. Isto, porém, é o que vem das obras: por isso se segue: As obras, com efeito, que o Pai me deu para que eu as realize, essas mesmas obras que eu faço, dão testemunho de mim, de que o Pai me enviou.
+
+@trecho Alcuíno
+O que ilumina os cegos, abre os ouvidos, solta a boca dos mudos, expulsa os demônios, ressuscita os mortos: estas obras dão testemunho de Cristo.
+
+@trecho Hilário | 6 da Trindade (cerca do meio)
+O Deus Unigênito, com efeito, ensina que é Filho não só pelo testemunho do homem, mas também pelo do poder: as suas obras, com efeito, que faz, atestam que foi enviado pelo Pai. Assim, a obediência do Filho e a autoridade paterna são ensinadas no enviado. Mas porque as obras não bastam, nas coisas críveis, para o testemunho, segue-se: E o Pai que me enviou, ele mesmo dá testemunho de mim. Desatai os volumes evangélicos, e percorrei toda a obra deles: nenhum outro testemunho do Pai sobre o Filho consta nos livros, senão que este é seu Filho. Que se objeta hoje à calúnia, de que seja adoção de nome, de que Deus seja mentiroso, de que os nomes sejam vãos?
+
+@trecho Beda | sobre o cap. 5 de João
+O envio, porém, deve entender-se como a encarnação dele. Enfim, mostra que Deus é incorpóreo, e que não pode ser visto por olhos corporais e visíveis; por isso se segue: Nunca ouvistes a sua voz, nem vistes a sua figura.
+
+@trecho Alcuíno
+Poderiam, com efeito, os judeus dizer: Nós costumamos ouvir a voz do Senhor no Sinai, e o vimos em figura de fogo. Se, pois, Deus dá testemunho de ti, nós entenderíamos a voz do Senhor. Contra isto diz: Eu tenho testemunho do Pai, embora não entendais: porque vós nunca ouvistes a sua voz, nem vistes a sua figura.
+
+@trecho Crisóstomo | hom. 39
+Como, pois, diz Moisés, Dt 4: “Se alguma vez aconteceu coisa semelhante, que o povo ouvisse a voz de Deus que falava do meio do fogo, como tu ouviste e viste?” Diz-se também que o viram Isaías e muitos outros. Que é, pois, o que diz agora Cristo? Introduz-os em uma doutrina filosófica, mostrando pouco a pouco que nem voz nem figura há em Deus; mas que está acima das figuras e das falas tais. Como, com efeito, disse, Não ouvistes a sua voz, por isso não indica que emita voz, mas não audível; assim dizendo, Nem vistes a sua figura, não diz que tenha figura sensível e visível, mas que nada disso há em Deus.
+
+@trecho Alcuíno
+Não pode, com efeito, ser ouvido por ouvidos carnais, mas por entendimento espiritual, pela graça do Espírito Santo. Não tinham, pois, ouvido a voz espiritual, porque não queriam amá-lo e obedecer aos seus preceitos; nem viram a sua figura, porque não pode ser visto por olhos exteriores, mas pela fé e pelo amor.
+
+@trecho Crisóstomo | hom. 39
+Mas nem era possível dizerem que tinham recebido e guardavam os seus preceitos; e por isso acrescenta: E a sua palavra não a tendes permanecendo em vós, isto é, os preceitos de Deus, a Lei e os Profetas: ainda que Deus os constituiu, não estão junto de vós: e se as Escrituras ensinam por toda parte que creiais em mim, vós, porém, não credes, é manifesto que o seu discurso vos falta. E por isso acrescenta: Porque àquele que ele enviou, a esse vós não credes.
+
+@trecho Alcuíno
+Ou de outro modo. A palavra que estava no princípio, não a têm permanecendo em si os que desprezam reter na memória e cumprir na obra a palavra de Deus que ouvem. Tinha dito, pois, que tinha testemunho de João, das obras, do Pai; acrescenta também o testemunho da lei que foi dada por Moisés, dizendo: Examinai as Escrituras, nas quais pensais ter a vida eterna; e elas são as que dão testemunho de mim: como se dissesse: Vós pensais ter nas Escrituras a vida eterna, e a mim, como contrário a Moisés, repudiais; pelo testemunho do próprio Moisés podeis entender que sou Deus, se examinais diligentemente as próprias Escrituras. Toda a Escritura, com efeito, dá testemunho de Cristo, seja por figuras, seja pelos Profetas, seja pelos ministérios dos Anjos. Mas os judeus não creram nestas coisas sobre Cristo; e por isso não podem ter a vida eterna: por isso se segue: E não quereis vir a mim, para terdes a vida; como se dissesse As Escrituras dão testemunho; e contudo por tantos testemunhos não quereis vir a mim; isto é, não quereis crer em mim, e buscar de mim a verdadeira salvação.
+
+@trecho Crisóstomo | hom. 39
+Ou de outro modo pode-se continuar. Poderiam eles dizer: Como, se não ouvimos a sua voz, Deus deu testemunho de ti? E por isso diz: Examinai as Escrituras, mostrando que por elas Deus deu testemunho dele: pois deu testemunho no Jordão, e no monte. Mas a voz feita no monte certamente não ouviram; a feita no Jordão, porém, ouviram, mas não atenderam. Por isso os envia às Escrituras, mostrando que também o testemunho do Pai está ali. (Hom. 40). Não os enviava, porém, à leitura simples das Escrituras, mas ao exame apurado; porque as coisas que dele se diziam nas Escrituras, estavam encobertas por cima; nem eram expressas na superfície, mas guardavam-se como um tesouro escondido. Não diz, porém, Nas quais tendes a vida eterna; mas nas quais julgais tê-la; mostrando que não colhiam grande e nobre fruto das Escrituras, julgando-se salvos só pela leitura, estando privados da fé; por isso acrescenta: E não quereis vir a mim: porque não queriam crer nele.
+
+@trecho Beda | sobre o cap. 5 de João
+Que vir se ponha por crer, mostra o Salmista dizendo, Sl 33: “Aproximai-vos dele e sereis iluminados. Acrescenta, porém, Para terdes a vida: se, com efeito, a alma que peca morre, eles estavam mortos na alma e na mente. Prometia-lhes, pois, a vida da alma, ou da felicidade eterna.

@@ -450,6 +450,114 @@
    "latim": "Accepisti certe potestatem judicandi, quia Filius hominis es. Resurgent corpora: de ipso judicio dic aliquid, et hoc audite",
    "traducao": "Recebeste certamente o poder de julgar, porque és Filho do homem. Ressurgirão os corpos: dize algo do próprio juízo, e ouvi isto",
    "nota": "«dic» e «audite» (singular e plural) mantidos: «dize» e «ouvi»."
+  },
+  {
+   "bloco": "secao 8 evangelho",
+   "latim": "sed voluntatem ejus qui misit me Patris",
+   "traducao": "mas a vontade daquele que me enviou, o Pai",
+   "nota": "«Patris» posposto → «o Pai» em aposição; alternativa: «do Pai que me enviou»."
+  },
+  {
+   "bloco": "secao 8 trecho 3",
+   "latim": "Jam ergo sicut homo loquitur, quo major est Pater.",
+   "traducao": "Já, pois, fala como homem, em que o Pai é maior.",
+   "nota": "«quo» → «em que»."
+  },
+  {
+   "bloco": "secao 8 trecho 4",
+   "latim": "sive secundum illam incommutabilem simplicemque naturam quae sic est Filii ut tamen ei de Patre sit: in quo natura non est aliud audire, aliud videre, a quo illi est ipsum esse",
+   "traducao": "ou segundo aquela natureza imutável e simples que é de tal modo do Filho que contudo lhe vem do Pai: na qual natureza não é uma coisa ouvir, outra ver, por aquele de quem lhe vem o próprio ser",
+   "nota": "«in quo natura» → «na qual natureza» (ligado a «naturam»); «a quo» → «por aquele de quem»."
+  },
+  {
+   "bloco": "secao 8 trecho 4",
+   "latim": "Et judicium meum juctum est",
+   "traducao": "E o meu juízo é justo",
+   "nota": "«juctum» → «justum» (tabela D5): «justo»."
+  },
+  {
+   "bloco": "secao 8 trecho 4",
+   "latim": "non quia ipsus in judicando nulla voluntas est",
+   "traducao": "não porque dele, ao julgar, não haja nenhuma vontade",
+   "nota": "«ipsus» → «ipsius» (tabela D5, l335:2073:1031): «dele»."
+  },
+  {
+   "bloco": "secao 8 trecho 5",
+   "latim": "Quando autem ita faciunt quod volunt ut tamen sequantur voluntatem Dei, non faciun voluntatem suam.",
+   "traducao": "Quando, porém, fazem o que querem de modo que contudo sigam a vontade de Deus, não fazem a sua vontade.",
+   "nota": "«faciun» → «faciunt» (tabela D5, l335:2504:1485): «fazem»."
+  },
+  {
+   "bloco": "secao 8 trecho 6",
+   "latim": "qui enim sua vult statuere, in suspicionem deveniet de corruptione justitiae; qui vero non suis innititur, quam occasionem habebit ut injusta judicet?",
+   "traducao": "quem, com efeito, quer estabelecer as suas coisas, cairá em suspeita de corrupção da justiça; quem, porém, não se apoia nas suas, que ocasião terá de julgar injustamente?",
+   "nota": "«sua» → «as suas coisas»."
+  },
+  {
+   "bloco": "secao 9 trecho 1",
+   "latim": "Poterant enim ei Judaei subinferre",
+   "traducao": "Podiam, com efeito, os judeus replicar-lhe",
+   "nota": "«subinferre» → «replicar»."
+  },
+  {
+   "bloco": "secao 9 trecho 7",
+   "latim": "Se ne dicant: Unde manifestum est",
+   "traducao": "Mas, para que não dissessem: Donde é manifesto",
+   "nota": "«Se» → «Sed» (tabela D5): «Mas»."
+  },
+  {
+   "bloco": "secao 9 trecho 7",
+   "latim": "ut enim non dicant: Quid igitur si ille dixit; nos autem non suscepimus?. ostendit quoniam non acceptaverunt quae ab eo dicta sunt",
+   "traducao": "para que não dissessem: Que há, pois, se ele disse; nós, porém, não o aceitamos?. mostrou que não aceitaram o que por ele foi dito",
+   "nota": "«?.» seguido de minúscula: mantido; «ostendit» → «mostrou» (tempo do contexto); perguntado em G."
+  },
+  {
+   "bloco": "secao 9 trecho 8",
+   "latim": "qui praemissius est, ut inimicos Christi confunderet",
+   "traducao": "que foi enviado adiante, para confundir os inimigos de Cristo",
+   "nota": "«praemissius» → «praemissus» (tabela D5, l336:1647:351): «enviado adiante»."
+  },
+  {
+   "bloco": "secao 9 trecho 8",
+   "latim": "«Paravi lucernam Christo meo: inimicos ejus induam confusione.»",
+   "traducao": "“Preparei uma lâmpada ao meu Cristo: aos seus inimigos revestirei de confusão.”",
+   "nota": "«Psal. 131» → «Sl 131»; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 9 trecho 11",
+   "latim": "Resolvite evangelica volumina, et omne eorum opus recensete",
+   "traducao": "Desatai os volumes evangélicos, e percorrei toda a obra deles",
+   "nota": "«Resolvite» → «Desatai»."
+  },
+  {
+   "bloco": "secao 9 trecho 11",
+   "latim": "Quid infertur hodie calumniae, ut adoptio nominis sit, ut mendax Deus sit, ut nomina inania sint?",
+   "traducao": "Que se objeta hoje à calúnia, de que seja adoção de nome, de que Deus seja mentiroso, de que os nomes sejam vãos?",
+   "nota": "Frase obscura; «infertur calumniae» li «se objeta à calúnia»; perguntado em G."
+  },
+  {
+   "bloco": "secao 9 trecho 14",
+   "latim": "Moyses dicit Deut. 4: «Si facta est aliquando hujusmodi res, ut audiret populus vocem Dei loquentis de medio ignis, sicut tu audisti et vidisti?»",
+   "traducao": "Moisés, Dt 4: “Se alguma vez aconteceu coisa semelhante, que o povo ouvisse a voz de Deus que falava do meio do fogo, como tu ouviste e viste?”",
+   "nota": "Aspas como no latim; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 9 trecho 18",
+   "latim": "quia ea quae de eo dicebantur in Scripturis, desuper obumbrabantur; neque in superficie exprimebantur, sed velut quidam thesaurus recondebantur",
+   "traducao": "porque as coisas que dele se diziam nas Escrituras, estavam encobertas por cima; nem eram expressas na superfície, mas guardavam-se como um tesouro escondido",
+   "nota": "«obumbrabantur» → «estavam encobertas»; «recondebantur» → «guardavam-se escondidas»"
+  },
+  {
+   "bloco": "secao 9 trecho 19",
+   "latim": "Psalmista ostendit dicens, Psal. 53: «Accedite ad eum et illuminamini.",
+   "traducao": "o Salmista dizendo, Sl 33: “Aproximai-vos dele e sereis iluminados.",
+   "nota": "«53» → «33» (tabela D5, l337:1090:3028): traduzi «Sl 33»; aspa de abertura sem fecho no latim; mantive só a abertura; perguntado em G; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 9 trecho 19",
+   "latim": "Psal. 53: «Accedite",
+   "traducao": "Sl 33: “Aproximai-vos",
+   "nota": "«53» → «33» (tabela D5): «Sl 33»."
   }
  ],
  "erros_de_parma": [
@@ -508,7 +616,57 @@
    "le": "cum",
    "traducao": "Acima também, quando dizia",
    "nota": "«eum» → «cum»."
+  },
+  {
+   "chave": "l335:2495:355",
+   "bloco": "secao 8 trecho 4",
+   "parma": "juctum",
+   "le": "justum",
+   "traducao": "E o meu juízo é justo",
+   "nota": "«juctum» → «justum»."
+  },
+  {
+   "chave": "l335:2073:1031",
+   "bloco": "secao 8 trecho 4",
+   "parma": "ipsus",
+   "le": "ipsius",
+   "traducao": "não porque dele, ao julgar, não haja nenhuma vontade",
+   "nota": "«ipsus» → «ipsius»."
+  },
+  {
+   "chave": "l335:2504:1485",
+   "bloco": "secao 8 trecho 5",
+   "parma": "faciun",
+   "le": "faciunt",
+   "traducao": "não fazem a sua vontade",
+   "nota": "«faciun» → «faciunt»."
+  },
+  {
+   "chave": "l336:843:2971",
+   "bloco": "secao 9 trecho 7",
+   "parma": "Se",
+   "le": "Sed",
+   "traducao": "Mas, para que não dissessem: Donde é manifesto",
+   "nota": "«Se» → «Sed»."
+  },
+  {
+   "chave": "l336:1647:351",
+   "bloco": "secao 9 trecho 8",
+   "parma": "praemissius",
+   "le": "praemissus",
+   "traducao": "que foi enviado adiante, para confundir os inimigos de Cristo",
+   "nota": "«praemissius» → «praemissus»."
+  },
+  {
+   "chave": "l337:1090:3028",
+   "bloco": "secao 9 trecho 19",
+   "parma": "53",
+   "le": "33",
+   "traducao": "Sl 33: “Aproximai-vos",
+   "nota": "«53» → «33»."
   }
  ],
- "exames": {}
+ "exames": {
+  "secao 9 trecho 19: algarismos": "O latim traz «Psal. 53» e a tradução traz «Sl 33»: lido «33» pela tabela D5 (l337:1090:3028), forma lida pela pergunta G; não conferi na imagem."
+ }
 }
