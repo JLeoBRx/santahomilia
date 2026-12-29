@@ -1,0 +1,228 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 trecho 2",
+   "latim": "Galilaea est provincia, in qua est Cana viculus.",
+   "traducao": "A Galileia é uma província, na qual está Caná, aldeia pequena.",
+   "nota": "«viculus» → «aldeia pequena» (diminutivo de «vicus»); alternativa: «aldeiazinha». Sem precedente em portugues/."
+  },
+  {
+   "bloco": "secao 1 trecho 3",
+   "latim": "Et erat mater Jesus ibi",
+   "traducao": "E estava ali a mãe de Jesus",
+   "nota": "«Jesus» → «Jesu» (tabela D5, l296:933:3596): genitivo, «a mãe de Jesus»; o Evangelho da seção traz «mater Jesu»."
+  },
+  {
+   "bloco": "secao 1 trecho 3",
+   "latim": "et accedit: neque enim ad dignitatem respiciebat suam, sed ad beneficium nostrum.",
+   "traducao": "e vai: pois não olhava para a sua dignidade, mas para o nosso benefício.",
+   "nota": "«accedit» → «vai» (ele se aproxima, sujeito Cristo); «neque enim» → «pois não»; o sujeito de «respiciebat» é Cristo."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "latim": "ad probandam omnium electionem graduum, discernendum tamen meritum singulorum",
+   "traducao": "para aprovar a escolha de todos os graus, discernindo contudo o mérito de cada um",
+   "nota": "Gerundivos finais «ad probandam ... electionem» → «para aprovar a escolha»; «discernendum meritum» → «discernindo o mérito» (sentido final, regido do mesmo «ad»)."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "latim": "e prophetico viduae Annae ore mox natus benedicitur; a nuptiarum celebratoribus jam juvenis invitatus, has praesentia suae virtutis honorat.",
+   "traducao": "foi, pela boca profética da viúva Ana, logo depois de nascido, bendito; convidado já adulto pelos celebrantes das núpcias, honra-as com a presença do seu poder.",
+   "nota": "Duas orações com o mesmo sujeito (Cristo), em «foi bendito» com traço do latim (benedicitur, presente); traduzi «foi ... bendito» (presente histórico); «juvenis» → «adulto»; «has» → «as» (as núpcias)."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "«processit tamquam sponsus de thalamo suo:» Psal. 18.",
+   "traducao": "“saiu como esposo do seu tálamo:” Sl 18.",
+   "nota": "Aspas «» → “”; «Psal. 18.» → «Sl 18.»; não conferido contra a Bíblia."
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "latim": "Primum quidem saeculi tempus ante legem, Patriarcharum exemplo; secundum sub lege, Prophetarum scriptis; tertium sub gratia, praeconiis. Evangelistarum, quasi tertiae diei luce, mundo refulsit",
+   "traducao": "O primeiro tempo do século, antes da lei, pelo exemplo dos Patriarcas; o segundo, sob a lei, pelos escritos dos Profetas; o terceiro, sob a graça, pelos pregões dos evangelistas, como à luz do terceiro dia, resplandeceu ao mundo",
+   "nota": "Parma imprime «praeconiis. Evangelistarum»; li «praeconiis Evangelistarum» (o Vivès traz sem ponto); o sujeito «tertium» sem verbo no início: reuni com «resplandeceu ao mundo» (verbo de «refulsit», sujeito «o terceiro tempo»). Dúvida em G."
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "latim": "typice denuntiat, eos maxime gratia Christi dignos existere qui zelo fervere piae devotionis",
+   "traducao": "denuncia tipicamente que são sobretudo dignos da graça de Cristo os que fervem em zelo de piedosa devoção",
+   "nota": "«eos ... dignos existere qui ... fervere» → «são dignos os que fervem»; «qui» concorda com «eos»."
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "latim": "Sed revelari incipiebat et a Joanne, et ab his quae ad discipulos dixerat",
+   "traducao": "Mas começava a ser revelado também por João, e pelas coisas que dissera aos discípulos",
+   "nota": "Sujeito de «incipiebat»: Cristo, implícito; «dixerat» sujeito Cristo; «et ... et» → «também ... e»."
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "latim": "«Maria conservabat omnia verba haec, conferens in corde suo.»",
+   "traducao": "“Maria conservava todas estas palavras, conferindo-as no seu coração.”",
+   "nota": "Aspas «» → “”; «verba» → «palavras»; a referência é «Lc 2» («cap. 2»), a citação não é conferida contra a Bíblia."
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "latim": "quia vero audivit quod Joannes ei testificatus est, et quod discipulos jam haberet, de reliquo confidenter rogat.",
+   "traducao": "mas porque ouviu o que João testemunhou dele, e que já tinha discípulos, quanto ao resto pede com confiança.",
+   "nota": "«quia vero» → «mas porque»; «ei testificatus est» → «testemunhou dele»; «quod ... haberet» (subjuntivo) → «que já tinha»; «de reliquo» → «quanto ao resto»."
+  },
+  {
+   "bloco": "secao 1 trecho 14",
+   "latim": "tamquam dicat, Quod in me facit miraculum, non tu genuisti, deitatem meam",
+   "traducao": "como se dissesse: O que em mim faz o milagre, não tu o geraste: a minha divindade",
+   "nota": "«tamquam dicat» → «como se dissesse»; «Quod ... facit» é o objeto de «genuisti» (que se retoma em «deitatem meam»): «não tu o geraste: a minha divindade»; função: «Quod» acusativo, «deitatem meam» aposto. Traduzi à letra."
+  },
+  {
+   "bloco": "secao 1 trecho 14",
+   "latim": "prius matre moriturus, et ante mortem matris resurrecturus",
+   "traducao": "ele que havia de morrer antes da mãe, e antes da morte da mãe de ressurgir",
+   "nota": "Particípios futuros («moriturus», «resurrecturus») ligados a «Commendavit ... discipulo», sujeito Cristo: «ele que havia de ...»."
+  },
+  {
+   "bloco": "secao 1 trecho 14",
+   "latim": "Videte autem ne forte, quomodo invenerunt Manichaei occasionem perfidiae suae, quia dixit Dominus, Quid mihi et tibi est, mulier? sic inveniant Mathematici occasionem fallaciae",
+   "traducao": "Vede, porém, que não aconteça que, assim como os maniqueus acharam ocasião da sua perfídia, porque o Senhor disse, Que há entre mim e ti, mulher? assim achem os matemáticos ocasião de falácia",
+   "nota": "«ne forte» → «que não aconteça que» (cuidado); «quomodo ... sic» → «assim como ... assim»; «Mathematici» → «matemáticos» (astrólogos, sentido da época), sem precedente."
+  },
+  {
+   "bloco": "secao 1 trecho 14",
+   "latim": "Vocandi erant discipuli, annuntiandum erat regnum caelorum, faciendae erant virtutes, commendanda erat divinitas Domini in miraculis, commendanda erat humanitas Domini in ipsa compassione mortalitatis.",
+   "traducao": "Deviam ser chamados os discípulos, devia ser anunciado o reino dos céus, deviam ser feitos milagres, devia ser recomendada a divindade do Senhor nos milagres, devia ser recomendada a humanidade do Senhor na própria compaixão da mortalidade.",
+   "nota": "Perífrases passivas de gerundivo com «erant» → «deviam ser» + particípio; «virtutes» → «milagres» (obras de poder; em jo01 «virtus» foi «poder» — alternativa: «virtudes»); em G."
+  },
+  {
+   "bloco": "secao 2 trecho 1",
+   "latim": "Deinde et propter honorem matris, ut non finaliter ei contradicere videretur: neque eam tot praesentibus erubescere faceret",
+   "traducao": "Depois, também por honra da mãe, para que não parecesse contradizê-la definitivamente: nem a fizesse corar diante de tantos presentes",
+   "nota": "«ut non ... videretur» e «neque ... faceret» são duas finais negativas: «para que não parecesse ... nem a fizesse corar»; «finaliter» → «definitivamente»."
+  },
+  {
+   "bloco": "secao 2 trecho 2",
+   "latim": "Hydriae vocantur vasa aquarum receptui parata.",
+   "traducao": "Hídrias chamam-se os vasos preparados para receber águas.",
+   "nota": "«receptui parata» → «preparados para receber»; «Graece aqua hydor dicitur» → «Em grego a água se diz hydor» (grego transliterado como Parma)."
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "latim": "replebant hydrias aqua, ut non currerent ad flumina, si quando immundi fierent; sed de prope haberent purgationis modum.",
+   "traducao": "enchiam as hídrias de água, para não correrem aos rios, se alguma vez se tornassem imundos; mas tivessem de perto o meio de purificação.",
+   "nota": "O sujeito de «currerent» é o povo (implícito); «ut non ... sed ... haberent» → «para não ... mas tivessem»; «purgationis modum» → «o meio de purificação»."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "non ita accipiendum est quod aliae binas, aliae ternas; sed eaedem ipsae caperent binas quae etiam ternas.",
+   "traducao": "não se deve entender que umas fossem de duas, outras de três; mas que as mesmas comportassem duas, as que também três.",
+   "nota": "«aliae ... aliae» → «umas ... outras»; elipse do verbo nas completivas; «eaedem ipsae ... quae etiam» → «as mesmas ... as que também»."
+  },
+  {
+   "bloco": "secao 2 trecho 6",
+   "latim": "Quia enim sunt quidam qui mundi conditorem alium esse dicunt, plura miraculorum ex subjectis substantiis facit",
+   "traducao": "Porque, com efeito, há alguns que dizem ser outro o criador do mundo, faz a maior parte dos milagres a partir de substâncias dadas",
+   "nota": "«plura» → «a maior parte» (o sentido de «mais»); a oração «Quia ... dicunt» é causal, e a principal é «plura ... facit» (sujeito: Cristo). «subjectis substantiis» → «substâncias dadas» (já existentes); alternativa: «subjacentes»."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "latim": "Triclinium ordo trium lectorum; clini enim lectum significat.",
+   "traducao": "Triclínio, ordem de três leitos; clini, com efeito, significa leito.",
+   "nota": "«lectorum» no latim de Parma, genitivo plural; li como «de leitos» (de «lectus»), porque a glosa seguinte diz «clini ... lectum significat»; a forma «lectorum» (de «lector», leitor) não dá sentido aqui. Pergunta em G."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "latim": "unde quidam architriclinum intelligunt aliquem ex sacerdotibus Judaeorum, qui nuptiis interesse poterant, ut illos instruerent qualiter nuptiis uti deberent",
+   "traducao": "por isso alguns entendem o arquitriclino como algum dos sacerdotes dos judeus, que podiam estar presentes às núpcias, para instruí-los de como deviam usar das núpcias",
+   "nota": "«ut illos instruerent» → «para instruí-los» (final; «illos» = os convivas); «nuptiis uti» → «usar das núpcias»."
+  },
+  {
+   "bloco": "secao 2 trecho 8",
+   "latim": "hi autem quibus ministratio conviviorum credita est, maxime vigiles sunt, unum opus habentes ut ornate et ordinate omnia disponantur",
+   "traducao": "os que, porém, têm confiado o serviço dos banquetes são sumamente vigilantes, tendo uma só tarefa: que tudo se disponha com ornato e ordem",
+   "nota": "«hi quibus ministratio credita est» → «os a quem foi confiado o serviço»; traduzi com o verbo no ativo de «têm confiado» (leitura menos exata: alternativa «aqueles a quem foi confiado»); «ut omnia disponantur» → «que tudo se disponha»."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "latim": "Aqua igitur hydriis infunditur, vinum calicibus hauritur: infundentis scientiae sensus non convenit haurientis.",
+   "traducao": "A água, pois, é infundida nas hídrias, o vinho é tirado nos cálices: o sentido da ciência de quem infunde não coincide com o de quem tira.",
+   "nota": "«infundentis scientiae sensus» → «o sentido da ciência de quem infunde»; «haurientis» (genitivo) → «com o de quem tira»."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "latim": "Non autem aquae simplicitas defecit, et vini sapor natus est; non per transfusionem potioris obtinetur quod infirmius est; sed aboletur quod erat, et quod non erat coepit.",
+   "traducao": "Não faltou, porém, a simplicidade da água, e nasceu o sabor do vinho; não se obtém, por transfusão do mais forte, o que é mais fraco; mas é abolido o que era, e começou o que não era.",
+   "nota": "«Non ... defecit, et ... natus est»: a negação cobre só o primeiro membro; «potioris» → «do mais forte»; «infirmius» → «mais fraco»."
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "latim": "non enim esset eis creditum de puro homine existimato tale testimonium reddentibus",
+   "traducao": "não lhes seria, com efeito, dado crédito, quando, sendo ele estimado puro homem, davam tal testemunho",
+   "nota": "«eis ... reddentibus» (dativo) → «lhes», e «de puro homine existimato» ablativo absoluto: «sendo ele estimado puro homem»."
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "latim": "(Hom. 22).",
+   "traducao": "(Hom. 22).",
+   "nota": "Indicação dentro do texto do trecho, entre parênteses, como o latim."
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "latim": "Si vero dixerit quis non esse argumentum sufficiens ut hoc sit principium signorum, quia additur, In Cana Galilaeae, quasi contingat alibi prius esse facta; dicemus",
+   "traducao": "Se, porém, alguém disser que não é argumento suficiente para ser este o princípio dos sinais, porque se acrescenta, Em Caná da Galileia, como se pudesse acontecer ter sido feito antes em outro lugar; diremos",
+   "nota": "«quasi contingat» → «como se pudesse acontecer»; «alibi prius esse facta» → «ter sido feito antes em outro lugar»."
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "latim": "Ut manifestetur Israeli, propterea veni baptizans.",
+   "traducao": "Para que seja manifestado a Israel, por isso vim batizando.",
+   "nota": "Sem aspas no latim; fala de Jo 1,31; «Israeli» → «a Israel»."
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "latim": "Qui enim in brevi tempore ita per miraculorum multitudinem claruit, ut ejus nomen manifestum fieret omnibus; multo magis si puer existens a prima aetate miracula fecisset",
+   "traducao": "Quem, com efeito, em pouco tempo brilhou tanto pela multidão de milagres, que o seu nome se tornou manifesto a todos; muito mais se, sendo menino, desde a primeira idade tivesse feito milagres",
+   "nota": "«ita ... ut» consecutiva → «tanto ... que»; a apódose «multo magis» está subentendida; li como elipse, sem acrescentar verbo."
+  },
+  {
+   "bloco": "secao 2 trecho 11",
+   "latim": "itaque servavit sibi Deus inusitata quaedam quae faceret, ut tamquam dormientes homines ad se colendum mirabiliter excitaret",
+   "traducao": "por isso Deus reservou para si coisas insólitas que fizesse, para, como a homens adormecidos, despertá-los admiravelmente para o culto dele",
+   "nota": "«ad se colendum» → «para o culto dele» (gerundivo); «dormientes homines» → «homens adormecidos»."
+  },
+  {
+   "bloco": "secao 2 trecho 13",
+   "latim": "hi enim debebant credere, et facilius, et cum diligentia attendere his quae fiebant.",
+   "traducao": "estes, com efeito, deviam crer, e mais facilmente, e com diligência atender às coisas que se faziam.",
+   "nota": "«et facilius» → «e mais facilmente» (a leitura é solta no latim); «attendere his» → «atender às coisas»."
+  },
+  {
+   "bloco": "secao 2 trecho 17",
+   "latim": "nam prima aestas computatur ab Adam usque ad Noe",
+   "traducao": "pois a primeira idade computa-se de Adão até Noé",
+   "nota": "«aestas» → «aetas» (tabela D5, l299:296:2274): «prima aetas», «idade»; no mesmo trecho vem «sexta aetas»."
+  },
+  {
+   "bloco": "secao 2 trecho 17",
+   "latim": "binae enim metretae intelliguntur duobus generibus hominum, idest Judaeis et Graecis; tres autem propter Noe tres filios significandos.",
+   "traducao": "as duas metretas, com efeito, entendem-se pelos dois gêneros de homens, isto é, judeus e gregos; as três, porém, por significarem os três filhos de Noé.",
+   "nota": "«propter ... significandos» → «por significarem os três filhos de Noé» (gerundivo final de causa); «Judaeis et Graecis» → «judeus e gregos»."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l296:933:3596",
+   "bloco": "secao 1 trecho 3",
+   "parma": "Jesus",
+   "le": "Jesu",
+   "traducao": "E estava ali a mãe de Jesus: assim como",
+   "nota": "Parma imprime «Jesus»; leitura «Jesu» («Et erat mater Jesu ibi», Jo 2,1): genitivo."
+  },
+  {
+   "chave": "l299:296:2274",
+   "bloco": "secao 2 trecho 17",
+   "parma": "aestas",
+   "le": "aetas",
+   "traducao": "a primeira idade computa-se de Adão até Noé",
+   "nota": "«aestas» → «aetas» (a leitura «prima aetas», como «sexta aetas»)."
+  }
+ ],
+ "exames": {}
+}

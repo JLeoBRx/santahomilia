@@ -1,0 +1,118 @@
+@capitulo 2 | Parma p. 284–291
+@lingua pt-BR
+@original latim/jo02.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 2, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo02.json
+@parcial secoes 1-2
+
+@secao 1 | Vulgata Jo 2,1-4 | atual Jo 2,1-4 | Parma p. 284 (Evangelho), p. 284–285 (comentário)
+
+@evangelho
+E no terceiro dia fizeram-se núpcias em Caná da Galileia; e estava ali a mãe de Jesus. Foi também convidado Jesus, e os seus discípulos, para as núpcias. E faltando o vinho, diz a mãe de Jesus a ele: Não têm vinho. E Jesus lhe diz: Que há entre mim e ti, mulher? Ainda não veio a minha hora.
+
+@trecho Crisóstomo | hom. 20
+Porque o Senhor era conhecido na Galileia, convidam-no às núpcias: por isso se segue: E no terceiro dia fizeram-se núpcias em Caná da Galileia.
+
+@trecho Alcuíno
+A Galileia é uma província, na qual está Caná, aldeia pequena.
+
+@trecho Crisóstomo | no mesmo lugar, aqui e ali
+Convidam, porém, o Senhor às núpcias, não como a alguém magnífico, mas simplesmente como conhecido, e um de muitos: por isso o evangelista, declarando isto, diz: E estava ali a mãe de Jesus: assim como, com efeito, tinham convidado a mãe, assim também o filho: por isso se segue: Foi também convidado Jesus e os seus discípulos às núpcias: e vai: pois não olhava para a sua dignidade, mas para o nosso benefício. Quem, com efeito, não se desdenhou de tomar a forma de servo, também não se desdenhou de ir às núpcias de servos.
+
+@trecho Agostinho | Sobre as palavras do Senhor (sermão 41, no início)
+Envergonhe-se, pois, o homem de ser soberbo, porque Deus se fez humilde. Eis que, entre outras coisas, o Filho da Virgem vem às núpcias, ele que, estando junto do Pai, instituiu as núpcias.
+
+@trecho Beda | hom. do domingo 1 depois da Epifania
+O fato de que se dignou também ir às núpcias, segundo a letra, confirma a fé dos que creem retamente. Além disso, insinua quão condenável é a perfídia de Taciano e de Marcião e dos demais que detraem das núpcias. Se, com efeito, houvesse culpa no leito imaculado e nas núpcias celebradas com a devida castidade, de modo algum o Senhor teria querido ir a elas. Agora, porém, porque é boa a castidade conjugal, melhor a continência vidual, ótima a perfeição virginal; para aprovar a escolha de todos os graus, discernindo contudo o mérito de cada um; dignou-se nascer do útero intemerato de Maria Virgem; foi, pela boca profética da viúva Ana, logo depois de nascido, bendito; convidado já adulto pelos celebrantes das núpcias, honra-as com a presença do seu poder.
+
+@trecho Agostinho | tratado 8, aqui e ali
+Que há, porém, de admirar, se foi àquela casa às núpcias aquele que veio a este mundo às núpcias? Tem, com efeito, aqui uma esposa, que resgatou com o seu sangue, e à qual deu como penhor o Espírito Santo, que tinha unido a si no útero da Virgem. O Verbo, com efeito, é o esposo, e a esposa é a carne humana; e ambos são um só Filho de Deus, e o mesmo Filho do homem. Aquele útero da Virgem Maria é o seu tálamo, de onde “saiu como esposo do seu tálamo:” Sl 18.
+
+@trecho Beda | sobre João cap. 2, sobre o passo: No terceiro dia fizeram-se núpcias
+Nem carece de mistério que se refira que as núpcias se fizeram no terceiro dia. O primeiro tempo do século, antes da lei, pelo exemplo dos Patriarcas; o segundo, sob a lei, pelos escritos dos Profetas; o terceiro, sob a graça, pelos pregões dos evangelistas, como à luz do terceiro dia, resplandeceu ao mundo, no qual o Senhor, nascido na carne, apareceu. Mas também o fato de que em Caná da Galileia, isto é, em zelo de transmigração, se diga que as mesmas núpcias se fizeram, denuncia tipicamente que são sobretudo dignos da graça de Cristo os que fervem em zelo de piedosa devoção, e sabem transmigrar dos vícios às virtudes, das coisas terrenas às eternas. Estando, porém, o Senhor à mesa nas núpcias, faltou o vinho, para que, feito por ele um vinho melhor, se manifestasse a glória de Deus oculto no homem: por isso se segue: E faltando o vinho, diz a mãe de Jesus a ele: Não têm vinho.
+
+@trecho Crisóstomo | como acima
+É digno de se perguntar, porém, de onde veio à mente da mãe imaginar algo grande do filho: pois ainda não tinha feito milagre: segue-se, com efeito: Fez Jesus este princípio dos sinais. Mas começava a ser revelado também por João, e pelas coisas que dissera aos discípulos; mas antes de todas estas coisas a própria concepção, e as coisas que se fizeram depois do nascimento, impuseram-lhe a máxima estima acerca do menino: por isso Lucas diz, cap. 2: “Maria conservava todas estas palavras, conferindo-as no seu coração.” Por que causa, pois, não o incitou antes ao milagre? Pois antes conversava como um de muitos: por isso a mãe não presumia dizer-lhe tal coisa; mas porque ouviu o que João testemunhou dele, e que já tinha discípulos, quanto ao resto pede com confiança.
+
+@trecho Alcuíno
+Significa também neste lugar a sinagoga, que provoca Cristo a fazer milagre: é familiar, com efeito, aos judeus buscar milagres.
+
+@ligacao
+Segue-se: E Jesus lhe diz: Que há entre mim e ti, mulher?
+
+@trecho Agostinho | tratado 8, aqui e ali
+Alguns, detraindo o Evangelho, e dizendo que Jesus não nasceu da Virgem Maria, daqui tentam tomar argumento do seu erro, para dizerem: Como era mãe dele aquela a quem disse: Que há entre mim e ti, mulher? Mas quem narrou isto, para que creiamos que o Senhor disse isto? Certamente João Evangelista. Ora, ele mesmo disse: E estava ali a mãe de Jesus. Por que isto, senão porque ambas as coisas são verdadeiras? Mas acaso foi por isso às núpcias, para ensinar que as mães sejam desprezadas?
+
+@trecho Crisóstomo | no lugar citado (sobre: Que há entre mim e ti, mulher)?
+Mas que venerava muito a mãe, ouve Lucas narrando como era sujeito aos pais. Pois onde, de fato, os pais em nada impedem as coisas que são segundo Deus, é devido sujeitar-se a eles; quando, porém, pedem algo fora do tempo devido, e nos separam das coisas espirituais, não te enganes por isso.
+
+@trecho Agostinho | O Símbolo (liv. 2 cap. 4)
+Para distinguir, pois, entre Deus e homem; porque segundo o homem era menor e sujeito; segundo, porém, Deus estava acima de todos; disse: Que há entre mim e ti, mulher?
+
+@trecho Crisóstomo | hom. 20 e 21
+Mas também por outra causa, para que não fossem suspeitos os milagres que se faziam (pois deveria ter sido pedido por aqueles que necessitavam, não pela mãe) quis mostrar que opera todas as coisas em tempo conveniente, não fazendo todas ao mesmo tempo: porque haveria certa confusão; e por isso se segue: Ainda não veio a minha hora; isto é, ainda não fui conhecido por estes que estão presentes. Mas nem sabem que faltou o vinho: deixa-os primeiro senti-lo: quem, com efeito, não pressente a necessidade, nem receberá grande sentimento do benefício.
+
+@trecho Agostinho | tratado 8, aqui e ali
+Ou então, porque nosso Senhor, enquanto era Deus, não tinha mãe; enquanto era homem, tinha mãe. O milagre, porém, que ia fazer, ia fazê-lo segundo a divindade, não segundo a fraqueza humana. A mãe, contudo, exigia o milagre; ele, como não reconhecendo as entranhas humanas, ao operar feitos divinos, disse: Que há entre mim e ti, mulher? como se dissesse: O que em mim faz o milagre, não tu o geraste: a minha divindade. Chama-se mulher, porém, segundo o sexo feminino, não segundo a corrupção da integridade. Mas porque geraste a minha fraqueza, então te reconhecerei, quando essa mesma fraqueza pender na cruz: por isso acrescenta: Ainda não veio a minha hora; como se dissesse: Ali te reconhecerei, quando começar a pender na cruz a fraqueza, de que também és mãe. Confiou, com efeito, a mãe ao discípulo, ele que havia de morrer antes da mãe, e antes da morte da mãe de ressurgir. Vede, porém, que não aconteça que, assim como os maniqueus acharam ocasião da sua perfídia, porque o Senhor disse, Que há entre mim e ti, mulher? assim achem os matemáticos ocasião de falácia; porque disse, Ainda não veio a minha hora. Dizem, com efeito: Vês que Cristo estava sob o fado, porque disse: Ainda não veio a minha hora. Creiam, porém, em Deus que diz, abaixo em 10: Tenho poder de pôr a minha alma, e de novo tomá-la: e perguntem por que foi dito: Ainda não veio a minha hora: e não ponham por isso já sob o fado o criador do céu: porque, se houvesse fado vindo dos astros, não podia estar sob a necessidade dos astros o criador dos astros. Acrescenta que não só Cristo não teve o que chamas fado; mas nem tu, nem aquele, nem qualquer dos homens. Por que, então, disse: Ainda não veio a minha hora? Porque tinha em seu poder quando morreria; mas ainda não via ser oportuno usar daquele poder. Deviam ser chamados os discípulos, devia ser anunciado o reino dos céus, deviam ser feitos milagres, devia ser recomendada a divindade do Senhor nos milagres, devia ser recomendada a humanidade do Senhor na própria compaixão da mortalidade. Mas quando fez tanto quanto julgou que bastava; veio a hora, não de necessidade, mas de vontade; não de condição, mas de poder.
+
+@secao 2 | Vulgata Jo 2,5-11 | atual Jo 2,5-11 | Parma p. 284 (Evangelho), p. 285–287 (comentário)
+
+@evangelho
+Diz a mãe dele aos ministros: Fazei tudo o que ele vos disser. Havia ali seis hídrias de pedra postas segundo a purificação dos judeus, cada uma com capacidade de duas ou três metretas. Diz-lhes Jesus: Enchei as hídrias de água. E encheram-nas até o alto. E diz-lhes Jesus: Tirai agora, e levai ao arquitriclino: e levaram. Quando, porém, o arquitriclino provou a água feita vinho, e não sabia de onde era (os ministros, porém, sabiam, os que tinham tirado a água), chama o arquitriclino o esposo, e lhe diz: Todo homem põe primeiro o bom vinho, e quando se tiverem embriagado, então o que é pior; tu, porém, guardaste o bom vinho até agora. Este princípio dos sinais fez Jesus em Caná da Galileia, e manifestou a sua glória: e creram nele os seus discípulos.
+
+@trecho Crisóstomo | hom. 31 sobre João
+Embora tenha dito, Ainda não veio a minha hora, fez depois o que a mãe dissera; para que também por isto houvesse demonstração suficiente de que não está sujeito à hora. Se, com efeito, estivesse sujeito à hora, como, não tendo ainda chegado a hora devida, fez isto? Depois, também por honra da mãe, para que não parecesse contradizê-la definitivamente: nem a fizesse corar diante de tantos presentes: tinha levado a ele, com efeito, os ministros, para que o pedido fosse feito por muitos: por isso se segue: Diz a mãe dele aos ministros: Fazei tudo o que ele vos disser.
+
+@trecho Beda | sobre: Fazei tudo o que ele vos disser
+Como se dissesse: Embora pareça negar, contudo fará: sabia, com efeito, a mãe que ele era piedoso e misericordioso. Segue-se: Havia ali seis hídrias de pedra postas segundo a purificação dos judeus, cada uma com capacidade de duas ou três metretas. Hídrias chamam-se os vasos preparados para receber águas. Em grego, com efeito, a água se diz hydor.
+
+@trecho Alcuíno
+Eram, porém, vasos preparados para receber águas segundo a purificação dos judeus, porque, entre outras tradições dos fariseus, observavam também isto: lavar-se com frequência.
+
+@trecho Crisóstomo | como acima
+Porque, porém, a Palestina é sem águas, e não se podia achar em muitos lugares fontes e poços; enchiam as hídrias de água, para não correrem aos rios, se alguma vez se tornassem imundos; mas tivessem de perto o meio de purificação. Para que, porém, alguns dos infiéis não suspeitassem que, ficando borra dentro, e depois lançada a água, se tivesse feito um vinho sutilíssimo, por isso diz segundo a purificação dos judeus, mostrando que aqueles vasos nunca tinham sido receptáculos de vinho.
+
+@trecho Agostinho | tratado 9, aqui e ali
+Metretas, com efeito, diz certas medidas, como se dissesse urnas, ânforas, ou algo semelhante. Metron, com efeito, os gregos dizem medida: daí chamarem-se metretas. O que, porém, diz: Duas ou três, não se deve entender que umas fossem de duas, outras de três; mas que as mesmas comportassem duas, as que também três.
+
+@ligacao
+Segue-se: Disse-lhes Jesus: Enchei as hídrias de água: e encheram-nas até o alto.
+
+@trecho Crisóstomo | como acima
+Mas por que não fez o sinal antes de terem enchido as hídrias de água? o que seria muito mais admirável: porque, a saber, uma coisa é transmudar a substância para outra qualidade, e outra é fazer a própria substância do nada. Isto, de fato, é mais admirável, mas não parece tão crível a muitos. Por isso, com efeito, muitas vezes se abstém da grandeza dos milagres, querendo que seja mais crível o que se fazia. Com isto também subverte doutrinas perversas. Porque, com efeito, há alguns que dizem ser outro o criador do mundo, faz a maior parte dos milagres a partir de substâncias dadas; se, com efeito, fosse contrário àquele que é o criador do mundo, de modo algum se serviria de coisas alheias para a demonstração do seu próprio poder. Não tirou, porém, ele mesmo a água, e então mostrou o vinho; mas ordena isto aos ministros, para tê-los como testemunhas do que se fazia: por isso se segue: E diz-lhes Jesus: Tirai agora, e levai ao arquitriclino.
+
+@trecho Alcuíno
+Triclínio, ordem de três leitos; clini, com efeito, significa leito. Arquitriclino, príncipe do triclínio, isto é, o primeiro entre os convivas, que à moda antiga se recostavam em leitos: por isso alguns entendem o arquitriclino como algum dos sacerdotes dos judeus, que podiam estar presentes às núpcias, para instruí-los de como deviam usar das núpcias.
+
+@trecho Crisóstomo | hom. 25 sobre João, pouco depois do meio
+Ou de outro modo. Porque alguns poderiam dizer que os convivas estavam ébrios, e o sentido dos que julgavam corrompido, de modo que não soubessem se era água ou vinho; os que, porém, têm confiado o serviço dos banquetes são sumamente vigilantes, tendo uma só tarefa: que tudo se disponha com ornato e ordem; por isso, em testemunho do que se fazia disse o Senhor, Levai ao arquitriclino, por causa do seu sentido vigilante; e não disse, Servi aos que estão à mesa.
+
+@trecho Hilário | 3 da Trindade (perto do início)
+A água, pois, é infundida nas hídrias, o vinho é tirado nos cálices: o sentido da ciência de quem infunde não coincide com o de quem tira. Os que infundiram julgam que se tira água; os que tiram, julgam que se infundiu vinho: por isso se segue: Quando, porém, o arquitriclino provou a água feita vinho, e não sabia de onde era (os ministros, porém, sabiam, os que tinham tirado a água), chama o arquitriclino o esposo. Não faltou, porém, a simplicidade da água, e nasceu o sabor do vinho; não se obtém, por transfusão do mais forte, o que é mais fraco; mas é abolido o que era, e começou o que não era.
+
+@trecho Crisóstomo | hom. 21 sobre João
+Pouco a pouco, porém, o Senhor queria que se conhecesse a força dos seus sinais; e por isso nem ele mesmo revelava o que se fez, nem o arquitriclino chamou os ministros: não lhes seria, com efeito, dado crédito, quando, sendo ele estimado puro homem, davam tal testemunho: mas chama o esposo, que podia contemplar sobretudo o que se fazia. Não simplesmente vinho, porém, mas vinho ótimo fez Cristo: por isso se segue: E lhe diz: Todo homem põe primeiro o bom vinho, e quando se tiverem embriagado, então o que é pior. Tais são, com efeito, os milagres de Cristo, que as coisas que se fazem fiquem muito mais belas e mais úteis do que as que se fazem pela natureza. Portanto, a água feita vinho teve por testemunhas os ministros; a produção do bom vinho, o arquitriclino e o esposo. É provável, porém, que também o esposo tenha respondido algo; mas o evangelista omite isto, tocando só o que é necessário saber, a saber, que fez vinho a água: por isso logo acrescenta: Este princípio dos sinais fez Jesus em Caná da Galileia. (Hom. 22). Então, com efeito, era sobretudo necessário fazer sinais, quando os discípulos já estavam reunidos, devotos e atentos às coisas que se faziam, estavam manifestamente presentes. Se, porém, alguém disser que não é argumento suficiente para ser este o princípio dos sinais, porque se acrescenta, Em Caná da Galileia, como se pudesse acontecer ter sido feito antes em outro lugar; diremos, o que também antes dissemos, que João diz acima em 1: Para que seja manifestado a Israel, por isso vim batizando. Se, porém, desde a primeira idade tivesse feito milagres, de modo algum teriam necessidade os israelitas de que outro o manifestasse. Quem, com efeito, em pouco tempo brilhou tanto pela multidão de milagres, que o seu nome se tornou manifesto a todos; muito mais se, sendo menino, desde a primeira idade tivesse feito milagres: pois também as coisas que se fizessem seriam julgadas mais inopinadas, feitas por um infante, e o tempo seria mais amplo. Convenientemente, porém, não começou a fazer sinais desde a primeira idade: teriam julgado, com efeito, que a encarnação era uma fantasia, e, antes do tempo oportuno, tê-lo-iam entregado à cruz, derretidos de inveja.
+
+@trecho Agostinho | tratado 9
+Este milagre do Senhor, porém, pelo qual fez da água vinho, não é de admirar para os que sabem que Deus o fez. Ele mesmo, com efeito, fez vinho naquele dia nas hídrias, ele que todo ano o faz nas videiras; mas isto, pela assiduidade, perdeu a admiração: por isso Deus reservou para si coisas insólitas que fizesse, para, como a homens adormecidos, despertá-los admiravelmente para o culto dele: por isso se segue: E manifestou a sua glória.
+
+@trecho Alcuíno
+Porque ele é o rei da glória, que, como Senhor, mudava os elementos.
+
+@trecho Crisóstomo | hom. 22
+E isto quanto da sua parte: se, porém, então muitos não conheceram, contudo todos haviam de ouvir depois o milagre. Segue-se: E creram nele os seus discípulos: estes, com efeito, deviam crer, e mais facilmente, e com diligência atender às coisas que se faziam.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 2, cap. 17)
+Mas se então creram nele, ainda não eram discípulos quando foram convidados às núpcias; mas isto foi dito segundo aquele modo de falar com que falamos quando dizemos que o Apóstolo Paulo nasceu em Tarso da Cilícia: pois então ainda não era Apóstolo. Assim, quando ouvimos que os discípulos de Cristo foram convidados às núpcias, devemos entender não já discípulos, mas os que haviam de ser discípulos.
+
+@trecho Agostinho | tratado 9
+Vede, porém, aqueles mistérios que jazem neste milagre do Senhor. Convinha que se cumprisse em Cristo o que dele estava escrito. Aquilo era água; fez, porém, da água vinho, quando lhes abriu o sentido e expôs as Escrituras: assim, com efeito, tem sabor o que não tinha sabor, e embriaga o que não embriagava.
+
+@trecho Beda | sobre: As núpcias foram feitas em Caná da Galileia
+Aparecendo, com efeito, o Senhor na carne, a suavidade vinosa do sentido legal começara pouco a pouco a desfalecer da sua antiga força por causa da interpretação carnal dos fariseus.
+
+@trecho Agostinho | tratado 9 sobre João
+Se, porém, tivesse mandado derramar a água, e ele mesmo enviasse vinho dos limites ocultos da criatura, pareceria ter reprovado as Escrituras antigas. Quando, porém, converteu a própria água em vinho, mostra-nos que também a Escritura antiga é dele: pois por ordem dele se encheram as hídrias. Mas nenhum sabor tem aquela Escritura, se nela não se entende Cristo. Sabemos, porém, de quais tempos a lei narra, isto é, desde o princípio do mundo; daí até este tempo que agora vivemos, é a sexta idade: pois a primeira idade computa-se de Adão até Noé; a segunda de Noé até Abraão, a terceira de Abraão até Davi, a quarta de Davi até a transmigração de Babilônia; a quinta até João Batista; a sexta daí até o fim do século. Aquelas seis hídrias significam, pois, as seis idades, às quais não faltou a profecia. Cumpriram-se as profecias, estão cheias as hídrias. Que é, porém, que comportavam duas ou três metretas? Se dissesse só três, o nosso ânimo não correria senão ao mistério da Trindade. Mas talvez nem assim devamos desviar daí o sentido, porque disse duas ou três: porque, nomeados o Pai e o Filho, consequentemente se deve entender também o Espírito Santo. Convém, com efeito, entender a caridade mútua do Pai e do Filho, que é o Espírito Santo. Mas há também outra inteligência que não se deve omitir: as duas metretas, com efeito, entendem-se pelos dois gêneros de homens, isto é, judeus e gregos; as três, porém, por significarem os três filhos de Noé.
+
+@trecho Alcuíno
+Os ministros, porém, são os doutores do Novo Testamento, que interpretam espiritualmente a outros as Escrituras sagradas; o arquitriclino, porém, é algum perito da lei, como Nicodemos, Gamaliel, Saulo. Quando, pois, a tais se confia a palavra do Evangelho, que se ocultava na letra da lei, como que se serve vinho feito de água ao arquitriclino. E com razão se descrevem na casa das núpcias três ordens de convivas: porque a Igreja consta de três ordens de fiéis: os casados, os continentes e os doutores. O ótimo vinho, porém, Cristo o guardou até agora, isto é, adiou o Evangelho até a sexta idade.
