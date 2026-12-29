@@ -3,7 +3,6 @@
 @original latim/jo05.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 3, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo05.json
-@parcial secoes 1-9
 
 @secao 1 | Vulgata Jo 5,1-13 | atual Jo 5,1-13 | Parma p. 314 (Evangelho), p. 314–316 (comentário)
 
@@ -403,3 +402,53 @@ Ou de outro modo pode-se continuar. Poderiam eles dizer: Como, se não ouvimos a
 
 @trecho Beda | sobre o cap. 5 de João
 Que vir se ponha por crer, mostra o Salmista dizendo, Sl 33: “Aproximai-vos dele e sereis iluminados. Acrescenta, porém, Para terdes a vida: se, com efeito, a alma que peca morre, eles estavam mortos na alma e na mente. Prometia-lhes, pois, a vida da alma, ou da felicidade eterna.
+
+@secao 10 | Vulgata Jo 5,41-47 | atual Jo 5,41-47 | Parma p. 314 (Evangelho), p. 325–326 (comentário)
+
+@evangelho
+Não recebo glória dos homens; mas conheci-vos, que não tendes em vós o amor de Deus. Eu vim em nome de meu Pai, e não me recebestes. Se outro vier em seu próprio nome, a esse recebereis. Como podeis vós crer, vós que recebeis glória uns dos outros, e não buscais a glória que vem só de Deus? Não penseis que eu vos hei de acusar junto ao Pai. Há quem vos acuse, Moisés, em quem vós esperais. Se, com efeito, cresseis em Moisés, creríeis talvez também em mim: de mim, com efeito, escreveu ele. Se, porém, não credes nos escritos dele, como crereis nas minhas palavras?
+
+@trecho Crisóstomo | hom. 40
+Como o Senhor acima fez menção de João, do testemunho de Deus e das suas obras, para atraí-los a si; era provável que muitos suspeitassem que dizia estas coisas amando a glória dos homens; e por isso diz contra isto: Não recebo claridade do homem; isto é, não necessito. A minha natureza, com efeito, não é tal que necessite da glória que vem dos homens. Se, com efeito, o sol não recebe acréscimo da luz da lâmpada, muito mais eu não necessito da glória humana.
+
+@trecho Alcuíno
+Ou então, não recebo claridade dos homens; isto é, não busco o louvor humano: não vim, com efeito, para receber honra carnal dos homens, mas para dar aos homens a honra espiritual. Não digo, pois, isto para buscar a minha glória, mas compadeço-me de vós que errais, e quero reconduzir-vos ao caminho da verdade: por isso diz: Mas conheci-vos, que não tendes em vós o amor de Deus
+
+@trecho Crisóstomo | hom. 40
+Como se dissesse: Por isso disse isto, para vos convencer de que não me perseguis por amor de Deus: pois ele mesmo dá testemunho de mim, tanto pelas obras como pelas Escrituras. Convinha, pois, que, assim como me rejeitáveis, julgando-me contrário a Deus, assim agora viésseis a mim, se amásseis a Deus; mas não amais. Mostra isto, porém, não só pelas coisas presentes, mas também pelas futuras, dizendo: Eu vim em nome de meu Pai, e não me recebestes: Se outro vier em seu próprio nome, a esse recebereis. Por isso diz que veio em nome do Pai, para cortar toda ocasião de indevoção.
+
+@trecho Alcuíno
+Como se dissesse: Por isso vim ao mundo, para que por mim seja glorificado o nome do Pai, porque ao Pai atribuo tudo. Não tinham, pois, o amor de Deus, porque não queriam receber aquele que viera fazer a vontade do Pai. O Anticristo, porém, virá em nome não do Pai, mas seu, para buscar não a glória do Pai, mas a sua. Porque, com efeito, os judeus não quiseram receber Cristo, será conveniente à pena deste pecado que recebam o Anticristo; para que os que não querem crer à verdade, creiam à mentira.
+
+@trecho Agostinho | Sobre as palavras do Senhor (serm. 45, do meio)
+Mas ouçamos também a João. “Ouvistes que o Anticristo vem, e agora muitos anticristos se fizeram.” 1Jo 2. Que é, porém, o que temes no Anticristo, senão que honrará o seu nome e desprezará o nome do Senhor? Que outra coisa faz quem diz, Eu justifico, senão: se não fordes bons, perecestes? Logo a minha vida dependerá de ti, e a minha salvação será atada a ti. Acaso esqueci o meu fundamento? Não era Cristo a pedra?
+
+@trecho Crisóstomo | hom. 40
+Assim, pois, põe a demonstração irrefragável da indevoção deles: como se dissesse: Se me perseguísseis como amantes de Deus, muito mais deveríeis fazer isto contra o Anticristo: ele, com efeito, não diz que foi enviado pelo Pai, nem que vem segundo a vontade dele; mas, ao contrário, arrebatando as coisas que não lhe convêm, dirá que é Deus sobre todas as coisas. É manifesto, pois, que a perseguição com que perseguiam Cristo era de inveja e de ódio a Deus. Depois põe a causa da infidelidade deles, dizendo: Como podeis vós crer, vós que recebeis glória uns dos outros; e não buscais a glória que vem só de Deus? Daí, com efeito, mostra de novo que não visavam às coisas que são de Deus, mas queriam defender a sua própria paixão.
+
+@trecho Alcuíno
+Grande vício é, pois, a jactância e a ambição do louvor humano, que quer ser julgada de si aquilo que de si não tem. Por isso, com efeito, não podem crer, porque a mente soberba deles deseja ser louvada e elevar-se acima dos outros.
+
+@trecho Beda
+Este vício, porém, não se pode evitar melhor do que voltando às nossas consciências, e considerando que somos pó; e se achamos que há em nós algum bem, atribuí-lo não a nós, mas a Deus. Somos instruídos também a mostrar-nos sempre tais quais desejamos ser vistos pelos outros. Enfim, poderiam eles responder: Logo nos acusarás junto ao Pai? e por isso, antecipando-se à pergunta deles, acrescenta: Não penseis que eu vos hei de acusar junto ao Pai.
+
+@trecho Crisóstomo | hom. 40
+A saber, porque não vim condenar, mas salvar. Há quem vos acuse, Moisés, em quem vós esperais. Como, com efeito, acima disse das Escrituras, Nas quais pensais ter a vida eterna; assim também diz de Moisés, Em quem vós esperais, apanhando-os em toda parte pelas suas próprias coisas, Mas dirão: Como nos acusará ele? Que tens tu de comum com Moisés, tu que violaste o sábado? e por isso acrescenta: Se, com efeito, cresseis em Moisés, creríeis talvez também em mim: de mim, com efeito, escreveu ele. Estas coisas têm constituição pelas anteriores: como, com efeito, foi levado à confissão que vim de Deus, pelas obras, pela voz de João, pelo testemunho do Pai, é manifesto que Moisés os acusará: pois disse: Se vier alguém fazendo sinais e conduzindo a Deus, e predizendo as coisas futuras com verdade, convém obedecer-lhe. Cristo, porém, fez tudo isto; e não creram nele.
+
+@trecho Alcuíno
+Pôs, porém, talvez, ao nosso modo, não porque haja dúvida em Deus. Escreveu, porém, Moisés sobre Cristo, dizendo Dt 18: “O Senhor vos suscitará um Profeta dentre os vossos irmãos: ouvi-o, como a mim mesmo.”
+
+@trecho Agostinho | Contra Fausto (liv. 16, cap. 9)
+Mas tudo o que escreveu Moisés é sobre Cristo, isto é, pertence inteiramente a Cristo, seja porque o anuncia de antemão por figuras de coisas feitas ou ditas, seja porque recomenda a sua graça e glória.
+
+@ligacao
+Segue-se: Se, porém, não credes nos escritos dele, como crereis nas minhas palavras?
+
+@trecho Teofilato
+Como se dissesse: Ele mesmo também escreveu, e deixou junto de vós os livros, para que, se por acaso vos esquecêsseis, pudésseis lembrar-vos facilmente; e como não crestes nos escritos, como crereis nas minhas palavras não escritas?
+
+@trecho Alcuíno
+Disto também se colige que os que negligenciam cumprir os preceitos da lei, que proíbem a rapina e outros males, não podem cumprir os ditos do Evangelho, que são mais perfeitos e mais sutis.
+
+@trecho Crisóstomo | hom. 40
+E certamente, se atendessem às coisas que se diziam, convinha perguntar, e aprender dele quais são aquelas coisas que Moisés escreveu sobre ele; mas calam-se: tal é, com efeito, a malícia, que qualquer coisa que alguém diga ou faça permanece conservando o seu próprio veneno.

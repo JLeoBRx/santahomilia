@@ -558,6 +558,54 @@
    "latim": "Psal. 53: «Accedite",
    "traducao": "Sl 33: “Aproximai-vos",
    "nota": "«53» → «33» (tabela D5): «Sl 33»."
+  },
+  {
+   "bloco": "secao 10 trecho 3",
+   "latim": "Ideo dicit se in nomine Patris venisse, ut omnem abscindat occasionem indevotionis.",
+   "traducao": "Por isso diz que veio em nome do Pai, para cortar toda ocasião de indevoção.",
+   "nota": "«indevotionis» → «de indevoção» (sem precedente)."
+  },
+  {
+   "bloco": "secao 10 trecho 5",
+   "latim": "«Audistis quia Antichristus venit, et nunc antichristi multi facti sunt.» 1 Joan. 2.",
+   "traducao": "“Ouvistes que o Anticristo vem, e agora muitos anticristos se fizeram.” 1Jo 2.",
+   "nota": "«1 Joan. 2» → «1Jo 2»; não conferido contra a Bíblia; «Antichristus» maiúscula e «antichristi» minúscula como no latim."
+  },
+  {
+   "bloco": "secao 10 trecho 6",
+   "latim": "Sic igitur irrefragabilem indevotionis eorum ponit demonstrationem: quasi dicat: Si ut amantes Deum me persequeremini, multo magis in Antichristo hoc vos facere oporteret",
+   "traducao": "Assim, pois, põe a demonstração irrefragável da indevoção deles: como se dissesse: Se me perseguísseis como amantes de Deus, muito mais deveríeis fazer isto contra o Anticristo",
+   "nota": "«oporteret» (impessoal com acusativo) → «deveríeis»."
+  },
+  {
+   "bloco": "secao 10 trecho 6",
+   "latim": "Hinc enim rursus ostendit quoniam non quae Dei sunt intendebant, sed propriam volebant passionem defendere.",
+   "traducao": "Daí, com efeito, mostra de novo que não visavam às coisas que são de Deus, mas queriam defender a sua própria paixão.",
+   "nota": "«passionem» → «paixão» (afeto, não padecimento)."
+  },
+  {
+   "bloco": "secao 10 trecho 7",
+   "latim": "Magnum igitur vitium est jactantia, et humanae laudis ambitio, quae de se vult aestimari quod de se non habet.",
+   "traducao": "Grande vício é, pois, a jactância e a ambição do louvor humano, que quer ser julgada de si aquilo que de si não tem.",
+   "nota": "«quae ... aestimari» → «que quer ser julgada»; o relativo concorda com «ambitio»."
+  },
+  {
+   "bloco": "secao 10 trecho 9",
+   "latim": "Haec ex superioribus constitutionem habent: cum enim in confessionem deductum sit quod a Deo veni, ab operibus, a voce Joannis, a Patris testimonio",
+   "traducao": "Estas coisas têm constituição pelas anteriores: como, com efeito, foi levado à confissão que vim de Deus, pelas obras, pela voz de João, pelo testemunho do Pai",
+   "nota": "«constitutionem habent» → «têm constituição» (fundamento); perguntado em G."
+  },
+  {
+   "bloco": "secao 10 trecho 10",
+   "latim": "Deut. 18: «Prophetam vobis suscitabit Deus de fratribus vestris: tamquam me ipsum audietis.»",
+   "traducao": "Dt 18: “O Senhor vos suscitará um Profeta dentre os vossos irmãos: ouvi-o, como a mim mesmo.”",
+   "nota": "«Deus» → «o Senhor», como na citação do mesmo Dt 18 em jo04; perguntado em G."
+  },
+  {
+   "bloco": "secao 10 trecho 13",
+   "latim": "Ex hoc etiam colligitur, quia qui legis praecepta, quae rapinam et alia mala prohibent, et implere negligunt, dicta Evangelii",
+   "traducao": "Disto também se colige que os que negligenciam cumprir os preceitos da lei, que proíbem a rapina e outros males, não podem cumprir os ditos do Evangelho",
+   "nota": "«quia» completivo → «que»; «legis» → «da lei» (minúscula aqui: a Lei do Antigo Testamento é «a Lei» pelo glossário; neste trecho de Alcuíno traduzi «da lei»); perguntado em G."
   }
  ],
  "erros_de_parma": [
