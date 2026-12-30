@@ -1,0 +1,123 @@
+@capitulo 18 | Parma p. 436–443
+@lingua pt-BR
+@original latim/jo18.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 5, 2026-12-30); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo18.json
+@parcial secoes 1-3
+
+@secao 1 | Vulgata Jo 18,1-2 | atual Jo 18,1-2 | Parma p. 436 (Evangelho), p. 436–437 (comentário)
+
+@evangelho
+Tendo Jesus dito isto, saiu com os seus discípulos para além do torrente Cedron, onde havia um horto, no qual entrou ele e os seus discípulos. Sabia também Judas, que o entregava, o lugar: porque Jesus se reunira freqüentemente ali com os seus discípulos.
+
+@trecho Agostinho | tratado 112
+Terminado o discurso que o Senhor teve com os discípulos depois da ceia, acrescentada a oração que dissera ao Pai, João evangelista começou assim a sua paixão: Tendo Jesus dito isto, saiu com os seus discípulos para além do torrente Cedron, onde? havia um horto, no qual entrou ele, e os seus discípulos. Não foi, porém, feito isto logo que terminou aquela sua oração; mas foram interpostas algumas outras coisas, que, omitidas por este, se leem nos outros evangelistas.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 3, cap. 5)
+Houve, com efeito, uma contenda entre eles, sobre qual deles parecia ser o maior, como Lucas recorda, cap. 23. Disse também ele mesmo a Pedro, como o mesmo Lucas acrescenta ibid.: “Eis que satanás pediu para vos peneirar como trigo,” e o mais que ali se segue. E, dito o hino (como Mateus, cap. 26, e Marcos “cap. 14 recordam) saíram para o monte das Oliveiras.” Entrelaçou, pois, Mateus a narração, e disse: “Então Jesus veio com eles a uma aldeia chamada Getsêmani.” Este é o lugar que João aqui recorda: onde havia um horto, no qual entrou ele, e os seus discípulos.
+
+@trecho Agostinho | sobre João (tratado 112)
+Vale, pois, para isto o que foi dito, Tendo dito isto, para que não julguemos que ele entrou antes de terminar aquelas palavras.
+
+@trecho Crisóstomo | hom. 82
+Mas por que não disse: Cessando a oração, veio ali? Porque aquela oração foi um discurso feito por causa dos discípulos. De noite, porém, vai, e atravessa o rio, e apressa-se para o lugar conhecido do traidor, tirando a quem armava insídias o trabalho, e mostrando aos discípulos que ia de bom grado à morte.
+
+@trecho Alcuíno
+Diz, porém, Para além do torrente Cedron, isto é, dos cedros: é, com efeito, um genitivo grego. Atravessa o torrente, porque bebeu do torrente da paixão. Onde havia um horto, para que o pecado que fora cometido num horto, num horto o apagasse: paraíso, com efeito, interpreta-se horto de delícias.
+
+@trecho Crisóstomo | hom. 82
+Para que, porém, ouvindo horto, não julgues que ele se ocultava, acrescenta: Sabia também Judas, que o entregava, o lugar: porque Jesus se reunira freqüentemente ali com os seus discípulos.
+
+@trecho Agostinho | tratado 112
+Ali, pois, o lobo coberto de pele de ovelha, e tolerado entre as ovelhas por alto desígnio do pai de família, aprendeu onde, por breve tempo, dispersaria o rebanho, atacando o pastor com insídias.
+
+@trecho Crisóstomo | hom. citada
+Muitas vezes, porém, Jesus se reunira ali a sós com os discípulos, falando de coisas necessárias, e que não era lícito que outros ouvissem. Faz, porém, isto nos montes e nos hortos, buscando sempre sobretudo um lugar puro de tumultos, para que a mente não seja impedida na audição. Por isso, porém, Judas veio ali, porque muitas vezes Cristo pernoitava fora. Teria ido, porém, à casa, se julgasse achá-lo ali dormindo.
+
+@trecho Teofilato
+Sabia também Judas que o Senhor, em tempo de festa, costumava sempre ensinar aos discípulos algo sublime: era, porém, costumado a ensinar tais coisas místicas em tais lugares: e, como então era dia solene, julgou que ele estava ali e ensinava aos discípulos o que dizia respeito à celebração.
+
+@secao 2 | Vulgata Jo 18,3-9 | atual Jo 18,3-9 | Parma p. 436 (Evangelho), p. 437 (comentário)
+
+@evangelho
+Judas, pois, tendo recebido a coorte, e dos pontífices e fariseus os ministros, veio ali com lanternas e tochas e armas. Jesus, pois, sabendo tudo o que havia de vir sobre ele, adiantou-se, e disse-lhes: A quem procurais? Responderam-lhe: A Jesus Nazareno. Diz-lhes Jesus: Eu sou. Estava também Judas, que o entregava, com eles. Quando, pois, lhes disse: Eu sou, recuaram, e caíram por terra. De novo, pois, lhes perguntou: A quem procurais? E eles disseram: A Jesus Nazareno. Respondeu Jesus: Eu vos disse que eu sou. Se, pois, me procurais, deixai ir estes. Para que se cumprisse a palavra que disse: Porque os que me deste, não perdi nenhum deles.
+
+@trecho Glosa
+Mostrara o evangelista como Judas pôde chegar ao lugar onde estava Cristo; agora mostra como chegou ali, dizendo: Judas, pois, tendo recebido a coorte, e dos pontífices e fariseus os ministros, veio ali com lanternas e tochas e armas.
+
+@trecho Agostinho | tratado 112
+A coorte não foi dos judeus, mas de soldados. Entenda-se, pois, que foi recebida do governador, como para prender o réu, guardada a ordem do poder legítimo, para que ninguém ousasse opor-se aos que o prendiam; ainda que também uma multidão tão grande se tivesse reunido, e viesse tão armada, que ou aterrasse, ou até resistisse, se alguém ousasse defender Cristo.
+
+@trecho Crisóstomo | hom. 82
+Mas como persuadiram a coorte? Porque eram soldados, que meditavam fazer tudo por causa do dinheiro.
+
+@trecho Teofilato
+Trazem, porém, tochas e lanternas, para que Cristo, oculto nas trevas, não fugisse.
+
+@trecho Crisóstomo | como acima
+Muitas vezes, porém, noutras ocasiões mandaram prendê-lo, mas não puderam: donde é manifesto que então se entregou por vontade própria: por isso se acrescenta: Jesus, porém, sabendo tudo o que havia de vir sobre ele, adiantou-se, e disse-lhes: A quem procurais?
+
+@trecho Teofilato
+Pergunta, porém, não como quem quer saber: pois sem dúvida conhecia tudo o que havia de vir sobre ele: mas querendo mostrar que, estando presente, não podia ser visto por eles nem discernido: pois se segue: Diz-lhes Jesus: Eu sou.
+
+@trecho Crisóstomo | hom. 82
+No meio deles, com efeito, estando, cegou-lhes os olhos: que não eram as trevas a causa, indicou o evangelista, dizendo que tinham lâmpadas. Se, porém, não fossem lâmpadas, ao menos pela voz deviam reconhecê-lo. Se, porém, também eles ignoravam, como ignorou Judas, que estivera com ele continuamente? E por isso acrescenta: Estava também Judas, que o entregava, com eles. Fez, porém, isto Jesus, mostrando que não só não podiam prendê-lo, mas nem vê-lo estando no meio, se ele mesmo não o concedesse: por isso se acrescenta: Quando, pois, lhes disse: Eu sou, recuaram, e caíram por terra.
+
+@trecho Agostinho | tratado 112
+Onde está agora a coorte dos soldados, onde o terror, e a defesa das armas? Uma só voz feriu, repeliu, derrubou, sem arma alguma, a turba feroz de ódios e terrível de armas. Deus, com efeito, ocultava-se na carne, e o dia sempiterno estava de tal modo oculto nos membros humanos que, com lanternas e tochas, era procurado, para ser morto, pelas trevas. Que fará, ao julgar, aquele que, havendo de ser julgado, isto fez? E agora mesmo, sem dúvida, pelo Evangelho, Eu sou, diz Cristo, e dos judeus é esperado o Anticristo, para que recuem, e caiam por terra: porque, abandonando as coisas celestes, desejam as terrenas.
+
+@trecho Gregório | sobre Ezequiel (hom. 9)
+Que é, porém, isto: que os eleitos caiam de rosto, e os réprobos para trás, senão que todo aquele que cai para trás cai onde não vê; quem, porém, cair para a frente, cai onde vê? Os iníquos, pois, porque caem nas coisas invisíveis, dizem-se cair para trás, porque ali se arruínam onde o que então os segue, agora não podem ver: os justos, porém, porque nestas coisas visíveis se abatem voluntariamente a si mesmos para serem erguidos nas invisíveis, caem como de rosto, porque, compungidos de temor, humilham-se vendo.
+
+@trecho Crisóstomo | hom. 83
+Por fim, para que ninguém diga que ele mesmo induziu os judeus a que o matassem, entregando-se nas mãos deles; mostra-lhes claramente tudo o que bastava para chamá-los de volta. Mas, porque permaneciam na malícia e não tinham nenhuma desculpa, então se entregou nas mãos deles: por isso se segue: De novo, pois, lhes perguntou: A quem procurais? E eles, pois, disseram: A Jesus Nazareno. Respondeu Jesus: Eu vos disse que eu sou.
+
+@trecho Agostinho | , tratado 112
+Tinham ouvido primeiro, Eu sou; mas não o tinham compreendido: porque isto não quis aquele que pôde tudo o que quis. Mas, se nunca se permitisse ser apreendido por eles; eles, na verdade, não fariam aquilo para que tinham vindo, mas nem ele faria aquilo para que viera: por isso, porque mostrou o seu poder aos que queriam prender e não podiam, agora o prenderão, para que faça, a partir dos que não sabem, a sua vontade: por isso se acrescenta: Se, pois, me procurais, deixai ir estes.
+
+@trecho Crisóstomo | hom. citada
+Como se dissesse: Se me procurais, nada tendes de comum com estes: eis que eu mesmo me entrego: mostrando, até a última hora, para com os seus a observância do amor.
+
+@trecho Agostinho | como acima
+Ordena aos inimigos, e eles fazem o que ordena: deixam, a saber, ir agora aqueles que ele não quer que pereçam.
+
+@trecho Crisóstomo | mesma hom.
+Por isso o evangelista, mostrando que isto não foi dos seus intentos, mas o poder daquele que fora preso, acrescenta: Para que se cumprisse a palavra que disse: Porque os que me deste, não perdi nenhum deles. Não dissera, porém, que esta perdição era a da morte, mas aquela eterna; o evangelista, porém, também a tomou da morte presente. AGOSTINHO (tratado 112). Acaso, porém, não haviam de morrer depois? Por que, pois, se então morressem, os perderia, senão porque ainda não criam nele como creem quantos não perecem?
+
+@secao 3 | Vulgata Jo 18,10-11 | atual Jo 18,10-11 | Parma p. 436 (Evangelho), p. 437–438 (comentário)
+
+@evangelho
+Simão Pedro, pois, tendo uma espada, sacou-a, e feriu o servo do pontífice, e cortou-lhe a orelha direita. Chamava-se o servo Malco. Diz, pois, Jesus a Pedro: Mete a tua espada na bainha. O cálice que me deu o Pai, não queres que o beba?
+
+@trecho Crisóstomo | hom. 82
+Pedro, confiando na voz predita do Senhor e nas coisas que já tinham sido feitas, arma-se contra os que sobrevieram; por isso se diz: Simão Pedro, pois, tendo uma espada, sacou-a, e feriu o servo do pontífice. Mas como, tendo-lhe sido ordenado não ter alforje nem duas túnicas, tem uma espada? Parece-me que, receando isto, a tinha preparado de há muito.
+
+@trecho Teofilato
+Ou então, precisando dela para a obra do cordeiro, trazia-a também depois da ceia.
+
+@trecho Crisóstomo | mesma hom.
+Mas como, ele a quem fora ordenado não dar bofetada, se faz homicida? Porque sobretudo lhe fora ordenado não se vingar a si mesmo; este, porém, não se vingava a si mesmo, mas ao mestre. Por fim, ainda não eram perfeitos, mas verás depois Pedro açoitado, e suportando com humildade. Não sem causa, porém, acrescenta: E cortou-lhe a orelha direita. Parece-me, com efeito, significar o ímpeto do apóstolo, porque fez o ímpeto à própria cabeça.
+
+@trecho Agostinho | tratado 112
+Só este evangelista, porém, exprimiu também o nome deste servo, quando disse: Chamava-se o servo Malco: como só Lucas, que o Senhor tocou a sua orelha e o curou.
+
+@trecho Crisóstomo | como acima
+Então, com efeito, fez um milagre, e ensinando-nos que a quem faz mal convém fazer bem, e revelando o seu poder. Pôs, porém, o nome o evangelista, para que fosse lícito aos que então lessem perguntar se foi de fato feito. Diz, porém, que era servo do sumo pontífice: porque é grande o que foi feito, não só porque o curou, mas porque curou aquele que viera sobre ele, e pouco depois havia de dar-lhe uma bofetada.
+
+@trecho Agostinho | mesmo tratado
+Malco, porém, interpreta-se o que há de reinar. Que significa, pois, a orelha cortada pelo Senhor e curada pelo Senhor, senão o ouvido, cortada a velhice, renovado, para que seja na novidade do espírito, e não na velhice da letra? E aquele a quem isto foi concedido por Cristo, quem duvidaria que há de reinar com Cristo? Que se tenha achado servo, também isto pertence àquela velhice, que gera em servidão; mas, quando veio a sanidade, figurou-se também a liberdade.
+
+@trecho Teofilato
+Ou então, o cortar da orelha direita do servo do príncipe dos sacerdotes era sinal da surdez deles, que se arraigara sobretudo nos príncipes dos sacerdotes; o ter sido restituída de novo a orelha significa a última reparação do intelecto nos israelitas, quando vier Elias.
+
+@trecho Agostinho | no lugar citado
+O feito de Pedro, porém, o Senhor reprovou, e proibiu que avançasse mais: por isso se segue: Disse, pois, Jesus a Pedro: Mete a tua espada na bainha. Aquele, com efeito, devia ser admoestado à paciência, e isto devia ser escrito para o entendimento.
+
+@trecho Crisóstomo | hom. 82
+Não só o conteve, porém, com ameaças, como refere Mateus; mas também de outro modo o consola, dizendo: O cálice que me deu o Pai, não queres que o beba? mostrando que o que se fazia não era do poder deles, mas da sua concessão; e que não é contrário a Deus, mas obediente até a morte.
+
+@trecho Teofilato
+No que diz o próprio cálice, porém, explica quão grata e aceitável lhe parece a morte pela salvação dos mortais.
+
+@trecho Agostinho | tratado 112
+O que diz, porém, que lhe foi entregue pelo Pai o cálice da paixão, é o que diz o Apóstolo, Rm 8: “Não poupou o seu próprio Filho, mas o entregou por todos nós.” Mas o autor deste cálice é também aquele mesmo que o bebe: por isso o mesmo Apóstolo diz, Ef 5: “Cristo nos amou, e entregou-se a si mesmo por nós.”

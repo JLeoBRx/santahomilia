@@ -1,0 +1,165 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 evangelho",
+   "latim": "Haec cum dixisset Jesus, egressus est cum discipulis suis trans torrentem Cedron, ubi erat hortus, in quem introivit ipse et discipuli ejus.",
+   "traducao": "Tendo Jesus dito isto, saiu com os seus discípulos para além do torrente Cedron, onde havia um horto, no qual entrou ele e os seus discípulos.",
+   "nota": "«trans torrentem» → «para além do torrente»; «torrentem» (masculino) → «torrente»; «Cedron» sem precedente em portugues/ (mantido como no latim); «hortus» → «horto»."
+  },
+  {
+   "bloco": "secao 1 trecho 1",
+   "latim": "Terminato sermone quem post coenam Dominus ad discipulos habuit, adjuncta oratione quam dixerat ad Patrem, ejus passionem Joannes Evangelista sic exorsus est",
+   "traducao": "Terminado o discurso que o Senhor teve com os discípulos depois da ceia, acrescentada a oração que dissera ao Pai, João evangelista começou assim a sua paixão",
+   "nota": "«sermone» → «discurso» (lição); «Evangelista» → «evangelista» (minúscula); a indicação «(tr. 112)» → «tratado 112»."
+  },
+  {
+   "bloco": "secao 1 trecho 1",
+   "latim": "ubi? erat hortus, in quem introivit ipse, et discipuli ejus.",
+   "traducao": "onde? havia um horto, no qual entrou ele, e os seus discípulos.",
+   "nota": "O latim traz «ubi?» com «?» solto no meio da frase; mantido; perguntado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 2",
+   "latim": "Facta est enim contentio inter eos, quis eorum videretur esse major, sicut Lucas commemorat, cap. 23.",
+   "traducao": "Houve, com efeito, uma contenda entre eles, sobre qual deles parecia ser o maior, como Lucas recorda, cap. 23.",
+   "nota": "«cap. 23» do latim (Lc 22,24 seria o lugar); traduzi o número do latim e perguntei em G."
+  },
+  {
+   "bloco": "secao 1 trecho 2",
+   "latim": "Et hymno dicto (sicut Matthaeus cap. 26 et Marcus «cap. 14 commemorant) exierunt in montem Oliveti.»",
+   "traducao": "E, dito o hino (como Mateus, cap. 26, e Marcos “cap. 14 recordam) saíram para o monte das Oliveiras.”",
+   "nota": "As aspas abrem no meio do parêntese e fecham depois do ponto, atravessando o parêntese; mantidas; «Oliveti» → «das Oliveiras»; perguntado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 4",
+   "latim": "auferens his qui insidiabantur, laborem. et ostendens discipulis quoniam volens ad mortem venit.",
+   "traducao": "tirando a quem armava insídias o trabalho, e mostrando aos discípulos que ia de bom grado à morte.",
+   "nota": "«laborem.» → «laborem,» (tabela D5, l448:1846:2870): ponto lido como vírgula; a nota 4 (p. 436) traz «Al. insidiantur»; «quoniam» completivo → «que»."
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "latim": "Judas ergo cum accepisset cohortem, et a pontificibus et Pharisaeis ministros, venit illuc cum laternis et facibus et armis.",
+   "traducao": "Judas, pois, tendo recebido a coorte, e dos pontífices e fariseus os ministros, veio ali com lanternas e tochas e armas.",
+   "nota": "«cohortem» → «coorte»; «pontificibus» → «pontífices» (lição); «Pharisaeis» → «fariseus» (minúscula); «laternis ... facibus» → «lanternas ... tochas» (sem precedente em portugues/)."
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "latim": "Stabat autem et Judas, qui tradebat eum, cum ipsis Ut ergo dixit eis, Ego sum, abierunt retrorsum, et ceciderunt in terram.",
+   "traducao": "Estava também Judas, que o entregava, com eles. Quando, pois, lhes disse: Eu sou, recuaram, e caíram por terra.",
+   "nota": "O latim não traz ponto depois de «cum ipsis» antes de «Ut ergo»; pus ponto no português e perguntei em G; «abierunt retrorsum» → «recuaram»."
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "latim": "Respondit Jesus: Dixi vobis quia ego sum. Si ergo me quaeritis, sinite hos abire. Ut impleretur sermo quem dixit: Quia quos dedisti mihi, non perdidi ex eis quemquam.",
+   "traducao": "Respondeu Jesus: Eu vos disse que eu sou. Se, pois, me procurais, deixai ir estes. Para que se cumprisse a palavra que disse: Porque os que me deste, não perdi nenhum deles.",
+   "nota": "«Dixi vobis quia ego sum» → «Eu vos disse que eu sou» («quia» completivo → «que»); «Quia quos dedisti» abre fala → traduzi «Porque» (alternativa: «Que»; o «Quia» do Evangelho aqui é citação); «sermo» → «palavra»."
+  },
+  {
+   "bloco": "secao 2 trecho 1",
+   "latim": "Ostenderat Evangelista quomodo Judas ad locum ubi Christum erat, pervenire potuerit",
+   "traducao": "Mostrara o evangelista como Judas pôde chegar ao lugar onde estava Cristo",
+   "nota": "«Christum erat» → «Christus erat» (tabela D5, l449:645:887): nominativo, «onde estava Cristo»; a nota 4 (p. 437) diz que a Glosa atual não traz esta frase."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "latim": "In medio enim eorum existens, excaecavit eorum oculos: quoniam enim non tenebrae causa erant, indicavit Evangelista dicens, quoniam habuerunt lampades.",
+   "traducao": "No meio deles, com efeito, estando, cegou-lhes os olhos: que não eram as trevas a causa, indicou o evangelista, dizendo que tinham lâmpadas.",
+   "nota": "«quoniam enim non tenebrae causa erant» → «que não eram as trevas a causa» (completivo depois de «indicavit»); «lampades» → «lâmpadas»."
+  },
+  {
+   "bloco": "secao 2 trecho 8",
+   "latim": "Quid judicaturus faciet qui judicandus hoc fecit? Et nunc utique per Evangelium, Ego sum, dicit Christus, et a Judaeis expectatur Antichristus",
+   "traducao": "Que fará, ao julgar, aquele que, havendo de ser julgado, isto fez? E agora mesmo, sem dúvida, pelo Evangelho, Eu sou, diz Cristo, e dos judeus é esperado o Anticristo",
+   "nota": "«judicaturus ... judicandus» → «ao julgar ... havendo de ser julgado»; «Antichristus» → «Anticristo» (sem precedente em portugues/)."
+  },
+  {
+   "bloco": "secao 2 trecho 11",
+   "latim": "Audierant primo, Ego sum; sed non comprehenderant: quia hoc noluit qui potuit quidquid voluit.",
+   "traducao": "Tinham ouvido primeiro, Eu sou; mas não o tinham compreendido: porque isto não quis aquele que pôde tudo o que quis.",
+   "nota": "A indicação «(, tract. 112)» traz uma vírgula solta; mantida em «, tratado 112»; perguntado em G; «comprehenderant» → «compreendido»."
+  },
+  {
+   "bloco": "secao 2 trecho 11",
+   "latim": "proinde quia tenere volentibus et non valentibus ostendit potestatem suam, jam tenebunt eum, ut faciat de nescientibus voluntatem suam",
+   "traducao": "por isso, porque mostrou o seu poder aos que queriam prender e não podiam, agora o prenderão, para que faça, a partir dos que não sabem, a sua vontade",
+   "nota": "«proinde» → «por isso»; «de nescientibus» → «a partir dos que não sabem»."
+  },
+  {
+   "bloco": "secao 2 trecho 12",
+   "latim": "Quasi dicat: Si me quaeritis. nihil vobis ad hos commune est: ecce meipsum trado: usque ad ultimam horam ad suos dilectionis conservantiam demonstrans.",
+   "traducao": "Como se dissesse: Se me procurais, nada tendes de comum com estes: eis que eu mesmo me entrego: mostrando, até a última hora, para com os seus a observância do amor.",
+   "nota": "«Quasi dicat» → «Como se dissesse»; o ponto depois de «quaeritis» (antes de minúscula) traduzi como vírgula; perguntado em G; «conservantiam» → «observância»."
+  },
+  {
+   "bloco": "secao 2 trecho 14",
+   "latim": "Perditionem autem non hanc dixerat quae est mortis, sed illam aeternam; Evangelista vero et de praesenti morte id accepit AUGUSTINUS (tract. 112). Numquid autem non erant postea morituri?",
+   "traducao": "Não dissera, porém, que esta perdição era a da morte, mas aquela eterna; o evangelista, porém, também a tomou da morte presente. AGOSTINHO (tratado 112). Acaso, porém, não haviam de morrer depois?",
+   "nota": "O latim traz «AUGUSTINUS (tract. 112).» dentro do bloco de Crisóstomo (sem ponto antes), indicando a mudança de autor; traduzi «AGOSTINHO (tratado 112).» no mesmo lugar e perguntei em G; «Numquid» → «Acaso»."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "latim": "Simon ergo Petrus habens gladium eduxit eum, et percussit pontificis servum, et abscidit auriculam ejus dexteram. Erat autem nomen servo Malchus.",
+   "traducao": "Simão Pedro, pois, tendo uma espada, sacou-a, e feriu o servo do pontífice, e cortou-lhe a orelha direita. Chamava-se o servo Malco.",
+   "nota": "«gladium» → «espada»; «abscidit» → «cortou»; «auriculam» → «orelha»; «Malchus» → «Malco» (sem precedente em portugues/); «pontificis» → «pontífice»."
+  },
+  {
+   "bloco": "secao 3 trecho 3",
+   "latim": "Sed qualiter qui jussus erat non alapam dare, homicida fit? Quia maxime non se ulcisci jussus est; hic autem non se ulciscebatur sed magistrum.",
+   "traducao": "Mas como, ele a quem fora ordenado não dar bofetada, se faz homicida? Porque sobretudo lhe fora ordenado não se vingar a si mesmo; este, porém, não se vingava a si mesmo, mas ao mestre.",
+   "nota": "«alapam» → «bofetada» (sem precedente em portugues/); «ulcisci» → «vingar-se»; «homicida» → «homicida»."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "latim": "Solus autem hic Evangelista etiam nomen servi hujus expressit, cum dixit: Erat autem nomen servo Malchus: sicut Lucas solus quod ejus auriculam Dominus tetigerit, et sanaverit eum.",
+   "traducao": "Só este evangelista, porém, exprimiu também o nome deste servo, quando disse: Chamava-se o servo Malco: como só Lucas, que o Senhor tocou a sua orelha e o curou.",
+   "nota": "«Solus ... Evangelista» → «Só este evangelista» (o «só» antes do substantivo); frase elíptica («sicut Lucas solus quod ...»): traduzi à letra; perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "latim": "Malchus autem interpretatur regnaturus Quid ergo auris pro Domino amputata et a Domino sanata significat, nisi auditum amputata vetustate renovatum",
+   "traducao": "Malco, porém, interpreta-se o que há de reinar. Que significa, pois, a orelha cortada pelo Senhor e curada pelo Senhor, senão o ouvido, cortada a velhice, renovado",
+   "nota": "Falta pontuação depois de «regnaturus» antes de «Quid»: pus ponto e perguntei em G; «vetustate» → «velhice»; «amputata» → «cortada»."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "latim": "ut sit in novitate spiritus, et non in vetustate litterae quod cui praestitum fuerit a Christo, quis dubitet regnaturum esse cum Christo?",
+   "traducao": "para que seja na novidade do espírito, e não na velhice da letra? E aquele a quem isto foi concedido por Cristo, quem duvidaria que há de reinar com Cristo?",
+   "nota": "O latim traz «litterae quod cui praestitum» sem pontuação; pus «?» e ponto de interrogação; perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "latim": "ostendens quoniam non illorum virtutis quae fiebant erant, sed suae concessionis; et quod non est Deo contrarius, sed obediens usque ad mortem.",
+   "traducao": "mostrando que o que se fazia não era do poder deles, mas da sua concessão; e que não é contrário a Deus, mas obediente até a morte.",
+   "nota": "«illorum virtutis» (genitivo) → «do poder deles»."
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "latim": "In eo autem quod ipsam calicem dicit, quam sibi grata et acceptabilis pro salute mortalium mors videatur, edisserit.",
+   "traducao": "No que diz o próprio cálice, porém, explica quão grata e aceitável lhe parece a morte pela salvação dos mortais.",
+   "nota": "«ipsam calicem» (feminino; o Arquivo, o Vivès e o Tesseract trazem a mesma forma); li «ipsum calicem» e traduzi «o próprio cálice»; perguntado em G."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l448:1846:2870",
+   "bloco": "secao 1 trecho 4",
+   "parma": "laborem.",
+   "le": "laborem,",
+   "traducao": "o trabalho, e mostrando",
+   "nota": "«laborem.» → «laborem,»."
+  },
+  {
+   "chave": "l449:645:887",
+   "bloco": "secao 2 trecho 1",
+   "parma": "Christum",
+   "le": "Christus",
+   "traducao": "onde estava Cristo",
+   "nota": "«Christum erat» → «Christus erat»."
+  }
+ ],
+ "exames": {
+  "secao 2 trecho 9: fórmula": "O «sequitur» do latim (trecho de Gregório, «ubi quod tunc eos sequitur») é o verbo «seguir» («o que então os segue»), não a fórmula de ligação.",
+  "secao 3 trecho 6: frases": "O latim não traz ponto depois de «regnaturus» nem sinal depois de «litterae»; pus um ponto e uma interrogação, o que dá duas frases a mais na tradução. As duas pontuações estão perguntadas em G (seção 3, trecho 6)."
+ }
+}
