@@ -3,7 +3,7 @@
 @original latim/jo11.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 5, 2026-12-30); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo11.json
-@parcial secoes 1-3
+@parcial secoes 1-5
 
 @secao 1 | Vulgata Jo 11,1-5 | atual Jo 11,1-5 | Parma p. 378 (Evangelho), p. 379 (comentário)
 
@@ -118,3 +118,133 @@ Todos os discípulos, pois, temiam os judeus, mas Tomé acima dos outros: por is
 
 @trecho Beda
 Ou então, os discípulos, repreendidos pelas palavras anteriores do Senhor, não ousaram contradizer mais; mas Tomé, mais que todos, exorta os companheiros a irem e morrerem com ele: no que parece haver nele grande constância: falava, com efeito, como se pudesse fazer o que exortava os outros a fazer, esquecido da sua fragilidade, como também Pedro.
+
+@secao 4 | Vulgata Jo 11,17-27 | atual Jo 11,17-27 | Parma p. 378 (Evangelho), p. 380–381 (comentário)
+
+@evangelho
+Veio, pois, Jesus, e achou-o já havendo quatro dias no monumento. Betânia, porém, ficava perto de Jerusalém, uns quinze estádios. Muitos dos judeus, porém, tinham vindo a Marta e Maria, para as consolar acerca do irmão delas. Marta, pois, quando ouviu que Jesus vinha, saiu-lhe ao encontro: Maria, porém, estava sentada em casa. Disse, pois, Marta a Jesus: Senhor, se tivesses estado aqui, meu irmão não teria morrido. Mas também agora sei que tudo o que pedires a Deus, Deus to dará. Diz-lhe Jesus: Teu irmão ressuscitará. Diz-lhe Marta: Sei que ressuscitará na ressurreição, no último dia. Diz-lhe Jesus: Eu sou a ressurreição e a vida. Quem crê em mim, ainda que tenha morrido, viverá; e todo aquele que vive e crê em mim, não morrerá para sempre. Crês isto? Diz-lhe: Sim, Senhor, eu creio que tu és o Cristo, Filho de Deus vivo, que vieste a este mundo.
+
+@trecho Alcuíno
+O Senhor tinha adiado vir até que se completassem quatro dias, para que Lázaro fosse ressuscitado mais gloriosamente; por isso se diz: Veio, pois, Jesus, e achou-o já havendo quatro dias no monumento.
+
+@trecho Crisóstomo | hom. 61
+O Senhor, com efeito, tinha ficado dois dias, e dois dias antes viera o mensageiro, no dia em que Lázaro morreu: ele, porém, chegou no quarto dia.
+
+@trecho Agostinho | tratado 49
+Sobre os quatro dias, porém, muito se pode dizer. De modos diversos, com efeito, uma só coisa pode ser significada. Há, com efeito, um dia da morte, que o homem arrasta da propagação da morte. Mas também transgridem a lei natural os homens: eis o segundo dia da morte. Também a lei da Escritura foi dada divinamente por Moisés, e ela mesma é desprezada: acrescenta o terceiro dia da morte. Veio o Evangelho, e também ele é transgredido pelos homens: eis o quarto dia da morte. E para despertar tais homens o Senhor não se desdenha de aproximar-se.
+
+@trecho Alcuíno
+De outro modo. O primeiro pecado foi a soberba no coração; o segundo, o consentimento; o terceiro, o ato; o quarto, o costume.
+
+@ligacao
+Segue-se: Betânia, porém, ficava perto de Jerusalém, uns quinze estádios.
+
+@trecho Crisóstomo | mesma hom.
+O que eram duas milhas. Isto, porém, é introduzido para mostrar que foi conveniente muitos dos judeus estarem presentes vindos de Jerusalém: por isso se acrescenta: Muitos dos judeus, porém, tinham vindo a Marta e Maria, para as consolar acerca do irmão delas. Mas como consolavam os judeus as amadas por Cristo, tendo já decidido que, se alguém confessasse Cristo, seria posto fora da sinagoga? Mas por necessidade da calamidade, ou reverenciando estas mulheres como nobres, as consolavam; ou porque estavam presentes os que não eram maus: muitos, com efeito, deles criam. Isto, porém, dizia o evangelista para mostrar que Lázaro estava verdadeiramente morto.
+
+@trecho Beda
+O Senhor ainda não tinha entrado no povoado; por isso, estando ele ainda fora do povoado, Marta lhe saiu ao encontro; por isso se segue: Marta, pois, quando ouviu que Jesus vinha, saiu-lhe ao encontro; Maria, porém, estava sentada em casa.
+
+@trecho Crisóstomo
+Não toma consigo a irmã, porém, indo ao encontro de Cristo; quer, com efeito, falar com Cristo a sós, e anunciar-lhe o que aconteceu; quando, porém, a conduziu a boa esperança, então foi e chamou Maria.
+
+@trecho Teofilato
+Primeiro, pois, não o revela à irmã, querendo que os presentes ignorassem isso: porque, se Maria tivesse percebido que Cristo vinha, iria ao encontro, e os judeus presentes a acompanhariam, aos quais Marta não queria que fosse conhecida a vinda de Jesus.
+
+@ligacao
+Segue-se: Disse, porém, Marta a Jesus: Senhor, se tivesses estado aqui, meu irmão não teria morrido.
+
+@trecho Crisóstomo | hom. 61
+Cria, com efeito, em Cristo, mas não como convinha: ainda não sabia, com efeito, que era Deus; e por isso dizia: Se tivesses estado aqui, meu irmão não teria morrido.
+
+@trecho Teofilato
+Como que desconfiando de que mesmo ausente, se quisesse, pudesse impedir a morte do seu irmão.
+
+@trecho Crisóstomo | como acima
+Ainda não sabia que ele fazia isto por virtude própria; o que aparece nisto que se acrescenta: Mas agora sei que tudo o que pedires a Deus, Deus te dará: como quem fala de um certo varão virtuoso e aprovado.
+
+@trecho Agostinho | tratado 49
+Não lhe diz, porém: Peço-te que ressuscites meu irmão: de onde, com efeito, sabia se ao irmão dela fora útil ressurgir? Isto, porém, disse: Sei que podes, se queres, fazer: se o farás, é do teu juízo, não da minha presunção.
+
+@trecho Crisóstomo | mesma hom.
+O Senhor, porém, ensinou-lhe as coisas verdadeiras que ela não sabia: por isso se segue: Disse Jesus: Teu irmão ressuscitará. Não disse: Pedirei que ressuscite. Mas, se dissesse: Não preciso de ajuda, faço tudo por mim mesmo, teria sido muito grave para a mulher; mas dizer isto, Ressuscitará, era meio-termo.
+
+@trecho Agostinho | tratado 49
+Foi ambíguo, porém, o que disse: Ressuscitará: não disse, com efeito: Agora; e por isso se segue: Diz-lhe Marta: Sei que ressuscitará na ressurreição, no último dia. Daquela ressurreição estou segura, desta estou incerta.
+
+@trecho Crisóstomo | hom. 61
+A mulher, porém, tinha ouvido muitas coisas de Cristo falando da ressurreição; o Senhor, porém, mostra mais manifestamente a sua autoridade: pois se acrescenta: Diz-lhe Jesus: Eu sou a ressurreição e a vida: mostrando que não precisa de outra ajuda: se, com efeito, precisasse de outra ajuda, como seria a ressurreição? Se, porém, ele é a vida, não é encerrado por lugar, mas, existindo em toda parte, pode sanar.
+
+@trecho Alcuíno
+Por isso sou a ressurreição, porque sou a vida: aquele por quem então ressurgirá com os outros, por ele mesmo pode também agora ressurgir.
+
+@trecho Crisóstomo | como acima
+Dizendo ela, pois: Tudo o que pedires, ele diz: Quem crê em mim, ainda que tenha morrido, viverá: mostrando que ele mesmo é o doador dos bens, e é a ele que convém pedir. Com isso, porém, eleva o entendimento dela: não era, com efeito, só isto o que se buscava, que ressuscitasse só Lázaro; mas também convinha que ela e os que estavam presentes aprendessem a ressurreição.
+
+@trecho Agostinho | tratado 49
+Diz, pois: Quem crê em mim, ainda que tenha morrido, na carne, viverá na alma, até que ressurja a carne, para nunca mais depois morrer: pois a vida da alma é a fé.
+
+@ligacao
+Segue-se; E todo aquele que vive na carne, e crê em mim, ainda que morra por um tempo por causa da morte da carne, não morrerá para sempre.
+
+@trecho Alcuíno
+Por causa da vida do espírito e da imortalidade da ressurreição. Sabia, porém, o Senhor, a quem nada se oculta, que ela cria; mas busca a confissão pela qual seja salva: por isso se segue: Crês isto? Diz-lhe: Sim, Senhor, eu creio que tu és o Cristo, Filho de Deus vivo, que vieste a este mundo.
+
+@trecho Crisóstomo | hom. 61
+Parece-me que a mulher não entendeu o que foi dito; mas entendeu que era algo grande, não conheceu, porém, o que é: por isso, interrogada sobre uma coisa, respondeu outra.
+
+@trecho Agostinho | tratado 49
+Ou de outro modo. Quando cri isto, que és o Filho de Deus, cri que tu és a vida: porque também quem crê em ti, ainda que morra, viverá.
+
+@secao 5 | Vulgata Jo 11,28-32 | atual Jo 11,28-32 | Parma p. 378 (Evangelho), p. 381 (comentário)
+
+@evangelho
+E, tendo dito isto, foi, e chamou Maria, sua irmã, em silêncio, dizendo: O Mestre está aí, e te chama. Ela, quando ouviu, levantou-se depressa, e foi a ele: pois Jesus ainda não tinha vindo ao povoado; mas estava ainda naquele lugar onde Marta lhe saíra ao encontro. Os judeus, pois, que estavam com ela em casa, e a consolavam, tendo visto que Maria se levantou depressa e saiu, seguiram-na, dizendo, que vai ao monumento para ali chorar. Maria, pois, quando chegou onde estava Jesus, vendo-o, caiu a seus pés, e disse-lhe: Senhor, se tivesses estado aqui, meu irmão não teria morrido.
+
+@trecho Crisóstomo | hom. 61
+Pela virtude das palavras de Cristo, Marta ganhou, por ora, a dissolução do luto: a devoção, com efeito, que tinha ao mestre não lhe permitia sentir as coisas presentes que podiam induzir luto: por isso se diz: E, tendo dito isto, foi, e chamou Maria, sua irmã, em silêncio.
+
+@trecho Agostinho | tratado... 49
+Deve-se advertir que chamou silêncio à voz abafada: pois como silenciou, se se acrescenta Dizendo: O Mestre está aí, e te chama?
+
+@trecho Crisóstomo | hom. 62
+Por isso, porém, chama a irmã ocultamente: pois, se os judeus soubessem que Cristo chegava, teriam partido, e não teriam sido testemunhas do milagre.
+
+@trecho Agostinho | mesmo tratado
+Deve-se advertir também que o evangelista não disse onde ou quando ou como o Senhor chamou Maria, para que isto fosse entendido antes nas palavras de Marta, guardada a brevidade da narração.
+
+@trecho Teofilato
+Ou também reputou a própria presença de Cristo como chamado, como se dissesse: É indesculpável que, estando ele presente, tu não saias ao seu encontro.
+
+@trecho Crisóstomo | hom. 62
+Estando todos sentados à volta, porém, ela, lamentando e chorando, não esperou que o mestre viesse a ela, nem guardou a dignidade, nem foi retida pelo luto; mas, levantando-se, foi logo ao encontro: por isso se segue: Ela, quando ouviu, levantou-se depressa, e foi a ele.
+
+@trecho Agostinho | tratado 49
+Disto fica claro que Marta não a teria antecipado, se lhe tivesse sido conhecida a vinda de Jesus.
+
+@ligacao
+Segue-se: Pois Jesus ainda não tinha vindo ao povoado; mas estava ainda naquele lugar onde Marta lhe saíra ao encontro.
+
+@trecho Crisóstomo | mesma hom.
+Ia, com efeito, mais devagar, para não parecer lançar-se ao milagre, mas ser rogado pelos outros. Isto, pois, quer o evangelista insinuar ocultamente: ou porque corria depressa, para antecipar-se a ele que vinha. Veio, porém, não só, mas arrastando todos os judeus: por isso se segue: Os judeus, pois, que estavam, em casa com ela, e a consolavam, tendo visto que Maria se levantou depressa e saiu, seguiram-na, dizendo, que vai ao monumento para ali chorar.
+
+@trecho Agostinho | tratado 49
+Isto interessou ao evangelista narrar, para que vejamos qual foi a ocasião de haver ali muitos quando Lázaro foi ressuscitado; para que tão grande milagre de um morto de quatro dias ressurgindo encontrasse mais testemunhas.
+
+@ligacao
+Segue-se: Maria, pois, quando chegou onde estava Jesus, vendo-o, caiu a seus pés.
+
+@trecho Crisóstomo | hom. 62
+Esta era mais fervorosa que a irmã: não teve vergonha, com efeito, da multidão, nem temeu a suspeita que os judeus tinham acerca de Cristo, estando presentes alguns dos inimigos de Cristo; mas desprezou todas as coisas humanas, estando presente o mestre, e dava-se só àquele que era para honra do mestre.
+
+@trecho Teofilato
+Embora também parecesse ter-se de modo diminuído, dizendo: Senhor, se tivesses estado aqui, meu irmão não teria morrido.
+
+@trecho Alcuíno
+Como se dissesse: Enquanto estiveste presente conosco, nem doença, nem enfermidade alguma ousou aparecer junto àquelas em cuja casa a vida soubera habitar ou hospedar-se.
+
+@trecho Agostinho | Sobre as palavras do Senhor (sermão 52)
+Ó convenção infiel! Estando tu ainda posto no século, morre Lázaro, o amigo. Se o amigo morre, que sofrerá o inimigo.? Pouco é se os de cima não servem só a ti; eis que os ínferos arrebataram o teu amado.
+
+@trecho Beda
+Maria, porém, não disse tudo o que Marta tinha dito: porque, pelo costume habitual dos homens, não pôde, com as lágrimas, proferir tudo o que quis e teve no ânimo.
