@@ -3,7 +3,7 @@
 @original latim/jo11.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 5, 2026-12-30); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo11.json
-@parcial secoes 1-6
+@parcial secoes 1-7
 
 @secao 1 | Vulgata Jo 11,1-5 | atual Jo 11,1-5 | Parma p. 378 (Evangelho), p. 379 (comentário)
 
@@ -346,3 +346,83 @@ Segue-se: Tiraram, pois, a pedra.
 
 @trecho Orígenes | tomo 29 sobre João
 A demora em tirar a pedra que estava junto foi causada pela irmã do defunto: se não tivesse dito, com efeito, Já fede, pois está de quatro dias, não se diria: Disse Jesus, Tirai a pedra. Tiraram, pois, a pedra: agora, pois, foi tirada muito mais tarde. É conveniente, portanto, nada interpor entre as ordens de Jesus e a execução delas.
+
+@secao 7 | Vulgata Jo 11,41-46 | atual Jo 11,41-46 | Parma p. 378 (Evangelho), p. 383–384 (comentário)
+
+@evangelho
+Jesus, porém, erguidos os olhos para o alto, disse: Pai, dou-te graças, porque me ouviste. Eu, porém, sabia que sempre me ouves; mas por causa do povo que está em volta, disse, para que creiam que tu me enviaste. Tendo dito isto, clamou em alta voz: Lázaro, vem para fora. E logo saiu o que tinha morrido, atado de mãos e pés com faixas, e o seu rosto estava atado com um sudário. Disse-lhes Jesus: Desatai-o, e deixai-o ir. Muitos, pois, dos judeus que tinham vindo a Maria e Marta, e tinham visto o que Jesus fez, creram nele. Alguns deles, porém, foram aos fariseus, e disseram-lhes o que Jesus fez.
+
+@trecho Alcuíno
+Porque Cristo, segundo o homem, era menor que o Pai, dele pede a ressuscitação de Lázaro; e por isso se diz que foi ouvido: Jesus, porém, erguidos os olhos para o alto, disse: Pai, dou-te graças, porque me ouviste.
+
+@trecho Orígenes | tomo 28
+Elevou, com efeito, os olhos para o alto, porque ergueu a inteligência humana, conduzindo-a pela oração ao excelso Pai. Mas também é necessário que quem quer orar segundo o exemplar da oração: de Cristo, eleve para o alto os olhos do coração, e os erga das coisas presentes pela memória, pelos pensamentos e pelas intenções. Se, porém, aos que oram dignamente se exprime por Deus uma certa promessa deste gênero a respeito da própria oração, Is 58: “Ainda falando ele, direi: Eis-me aqui:” que convém pensar do Senhor e Salvador? Estava, com efeito, para orar pela ressurreição de Lázaro. Mas aquele que é o único Pai bom, antecipando-se à oração dele, ouviu o que havia de ser dito. Pelo cumprimento, pois, da oração acrescenta ações de graças, dizendo: Pai, dou-te graças, porque me ouviste.
+
+@trecho Crisóstomo | hom. 63
+Isto é, nada há de contrário de mim para contigo. Não mostra, porém, que ele mesmo não pôde, ou que é menor que o Pai; porque isto se diz também aos amigos e aos iguais em honra. Para mostrar, porém, que não precisa de oração, acrescenta: Eu, porém, sabia que sempre me ouves; como se dissesse: Para que se faça a minha vontade, não preciso de oração para persuadir-te; uma só é, com efeito, a nossa vontade. Isto, porém, diz de modo velado, por causa da fraqueza dos ouvintes. Deus, com efeito, não olha tanto para a sua dignidade como para a nossa salvação: por isso as coisas excelsas e grandes, poucas, e ainda assim ocultadas, e as humildes, porém, muitas, rodeiam os seus discursos.
+
+@trecho Hilário | Da Trindade (liv. 10 perto do fim)
+Não precisou, pois, de oração: orou por nós, para que o Filho não seja ignorado: por isso se acrescenta: Mas por causa do povo que está em volta, disse, para que creiam que tu me enviaste. Como, com efeito, o discurso da súplica não lhe aproveitava, falava, porém, para proveito da nossa fé. Não é, pois, carente de auxílio, mas nós é que somos carentes de doutrina.
+
+@trecho Crisóstomo | hom. 63
+Não disse, porém: Para que creiam que sou menor, que sem oração não posso fazer; mas que tu me enviaste. Não disse: Enviaste-me fraco, reconhecendo a servidão, nada fazendo por mim mesmo; mas enviaste-me, para que não o julguem contrário a Deus, nem digam: Não é de Deus: e para que eu mostre que, segundo a tua vontade, se faz esta obra.
+
+@trecho Agostinho | Sobre as palavras do Senhor (sermão 52)
+Cristo veio, porém, ao monumento em que Lázaro dormia, e não como a um morto, mas como a um são, como a um pronto para ouvir, chamou-o logo do sepulcro: por isso se segue: Tendo dito isto, clamou em alta voz: Lázaro, vem para fora. Por isso diz o nome, para que não fossem obrigados a sair todos os mortos.
+
+@trecho Crisóstomo | hom. 63
+Não disse, porém: Levanta-te tu; mas vem para fora, falando como a um vivo àquele que tinha morrido: por isso não disse: Em nome do meu Pai, vem para fora: ou: Ressuscita-o, Pai; mas, deixando de lado tudo isto, depois de ter tomado a forma de quem ora, mostrou pelas obras a autoridade: porque também isto é próprio da sua sabedoria: mostrar por palavras a condescendência, e pelas obras o poder.
+
+@trecho Teofilato
+A alta voz do Salvador, ao ressuscitar Lázaro, é indício da grande trombeta que há de soar na ressurreição comum. Clamou também mais alto, para refrear a boca dos gentios que fabulam que as almas dos defuntos estão nos túmulos: pois chama-a, como a quem permanece fora, por meio do clamor. Assim como, porém, a ressurreição universal se dará num abrir e fechar de olhos, assim também esta ressurreição singular; e por isso se segue: E logo saiu o que tinha morrido, atado de mãos e pés com faixas, e o seu rosto estava atado com um sudário. Já se entrega ao efeito o que se diz acima em 5: Vem a hora em que os defuntos ouvirão a voz do Filho de Deus, e os que ouvirem viverão.
+
+@trecho Orígenes | tomo 28
+Pois não sem razão se diz que a voz elevada e o clamor o despertaram; e assim se cumpriu o que dissera: Vou despertá-lo. Mas também o Pai, que ouviu o Filho que orava, ressuscitou Lázaro, de modo que assim a ressurreição de Lázaro seja obra comum do Filho que ora e do Pai que ouve. Pois assim como o Pai ressuscita os mortos e os vivifica, assim também o Filho vivifica os que quer.
+
+@trecho Crisóstomo | hom. 63
+Saiu, porém, atado, para que não se pensasse que era um fantasma. Mas também o fato de sair atado não parecia ser menos do que ressuscitar. Segue-se: Diz-lhes Jesus: Desatai-o: para que, a saber, tocando-o e aproximando-se dele, vejam que é verdadeiramente aquele. Segue-se: E deixai-o ir; e isto por humildade: não o leva, com efeito, nem manda que ande com ele para demonstração de si.
+
+@trecho Orígenes | tomo 28
+O Senhor, porém, tinha dito acima: Por causa do povo que está em volta, disse, para que creiam que tu me enviaste: não crendo nenhum deles, teria dito isto como algum dos homens ignorante das coisas futuras: por isso, para remover isto, acrescenta-se: Muitos, pois, dos judeus que tinham vindo a Maria e Marta, e tinham visto o que Jesus fez, creram nele. Alguns deles, porém, foram aos fariseus e disseram-lhes o que Jesus fez. O presente discurso contém algo de ambíguo: se os que foram aos fariseus eram daqueles muitos que tinham crido, propondo-se conciliar com Cristo os que se comportavam hostilmente para com ele; ou outros, distintos dos que creram, querendo irritar contra ele o zelo invejoso dos fariseus. E parece-me que o evangelista quer antes exprimir isto: disse, com efeito, muitos os que creram pelo que viram, como se fossem poucos os outros, dos quais acrescenta: Alguns deles, porém, foram aos fariseus e disseram-lhes o que Jesus fez.
+
+@trecho Agostinho | Oitenta e três questões (questão 65)
+Embora, porém, segundo a história do evangelista tenhamos com plena fé que Lázaro foi ressuscitado, não duvido todavia que na alegoria signifique algo; nem, quando as coisas feitas se interpretam alegoricamente, perdem o crédito do fato ocorrido.
+
+@trecho Agostinho | sobre João (tratado 49)
+Todo aquele que peca morre, na verdade; mas Deus, com grande misericórdia, ressuscita as almas, para que não morram para sempre. Entendemos, pois, que os três mortos que ressuscitou nos corpos significam algo acerca das ressurreições das almas.
+
+@trecho Gregório | 4 dos Morais (cap. 29)
+A menina, com efeito, em casa, o adolescente fora da porta, e Lázaro, porém, no sepulcro, ressuscita. Ainda em casa, com efeito, jaz morto quem jaz no pecado: já é levado como que para fora da porta aquele cuja iniquidade se exerce até a impudência da perpetração pública.
+
+@trecho Agostinho | tratado 49
+Ou então, a morte está dentro, porque o mal pensado ainda não passou ao ato. Se, porém, fizeste o próprio mal, levaste como que um morto para fora da porta.
+
+@trecho Gregório | 4 dos Morais (cap. 29)
+Pelo montão da sepultura, porém, é oprimido aquele que, na perpetração da maldade, também pelo uso do costume é agravado, oprimido; mas a estes, na maioria das vezes, a graça divina ilumina com a luz do seu olhar.
+
+@trecho Agostinho | Oitenta e três questões (questão 65)
+Ou então, tomemos Lázaro no monumento como a alma soterrada pelos pecados terrenos.
+
+@trecho Agostinho | sobre João (tratado 49)
+E, no entanto, o Senhor amava Lázaro: se não amasse, com efeito, os pecadores, não desceria do céu à terra. Bem se diz, porém, daquele que costumava pecar: Fede: começa, com efeito, a ter péssima fama como um odor horrível.
+
+@trecho Agostinho | Oitenta e três questões (questão 65)
+Retamente diz também: Está de quatro dias: a terra é, com efeito, o último dos elementos: significa, com efeito, o poço dos pecados terrenos, isto é, das cobiças carnais.
+
+@trecho Agostinho | sobre João (tratado 49)
+O Senhor fremiu, chorou, clamou em alta voz: porque dificilmente se levanta aquele a quem a mole do costume oprime. Perturba-se a si mesmo Cristo, para te significar como tu deves perturbar-te, quando és agravado e oprimido por tão grande mole de pecado. A fé, com efeito, do homem que se desagrada de si deve fremir na acusação das más obras, para que à violência do penitente ceda o costume de pecar. Quando dizes: fiz aquilo e Deus me poupou: ouvi o Evangelho e o desprezei: que faço? já Cristo freme, porque freme a fé; na voz do que freme aparece a esperança do que ressurge.
+
+@trecho Gregório | 22 dos Morais (cap. 13 ou nos códices novos, cap. 9)
+A Lázaro, porém, se diz: Vem para fora, para que seja provocado a sair da escusa e do ocultamento do pecado para a acusação de si pela própria boca; a fim de que quem jaz escondido dentro da sua consciência pela maldade saia de si mesmo para fora pela confissão.
+
+@trecho Agostinho | Oitenta e três questões (questão 65)
+O fato, porém, de Lázaro ter saído do monumento significa a alma que se afasta dos vícios carnais; o fato de ter sido envolvido em faixas, por sua vez, é que, mesmo afastando-nos das coisas carnais e servindo com a mente à lei de Deus, ainda assim, constituídos no corpo, não podemos ser alheios às moléstias da carne; o fato de o seu rosto estar coberto com um sudário é que nesta vida não podemos ter plena cognição; e o que diz: Desatai-o e deixai-o ir, é que depois desta vida são tiradas todas as coberturas, para que vejamos face a face.
+
+@trecho Agostinho | sobre João (tratado 49)
+Ou de outro modo. Quando desprezas, jazes morto; quando confessas, sais. Que é, com efeito, sair, senão manifestar-se saindo, como que, do oculto? Mas que confesses, Deus o faz, clamando em alta voz, isto é, chamando com grande graça. O morto, porém, ao sair, ainda está atado, o que confessa ainda é réu; para que, porém, fossem desatados os pecados dele, disse isto aos ministros: Desatai-o, e deixai-o ir; o que é “O que desatardes sobre a terra, será desatado também nos céus:” Mt 18.
+
+@trecho Alcuíno
+Cristo, pois, ressuscita, porque interiormente vivifica por si mesmo: os discípulos desatam, porque pelo ministério dos sacerdotes são absolvidos os vivificados.
+
+@trecho Beda
+Por aqueles, porém, que anunciaram aos fariseus, significam-se alguns que, vendo as boas obras dos servos de Deus, perseguem com ódios e procuram difamar.

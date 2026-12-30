@@ -444,6 +444,162 @@
    "latim": "Mora tollendi lapidem adjacentem ex sorore defuncti causata est",
    "traducao": "A demora em tirar a pedra que estava junto foi causada pela irmã do defunto",
    "nota": "«adjacentem» → «que estava junto»."
+  },
+  {
+   "bloco": "secao 7 trecho 1",
+   "latim": "Quia Christus secundum hominem minor erat Patre, ab illo petit suscitationem Lazari; atque ideo se exauditum esse dicitur",
+   "traducao": "Porque Cristo, segundo o homem, era menor que o Pai, dele pede a ressuscitação de Lázaro; e por isso se diz que foi ouvido",
+   "nota": "«suscitationem» → «ressuscitação»; «se exauditum esse dicitur» → «se diz que foi ouvido» (impessoal)."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "Sed et necesse est volentem ad exemplar orationis: Christi orare, elevare oculos cordis sursum",
+   "traducao": "Mas também é necessário que quem quer orar segundo o exemplar da oração: de Cristo, eleve para o alto os olhos do coração",
+   "nota": "O latim traz dois-pontos depois de «orationis», antes de «Christi»; mantive; «volentem ... elevare» → «que quem quer ... eleve»; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "Si autem digne orantibus hujusmodi quaedam exprimitur a Deo de propria oratione promissio, Isa. 58: «Adhuc loquente dicam, Ecce ad sum:» quid expedit arbitrari de Domino et Salvatore?",
+   "traducao": "Se, porém, aos que oram dignamente se exprime por Deus uma certa promessa deste gênero a respeito da própria oração, Is 58: “Ainda falando ele, direi: Eis-me aqui:” que convém pensar do Senhor e Salvador?",
+   "nota": "«Isa. 58» → «Is 58»; «Ecce ad sum» (separado no latim, por «adsum») → «Eis-me aqui»; aspas «» → “”; «Adhuc loquente» (ablativo absoluto) → «Ainda falando ele»; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "Sed praeveniens illius orationem qui solus bonus Pater est, exaudivit dicenda.",
+   "traducao": "Mas aquele que é o único Pai bom, antecipando-se à oração dele, ouviu o que havia de ser dito.",
+   "nota": "Construção ambígua: «qui solus bonus Pater est» pode ser o sujeito (o Pai) ou ligar-se a «illius»; li como sujeito; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "latim": "Hoc est, nihil est contrarium mei ad te.",
+   "traducao": "Isto é, nada há de contrário de mim para contigo.",
+   "nota": "«Hoc est» → «Isto é» (como «idest»); «contrarium mei ad te» → «contrário de mim para contigo»; construção dura; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "latim": "Non autem ostendit quod ipse non potuit, vel quod minor sit Patre; quia hoc et amicis dicitur, et honore aequalibus.",
+   "traducao": "Não mostra, porém, que ele mesmo não pôde, ou que é menor que o Pai; porque isto se diz também aos amigos e aos iguais em honra.",
+   "nota": "«vel» no meio da frase → «ou»; «et amicis ... et honore aequalibus» → «também aos amigos e aos iguais em honra»."
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "latim": "quasi dicat: Ad hoc quod fiat voluntas mea, non indigeo oratione ut tibi suadeam una enim est nostra voluntas.",
+   "traducao": "como se dissesse: Para que se faça a minha vontade, não preciso de oração para persuadir-te; uma só é, com efeito, a nossa vontade.",
+   "nota": "«quasi dicat» → «como se dissesse»; faltam sinais depois de «suadeam»: pus ponto e vírgula; a nota de Parma traz variantes («ut ad hoc tibi suadeam»); perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "latim": "Deus enim non ita dignitatem suam respicit, ut ad salutem nostram: propterea excelsa quidem et magna, pauca, et ipsa occultata, humilia vero multa circumfluunt ejus sermonibus.",
+   "traducao": "Deus, com efeito, não olha tanto para a sua dignidade como para a nossa salvação: por isso as coisas excelsas e grandes, poucas, e ainda assim ocultadas, e as humildes, porém, muitas, rodeiam os seus discursos.",
+   "nota": "«sermonibus» → «discursos» (lição); «circumfluunt» → «rodeiam»; «ipsa occultata» → «ainda assim ocultadas»."
+  },
+  {
+   "bloco": "secao 7 trecho 5",
+   "latim": "Non dixit, Misisti me imbecillem. servitutem recognoscentem, a meipso nihil facientem",
+   "traducao": "Não disse: Enviaste-me fraco, reconhecendo a servidão, nada fazendo por mim mesmo",
+   "nota": "«imbecillem.» → «imbecillem,» (tabela D5, l395:607:2765): o ponto vira vírgula; «servitutem recognoscentem» → «reconhecendo a servidão»."
+  },
+  {
+   "bloco": "secao 7 trecho 5",
+   "latim": "ut non Deo contrarium aestiment, nec dicant, Non est ex Deo: et ut ostendam, secundum tuam voluntatem opus hoc fieri.",
+   "traducao": "para que não o julguem contrário a Deus, nem digam: Não é de Deus: e para que eu mostre que, segundo a tua vontade, se faz esta obra.",
+   "nota": "«Deo contrarium» → «contrário a Deus»; «ut ostendam ... fieri» → «para que eu mostre que ... se faz»."
+  },
+  {
+   "bloco": "secao 7 trecho 7",
+   "latim": "per res auctoritatem ostendit: quoniam et hoc sapientiae suae est, per verba quidem condescensionem, per res vero ostendere potestatem.",
+   "traducao": "mostrou pelas obras a autoridade: porque também isto é próprio da sua sabedoria: mostrar por palavras a condescendência, e pelas obras o poder.",
+   "nota": "«per res» → «pelas obras»; «sapientiae suae est» → «é próprio da sua sabedoria»."
+  },
+  {
+   "bloco": "secao 7 trecho 8",
+   "latim": "Alta vero Salvatoris vox, quod Lazarum suscitavit, indicium est tubae magnae sonaturae in communi resurrectione.",
+   "traducao": "A alta voz do Salvador, ao ressuscitar Lázaro, é indício da grande trombeta que há de soar na ressurreição comum.",
+   "nota": "«quod Lazarum suscitavit» → «ao ressuscitar Lázaro»; «sonaturae» → «que há de soar»."
+  },
+  {
+   "bloco": "secao 7 trecho 9",
+   "latim": "Nam vox elata et clamor non inconvenienter dicitur excitasse illum",
+   "traducao": "Pois não sem razão se diz que a voz elevada e o clamor o despertaram",
+   "nota": "«non inconvenienter dicitur excitasse» → «não sem razão se diz que ... despertaram»."
+  },
+  {
+   "bloco": "secao 7 trecho 10",
+   "latim": "Sed et hoc quod exibat ligatus, non minus videbatur esse quam resuscitare.",
+   "traducao": "Mas também o fato de sair atado não parecia ser menos do que ressuscitar.",
+   "nota": "«non minus ... quam» → «não ... menos do que»."
+  },
+  {
+   "bloco": "secao 7 trecho 10",
+   "latim": "non enim ducit eum, neque jubet secum ambulare ad sui demonstrationem.",
+   "traducao": "não o leva, com efeito, nem manda que ande com ele para demonstração de si.",
+   "nota": "«ad sui demonstrationem» → «para demonstração de si»."
+  },
+  {
+   "bloco": "secao 7 trecho 11",
+   "latim": "nullo autem eorum credente hoc dixisset, velut aliquis hominum inscius futurorum",
+   "traducao": "não crendo nenhum deles, teria dito isto como algum dos homens ignorante das coisas futuras",
+   "nota": "Ablativo absoluto «nullo credente» → «não crendo nenhum deles»; «dixisset» (mais-que-perfeito do subjuntivo) → «teria dito»; o sujeito é o Senhor; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 11",
+   "latim": "proponentes conciliare Christo hostiliter se habentes ad eum: vel alii a credentibus, irritare volentes invidum Pharisaeorum zelum in ipsum.",
+   "traducao": "propondo-se conciliar com Cristo os que se comportavam hostilmente para com ele; ou outros, distintos dos que creram, querendo irritar contra ele o zelo invejoso dos fariseus.",
+   "nota": "«vel» no meio da frase → «ou»; «hostiliter se habentes ad eum» → «os que se comportavam hostilmente para com ele»; «alii a credentibus» → «outros, distintos dos que creram»."
+  },
+  {
+   "bloco": "secao 7 trecho 11",
+   "latim": "Et videtur mihi hoc magis Evangelistam exprimere velle: multos enim dixit qui per hoc quod viderunt crediderunt, veluti paucis existentibus aliis",
+   "traducao": "E parece-me que o evangelista quer antes exprimir isto: disse, com efeito, muitos os que creram pelo que viram, como se fossem poucos os outros",
+   "nota": "«hoc magis ... velle» → «quer antes exprimir isto»; «paucis existentibus aliis» → «como se fossem poucos os outros»."
+  },
+  {
+   "bloco": "secao 7 trecho 12",
+   "latim": "neque cum res factae allegorizantur, gestae rei fidem amittunt.",
+   "traducao": "nem, quando as coisas feitas se interpretam alegoricamente, perdem o crédito do fato ocorrido.",
+   "nota": "«fidem» → «crédito» (alternativa: «fé»); «allegorizantur» → «se interpretam alegoricamente»; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 14",
+   "latim": "jam quasi extra portam ducitur cujus iniquitas usque ad inverecundiam publicae perpetrationis operatur.",
+   "traducao": "já é levado como que para fora da porta aquele cuja iniquidade se exerce até a impudência da perpetração pública.",
+   "nota": "«operatur» → «se exerce»; «inverecundiam» → «impudência»; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 15",
+   "latim": "Si avtem ipsum malum fecisti, quasi mortuum extra portam extulisti.",
+   "traducao": "Se, porém, fizeste o próprio mal, levaste como que um morto para fora da porta.",
+   "nota": "«avtem» (v por u) lido «autem»; a busca curta não achou a frase nas testemunhas; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 16",
+   "latim": "Sepulturae vero aggere premitur qui in perpetratione nequitiae etiam usu consuetudinis pressus gravatur",
+   "traducao": "Pelo montão da sepultura, porém, é oprimido aquele que, na perpetração da maldade, também pelo uso do costume é agravado, oprimido",
+   "nota": "«aggere» → «montão»; «pressus gravatur» → «é agravado, oprimido»."
+  },
+  {
+   "bloco": "secao 7 trecho 18",
+   "latim": "Bene autem de illo qui peccare consueverat, dicitur, Foetet: incipit enim habere pessimam famam tamquam odorem teterrimum.",
+   "traducao": "Bem se diz, porém, daquele que costumava pecar: Fede: começa, com efeito, a ter péssima fama como um odor horrível.",
+   "nota": "«teterrimum» → «horrível»."
+  },
+  {
+   "bloco": "secao 7 trecho 19",
+   "latim": "Recte etiam dicit, Quatriduanus est: ultimum enim elementorum terra est: significat enim puteum terrenorum peccatorum, idest cupiditatum carnalium.",
+   "traducao": "Retamente diz também: Está de quatro dias: a terra é, com efeito, o último dos elementos: significa, com efeito, o poço dos pecados terrenos, isto é, das cobiças carnais.",
+   "nota": "«idest» → «isto é»; «puteum» → «poço»; «cupiditatum» → «cobiças»."
+  },
+  {
+   "bloco": "secao 7 trecho 20",
+   "latim": "Quando dicis: illud feci et pepercit mihi Deus: Evangelium audivi et contempsi: quid facio? jam fremit Christus",
+   "traducao": "Quando dizes: fiz aquilo e Deus me poupou: ouvi o Evangelho e o desprezei: que faço? já Cristo freme",
+   "nota": "Os dois-pontos e as minúsculas são do latim; mantidos; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 21",
+   "latim": "Dicitur autem Lazaro, Veni foras, ut ab excusatione et occultatione peccati ad accusationem suam ore proprio exire provocetur",
+   "traducao": "A Lázaro, porém, se diz: Vem para fora, para que seja provocado a sair da escusa e do ocultamento do pecado para a acusação de si pela própria boca",
+   "nota": "«provocetur» → «seja provocado»; «ore proprio» → «pela própria boca»."
   }
  ],
  "erros_de_parma": [
@@ -526,10 +682,19 @@
    "le": "onus",
    "traducao": "o peso da circuncisão",
    "nota": "«opus» → «onus»."
+  },
+  {
+   "chave": "l395:607:2765",
+   "bloco": "secao 7 trecho 5",
+   "parma": "imbecillem.",
+   "le": "imbecillem,",
+   "traducao": "Enviaste-me fraco, reconhecendo a servidão",
+   "nota": "«imbecillem.» → «imbecillem,»."
   }
  ],
  "exames": {
   "secao 1 trecho 10: latim": "«ut» é palavra latina citada como palavra («Hoc autem ut non est causale»), sem aspas no latim; deixada em latim, como «o ut» em jo12; perguntado em G.",
-  "secao 3 trecho 2: algarismos": "«5 Thess. 5» → «1Ts 5»: o «5» inicial é erro de impressão por «1» (tabela D5, l392:847:968; assim Vivès); o segundo 5 está no latim."
+  "secao 3 trecho 2: algarismos": "«5 Thess. 5» → «1Ts 5»: o «5» inicial é erro de impressão por «1» (tabela D5, l392:847:968; assim Vivès); o segundo 5 está no latim.",
+  "secao 7 trecho 16: razao": "A tradução é mais longa (38 palavras para 22 do latim) porque «aggere premitur», «pressus gravatur» e «respectus sui lumine» pedem preposições e artigos em português; nada foi acrescentado."
  }
 }
