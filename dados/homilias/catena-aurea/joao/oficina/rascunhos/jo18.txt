@@ -3,7 +3,7 @@
 @original latim/jo18.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 5, 2026-12-30); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo18.json
-@parcial secoes 1-3
+@parcial secoes 1-8
 
 @secao 1 | Vulgata Jo 18,1-2 | atual Jo 18,1-2 | Parma p. 436 (Evangelho), p. 436–437 (comentário)
 
@@ -121,3 +121,153 @@ No que diz o próprio cálice, porém, explica quão grata e aceitável lhe pare
 
 @trecho Agostinho | tratado 112
 O que diz, porém, que lhe foi entregue pelo Pai o cálice da paixão, é o que diz o Apóstolo, Rm 8: “Não poupou o seu próprio Filho, mas o entregou por todos nós.” Mas o autor deste cálice é também aquele mesmo que o bebe: por isso o mesmo Apóstolo diz, Ef 5: “Cristo nos amou, e entregou-se a si mesmo por nós.”
+
+@secao 4 | Vulgata Jo 18,12-14 | atual Jo 18,12-14 | Parma p. 436 (Evangelho), p. 438 (comentário)
+
+@evangelho
+A coorte, porém, e o tribuno e os ministros dos judeus prenderam Jesus, e o ataram, e o levaram primeiro a Anás: era, com efeito, sogro de Caifás, que era pontífice daquele ano. Era, porém, Caifás quem dera o conselho aos judeus, que convém que um homem morra pelo povo.
+
+@trecho Teofilato
+Feitas todas as coisas que bastavam para impedir os judeus, como eles de modo algum o discerniam, então permitiu ser conduzido: por isso se diz: A coorte, pois, e o tribuno e os ministros dos judeus prenderam Jesus.
+
+@trecho Agostinho | tratado 112
+Prenderam aquele a quem não se aproximaram: nem ouviram aquilo: “Aproximai-vos dele e sereis iluminados:” Sl 33. Se, com efeito, assim se aproximassem, não o prenderiam para ser morto pelas mãos, mas para ser recebido no coração. Agora, porém, quando o prenderam daquele modo, afastaram-se mais longe dele. Segue-se: E o ataram;
+
+aquele de quem deviam antes querer ser soltos: e talvez houvesse entre eles os que, depois libertados por ele, disseram: “Rompeste os meus laços:” Sl 115. Depois, porém, que os perseguidores, entregando-o Judas, ataram o Senhor, para que se entenda que Judas não é louvável pela utilidade desta entrega, mas condenável pela vontade do crime, acrescenta-se: E o levaram primeiro a Anás.
+
+@trecho Crisóstomo | hom. 82
+Por deleite, com efeito, gloriavam-se do que se fazia, como erigindo um troféu.
+
+@trecho Agostinho | tratado 113
+Nem cala a causa por que assim foi feito, acrescentando: Era, com efeito, sogro de Caifás, que era pontífice daquele ano. Com razão também Mateus, querendo narrar isto mais brevemente, recorda que foi levado a Caifás: porque também primeiro foi levado a Anás por isto, que era seu sogro; para que se entenda que o mesmo Caifás quis que isto se fizesse.
+
+@trecho Beda
+Para que, enquanto fosse condenado por um pontífice semelhante, ele mesmo também fosse tido por réu de crime menor. Ou talvez a sua casa estivesse situada de modo que não pudessem passar por ela. Ou foi feito por disposição divina, para que os que eram aparentados pelo sangue se associassem no crime. Mas o que se diz, que era pontífice daquele ano, soa contrário à lei, em que fora preceituado que houvesse um só sumo pontífice, morto o qual lhe sucedesse o seu filho; mas já o pontificado estava infectado pela ambição.
+
+@trecho Alcuíno
+Refere, com efeito, Josefo que este Caifás comprou o sacerdócio de um ano. Não é, pois, de admirar que um pontífice iníquo tenha julgado iniquamente: muitas vezes quem chega ao sacerdócio por avareza conserva-se nele por injustiça.
+
+@trecho Crisóstomo | hom. 82
+Para que, porém, o ouvinte, ouvindo laços, não se perturbe, recordou a profecia, que a sua morte foi a salvação do orbe da terra: por isso se segue: Era, porém, Caifás quem dera o conselho aos judeus, que convém que um homem morra pelo povo: tão grande é, com efeito, a superabundância da verdade, que até os inimigos a proclamam.
+
+@secao 5 | Vulgata Jo 18,15-18 | atual Jo 18,15-18 | Parma p. 436 (Evangelho), p. 438–439 (comentário)
+
+@evangelho
+Seguia, porém, a Jesus Simão Pedro, e outro discípulo. Aquele discípulo, porém, era conhecido do pontífice, e entrou com Jesus no átrio do pontífice; Pedro, porém, estava à porta, fora. Saiu, pois, o outro discípulo que era conhecido do pontífice, e falou com a porteira, e introduziu Pedro. Disse, pois, a Pedro a serva porteira: Acaso também tu és dos discípulos deste homem? Diz ele: Não sou. Estavam, porém, os servos e ministros junto às brasas, porque fazia frio, e se aqueciam. Estava, porém, com eles também Pedro, de pé, e aquecendo-se.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 2, cap. 6)
+Da tentação de Pedro, que ocorreu entre as injúrias do Senhor, nem todos narram na mesma ordem: pois Mateus e Marcos recordam primeiro as próprias injúrias, depois a tentação de Pedro; Lucas, porém, expõe primeiro a tentação de Pedro, depois as injúrias do Senhor. João, porém, começa a falar da tentação de Pedro, quando diz: Seguia, porém, a Jesus Simão Pedro, e outro discípulo.
+
+@trecho Alcuíno
+Por devoção seguia o mestre, embora de longe por temor.
+
+@trecho Agostinho | tratado 113
+Quem seja, porém, aquele outro discípulo, não se deve afirmar temerariamente, porque se cala. Costuma, porém, o mesmo João assim designar-se e acrescentar: A quem Jesus amava: talvez, pois, também este seja o mesmo.
+
+@trecho Crisóstomo | hom. 22
+Oculta-se, porém, por humildade: com efeito, este narra grande retidão, como, fugindo todos, ele segue. Mas antepõe-se Pedro, e foi obrigado a lembrar-se de si mesmo, para que aprendas que narra com mais certeza que os outros as coisas que se fizeram no átrio, como estando dentro. Corta, porém, o próprio louvor, acrescentando: Aquele discípulo, porém, era conhecido do pontífice, e entrou com Jesus no átrio do pontífice; não põe isto, com efeito, como algo grande de si mesmo; mas porque disse que entrou com Jesus sozinho, para que não julgues que isto é de mente elevada, acrescenta a causa. Portanto, que Pedro tenha vindo ali foi de amor: que não tenha entrado, porém, foi de temor: por isso se segue: Pedro, porém, estava à porta, fora.
+
+@trecho Alcuíno
+Estava fora quem havia de negar o Senhor, e não estava em Cristo quem não ousara confessar Cristo.
+
+@trecho Crisóstomo | mesma hom.
+Mas, porque também Pedro teria entrado na casa, se lhe fosse concedido, indicou-o acrescentando: Saiu, pois, o outro discípulo, que era conhecido do pontífice, e falou com a porteira, e introduziu Pedro. Por isso, porém, ele não o introduziu, porque aderia a Cristo, e o seguia. Segue-se: Disse, pois, a serva porteira: Acaso também tu és dos discípulos deste homem? Diz ele, Não sou. Que dizes, ó Pedro? Não disseste antes, Mt 26: “E, se for preciso, darei a minha vida por ti?” Que foi, pois, feito, que nem sequer à porteira suportas a pergunta? Não era soldado quem perguntava, mas uma porteira vil; nem disse: És discípulo do sedutor, mas deste homem; o que era de quem se compadecia. Diz, porém: Acaso também tu? porque João estava dentro.
+
+@trecho Agostinho | tratado 113
+Mas que admira que Deus tenha predito coisas verdadeiras, e o homem tenha presumido falsas? Na verdade, nesta negação de Pedro que já começou, devemos advertir que não só nega a Cristo quem diz que ele não é Cristo, mas também quem nega que é cristão. O Senhor, com efeito, não diz a Pedro: Negarás o meu discípulo, “mas me negarás:” Lc 22. Negou-o, pois, quando negou ser discípulo. Que outra coisa, porém, desse modo, senão que negou ser cristão? Quantos depois, até meninos e meninas, puderam desprezar a morte pela confissão de Cristo, e entrar fortemente no reino dos céus! o que então este não pôde, ele que recebeu as chaves do seu reino. Eis donde foi dito: Deixai ir estes: porque os que me deste, não perdi nenhum deles. Pois Pedro, se, negado Cristo, daqui fosse, que outra coisa senão pereceria?
+
+@trecho Crisóstomo | no sermão sobre Pedro e Elias
+Por isso, porém, permitiu o segredo da providência divina que o próprio Pedro fosse o primeiro a cair, para que, para com os que pecam, moderasse a sentença mais dura pela consideração da própria queda. Pedro, com efeito, doutor e mestre do orbe da terra, pecou, e alcançou perdão, para que esta norma e regra de indulgência fosse oferecida aos que julgam. Por isso, com efeito, julgo que o poder do sacerdócio não foi confiado aos anjos, para que, não pecando eles de modo algum, não vingassem sem misericórdia nos pecadores. Um homem passível é posto acima dos homens, para que, recordando ele mesmo nos outros as suas paixões, se mostre brando e benigno para com eles.
+
+@trecho Teofilato
+Alguns, contudo, apropriando a Pedro certa graça vã, dizem que Pedro negou por isto, porque queria estar sempre com Cristo, e segui-lo continuamente. Sabia, com efeito, que, se confessasse ser dos discípulos de Cristo, seria separado dele, e não teria mais ocasião de seguir e ver o amado: por isso simulava exercer o ofício dos ministros, para que, conhecido pela tristeza do rosto, não fosse excluído: por isso se segue: Estavam, porém, os servos e ministros junto às brasas, porque fazia frio, e se aqueciam. Estava, porém, também Pedro, de pé, com eles, e aquecendo-se.
+
+@trecho Agostinho | tratado 113
+Não era inverno, e contudo fazia frio, como costuma acontecer também no equinócio da primavera.
+
+@trecho Gregório | 2 dos Morais (cap. 2)
+Já, porém, por dentro Pedro se entorpecera do calor da caridade, e ao amor da vida presente, como às brasas dos perseguidores, reaquecia, fervendo a fraqueza.
+
+@secao 6 | Vulgata Jo 18,19-21 | atual Jo 18,19-21 | Parma p. 436 (Evangelho), p. 439 (comentário)
+
+@evangelho
+O pontífice, pois, interrogou Jesus sobre os seus discípulos, e sobre a sua doutrina. Respondeu-lhe Jesus: Eu falei abertamente ao mundo. Eu sempre ensinei na sinagoga e no templo, onde todos os judeus se reúnem; e em oculto nada falei. Por que me interrogas? Interroga os que ouviram o que lhes falei: eis que estes sabem o que eu disse.
+
+@trecho Crisóstomo | hom. 82
+Como a Cristo não podiam imputar crime algum, interrogavam sobre os discípulos: por isso se diz: O pontífice, pois, interrogou Jesus sobre os seus discípulos: talvez onde estavam, ou por causa de quê os reuniu. Dizia isto, porém, querendo arguí-lo como sedicioso e autor de novidades, como se ninguém mais lhe desse atenção senão os seus discípulos.
+
+@trecho Teofilato
+Explora, além disso, a doutrina: por isso se segue: E sobre a sua doutrina, de que espécie, a saber, fosse, se discrepante da lei e adversa a Moisés, para que, concebida daí a ocasião, o perca como êmulo de Deus.
+
+@trecho Alcuíno
+Não interroga, com efeito, por amor de conhecer a verdade, mas para achar uma causa pela qual pudesse acusá-lo, e entregá-lo ao governador romano para ser condenado. Mas o Senhor moderou de tal modo a resposta que nem calava a verdade, nem parecia defender-se: pois se segue: Respondeu-lhe Jesus: Eu falei abertamente ao mundo; eu sempre ensinei na sinagoga e no templo onde todos os judeus se reúnem, e em oculto nada falei.
+
+@trecho Agostinho | tratado 113
+Não se levanta aqui, com efeito, uma questão que se deva passar por alto: se aos próprios discípulos não falava abertamente, mas prometia a hora em que havia de falar abertamente, como falou abertamente ao mundo? Depois, aos próprios discípulos falava muito mais manifestamente quando estava com eles afastado das turbas: então, com efeito, abria também as parábolas, que apresentava fechadas aos outros. Mas deve-se entender que ele disse assim, Falei abertamente ao mundo, como se dissesse, Muitos me ouviram. E, por outro lado, não era aberto, porque não entendiam; e o que falava à parte aos discípulos, não falava certamente em oculto: quem, com efeito, fala em oculto, falando diante de tantos homens? sobretudo se fala a poucos o que por meio deles quer que se torne conhecido de muitos.
+
+@trecho Teofilato
+Recorda-se aqui, porém, da profecia que diz, Is 43: “Não falei em oculto, nem em lugar tenebroso da terra.”
+
+@trecho Crisóstomo | hom. 82
+Ou então, falou, na verdade, em oculto, mas não, como estes julgavam, trepidando e fazendo sedição; mas onde eram superiores as coisas que se diziam pela audição de muitos. Querendo, porém, por superabundância tornar digno de fé o seu testemunho, acrescenta: Por que me interrogas? Interroga os que ouviram o que lhes falei: eis que estes sabem o que eu disse; como se dissesse: Tu me interrogas sobre as minhas coisas: interroga os meus inimigos, que me armam insídias. São, porém, estas palavras de quem confia na verdade do que foi dito: esta é, com efeito, a demonstração inaltercável da verdade, quando alguém invoca por testemunhas os inimigos.
+
+@trecho Agostinho | tratado 113
+As próprias coisas, com efeito, que tinham ouvido e não tinham entendido, eram tais que não podiam ser criminadas justa e verazmente: e todas as vezes que, interrogando, tentaram achar de onde o acusar, respondeu-lhes de modo que todos os seus dolos fossem repelidos, e as suas calúnias frustradas.
+
+@secao 7 | Vulgata Jo 18,22-24 | atual Jo 18,22-24 | Parma p. 436 (Evangelho), p. 439–440 (comentário)
+
+@evangelho
+Tendo, porém, dito isto, um dos ministros que estavam presentes deu uma bofetada em Jesus, dizendo: Assim respondes ao pontífice? Respondeu-lhe Jesus: Se falei mal, dá testemunho do mal; se, porém, bem, por que me bates? E Anás o enviou atado ao pontífice Caifás.
+
+@trecho Teofilato
+Como Jesus tivesse apelado ao testemunho dos presentes, querendo o ministro desculpar-se de não ser dos que admiravam Jesus, feriu-o: por isso se diz: Tendo, porém, dito isto, um dos ministros que estavam presentes deu uma bofetada em Jesus, dizendo: Assim respondes ao pontífice?
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 3, cap. 6)
+Aqui, na verdade, mostra-se que Anás era pontífice, pois ainda não fora enviado a Caifás quando isto se dizia: e a estes, Anás e Caifás, como pontífices, recorda também Lucas no início do seu Evangelho.
+
+@trecho Alcuíno
+Aqui se cumpre a profecia de Lm 3: “Dei a minha face aos que me feriam.” Mas Jesus, injustamente ferido, respondeu mansamente: por isso se segue: Respondeu-lhe Jesus: Se falei mal, dá testemunho do mal; se, porém, bem, por que me bates?
+
+@trecho Teofilato
+Como se dissesse: Se tens, entre as coisas que agora foram proferidas por mim, algo a repreender, mostra que eu disse mal; mas, se não podes, por que te enfureces? Ou ainda assim. Se ensinei perversamente quando ensinava nas sinagogas, certifica o príncipe dos sacerdotes; mas, se ensinei retamente, de modo que também vós, ministros, vos admirásseis, por que me bates agora, a quem antes admiravas?
+
+@trecho Agostinho | tratado 113
+Que há mais verdadeiro, mais manso, mais justo que esta resposta? Aquele, com efeito, que recebeu a bofetada, acaso quereria que quem o feriu fosse consumido por fogo celeste, ou engolido pela terra que se fende, ou, tomado pelo demônio, se revolvesse, ou também punido com qualquer outra pena semelhante, ou até mais grave? Qual destas coisas não poderia ter ordenado, por poder, aquele por quem foi feito o mundo, se não preferisse ensinar-nos a paciência, pela qual é vencido o mundo? Aqui dirá alguém: Por que não fez o que ele mesmo preceituou? Ao que fere, a saber, não responder assim, mas dever oferecer a outra face. Que dizer de que respondeu também com mansidão; e não só ofereceu a outra face ao que ia de novo ferir, mas preparou todo o corpo para ser cravado no lenho? E daí antes demonstrou que aqueles seus preceitos de paciência devem ser cumpridos não por ostentação do corpo, mas por preparação do coração: pode, com efeito, acontecer que um homem ofereça visivelmente a outra face, irado. Quanto melhor, pois, é responder verdades, apaziguado, e estar preparado, com ânimo tranquilo, para suportar coisas mais graves?
+
+@trecho Crisóstomo | hom. 82
+Que seguia, pois, senão ou refutar, ou aceitar o que foi dito? Mas isto não se faz: o que se fazia, com efeito, não era juízo, mas sedição e tirania. Não achando, porém, o que fazer mais, mandam-no atado a Caifás: por isso se segue: E Anás o enviou atado ao pontífice Caifás.
+
+@trecho Teofilato
+Suspeitando que este, sendo mais astuto, pudesse excogitar algo contra Jesus digno de morte.
+
+@trecho Agostinho | tratado 113
+A este, porém, como diz Mateus, era conduzido desde o princípio, porque ele era o príncipe dos sacerdotes daquele ano. Deve-se entender, com efeito, que costumavam exercer o pontificado em anos alternados, e deve-se crer que, segundo a vontade de Caifás, foi feito isto: que levassem Jesus primeiro a Anás; ou também que as casas deles estavam situadas de modo que Anás não devia ser preterido pelos que passavam.
+
+@trecho Beda
+O que diz, porém, Atado, não se deve entender assim, que tenha sido atado só então; mas foi atado quando foi preso: assim, mandou-o atado a Caifás como lhe fora apresentado. Ou pôde acontecer que fosse solto por um tempo, para ser examinado, e depois de examinado fosse de novo atado, e assim fosse enviado a Caifás.
+
+@secao 8 | Vulgata Jo 18,25-27 | atual Jo 18,25-27 | Parma p. 436 (Evangelho), p. 440 (comentário)
+
+@evangelho
+Estava, porém, Simão Pedro de pé e aquecendo-se. Disseram-lhe, pois: Acaso também tu és dos seus discípulos? Negou ele e disse: Não sou. Diz-lhe um dos servos do pontífice, parente daquele a quem Pedro cortou a orelha: Não te vi eu no horto com ele? De novo, pois, negou Pedro: e logo o galo cantou.
+
+@trecho Agostinho | tratado 113
+Tendo dito o evangelista que Anás enviara Jesus atado a Caifás, voltou ao lugar da narração onde deixara Pedro, para explicar o que na casa de Anás acontecera da sua tríplice negação: por isso se diz: Estava, porém, Simão Pedro de pé, e aquecendo-se. Aqui recapitula o que já dissera antes.
+
+@trecho Crisóstomo | hom. 82
+Ou então, era detido por grande estupor quem era fervoroso, de modo que, levado Jesus, daí por diante não se movia. Mas isto acontece para que aprendas quão grande é a fraqueza da natureza, quando Deus abandona o homem. E, interrogado de novo, nega também: por isso se segue: Disseram-lhe, pois: Acaso também tu és dos seus discípulos? Negou ele, e disse: Não sou.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 3, cap. 6)
+Neste lugar achamos que Pedro negou pela segunda vez, não diante da porta, mas de pé junto ao fogo: o que não poderia acontecer se não tivesse voltado depois de ter saído para fora, como diz Mateus. Não, com efeito, já tinha saído, e fora o viu outra serva; mas, quando saía, viu-o; isto é, quando se levantava e saía, reparou nele e disse aos que ali estavam, isto é, aos que estavam juntos ao fogo dentro no átrio: E este estava com Jesus Nazareno. Aquele, porém, que saíra para fora, ouvindo isto, voltando, jurou, contradizendo-lhe eles: “Que não conheço o homem:” Mt 26. Depois, no que João aqui diz: Disseram: Acaso também tu és dos seus discípulos? o que entendemos ter sido dito a quem voltava e estava de pé, confirma-se também isto, que não só aquela outra serva, que recordam nesta segunda negação Mateus e Marcos, mas outro, que recorda Lucas, fez isso com Pedro: por isso João diz: Disseram-lhe, pois. João, porém, continuando sobre a terceira negação de Pedro, explica assim: Diz-lhe um dos servos do pontífice, parente daquele a quem Pedro cortou a orelha; Não te vi eu no horto com ele? O que Mateus e Marcos enunciam não em número singular, mas plural, os que estavam com Pedro, dizendo Lucas um só; João também um só e o mesmo parente daquele a quem Pedro cortou a orelha: é fácil entender ou que Mateus e Marcos usaram o plural pelo singular, por locução usual; ou que um, sobretudo como quem sabia, e que o vira, afirmava; os demais, porém, seguindo a sua fé, urgiam juntamente Pedro.
+
+@trecho Crisóstomo | mesma hom.
+Mas nem o horto lhe trouxe à memória as coisas que ali foram ditas, nem o muito amor que ali mostrou por muitas palavras: por isso se segue: De novo, pois, negou Pedro, e logo o galo cantou.
+
+@trecho Agostinho | mesmo tratado
+Eis cumprida a predição do médico, convencida a presunção do enfermo: não se fez, com efeito, o que este dissera, acima em 13: Darei a minha vida por ti; mas fez-se o que aquele predissera, Lc 22: “Três vezes me negarás.”
+
+@trecho Crisóstomo | hom. citada
+Os evangelistas, porém, escreveram concordemente a negação de Pedro, não acusando o discípulo, mas querendo ensinar-nos quão grande mal é não conceder tudo a Deus, mas confiar em si mesmo.
+
+@trecho Beda
+Misticamente, porém, pela primeira negação de Pedro designam-se aqueles que antes da paixão dele negaram que fosse Deus; pela segunda, porém, aqueles que depois da sua ressurreição ofenderam na divindade e na humanidade igualmente. Igualmente, pelo primeiro canto do galo designa-se a ressurreição da cabeça, pelo segundo aquela que será celebrada no fim, de todo o corpo. Pela primeira serva, porém, que forçou Pedro a negar, designa-se a cobiça; pela segunda, o deleite carnal: pelo servo ou pelos servos, os demônios, que persuadem a negar a Cristo.
