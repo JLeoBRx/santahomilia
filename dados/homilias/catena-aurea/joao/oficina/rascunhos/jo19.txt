@@ -3,7 +3,7 @@
 @original latim/jo19.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 6, 2026-12-31); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo19.json
-@parcial secoes 1-3
+@parcial secoes 1-5
 
 @secao 1 | Vulgata Jo 19,1-5 | atual Jo 19,1-5 | Parma p. 443 (Evangelho), p. 444 (comentário)
 
@@ -79,3 +79,97 @@ Diz, porém: Quem me entregou a ti, isto é, Judas, ou também a turba. Como, po
 
 @trecho Agostinho | como acima
 Lê as coisas anteriores, e acharás que já há muito ele procurava soltar Jesus. Desde então, pois, deve-se entender por causa disto, isto é, por esta causa, para que não tivesse pecado matando um inocente que lhe fora entregue.
+
+@secao 4 | Vulgata Jo 19,12-16 | atual Jo 19,12-16 | Parma p. 443 (Evangelho), p. 445–446 (comentário)
+
+@evangelho
+Mas os judeus clamavam, dizendo: Se soltas este, não és amigo de César. Todo o que se faz rei, contradiz a César. Pilatos, porém, ouvindo estas palavras, levou Jesus para fora, e sentou-se no tribunal, no lugar que se chama Litóstrato, em hebraico, porém, Gabbata. Era, porém, a parasceve da Páscoa, à hora quase sexta: e diz aos judeus: Eis o vosso rei. Eles, porém, clamavam: Tira-o, tira-o, crucifica-o. Diz-lhes Pilatos: Hei de crucificar o vosso rei? Responderam os pontífices: Não temos rei senão César. Então, pois, entregou-lho, para ser crucificado.
+
+@trecho Agostinho | tratado 116
+Os judeus julgaram incutir em Pilatos maior temor, aterrando-o com César, para que matasse Cristo, do que acima, onde disseram: Nós temos uma lei, e segundo a lei deve morrer, porque se fez Filho de Deus: por isso se diz: Mas os judeus clamavam, dizendo: Se soltas este, não és amigo de César: pois todo o que se faz rei, contradiz a César.
+
+@trecho Crisóstomo | hom. 83
+Mas donde tendes como demonstrar isto? Pela púrpura, pelo diadema, pelo carro, pelos soldados? Não andava sempre só com doze discípulos, passando por todas as coisas vis, e alimento, e veste, e habitação?
+
+@trecho Agostinho | tratado 116
+Pilatos, porém, não temeu a lei deles de modo a matar; mas temeu, antes, matar o Filho de Deus. Agora, porém, não pôde assim desprezar César, autor do seu poder, como a lei de uma gente estrangeira: por isso se acrescenta: Pilatos, porém, ouvindo estas palavras, levou Jesus para fora, e sentou-se no tribunal, no lugar que se chama Litóstrato, em hebraico, porém, Gabbata.
+
+@trecho Crisóstomo | hom. 83
+Saiu, em verdade, para examinar o caso: sentar-se no tribunal, com efeito, isto indicava.
+
+@trecho Glosa
+Pois, como o tribunal é o juízo, assim o trono ou sólio é dos reis, e a cátedra dos doutores.
+
+@trecho Beda
+Litóstrato, porém, diz-se o pavimento como que coberto de pedra; e era um lugar elevado.
+
+@ligacao
+Segue-se: Era, porém, a parasceve da Páscoa, à hora quase sexta.
+
+@trecho Alcuíno
+Parasceve, isto é, preparação: com este nome se chamava a sexta-feira, em que preparavam o necessário para o sábado, como se disse do maná, Ex 16: “No sexto dia recolhereis o dobro.” Porque, com efeito, no sexto dia o homem foi feito, e no sétimo Deus descansou; por isso no sexto dia padece pelo homem, no sábado repousa no sepulcro.
+
+@ligacao
+Era, porém, a hora quase sexta.
+
+@trecho Agostinho | tratado 117
+Que é, pois, o que Marcos diz no cap. 15: “Era a hora terceira quando o crucificaram,” senão que na hora terceira o Senhor foi crucificado pelas línguas dos judeus, na hora sexta pelas mãos dos soldados? Para que entendamos que a hora quinta já passara, e algo da sexta já começara, quando Pilatos se sentou no tribunal, a qual foi dita por João hora quase sexta; e quando era levado e crucificado, e junto à sua cruz se faziam as coisas que se narram feitas, completava-se a hora sexta inteira: e que a partir dessa hora até a nona, escurecido o sol, se fizeram trevas, atesta a autoridade de três evangelistas, Mateus, Marcos e Lucas. Mas porque os judeus se esforçaram por transferir de si para os romanos, isto é, Pilatos e os seus soldados, o crime de Cristo morto; por isso Marcos, omitida aquela hora em que Cristo foi crucificado pelos soldados, mencionando antes a hora terceira, a exprimiu: para que se ache que não só os soldados crucificaram Jesus, mas também os judeus, que na hora terceira clamaram para que fosse crucificado. Há também outra solução desta questão, a de que aqui não se tome a hora sexta do dia: porque João não diz: Era a hora do dia quase sexta; mas diz: Era a parasceve, à hora quase sexta. Parasceve, porém, em latim é preparação: “pois a nossa Páscoa (como diz o Apóstolo, 2Cor 5) foi imolada, Cristo:” se a preparação desta Páscoa computarmos a partir da hora nona da noite, quando parecem ter os príncipes dos sacerdotes pronunciado a imolação do Senhor, dizendo: É réu de morte, até a hora terceira do dia, em que Marcos evangelista atesta que Cristo foi crucificado, são seis horas, três noturnas e três diurnas.
+
+@trecho Teofilato
+Alguns resolvem, porém, que isto aconteceu por erro do escritor entre os gregos: pois certa letra grega de nome gama, cuja figura é assim γ, indica a hora terceira; certa figura, porém, que por eles se chama episemon, que é assim ϛ, indica a hora sexta. Por negligência, pois, dos escritores, a figura precedente pôde passar à seguinte.
+
+@trecho Crisóstomo | hom. 83
+Pilatos, pois, saindo como quem havia de examinar, nada examinando contudo, entrega-o, julgando que eles haviam de se comover: por isso se segue: E disse aos judeus: Eis o vosso rei.
+
+@trecho Teofilato
+Como se dissesse: Eis que espécie de homem confessais que tomaria o vosso império: humilde, de modo que nada semelhante possa tentar.
+
+@trecho Crisóstomo | mesma hom.
+E, sem dúvida, as coisas ditas eram suficientes para fazê-los cessar daí por diante da ira: mas receavam que, solto, de novo arraste a turba. O amor do principado, com efeito, é algo ardiloso, e capaz de perder a alma: por isso insistem mais: por isso se segue: Eles, porém, clamavam: Tira-o, tira-o. Procuram, com efeito, matá-lo com a morte mais ignominiosa: por isso acrescentam: Crucifica-o, temendo que, depois dele, haja alguma memória dele.
+
+@trecho Agostinho | tratado 116
+Pilatos, porém, procura ainda superar o terror que haviam incutido com César: por isso se acrescenta: Disse-lhes Pilatos: Hei de crucificar o vosso rei? querendo quebrá-los pela ignomínia deles mesmos, aos quais não pudera abrandar pela ignomínia de Cristo.
+
+@ligacao
+Segue-se: Responderam os pontífices: Não temos rei, senão César.
+
+@trecho Crisóstomo | como acima
+Querendo, submeteram-se a si mesmos ao suplício: por isso Deus também os entregou: porque, com efeito, concordemente negaram o reino de Deus, deixou-os cair no seu próprio juízo: rejeitando, com efeito, o reino de Cristo, chamavam sobre si mesmos o que é de César.
+
+@trecho Agostinho | tratado 116
+Mas Pilatos logo é vencido pelo temor: por isso se segue: Então, pois, entregou-lho, para ser crucificado. Pareceria, com efeito, ir abertamente contra César, se, aos que professam não ter rei senão César, quisesse impor outro rei, deixando impune aquele que, por causa destas ousadias, lhe entregaram para ser morto. Não foi dito, porém: Entregou-lho para que o crucificassem, mas para ser crucificado, a saber, por julgamento e poder do governador. Mas por isso o evangelista disse que foi entregue a eles, para mostrar que eles estavam envolvidos no crime, de que se esforçavam por ser alheios: Pilatos, com efeito, não faria isto, senão para cumprir o que via que eles desejavam.
+
+@secao 5 | Vulgata Jo 19,16-18 | atual Jo 19,16-18 | Parma p. 443 (Evangelho), p. 446–447 (comentário)
+
+@evangelho
+Receberam, porém, Jesus, e o levaram. E carregando para si a cruz, saiu para o lugar que se chama do Calvário, em hebraico, porém, Gólgota: onde o crucificaram, e com ele outros dois, de um lado e de outro, e Jesus no meio.
+
+@trecho Glosa
+Por mandato do governador, os soldados receberam Cristo para ser crucificado: por isso se diz: Receberam, porém, Jesus, e o levaram.
+
+@trecho Agostinho | tratado 116
+Isto pode, com efeito, referir-se já aos soldados ajudantes do governador: pois depois se diz mais evidentemente: Os soldados, pois, quando o crucificaram: embora o evangelista, mesmo que atribua tudo aos judeus, o faça com razão: eles mesmos, com efeito, fizeram tudo o que arrancaram que se fizesse.
+
+@trecho Crisóstomo | hom. 84
+Mas, como julgavam o madeiro profano e o evitavam, e nem sequer suportavam tocá-lo, impõem a cruz a Jesus como a condenado: por isso se segue: E carregando para si a cruz, saiu para o lugar que se chama do Calvário, em hebraico, porém, Gólgota: onde o crucificaram. Assim também em tipo se fez: Isaac, com efeito, levou a lenha; mas então a coisa chegou até o beneplácito do pai; agora, porém, nas realidades obteve efeito, pois era a verdade.
+
+@trecho Teofilato
+Mas de certo modo, como ali Isaac foi deixado ir e foi imolado o carneiro; assim também aqui a natureza divina permanece impassível; mas a humanidade, segundo a qual se diz carneiro, como filho do carneiro errante, Adão, aqui foi imolada. Mas como diz outro evangelista que obrigaram Simão a levar a cruz?
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 3, cap. 10)
+Achamos que ambas as coisas aconteceram: primeiro o que João diz, depois o que os outros três: donde se entende que ele mesmo levava a sua cruz, ao sair para o lugar mencionado.
+
+@trecho Agostinho | sobre João (tratado 117)
+Grande espetáculo; mas, se o contempla a impiedade, grande escárnio; se a piedade, grande mistério! A impiedade vê o rei levar, em vez da vara do reino, o lenho do seu suplício: a piedade vê o rei carregando o lenho para nele ser cravado, o qual havia de fixar também nas frontes dos reis: desprezível aos olhos dos ímpios, naquilo em que haviam de gloriar-se os corações dos santos: levando ao ombro a sua própria cruz, recomendava-a, e trazia o candelabro da lâmpada que havia de arder, que não devia ser posta debaixo do alqueire.
+
+@trecho Crisóstomo | hom. 84
+E, como os vencedores, também ele levava aos ombros o sinal da vitória. Alguns, porém, dizem que no lugar que se chamava Calvário, Adão morreu e foi sepultado; para que, no lugar onde a morte reinou, ali também Jesus erigisse o troféu.
+
+@trecho Jerônimo | sobre Mateus (cap. 27)
+Interpretação favorável e que afaga o ouvido do povo, mas não verdadeira. Fora da cidade, com efeito, e fora da porta, há lugares em que se cortam as cabeças dos condenados, e as Calvárias, como dos decapitados, tomaram o nome. Adão, porém, lemos que foi sepultado junto a Hebron e Arbe no volume de Jesus, filho de Nave.
+
+@trecho Crisóstomo | mesma hom.
+Crucificavam-no, porém, com ladrões: por isso se segue: E com ele outros dois, de um lado e de outro; e Jesus no meio: nisto cumprindo a profecia, de que “foi contado entre os iníquos:” Is 53. As coisas, com efeito, que faziam injuriando, conferiam-nas à verdade: queria, com efeito, o demônio obscurecer o que se fazia, mas não pôde: pregados, com efeito, três na cruz, os milagres que se faziam, a ninguém os atribuiu senão só a Jesus. Assim se tornaram vãs as artes do diabo. Nem só não prejudicou a sua glória; mas contribuiu não pouco: pois converter o ladrão na cruz, e introduzi-lo no paraíso, não foi menos do que fender as pedras.
+
+@trecho Agostinho
+Contudo, também a própria cruz, se atentares, foi tribunal: no meio, com efeito, posto o Juiz, um ladrão, que creu, foi libertado; o outro, que insultou, foi condenado: já significava o que fará dos vivos e dos mortos, pondo uns à direita, outros à esquerda.

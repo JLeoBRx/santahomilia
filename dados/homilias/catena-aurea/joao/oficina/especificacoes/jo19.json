@@ -120,6 +120,138 @@
    "latim": "Dicit autem, Qui tradidit me tibi, idest Judas, vel etiam turba. Cum ergo patens responsum Jesus ediderit, quod nisi ego memetipsum praeberem, et Pater concederet, non haberes potestatem in me; ex hoc potius ipsum absolvere Pilatus satagebat",
    "traducao": "Diz, porém: Quem me entregou a ti, isto é, Judas, ou também a turba. Como, pois, Jesus deu resposta patente, a saber, que, se eu mesmo não me oferecesse, e o Pai não o concedesse, não terias poder sobre mim; a partir disto, antes, Pilatos se esforçava por absolvê-lo",
    "nota": "«vel etiam» (meio de frase) → «ou também»; «quod» (completivo, depois de «responsum») → «a saber, que»; «ediderit» → «deu»."
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "latim": "Pilatus autem, cum audisset hos sermones, adduxit foras Jesum, et sedit pro tribunali in loco qui dicitur Lithostratos, hebraice autem Gabbatha.",
+   "traducao": "Pilatos, porém, ouvindo estas palavras, levou Jesus para fora, e sentou-se no tribunal, no lugar que se chama Litóstrato, em hebraico, porém, Gabbata.",
+   "nota": "«sermones» → «palavras»; «pro tribunali» → «no tribunal»; «Lithostratos» → «Litóstrato» e «Gabbatha» → «Gabbata» (sem precedente em portugues/)."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "latim": "Sed unde habetis hoc demonstrare? A purpura, a diademate, a curru, a militibus?",
+   "traducao": "Mas donde tendes como demonstrar isto? Pela púrpura, pelo diadema, pelo carro, pelos soldados?",
+   "nota": "Indicação «(hom. 85)» → «hom. 83» (D5, l457:2534:2198); «habetis demonstrare» → «tendes como demonstrar»; «curru» → «carro»."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "latim": "Pilatus autem eorum legem non timuit ut occideret; sed magis Filium Dei timuit, ne occideret.",
+   "traducao": "Pilatos, porém, não temeu a lei deles de modo a matar; mas temeu, antes, matar o Filho de Deus.",
+   "nota": "«non timuit ut occideret» lido como «não temeu a lei de modo a matar» (a lei dos judeus não o fez recuar); perguntado em G; «magis» → «antes»."
+  },
+  {
+   "bloco": "secao 4 trecho 5",
+   "latim": "Sicut enim tribunal est judicium, sic thronus vel solium regum, et cathedra doctorum.",
+   "traducao": "Pois, como o tribunal é o juízo, assim o trono ou sólio é dos reis, e a cátedra dos doutores.",
+   "nota": "Elipse do verbo no segundo membro («sic thronus ... est regum»): completei «é» e perguntei em G; «vel» no meio → «ou»; «Glossa» é o autor do trecho."
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "latim": "Quid est ergo quod Marcus dicit cap. 15: «Erat hora tertia quando crucifixerunt eum,» nisi quia hora tertia crucifixus est Dominus linguis Judaeorum, hora sexta manibus militum?",
+   "traducao": "Que é, pois, o que Marcos diz no cap. 15: “Era a hora terceira quando o crucificaram,” senão que na hora terceira o Senhor foi crucificado pelas línguas dos judeus, na hora sexta pelas mãos dos soldados?",
+   "nota": "Citação de Mc 15,25; a vírgula dentro da aspa fica; «nisi quia» → «senão que»."
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "latim": "ex qua hora usque ad nonam sole obscurato, tenebras factas, trium Evangelistarum, Matthaei, Marci et Lucae contestatur auctoritas.",
+   "traducao": "e que a partir dessa hora até a nona, escurecido o sol, se fizeram trevas, atesta a autoridade de três evangelistas, Mateus, Marcos e Lucas.",
+   "nota": "«sole obscurato» (ablativo absoluto) → «escurecido o sol»; «tenebras factas» (infinitiva dependente de «contestatur») → «se fizeram trevas»; «Evangelistarum» → «evangelistas» (minúscula)."
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "latim": "propterea Marcus ea hora qua Christus a militibus crucifixus est praetermissa, tertiam potius horam recordatus expressit",
+   "traducao": "por isso Marcos, omitida aquela hora em que Cristo foi crucificado pelos soldados, mencionando antes a hora terceira, a exprimiu",
+   "nota": "«praetermissa» (ablativo absoluto) → «omitida»; «recordatus» (depoente) → «mencionando»; «potius» → «antes»."
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "latim": "Est et alia hujus solutio quaestionis, ut non hic accipiatur hora sexta diei: quia neque Joannes ait: Erat hora diei quasi sexta; sed ait: Erat parasceve hora quasi sexta Parasceve autem latine praeparatio est",
+   "traducao": "Há também outra solução desta questão, a de que aqui não se tome a hora sexta do dia: porque João não diz: Era a hora do dia quase sexta; mas diz: Era a parasceve, à hora quase sexta. Parasceve, porém, em latim é preparação",
+   "nota": "Falta ponto entre «sexta» e «Parasceve»: pus ponto; «ut non ... accipiatur» → «a de que ... não se tome»; «quia neque Joannes ait» → «porque João não diz»."
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "latim": "«pascha enim nostrum (ut dicit ApoStolus, 2 Corinth. 5) immolatus est Christus:»",
+   "traducao": "“pois a nossa Páscoa (como diz o Apóstolo, 2Cor 5) foi imolada, Cristo:”",
+   "nota": "«ApoStolus» (S maiúsculo no meio) → «Apóstolo»; «2 Corinth. 5» → «2Cor 5» (o número do latim; a passagem é 1Cor 5,7: perguntado em G); parênteses do texto mantidos."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "Solvunt autem quidam, quod ex peccato scriptoris contigerit apud graecos: nam quaedam littera graeca nomine gamma cujus talis est figura γ, tertiam horam importat: quaedam autem figura, quae ab eis vocatur episemon, quae talis est ϛ, sextam horam Importat.",
+   "traducao": "Alguns resolvem, porém, que isto aconteceu por erro do escritor entre os gregos: pois certa letra grega de nome gama, cuja figura é assim γ, indica a hora terceira; certa figura, porém, que por eles se chama episemon, que é assim ϛ, indica a hora sexta.",
+   "nota": "«quidam» → «alguns»; «graecos» → «gregos» (minúscula); o grego (γ, ϛ) fica igual; «importat» → «indica» (com «Importat» de I maiúsculo no latim)."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "Ex negligentia ergo scriptorum, praecedens figura cedere potuit in sequentem.",
+   "traducao": "Por negligência, pois, dos escritores, a figura precedente pôde passar à seguinte.",
+   "nota": "«cedere in» → «passar a»; «praecedens» → «precedente»."
+  },
+  {
+   "bloco": "secao 4 trecho 11",
+   "latim": "Quasi dicat: Ecce qualem hominem fatemini quod imperium vestrum capesseret, humilis, ut nihil tale possit tentare.",
+   "traducao": "Como se dissesse: Eis que espécie de homem confessais que tomaria o vosso império: humilde, de modo que nada semelhante possa tentar.",
+   "nota": "«Quasi dicat» → «Como se dissesse»; a frase tem construção apertada, e li «qualem hominem» como objeto de «fatemini»; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 12",
+   "latim": "Amor etenim principatus versutum quid est, et animum sufficiens perdere: propterea magis insistunt: unde sequitur: Illi autem clamabant, Tolle, tolle.",
+   "traducao": "O amor do principado, com efeito, é algo ardiloso, e capaz de perder a alma: por isso insistem mais: por isso se segue: Eles, porém, clamavam: Tira-o, tira-o.",
+   "nota": "«animum ... perdere» → «perder a alma»; a vírgula antes de «Tolle» passa a dois-pontos; «principatus» → «principado»."
+  },
+  {
+   "bloco": "secao 4 trecho 14",
+   "latim": "Volentes scipsos submiserunt supplicio: propterea et Deus tradidit eos",
+   "traducao": "Querendo, submeteram-se a si mesmos ao suplício: por isso Deus também os entregou",
+   "nota": "«scipsos» → «seipsos» (D5, l458:1799:181); «Volentes» → «Querendo»."
+  },
+  {
+   "bloco": "secao 4 trecho 14",
+   "latim": "quia enim concorditer negaverunt regnum Dei, dimisit eos in suum judicium incidere: regnum enim Christi refutantes, id quod Caesaris est super seipsos vocabant.",
+   "traducao": "porque, com efeito, concordemente negaram o reino de Deus, deixou-os cair no seu próprio juízo: rejeitando, com efeito, o reino de Cristo, chamavam sobre si mesmos o que é de César.",
+   "nota": "«dimisit eos ... incidere» → «deixou-os cair»; «vocabant» → «chamavam» (o domínio de César); «Caesaris est» → «é de César»."
+  },
+  {
+   "bloco": "secao 5 trecho 2",
+   "latim": "Potest enim hoc jam referri ad milites apparitores praesidis: nam postea evidentius dicitur: Milites ergo cum crucifixissent eum",
+   "traducao": "Isto pode, com efeito, referir-se já aos soldados ajudantes do governador: pois depois se diz mais evidentemente: Os soldados, pois, quando o crucificaram",
+   "nota": "«apparitores» → «ajudantes» (sem precedente em portugues/); perguntado em G; citação de Jo 19,23."
+  },
+  {
+   "bloco": "secao 5 trecho 4",
+   "latim": "Sed quodammodo, ut illic Isaac dimissus est, et mactatus est aries; sic et hic divina natura manet impassibilis; sed humanitas, secundum quam aries dicitur, tamquam errantis arietis Adae filius, hic mactata est.",
+   "traducao": "Mas de certo modo, como ali Isaac foi deixado ir e foi imolado o carneiro; assim também aqui a natureza divina permanece impassível; mas a humanidade, segundo a qual se diz carneiro, como filho do carneiro errante, Adão, aqui foi imolada.",
+   "nota": "«errantis arietis Adae filius»: li «Adae» em aposição a «arietis»: «filho do carneiro errante, Adão»; perguntado em G; «mactatus» → «imolado»."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "Videt impietas regem pro virga regni lignum sui portare supplicii: videt pietas regem bajulantem lignum ad seipsum figendum, quod fixurus fuerat etiam in frontibus regum: spernendum oculis impiorum, in quo erant gloriatura corda sanctorum",
+   "traducao": "A impiedade vê o rei levar, em vez da vara do reino, o lenho do seu suplício: a piedade vê o rei carregando o lenho para nele ser cravado, o qual havia de fixar também nas frontes dos reis: desprezível aos olhos dos ímpios, naquilo em que haviam de gloriar-se os corações dos santos",
+   "nota": "«ad seipsum figendum» → «para nele ser cravado»; «fixurus fuerat» → «havia de fixar»; «erant gloriatura» → «haviam de gloriar-se»; «sanctorum» → «santos»."
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "latim": "Favorabilis interpretatio et mulcens aurem populi, nec tamen vera. Extra urbem enim et foris portam loca sunt in quibus truncantur capita damnatorum, et Calvariae, quasi decollatorum, sumpsere nomen.",
+   "traducao": "Interpretação favorável e que afaga o ouvido do povo, mas não verdadeira. Fora da cidade, com efeito, e fora da porta, há lugares em que se cortam as cabeças dos condenados, e as Calvárias, como dos decapitados, tomaram o nome.",
+   "nota": "Indicação «super Matth. (cap. 27)» → «sobre Mateus (cap. 27)»; «Calvariae» (plural, os lugares) → «as Calvárias»; «sumpsere» → «tomaram»."
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "latim": "Adam vero sepultum juxta Ebron et Arbeae in Jesu filii Navae volumine legimus.",
+   "traducao": "Adão, porém, lemos que foi sepultado junto a Hebron e Arbe no volume de Jesus, filho de Nave.",
+   "nota": "«Ebron» → «Hebron», «Arbeae» → «Arbe», «Jesu filii Navae» → «Jesus, filho de Nave» (o livro de Josué): sem precedente em portugues/; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 9",
+   "latim": "nisi soli Jesu. Ita inanes diaboli artes factae sunt.",
+   "traducao": "senão só a Jesus. Assim se tornaram vãs as artes do diabo.",
+   "nota": "«nulli ascripsit, nisi soli Jesu» → «a ninguém os atribuiu senão só a Jesus» (o «só» antes do artigo)."
+  },
+  {
+   "bloco": "secao 5 trecho 9",
+   "latim": "in hoc prophetiam implentes, quoniam «cum iniquis reputatus est:» Isai 53.",
+   "traducao": "nisto cumprindo a profecia, de que “foi contado entre os iníquos:” Is 53.",
+   "nota": "«quoniam» + citação → «de que»; «Isai 53» (sem ponto, como no latim) → «Is 53»."
   }
  ],
  "erros_de_parma": [
@@ -146,7 +278,25 @@
    "le": "83",
    "traducao": "Pilatos, abalado pelo temor",
    "nota": "indicação «hom. 85» → «hom. 83»."
+  },
+  {
+   "chave": "l457:2534:2198",
+   "bloco": null,
+   "parma": "85",
+   "le": "83",
+   "traducao": "Mas donde tendes como demonstrar isto",
+   "nota": "indicação «hom. 85» → «hom. 83»."
+  },
+  {
+   "chave": "l458:1799:181",
+   "bloco": "secao 4 trecho 14",
+   "parma": "scipsos",
+   "le": "seipsos",
+   "traducao": "submeteram-se a si mesmos",
+   "nota": "«scipsos» → «seipsos»."
   }
  ],
- "exames": {}
+ "exames": {
+  "secao 4 trecho 8: frases": "O trecho de Agostinho (tratado 117) tem três períodos longos no latim, com duas perguntas e várias orações ligadas por «ut», «quia» e dois-pontos; a tradução os divide em cinco frases: a pergunta («Que é, pois, o que Marcos diz ... soldados?»), o período final de «Para que entendamos ...», «Mas porque os judeus ...», «Há também outra solução ...» e «Parasceve, porém, em latim é preparação ...». O sentido e a ordem do latim não mudaram, e nada foi acrescentado."
+ }
 }
