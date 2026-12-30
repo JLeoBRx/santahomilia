@@ -3,7 +3,7 @@
 @original latim/jo08.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 4, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo08.json
-@parcial secoes 1-11
+@parcial secoes 1-12
 
 @secao 1 | Vulgata Jo 8,1-11 | atual Jo 8,1-11 | Parma p. 350 (Evangelho), p. 350–351 (comentário)
 
@@ -563,3 +563,80 @@ Não atentes à natureza, mas ao vício. Estes são de Deus, e não são de Deus
 
 @trecho Gregório | hom., como acima
 Interrogue-se, pois, cada um, se percebe as palavras de Deus com o ouvido do coração; e entenderá de onde é. Pois há alguns que nem se dignam perceber os preceitos de Deus com o ouvido do corpo; e há alguns que os percebem com o ouvido do corpo, mas não os abraçam com nenhum desejo da mente; e há alguns que recebem de bom grado as palavras de Deus, a ponto de se compungirem até nas lágrimas; mas depois do tempo das lágrimas voltam à iniquidade; estes, sem dúvida, não ouvem as Palavras de Deus, porque desprezam praticá-las em obra.
+
+@secao 12 | Vulgata Jo 8,48-51 | atual Jo 8,48-51 | Parma p. 350 (Evangelho), p. 362–363 (comentário)
+
+@evangelho
+Responderam, pois, os judeus, e disseram-lhe: Não dizemos nós bem que tu és samaritano, e tens demônio? Respondeu Jesus, e disse: Eu não tenho demônio, mas honro o meu Pai: e vós me desonrastes. Eu, porém, não busco a minha glória; há quem a busque e julgue. Em verdade, em verdade vos digo: se alguém guardar o meu discurso, não verá a morte para sempre.
+
+@trecho Crisóstomo | hom. 54
+Quando o Senhor dizia algo elevado, isto parecia loucura aos judeus, que eram muito insensíveis, como se colhe da resposta deles; diz-se, com efeito: Responderam, pois, os judeus, e disseram-lhe: Não dizemos nós bem, que tu és samaritano, e tens demônio?
+
+@trecho Orígenes | tomo 26
+Mas é digno perguntar como, negando os samaritanos os séculos futuros e não aceitando a duração da alma, ousaram chamar samaritano ao Salvador, que sobre a ressurreição e o juízo ensinou tantas e tais coisas? Mas talvez digam isto como que o censurando, porque ele não ensina o que eles mesmos sentem.
+
+@trecho Alcuíno
+Os samaritanos, com efeito, nação odiosa ao povo israelítico, possuíam a terra deles, tendo sido levadas ao cativeiro as dez tribos.
+
+@trecho Orígenes | mesmo tomo
+Convém também que alguns pensem dele que sentia como os samaritanos, de sorte que nada se reserva aos homens depois da morte, mas que, fingidamente, para agradar aos judeus, tratava da ressurreição e da vida eterna. Diziam, porém, que ele tinha demônio por causa dos seus discursos que transcendem a capacidade humana, nos quais afirmava que Deus era seu Pai, e que ele descera do céu, e outras coisas semelhantes; ou por causa da suspeita deles, porque muitos opinavam que ele expulsava os demônios por Belzebu, príncipe dos demônios.
+
+@trecho Teofilato
+Ou então, chamavam-no samaritano como se dissolvesse os ritos hebraicos, como o sábado; os samaritanos, com efeito, judaizavam de modo imperfeito. Pelo fato de revelar os pensamentos deles, suspeitavam que ele tinha demônio. Quando, porém, o chamaram samaritano, o evangelista não o diz em nenhum lugar: donde é manifesto que os evangelistas omitiram muitas coisas.
+
+@trecho Gregório | hom. 18 sobre os Evangelhos
+Eis que Deus, recebendo injúria, não responde com palavras contumeliosas: segue-se, com efeito: Respondeu Jesus, e disse: Eu não tenho demônio. Que nos é insinuado com isso? senão que, quando recebemos dos próximos injúrias por falsidade, calemos também os males verdadeiros deles, para que o ministério da justa repreensão não se converta em armas do furor.
+
+@trecho Crisóstomo | hom. 54
+E deve-se atentar em que, onde era preciso ensiná-los e subtrair-lhes a soberba, era áspero; onde, porém, era preciso suportar ser censurado, usava de muita mansidão; ensinando-nos quais coisas se hão de vindicar para Deus, e quais, porém, desprezar quanto a nós.
+
+@trecho Agostinho | tratado 43
+E para que o homem primeiro imite a paciência dele, para chegar ao poder. Mas, ainda que, amaldiçoado, não retribuísse as maldições, coube-lhe contudo negar. Duas coisas, porém, lhe tinham sido lançadas: És samaritano, e tens demônio. Não disse: Não sou samaritano: samaritano, com efeito, se interpreta guarda: ele sabia, porém, que era o nosso guarda; não lhe coube, com efeito, que fôssemos redimidos, e não lhe cabe que sejamos guardados. Enfim, ele mesmo é o samaritano que se aproximou do ferido e usou de misericórdia.
+
+@trecho Orígenes | tomo 26 sobre João
+De outro modo também o Senhor quis mais do que Paulo fazer-se tudo para todos, para alcançar a todos; e por isso não negou ser samaritano. Julgo, porém, que é só de Jesus a voz: Não tenho demônio etc., como também aquilo, abaixo em 14: Vem o príncipe deste mundo, e em mim não tem coisa alguma: porque também as coisas dos delitos que foram reputadas mínimas são adaptadas aos demônios.
+
+@trecho Agostinho | mesmo tratado
+Depois de tal injúria, disse só isto sobre a sua glória: Mas honro o meu Pai; como se dissesse: Para que não vos pareça que sou arrogante, tenho a quem honrar.
+
+@trecho Teofilato
+Honrou o Pai, porém, vingando-o, e não tolerando que homicidas e mentirosos se chamassem verazes filhos de Deus.
+
+@trecho Orígenes | no lugar citado
+Só Cristo, porém, venerou com toda a verdade o Pai: ninguém, com efeito, honrando alguma destas coisas que não são honradas por Deus, honra a Deus.
+
+@trecho Gregório | hom. 18 sobre os Evangelhos
+Mas, porque quem quer que usa de zelo de Deus é desonrado pelos homens perversos, o Senhor deu-nos em si mesmo o exemplo de paciência, ele que diz: E vós me desonrastes.
+
+@trecho Agostinho | tratado 43
+Como se dissesse: Eu faço o que devo, vós não fazeis o que deveis.
+
+@trecho Orígenes | como acima
+Isto, porém, não foi dito só a eles, mas também a todos os que agem injustamente e infligem injúria a Cristo, que é a justiça; e aos que infligem afronta à sabedoria, porque Cristo é a sabedoria, e semelhantemente acerca de outras coisas deste gênero.
+
+@trecho Gregório | mesma hom.
+Mas o que devemos fazer contra as injúrias, ele nos adverte com o seu exemplo, quando acrescenta: Eu, porém, não busco a minha glória: há quem a busque e julgue.
+
+@trecho Crisóstomo | hom. 4
+Como se dissesse: Pela honra que tenho para com o Pai, disse-vos estas coisas, e por isso me desonrais; mas não tenho nenhum cuidado desta injúria: a ele, com efeito, deveis as penas, por causa de quem ouço isto.
+
+@trecho Orígenes | tomo 26 sobre João
+Deus procura, porém, a glória de Cristo em qualquer dos que o recebem, a qual certamente encontraria nos que operam segundo as causas ínsitas da virtude. Quando, porém, não encontrar, pune aqueles em quem não encontrou a glória do seu Filho: por isso diz: Há quem a busque, e julgue.
+
+@trecho Agostinho | tratado 43
+A quem, porém, quer que se entenda senão o Pai? Como, então, diz em outro lugar, acima em 5: O Pai não julga ninguém, mas deu todo o juízo ao Filho? Mas vede que juízo às vezes se toma por condenação: aqui, porém, está posto segundo discernimento; como se dissesse: Há o Pai que discerne a minha glória da vossa: vós, com efeito, vos gloriais segundo este século, eu não segundo este século. Discerne também a glória do seu Filho da glória de todos os homens: não, com efeito, porque se fez homem, já deve ser comparado a nós. Nós homens com pecado, ele sem pecado, e isto segundo a própria forma de servo: pois aquilo, quem o diria dignamente: No princípio era o Verbo?
+
+@trecho Agostinho | no lugar citado
+Ou de outro modo. Se foi dito com verdade pelo Salvador, abaixo em 17: Todas as minhas coisas são tuas, é manifesto que também o próprio juízo do Filho é do Pai.
+
+@trecho Gregório | hom. 18 sobre os Evangelhos
+Quando, porém, cresce a perversidade dos maus, a pregação não só não deve ser quebrada, mas até aumentada: por isso o Senhor, depois que foi dito ter demônio, concedeu mais largamente os benefícios da sua pregação, dizendo: Em verdade, em verdade vos digo: se alguém guardar o meu discurso, não verá a morte para sempre.
+
+@trecho Agostinho | tratado 43
+Verá foi dito em lugar de Experimentará. Quando, pois, ia morrer, falando, que quer dizer o que diz: Quem guardar o meu discurso, não verá a morte para sempre? senão que via outra morte, da qual viera libertar-nos, a morte eterna, a morte da condenação com o diabo e os seus anjos: esta é a verdadeira morte, pois aquela é migração.
+
+@trecho Orígenes | tomo 26
+Assim, pois, deve-se entender: Se alguém guardar o meu discurso, não verá a morte para sempre: como se dissesse: Se alguém guardar a minha luz, não verá as trevas. O que, porém, diz: Para sempre, deve ser tomado em comum, de modo que seja este o entendimento: Se alguém guardar o meu discurso para sempre, não verá a morte para sempre: porque alguém não vê a morte enquanto guarda a palavra de Jesus. Quando, porém, alguém, entorpecido na observância do discurso, e tornado negligente quanto à sua própria guarda, deixa de guardá-lo, logo vê a morte, não junto de outro senão junto de si mesmo. Assim, pois, instruídos pelo Salvador, podemos responder ao profeta que pergunta, Sl 88: “Quem é o homem que viverá, e não verá a morte?” Aquele que guarda a palavra de Cristo.
+
+@trecho Crisóstomo | hom. 54
+Diz, porém, guardar não só pela fé, mas também por vida pura. Ao mesmo tempo, porém, insinua também ocultamente que nada lhe podem fazer. Se, com efeito, quem guardar o seu discurso não morrerá para sempre, muito mais ele mesmo não pode morrer.

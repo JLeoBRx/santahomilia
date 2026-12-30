@@ -570,6 +570,120 @@
    "latim": "sed post lacrymarum tempus ad iniquitatem redunt; hi profecto Verba Dei non audiunt",
    "traducao": "mas depois do tempo das lágrimas voltam à iniquidade; estes, sem dúvida, não ouvem as Palavras de Deus",
    "nota": "«redunt;» → «redeunt» (tabela D5, l374:728:2398): «voltam»; «Verba» com maiúscula no latim: «Palavras» (como Parma)."
+  },
+  {
+   "bloco": "secao 12 trecho 1",
+   "latim": "hoc apud Judaeos, qui valde insensibiles erant, insania vibebatur",
+   "traducao": "isto parecia loucura aos judeus, que eram muito insensíveis",
+   "nota": "«vibebatur» → «videbatur» (tabela D5, l374:885:2684): «parecia»; «apud Judaeos» → «aos judeus»."
+  },
+  {
+   "bloco": "secao 12 trecho 4",
+   "latim": "Convenit quoque quod aliqui de eo arbitrentur quod secundum Samaritanos sentiret",
+   "traducao": "Convém também que alguns pensem dele que sentia como os samaritanos",
+   "nota": "«Convenit» impessoal → «Convém» (lição: impessoal); Arquivo, Vivès e Tesseract trazem «Convenit quoque quod aliqui»; alternativa: «Concorda»."
+  },
+  {
+   "bloco": "secao 12 trecho 4",
+   "latim": "ut nihil post obitum reservetur hominibus, sed ficte ad placendum Judaeis, de resurrectione et aeterna vita tractaret",
+   "traducao": "de sorte que nada se reserva aos homens depois da morte, mas que, fingidamente, para agradar aos judeus, tratava da ressurreição e da vida eterna",
+   "nota": "«reservetur» (presente) e «tractaret» (imperfeito) na mesma consecutiva: mantive os tempos do latim («se reserva ... tratava»); perguntado em G."
+  },
+  {
+   "bloco": "secao 12 trecho 6",
+   "latim": "ne ministerium justae corruptionis in arma vertatur furoris",
+   "traducao": "para que o ministério da justa repreensão não se converta em armas do furor",
+   "nota": "«corruptionis» → «correptionis» (tabela D5, l374:2486:1030): «repreensão» (alternativa: «correção»)."
+  },
+  {
+   "bloco": "secao 12 trecho 7",
+   "latim": "ubi vero exprobratum eum oportebat sufferre, multa mansuetudine utebatur",
+   "traducao": "onde, porém, era preciso suportar ser censurado, usava de muita mansidão",
+   "nota": "«exprobratum» (supino/particípio) → «ser censurado»; «oportebat» impessoal → «era preciso»; «mansuetudine» → «mansidão» (lição)."
+  },
+  {
+   "bloco": "secao 12 trecho 7",
+   "latim": "erudiens nos, quae quidem ad Deum vindicare, quae vero ad nos despicere",
+   "traducao": "ensinando-nos quais coisas se hão de vindicar para Deus, e quais, porém, desprezar quanto a nós",
+   "nota": "Interrogativas indiretas sem verbo: «quae ... vindicare, quae ... despicere» → «quais coisas se hão de vindicar ... quais ... desprezar»; alternativa: «o que cabe a Deus vindicar, e o que desprezar quanto a nós»."
+  },
+  {
+   "bloco": "secao 12 trecho 8",
+   "latim": "non enim pertinuit ad eum ut redimeremur et non pertinet ut servemur",
+   "traducao": "não lhe coube, com efeito, que fôssemos redimidos, e não lhe cabe que sejamos guardados",
+   "nota": "Traduzi à letra, com as duas negações («non ... et non»); o sentido parece pedir «nonne» (Agostinho); perguntado em G. «servemur» → «guardados» (liga-se a «custodem»)."
+  },
+  {
+   "bloco": "secao 12 trecho 9",
+   "latim": "Estimo autem solius Jesus fore vocem, Ego daemonium non habeo etc",
+   "traducao": "Julgo, porém, que é só de Jesus a voz: Não tenho demônio etc",
+   "nota": "«Jesus» → «Jesu» (tabela D5, l374:1662:2225): «de Jesus»; «solius» → «só» antes do complemento."
+  },
+  {
+   "bloco": "secao 12 trecho 9",
+   "latim": "quia etiam quae delictorum reputata sunt minima, daemonibus adaptantur",
+   "traducao": "porque também as coisas dos delitos que foram reputadas mínimas são adaptadas aos demônios",
+   "nota": "«quae delictorum» → «as coisas dos delitos que»; «adaptantur» → «são adaptadas»."
+  },
+  {
+   "bloco": "secao 12 trecho 13",
+   "latim": "Sed quia quisquis Dei zelo utitur, a pravis hominibus dehonestatur, in semetipso nobis Dominus patientiae praebuit exemplum, qui ait. Et vos inhonorastis me.",
+   "traducao": "Mas, porque quem quer que usa de zelo de Deus é desonrado pelos homens perversos, o Senhor deu-nos em si mesmo o exemplo de paciência, ele que diz: E vós me desonrastes.",
+   "nota": "O ponto depois de «ait» antes de maiúscula/fala → dois-pontos (lição: ponto antes de fala); perguntado em G."
+  },
+  {
+   "bloco": "secao 12 trecho 17",
+   "latim": "illi enim noxas debetis propter quem haec audio",
+   "traducao": "a ele, com efeito, deveis as penas, por causa de quem ouço isto",
+   "nota": "«noxas» → «as penas»; «propter quem» → «por causa de quem»."
+  },
+  {
+   "bloco": "secao 12 trecho 18",
+   "latim": "quam quidem reperiret in operantibus secundum insitas virtutis causas",
+   "traducao": "a qual certamente encontraria nos que operam segundo as causas ínsitas da virtude",
+   "nota": "Relativa com subjuntivo «reperiret» → «encontraria»; «insitas» → «ínsitas»."
+  },
+  {
+   "bloco": "secao 12 trecho 19",
+   "latim": "Quem autem vult intelligi nisi Patrem?",
+   "traducao": "A quem, porém, quer que se entenda senão o Pai?",
+   "nota": "«Quem ... intelligi» → «a quem quer que se entenda» (objeto da passiva)."
+  },
+  {
+   "bloco": "secao 12 trecho 19",
+   "latim": "nam illud quis digne loquatur: In principio erat Verbum?",
+   "traducao": "pois aquilo, quem o diria dignamente: No princípio era o Verbo?",
+   "nota": "«quis ... loquatur» (subjuntivo deliberativo) → «quem o diria»."
+  },
+  {
+   "bloco": "secao 12 trecho 22",
+   "latim": "ipsa est vera mors, nam ista migratio est.",
+   "traducao": "esta é a verdadeira morte, pois aquela é migração.",
+   "nota": "«ipsa ... ista» → «esta ... aquela» (a morte eterna / a corporal)."
+  },
+  {
+   "bloco": "secao 12 trecho 23",
+   "latim": "Quod autem dicit, In aeternum, communiter est sumendum, ut sit talis intellectus",
+   "traducao": "O que, porém, diz: Para sempre, deve ser tomado em comum, de modo que seja este o entendimento",
+   "nota": "Gerundivo «sumendum est» → «deve ser tomado»; «communiter» → «em comum»; alternativa: «em geral»."
+  },
+  {
+   "bloco": "secao 12 trecho 23",
+   "latim": "quia eousque non videt aliquis mortem, quousque Jesus verbum custodit",
+   "traducao": "porque alguém não vê a morte enquanto guarda a palavra de Jesus",
+   "nota": "«Jesus» → «Jesu» (tabela D5, l375:909:3154): «a palavra de Jesus»; «eousque ... quousque» → «enquanto»."
+  },
+  {
+   "bloco": "secao 12 trecho 23",
+   "latim": "Prophetae quaerenti, Psal. 88: «Quis est homo qui vivet, et non videbit mortem?»",
+   "traducao": "ao profeta que pergunta, Sl 88: “Quem é o homem que viverá, e não verá a morte?”",
+   "nota": "«Psal. 88» → «Sl 88» (texto de Sl 88,49); «Prophetae» → «profeta» (minúscula)."
+  },
+  {
+   "bloco": "secao 12 trecho 24",
+   "latim": "Servaverit autem dicit non solum fide, sed etiam per vitam puram.",
+   "traducao": "Diz, porém, guardar não só pela fé, mas também por vida pura.",
+   "nota": "«Servaverit» (palavra do Evangelho) como infinitivo: «guardar»."
   }
  ],
  "erros_de_parma": [
@@ -692,6 +806,38 @@
    "le": "redeunt",
    "traducao": "voltam à iniquidade",
    "nota": "«redunt;» → «redeunt»."
+  },
+  {
+   "chave": "l374:885:2684",
+   "bloco": "secao 12 trecho 1",
+   "parma": "vibebatur,",
+   "le": "videbatur",
+   "traducao": "isto parecia loucura aos judeus",
+   "nota": "«vibebatur,» → «videbatur»."
+  },
+  {
+   "chave": "l374:2486:1030",
+   "bloco": "secao 12 trecho 6",
+   "parma": "corruptionis",
+   "le": "correptionis",
+   "traducao": "justa repreensão",
+   "nota": "«corruptionis» → «correptionis»."
+  },
+  {
+   "chave": "l374:1662:2225",
+   "bloco": "secao 12 trecho 9",
+   "parma": "Jesus",
+   "le": "Jesu",
+   "traducao": "é só de Jesus a voz",
+   "nota": "«Jesus» → «Jesu»."
+  },
+  {
+   "chave": "l375:909:3154",
+   "bloco": "secao 12 trecho 23",
+   "parma": "Jesus",
+   "le": "Jesu",
+   "traducao": "a palavra de Jesus",
+   "nota": "«Jesus» → «Jesu»."
   }
  ],
  "exames": {
