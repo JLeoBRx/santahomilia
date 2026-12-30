@@ -7028,3 +7028,16 @@ Leituras pelo sentido: ver a parte G.
 - Só escrevi em `oficina/` (rascunhos/jo18.txt, especificacoes/jo18.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
 - Commits parciais enviados antes da entrega: d4b9071 (seções 1-3), 35ebbae (seções 1-8).
 Entregue para revisão.
+
+## Fecho do lote jo08, jo11, jo13 e jo18 (tarefa 2-03, ciclo 5)
+
+| Capítulo | Commit de entrega | Parciais | Blocos | Dúvidas | Erros de Parma |
+|---|---|---|---|---|---|
+| jo08 | `99e97df` | `3c22a90` (seções 1-4), `00fbdd9` (seções 1-7), `5d04d37` (seções 1-9), `4846f38` (seções 1-11), `ce73625` (seções 1-12), `44ea4e9` (seções 1-13) | 243 | 151 | 22 |
+| jo11 | `76df132` | `8e4491f` (seções 1-3), `adae177` (seções 1-5), `a19a937` (seções 1-6), `d6c50dd` (seções 1-7) | 170 | 145 | 13 |
+| jo13 | `a029ac0` | `30ee745` (seções 1-2), `1a78446` (seções 1-3), `785be71` (seções 1-4), `2da166b` (seções 1-5) | 139 | 132 | 12 |
+| jo18 | `2c8a44c` | `d4b9071` (seções 1-3), `35ebbae` (seções 1-8) | 141 | 76 | 7 |
+
+Verificação final nos quatro capítulos: `medir-rascunho` com 0 erros (jo18 com 3 avisos, seção 2 trecho 9 e seção 5 trecho 4 de «fórmula», e seção 3 trecho 6 de «frases»; jo13 com 1 aviso de «fórmula», seção 6 trecho 4; jo11 com 3 avisos; todos com exame na especificação); `verificar-espec` e `verificar-diario` em 0; testes com 925 aprovados e 0 falhas.
+
+Limitações do lote: as referências bíblicas não foram conferidas contra um texto bíblico (por exemplo, «Isai. 43» no jo18 seção 6 corresponde a Is 45,19, e o número do latim foi mantido); as testemunhas de `fontes/` (Arquivo, Vivès e Tesseract) foram comparadas só por texto, sem as imagens, e cada pergunta de G diz «não conferi na imagem»; o Oxford, as traduções modernas e o Corpus Thomisticum não foram consultados. Muitas linhas do log não têm busca própria nas testemunhas: só as frases suspeitas foram pesquisadas, e o que cada busca achou está nas perguntas G e na parte E de cada capítulo. Os termos sem precedente em `portugues/` (por exemplo «toalha», «bacia», «lavacro», «estoicos», «anagogia», «alapa/bofetada», «inaltercável», «Josefo») estão marcados na parte E de cada capítulo.
