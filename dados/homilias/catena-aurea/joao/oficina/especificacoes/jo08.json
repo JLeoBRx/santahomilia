@@ -144,6 +144,114 @@
    "latim": "tunc autem quasi gazophylacium aperiri coepit, quando suis caelestia reseravit: unde etiam gazohylacium templo inhaerebat",
    "traducao": "começou então a abrir-se como um gazofilácio, quando revelou aos seus as coisas celestes: por isso também o gazofilácio estava ligado ao templo",
    "nota": "«gazohylacium» → «gazophylacium» (tabela D5, l366:2325:2227); «unde etiam» → «por isso também»."
+  },
+  {
+   "bloco": "secao 5 trecho 2",
+   "latim": "quoniam nihil interponi et quaedam vel multa potuerunt",
+   "traducao": "porque pôde nada interpor-se, e puderam também algumas coisas ou muitas",
+   "nota": "«potuerunt» tem como sujeito comum «nihil interponi» e «quaedam vel multa»; traduzi à letra, repetindo «pôde ... puderam»; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 5",
+   "latim": "Sed nota, quod peccato in singulari numero utitur, sed vestro in plurali",
+   "traducao": "Mas nota que usa pecado no singular, mas vosso no plural",
+   "nota": "«quod» depois de «nota» → «que»; palavras nomeadas como palavras (sem aspas); «vestro in plurali» → «vosso no plural» (o possuidor é plural); perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "latim": "«non enim mortui laudabunt te, Domine;» Psal. 113.",
+   "traducao": "“os mortos não te louvarão, Senhor;” Sl 113.",
+   "nota": "As aspas «» → “ ”; o ponto e vírgula dentro da citação fica como no latim; a ordem das palavras segue o português; Sl 113 (113,25 na Vulgata; não conferido)."
+  },
+  {
+   "bloco": "secao 5 trecho 11",
+   "latim": "Multa enim aut ex apocryphis ipsos contingebat videre prae multis.",
+   "traducao": "Muitas coisas, com efeito, ou dos apócrifos, acontecia-lhes ver mais do que a muitos.",
+   "nota": "«aut ex apocryphis» sem o segundo membro do «aut»: traduzi à letra; o Vivès traz a mesma forma; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 16",
+   "latim": "infra 15, Vos non estis de hoc mundo, omnia corpora sunt caelitus obtinentes?",
+   "traducao": "abaixo em 15: Vós não sois deste mundo, obtiveram todos os corpos do céu?",
+   "nota": "«infra 15» → «abaixo em 15» (Jo 15,19; confere); «omnia corpora sunt caelitus obtinentes» → «obtiveram todos os corpos do céu» (perífrase passiva: perguntado em G)."
+  },
+  {
+   "bloco": "secao 5 trecho 18",
+   "latim": "Tota ergo infelicitas Judaeorum ipsa erat, non peccatum habere, sed in peccatis mori",
+   "traducao": "Toda a infelicidade dos judeus era, pois, essa mesma: não ter pecado, mas morrer nos pecados",
+   "nota": "Os infinitivos são o predicado (a infelicidade ... era não ter pecado, mas morrer); alternativa: «não consistia em ter pecado, mas em morrer»; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 19",
+   "latim": "non solum quia non credit, sed etiam quia priora peccata habens, hinc.",
+   "traducao": "não só porque não crê, mas também porque, tendo os pecados anteriores, daqui.",
+   "nota": "A frase termina em «hinc.» sem verbo; as três testemunhas trazem «hinc rec...»; não acrescentei nada; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 20",
+   "latim": "quia sic etiam et Deus Moysi dixerat Exod. 3: «Ego sum qui sum.»",
+   "traducao": "porque assim também Deus dissera a Moisés, Ex 3: “Eu sou o que sou.”",
+   "nota": "Ex 3 (3,14; confere); «dixerat» (mais-que-perfeito) → «dissera»."
+  },
+  {
+   "bloco": "secao 5 trecho 20",
+   "latim": "Nisi? credideritis; non dixit, Nisi ceperitis: quis enim hoc capiat?",
+   "traducao": "Se não? crerdes; não disse: Se não apreenderdes: quem, com efeito, o apreenderia?",
+   "nota": "O «?» depois de «Nisi» é de Parma (nenhuma testemunha achada); mantido; «capiat» → «apreenderia» (alternativa: «compreenderia»); perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 21",
+   "latim": "si scrutatus fueris ceteros intellectus Christi",
+   "traducao": "se examinares as demais noções de Cristo",
+   "nota": "«intellectus» (plural) → «noções» (alternativa: «entendimentos»); perguntado em G."
+  },
+  {
+   "bloco": "secao 6 trecho 1",
+   "latim": "Non enim cum dixisti, Nisi? credideritis quia ego sum, addidisti quis esses.",
+   "traducao": "Não acrescentaste, com efeito, quando disseste: Se não? crerdes que eu sou, quem eras.",
+   "nota": "Agostinho fala a Cristo em segunda pessoa («dixisti», «addidisti»): «disseste ... acrescentaste»; o «?» depois de «Nisi» é de Parma e fica; perguntado em G (seção 5)."
+  },
+  {
+   "bloco": "secao 6 trecho 1",
+   "latim": "Pater tamen et Filius ei Spiritus sanctus sunt unus Deus",
+   "traducao": "contudo o Pai e o Filho e o Espírito Santo são um só Deus",
+   "nota": "«ei» → «et» (tabela D5, l368:1581:481): «e o Espírito Santo»."
+  },
+  {
+   "bloco": "secao 6 trecho 2",
+   "latim": "si quia legatur.: ut iste sit sensus",
+   "traducao": "se se ler porque.: de modo que este seja o sentido",
+   "nota": "O «.:» de Parma (o Vivès traz «legatur» com chamada de nota antes dos dois-pontos) fica; «quia» nomeado como palavra → «porque»; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 evangelho",
+   "latim": "quia quae. placita sunt ei facio semper.",
+   "traducao": "porque faço sempre as coisas que lhe agradam.",
+   "nota": "O ponto depois de «quae» é de Parma (não achado em nenhuma testemunha); traduzi sem ele; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 1",
+   "latim": "Cum dixisset Dominus, Verax» est qui misit me",
+   "traducao": "Tendo dito o Senhor: É verdadeiro” aquele que me enviou",
+   "nota": "Só a aspa de fecho «»» depois de «Verax»; a tradução traz só a de fecho no mesmo lugar; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 1",
+   "latim": "Recolite illud Exod. 3: Ego sum qui sum;» et cognoscetis",
+   "traducao": "Lembrai aquilo de Ex 3: Eu sou o que sou;” e conhecereis",
+   "nota": "Só a aspa de fecho «»» depois de «sum;»: mantida; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "si enim Deo oontrarius essem, non tantam iram movissem contra eos qui me non audierunt.",
+   "traducao": "se eu, com efeito, fosse contrário a Deus, não teria movido tamanha ira contra os que não me ouviram.",
+   "nota": "«oontrarius» → «contrarius» (tabela D5, l369:798:1966): «contrário»; «essem ... movissem» (irreal) → «fosse ... teria movido»."
+  },
+  {
+   "bloco": "secao 7 trecho 5",
+   "latim": "non enim quo misit Filium, non ibi erat Pater, qui dixit Hier. 33: «Caelum et terram ego impleo»",
+   "traducao": "pois não é que onde enviou o Filho, ali não estivesse o Pai, que disse em Jr 33: “Eu encho o céu e a terra”",
+   "nota": "Jr 33 (a frase é de Jr 23,24); o número do latim fica; falta o ponto final depois do fecho das aspas; perguntado em G."
   }
  ],
  "erros_de_parma": [
@@ -186,6 +294,22 @@
    "le": "gazophylacium",
    "traducao": "por isso também o gazofilácio estava ligado ao templo",
    "nota": "«gazohylacium» → «gazophylacium»."
+  },
+  {
+   "chave": "l368:1581:481",
+   "bloco": "secao 6 trecho 1",
+   "parma": "ei",
+   "le": "et",
+   "traducao": "contudo o Pai e o Filho e o Espírito Santo são um só Deus",
+   "nota": "«ei» → «et»."
+  },
+  {
+   "chave": "l369:798:1966",
+   "bloco": "secao 7 trecho 2",
+   "parma": "oontrarius",
+   "le": "contrarius",
+   "traducao": "fosse contrário a Deus",
+   "nota": "«oontrarius» → «contrarius»."
   }
  ],
  "exames": {

@@ -3,7 +3,7 @@
 @original latim/jo08.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 4, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo08.json
-@parcial secoes 1-4
+@parcial secoes 1-7
 
 @secao 1 | Vulgata Jo 8,1-11 | atual Jo 8,1-11 | Parma p. 350 (Evangelho), p. 350–351 (comentário)
 
@@ -186,3 +186,129 @@ Em toda parte, porém, se acrescenta: Estas palavras falou Jesus em tal lugar; s
 
 @trecho Beda
 Ou de outro modo. Cristo fala no gazofilácio porque proferia aos judeus os seus discursos em parábolas; começou então a abrir-se como um gazofilácio, quando revelou aos seus as coisas celestes: por isso também o gazofilácio estava ligado ao templo: porque o que a lei e os profetas haviam predito figuradamente pertencia ao Senhor.
+
+@secao 5 | Vulgata Jo 8,21-24 | atual Jo 8,21-24 | Parma p. 350 (Evangelho), p. 354–356 (comentário)
+
+@evangelho
+Disse-lhes, pois, de novo Jesus: Eu vou, e me buscareis, e morrereis no vosso pecado. Para onde eu vou, vós não podeis vir. Diziam, pois, os judeus: Acaso matará a si mesmo, porque diz: Para onde eu vou, vós não podeis vir? E dizia-lhes: Vós sois de baixo, eu sou de cima: vós sois deste mundo, eu não sou deste mundo. Disse-vos, pois, que morrereis nos vossos pecados. Se, com efeito, não crerdes que eu sou, morrereis no vosso pecado.
+
+@trecho Agostinho | tratado 38
+Porque se disse acima que ninguém o prendeu, porque ainda não viera a sua hora, falou agora aos judeus da sua própria paixão, que estava posta não na necessidade dele, mas no poder; por isso se diz: Disse-lhes, pois, de novo Jesus: Eu vou. Para Cristo Senhor, com efeito, a morte foi uma partida para o lugar donde viera e donde se afastara.
+
+@trecho Beda
+Esta conexão das palavras parece, porém, tal que estas coisas puderam ser feitas num só tempo e também num só lugar, ou certamente em outro tempo e em outro lugar: porque pôde nada interpor-se, e puderam também algumas coisas ou muitas.
+
+@trecho Orígenes | tomo 19 sobre João
+Mas objetará alguém assim: Se dizia estas coisas aos que permaneciam na incredulidade, como lhes diz: E me buscareis? Buscar Jesus, com efeito, é buscar a verdade e a sabedoria. Mas dirás que também dos perseguidores se diz às vezes que buscavam prendê-lo. Há, com efeito, diferenças entre os que buscam Jesus: nem todos o buscam pela sua salvação e utilidade. Por isso só os que o buscam retamente acham a paz. Diz-se, porém, que buscam retamente os que buscam o Verbo que está no princípio junto de Deus, para que ele os conduza ao Pai.
+
+@trecho Agostinho | mesmo tratado
+Buscar-me-eis, pois, diz, não com piedoso desejo, mas com ódio: pois a ele, depois que se afastou dos olhos dos homens, procuraram tanto os que o odiavam como os que o amavam: aqueles para perseguir, estes para tê-lo. E para que não penseis que me buscareis bem, morrereis no vosso pecado. Buscar mal a Cristo é isto: morrer no seu pecado; odiar aquele por quem só poderia haver salvação é isto. Disse a sentença sabendo de antemão que morreriam nos seus pecados.
+
+@trecho Beda
+Mas nota que usa pecado no singular, mas vosso no plural, para mostrar o mesmo crime de todos.
+
+@trecho Orígenes | tomo 19 sobre João
+Pergunto, porém, por causa do que se diz abaixo, que, enquanto ele mesmo falava, muitos creram nele; acaso diz a todos os presentes: Morrereis no vosso pecado? Mas dizia àqueles que sabia que não haviam de crer, e por isso haviam de morrer nos seus pecados, não podendo seguir depois dele: pois se segue: Para onde eu vou, vós não podeis vir, a saber, onde estão a verdade e a sabedoria: isto é, com efeito, onde está Jesus. Não podem, diz, porque não querem: se, com efeito, tivessem querido e não tivessem podido, não se lhes diria razoavelmente: Morrereis no vosso pecado.
+
+@trecho Agostinho | tratado 38
+Isto, porém, diz também aos discípulos em outro lugar; contudo não lhes disse: Morrereis no vosso pecado, mas: Para onde eu vou, não podeis vir agora. Não tirou a esperança, mas predisse o adiamento.
+
+@trecho Orígenes | tomo 18 sobre João
+A presente palavra, porém, ameaça a partida de Cristo; mas enquanto salvamos as sementes da verdade inseridas na nossa alma, de modo nenhum se afasta de nós o Verbo de Deus: se, porém, formos corrompidos pela queda na malícia, então nos é dito: Eu vou: e, quando o buscarmos, de modo nenhum o acharemos, mas morreremos nos nossos pecados, ocupados pela própria morte. Não convém, porém, passar sem exame pelo que se diz: Morrereis nos vossos pecados. Se, com efeito, se entende comumente, é manifesto que os pecadores morrem nos seus pecados, e os justos na justiça; se, porém, se diz: Morrereis, como morre quem peca para a morte; é manifesto que aqueles a quem tais coisas se diziam de modo nenhum estavam mortos, mas viviam na enfermidade da alma; mas aquela enfermidade era para a morte: por isso o médico, vendo-os gravemente enfermos, dizia: E morrereis nos vossos pecados: e assim era manifesto aquilo: Para onde eu vou, vós não podeis vir. Quando, com efeito, alguém morre no seu pecado, não pode ir para onde vai Jesus: nenhum morto, com efeito, pode seguir Jesus: “os mortos não te louvarão, Senhor;” Sl 113.
+
+@trecho Agostinho | tratado 38
+Ouvidas, porém, estas palavras, como costumam, pensando coisas carnais, interrogaram: pois se segue: Diziam, pois, os judeus: Acaso matará a si mesmo, porque diz: Para onde eu vou, vós não podeis vir? Palavras tolas. Que é, com efeito? Não poderiam eles ir para onde ele fosse, se se matasse a si mesmo? Acaso eles mesmos não haviam de morrer? Portanto, disse: Para onde eu vou: não para onde se vai à morte, mas para onde ele mesmo ia depois da morte.
+
+@trecho Teofilato
+Por isso, com efeito, manifestou que ressuscitará na glória e se assentará à direita de Deus.
+
+@trecho Orígenes | tomo 18 sobre João
+Perguntemos, contudo, se isto é dito por eles do Salvador, discernindo algo mais alto. Muitas coisas, com efeito, ou dos apócrifos, acontecia-lhes ver mais do que a muitos. Talvez, pois, houvesse entre as coisas transmitidas sobre Cristo, segundo as sãs tradições das palavras proféticas, que ele seria gerado em Belém e, assim também, acerca da sua morte, que devesse passar desta vida do modo como ele mesmo diz, abaixo em 10: Ninguém tira a minha alma de mim; mas eu a ponho. Por isso o que aqui se diz: Acaso matará a si mesmo? não se diz segundo o sentido simples, mas segundo alguma tradição dos judeus sobre Cristo. Muito se mostra, com efeito, a partir do que dissera: Eu vou, o poder de quem morre voluntariamente, deixado o corpo. Julgo, porém, que o disseram proferindo isto ignominiosamente, o que, segundo as suas tradições, lhes chegara sobre a morte de Cristo, e não dando glória: Acaso matará a si mesmo? convinha, com efeito, que dissessem com demonstração de glória: Acaso a sua alma, quando ele quiser, sairá, deixado o corpo? O Senhor, porém, fala aos que tinham gosto das coisas terrenas como a terrenos: por isso se acrescenta: E dizia-lhes: Vós sois de baixo; isto é, tendes gosto da terra, não tendes o coração no alto.
+
+@trecho Crisóstomo | hom. 52
+Como se dissesse: Não é de admirar que vós, homens carnais, pensem tais coisas e nada entendais de espiritual. Eu sou de cima.
+
+@trecho Agostinho | tratado 38
+De que alturas? Do próprio Pai, do qual nada é mais alto. Vós sois deste mundo, eu não sou deste mundo: como, com efeito, seria do mundo aquele por quem o mundo foi feito?
+
+@trecho Beda
+E ele existiu antes do mundo; aqueles, porém, eram do mundo, porque tinham sido criados depois que o mundo começou a ser.
+
+@trecho Crisóstomo | mesma hom.
+Ou então, por causa dos pensamentos mundanos e vãos diz isto: Eu não sou deste mundo.
+
+@trecho Teofilato
+Não desejando nada mundano ou terreno: por isso de modo nenhum chegaria a tamanha insânia que me matasse a mim mesmo. Mas Apolinário, entendendo mal este discurso, diz que o corpo do Senhor não foi deste mundo, mas desceu do alto, do céu. Acaso, pois, também os apóstolos, a quem foi dito pelo Senhor, abaixo em 15: Vós não sois deste mundo, obtiveram todos os corpos do céu? Assim, pois, deve entender-se quando se diz: Eu não sou deste mundo, isto é, não sou do vosso número, que cuidais das coisas mundanas.
+
+@trecho Orígenes | tomo 18 sobre João
+O sentido, porém, dos que são de cima e dos que são deste mundo é outro. Embaixo, com efeito, entende-se como de algum lugar; mas o mundo material se contém em lugares diversos, que todos, quanto às coisas imateriais e invisíveis, estão embaixo; comparando, porém, os lugares do mundo com o mundo, haverá certamente alguns embaixo e alguns em cima. Onde, porém, está o tesouro de cada um, aí está também o seu coração. Se, pois, alguém entesoura na terra, faz-se de baixo; se, porém, alguém entesoura nos céus, faz-se de cima; mas, também transcendendo todos os céus, será achado no fim beatíssimo. E, de novo, o amor que há em torno deste mundo faz aquele que é deste mundo; quem, porém, não ama o mundo nem as coisas que estão neste mundo, não é deste mundo. Há contudo também algum outro mundo além deste mundo sensível, no qual estão as coisas invisíveis, cuja vista e beleza verão os limpos de coração. Mas também o próprio primogênito de toda criatura pode ser dito mundo, enquanto é a suma sabedoria: tudo, com efeito, foi feito na sabedoria. Nele, pois, estava todo o mundo, diferindo do mundo material nessa medida, na medida em que difere a razão de todo o mundo, despojada de toda matéria, do mundo material. A alma de Cristo, portanto, diz: Eu não sou deste mundo: porque não vive neste mundo.
+
+@trecho Agostinho | mesmo tratado
+O Senhor expôs, porém, o que quis que se entendesse quando disse: Vós sois deste mundo; a saber, que eram pecadores. Todos, porém, nascemos com pecado, todos, vivendo, acrescentamos ao que nascêramos. Toda a infelicidade dos judeus era, pois, essa mesma: não ter pecado, mas morrer nos pecados: por isso acrescenta: Disse-vos, pois, que morrereis nos vossos pecados. Creio, porém, que naquela multidão que ouvia o Senhor estavam também os que haviam de crer; mas aquela severíssima sentença: Morrereis no vosso pecado, tinha-se estendido como que a todos: e por isso também aos que haviam de crer foi tirada a esperança. Chamou-os de volta, pois, à esperança, acrescentando: Se, com efeito, não crerdes que eu sou, morrereis no vosso pecado. Portanto, se crerdes que eu sou, não morrereis no vosso pecado.
+
+@trecho Crisóstomo | hom. 52
+Se, com efeito, por isso veio para tirar o pecado, e de outro modo não acontece despojá-lo senão pelo lavacro; e não acontecerá que quem não crê seja batizado; é necessário que quem não crê saia desta vida tendo o homem velho, isto é, o pecado: não só porque não crê, mas também porque, tendo os pecados anteriores, daqui.
+
+@trecho Agostinho | mesmo tratado
+Quando, porém, disse: Se não crerdes que eu sou, porque nada acrescentou, é muito o que recomendou: porque assim também Deus dissera a Moisés, Ex 3: “Eu sou o que sou.” Mas como ouço “Eu sou o que sou”, e Se não crerdes que eu sou, como se não houvesse outras coisas? Mas, certamente, qualquer excelência, se é mutável, na verdade não é: não há, com efeito, verdadeiro ser onde há também não ser. Examina a mutação das coisas, acharás Foi e será; pensa em Deus, acharás É, onde o tempo passado não pode ser. Para que, pois, tu sejas, transcende o tempo. Prometendo, pois, estas coisas, para que não morramos nos nossos pecados, parece-me que nada mais disse com estas palavras: Se não crerdes que eu sou, do que: se não crerdes que sou Deus. Graças a Deus, porque diz: Se não? crerdes; não disse: Se não apreenderdes: quem, com efeito, o apreenderia?
+
+@trecho Orígenes | tomo 18 sobre João
+É manifesto, porém, que quem morre nos seus pecados, ainda que diga crer em Cristo, contudo na verdade não crê: quem, com efeito, crê na justiça não faz o injusto; e crendo na sabedoria nada faz ou diz de tolo: e assim, se examinares as demais noções de Cristo, acharás como quem não crê em Cristo morre nos seus pecados. Quem, porém, se aproxima dos contrários das coisas que se consideram em Cristo, morre nos seus pecados.
+
+@secao 6 | Vulgata Jo 8,25-27 | atual Jo 8,25-27 | Parma p. 350 (Evangelho), p. 356 (comentário)
+
+@evangelho
+Diziam-lhe, pois: Tu quem és? Disse-lhes Jesus: O princípio, que também vos falo. Tenho muito a falar de vós e a julgar; mas aquele que me enviou é verdadeiro; e eu, as coisas que dele ouvi, estas falo no mundo. E não conheceram que dizia Deus a seu Pai.
+
+@trecho Agostinho | tratado 39
+Porque o Senhor dissera acima: Se não crerdes que eu sou, morrereis nos vossos pecados: eles interrogam como que buscando saber em quem deviam crer, para não morrerem no seu pecado: por isso se diz: Diziam-lhe, pois: Tu quem és? Não acrescentaste, com efeito, quando disseste: Se não? crerdes que eu sou, quem eras. Sabia, porém, que ali havia alguns que haviam de crer; e por isso, como tivessem dito: Tu quem és? para saberem o que deviam crer dele, disse-lhes Jesus: O princípio, que também vos falo; não como se dissesse: Sou o princípio, mas como se dissesse: Crede que eu sou o princípio: o que no discurso grego aparece com evidência, onde princípio é do gênero feminino. Crede, pois, que eu sou o princípio, para que não morrais nos vossos pecados: o princípio, com efeito, não pode mudar, permanece em si e renova todas as coisas. É absurdo, porém, que digamos que o Filho é princípio e não digamos que o Pai é princípio; contudo não dois princípios, como nem dois deuses: o Espírito Santo, porém, é espírito do Pai e do Filho, nem é o Pai nem o Filho, contudo o Pai e o Filho e o Espírito Santo são um só Deus, uma só luz, um só princípio. Acrescentou: Que também vos falo: porque, humilde por causa de vós, desci a estas palavras. Crede, pois, que eu sou o princípio: porque, para que o creiais, não só sou o princípio, mas também vos falo. Pois, se o princípio, tal como é, permanecesse junto do Pai de modo a não tomar a forma de servo, como creriam nele, se os corações fracos não poderiam ouvir a palavra inteligível sem voz sensível?
+
+@trecho Beda
+Na verdade, em alguns exemplares se encontra: Que também vos falo; mas prova-se ser mais conveniente se se ler porque.: de modo que este seja o sentido: Crede que eu sou o princípio, porque por vossa causa desci a estas palavras.
+
+@trecho Crisóstomo | hom. 52
+Ou de outro modo. Deve-se considerar a demência dos judeus, que, depois de tanto tempo e sinais e doutrina, interrogam: Tu quem és? Que diz, pois, Cristo? Desde o princípio vos falo, como se dissesse: Sois indignos de ouvir os meus discursos, e não só para que eu vos diga quem sou: vós, com efeito, tudo tentando falais; e eu poderia redargüir todas estas coisas e punir-vos: por isso se segue: Tenho muito a falar de vós e a julgar.
+
+@trecho Agostinho | tratado 39
+Disse acima: Eu não julgo ninguém; mas uma coisa é Não julgo, e outra Tenho a julgar. Não julgo, disse, no presente. O que, porém, diz: Tenho muito a falar de vós e a julgar, diz o juízo futuro. Serei, pois, verdadeiro no juízo porque sou, Filho do verdadeiro, a verdade: por isso se segue: Mas aquele que me enviou é verdadeiro. O Pai é verdadeiro, não participando, mas gerando a verdade. Acaso, com efeito, vamos dizer: A verdade mais que o verdadeiro? Se o dissermos, começaremos a dizer que o Filho é maior que o Pai.
+
+@trecho Crisóstomo | mesma hom.
+Diz isto, porém, para que não julguem que, ouvindo tantas coisas, não pune por fraqueza; ou que não conheceu os seus pensamentos e injúrias.
+
+@trecho Teofilato
+Ou então, porque dissera: Tenho muito a falar de vós e a julgar, reservando o juízo para o século futuro, acrescenta: Mas aquele que me enviou é verdadeiro; como se dissesse: Ainda que vós sejais infiéis, o meu Pai é verdadeiro, que estabeleceu o dia em que se vos fará a retribuição.
+
+@trecho Crisóstomo | mesma hom.
+Ou de outro modo. Se por isso me enviou o Pai, não para julgar o mundo, mas para salvar o mundo, e o Pai é verdadeiro; convenientemente eu agora a ninguém julgo; mas falo estas coisas que são para a salvação, não as que são para o juízo; por isso se segue: E eu, as coisas que dele ouvi, estas falo no mundo.
+
+@trecho Alcuíno
+Ter ouvido do Pai é o mesmo que ser do Pai: porque dele tem o ouvir aquele de quem tem a essência.
+
+@trecho Agostinho | tratado 39
+O Filho igual dá glória ao Pai; como se dissesse: Dou glória àquele de quem sou Filho: como és tu soberbo contra aquele de quem és servo?
+
+@trecho Alcuíno
+Quando, porém, ouviram: É verdadeiro aquele que me enviou, não entenderam de quem falava: por isso se acrescenta: E não conheceram que dizia Deus a seu Pai. Ainda não tinham, com efeito, abertos os olhos do coração, com os quais entendessem a igualdade do Pai e do Filho.
+
+@secao 7 | Vulgata Jo 8,28-30 | atual Jo 8,28-30 | Parma p. 350 (Evangelho), p. 357 (comentário)
+
+@evangelho
+Disse-lhes, pois, Jesus: Quando tiverdes elevado o Filho do homem, então conhecereis que eu sou, e nada faço de mim mesmo: mas, como o Pai me ensinou, estas coisas falo. E aquele que me enviou está comigo, e não me deixou só, porque faço sempre as coisas que lhe agradam. Falando ele estas coisas, muitos creram nele.
+
+@trecho Agostinho | tratado 40
+Tendo dito o Senhor: É verdadeiro” aquele que me enviou, os judeus não entenderam que lhes falava do Pai. Via, porém, ali alguns que ele mesmo sabia que haviam de crer depois da sua paixão: e por isso se segue: Disse-lhes, pois, Jesus: Quando tiverdes elevado o Filho do homem, então conhecereis que eu sou. Lembrai aquilo de Ex 3: Eu sou o que sou;” e conhecereis o que foi dito: Eu sou. Adio o vosso conhecimento, para cumprir a minha paixão. Na vossa ordem conhecereis quem sou, quando, a saber, tiverdes elevado o Filho do homem. Diz, porém, a elevação da cruz, porque também ali foi elevado quando pendeu no madeiro. Convinha que isto se cumprisse pelas mãos dos que depois haviam de crer, a quem diz isto. Por quê, senão para que ninguém, em qualquer crime e mal consciente de si, desesperasse, quando visse que o homicídio é perdoado aos que mataram a Cristo?
+
+@trecho Crisóstomo | hom. 52
+Ou de outro modo, continua: Porque, fazendo muitos sinais e ensinando-os, os convertera, fala depois da cruz, dizendo: Quando tiverdes elevado o Filho do homem, então conhecereis que eu sou; como se dissesse; Vós julgais que então sobretudo estareis separados de mim quando me tiverdes morto; eu, porém, digo que então sobretudo sabereis, tanto pela graça dos sinais e da ressurreição como pelo vosso cativeiro, que eu sou o Cristo Filho de Deus, e que não sou contrário a ele; por isso acrescenta: E nada faço de mim mesmo; mas, como o Pai me ensinou, assim falo: por isso, com efeito, manifesta a não diferença da substância, e que nada fala fora dos pensamentos paternos: se eu, com efeito, fosse contrário a Deus, não teria movido tamanha ira contra os que não me ouviram.
+
+@trecho Agostinho | tratado 40
+Ou de outro modo. Porque dissera: Então conhecereis que eu sou, e ao próprio ser pertence toda a Trindade: para que talvez não se insinuasse o erro dos sabelianos, acrescentou logo: E nada faço de mim mesmo; como se dissesse: De mim mesmo não sou: o Filho, com efeito, é Deus a partir do Pai. O que, pois, acrescentou: Como o Pai me ensinou, estas coisas falo, que a nenhum de vós se insinue um pensamento carnal. Não queirais pôr diante dos olhos dois homens, e um pai falando ao filho, como fazes tu quando dizes algumas palavras ao teu filho. Que palavras, com efeito, se dirigiriam ao Verbo único? Se, porém, fala nos vossos corações sem som, como fala ao seu Filho? Incorporalmente o Pai falou ao Filho, porque incorporalmente o Pai gerou o Filho; nem o ensinou como se o tivesse gerado indouto; mas ensiná-lo é isto: tê-lo gerado sabedor. Se, com efeito, simples é a natureza da verdade, para o Filho ser é o mesmo que saber. Assim como, pois, o Pai, gerando-o, lhe deu que fosse, assim, gerando-o, lhe deu que soubesse.
+
+@trecho Crisóstomo | mesma hom.
+De novo reconduziu o discurso ao mais humilde. Segue-se, E aquele que me enviou. Para que, porém, não julguem que isto que diz: Enviou-me, é de diminuição, diz: Está comigo; isto, com efeito, é da dispensação, mas isto da divindade.
+
+@trecho Agostinho | mesmo tratado
+E, ainda que ambos estejam juntos, um contudo foi enviado, o outro enviou: porque a missão é a encarnação, e a própria encarnação é só do Filho, não também do Pai. Diz, pois: Aquele que me enviou; isto é, por cuja autoridade me encarnei como por autoridade paterna. Enviou, pois, o Pai o Filho, mas não se afastou do Filho: por isso se segue: E não me deixou só: pois não é que onde enviou o Filho, ali não estivesse o Pai, que disse em Jr 33: “Eu encho o céu e a terra” Mas por que não o abandonou, acrescenta: Porque faço sempre o que lhe agrada: não a partir de algum início, mas sem início, sem fim: a geração de Deus, com efeito, não tem início de tempo.
+
+@trecho Crisóstomo | mesma hom.
+Ou de outro modo. Porque logo diziam que não é de Deus e que não guarda o sábado; contrário a isto é o que diz: Porque faço sempre o que lhe agrada: mostrando que também violar o sábado lhe é agradável. De muitos modos, com efeito, se esforça por mostrar que nada faz de contrário ao Pai. E porque falou isto de modo mais humano, acrescenta-se: Falando ele estas coisas, muitos creram nele: como se dissesse o evangelista: Não te perturbes se ouviste de Cristo algo humilde: os que, com efeito, depois de tamanha doutrina ainda não estavam persuadidos, ouvem coisas mais humildes e são persuadidos. Creram, pois, mas não como convinha; mas simplesmente, como que se alegrando e repousando na humildade das palavras: e isto mostra o evangelista nos discursos seguintes, nos quais se narra que de novo o injuriavam.
