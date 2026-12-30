@@ -3,7 +3,6 @@
 @original latim/jo13.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 5, 2026-12-30); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo13.json
-@parcial secoes 1-5
 
 @secao 1 | Vulgata Jo 13,1-5 | atual Jo 13,1-5 | Parma p. 394 (Evangelho), p. 394–396 (comentário)
 
@@ -356,3 +355,82 @@ Julgo, porém, não ambígua a primeira significação deste dito, quando diz: A
 
 @trecho Orígenes | tomo 32
 Ou de outro modo. O nome de glória não se toma aqui segundo alguns dos pagãos, que definem a glória como louvores conferidos por muitos. É claro, com efeito, que isto é diverso do que se diz em Êxodo, cap. 40, que o tabernáculo se encheu da glória de Deus, e que o aspecto de Moisés estava glorificado: quanto às coisas corporais, com efeito, sucedeu no tabernáculo uma aparição mais divina, e também na face de Moisés, que falara com Deus; quanto à anagogia, porém, diz-se que é de Deus a glória que apareceu: porque o intelecto deificado e transcendendo todas as coisas materiais, para escrutar a visão divina nas coisas que vê, é deificado: de modo que seja isto, tropicamente, o ter sido glorificada a face de Moisés, feito isso divino segundo o intelecto. Nenhuma comparação houve, porém, da excelência de Cristo com o conhecimento de Moisés, que glorifica a face da sua alma: julgo, com efeito, que o Filho é o fulgor de toda a glória divina, dizendo Paulo, Hb 1: “Que, sendo esplendor da glória e figura da sua substância:” antes, procedem desta luz de toda a glória esplendores singulares para toda a criatura racional: não penso, com efeito, que alguém possa captar todo o fulgor de toda a glória divina, a não ser o seu Filho. Na medida em que, pois, o Filho não era conhecido do mundo, ainda não estava glorificado no mundo; quando, porém, o Pai deu a alguns do mundo o conhecimento de Jesus, então foi glorificado o Filho do homem naqueles que o conheceram; e isto deu glória aos que conhecem: pois os que, de face livre, contemplam a glória divina, são transfigurados segundo a mesma imagem, da glória dos glorificados na glória dos que glorificam. Quando, pois, se aproximou daquela dispensação em que, conhecido do mundo, devia merecer a glória na glória dos que o glorificam, disse: Agora foi clarificado o Filho do homem. E porque “ninguém conhece o Pai senão o Filho, e aquele a quem o Filho o revelou:” Mt 11, devia, porém, o Filho, pela dispensação, fazer sair do segredo o Pai; por isso também Deus é reconhecido como glorificado nele. Ou, o que é, E Deus foi clarificado nele, perscrutá-lo-ás com aquilo, abaixo em 14: Quem me vê, vê também o meu Pai: pois será visto no Verbo, existindo como Deus, e como imagem invisível de Deus, o Pai que o gerou. Mais ainda, assim também mais claramente se captarão as coisas que estão neste lugar. Assim como, com efeito, por alguns é blasfemado entre as nações o nome de Deus, assim pelos santos, cujas boas obras diante dos homens se discernem plenissimamente, é exaltado o nome do excelso Pai. Em quem, porém, foi glorificado tanto como em Jesus, enquanto não fez pecado, nem se achou dolo na sua boca? Sendo, pois, tal o Filho, foi glorificado, e Deus foi glorificado nele. Mas, se Deus foi glorificado nele, retribui-lhe o Pai mais do que o Filho do homem exerceu. Muito acima está, com efeito, a glória no Filho do homem quando o Pai o glorifica, que no Pai quando nele foi glorificado: e convinha que o muito poderoso retribuísse maior glória. Em seguida, como logo estas coisas haviam de ser (digo, o ser o Filho do homem glorificado em Deus), por isso acrescentou: E logo o glorificará.
+
+@secao 6 | Vulgata Jo 13,33-35 | atual Jo 13,33-35 | Parma p. 394 (Evangelho), p. 402–403 (comentário)
+
+@evangelho
+Filhinhos, ainda um pouco estou convosco. Procurar-me-eis, e, como disse aos judeus, Para onde eu vou, vós não podeis vir, também a vós digo agora. Dou-vos um mandamento novo: que vos ameis uns aos outros, como eu vos amei, para que também vós vos ameis uns aos outros. Nisto conhecerão todos que sois meus discípulos, se tiverdes amor uns pelos outros.
+
+@trecho Agostinho | tratado 64
+Tendo dito acima, E logo o clarificará, para que não julgassem que Deus o clarificaria de tal modo que não se unisse mais a eles com aquela convivência que há na terra, acrescentou e disse: Filhinhos, ainda um pouco estou convosco; como se dissesse: Logo, na verdade, serei clarificado pela ressurreição, mas não subirei logo ao céu. Como está escrito, com efeito, nos Atos dos Apóstolos, esteve com eles quarenta dias depois da ressurreição. Estes quarenta dias, pois, significou dizendo: Ainda um pouco estou convosco.
+
+@trecho Orígenes | tomo 32
+Por isto, porém, que diz, Filhinhos, mostra a pequenez ainda iminente nas almas deles. Estes, porém, aos quais agora diz, Filhinhos, depois da ressurreição tornam-se irmãos: assim como, antes de serem filhinhos, foram servos.
+
+@trecho Agostinho | tratado 64
+Pode também entender-se assim. Ainda como vós nesta fraqueza da carne também eu estou, até que, a saber, morresse e ressurgisse. Com eles, na verdade, esteve depois que ressurgiu, pela mostra da presença corporal; mas não esteve com eles em consórcio da fraqueza humana. Junto a outro evangelista (Lc 24), com efeito, diz depois da ressurreição: “Disse-vos estas coisas enquanto ainda estava convosco:” isto é, quando estava na carne mortal como também vós. Então, com efeito, estava na mesma carne, mas com eles não estava já na mesma mortalidade. Há também outra presença divina, desconhecida aos sentidos mortais, da qual o mesmo diz em Mt, último: “Eis que eu estou convosco até a consumação do século.” Isto não é, Ainda um pouco estou convosco; não é pouco, com efeito, até a consumação do século: ou, se também isto é pouco, porque aos olhos de Deus mil anos são um dia, não se deve, contudo, crer que quisesse significar isto agora, quando, seguindo, acrescentou: Para onde eu vou, vós não podeis vir. Acaso, com efeito, depois da consumação do século, não podiam vir para onde ele vai? dos quais depois há de dizer, abaixo em 17, Pai, quero que onde eu estou, também eles estejam comigo.
+
+@trecho Orígenes | tomo 32 sobre João
+Interiormente, porém, perguntarás se, depois de muito tempo, não esteve com eles: não por não estar presente a eles segundo a carne; mas, consumado esse pouco, “vós vos escandalizareis em mim nesta noite:” Mc 14: e assim não estará com eles quem só com os dignos convive. Mas, se não estava com eles, não obstante eles haviam de procurar Jesus; como Pedro, depois da negação, chorava gravemente, procurando, penso, Jesus: e por isso se segue: Procurar-me-eis, e, como disse aos judeus, para onde eu vou, vós não podeis vir. Procurar Jesus é procurar o Verbo, a sabedoria, a justiça, a verdade, a virtude divina, tudo o que Cristo é. Querendo, pois, os discípulos seguir Jesus: não, na verdade, como julgam os mais rudes, corporalmente, mas como significa aquilo de Lc 14: “Quem não toma a sua cruz e me segue, não pode ser meu discípulo:” diz agora o Senhor: Para onde eu vou, vós não podeis vir; pois, ainda que quisessem seguir o Verbo e confessá-lo, contudo ainda não eram fortes quanto a isto: porque ainda não fora dado o Espírito, por não ter sido Jesus glorificado: acima em 7.
+
+@trecho Agostinho | tratado 64
+Ou então, diz isto, porque ainda eram menos idôneos para seguir o Senhor que ia morrer pela justiça: como, com efeito, já o haviam de seguir no martírio, não maduros? Ou o Senhor que ia à imortalidade da carne; como já o haviam de seguir, os que não haviam de morrer quando quer que fosse, mas de ressurgir no fim do século? Ou o Senhor que ia ao seio do Pai, como já o haviam de seguir, quando ninguém pode estar naquela felicidade senão perfeito na caridade? Aos judeus, porém, quando dizia isto, não acrescentou agora. Eles, com efeito, não podiam vir então para onde ele ia, mas podiam depois; e por isso acrescenta: E a vós digo Agora.
+
+@trecho Orígenes | como acima
+Como se dissesse: E a vós digo não sem a adição deste advérbio agora. Os judeus, com efeito, que previa que haviam de morrer nos seus crimes, em breve tempo não podiam ir para onde Jesus ia; mas os discípulos, depois de breve tempo, podiam seguir o Verbo.
+
+@trecho Crisóstomo | hom. 71
+Para que os discípulos, ouvindo, porém, Como disse aos judeus, não julgassem que semelhantemente também a eles foi dito, acrescentou: Filhinhos.
+
+@trecho Orígenes | tomo 32
+Isto é de quem exprime a pequenez ainda iminente na alma dos discípulos. Tornam-se, porém, depois da ressurreição, aqueles a quem disse, Filhinhos, irmãos; como também antes tinham sido servos antes de serem filhinhos.
+
+@trecho Crisóstomo | mesma hom.
+Isto, porém, diz aquele que está em si mesmo, erguendo o amor dos discípulos. Quando, com efeito, vemos alguns dos mais queridos partir, ardemos, e sobretudo quando os vemos ir a um lugar para onde não nos é possível ir. Ao mesmo tempo mostra também que a sua morte é uma certa translação, e uma transposição melhor a lugares que não recebem corpos mortais.
+
+@trecho Agostinho | tratado 64 e 65
+Ensinando, porém, como podem ser idôneos para ir para onde ele os precedia, acrescenta: Dou-vos um mandamento novo: que vos ameis uns aos outros. Não era já este mandamento na antiga lei de Deus, onde está escrito: “Amarás o teu próximo como a ti mesmo?” Lv 19. Por que, pois, é chamado pelo Senhor mandamento novo? Acaso porque, despojado o velho, nos reveste do homem novo? Renova, com efeito, quem o ouve, ou antes, quem obedece, não todo amor, mas este amor, que o Senhor, para o distinguir do amor carnal, acrescentou: Como eu vos amei, para que também vós vos ameis uns aos outros: não como se amam os que corrompem, nem como se amam os homens, porque são homens: mas como se amam os que são de Deus e todos filhos do Altíssimo, para serem irmãos do seu Filho unigênito, amando-se uns aos outros com o amor com que ele os amou, para os conduzir àquele fim em que se saciará nos bens o desejo deles.
+
+@trecho Crisóstomo | mesma hom.
+Ou então, diz: Como eu vos amei; não por preexistirem as vossas justiças vos paguei uma dívida, mas eu mesmo comecei: assim também convém que vós façais o bem, mesmo sem nada dever.
+
+@trecho Agostinho | mesmo tratado
+Não penses, porém, que foi omitido aquele maior mandamento, pelo qual se ordena que amemos o Senhor nosso Deus; mas, para os que bem entendem, um e outro se acha em cada um: pois também quem ama a Deus não pode desprezar quem lhe ordena que ame o próximo; e quem do alto e espiritualmente ama o próximo, que ama nele senão a Deus? Este é o amor que o Senhor, distinguindo-o de todo amor mundano, acrescentou: Como eu vos amei. Que amou, com efeito, em nós senão a Deus, não o que tínhamos, mas para que o tivéssemos? Assim, pois, também nós amemo-nos uns aos outros, para que, quanto podemos, atraiamos uns aos outros, com o cuidado do amor, a ter em nós a Deus.
+
+@trecho Crisóstomo | hom. citada
+Omitindo, porém, os milagres que haviam de fazer, designa-os pelo amor, acrescentando: Nisto conhecerão todos que sois meus discípulos, se tiverdes amor uns pelos outros: isto, com efeito, é o que sobretudo mostra os homens santos; a estes, com efeito, chama discípulos.
+
+@trecho Agostinho | mesmo tratado
+Como se dissesse: Outros dons meus têm convosco também os que não são meus, não só a natureza, a vida, o sentido, a razão, e aquela saúde que é comum aos homens e aos animais; mas também a língua, os mistérios, a profecia, a ciência, a fé, a distribuição dos seus bens aos pobres, e a entrega do seu corpo, para que ardam: mas, porque não têm caridade, como címbalos retinem, nada são, nada lhes aproveita.
+
+@secao 7 | Vulgata Jo 13,36-38 | atual Jo 13,36-38 | Parma p. 394 (Evangelho), p. 403–404 (comentário)
+
+@evangelho
+Diz-lhe Simão Pedro: Senhor, para onde vais? Respondeu-lhe Jesus: Para onde eu vou, não podes agora seguir-me; seguir-me-ás, porém, depois. Diz-lhe Pedro: Por que não posso seguir-te agora? Darei a minha vida por ti. Respondeu Jesus: Darás a tua vida por mim? Em verdade, em verdade te digo: não cantará o galo, até que três vezes me negues.
+
+@trecho Crisóstomo | hom. 72
+Grande é o amor, e mais veemente que o próprio fogo; e não há proibição que possa deter o seu pronto ímpeto. Ardentíssimo, pois, Pedro, ouvindo, Para onde eu vou, vós não podeis vir, interrogou-o: por isso se segue: Diz-lhe Simão Pedro: Senhor, para onde vais?
+
+@trecho Agostinho | tratado 66
+Assim, sem dúvida, disse isto o discípulo ao mestre, como pronto a seguir: por isso o Senhor, que viu o seu ânimo, assim lhe respondeu, pois se segue: Respondeu-lhe Jesus: Para onde eu vou, não podes agora seguir-me. Introduziu um adiamento, não tirou a esperança, mas confirmou-a com a voz seguinte, dizendo: Seguir-me-ás, porém, depois. Por que te apressas, Pedro? Ainda não te tinha solidificado com o seu espírito a Pedra: não te exaltes presumindo, não podes agora: não te abatas desesperando: seguirás, com efeito, depois.
+
+@trecho Crisóstomo | mesma hom.
+Ouvindo, porém, isto Pedro, nem assim conteve o desejo, mas, recebendo a esperança benigna, apressa-se: e porque sacudiu o temor da traição, com segurança, por si mesmo, daí por diante pergunta, calando os outros: por isso se segue: Diz-lhe Pedro: Por que não posso seguir-te agora? Darei a minha vida por ti. Que dizes, Pedro? Eu disse que não podes, e tu dizes que posso: por isso saberás por experiência que o teu amor é nada, sem a libertação do alto presente: por isso se segue: Respondeu Jesus: Darás a tua vida por mim?
+
+@trecho Beda
+Esta sentença pode ser pronunciada de dois modos: de um modo, afirmando, como se dissesse: Darás a tua vida por mim; mas agora, temendo a morte da carne, incorrerás na morte da alma: de outro modo, insultando, como se dissesse:
+
+@trecho Agostinho | mesmo tratado
+Acaso farás por mim o que ainda eu não fiz por ti? Podes preceder, tu que não podes seguir? Por que presumes tanto? Ouve quem és. Em verdade, em verdade te digo: não cantará o galo, até que três vezes me negues. Tu, que me prometes a tua morte, três vezes negarás a tua vida. Via o que havia no seu ânimo de desejo, não via o que de forças: jactava a sua vontade o fraco; mas observava a debilidade o médico. Acaso o apóstolo Pedro, como alguns se esforçam por desculpar com favor perverso, não negou a Cristo, porque, interrogado pela serva, respondeu não conhecer o homem, como testemunham mais expressamente os outros evangelistas?. Como se quem nega o homem Cristo não negasse Cristo; e negasse isto nele: que foi feito por nós, para que não perecesse o que nos fizera. Por que, porém, é a cabeça da Igreja, senão pelo homem? Como está, pois, no corpo de Cristo quem nega o homem Cristo? Mas por que me demorar em muitas coisas? Não diz, com efeito, o Senhor: Não cantará o galo, até que negues o homem ou o Filho do homem; mas até que me negues. Que é me, senão o que era? Tudo o que dele negou, negou a Cristo. Pois duvidar é nefando. Cristo disse isto, e predisse verdade; sem dúvida Pedro negou a Cristo. Não acusemos a Cristo, quando defendemos Pedro. Reconheceu claramente o seu pecado a fraqueza de Pedro... E o quanto de mal cometeu negando a Cristo, mostrou-o chorando. Nem nos agrada, ao falar assim, acusar o primeiro dos apóstolos; mas, olhando para ele, convém sermos admoestados a que nenhum homem confie nas forças humanas.
+
+@trecho Beda
+Do arrependimento, ainda assim, cada um, se cair em queda, tome o exemplo, para que não desespere, mas creia sem hesitar que pode merecer o perdão.
+
+@trecho Crisóstomo | hom. 72
+Donde é manifesto que também a queda de Pedro o Senhor permitiu: podia, com efeito, até desde o princípio chamá-lo de volta; mas porque ele permanecia na veemência, ele mesmo não o empurrou à negação, mas o deixou abandonado, para que aprenda a sua própria fraqueza, e para que, depois destas coisas, não padeça tais coisas, quando tiver recebido a dispensação do orbe da terra; mas, lembrando-se do que padeceu, conheça a si mesmo.
+
+@trecho Agostinho | mesmo tratado
+Na alma, pois, de Pedro aconteceu o que oferecia no corpo; mas de modo diverso do que julgava: pois antes da morte e da ressurreição do Senhor, morreu negando e reviveu chorando.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 3, cap. 2)
+Isto, porém, desta sua predita negação, não só João, mas também os outros três recordam; não vêm todos, na verdade, pela mesma e única ocasião do discurso, a recordá-la: pois Mateus e Marcos a acrescentam depois que o Senhor saiu daquela casa onde comera a Páscoa; Lucas, porém, e João, antes de ter saído dali. Mas facilmente podemos entender que ou aqueles dois a puseram recapitulando, ou estes antecipando; a não ser que mais nos mova que tão diversas, não só palavras, mas também sentenças do Senhor, põem antes, pelas quais movido Pedro proferisse aquela presunção de morrer pelo Senhor ou com o Senhor, de modo que mais obriguem a entender que ele exprimiu três vezes a sua presunção em diversos lugares do discurso de Cristo, e três vezes lhe foi respondido pelo Senhor que havia de negar três vezes antes do canto do galo.
