@@ -3,7 +3,6 @@
 @original latim/jo18.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 5, 2026-12-30); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo18.json
-@parcial secoes 1-8
 
 @secao 1 | Vulgata Jo 18,1-2 | atual Jo 18,1-2 | Parma p. 436 (Evangelho), p. 436–437 (comentário)
 
@@ -271,3 +270,183 @@ Os evangelistas, porém, escreveram concordemente a negação de Pedro, não acu
 
 @trecho Beda
 Misticamente, porém, pela primeira negação de Pedro designam-se aqueles que antes da paixão dele negaram que fosse Deus; pela segunda, porém, aqueles que depois da sua ressurreição ofenderam na divindade e na humanidade igualmente. Igualmente, pelo primeiro canto do galo designa-se a ressurreição da cabeça, pelo segundo aquela que será celebrada no fim, de todo o corpo. Pela primeira serva, porém, que forçou Pedro a negar, designa-se a cobiça; pela segunda, o deleite carnal: pelo servo ou pelos servos, os demônios, que persuadem a negar a Cristo.
+
+@secao 9 | Vulgata Jo 18,28-32 | atual Jo 18,28-32 | Parma p. 436 (Evangelho), p. 440–442 (comentário)
+
+@evangelho
+Levam, pois, Jesus a Caifás ao pretório. Era, porém, manhã: e eles mesmos não entraram no pretório para não se contaminarem, mas para comerem a Páscoa. Saiu, pois, Pilatos a eles, para fora, e disse: Que acusação trazeis contra este homem? Responderam, e disseram-lhe: Se este não fosse malfeitor, não to teríamos entregue. Diz-lhes, pois, Pilatos: Tomai-o vós, e julgai-o segundo a vossa lei. Disseram-lhe, pois, os judeus: A nós não é lícito matar ninguém. Para que se cumprisse a palavra de Jesus, que disse, significando de que morte havia de morrer.
+
+@trecho Agostinho | tratado 114
+Volta o evangelista ao lugar da sua narração, onde a deixara para explicar a negação de Pedro: por isso se diz: Levam, pois, Jesus a Caifás ao pretório: a Caifás, com efeito, dissera que fora enviado por Anás, seu colega e sogro. Mas, se a Caifás, por que ao pretório; o que não quer que se entenda senão onde habitou o governador Pilatos?
+
+@trecho Beda
+Pretório, com efeito, diz-se a sede do pretor; pretores, porém, dizem-se os prefeitos, ou preceptores, porque dão preceitos aos cidadãos.
+
+@trecho Agostinho | no lugar citado
+Ou, pois, por alguma causa premente, da casa de Anás, aonde ambos tinham vindo para ouvir, Caifás se dirigira ao pretório do governador, e deixara a seu sogro Jesus para ser ouvido; ou na casa de Caifás Pilatos tomara o pretório, e tão grande era a casa que comportava, à parte, o seu senhor que habitava, e, à parte, o juiz.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 3, cap. 7)
+Contudo, ao mesmo Caifás era conduzido desde o princípio, ao qual afinal foi levado, mas porque já o traziam como réu convicto, e a Caifás, antes, parecera bem que Jesus morresse, não se interpôs nenhuma demora para que fosse entregue a Pilatos para ser morto.
+
+@ligacao
+Segue-se: Era, porém, manhã.
+
+@trecho Crisóstomo | hom. 82
+Antes que o galo cantasse, é levado a Caifás; de manhã, porém, a Pilatos: com o que o evangelista demonstra que, em todo o intervalo da noite, interrogado por Caifás, em nada é refutado: e por isso o enviou a Pilatos. Mas, deixando estas coisas a outros para as narrarem, ele mesmo buscou o que vem em seguida: pois se segue: E eles mesmos não entraram no pretório.
+
+@trecho Agostinho | tratado 114
+Isto é, naquela parte da casa que Pilatos ocupava, se essa era a casa de Caifás. Por que, porém, não entraram, expõe acrescentando: Para não se contaminarem, mas para comerem a Páscoa.
+
+@trecho Crisóstomo | hom. 82
+Porque então os judeus faziam a Páscoa; ele, porém, entregara a Páscoa um dia antes, reservando a sua morte para a sexta-feira, quando se fazia a antiga Páscoa: ou chama Páscoa a toda a festa.
+
+@trecho Agostinho | tratado 114
+Tinham, com efeito, começado a celebrar os dias dos ázimos, dias em que era para eles contaminação entrar em habitação de estrangeiro.
+
+@trecho Alcuíno
+A Páscoa, com efeito, propriamente chamava-se aquele dia em que o cordeiro era imolado, à tarde, na décima quarta lua; os sete dias seguintes, porém, chamavam-se dias dos ázimos, nos quais nada fermentado devia achar-se em suas casas. Mas, contudo, o dia pascal acha-se entre os dias dos ázimos, ou em Mateus, cap. 26: “No primeiro dia, porém, dos ázimos, aproximaram-se os discípulos de Jesus, dizendo: Onde queres que te preparemos para comer a Páscoa?” Também os dias dos ázimos se acham nomeados Páscoa, como aqui: Para comerem a Páscoa: a Páscoa, com efeito, não designa aqui a imolação do cordeiro, que se fazia na décima quarta lua, à tarde; mas a grande solenidade, que se celebrava na décima quinta lua, depois da imolação do cordeiro; na décima quarta lua, com efeito, o Senhor, como também os outros judeus, celebrou a Páscoa; na décima quinta lua, quando se celebrava a grande solenidade, foi crucificado; na décima quarta lua, porém, começou a haver imolação, desde que foi preso no horto.
+
+@trecho Agostinho | tratado 114
+Ó cegueira ímpia! Temiam contaminar-se no pretório de um juiz estrangeiro, e não temiam derramar o sangue de um irmão inocente. Pois quanto a ser também Senhor e doador da vida aquele que era morto, atribua-se não à consciência deles, mas à ignorância.
+
+@trecho Teofilato
+Mas Pilatos, procedendo de algum modo mais brandamente, também ele mesmo sai: por isso se segue: Saiu, pois, Pilatos a eles, para fora.
+
+@trecho Beda
+Era, porém, este o costume dos judeus: que o que julgassem réu de morte o entregassem atado ao governador, para que, vendo o governador o atado, entendesse que estava votado à morte.
+
+@trecho Crisóstomo | hom. 82
+Mas, vendo-o atado e conduzido por tantos, não julgou que isto fosse argumento inalterável de acusação, mas interroga: por isso se segue: E disse-lhes: Que acusação trazeis contra este homem? diz, com efeito, ser inconveniente que tivessem arrebatado o julgamento, e lhe concedessem, porém, o suplício. Mas eles, recusando diretamente a acusação, usam de certas conjecturas: por isso se segue: Responderam, e disseram: Se este não fosse malfeitor, não to teríamos entregue.
+
+@trecho Agostinho | como acima
+Sejam interrogados e respondam os libertados de espíritos imundos, os cegos que veem, os mortos que ressuscitam, e, o que supera tudo, os insensatos feitos sábios, se Jesus é malfeitor. Mas diziam isto aqueles de quem ele mesmo já predissera pelo profeta, Sl 39 Retribuíam-me males por bens.”
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 3, cap. 8)
+Mas deve-se ver que não seja contrário o que Lucas diz, que foram ditos certos crimes contra ele: “Começaram, porém, (diz no cap. 22) a acusá-lo, dizendo: Achamos este subvertendo a nossa nação, e proibindo dar tributos a César, e dizendo-se Cristo rei.” Mas, segundo João, parece que os judeus não quiseram dizer os crimes, para que Pilatos, seguindo a autoridade deles, deixasse de perguntar o que lhe lançavam em rosto; mas por isso só o cresse culpado, porque merecera que lhe fosse entregue por eles. Devemos, pois, entender que foi dito também isto, e aquilo que Lucas recordou: muitas coisas foram ditas, com efeito, e muitas respondidas. Por isso cada um pôs na sua narração o que julgou bastar: pois o próprio João diz algumas coisas que foram objetadas, que veremos nos seus lugares. Por isso se segue: Diz-lhes, pois, Pilatos: Tomai-o vós, e julgai-o segundo a vossa lei.
+
+@trecho Teofilato
+Como se dissesse: Já que pedis o julgamento a vosso gosto, e vos ensoberbeceis, como se nunca tivésseis feito nada profano; tomai-o e condenai; eu de modo algum me tornarei tal juiz.
+
+@trecho Alcuíno
+Ou então, diz isto, como se dissesse: Vós, que tendes a lei, sabeis o que a lei julga de tais; segundo o que sabeis ser justo, assim fazei.
+
+@ligacao
+Segue-se: Disseram, pois, os judeus: A nós não é lícito matar ninguém.
+
+@trecho Agostinho | tratado 114
+Mas não preceituou a lei que não poupem os malfeitores, sobretudo os sedutores, tais como julgavam este? Mas deve-se entender que disseram não lhes ser lícito matar ninguém por causa da santidade do dia de festa que já tinham começado a celebrar. Acaso perdestes todo o senso por malícia excessiva, a ponto de crerdes estar imunes do sangue do inocente, porque o entregais a outro para ser derramado?
+
+@trecho Crisóstomo | hom. 82
+Ou então, eles mesmos não o mataram porque muito do seu poder lhes fora cortado, estando sujeitos aos reis romanos. Ou de outro modo. Porque lhes dissera, Matai-o segundo a vossa lei, querendo mostrar que o pecado dele não é judaico, dizem, Não nos é lícito: não pecou, com efeito, segundo a nossa lei; mas o seu crime é público, porque se disse rei. Ou porque desejavam que fosse crucificado, para também difamá-lo pelo modo da morte. Não lhes era lícito, porém, crucificar. Mas que matavam de outro modo, mostra-o Estêvão por eles apedrejado: e por isso se acrescenta: Para que se cumprisse a palavra de Jesus, que disse, significando de que morte havia de morrer: porque, a saber, aos judeus não era lícito crucificar. Ou o evangelista diz isto, porque devia ser morto não só por eles, mas também pelas nações.
+
+@trecho Agostinho | tratado 114
+Assim, com efeito, lemos em Marcos, cap. 10, onde diz: “Eis que subimos a Jerusalém, e o Filho do homem será entregue aos príncipes dos sacerdotes e aos escribas, e o entregarão às nações.” Pilatos, porém, era romano, e os romanos o tinham enviado à Judeia como governador. Para que, pois, se cumprisse esta palavra de Jesus, isto é, que, entregue a ele, as nações o matassem, não quiseram recebê-lo, dizendo: A nós não é lícito matar ninguém.
+
+@secao 10 | Vulgata Jo 18,33-38 | atual Jo 18,33-38 | Parma p. 436 (Evangelho), p. 442–443 (comentário)
+
+@evangelho
+Entrou, pois, de novo no pretório Pilatos, e chamou Jesus, e disse-lhe: Tu és o rei dos judeus? Respondeu Jesus: Dizes isto de ti mesmo, ou outros to disseram de mim? Respondeu Pilatos: Acaso sou eu judeu? A tua gente e os pontífices entregaram-te a mim: que fizeste? Respondeu Jesus: O meu reino não é deste mundo. Se o meu reino fosse deste mundo, meus ministros certamente combateriam para que eu não fosse entregue aos judeus. Mas agora o meu reino não é daqui. Disse-lhe, pois, Pilatos: Logo, és tu rei? Respondeu Jesus: Tu o dizes, que eu sou rei. Eu para isto nasci, e para isto vim ao mundo, para dar testemunho à verdade. Todo o que é da verdade ouve a minha voz. Diz-lhe Pilatos: Que é a verdade?
+
+@trecho Crisóstomo | hom. 82
+Pilatos, querendo livrá-lo do ódio dos judeus, não protraiu o julgamento por muito tempo: por isso se diz: Entrou, pois, de novo no pretório Pilatos, e chamou Jesus.
+
+@trecho Teofilato
+À parte, porque tinha dele grande suspeita. Propunha-se, porém, examinar tudo com cuidado, afastado o tumulto dos judeus: por isso se segue: E disse-lhe: Tu és o rei dos judeus?
+
+@trecho Alcuíno
+Com estas palavras Pilatos mostra que os judeus lançaram em rosto este crime, que dizia ser ele rei dos judeus.
+
+@trecho Crisóstomo | mesma hom.
+Ou então, Pilatos ouvira isto de muitos. Como, porém, não tinha nada a dizer-lhe, para que não se fizesse muita investigação, quer levar ao meio o que se dizia comumente.
+
+@ligacao
+Segue-se: E respondeu Jesus: Dizes isto de ti mesmo, ou outros te disseram de mim?
+
+@trecho Teofilato
+Insinua com isto que Pilatos é insensato e julga sem discernimento; como se dissesse: Se falas isto de ti mesmo, declara os sinais da minha rebelião; mas, se o soubeste de outros, faz uma investigação regular.
+
+@trecho Agostinho | tratado 115
+Sabia certamente o Senhor tanto o que ele mesmo perguntou quanto o que aquele havia de responder; mas para que ficasse escrito o que quis que se soubesse.
+
+@trecho Crisóstomo | hom. citada
+Não pergunta, pois, por ignorar, mas querendo que os judeus sejam acusados por ele mesmo: por isso se segue: Respondeu Pilatos: Acaso sou eu judeu?
+
+@trecho Agostinho | mesmo tratado
+Afastou de si a suspeita de que pudesse ser julgado ter dito aquilo por si mesmo, mostrando que o ouvira dos judeus: por isso acrescenta: A tua gente e os pontífices entregaram-te a mim. Depois, dizendo, Que fizeste? mostra bastante que isso lhe foi lançado em rosto como crime; como se dissesse: Se negas ser rei, que fizeste para seres entregue a mim? como se não fosse de admirar que fosse entregue ao juiz para ser punido quem se dissesse rei.
+
+@trecho Crisóstomo | hom. 82
+Reconduz, porém, Pilatos, que não era muito mau, e quer mostrar que não é um homem nu, mas Deus e Filho de Deus: e dissolve a suspeita de tirania que Pilatos temera: por isso se segue: Respondeu Jesus: O meu reino não é deste mundo.
+
+@trecho Agostinho | tratado 115
+Isto é o que o bom mestre quis que soubéssemos. Mas antes devia ser-nos demonstrada a vã opinião dos homens sobre o seu reino, quer das nações, quer dos judeus, dos quais Pilatos o ouvira; como se por isso devesse ser punido de morte, por ter afetado um reino ilícito: ou porque os que hão de reinar costumam invejar o que reina: e, a saber, havia de se acautelar que o reino dele não fosse adverso nem aos romanos nem aos judeus. Se, interrogando Pilatos, tivesse logo respondido, pareceria ter respondido não também aos judeus, mas só às nações que pensavam isto dele. Mas, depois da resposta de Pilatos, já aos judeus e às nações respondeu mais oportuna e aptamente; como se dissesse: Ouvi, judeus e nações, não impeço o vosso domínio neste mundo. Que mais quereis? Vinde, crendo, ao reino que não é deste mundo. Que é, com efeito, o seu reino, senão os que creem nele? aos quais diz: Não é deste mundo; embora quisesse que estivessem no mundo. Por isso aqui não diz: O meu reino não está neste mundo: mas, não é deste mundo. Do mundo é, com efeito, tudo o que de homens foi criado por Deus, mas gerado da estirpe viciada de Adão; feito, porém, reino já não do mundo é tudo o que daí foi regenerado em Cristo. Assim, com efeito, Deus nos arrancou do poder das trevas, e nos transferiu para o reino do Filho do seu amor.
+
+@trecho Crisóstomo | hom. 82
+Ou então, diz isto, porque não tem o reino como aqui o têm os reis; mas porque tem o principado do alto, que não é humano, mas muito maior e mais claro: por isso acrescenta: Se o meu reino fosse deste mundo, meus ministros certamente combateriam para que eu não fosse entregue aos judeus. Mostra aqui a fraqueza do reino dele que está entre nós, porque recebe a força dos ministros; o reino superior, porém, basta a si mesmo, sem precisar de nada. Se, pois, aquele reino é maior, foi preso voluntariamente, entregando-se a si mesmo.
+
+@trecho Agostinho | tratado 115
+Depois de ter provado que o seu reino não é deste mundo, acrescenta: Mas agora o meu reino não é daqui. Não disse: Não está aqui: aqui, com efeito, está o seu reino até o fim do século, tendo dentro de si misturado o joio até a colheita; mas, contudo, não é daqui, porque peregrina no mundo.
+
+@trecho Teofilato
+Ou então, por isso não diz: Não está aqui, mas não é daqui: pois reina no mundo, e usa da sua providência, e dispõe tudo segundo o seu querer; não está, porém, o seu reino constituído pelas coisas ínfimas, mas do céu e antes dos séculos.
+
+@trecho Crisóstomo | hom. citada
+Daqui, porém, os hereges, tomando ocasião, dizem que ele é alheio à condição do mundo. Mas, quando diz: O meu reino não é daqui, não priva o mundo da sua providência e governo; mas mostra que o seu reino não é humano nem corruptível.:
+
+@ligacao
+Segue-se: Disse-lhe, pois, Pilatos: Logo, és tu rei? Respondeu Jesus: Tu o dizes, que eu sou rei.
+
+@trecho Agostinho | como acima
+Não porque temesse confessar-se rei: mas foi dito de tal modo que nem nega ser rei, nem confessa ser rei tal que o seu reino se julgue ser deste mundo. Foi dito, com efeito, Tu o dizes, como se se dissesse: Carnal, carnalmente o dizes. Depois acrescenta. Eu para isto nasci, e para isto vim ao mundo, para dar testemunho à verdade. Não se deve alongar a sílaba deste pronome que diz, Para isto nasci, como se tivesse dito, Nesta coisa nasci: mas abreviá-la, como se tivesse dito. Para isto nasci: como diz também: Para isto vim ao mundo. Donde é manifesto que aqui recordou o seu nascimento temporal, pelo qual, encarnado, veio ao mundo; não aquele sem princípio pelo qual era Deus.
+
+@trecho Teofilato
+Ou de outro modo. Perguntado por Pilatos se o Senhor era rei, diz: Eu para isto nasci, isto é, para isto, porque sou rei: pois por isto mesmo que fui gerado por um Rei, testemunho também que eu sou Rei.
+
+@trecho Crisóstomo | hom. 83
+Se, pois, nasceu rei, nada tem senão recebendo. Para isto, diz, vim, para dar testemunho à verdade, isto é, para persuadir isto mesmo a todos. E deve-se notar que mostra a sua humildade, enquanto, dizendo-lhe que era malfeitor, suportava calado; quando, porém, foi interrogado sobre o reino, então falou a Pilatos, instruindo-o e reconduzindo-o às coisas mais altas: e mostra que nada fez com astúcia, por isto que diz: Para dar testemunho à verdade.
+
+@trecho Agostinho | como acima
+Ora, quando Cristo dá testemunho à verdade, dá testemunho de si mesmo: dele é, com efeito, a voz, acima em 14, Eu sou a verdade. Mas porque a fé não é de todos, acrescenta, e diz: Todo o que é da verdade ouve a minha voz. Ouve, certamente, com os ouvidos interiores; isto é, obedece à minha voz; como se dissesse, Crê em mim. O que, porém, diz, Todo o que é da verdade, recomendou a graça, pela qual chama segundo o propósito. Pois, se considerarmos a natureza em que fomos criados; como a verdade criou todos, quem não é da verdade? Mas nem todos são aqueles a quem, para que obedeçam à verdade, é concedido pela própria verdade. Se, com efeito, tivesse dito, Todo o que ouve a minha voz é da verdade; julgar-se-ia dito da verdade porque obedece à verdade. Não diz, porém, isto, mas diz: Todo o que é da verdade ouve a minha voz. Ouve, certamente, e por isso não é da verdade porque ouve a sua voz: mas por isso ouve porque é da verdade: porque este dom lhe foi conferido pela verdade.
+
+@trecho Crisóstomo | hom. 83
+Dizendo isto, porém, atrai, e persuade o ouvinte a fazer-se das coisas que se dizem: assim, enfim, também o prendeu com estas breves palavras, a ponto de perguntar, Que é a verdade? pois se segue: Disse-lhe Pilatos: Que é a verdade?
+
+@trecho Teofilato
+Pois quase tinha desaparecido dos homens, e era desconhecida de todos, enquanto eram incrédulos.
+
+@secao 11 | Vulgata Jo 18,38-40 | atual Jo 18,38-40 | Parma p. 436 (Evangelho), p. 443 (comentário)
+
+@evangelho
+E, tendo dito isto, saiu de novo aos judeus, e disse-lhes: Eu não acho nele causa alguma. Há, porém, costume entre vós que eu vos solte um na Páscoa. Quereis, pois, que vos solte o Rei dos judeus? Clamaram de novo todos, dizendo: Não este, mas Barrabás. Era, porém, Barrabás um ladrão.
+
+@trecho Agostinho | tratado 115
+Depois de Pilatos ter dito, Que é a verdade? creio que lhe veio logo à mente o costume dos judeus, pelo qual costuma ser-lhes solto um na Páscoa; e por isso não esperou que Jesus lhe respondesse, para que não houvesse demora, tendo-se lembrado do costume pelo qual poderia ser-lhes solto um na Páscoa; o que é manifesto que ele muito desejou: por isso diz: E, tendo dito isto, saiu de novo aos judeus.
+
+@trecho Crisóstomo | mesma hom.
+Sabia, com efeito, que esta interrogação precisava de tempo: convinha-lhe, porém, arrancá-lo ao ímpeto dos judeus, e por isso também saiu.
+
+@trecho Alcuíno
+Ou então, não esperava ouvir a resposta, porque talvez fosse indigno de ouvir.
+
+@ligacao
+Segue-se: E disse-lhes: Eu não acho nele causa alguma.
+
+@trecho Crisóstomo | como acima
+Não disse: Porque pecou, e é digno de morte, concedei-o à festa; mas, primeiro desculpando-o, depois pede em abundância, para que, se não quisessem soltá-lo como inocente, ao menos o concedessem, como culpado, ao tempo; e por isso introduziu: Há, porém, costume entre vós que eu vos solte um na Páscoa.
+
+@trecho Beda
+Este costume não era preceito da lei, mas descendeu de antiga tradição dos Pais, para que, em recordação da libertação do Egito, soltassem também um atado no dia da Páscoa. Depois diz, exortativamente: Quereis, pois, que vos solte o rei dos judeus?
+
+@trecho Agostinho | mesmo tratado
+Não pôde, com efeito, arrancar-se-lhe do coração que Jesus fosse o rei dos judeus, como se a própria verdade, sobre a qual perguntou o que fosse, o tivesse fixado ali como num título.
+
+@trecho Teofilato
+Pilatos responde belamente, por isto: que em nada Jesus errou; mas inutilmente é inquietado por eles como desejando um reino. Não teria, com efeito, absolvido o vigário dos romanos aquele que se afirmasse rei e êmulo do poder romano. Por isso, no que disse, Soltarei o Rei dos judeus, revela Jesus totalmente inocente, e escarnece dos judeus; como se dissesse: Aquele a quem vós acusais como julgando-se rei, a este eu mando absolver como não sendo tal.
+
+@trecho Agostinho | mesmo tratado
+Mas, ouvido isto, clamaram: por isso se segue: Clamaram todos de novo, dizendo: Não este, mas Barrabás. Era, porém, Barrabás um ladrão. Não reprovamos, ó judeus, que na Páscoa tenhais libertado um culpado, mas que tenhais matado um inocente; o que, contudo, se não se fizesse, não se faria a verdadeira Páscoa.
+
+@trecho Beda
+Porque, pois, deixaram o Salvador e pediram o ladrão, até hoje o diabo exerce nos mesmos os seus latrocínios.
+
+@trecho Alcuíno
+Barrabás, porém, interpreta-se Este filho do seu mestre, isto é, do diabo, que foi mestre deste ladrão no seu crime, e dos judeus na sua perfídia.

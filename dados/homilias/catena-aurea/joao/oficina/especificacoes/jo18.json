@@ -300,6 +300,162 @@
    "latim": "aut quod unus maxime tamquam sciens, et qui eum viderat, affirmabat; ceteri autem secuti ejus fidem Petrum simul urgebant.",
    "traducao": "ou que um, sobretudo como quem sabia, e que o vira, afirmava; os demais, porém, seguindo a sua fé, urgiam juntamente Pedro.",
    "nota": "«secuti ejus fidem» → «seguindo a sua fé» (fé = testemunho dele)."
+  },
+  {
+   "bloco": "secao 9 trecho 1",
+   "latim": "ad Caipham quippe ab Anna collega et socero ejus dixerat missum. Sed si ad Caipham, cur ad praetorium; quod nihil aliud vult intelligi quam ubi praeses Pilatus habitavit?",
+   "traducao": "a Caifás, com efeito, dissera que fora enviado por Anás, seu colega e sogro. Mas, se a Caifás, por que ao pretório; o que não quer que se entenda senão onde habitou o governador Pilatos?",
+   "nota": "«dixerat missum» → «dissera que fora enviado»; «ab Anna» (agente) → «por Anás»; «praeses» → «governador»; o ponto e vírgula e o «?» mantidos."
+  },
+  {
+   "bloco": "secao 9 trecho 3",
+   "latim": "et tanta domus erat ut seorsum habitantem dominum suum, seorsum judicem ferret.",
+   "traducao": "e tão grande era a casa que comportava, à parte, o seu senhor que habitava, e, à parte, o juiz.",
+   "nota": "«ferret» → «comportava»; «habitantem» ligado a «dominum suum» (o dono da casa, Caifás), «judicem» é Pilatos; perguntado em G."
+  },
+  {
+   "bloco": "secao 9 trecho 7",
+   "latim": "Quoniam tunc Judaei faciebant pascha; ipse vero ante unam diem tradidit pascha, reservans suam occisionem sextae feriae quando vetus pascha fiebat: vel pascha dicit totum festum.",
+   "traducao": "Porque então os judeus faziam a Páscoa; ele, porém, entregara a Páscoa um dia antes, reservando a sua morte para a sexta-feira, quando se fazia a antiga Páscoa: ou chama Páscoa a toda a festa.",
+   "nota": "«Quoniam» que abre o bloco: li como razão e traduzi «Porque» (a frase explica o porquê); «sextae feriae» → «sexta-feira»; «vel» no meio → «ou»; «tradidit» → «entregara»."
+  },
+  {
+   "bloco": "secao 9 trecho 9",
+   "latim": "aut apud Matthaeum cap. 26: «Prima autem die azymorum accesserunt discipuli ad Jusum, dicentes: Ubi vis paremus tibi comedere pascha?»",
+   "traducao": "ou em Mateus, cap. 26: “No primeiro dia, porém, dos ázimos, aproximaram-se os discípulos de Jesus, dizendo: Onde queres que te preparemos para comer a Páscoa?”",
+   "nota": "«Jusum» → «Jesum» (tabela D5, l453:490:2140); «aut apud Matthaeum» → «ou em Mateus» (o «aut» antes de «apud» soa truncado: traduzi à letra e perguntei em G); aspas «» → “”."
+  },
+  {
+   "bloco": "secao 9 trecho 13",
+   "latim": "non aestimavit hoc argumentum esse inalterabile accusationis, sed interrogat: unde sequitur: Et dixit eis: Quam accusationem affertis adversus hominem hunc? inconveniens enim dicit esse, judicium eos rapuisse, supplicium autem illi concedere Sed illi renuentes ex directo accusationem",
+   "traducao": "não julgou que isto fosse argumento inalterável de acusação, mas interroga: por isso se segue: E disse-lhes: Que acusação trazeis contra este homem? diz, com efeito, ser inconveniente que tivessem arrebatado o julgamento, e lhe concedessem, porém, o suplício. Mas eles, recusando diretamente a acusação",
+   "nota": "O latim não pontua depois de «concedere» (falta ponto antes de «Sed»): pus ponto e perguntei em G; «inalterabile» → «inalterável»; «ex directo» → «diretamente»."
+  },
+  {
+   "bloco": "secao 9 trecho 14",
+   "latim": "Sed ista dicebant, de quibus per Prophetam jam ipse praedixerat Psalm. 39 Retribuebant mihi mala pro bonis.»",
+   "traducao": "Mas diziam isto aqueles de quem ele mesmo já predissera pelo profeta, Sl 39 Retribuíam-me males por bens.”",
+   "nota": "Aspas só de fecho (»), sem abertura: mantido; «Prophetam» → «profeta» (minúscula)."
+  },
+  {
+   "bloco": "secao 9 trecho 15",
+   "latim": "Sed secundum Joannem videntur Judaei noluisse dicere crimina, ut eorum auctoritatem secutus Pilatus, quid ei objicerent desineret quaerere; sed ob hoc tantum nocentem crederet, quod sibi ab eis tradi meruisset.",
+   "traducao": "Mas, segundo João, parece que os judeus não quiseram dizer os crimes, para que Pilatos, seguindo a autoridade deles, deixasse de perguntar o que lhe lançavam em rosto; mas por isso só o cresse culpado, porque merecera que lhe fosse entregue por eles.",
+   "nota": "«objicerent» → «lançavam em rosto»; «tantum» → «só»; «meruisset» → «merecera»."
+  },
+  {
+   "bloco": "secao 9 trecho 18",
+   "latim": "Sed nonne lex praecepit, ne malefactoribus, praesertim seductoribus adeo qualem istum putabant, parcant?",
+   "traducao": "Mas não preceituou a lei que não poupem os malfeitores, sobretudo os sedutores, tais como julgavam este?",
+   "nota": "«nonne» → «não ...?»; «parcant» (com dativo) → «não poupem»."
+  },
+  {
+   "bloco": "secao 9 trecho 18",
+   "latim": "Ita ne omnem sensum nimia malitia perdidistis, ut ideo vos a sanguine innocentis impollutos esse credatis quia eum fundendum alteri traditis?",
+   "traducao": "Acaso perdestes todo o senso por malícia excessiva, a ponto de crerdes estar imunes do sangue do inocente, porque o entregais a outro para ser derramado?",
+   "nota": "«Ita ne» (interrogativo) → «Acaso»; «impollutos» → «imunes» (alternativa «não manchados»); «fundendum» → «para ser derramado»."
+  },
+  {
+   "bloco": "secao 9 trecho 19",
+   "latim": "Sed quod alio modo interficiebant, monstrat Stephanus ab eis lapidatus: et ideo subditur: Ut sermo Jesu impleretur quem dixit significans qua morte esset moriturus: quoniam scilicet Judaeis crucifigere non licebat.",
+   "traducao": "Mas que matavam de outro modo, mostra-o Estêvão por eles apedrejado: e por isso se acrescenta: Para que se cumprisse a palavra de Jesus, que disse, significando de que morte havia de morrer: porque, a saber, aos judeus não era lícito crucificar.",
+   "nota": "«Stephanus» → «Estêvão» (sem precedente em portugues/ na grafia; usei a forma de uso); «scilicet» → «a saber»; «quoniam» causal → «porque»."
+  },
+  {
+   "bloco": "secao 9 trecho 20",
+   "latim": "Sic enim legimus apud Marcum, cap. 10, ubi ait: «Ecce ascendimus Hierosolymam, et Filius hominis tradetur principibus sacerdotum et scribis, et tradent eum Gentibus.»",
+   "traducao": "Assim, com efeito, lemos em Marcos, cap. 10, onde diz: “Eis que subimos a Jerusalém, e o Filho do homem será entregue aos príncipes dos sacerdotes e aos escribas, e o entregarão às nações.”",
+   "nota": "Citação de Mc 10,33; «Hierosolymam» → «Jerusalém»."
+  },
+  {
+   "bloco": "secao 10 trecho 3",
+   "latim": "His verbis ostendit Pilatus Judaeos objecisse hoc criminis, ut diceret se esse regem Judaeorum.",
+   "traducao": "Com estas palavras Pilatos mostra que os judeus lançaram em rosto este crime, que dizia ser ele rei dos judeus.",
+   "nota": "«hoc criminis» → «este crime»; «ut diceret» (consecutivo) → «que dizia»; sujeito de «diceret»: Jesus; perguntado em G."
+  },
+  {
+   "bloco": "secao 10 trecho 5",
+   "latim": "Innuit ex hoc, Pilatum esse vecordem, ac indiscrete judicantem; ac si diceret: Si hoc ex te ipso loqueris, pande signa meae rebellionis: at si ab aliis percepisti, inquisitionem fac ordinariam.",
+   "traducao": "Insinua com isto que Pilatos é insensato e julga sem discernimento; como se dissesse: Se falas isto de ti mesmo, declara os sinais da minha rebelião; mas, se o soubeste de outros, faz uma investigação regular.",
+   "nota": "«vecordem» → «insensato»; «indiscrete» → «sem discernimento»; «ac si diceret» → «como se dissesse»; «percepisti» → «soubeste»."
+  },
+  {
+   "bloco": "secao 10 trecho 6",
+   "latim": "Sciebat utique Dominus et quod ipse interrogavit, et quod ille responsurus fuit; sed ut conscriberetur quod voluit ut sciretur.",
+   "traducao": "Sabia certamente o Senhor tanto o que ele mesmo perguntou quanto o que aquele havia de responder; mas para que ficasse escrito o que quis que se soubesse.",
+   "nota": "Indicação «(tractat. 115)» → «tratado 115»; a frase termina sem verbo principal depois de «sed»: traduzi à letra e perguntei em G."
+  },
+  {
+   "bloco": "secao 10 trecho 9",
+   "latim": "Reducit autem Pilatum non valde malum existentem, et vult ostendere quod non est homo nudus, sed Deus et Dei Filius: et quod formidaverat Pilatus, dissolvit tyrannidis suspicionem",
+   "traducao": "Reconduz, porém, Pilatos, que não era muito mau, e quer mostrar que não é um homem nu, mas Deus e Filho de Deus: e dissolve a suspeita de tirania que Pilatos temera",
+   "nota": "«Reducit» (sujeito Jesus) → «Reconduz»; «formidaverat» → «temera»; «homo nudus» → «homem nu» (mero homem)."
+  },
+  {
+   "bloco": "secao 10 trecho 10",
+   "latim": "Unde et hic non ait: Regnum meum non est in hoc mundo: sed non est de hoc mundo. De mundo enim est quidquid hominum a Deo quidem creatum, sed ex Adam vitiata stirpe generatum est factum est autem regnum non jam de mundo quidquid inde in Christo regeneratum est.",
+   "traducao": "Por isso aqui não diz: O meu reino não está neste mundo: mas, não é deste mundo. Do mundo é, com efeito, tudo o que de homens foi criado por Deus, mas gerado da estirpe viciada de Adão; feito, porém, reino já não do mundo é tudo o que daí foi regenerado em Cristo.",
+   "nota": "O latim não pontua entre «generatum est» e «factum est autem regnum» (falta ponto): pus ponto e vírgula e perguntei em G; «stirpe vitiata» → «estirpe viciada»."
+  },
+  {
+   "bloco": "secao 10 trecho 13",
+   "latim": "Vel ideo non dicit, Non est hic, sed non est hinc: nam regnat in mundo, et utitur ejus provisione, et juxta votum cunctis disponit; non est autem ab infimis constitutum regnum ejus, sed caelitus et ante saecula.",
+   "traducao": "Ou então, por isso não diz: Não está aqui, mas não é daqui: pois reina no mundo, e usa da sua providência, e dispõe tudo segundo o seu querer; não está, porém, o seu reino constituído pelas coisas ínfimas, mas do céu e antes dos séculos.",
+   "nota": "«Vel» no começo do bloco → «Ou então,»; «ejus provisione» → «da sua providência» (do mundo ou dele: li «dele», Cristo); «caelitus» → «do céu»."
+  },
+  {
+   "bloco": "secao 10 trecho 15",
+   "latim": "Dictum est enim, Tu dicis, ac si diceretur: Carnalis carnaliter dicis.",
+   "traducao": "Foi dito, com efeito, Tu o dizes, como se se dissesse: Carnal, carnalmente o dizes.",
+   "nota": "«ac si diceretur» → «como se se dissesse»; «Carnalis carnaliter» → «Carnal, carnalmente» (vocativo-apóstrofe a um só ouvinte)."
+  },
+  {
+   "bloco": "secao 10 trecho 15",
+   "latim": "Non est producenda hujus pronominis syllaba quod ait, In hoc natus sum, tamquam dixerit, In hac re natus sum: sed corripienda, tamquam dixerit. Ad hoc natus sum",
+   "traducao": "Não se deve alongar a sílaba deste pronome que diz, Para isto nasci, como se tivesse dito, Nesta coisa nasci: mas abreviá-la, como se tivesse dito. Para isto nasci",
+   "nota": "«producenda» / «corripienda» (gerundivos) → «não se deve alongar» / «abreviá-la»; traduzi à letra; o ponto depois de «dixerit» (antes de «Ad hoc») mantido; perguntado em G."
+  },
+  {
+   "bloco": "secao 10 trecho 19",
+   "latim": "Haec autem dicens, attrahit, et suadet fieri eorum quae dicuntur, auditorem: ita denique et eum cepit his brevibus verbis, ut quaereret, quid est veritas; sequitur enim:",
+   "traducao": "Dizendo isto, porém, atrai, e persuade o ouvinte a fazer-se das coisas que se dizem: assim, enfim, também o prendeu com estas breves palavras, a ponto de perguntar, Que é a verdade? pois se segue:",
+   "nota": "«fieri eorum ... auditorem» → «fazer-se ... ouvinte das coisas que se dizem» (a ordem do latim: «ouvinte» no fim); «sequitur enim:» → «pois se segue:»; o «;» antes de «sequitur» mantido como «?»; perguntado em G."
+  },
+  {
+   "bloco": "secao 11 trecho 3",
+   "latim": "Vel non expectabat audire responsum, quia forte indignus fuit audire.",
+   "traducao": "Ou então, não esperava ouvir a resposta, porque talvez fosse indigno de ouvir.",
+   "nota": "«Vel» no começo do bloco → «Ou então,»; «forte» → «talvez» + subjuntivo («fosse»); o latim traz o indicativo «fuit»; perguntado em G."
+  },
+  {
+   "bloco": "secao 11 trecho 4",
+   "latim": "Non dixit: Quia peccavit, et dignus est morte, donate eum festo; sed primum eum excusans, tum rogat ex abundanti, ut si nollent eum ut innocentem dimittere, saltem obnoxium donarent tempori",
+   "traducao": "Não disse: Porque pecou, e é digno de morte, concedei-o à festa; mas, primeiro desculpando-o, depois pede em abundância, para que, se não quisessem soltá-lo como inocente, ao menos o concedessem, como culpado, ao tempo",
+   "nota": "«Quia» que abre fala → aqui «Porque», pois o «Quia peccavit» é razão e não fala (pergunta em G); «obnoxium» → «culpado»; «ex abundanti» → «em abundância»; «tempori» → «ao tempo» (à festa)."
+  },
+  {
+   "bloco": "secao 11 trecho 6",
+   "latim": "Avelli enim ex ejus corde non potuit Jesum regem Judaeorum esse, tamquam hoc ibi sicut in titulo ipsa veritas fixerit de qua quid esset interrogavit.",
+   "traducao": "Não pôde, com efeito, arrancar-se-lhe do coração que Jesus fosse o rei dos judeus, como se a própria verdade, sobre a qual perguntou o que fosse, o tivesse fixado ali como num título.",
+   "nota": "«Avelli ... non potuit Jesum ... esse» → «Não pôde arrancar-se-lhe ... que Jesus fosse»; «fixerit» → «tivesse fixado» (o título da cruz); «de qua quid esset interrogavit» → «sobre a qual perguntou o que fosse»."
+  },
+  {
+   "bloco": "secao 11 trecho 7",
+   "latim": "Pulchre autem Pilatus respondet per hoc quod in nullo Jesus erraverit; sed frustra inquietetur ab eis velut regnum desiderans.",
+   "traducao": "Pilatos responde belamente, por isto: que em nada Jesus errou; mas inutilmente é inquietado por eles como desejando um reino.",
+   "nota": "«erraverit» e «inquietetur» (subjuntivos de oração dependente) → «errou» e «é inquietado»; «velut ... desiderans» → «como desejando»."
+  },
+  {
+   "bloco": "secao 11 trecho 7",
+   "latim": "Non enim eum qui se regem assereret ac aemulum Romanae potestatis, Romanorum vicarius absolvisset.",
+   "traducao": "Não teria, com efeito, absolvido o vigário dos romanos aquele que se afirmasse rei e êmulo do poder romano.",
+   "nota": "«absolvisset» (irreal) → «teria absolvido»; «vicarius» → «vigário»; «Romanorum» → «dos romanos»."
+  },
+  {
+   "bloco": "secao 11 trecho 7",
+   "latim": "Quamobrem in hoc quod dixit, Regem Judaeorum absolvam, prorsus innoxium Jesum prodit, illuditque Judaeos; quasi dicat: Quem vos criminamini ut regem se putantem, hunc ego absolvi jubeo quasi talem non existentem.",
+   "traducao": "Por isso, no que disse, Soltarei o Rei dos judeus, revela Jesus totalmente inocente, e escarnece dos judeus; como se dissesse: Aquele a quem vós acusais como julgando-se rei, a este eu mando absolver como não sendo tal.",
+   "nota": "«Regem Judaeorum absolvam» (o Evangelho traz «dimittam»): «absolvam» traduzido «Soltarei»; «Quamobrem» → «Por isso»; «illuditque» → «e escarnece de»; «quasi dicat» → «como se dissesse»."
   }
  ],
  "erros_de_parma": [
@@ -350,6 +506,14 @@
    "le": "solere",
    "traducao": "costumavam exercer",
    "nota": "«sclere» → «solere»."
+  },
+  {
+   "chave": "l453:490:2140",
+   "bloco": "secao 9 trecho 9",
+   "parma": "Jusum,",
+   "le": "Jesum",
+   "traducao": "discípulos de Jesus",
+   "nota": "«Jusum» → «Jesum»."
   }
  ],
  "exames": {
