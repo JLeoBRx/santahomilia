@@ -78,7 +78,8 @@ seções 5 a 27 foram o ciclo 1 (tarefa 2-03), revisto e fechado pelo revisor em
 (ciclo 2, revisto e fechado pelo revisor e aprovado pelo responsável em
 29/12/2026), jo04 e jo05 (ciclo 3, revisto e fechado pelo revisor e aprovado
 pelo responsável em 29/12/2026) e jo07 e jo12 (ciclo 4, revisto e fechado pelo
-revisor em 29/12/2026), em `portugues/`: não os altere.
+revisor em 29/12/2026 e aprovado pelo responsável em 30/12/2026), em
+`portugues/`: não os altere.
 
 ## 3. Regras que não se quebram
 
@@ -444,8 +445,8 @@ omitida, trecho inteiro mal entendido). Nesse caso:
 ## 10. Commits
 
 - **Mensagem:** em português, começando por «Catena João 2-03 (oficina):»,
-  seguida do que foi feito. Exemplo: «Catena João 2-03 (oficina): jo07
-  entregue para revisão (ciclo 4)».
+  seguida do que foi feito. Exemplo: «Catena João 2-03 (oficina): jo08
+  entregue para revisão (ciclo 5)».
 - **Antes de cada commit, confira o diff:**
   - que só mudou `joao/oficina/` (`git diff --cached --stat`);
   - que não há caminhos da máquina, e-mails ou identificadores de modelo:

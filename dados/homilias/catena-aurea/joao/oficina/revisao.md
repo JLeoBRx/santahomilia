@@ -147,11 +147,11 @@ Da revisão de jo07 e jo12 (29/12/2026; revisão completa abaixo):
 
 ## Próxima tarefa
 
-**Ciclo 5 (jo08, jo11, jo13, jo18): aguarda a autorização do responsável.** O
-ciclo 4 (jo07, jo12) foi entregue em 29/12/2026, revisto e fechado pelo
-revisor no mesmo dia (revisão abaixo) e aguarda a avaliação do responsável: os
-dois capítulos estão em `portugues/`. O plano foi refeito em ciclos maiores
-(acima). Autorizado o ciclo 5, o tradutor:
+**Ciclo 5 (jo08, jo11, jo13, jo18): autorizado pelo responsável em 30/12/2026.**
+O ciclo 4 (jo07, jo12) foi entregue em 29/12/2026, revisto e fechado pelo
+revisor no mesmo dia (revisão abaixo) e aprovado pelo responsável em
+30/12/2026: os dois capítulos estão em `portugues/`. O plano foi refeito em
+ciclos maiores (acima). O tradutor:
 
 1. lê as lições acima, as de Marcos, as do piloto e as dos ciclos 1 a 4, e a
    revisão do ciclo 4 (abaixo), com as respostas às suas perguntas;

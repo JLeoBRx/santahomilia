@@ -507,7 +507,7 @@
      {
       "id": "2-03",
       "titulo": "Ciclos de tradução (jo01 completo a jo21), com revisão e correções aplicadas pelo revisor",
-      "estado": "em andamento: ciclos 1, 2 e 3 concluídos e aprovados; ciclo 4 concluído, aguarda a avaliação do responsável",
+      "estado": "em andamento: ciclos 1 a 4 concluídos e aprovados; ciclo 5 autorizado",
       "plano": "joao/oficina/revisao.md, «Plano dos lotes», na ordem do calendário: ciclo 1, jo01 (seções 5 a 27, calibragem); ciclo 2, jo03, jo02 e jo09; ciclo 3, jo04 e jo05; ciclo 4, jo07 e jo12; ciclo 5, jo08, jo11, jo13 e jo18; ciclo 6, jo19, jo20, jo21 e jo06; ciclo 7, jo10, jo14, jo15, jo16 e jo17. Cada lote depende da autorização do responsável. Os ciclos 5 a 7 foram refeitos na revisão do ciclo 4 (29/12/2026), a pedido do responsável («Vmaos fazer rodadas com quantidade maiores para evitar eu ter que repassar muitas etapas»): os cinco ciclos do plano original (5 a 9) passaram a três, com cerca de 32.000 a 37.000 palavras latinas cada um; o plano original fica em «plano_original» e no caderno do revisor.",
       "ciclos": [
        {
@@ -585,7 +585,7 @@
        {
         "ciclo": 4,
         "capitulos": "jo07 e jo12",
-        "estado": "concluído; aguarda a avaliação do responsável: jo07 e jo12 entregues, revistos e fechados; os dois capítulos estão em joao/portugues/",
+        "estado": "concluído e aprovado pelo responsável: jo07 e jo12 entregues, revistos e fechados; os dois capítulos estão em joao/portugues/",
         "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 29/12/2026 (UTC), à pergunta «Aprova o ciclo 3 (jo04, jo05) e autoriza o ciclo 4 (jo07, jo12)?»",
         "entregas": [
          {
@@ -606,7 +606,14 @@
         "motivos_corrigidos": "Antes de aplicar, as citações latinas dos motivos foram conferidas com o latim de trabalho: catorze, todas de jo12, estavam de memória e foram corrigidas; duas correções anotadas caíram porque a tradução já estava certa (jo12, seção 4, trecho 12, e seção 5, trecho 6), e três caíram ao conferir com a tabela D5, porque a tradução já seguia a leitura certa (jo07, seção 7, trecho 18; jo12, seção 1, trecho 20, e seção 3, trecho 13).",
         "limitacoes": "jo12, seção 1, trecho 7: a indicação «cap. 89» do livro 2 da Harmonia dos evangelistas fica como Parma imprime, embora o livro 2 tenha 80 capítulos e o trecho seguinte de Agostinho traga «cap. 79»: o número certo não foi confirmado. jo07, seção 6, trecho 17: «seipsos; Quis» não foi conferido na imagem e fica como está.",
         "para_o_fecho_da_etapa_2": "Um deslize da revisão do ciclo 3: jo04 (uma vez) e jo05 (duas vezes) trazem «Sobre a concórdia dos Evangelistas», e a tabela de Marcos dá «Harmonia dos evangelistas» para «de cons. Evang.»; fica para o fecho da Etapa 2, com as uniformizações do ciclo 3, porque toca capítulos já aprovados. O exemplo da lição do ciclo 3 que dava a forma errada foi corrigido no caderno do revisor.",
-        "plano_refeito": "A pedido do responsável, durante a revisão do ciclo 4 («Vmaos fazer rodadas com quantidade maiores para evitar eu ter que repassar muitas etapas»), os ciclos 5 a 9 do plano original passaram a três: ciclo 5, jo08, jo11, jo13 e jo18 (cerca de 36.850 palavras latinas); ciclo 6, jo19, jo20, jo21 e jo06 (cerca de 31.650); ciclo 7, jo10, jo14, jo15, jo16 e jo17 (cerca de 36.500). O teste do plano passou a contar sete ciclos."
+        "plano_refeito": "A pedido do responsável, durante a revisão do ciclo 4 («Vmaos fazer rodadas com quantidade maiores para evitar eu ter que repassar muitas etapas»), os ciclos 5 a 9 do plano original passaram a três: ciclo 5, jo08, jo11, jo13 e jo18 (cerca de 36.850 palavras latinas); ciclo 6, jo19, jo20, jo21 e jo06 (cerca de 31.650); ciclo 7, jo10, jo14, jo15, jo16 e jo17 (cerca de 36.500). O teste do plano passou a contar sete ciclos.",
+        "aprovacao": "«Aprovar e autorizar», resposta do responsável, em 30/12/2026 (UTC), à pergunta «Aprova o ciclo 4 (jo07, jo12) e autoriza o ciclo 5 (jo08, jo11, jo13, jo18)?»"
+       },
+       {
+        "ciclo": 5,
+        "capitulos": "jo08, jo11, jo13 e jo18",
+        "estado": "autorizado; aguarda a entrega do tradutor",
+        "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 30/12/2026 (UTC), à pergunta «Aprova o ciclo 4 (jo07, jo12) e autoriza o ciclo 5 (jo08, jo11, jo13, jo18)?»"
        }
       ],
       "plano_original": "joao/oficina/revisao.md, «Plano dos lotes», na ordem do calendário: ciclo 1, jo01 (seções 5 a 27, calibragem); ciclo 2, jo03, jo02 e jo09; ciclo 3, jo04 e jo05; ciclo 4, jo07 e jo12; ciclo 5, jo08 e jo11; ciclo 6, jo13, jo18 e jo19; ciclo 7, jo20, jo21 e jo06; ciclo 8, jo10, jo14 e jo15; ciclo 9, jo16 e jo17. Cada lote depende da autorização do responsável. (plano da tarefa 2-02, de 27/12/2026; os ciclos 5 a 9 foram refeitos na revisão do ciclo 4: ver «plano»)"
