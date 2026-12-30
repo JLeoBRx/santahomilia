@@ -354,6 +354,222 @@
    "latim": "illud scilicet Gen. 15: «Credidit Abraham Deo, et reputatum eis illi ad justitiam.»",
    "traducao": "aquela, a saber, de Gn 15: “Abraão creu em Deus, e isso lhe foi imputado como justiça.”",
    "nota": "«eis» → «est» (tabela D5, l371:1771:2636): «reputatum est illi ad justitiam» → «isso lhe foi imputado como justiça»; Gn 15 (15,6)."
+  },
+  {
+   "bloco": "secao 10 evangelho",
+   "latim": "Quare loquelam meam non cognoscitis?",
+   "traducao": "Por que não conheceis a minha linguagem?",
+   "nota": "«loquelam» → «linguagem» (alternativa: «fala»)."
+  },
+  {
+   "bloco": "secao 10 trecho 3",
+   "latim": "latenter designantes, ex adulterio productum fore Salvatorem",
+   "traducao": "designando às ocultas que o Salvador fora gerado de adultério",
+   "nota": "«productum fore» (infinitivo futuro passivo, depois de «designantes») → «fora gerado» (já nascido); alternativa «seria»."
+  },
+  {
+   "bloco": "secao 10 trecho 3",
+   "latim": "Sed magis mihi videtur quod conrixando responderunt.",
+   "traducao": "Mas parece-me antes que responderam altercando.",
+   "nota": "«conrixando» (gerúndio) → «altercando»; Arquivo e Vivès trazem «conrixando»; não consultei dicionário; alternativa: «brigando». Perguntado em G."
+  },
+  {
+   "bloco": "secao 10 trecho 4",
+   "latim": "Et nimirum ex fornicatione multi eorum nati erant; etenim illicitas commixtiones faciebant; non tamen hoc redarguit",
+   "traducao": "E sem dúvida muitos deles tinham nascido de fornicação; pois faziam uniões ilícitas; contudo não os redargüiu nisto",
+   "nota": "«nimirum» → «sem dúvida»; «non tamen hoc redarguit» → «contudo não os redargüiu nisto» (sujeito: Cristo)."
+  },
+  {
+   "bloco": "secao 10 trecho 5",
+   "latim": "Exisse enim ad incorporalis nativitatis retulit nomen",
+   "traducao": "Pois referiu o ter saído ao nome de nascimento incorpóreo",
+   "nota": "«Exisse» é palavra citada como palavra; sem aspas no latim, sem aspas na tradução («o ter saído»); alternativa: pôr aspas."
+  },
+  {
+   "bloco": "secao 10 trecho 6",
+   "latim": "Sic ergo, quod de Deo processit Verbum, aeterna processio est",
+   "traducao": "Assim, pois, o que procedeu de Deus, o Verbo, é processão eterna",
+   "nota": "«quod ... Verbum» → «o que ..., o Verbo» (oração substantiva); sujeito «processio»; alternativa «o fato de o Verbo ter procedido»."
+  },
+  {
+   "bloco": "secao 10 trecho 6",
+   "latim": "Dicitis Deum patrem, cognoscite me vel fratrem.",
+   "traducao": "Dizeis que Deus é vosso pai, conhecei-me ao menos como irmão.",
+   "nota": "«vel fratrem» → «ao menos como irmão»; alternativa: «ou como irmão»."
+  },
+  {
+   "bloco": "secao 10 trecho 8",
+   "latim": "de quibus in Hieremia, cap. 23, dicitur: «Non mittebam eos, et ipsi currebant.»",
+   "traducao": "dos quais se diz em Jeremias, cap. 23: “Não os enviava, e eles mesmos corriam.”",
+   "nota": "Citação de Jr 23,21: «Non mittebam»; o latim não traz sujeito expresso; traduzi sem «Eu»."
+  },
+  {
+   "bloco": "secao 10 trecho 8",
+   "latim": "unde Dominus ad eum, Act. 9: «Quare me persequeris?»",
+   "traducao": "por isso o Senhor lhe diz, At 9: “Por que me persegues?”",
+   "nota": "«Act.» → «At»."
+  },
+  {
+   "bloco": "secao 10 trecho 8",
+   "latim": "Si ego verum est quod hic dicitur",
+   "traducao": "Se, pois, é verdade o que aqui se diz",
+   "nota": "«ego» → «ergo» (tabela D5, l372:2060:1498): «Si ergo verum est» → «Se, pois, é verdade»; a tradução traduz «ergo»."
+  },
+  {
+   "bloco": "secao 10 trecho 8",
+   "latim": "Quando vero Deus alicujus fit pater, nisi quando mandata ejus custodit?",
+   "traducao": "Quando, porém, Deus se faz pai de alguém, senão quando este guarda os seus mandamentos?",
+   "nota": "Sujeito de «custodit»: «alicujus» (o homem) → «este»."
+  },
+  {
+   "bloco": "secao 11 evangelho",
+   "latim": "et in veritate noa stetit, quia non est veritas in eo.",
+   "traducao": "e não permaneceu na verdade, porque não há verdade nele.",
+   "nota": "«noa» → «non» (tabela D5, l362:2709:1882; assim Vivès): «não permaneceu»; a negação alcança «stetit»."
+  },
+  {
+   "bloco": "secao 11 evangelho",
+   "latim": "Cum loquitur mendacium, ex propriis loquitur, quia mendax est, et pater ejus.",
+   "traducao": "Quando fala a mentira, fala do que lhe é próprio, porque é mentiroso, e o pai dela.",
+   "nota": "«ex propriis» → «do que lhe é próprio»; «pater ejus» → «o pai dela» (da mentira, como o comentário explica: «pater mendacii»); alternativa: «o pai dele»."
+  },
+  {
+   "bloco": "secao 11 trecho 2",
+   "latim": "quod essent illi velut natura mali, ducentes originem de gente contraria tenebrarum",
+   "traducao": "que eles seriam como natureza do mal, tirando a origem da nação contrária das trevas",
+   "nota": "«quod essent» (subjuntivo, opinião alheia) → «que eles seriam»; «gens» → «nação»."
+  },
+  {
+   "bloco": "secao 11 trecho 3",
+   "latim": "In hoc autem simile videntur incurrisse ei qui diceret alteram esse oculi videntis substantiam et alteram caligantis vel se avertentis",
+   "traducao": "Nisto, porém, parecem ter incorrido em algo semelhante a quem dissesse que uma é a substância do olho que vê e outra a do que tem a vista turva ou se desvia",
+   "nota": "«simile ... ei qui diceret» → «algo semelhante a quem dissesse»; «caligantis vel se avertentis» → «do que tem a vista turva ou se desvia»."
+  },
+  {
+   "bloco": "secao 11 trecho 6",
+   "latim": "Et non dixit, Opera, sed desideria ejus facitis, ostendens quoniam vehementer et ille et ipsi ab occisionibus possidentur",
+   "traducao": "E não disse: Obras, mas: fazeis os desejos dele, mostrando que tanto ele como eles são possuídos veementemente pelas mortes",
+   "nota": "«quoniam» depois de «ostendens» → «que»; «ab occisionibus» → «pelas mortes»."
+  },
+  {
+   "bloco": "secao 11 trecho 7",
+   "latim": "ac per hoc falsus et fallax, quia pia subjectione noluit tenere quod naturae est affectans per superbam elationem simulare quod non est",
+   "traducao": "e por isso falso e enganador, porque, por piedosa sujeição, não quis manter o que é da natureza, pretendendo, por soberba elevação, simular o que não é",
+   "nota": "«affectans» → «pretendendo»; «fallax» → «enganador»; «quod naturae est» → «o que é da natureza»."
+  },
+  {
+   "bloco": "secao 11 trecho 7",
+   "latim": "«Ab initio diabolus peccat,»",
+   "traducao": "“Desde o princípio o diabo peca,”",
+   "nota": "Citação de 1Jo 3,8; a vírgula dentro das aspas, como em Parma."
+  },
+  {
+   "bloco": "secao 11 trecho 7",
+   "latim": "hoc intelligunt, si naturale est, nullo modo esse peccatum",
+   "traducao": "entendem assim: se é natural, não é de modo nenhum pecado",
+   "nota": "«nullo modo esse peccatum» → «não é de modo nenhum pecado»."
+  },
+  {
+   "bloco": "secao 11 trecho 7",
+   "latim": "«Quomodo cecidit Lucifer, qui mane oriebatur?»",
+   "traducao": "“Como caiu Lúcifer, que de manhã nascia?”",
+   "nota": "Is 14,12; terceira pessoa como no latim."
+  },
+  {
+   "bloco": "secao 11 trecho 7",
+   "latim": "quae si aliter convenientius intelligi nequent, oportet ut quod dictum est",
+   "traducao": "se isto não pode ser entendido mais convenientemente de outro modo, convém que o que foi dito",
+   "nota": "«nequent» → «nequeunt» (tabela D5, l373:597:2752): «não podem» → no singular «isto não pode»? O sujeito é «quae» (plural: as passagens); traduzi «se isto não pode»; alternativa: «se estas passagens não podem». «oportet» impessoal → «convém»."
+  },
+  {
+   "bloco": "secao 11 trecho 7",
+   "latim": "et illud quod ab initio diabolus peccat, non ab initio ex quo creatus est, peccare putandus est, sed ab initio peccati",
+   "traducao": "e aquilo de que o diabo peca desde o princípio, não se deve julgar que peque desde o princípio em que foi criado, mas desde o princípio do pecado",
+   "nota": "Gerundivo «putandus est» → «deve-se julgar»; «peccare putandus est» tem o diabo como sujeito."
+  },
+  {
+   "bloco": "secao 11 trecho 8",
+   "latim": "secundum illud Psal. 71: «Mihi autem paulisper commoti sunt pedes,»",
+   "traducao": "segundo aquilo do Sl 71: “A mim, porém, por pouco se moveram os pés,”",
+   "nota": "«Psal. 71» → «Sl 71» (o texto citado é de Sl 72,2 da Vulgata; traduzi o número do latim; perguntado em G)."
+  },
+  {
+   "bloco": "secao 11 trecho 8",
+   "latim": "Impossibile autem est aliquam rationalem substantiam de cunctis opinari falso, et de nullo vel exiliter rectitudinem conspicere.",
+   "traducao": "É impossível, porém, que alguma substância racional opine falsamente sobre todas as coisas, e sobre nenhuma discirna, ainda que tenuemente, a retidão.",
+   "nota": "O alcance de «de nullo» (negação sobre «conspicere»); «vel exiliter» → «ainda que tenuemente»."
+  },
+  {
+   "bloco": "secao 11 trecho 10",
+   "latim": "quo mendacio tamquam veneno serpens hominem occideret",
+   "traducao": "com a qual mentira, como com veneno, a serpente matou o homem",
+   "nota": "Relativa com subjuntivo («occideret») → «com a qual ... matou»."
+  },
+  {
+   "bloco": "secao 11 trecho 11",
+   "latim": "ad Evam dicens: Quoniam invidens vobis, lignum inhibuit",
+   "traducao": "dizendo a Eva: Que, tendo inveja de vós, proibiu o lenho",
+   "nota": "«Quoniam» que abre a fala → «Que» (lição do ciclo 1); alternativa: «Porque» ou não traduzir (lição do ciclo 4); perguntado em G."
+  },
+  {
+   "bloco": "secao 11 trecho 11",
+   "latim": "Job cap. 1: «An gratis colit Job Dominum?»",
+   "traducao": "Jó, cap. 1: “Acaso Jó cultua o Senhor de graça?”",
+   "nota": "«An» em pergunta → «Acaso»; «Job» → «Jó» (precedente: Jó 12)."
+  },
+  {
+   "bloco": "secao 11 trecho 12",
+   "latim": "secundum illud Psalmi 111: «Omnis homo mendax.»",
+   "traducao": "segundo aquilo do Sl 115: “Todo homem é mentiroso.”",
+   "nota": "«111:» → «115» (tabela D5, l373:1454:2346): a citação é do Sl 115,11 da Vulgata; traduzi pela leitura da D5."
+  },
+  {
+   "bloco": "secao 11 trecho 12",
+   "latim": "«Ego dixi, Dii estis:» Psalm. 81.",
+   "traducao": "“Eu disse: Sois deuses:” Sl 81.",
+   "nota": "«Psalm. 81» → «Sl 81» depois das aspas, como em Parma."
+  },
+  {
+   "bloco": "secao 11 trecho 12",
+   "latim": "Nam si quis mendax non est, hujusmodi non est homo tantum",
+   "traducao": "Pois se alguém não é mentiroso, um tal não é apenas homem",
+   "nota": "«non est homo tantum» → «não é apenas homem» (o alcance da negação: «tantum»)."
+  },
+  {
+   "bloco": "secao 11 trecho 13",
+   "latim": "ab ipso enim forma data est fratricidii, quem dixit mendacium de propriis loqui",
+   "traducao": "dele, com efeito, foi dada a forma do fratricídio, a quem disse falar a mentira do que é próprio",
+   "nota": "«quem dixit ... loqui» (acusativo com infinitivo; «quem» = Caim; sujeito de «dixit» = o Senhor); Vivès e Tesseract trazem «quem dixit mendacium»; perguntado em G."
+  },
+  {
+   "bloco": "secao 11 trecho 14",
+   "latim": "Ego autem quia veritatem dico vobis, non creditis mihi.",
+   "traducao": "Eu, porém, porque vos digo a verdade, não credes em mim.",
+   "nota": "O trecho traz «quia ... vobis»; o Evangelho, «si veritatem dico»; traduzi o trecho como está; perguntado em G."
+  },
+  {
+   "bloco": "secao 11 trecho 16",
+   "latim": "Quis ex vobis arguet me de peccato?.",
+   "traducao": "Quem de vós me arguirá de pecado?.",
+   "nota": "O latim traz «?.»; mantive o sinal; perguntado em G."
+  },
+  {
+   "bloco": "secao 11 trecho 20",
+   "latim": "sed etiam praecogniti quod non erant credituri ea fide qua possent a peccatorum obligatione liberari",
+   "traducao": "mas também pré-conhecidos como os que não iam crer com a fé pela qual pudessem ser libertados da obrigação dos pecados",
+   "nota": "«praecogniti» → «pré-conhecidos»; «credituri» → «iam crer»; «ea fide qua» → «com a fé pela qual»."
+  },
+  {
+   "bloco": "secao 11 trecho 21",
+   "latim": "Nam sunt nonnulli qui praecepta Dei nec aure corporis percipere dignantur",
+   "traducao": "Pois há alguns que nem se dignam perceber os preceitos de Deus com o ouvido do corpo",
+   "nota": "«nonnulli» → «alguns» (não conferi precedente); alternativa: «não poucos»."
+  },
+  {
+   "bloco": "secao 11 trecho 21",
+   "latim": "sed post lacrymarum tempus ad iniquitatem redunt; hi profecto Verba Dei non audiunt",
+   "traducao": "mas depois do tempo das lágrimas voltam à iniquidade; estes, sem dúvida, não ouvem as Palavras de Deus",
+   "nota": "«redunt;» → «redeunt» (tabela D5, l374:728:2398): «voltam»; «Verba» com maiúscula no latim: «Palavras» (como Parma)."
   }
  ],
  "erros_de_parma": [
@@ -436,12 +652,53 @@
    "le": "est",
    "traducao": "isso lhe foi imputado como justiça",
    "nota": "«eis» → «est»."
+  },
+  {
+   "chave": "l372:2060:1498",
+   "bloco": "secao 10 trecho 8",
+   "parma": "ego",
+   "le": "ergo",
+   "traducao": "Se, pois, é verdade o que aqui se diz",
+   "nota": "«ego» → «ergo»."
+  },
+  {
+   "chave": "l362:2709:1882",
+   "bloco": "secao 11 evangelho",
+   "parma": "noa",
+   "le": "non",
+   "traducao": "e não permaneceu na verdade",
+   "nota": "«noa» → «non»."
+  },
+  {
+   "chave": "l373:1454:2346",
+   "bloco": "secao 11 trecho 12",
+   "parma": "111:",
+   "le": "115",
+   "traducao": "Sl 115",
+   "nota": "«111:» → «115»."
+  },
+  {
+   "chave": "l373:597:2752",
+   "bloco": "secao 11 trecho 7",
+   "parma": "nequent,",
+   "le": "nequeunt",
+   "traducao": "se isto não pode ser entendido",
+   "nota": "«nequent,» → «nequeunt»."
+  },
+  {
+   "chave": "l374:728:2398",
+   "bloco": "secao 11 trecho 21",
+   "parma": "redunt;",
+   "le": "redeunt",
+   "traducao": "voltam à iniquidade",
+   "nota": "«redunt;» → «redeunt»."
   }
  ],
  "exames": {
   "secao 2 evangelho: fórmula": "«Sequitur» é o verbo «seguir» («Qui sequitur me» → «Quem me segue»), não a fórmula de ligação «Sequitur:» → «Segue-se:».",
   "secao 2 trecho 6: fórmula": "As duas ocorrências são o verbo «seguir» («Qui sequitur me», «Qui sequitur, inquit»): «Quem me segue», «Quem segue»; não é a fórmula de ligação.",
   "secao 2 trecho 4: algarismos": "O latim traz «supra i» (o algarismo romano «i» de Parma, Jo 1,3); traduzi «acima em 1».",
-  "secao 3 trecho 1: fórmula": "«Qui sequitur me» é o verbo «seguir» («Quem me segue», citação de Jo 8,12), não a fórmula de ligação «Sequitur:»."
+  "secao 3 trecho 1: fórmula": "«Qui sequitur me» é o verbo «seguir» («Quem me segue», citação de Jo 8,12), não a fórmula de ligação «Sequitur:».",
+  "secao 11 trecho 12: algarismos": "111 → 115 é a leitura da tabela D5 (l373:1454:2346): a citação «Omnis homo mendax» é do Sl 115,11; 81 e 16 estão no latim."
  }
 }
