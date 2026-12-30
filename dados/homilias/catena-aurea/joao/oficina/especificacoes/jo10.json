@@ -12,6 +12,18 @@
    "latim": "dicit enim Apostolus, 1 Corinth. 14: «Si tradidero corpus meum ita ut ardeam, caritatem autem non habeam, nihil mihi prodest.»",
    "traducao": "diz, com efeito, o Apóstolo, 1Cor 13: “Se eu entregar o meu corpo de modo que arda, mas não tiver caridade, de nada me aproveita.”",
    "nota": "«14» → «13» (D5, l385:1068:3147): a citação «Si tradidero corpus meum» é de 1Cor 13,3; «Apostolus» → «o Apóstolo» (Paulo, maiúscula); «Si tradidero corpus meum ita ut ardeam» → «Se eu entregar o meu corpo de modo que arda» (futuro anterior → futuro do subjuntivo); as aspas “ ” espelham as « » do latim."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "latim": "Diligo oves meas, et ipsa me diligentes obsequuntur: qui enim veritatem non diligit, adhuc minime cognovit.",
+   "traducao": "Amo as minhas ovelhas, e elas, amando-me, obedecem-me: quem, com efeito, não ama a verdade, ainda não a conheceu de modo algum.",
+   "nota": "«ipsa» → «ipsae» (D5, l386:472:2745): «ipsae» é o sujeito feminino plural («as ovelhas»), e «me diligentes» concorda com ele («amando-me»); «obsequuntur» → «obedecem-me»; «Ac si aperte dicat» → «Como se dissesse abertamente» (fórmula fixa); «qui enim veritatem non diligit, adhuc minime cognovit» → «quem, com efeito, não ama a verdade, ainda não a conheceu de modo algum»."
+  },
+  {
+   "bloco": "secao 4 trecho 25",
+   "latim": "Sed quod daemonium eum habebat ostendunt alii ab his quae fecit:",
+   "traducao": "Mas que não tinha demônio mostram outros, pelas coisas que fez:",
+   "nota": "«eum» → «non» (D5, l387:587:3397): a leitura é «Sed quod daemonium non habebat ostendunt alii», como diz o versículo seguinte (Jo 10,21); «ab his quae fecit» → «pelas coisas que fez»."
   }
  ],
  "erros_de_parma": [
@@ -30,6 +42,22 @@
    "le": "13",
    "traducao": "diz, com efeito, o Apóstolo, 1Cor 13:",
    "nota": "«14:» → «13» (1Cor 13,3)."
+  },
+  {
+   "chave": "l386:472:2745",
+   "bloco": "secao 4 trecho 2",
+   "parma": "ipsa",
+   "le": "ipsae",
+   "traducao": "e elas, amando-me, obedecem-me",
+   "nota": "«ipsa» → «ipsae»."
+  },
+  {
+   "chave": "l387:587:3397",
+   "bloco": "secao 4 trecho 25",
+   "parma": "eum",
+   "le": "non",
+   "traducao": "Mas que não tinha demônio mostram outros",
+   "nota": "«eum» → «non»."
   }
  ],
  "exames": {

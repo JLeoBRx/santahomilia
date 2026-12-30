@@ -3,7 +3,7 @@
 @original latim/jo10.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 6, 2026-12-31); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo10.json
-@parcial secoes 1-3
+@parcial secoes 1-5
 
 @secao 1 | Vulgata Jo 10,1-6 | atual Jo 10,1-6 | Parma p. 370 (Evangelho), p. 371–372 (comentário)
 
@@ -181,3 +181,178 @@ Deve-se amar o pastor, acautelar-se do salteador, tolerar o mercenário. Pois o 
 
 @trecho Agostinho | sobre João (tratado 46)
 Nem, com efeito, se diria mercenário, se não recebesse do que o contrata uma paga. Os filhos esperam com paciência a herança eterna do pai, o mercenário deseja ansiosamente a paga temporal do que o contrata; e contudo pelas línguas de uns e de outros a divina glória de Cristo é divulgada. Daí, pois, fere ele por onde faz o mal, não por onde diz o bem: colhe o cacho, guarda-te do espinho: porque o cacho, às vezes nascido da raiz da videira, pende entre espinhos: muitos, com efeito, na Igreja, buscando as comodidades terrenas, anunciam Cristo, e por meio deles a voz de Cristo é ouvida; e as ovelhas seguem, não o mercenário, mas a voz do pastor por meio do mercenário.
+
+@secao 4 | Vulgata Jo 10,14-21 | atual Jo 10,14-21 | Parma p. 370 (Evangelho), p. 374–375 (comentário)
+
+@evangelho
+Eu sou o bom pastor, e conheço as minhas ovelhas, e as minhas me conhecem. Assim como o Pai me conhece, também eu conheço o Pai, e ponho a minha vida pelas minhas ovelhas. E tenho outras ovelhas que não são deste redil; também a essas convém que eu traga; e ouvirão a minha voz, e haverá um só redil e um só pastor. Por isso o Pai me ama, porque eu ponho a minha vida para tornar a tomá-la. Ninguém ma tira; mas eu a ponho de mim mesmo. Tenho poder de pô-la, e tenho poder de tomá-la de novo. Este mandamento recebi de meu Pai. Houve de novo dissensão entre os judeus por causa destas palavras. Diziam, porém, muitos deles: Tem demônio, e enlouquece. Por que o escutais? Outros diziam: Estas palavras não são de quem tem demônio. Acaso pode um demônio abrir os olhos dos cegos?
+
+@trecho Crisóstomo | hom. 59
+O Senhor apresentou acima dois maus: um que furta, e mata e rouba: outro que não impede: insinuando por aquele os sediciosos, e confundindo por este os mestres dos judeus, que não cuidam das ovelhas confiadas. Mas Cristo distinguiu-se de ambos: daqueles, na verdade, que vieram para ferir, no que disse, Vim para que tenham vida; destes que desprezam as rapinas dos lobos, por aquilo que põe a vida pelas ovelhas; e por isso, como concluindo, acrescenta: Eu sou o bom pastor. Mas porque tinha dito acima que as ovelhas ouvem a voz do pastor, e o seguem; para que ninguém diga, Que dizes, pois, daqueles que não creem em ti? acrescenta em seguida: E conheço as minhas ovelhas e as minhas me conhecem: o que também Paulo mostra, dizendo, Rm 11: “O Senhor não rejeita o seu povo, que previu.”
+
+@trecho Gregório | hom. 14 sobre os Evangelhos
+Como se dissesse abertamente: Amo as minhas ovelhas, e elas, amando-me, obedecem-me: quem, com efeito, não ama a verdade, ainda não a conheceu de modo algum.
+
+@trecho Teofilato
+Daqui, porém, podes tirar a diferença entre o mercenário e o pastor: pois o mercenário ignora as ovelhas, porque raramente as visita; o pastor, porém, conhece as próprias ovelhas, como solícito para com elas.
+
+@trecho Crisóstomo | hom. 59
+Depois, para que não julgues igual a medida do conhecimento de Cristo e das ovelhas, acrescenta em seguida: Assim como o Pai me conhece, também eu conheço o Pai; como se dissesse: com tanta certeza o conheço quanto ele me conhece. Aqui, pois, o conhecimento é igual, ali não: pois se segue: E ponho a minha vida pelas minhas ovelhas.
+
+@trecho Gregório | hom., como acima
+Como se dissesse abertamente: Nisto consta que conheço o Pai e sou conhecido pelo Pai, porque ponho a minha vida pelas minhas ovelhas; isto é, com a caridade com que morro pelas minhas ovelhas, mostro quanto amo o Pai.
+
+@trecho Crisóstomo | hom. 59
+Isto também diz, mostrando que não é errante: porque também o Apóstolo, quando quis mostrar que ele mesmo era o verdadeiro mestre, contra os pseudoapóstolos apresentou o argumento dos perigos e das mortes.
+
+@trecho Teofilato
+Os sedutores, com efeito, não expuseram a sua vida pelas ovelhas, mas como mercenários abandonaram os que os seguiam. O Senhor, porém, para que não fossem presos, disse, abaixo em 18: Deixai ir estes.
+
+@trecho Gregório | hom. 14, como acima
+Como, porém, tinha vindo remir não só a Judeia, mas também a gentilidade, acrescenta: E tenho outras ovelhas que não são deste redil.
+
+@trecho Agostinho | Sobre as palavras do Senhor (sermão 50)
+Falava, com efeito, primeiro do redil da linhagem da carne de Israel; havia, porém, outros da linhagem da fé do mesmo Israel: estavam fora, estavam ainda entre as nações, predestinados, ainda não congregados. Não são, pois, deste redil, porque não são da linhagem da carne de Israel; mas serão deste redil: pois se segue: E a essas convém que eu traga.
+
+@trecho Crisóstomo | hom. 59
+Mostra que uns e outros estão dispersos, e não têm pastores. Segue-se: E ouvirão a minha voz; como se dissesse: Por que vos admirais se estes hão de me seguir e hão de ouvir a minha voz, quando vereis outros que me seguem, e ouvem a minha voz? Depois anuncia também a futura união deles: por isso acrescenta: E haverá um só redil e um só pastor.
+
+@trecho Gregório | hom., no lugar citado
+Faz como que de dois rebanhos um só redil, porque une na sua fé o povo judeu e o gentio.
+
+@trecho Teofilato
+O mesmo, com efeito, é para todos o selo do batismo, um só pastor, o Verbo de Deus. Atendam, pois, os Maniqueus, a que há um só redil e um só pastor do Novo e do Antigo Testamento.
+
+@trecho Agostinho | tratado 47
+Que é, pois, “Não fui enviado senão às ovelhas que pereceram da casa de Israel:” Mt 15: senão que não mostrou a sua presença corporal senão ao povo de Israel; às nações, porém, não foi ele mesmo, mas enviou?
+
+@trecho Crisóstomo | no lugar citado
+Esta palavra, o convém, que aqui foi posta, não é demonstrativa de necessidade, mas daquilo que de todo modo acontecerá. Como, porém, diziam que ele era alheio ao Pai, acrescenta: Por isso o Pai me ama, porque eu ponho a minha vida, para tornar a tomá-la.
+
+@trecho Agostinho | tratado 47
+Isto é, porque morro, para ressurgir: com maior peso, com efeito, foi dito: Eu ponho. Não se gloriem os judeus: poderão enfurecer-se: se eu não quiser pôr a minha vida, que farão enfurecendo-se?
+
+@trecho Teofilato
+O Pai, porém, amou o Filho, não como que dando-lhe o seu amor como paga da morte que ele havia de sofrer por nós; mas como que vendo no Gerado a propriedade da sua quididade, enquanto pela mesma caridade quis sofrer a morte por nós.
+
+@trecho Crisóstomo | hom. 59
+Ou então, usa aqui de condescendência; como se dissesse: Ainda que nada mais houvesse, isto me persuadiu a amar-vos, que sois de tal modo amados pelo Pai que também eu, por isso, sou amado por ele, porque morro por vós. Não é, porém, que antes ele não fosse amado pelo Pai, e que nós tenhamos sido feitos causa do amor dele. De modo semelhante, também isto quer mostrar, que não veio à paixão contra a vontade: por isso se segue: Ninguém ma tira; mas eu a ponho de mim mesmo.
+
+@trecho Agostinho | 3 da Trindade (cap. 38)
+Nisto mostrou que nenhuma causa de pecado chegou até a morte da carne; mas que foi porque quis, quando quis e como quis: por isso se segue: Tenho poder de pôr a minha vida.
+
+@trecho Crisóstomo | como acima
+Porque, com efeito, muitas vezes deliberavam matá-lo, diz que, não querendo ele, era inútil este trabalho. Tenho, com efeito, poder de pôr a minha vida de tal modo que ninguém possa fazê-lo contra a minha vontade: o que não há nos homens; pois nós não temos poder de pô-la de outro modo senão matando-nos a nós mesmos; ele, porém, só é senhor de pô-la. Sendo isto verdade, consta também aquilo, que, quando quiser, poderá retomá-la: por isso se segue: E tenho poder de tomá-la de novo: nisto demonstrou também a ressurreição indubitável. Para que, porém, não julguem, quando o tiverem matado, que foi abandonado pelo Pai, acrescenta: Este mandamento recebi de meu Pai, a saber, de pôr a vida e de tomá-la. Disto não se deve entender que antes esperou ouvir, e que lhe foi preciso aprender; mas mostrou o seu proceder voluntário, e destruiu a suspeita de contrariedade para com o Pai.
+
+@trecho Teofilato
+Nada mais, com efeito, se chama aqui mandamento senão aquela concórdia para com o Pai.
+
+@trecho Alcuíno
+O Verbo, com efeito, não recebeu o mandamento por uma palavra, mas no Verbo unigênito do Pai está todo mandamento. Quando, porém, se diz que o Filho recebe o que tem substancialmente, o poder não diminui, mas a sua geração é mostrada: o Pai, com efeito, ao Filho, que gerou perfeito, deu tudo gerando-o.
+
+@trecho Teofilato
+Depois, porém, que tinha mostrado de si coisas sublimes, exprimindo-se príncipe da morte e da vida, introduz de novo as humildes, ligando as duas, com tão admirável disposição, que nem seja considerado menor ou sujeito ao Pai, nem adversário de Deus, mas do poder e do desígnio dele.
+
+@trecho Agostinho | tratado 47
+Por isto, porém, que disse da sua alma, somos instruídos contra os apolinaristas, que dizem que Cristo não teve alma humana, isto é, racional. Perguntemos, porém, como o Senhor põe a sua alma. Cristo, com efeito, é Verbo e homem, isto é, Verbo e alma e carne. Cristo, pois, enquanto é Verbo, põe a alma e de novo a toma; ou, enquanto é alma humana, ela mesma se põe, e de novo ela mesma se toma; ou, de novo, enquanto é carne, a carne põe a alma, e de novo a toma? Se, porém, dissermos que o Verbo de Deus pôs a sua alma e de novo a tomou: logo, em algum tempo aquela alma foi separada do Verbo de Deus. A morte, com efeito, separou o corpo da alma: mas não digo que a alma foi separada do Verbo. Se, porém, dissermos que a própria alma se pôs, é um sentido absurdíssimo: se, com efeito, não estava separada do Verbo, podia separar-se de si mesma? A carne, pois, põe a sua alma, e de novo a toma, não, porém, por poder seu, mas pelo poder daquele que habita a carne, a saber, do Verbo.
+
+@trecho Alcuíno
+E porque a luz resplandecia nas trevas, e as trevas não a compreenderam; acrescenta-se: Houve, pois, dissensão entre os judeus por causa destas palavras. Diziam, porém, muitos deles: Tem demônio e enlouquece.
+
+@trecho Crisóstomo | hom. 59
+Porque, com efeito, as coisas que se diziam eram maiores do que segundo o homem, diziam que ele tinha demônio. Mas que não tinha demônio mostram outros, pelas coisas que fez: por isso se segue: Outros, porém, diziam: Estas palavras não são de quem tem demônio. Acaso pode um demônio abrir os olhos dos cegos? como se dissessem: Nem as próprias palavras parecem de quem tem demônio. Se, porém, não vos persuadis pelas palavras, movei-vos pelas obras. Como, pois, o Senhor tinha dado a demonstração que é pelas coisas, calava-se quanto ao resto: nem, com efeito, eram dignos de resposta. Mas também a nós ensinou toda a mansidão e longanimidade. Eles mesmos também se continham, quando, divididos entre si, altercavam.
+
+@secao 5 | Vulgata Jo 10,22-30 | atual Jo 10,22-30 | Parma p. 370 (Evangelho), p. 375–376 (comentário)
+
+@evangelho
+Realizaram-se, porém, as encênias em Jerusalém, e era inverno; e Jesus passeava no templo, no pórtico de Salomão. Cercaram-no, pois, os judeus, e diziam-lhe: Até quando tiras a nossa alma? Se tu és o Cristo, dize-nos abertamente. Respondeu-lhes Jesus: Falo-vos, e não credes. As obras que eu faço em nome de meu Pai, essas dão testemunho de mim. Mas vós não credes, porque não sois das minhas ovelhas. As minhas ovelhas ouvem a minha voz, e eu as conheço e elas me seguem: e eu lhes dou a vida eterna, e não perecerão para sempre, e ninguém as arrebatará da minha mão. O que meu Pai me deu é maior que tudo; e ninguém pode arrebatar da mão de meu Pai. Eu e o Pai somos um.
+
+@trecho Alcuíno
+Ouvimos a paciência de Deus, e entre os opróbrios o anúncio da salvação; mas eles, endurecidos, queriam antes tentá-lo do que obedecer-lhe: por isso se diz: Realizaram-se, porém, as encênias em Jerusalém.
+
+@trecho Agostinho | tratado 48
+As encênias eram a festividade da dedicação do templo: em grego, com efeito, Kenon (Καινον) se diz novo: sempre que algo novo é dedicado, chamam-se encênias.
+
+@trecho Crisóstomo | hom. 60
+Fala, com efeito, do dia em que o templo foi dedicado, ao voltarem eles do cativeiro da Babilônia.
+
+@trecho Teofilato
+Celebravam, pois, esplendidamente a solenidade, como recuperando a cidade o seu próprio ornato depois de tão longo cativeiro.
+
+@trecho Alcuíno
+Ou então, esta dedicação era em memória daquela dedicação que Judas Macabeu fez. A primeira dedicação, com efeito, foi feita por Salomão no tempo do outono; a segunda por Zorobabel e pelo sacerdote Jesus, no tempo da primavera; esta, porém, no tempo do inverno: por isso se segue, E era inverno.
+
+@trecho Beda
+Sob Judas Macabeu, com efeito, lê-se que foi estabelecido que a mesma dedicação fosse renovada todos os anos, em memória, com ofícios solenes.
+
+@trecho Teofilato
+O evangelista, porém, exprime o tempo do inverno, para mostrar que estava próximo o tempo da paixão: pois na primavera seguinte padeceu o Senhor; e por isso demorava-se em Jerusalém.
+
+@trecho Gregório | 1 dos Morais (cap. 2)
+Ou então, por isso cuidou de exprimir o tempo do inverno, para indicar que havia nos corações dos judeus o frio da malícia.
+
+@trecho Crisóstomo | hom. 60
+Nesta solenidade, porém, Cristo estava presente com muito empenho: quanto ao mais, com efeito, frequentava a Judeia, porque a paixão estava às portas: por isso se segue: E Jesus passeava no templo, no pórtico de Salomão.
+
+@trecho Alcuíno
+Chama-se pórtico de Salomão aquele onde aquele rei costumava estar de pé para orar; e por isso tomava o nome dele. Costumam, porém, os pórticos com que o templo era cercado ser chamados pelo nome do templo. Se, porém, o Filho de Deus quis passear no templo em que se oferecia a carne de animais irracionais, quanto mais se alegrará de visitar a nossa casa de oração, na qual a sua carne e o seu sangue são consagrados?
+
+@trecho Teofilato
+Esforça-te também tu, enquanto o inverno ameaça, isto é, a vida presente abalada pelos turbilhões da iniquidade, por celebrar as encênias espirituais do teu templo, renovando-te sempre a ti mesmo, e dispondo no teu coração as ascensões: então Jesus estará presente a ti no pórtico de Salomão, dando-te um estado pacífico sob o seu próprio abrigo. No século futuro, porém, ninguém poderá realizar as solenidades da renovação.
+
+@trecho Agostinho | tratado 48
+Como, pois, os judeus tinham esfriado da caridade de amar, e ardiam no desejo de prejudicar, não se aproximavam acompanhando-o, mas o oprimiam perseguindo-o: por isso se segue: Cercaram-no, pois, os judeus, e disseram-lhe: Até quando tiras a nossa alma? Se tu és o Cristo, dize-nos abertamente. Não desejavam a verdade, mas preparavam uma calúnia.
+
+@trecho Crisóstomo | hom. 60
+Não podendo, com efeito, acusar em nada as obras dele, desejavam achar alguma armadilha nas palavras. E considera a perversidade deles: pois quando ensina por meio do discurso, dizem-lhe, Que sinal mostras? quando, porém, demonstra por meio das obras, dizem-lhe: Se tu és o Cristo, dize-nos abertamente: como estando sempre do lado contrário. Mas era também cheio de ódio o que dizem, Dize-nos abertamente. E sem dúvida ele dizia tudo abertamente, estando sempre presente nas festividades, e nada falava ocultamente. Mas também antepõem palavras de adulação, dizendo: Até quando tiras a nossa alma? para, a saber, provocando-o, acharem alguma armadilha.
+
+@trecho Alcuíno
+Queixam-se, com efeito, de que lhes tirava a alma, deixando incertos e suspensos os ânimos deles, ele que tinha vindo para salvar as almas.
+
+@trecho Agostinho | tratado 48
+Procuravam, porém, ouvir do Senhor: Eu sou o Cristo: e talvez entendessem a respeito de Cristo segundo o homem, mas não entendiam a divindade de Cristo nos profetas, e assim, se dissesse, Eu sou o Cristo, segundo o que eles entendiam, da descendência de Davi, caluniá-lo-iam de que arrogava para si o poder régio.
+
+@trecho Alcuíno
+E assim pensavam entregá-lo ao poder do governador para ser punido, como se usurpasse o império contra Augusto: por isso o Senhor temperou de tal modo a resposta que fechasse também a boca dos caluniadores, e aos fiéis revelasse que era Cristo: e aos que perguntam sobre o homem narra os mistérios da divindade: por isso se segue: Respondeu-lhes Jesus: Falo-vos, e não credes. As obras que eu faço em nome de meu Pai, essas dão testemunho de mim.
+
+@trecho Crisóstomo | como acima
+Porque, com efeito, fingiam ser persuadidos só pela palavra, eles que não foram persuadidos por tantas obras, repreende a malícia deles, como se dissesse: Se não credes nas obras, como crereis nas palavras? E por que não creem, mostra acrescentando: Mas vós não credes, porque não sois das minhas ovelhas.
+
+@trecho Agostinho | mesmo tratado
+Disse, porém, isto, porque via que eles estavam predestinados para a perdição sempiterna, e não adquiridos, pelo preço do seu sangue, para a vida eterna: com efeito, são ovelhas crendo, seguindo o pastor.
+
+@trecho Teofilato
+Depois, porém, que tinha dito, Não sois das minhas ovelhas, em seguida os induziu a que se tornem suas ovelhas, dizendo: As minhas ovelhas ouvem a minha voz.
+
+@trecho Alcuíno
+Isto é, obedecem de coração aos meus preceitos. E eu as conheço, isto é, escolho; e seguem-me, aqui andando pelo caminho da mansidão e da inocência, e depois entrando nas alegrias da vida eterna: por isso se segue: Eu lhes dou a vida eterna.
+
+@trecho Agostinho | no lugar citado
+Estas são as pastagens de que acima tinha dito, E achará pastagens. Boas pastagens se chama a vida eterna, onde nenhuma erva seca, tudo verdeja. Vós, porém, buscais calúnia por isto, porque pensais na vida presente. Segue-se: E não perecerão para sempre: subentende como se lhes tivesse dito: vós perecereis para sempre, porque não sois das minhas ovelhas.
+
+@trecho Teofilato
+Mas como vemos que Judas pereceu? Porque não permaneceu até o fim. Cristo, porém, disse isto dos que perseveram; pois se alguém se separa do rebanho das ovelhas, deixando de seguir o pastor, incorre logo em perigo.
+
+@trecho Agostinho | tratado 48
+Por que, porém, não perecem, acrescenta: E ninguém as arrebatará da minha mão: pois daquelas ovelhas de que se diz 2Tm 2: “O Senhor conhece os que são seus:”, nem o lobo arrebata, nem o ladrão rouba, nem o salteador mata. Está seguro quanto ao número daqueles aquele que sabe o que deu por eles.
+
+@trecho Hilário | 7 da Trindade (perto do meio)
+Esta é a voz de um poder consciente: mas, para que, embora na natureza de Deus, contudo a sua natividade se entenda como vinda de Deus, acrescentou: O que meu Pai me deu é maior que tudo. Não oculta ser nascido do Pai: o que, com efeito, recebeu do Pai, recebeu-o nascendo, não depois; contudo, é de outro enquanto recebeu.
+
+@trecho Agostinho | tratado 48
+Não por crescer, com efeito, mas por nascer é igual o Filho que sempre nasceu do Pai, Deus de Deus. Isto é, pois, o que o Pai me deu, o que é maior que tudo, a saber, que eu seja o seu Verbo, que eu seja o seu Filho unigênito, que eu seja o esplendor da sua luz. Por isso, pois, ninguém arrebata as minhas ovelhas da minha mão, porque nem da mão de meu Pai: por isso se segue: E ninguém pode arrebatar da mão de meu Pai. Se entendermos a mão como poder, é um só o poder do Pai e do Filho, porque é uma só a divindade: se, porém, entendermos a mão como o Filho, a mão do Pai é o próprio Filho: o que não se disse como se Deus Pai tivesse membros de corpo; mas porque por ele foram feitas todas as coisas. Costumam, com efeito, também os homens dizer que as suas mãos são outros homens por meio dos quais fazem o que querem. Às vezes também a própria obra do homem se diz mão do homem, o que se faz por meio da mão; assim como se diz que cada um reconhece a sua mão, quando reconhece aquilo que foi escrito. Neste lugar, porém, entendemos a mão do Pai e do Filho como o poder; para que não aconteça que, tendo nós aceitado aqui que a mão do Pai se disse do próprio Filho, o pensamento carnal comece a procurar também um filho do Filho.
+
+@trecho Hilário | 7 da Trindade (no lugar citado)
+Para que, com efeito, por meio de uma significação corporal possas conhecer a virtude de uma mesma natureza, foi mencionada a mão do Filho, a mão do Pai, porque a natureza e a virtude do Pai estão também no Filho.
+
+@trecho Crisóstomo | hom. 60
+Depois, para que não julgues que ele é fraco, e que as ovelhas estão em segurança por causa do poder do Pai, acrescenta: Eu e o Pai somos um.
+
+@trecho Agostinho
+Ouve ambos, tanto o um como o somos; e serás livrado tanto de Caríbdis como de Cila. Porque disse um, livra-te de Sabélio. Se um, não é, pois, diverso: se somos, logo, o Pai e o Filho.
+
+@trecho Agostinho
+6 da Trindade (cap. 2 no fim). Somos um, com efeito: foi dito: que aquele é isto e eu também, segundo a essência, não segundo o relativo.
+
+@trecho Hilário | 8 da Trindade
+Como, pois, os hereges não podem negar estas coisas, corrompem-nas, negando-as, com a mentira da sua impiedade: tentam, com efeito, referi-lo ao consenso da unanimidade, para que neles haja unidade de vontade, não de natureza; isto é, para que sejam um não por aquilo que são o mesmo, mas por aquilo que querem o mesmo. Mas por meio da natividade da natureza, enquanto Deus, gerando-o de si, nada degenera nele, são um. E enquanto não são arrebatados da mão dele, não são arrebatados da mão do Pai: enquanto, naquele que opera, o Pai opera, enquanto ele está no Pai, e o Pai nele. Isto não o dá a criatura, mas a natividade; não o efetua a vontade, mas o poder; não o diz a unanimidade, mas a natureza. Não negamos, pois, a unanimidade entre o Pai e o Filho: pois isto costumam mentir os hereges, para que, quando não recebemos só a concórdia para a unidade, digam que por nós são afirmados discordes. Mas ouçam como a unanimidade não é negada por nós. São um o Pai e o Filho em natureza, honra e virtude; nem a mesma natureza pode querer coisas diversas.
