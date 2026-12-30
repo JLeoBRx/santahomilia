@@ -1,0 +1,250 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 evangelho",
+   "latim": "Una autem sabbati Maria Magdalene venit mane, cum adhuc tenebrae essent, ad monumentum, et vidit lapidem revolutum a monumento.",
+   "traducao": "No primeiro dia da semana, porém, Maria Madalena veio de manhã, quando ainda havia trevas, ao monumento, e viu a pedra removida do monumento.",
+   "nota": "«Una sabbati» → «No primeiro dia da semana» (alternativa literal: «No primeiro do sábado»; perguntado em G); «cum adhuc tenebrae essent» → «quando ainda havia trevas»; «Magdalene» → «Madalena» (precedente); «monumentum» → «monumento» (precedente)."
+  },
+  {
+   "bloco": "secao 1 evangelho",
+   "latim": "et cum se inclinasset, vidit posita linteamina, non tamen introivit.",
+   "traducao": "e, tendo-se inclinado, viu postos os panos de linho, não entrou, contudo.",
+   "nota": "«linteamina» → «panos de linho» (sem precedente específico: o capítulo 19 traz «lintea» igual); «non tamen introivit» → «não entrou, contudo» (mantida a vírgula do latim)."
+  },
+  {
+   "bloco": "secao 1 trecho 2",
+   "latim": "sine dubio ceteris mulieribus quae Domino ministraverant plurimum dilectione ferventior, ut non immerito Joannes solam commemoraret, tacitis eis qui cum illa fuerant, sicut alii testantur.",
+   "traducao": "sem dúvida muitíssimo mais fervorosa na dileção do que as outras mulheres que tinham servido ao Senhor, de modo que não sem razão João mencionasse só ela, silenciadas as que com ela estavam, como testemunham os outros.",
+   "nota": "«ceteris mulieribus ... ferventior» (comparativo com dativo) → «mais fervorosa ... do que as outras mulheres»; «solam» → «só ela»; indicação «de cons. Evang.» → «Harmonia dos evangelistas»."
+  },
+  {
+   "bloco": "secao 1 trecho 3",
+   "latim": "Una autem sabbati est, quem jam diem dominicum propter Domini resurrectionem mos christianus appellat, quem Matthaeus primam sabbati nominavit.",
+   "traducao": "O primeiro dia da semana, porém, é aquele que o costume cristão já chama dia do Senhor por causa da ressurreição do Senhor, e que Mateus nomeou primeiro dia da semana.",
+   "nota": "«Una sabbati» e «primam sabbati» → os dois «primeiro dia da semana» (o latim os distingue; perguntado em G); «diem dominicum» → «dia do Senhor» (lição: «dominicus» não é «dominical»); indicação «super Joannem (tract. 120)» → «sobre João (tratado 120)»."
+  },
+  {
+   "bloco": "secao 1 trecho 4",
+   "latim": "Dicitur ergo una sabbati, hoc est altera, sive prima die post sabbatum.",
+   "traducao": "Diz-se, pois, no primeiro dia da semana, isto é, no outro, ou no primeiro dia depois do sábado.",
+   "nota": "«hoc est» → «isto é»; «altera» → «no outro» (o sentido de «altera» aqui é incerto: segundo ou outro); perguntado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "Quod autem Marcus dicit capit. 16: «Valde mane oriente jam sole,» non repugnat ei quod hic dicitur: Cum adhuc tenebrae essent",
+   "traducao": "O que, porém, Marcos diz, cap. 16: “Muito de manhã, já nascendo o sol,” não contradiz o que aqui se diz: Quando ainda havia trevas",
+   "nota": "«capit.» → «cap.»; «oriente ... sole» → «nascendo o sol»; «repugnat» → «contradiz» (precedente jo19)."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "die quippe surgente aliquae reliquiae tenebrarum tanto magis extenuatur, quanto magis oritur lux.",
+   "traducao": "pois, ao surgir o dia, algumas relíquias das trevas se extenuam tanto mais quanto mais nasce a luz.",
+   "nota": "O latim traz «aliquae reliquiae ... extenuatur» (verbo no singular com sujeito plural): traduzi «se extenuam»; perguntado em G; «die ... surgente» → «ao surgir o dia»."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "tamquam sol ipse jam videretur super terram; sed potius, sicut dicere solemus eis quibus volumus significare temporius aliquid faciendum. Orto jam sole, dicitur, idest de proximo adveniente in has partes.",
+   "traducao": "como se o próprio sol já se visse sobre a terra; mas antes como costumamos dizer aos que queremos significar que algo se deve fazer mais cedo. Nascido já o sol, diz-se, isto é, chegando de perto a estas regiões.",
+   "nota": "«tamquam ... videretur» → «como se ... se visse»; «temporius» → «mais cedo»; «idest» → «isto é»; «de proximo adveniente» → «chegando de perto» (o sentido é incerto: perguntado em G)."
+  },
+  {
+   "bloco": "secao 1 trecho 14",
+   "latim": "Evangelista vero non privavit mulierem hac laude, nec verecundum existimavit quod ab ea prius addiscerent. Audientes ergo illi, cum multo studio monumento insistunt.",
+   "traducao": "O evangelista, porém, não privou a mulher deste louvor, nem julgou vergonhoso que aprendessem dela primeiro. Ouvindo, pois, eles, com muito empenho insistem no monumento.",
+   "nota": "«cum multo studio» → «com muito empenho»; «monumento insistunt» → «insistem no monumento» (literal; perguntado em G); «verecundum» → «vergonhoso»."
+  },
+  {
+   "bloco": "secao 1 trecho 17",
+   "latim": "Cum autem jam dixisset. Venerunt ad monumentum, regressus est, ut narraret quomodo venerunt",
+   "traducao": "Tendo, porém, já dito: Vieram ao monumento, voltou atrás, para narrar como vieram",
+   "nota": "O ponto antes de maiúscula («dixisset. Venerunt») passou a dois-pontos (lição do ciclo 5, antes da fala); indicação «(tract... 120)» (três pontos) → «tratado 120»; perguntado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 18",
+   "latim": "ut non decipiaris ab his qui dicunt eum furto sublatum esse. Non enim ita insensatus esset qui furaretur, ut circa rem superfluam tantum: studium consumeret. Post. Petrum autem et Joannes introivit",
+   "traducao": "para que não sejas enganado pelos que dizem que ele foi levado por furto. Pois não seria tão insensato quem furtasse, a ponto de gastar tamanho empenho em coisa supérflua. Depois de Pedro, porém, entrou também João",
+   "nota": "Apóstrofe: «decipiaris» → «sejas enganado»; «tantum: studium» (dois-pontos no meio da frase) e «Post. Petrum» (ponto no meio): traduzi sem esses sinais; perguntado em G; «studium» → «empenho»."
+  },
+  {
+   "bloco": "secao 1 trecho 20",
+   "latim": "quia ab ortus sui tempore usque ad occasum pari et communi via, etsi non pari et communi sensu, gentilitas cum synagoga decucurrit.",
+   "traducao": "porque desde o tempo do seu nascimento até o ocaso, por um caminho igual e comum, embora não por um sentido igual e comum, a gentilidade correu junto com a sinagoga.",
+   "nota": "«gentilitas» → «a gentilidade»; «decucurrit» → «correu junto»; «ortus sui» → «do seu nascimento»."
+  },
+  {
+   "bloco": "secao 1 trecho 21",
+   "latim": "Vel aliter. Intellige Petrum activum et promptum; Joannem vero contemplativum et docilem rerum divinarum habuisse peritiam.",
+   "traducao": "Ou de outro modo. Entende que Pedro era ativo e pronto; e que João, contemplativo e dócil, teve perícia das coisas divinas.",
+   "nota": "«Vel aliter.» → «Ou de outro modo.»; apóstrofe «Intellige» → «Entende»; «docilem» → «dócil»; a frase prende «contemplativum et docilem» a João (perguntado em G)."
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "latim": "Conversa illa dicit ei, Rabboni, quod dicitur Magister.",
+   "traducao": "Voltando-se ela, diz-lhe: Rabôni, que se diz Mestre.",
+   "nota": "Vírgula antes da fala → dois-pontos; «Rabboni» → «Rabôni» (o precedente do capítulo 1 traz «Rabi»; sem precedente para esta forma: perguntado em G)."
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "latim": "Quaesivit enim corpus, et minime invenit; perseveravit ut quaereret: unde et contigit ut inveniret: actumque est ut desideria dilata crescentia caperent quod invenissent.",
+   "traducao": "Procurou, com efeito, o corpo, e de modo algum o encontrou; perseverou em procurar: por isso aconteceu que encontrasse: e fez-se que os desejos dilatados, crescendo, recebessem o que encontrariam.",
+   "nota": "«caperent quod invenissent» → «recebessem o que encontrariam»; «minime» → «de modo algum»; indicação «(hom. 25 ubi supra)» → «hom. 25, no lugar citado»."
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "latim": "Ista itaque, quae sic amat, quae se ad monumentum quod prospexerat, iterum inclinat; videamus quo fructu vis amoris in se ingeminat opus inquisitionis: sequitur enim:",
+   "traducao": "Esta, pois, que assim ama, que se inclina de novo ao monumento que olhara, vejamos com que fruto a força do amor redobra em si a obra da busca: segue-se, com efeito:",
+   "nota": "«videamus quo fructu ... ingeminat» → «vejamos com que fruto ... redobra»; «sequitur enim:» → «segue-se, com efeito:»."
+  },
+  {
+   "bloco": "secao 2 trecho 12",
+   "latim": "An, quoniam qui graece Angeli dicuntur, latine sunt nuntii, isto modo Christi Evangelium, velut a capite usque ad pedes, ab initio usque in finem signabant esse nuntiandum?.",
+   "traducao": "Acaso, porque os que em grego se dizem anjos são, em latim, mensageiros, deste modo significavam que o Evangelho de Cristo devia ser anunciado, como que da cabeça aos pés, do princípio ao fim?",
+   "nota": "«An» → «Acaso»; o latim fecha com «?.» (ponto depois da interrogação): tirei o ponto; perguntado em G; «Angeli» → «anjos» (minúscula, palavra citada com o artigo no plural)."
+  },
+  {
+   "bloco": "secao 2 trecho 13",
+   "latim": "Possumus etiam per duos Angelos duo testamenta agnoscere, quae dum pari sensu incarnatum et mortuum, ac resurrexisse Dominum nuntiant, quasi testamentum prius ad caput et testamentum posterius ad pedes sedet.",
+   "traducao": "Podemos também reconhecer pelos dois anjos os dois testamentos, os quais, enquanto com igual sentido anunciam que o Senhor se encarnou e morreu e ressuscitou, como que o testamento anterior se senta à cabeça e o testamento posterior aos pés.",
+   "nota": "«quae dum ... nuntiant» → «os quais, enquanto ... anunciam»; «pari sensu» → «com igual sentido»; «quasi ... sedet» (verbo no singular para os dois testamentos) mantido."
+  },
+  {
+   "bloco": "secao 2 trecho 14",
+   "latim": "Angeli autem apparentes nihil de resurrectione dicunt; sed paulatim in eum qui de resurrectione est intrat sermonem.",
+   "traducao": "Os anjos, porém, ao aparecerem, nada dizem sobre a ressurreição; mas aos poucos entra no discurso que é sobre a ressurreição.",
+   "nota": "O sujeito de «intrat» não está dito (o que aparece é o anjo, mas o texto passa ao singular): traduzi sem sujeito; «sermonem» → «discurso» (fora do Evangelho); indicação «(ut supra)» → «como acima»."
+  },
+  {
+   "bloco": "secao 2 trecho 15",
+   "latim": "easdem lacrymas comsolantur, dum nobis Redemptoris nostri speciem repromittunt.",
+   "traducao": "essas mesmas lágrimas consolam, enquanto nos prometem de novo o aspecto do nosso Redentor.",
+   "nota": "«comsolantur» → «consolantur» (D5, l466:427:3837): «consolam»; «speciem» → «aspecto»; indicação «(homil. ead.)» → «mesma hom.»."
+  },
+  {
+   "bloco": "secao 2 trecho 16",
+   "latim": "Dominum suum vocat Domini sui corpus exanime, a toto partem significans sicut omnes confitemur Jesum Christum Filium Dei sepultum, cum sola ejus sepulta sit caro.",
+   "traducao": "Chama seu Senhor ao corpo exânime do seu Senhor, significando a parte pelo todo, como todos confessamos que Jesus Cristo, Filho de Deus, foi sepultado, embora só a sua carne tenha sido sepultada.",
+   "nota": "«a toto partem significans» → «significando a parte pelo todo» (o corpo é a parte, o Senhor o todo); «cum sola ejus sepulta sit caro» → «embora só a sua carne tenha sido sepultada»; indicação «(tr. 121)» → «tratado 121»."
+  },
+  {
+   "bloco": "secao 2 trecho 19",
+   "latim": "Sed hora jam venerat, qua id quod nuntiatum quodammodo fuerat ab Angelis flere prohibentibus, gaudium succederet flentibus",
+   "traducao": "Mas já chegara a hora em que aquilo que fora de certo modo anunciado pelos anjos que proibiam chorar, a alegria, sucedesse aos que choravam",
+   "nota": "«id quod ... gaudium» (o que fora anunciado é a alegria): traduzi «aquilo que ... a alegria» em aposição, perguntado em G; indicação «super Joan. (tract. 121)» → «sobre João (tratado 121)»."
+  },
+  {
+   "bloco": "secao 2 trecho 20",
+   "latim": "Sed quare ad Angelos loquens, et nondum ab eis aliquid audiens, convertitur retrorsum? Mihi videtur quod haec ea dicente, Christus post eam apparuit, et Angeli considerantes Dominatorem, et figura et inspectione et motu confestim ostenderunt quoniam Dominum viderunt",
+   "traducao": "Mas por que, falando aos anjos, e ainda sem ouvir deles nada, volta-se para trás? Parece-me que, enquanto ela dizia isto, Cristo apareceu atrás dela, e os anjos, contemplando o Dominador, mostraram logo, pela figura, pelo olhar e pelo movimento, que viram o Senhor",
+   "nota": "«Dominatorem» → «Dominador» (sem precedente em portugues/); «inspectione» → «olhar»; «confestim» → «logo»."
+  },
+  {
+   "bloco": "secao 2 trecho 26",
+   "latim": "Sed quid est quod viso eo quem hortulanum credidit, cui necdum dixerat quem quaerebat, ait: Domine, si tu sustulisti eum?. Sed vis amoris hoc agere solet in animo",
+   "traducao": "Mas que é isto: que, vendo aquele que creu hortelão, a quem ainda não dissera quem procurava, diz: Senhor, se tu o levaste? Mas a força do amor costuma fazer isto no ânimo",
+   "nota": "O latim traz «eum?.» (ponto depois da interrogação): tirei o ponto; perguntado em G; «necdum» → «ainda não»."
+  },
+  {
+   "bloco": "secao 2 trecho 27",
+   "latim": "Sicut enim Judaeis quandoque immanifestus erat et praesens: ita et loquens cum volebat, seipsum notum faciebat.",
+   "traducao": "Assim como, com efeito, aos judeus por vezes estava imanifesto e presente: assim também, falando, quando queria, fazia-se conhecer.",
+   "nota": "«immanifestus» → «imanifesto» (sem precedente em portugues/); indicação «(hom. 85)» → «hom. 85»."
+  },
+  {
+   "bloco": "secao 2 trecho 29",
+   "latim": "in his namque verbis ostenditur, quod Maria amplecti voluit ejus vestigia quem recognovit.",
+   "traducao": "nestas palavras, com efeito, se mostra que Maria quis abraçar os pés daquele que reconheceu.",
+   "nota": "«vestigia» → «os pés» (alternativa: «as pegadas»; perguntado em G); «namque» → «com efeito»."
+  },
+  {
+   "bloco": "secao 2 trecho 30",
+   "latim": "dicens: «Palpate, et videte, quia spiritus carnem et ossa non habet:» ut Lucas cap. 24 testatur.",
+   "traducao": "dizendo: “Apalpai, e vede que um espírito não tem carne e ossos:” como atesta Lucas cap. 24.",
+   "nota": "«quia» depois de «videte» é completivo → «que»; «Palpate» → «Apalpai»; «testatur» → «atesta»."
+  },
+  {
+   "bloco": "secao 2 trecho 30",
+   "latim": "Quis autem tam sit absurdus ut dicat, eum a discipulis quidem antequam ascendisset ad Patrem, se voluisse tangi, a mulieribus autem noluisse, nisi cum ascendisset ad Patrem?. Sed leguntur etiam feminae post resurrectionem",
+   "traducao": "Quem, porém, seria tão absurdo que dissesse que ele quis ser tocado pelos discípulos antes de subir ao Pai, mas não quis ser tocado pelas mulheres, senão depois que tivesse subido ao Pai? Mas leem-se também mulheres que, depois da ressurreição",
+   "nota": "O latim traz «Patrem?.» (ponto depois da interrogação): tirei o ponto; «leguntur» → «leem-se» (sem trema nem acento antigo); «tam sit absurdus» → «seria tão absurdo»."
+  },
+  {
+   "bloco": "secao 2 trecho 30",
+   "latim": "Ejus quippe intimis sensibus quodammodo ascendit ad Patrem qui sic in eo profecerit ut Patri agnoscat aequalem. Quomodo autem haec non carnaliter adhuc in eum credebat quem sicut hominem flebat?",
+   "traducao": "Nos mais íntimos sentimentos dele, com efeito, de certo modo sobe ao Pai aquele que nele tiver progredido de modo que reconheça o Pai como igual. Como, porém, ela não cria ainda carnalmente naquele a quem, como homem, chorava?",
+   "nota": "«Ejus» (de quem?) fica sem antecedente claro: traduzi «dele»; perguntado em G; «haec» → «ela» (Maria); «ut Patri agnoscat aequalem» → «reconheça o Pai como igual»."
+  },
+  {
+   "bloco": "secao 2 trecho 31",
+   "latim": "Tactus autem tamquam finem facit notionis; ideoque nolebat in eo esse finem intenti cordis in se, ut hoc quod videbatur tantummodo putaretur.",
+   "traducao": "O tato, porém, como que põe fim ao conhecimento; e por isso não queria que nele estivesse o fim do coração atento a ele, para que se julgasse que era apenas isto que se via.",
+   "nota": "Indicação «1 de Trin. (cap. 9)» → «1 da Trindade (cap. 9)» (tabela); «tantummodo» → «apenas»; «finem facit notionis» → «põe fim ao conhecimento»."
+  },
+  {
+   "bloco": "secao 2 trecho 33",
+   "latim": "In ceteras impietates suas etiam hoc dicto Domini uti solent haeretici, ut per id quod Pater ejus Pater eorum est, et Deus ejus Deus eorum est, in natura Dei non sit.",
+   "traducao": "Para as suas outras impiedades costumam os hereges usar também este dito do Senhor, a fim de que, por isso de que o Pai dele é o Pai deles, e o Deus dele é o Deus deles, não esteja ele na natureza de Deus.",
+   "nota": "«In ceteras impietates suas» → «Para as suas outras impiedades»; indicação «11 de Trin. (ante med.)» → «11 da Trindade (antes do meio)» (a forma «ante med.» não está na tabela: perguntado em G); «haeretici» → «hereges»."
+  },
+  {
+   "bloco": "secao 2 trecho 33",
+   "latim": "Fratres autem ex carne sunt Deo; ceterum unigenitus Deus in unigeniti exceptione sine fratribus est.",
+   "traducao": "São, porém, irmãos para Deus pela carne; de resto, o Deus Unigênito, na exceção do Unigênito, está sem irmãos.",
+   "nota": "«unigenitus» → «Unigênito» (diferente de «unicus»); «Fratres ... sunt Deo» → «São irmãos para Deus»; «in unigeniti exceptione» → «na exceção do Unigênito»."
+  },
+  {
+   "bloco": "secao 2 trecho 35",
+   "latim": "Tunc ergo egressa est a monumento, hoc est ab illo loco ubi erat horti spatium ante lapidem effossum, et cum illa aliae quas secundum Marcum invaserat tremor et pavor, et nemini, scilicet aliorum, quidquam dicebant",
+   "traducao": "Então, pois, saiu do monumento, isto é, daquele lugar onde estava o espaço do horto diante da pedra escavada, e com ela as outras, às quais, segundo Marcos, assaltara o tremor e o pavor, e a ninguém, a saber, dos outros, diziam nada",
+   "nota": "«hoc est» → «isto é»; «scilicet» → «a saber»; «lapidem effossum» → «pedra escavada»; «invaserat tremor et pavor» → «assaltara o tremor e o pavor»."
+  },
+  {
+   "bloco": "secao 2 trecho 36",
+   "latim": "et dicta sui vivificatoris narrat quae mortiferi serpentis verba narraverat.",
+   "traducao": "e narra as palavras do seu vivificador, como narrara as palavras da serpente mortífera.",
+   "nota": "«quae» (os mesmos que) → «como»; «vivificatoris» → «vivificador»; «mortiferi» → «mortífera»."
+  },
+  {
+   "bloco": "secao 2 trecho 37",
+   "latim": "Dum autem cum aliis veniret, tunc secundum Matthaeum occurrit illis Jesus dicens: Avete.». Sic ergo colligamus",
+   "traducao": "Enquanto, porém, vinha com as outras, então, segundo Mateus, Jesus lhes saiu ao encontro, dizendo: Salve.” Assim, pois, concluamos",
+   "nota": "O latim traz só uma aspa de fecho («Avete.».»); mantive uma aspa de fecho e perguntei em G; «Avete» → «Salve» (a saudação do Evangelho de Mt 28,9)."
+  },
+  {
+   "bloco": "secao 2 trecho 37",
+   "latim": "Sic ergo colligamus Angelorum collocutionem bis numero eas habuisse venientes ad monumentum, et etiam ipsius Domini",
+   "traducao": "Assim, pois, concluamos que elas tiveram duas vezes a conversa dos anjos ao virem ao monumento, e também do próprio Senhor",
+   "nota": "«Sic ergo colligamus» → «Assim, pois, concluamos»; «bis numero» → «duas vezes»; «collocutionem» → «conversa»."
+  },
+  {
+   "bloco": "secao 2 trecho 38",
+   "latim": "propter illud quod dicitur in Psal. 60: «Factus est mihi turris fortitudinis».",
+   "traducao": "por aquilo que se diz no Sl 60: “Tornou-se para mim torre de fortaleza.”",
+   "nota": "«Psal. 60» → «Sl 60»; o latim fecha a aspa sem ponto antes e pontua depois; mirrei só as aspas."
+  },
+  {
+   "bloco": "secao 2 trecho 38",
+   "latim": "Mystice autem Maria, quae interpretatur domina illuminata illuminatrix, seu stella maris significat Ecclesiam, quae Magdalena, idest turrensis dicitur",
+   "traducao": "Misticamente, porém, Maria, que se interpreta senhora iluminada iluminadora, ou estrela do mar, significa a Igreja, que se diz Madalena, isto é, da torre",
+   "nota": "«domina illuminata illuminatrix» (sem vírgula) → «senhora iluminada iluminadora»; «turrensis» → «da torre» (perguntado em G); «Magdalon» mantido como nome (transliteração)."
+  },
+  {
+   "bloco": "secao 2 trecho 38",
+   "latim": "ut si quid ei caelitus revelatum fuit, studiose proximis propinent.",
+   "traducao": "de que, se algo lhe foi revelado do céu, o ofereçam solicitamente aos próximos.",
+   "nota": "«propinent» → «ofereçam» (alternativa: «deem de beber», como em «propinavit»); «caelitus» → «do céu»; «studiose» → «solicitamente»."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l466:427:3837",
+   "bloco": "secao 2 trecho 15",
+   "parma": "comsolantur,",
+   "le": "consolantur",
+   "traducao": "consolam",
+   "nota": "«comsolantur» → «consolantur»."
+  }
+ ],
+ "exames": {}
+}

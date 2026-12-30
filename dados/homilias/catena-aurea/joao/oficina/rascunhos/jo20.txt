@@ -1,0 +1,202 @@
+@capitulo 20 | Parma p. 452–458
+@lingua pt-BR
+@original latim/jo20.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 6, 2026-12-31); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo20.json
+@parcial secoes 1-2
+
+@secao 1 | Vulgata Jo 20,1-9 | atual Jo 20,1-9 | Parma p. 452 (Evangelho), p. 452–453 (comentário)
+
+@evangelho
+No primeiro dia da semana, porém, Maria Madalena veio de manhã, quando ainda havia trevas, ao monumento, e viu a pedra removida do monumento. Correu, pois, e veio a Simão Pedro, e ao outro discípulo a quem Jesus amava, e lhes disse: Levaram o Senhor do monumento, e não sabemos onde o puseram. Saiu, pois, Pedro, e aquele outro discípulo, e vieram ao monumento. Corriam, porém, os dois juntos: e aquele outro discípulo correu adiante mais depressa do que Pedro, e veio primeiro ao monumento; e, tendo-se inclinado, viu postos os panos de linho, não entrou, contudo. Veio, pois, Simão Pedro, seguindo-o, e entrou no monumento; e viu postos os panos de linho, e o sudário que estivera sobre a sua cabeça, não posto com os panos de linho, mas enrolado à parte num lugar. Então, pois, entrou também aquele discípulo que viera primeiro ao monumento, e viu e creu. Ainda não sabiam, com efeito, a Escritura, que convinha que ele ressuscitasse dos mortos.
+
+@trecho Crisóstomo | hom. 84
+Como já passara o sábado, em que era impedida pela lei, Maria Madalena não pôde repousar, mas veio em profunda madrugada, querendo encontrar alguma consolação do lugar da sepultura: por isso se diz: No primeiro dia da semana, porém, Maria Madalena veio de manhã, quando ainda havia trevas, ao monumento.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 3, cap. 24)
+Veio, com efeito, Maria Madalena, sem dúvida muitíssimo mais fervorosa na dileção do que as outras mulheres que tinham servido ao Senhor, de modo que não sem razão João mencionasse só ela, silenciadas as que com ela estavam, como testemunham os outros.
+
+@trecho Agostinho | sobre João (tratado 120)
+O primeiro dia da semana, porém, é aquele que o costume cristão já chama dia do Senhor por causa da ressurreição do Senhor, e que Mateus nomeou primeiro dia da semana.
+
+@trecho Beda
+Diz-se, pois, no primeiro dia da semana, isto é, no outro, ou no primeiro dia depois do sábado.
+
+@trecho Teofilato
+Ou de outro modo. Os judeus chamavam sábado aos dias da semana, e um dos dias do sábado, o primeiro. Esse dia, porém, é o exemplar do século futuro, porque o século futuro é um só dia, de modo algum interrompido pela noite: Deus, com efeito, ali é o sol, que nunca se põe. Neste dia, pois, o Senhor ressuscitou, assumindo a incorruptibilidade do corpo, como nós no século futuro seremos revestidos de incorrupção.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 3, cap. 24)
+O que, porém, Marcos diz, cap. 16: “Muito de manhã, já nascendo o sol,” não contradiz o que aqui se diz: Quando ainda havia trevas: pois, ao surgir o dia, algumas relíquias das trevas se extenuam tanto mais quanto mais nasce a luz. Nem se deve entender assim o que diz Marcos: “Muito de manhã, já nascido o sol,” como se o próprio sol já se visse sobre a terra; mas antes como costumamos dizer aos que queremos significar que algo se deve fazer mais cedo. Nascido já o sol, diz-se, isto é, chegando de perto a estas regiões.
+
+@trecho Gregório | hom. 22 sobre os Evangelhos
+Convenientemente, porém, se diz: Quando ainda havia trevas. Maria, com efeito, procurava morto no monumento o autor de todas as coisas, que vira na carne: e porque de modo algum o encontrou, creu que fora furtado. Ainda havia, pois, trevas quando veio ao monumento.
+
+@ligacao
+Segue-se: E viu a pedra removida do monumento.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 3, cap. 24)
+Já, pois, se fizera o que só Mateus menciona sobre o terremoto e a pedra removida, e os guardas aterrados.
+
+@trecho Crisóstomo | hom. 84
+O Senhor ressuscitou, com efeito, estando a pedra e os selos sobre o sepulcro; mas porque convinha que também os outros fossem certificados, abre-se o monumento depois da ressurreição, e assim se crê o que foi feito. Isto, por fim, moveu também a Maria: vendo, com efeito, a pedra retirada, não entrou nem espiou, mas correu com velocidade, por muito amor, aos discípulos. Ainda, porém, não conhecera nada de manifesto sobre a ressurreição, mas julgava que se fizera a trasladação do corpo.
+
+@trecho Glosa
+E por isso correu a anunciar aos discípulos, para que ou procurassem com ela, ou com ela se doessem; e é isto o que se segue: Correu, pois, e veio a Simão Pedro, e a outro discípulo a quem Jesus amava.
+
+@trecho Agostinho | tratado 120
+Costuma mencionar-se assim, porque Jesus o amava, o qual amava, é certo, a todos, mas a ele mais do que aos outros e mais familiarmente.
+
+@ligacao
+Segue-se: E lhes disse: Levaram o Senhor do monumento, e não sabemos onde o puseram.
+
+@trecho Gregório | 3 dos Morais (cap. 9)
+Dizendo isto, porém, insinua o todo pela parte; com efeito, viera para procurar só o corpo do Senhor: e lamenta como se todo o Senhor tivesse sido levado.
+
+@trecho Agostinho | tratado 120
+Alguns códices gregos, porém, trazem: Levaram o meu Senhor; o que pode parecer dito com afeto mais propenso de caridade ou de serviço. Mas isto, nos muitos códices que temos à mão, não encontramos.
+
+@trecho Crisóstomo | hom. 84
+O evangelista, porém, não privou a mulher deste louvor, nem julgou vergonhoso que aprendessem dela primeiro. Ouvindo, pois, eles, com muito empenho insistem no monumento.
+
+@trecho Gregório | hom. 22 sobre os Evangelhos
+Correram, porém, mais que os outros os que mais que os outros amaram, a saber, Pedro e João: por isso se segue: Saiu, pois, Pedro e aquele outro discípulo, e vieram ao monumento.
+
+@trecho Teofilato
+Mas se perguntas como, estando os guardas presentes, vieram ao monumento, a pergunta é tosca: porque depois que o Senhor ressuscitou, e juntamente com o terremoto esteve presente o anjo no sepulcro, os guardas se retiraram, anunciando aos fariseus.
+
+@trecho Agostinho | tratado 120
+Tendo, porém, já dito: Vieram ao monumento, voltou atrás, para narrar como vieram: e diz: Corriam, porém, os dois juntos: e aquele outro discípulo correu adiante mais depressa do que Pedro, e veio primeiro ao monumento: onde mostra que ele mesmo veio primeiro, mas narra tudo como a respeito de outro.
+
+@trecho Crisóstomo | hom. 84
+Chegando, porém, considera os panos de linho postos: por isso se segue: E, tendo-se inclinado, viu postos os panos de linho. Nada mais, porém, ele perscruta, mas desiste; e é isto o que se acrescenta: Não entrou, contudo. Pedro, porém, como fervoroso, entrando, inspecionou tudo diligentemente, e viu mais; por isso se segue: Veio, pois, Simão Pedro, seguindo-o, e entrou no monumento, e viu postos os panos de linho, e o sudário que estivera sobre a sua cabeça, não posto com os panos de linho, mas enrolado à parte num lugar: o que era sinal da ressurreição. Pois nem, se de fato o tivessem transferido, teriam despojado o seu corpo; nem, se o tivessem furtado, teriam tido cuidado desta coisa, de levantar o sudário e enrolá-lo e pô-lo num lugar, à parte dos panos de linho, mas simplesmente, como estava, teriam levado o corpo. Por isso, com efeito, João antecipara que foi sepultado com mirra, que cola os panos de linho ao corpo, para que não sejas enganado pelos que dizem que ele foi levado por furto. Pois não seria tão insensato quem furtasse, a ponto de gastar tamanho empenho em coisa supérflua. Depois de Pedro, porém, entrou também João: por isso se segue: Então, pois, entrou também aquele discípulo que viera primeiro ao monumento, e viu e creu.
+
+@trecho Agostinho | tratado 122
+Alguns julgam que João creu isto: que Jesus ressuscitara; mas o que se segue não o indica. Viu, pois, vazio o monumento, e creu o que dissera a mulher: pois diz: Ainda não sabiam, com efeito, a Escritura, que convinha que ele ressuscitasse dos mortos. Não creu, portanto, que ressuscitara aquele que não sabia que convinha ressuscitar. Quando, porém, o ouviam do próprio Senhor, ainda que se dissesse muito abertamente, pelo costume de ouvir dele parábolas, não entendiam, e criam que ele significava alguma outra coisa.
+
+@trecho Gregório | hom. 22 sobre os Evangelhos
+Esta tão sutil descrição do evangelista, porém, não se deve crer vazia de mistérios. Por João, o mais jovem, a sinagoga, e por Pedro, o mais velho, a Igreja das nações se designa: porque, embora quanto ao culto de Deus a sinagoga seja anterior à Igreja das nações, quanto ao uso do século, contudo, é anterior a multidão das nações à sinagoga. Correram, porém, juntos, porque desde o tempo do seu nascimento até o ocaso, por um caminho igual e comum, embora não por um sentido igual e comum, a gentilidade correu junto com a sinagoga. A sinagoga veio primeiro ao monumento, mas de modo algum entrou: porque recebeu, na verdade, os mandamentos da lei, ouviu as profecias sobre a encarnação e a paixão do Senhor; mas não quis crer no morto: Veio, porém, Simão Pedro, e entrou no monumento: porque a Igreja das nações, que seguiu depois, conheceu a Cristo Jesus morto na carne, e creu-o Deus vivo. O sudário, porém, da cabeça do Senhor não se encontra com os panos de linho, porque a cabeça de Cristo é Deus, e os mistérios incompreensíveis da divindade estão separados do conhecimento da nossa fraqueza, e o seu poder transcende a natureza da criatura. Não só, porém, à parte, mas diz-se que se encontra enrolado: porque do linho em que é envolvido não se vê nem o início nem o fim. A altura da divindade, porém, nem começou a ser nem deixa de ser. Bem se acrescenta, porém, Num lugar: porque na divisão das mentes Deus não está; e merecem ter a sua graça aqueles que não se dividem uns dos outros pelos escândalos das seitas. Mas porque se costuma enxugar com o sudário o suor dos que trabalham, pode também, pelo nome de sudário, entender-se o trabalho de Deus. O sudário, pois, que estivera sobre a sua cabeça, encontra-se à parte, porque a própria paixão do nosso Redentor está longe separada da nossa paixão: porque ele sem culpa suportou o que nós com culpa toleramos; ele quis por vontade própria sucumbir à morte, à qual nós vimos contra a vontade. Depois que Pedro entrou, entrou também João: porque no fim do mundo também os judeus serão reunidos à fé do Redentor.
+
+@trecho Teofilato
+Ou de outro modo. Entende que Pedro era ativo e pronto; e que João, contemplativo e dócil, teve perícia das coisas divinas. Muitas vezes, porém, o contemplativo se antecipa pelo conhecimento e pela docilidade; mas o ativo, pela instância do fervor e pela solicitude, precede-lhe a agudeza, e inspeciona primeiro o mistério divino.
+
+@secao 2 | Vulgata Jo 20,10-18 | atual Jo 20,10-18 | Parma p. 452 (Evangelho), p. 453–456 (comentário)
+
+@evangelho
+Foram-se, pois, outra vez os discípulos para junto de si mesmos. Maria, porém, estava junto ao monumento, fora, chorando. Enquanto, pois, chorava, inclinou-se, e olhou para dentro do monumento; e viu dois anjos de branco sentados, um à cabeça, e um aos pés, onde estava posto o corpo de Jesus. Dizem-lhe eles: Mulher, por que choras? Diz-lhes: Levaram o meu Senhor, e não sei onde o puseram. Tendo dito isto, voltou-se para trás, e viu Jesus em pé, e não sabia que era Jesus. Diz-lhe Jesus: Mulher, por que choras? A quem procuras? Ela, julgando que era o hortelão, diz-lhe: Senhor, se tu o levaste, dize-me onde o puseste; e eu o levarei. Diz-lhe Jesus: Maria. Voltando-se ela, diz-lhe: Rabôni, que se diz Mestre. Diz-lhe Jesus: Não me toques: pois ainda não subi a meu Pai. Vai, porém, a meus irmãos, e dize-lhes: Subo a meu Pai e vosso Pai, meu Deus e vosso Deus. Veio Maria Madalena, anunciando aos discípulos: Vi o Senhor, e isto me disse.
+
+@trecho Gregório | hom. 25 sobre os Evangelhos
+Maria Madalena, porém, que fora pecadora na cidade, amando a verdade, lavara com lágrimas as manchas do crime, cuja mente a grande força do amor acendera, e que do monumento do Senhor, mesmo afastando-se os discípulos, não se afastava: diz-se, com efeito: Foram-se, pois, outra vez os discípulos para junto de si mesmos.
+
+@trecho Agostinho | tratado 121
+Isto é, onde habitavam, e donde tinham corrido ao monumento. Voltando, porém, os varões, mais forte afeto fixava no mesmo lugar o sexo mais fraco: por isso se segue: Maria, porém, estava junto ao monumento, fora, chorando.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 3, cap. 24)
+Isto é, diante do lugar do sepulcro de pedra; mas contudo dentro daquele espaço em que já tinham entrado: havia, com efeito, ali um horto.
+
+@trecho Crisóstomo | hom. 85
+Não te admires, porém, de que Maria chorasse amargamente junto ao sepulcro, e Pedro nada de tal sofresse: com efeito, o gênero feminino é compassivo e por natureza chorão.
+
+@trecho Agostinho | tratado 121
+Os olhos, portanto, que tinham procurado o Senhor e não o tinham encontrado, estavam entregues às lágrimas, doendo-se mais por ter sido ele tirado do monumento do que por ter sido morto no madeiro: porque do tão grande mestre, cuja vida fora subtraída, nem a memória restava.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 3, cap. 24)
+Vira, porém, com as outras mulheres o anjo sentado à direita sobre a pedra removida do monumento, e às palavras dele, enquanto chorava, olhou para dentro do monumento.
+
+@trecho Crisóstomo | hom. 85
+Grande é, com efeito, para o alívio, o monumento que aparece. Vê, por fim, a ela, para que mais repousasse, inclinando-se e querendo ver o lugar onde jazeu o corpo: por isso se segue: Enquanto, pois, chorava, inclinou-se, e olhou para dentro do monumento.
+
+@trecho Gregório | hom. 25, como acima
+Ao que ama, com efeito, não basta ter olhado uma vez, porque a força do amor multiplica a intenção da busca.
+
+@trecho Agostinho | tratado 121
+Doía-se demais, e julgava que não se devia crer facilmente nem nos seus olhos nem nos dos discípulos: ou antes, por instinto divino foi feito no seu ânimo que olhasse?
+
+@trecho Gregório | hom. 25, no lugar citado
+Procurou, com efeito, o corpo, e de modo algum o encontrou; perseverou em procurar: por isso aconteceu que encontrasse: e fez-se que os desejos dilatados, crescendo, recebessem o que encontrariam. Os santos desejos, com efeito, crescem com a dilação; se, porém, com a dilação decaem, não foram desejos. Esta, pois, que assim ama, que se inclina de novo ao monumento que olhara, vejamos com que fruto a força do amor redobra em si a obra da busca: segue-se, com efeito: E viu dois anjos de branco sentados, um à cabeça, e um aos pés, onde estivera posto o corpo de Jesus.
+
+@trecho Crisóstomo | hom. 85
+Como, com efeito, a mente da mulher não era elevada para perceber a ressurreição pelos sudários, vê anjos em trajes alegres, para que também ela se acalme da paixão.
+
+@trecho Agostinho | tratado 121
+Que é, porém, que um estava sentado à cabeça, e outro aos pés? Acaso, porque os que em grego se dizem anjos são, em latim, mensageiros, deste modo significavam que o Evangelho de Cristo devia ser anunciado, como que da cabeça aos pés, do princípio ao fim?
+
+@trecho Gregório | hom. 25 sobre os Evangelhos
+Ou então, o anjo se senta à cabeça quando se prega pelos apóstolos que no princípio era o Verbo; e como que se senta aos pés quando se diz: O Verbo se fez carne; acima em 1. Podemos também reconhecer pelos dois anjos os dois testamentos, os quais, enquanto com igual sentido anunciam que o Senhor se encarnou e morreu e ressuscitou, como que o testamento anterior se senta à cabeça e o testamento posterior aos pés.
+
+@trecho Crisóstomo | como acima
+Os anjos, porém, ao aparecerem, nada dizem sobre a ressurreição; mas aos poucos entra no discurso que é sobre a ressurreição. Como, com efeito, a mulher vira um traje esplêndido fora do costume, para que não se perturbe, ouviu a voz de compaixão: por isso se segue: Dizem-lhe eles: Mulher, por que choras? Os anjos proibiam as lágrimas, e de certo modo anunciavam a alegria futura: assim, com efeito, disseram: Por que choras? como se dissessem: Não chores.
+
+@trecho Gregório | mesma hom.
+As próprias sagradas palavras, que nos excitam às lágrimas de amor, essas mesmas lágrimas consolam, enquanto nos prometem de novo o aspecto do nosso Redentor.
+
+@trecho Agostinho | tratado 121
+Ela, porém, julgando que eles tinham perguntado sem saber, revela as causas das lágrimas: por isso se segue: Diz-lhes: Levaram o meu Senhor. Chama seu Senhor ao corpo exânime do seu Senhor, significando a parte pelo todo, como todos confessamos que Jesus Cristo, Filho de Deus, foi sepultado, embora só a sua carne tenha sido sepultada. Segue-se: E não sei onde o puseram. Esta era a causa de maior dor, porque não sabia aonde ir para consolar a dor.
+
+@trecho Crisóstomo | hom. 85
+Ainda, porém, nada sabia sobre a ressurreição, mas imaginava ainda a trasladação.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 3, cap. 24)
+Aqui devem ser entendidos os anjos como tendo-se levantado, de modo que fossem vistos também em pé, como Lucas menciona que foram vistos.
+
+@trecho Agostinho | sobre João (tratado 121)
+Mas já chegara a hora em que aquilo que fora de certo modo anunciado pelos anjos que proibiam chorar, a alegria, sucedesse aos que choravam: segue-se: Tendo dito isto, voltou-se para trás.
+
+@trecho Crisóstomo | hom. 85
+Mas por que, falando aos anjos, e ainda sem ouvir deles nada, volta-se para trás? Parece-me que, enquanto ela dizia isto, Cristo apareceu atrás dela, e os anjos, contemplando o Dominador, mostraram logo, pela figura, pelo olhar e pelo movimento, que viram o Senhor: e é isto que fez a mulher voltar-se para trás.
+
+@trecho Gregório | hom. 25, como acima
+Deve-se notar também que Maria, que ainda duvidava da ressurreição do Senhor, voltou-se para trás para ver Jesus, porque, a saber, por essa mesma dúvida enviara como que as costas ao rosto do Senhor, de quem de modo algum cria que ressuscitara. Mas porque amava e duvidava; via, e não o reconhecia: por isso se segue: E viu Jesus em pé, e não sabia que era Jesus.
+
+@trecho Crisóstomo | hom. 85
+Aos anjos, com efeito, apareceu como dominador, mas à mulher não assim, para não a aturdir pela primeira visão: pois não convinha reconduzi-la de repente às alturas, mas aos poucos.
+
+@ligacao
+Segue-se: Diz-lhe Jesus: Mulher, por que choras? A quem procuras?
+
+@trecho Gregório | como acima
+Pergunta-se a causa da dor, para que o desejo aumente; para que, ao nomear aquele que procurava, ardesse mais no amor dele.
+
+@trecho Crisóstomo | hom. citada
+E porque apareceu em figura comum; julgou que era o hortelão: por isso se segue: Ela, julgando que era o hortelão, diz-lhe: Senhor, se tu o levaste, dize-me onde o puseste, e eu o levarei; isto é, se por medo dos judeus o levantaste, dize-me, e eu o receberei.
+
+@trecho Teofilato
+Temia, com efeito, que os judeus se ensanhassem também contra o corpo exânime; e por isso queria transpô-lo para outro lugar desconhecido.
+
+@trecho Gregório | no lugar citado
+Talvez, porém, essa mulher nem sequer tenha errado errando, ela que creu que Jesus era o hortelão. Acaso não era para ela espiritualmente hortelão aquele que, em seu peito, pela força do seu amor, plantava sementes verdejantes de virtudes? Mas que é isto: que, vendo aquele que creu hortelão, a quem ainda não dissera quem procurava, diz: Senhor, se tu o levaste? Mas a força do amor costuma fazer isto no ânimo: que o que ele mesmo sempre pensa, creia que ninguém mais ignora. Depois, porém, que o Senhor a chamou com o vocábulo comum do sexo, e não foi reconhecido, chama-a pelo nome: por isso se segue: Diz-lhe Jesus: Maria; como se dissesse: Reconhece aquele por quem és reconhecida. Maria, pois, porque é chamada pelo nome, reconhece o autor: porque ele mesmo era o que era procurado por fora, e o mesmo que a ensinava por dentro a procurar: por isso se segue: Voltando-se ela, diz-lhe: Rabôni, que se diz mestre.
+
+@trecho Crisóstomo | hom. 85
+Assim como, com efeito, aos judeus por vezes estava imanifesto e presente: assim também, falando, quando queria, fazia-se conhecer. Como, porém, diz que se voltou, quando Cristo falava com ela? Parece-me que, ao dizer ela: Onde o puseste, voltou-se para os anjos, para perguntar por que estavam aturdidos. Depois Cristo, chamando-a, voltou-a para si mesmo, e pela voz se fez manifesto.
+
+@trecho Agostinho | tratado 121
+Ou então, porque antes, voltada com o corpo, julgou o que não era, agora, voltada com o coração, reconheceu o que era. Ninguém, porém, calunie a mulher porque chamou Senhor ao hortelão, e Mestre a Jesus: ali, com efeito, honrava o homem de quem pedia um benefício; aqui recordava o doutor, de quem aprendia a discernir as coisas humanas e divinas. De um modo, portanto, disse Senhor em Levaram o meu Senhor; de outro, porém, em Senhor, se tu o levaste.
+
+@trecho Gregório | como acima
+Já, porém, pelo evangelista não se acrescenta o que a mulher fez, mas pelo que ouviu se dá a entender: segue-se, com efeito: Diz-lhe Jesus: Não me toques: nestas palavras, com efeito, se mostra que Maria quis abraçar os pés daquele que reconheceu. Mas por que não deva ser tocado, também a razão se acrescenta quando se acrescenta: Pois ainda não subi a meu Pai.
+
+@trecho Agostinho | tratado 121
+Mas se, estando em pé na terra, não deve ser tocado, sentado no céu como será tocado pelo homem? Ele que decerto, antes de subir, se ofereceu a seus discípulos para ser tocado, dizendo: “Apalpai, e vede que um espírito não tem carne e ossos:” como atesta Lucas cap. 24. Quem, porém, seria tão absurdo que dissesse que ele quis ser tocado pelos discípulos antes de subir ao Pai, mas não quis ser tocado pelas mulheres, senão depois que tivesse subido ao Pai? Mas leem-se também mulheres que, depois da ressurreição, antes que subisse ao Pai, tocaram Jesus, entre as quais estava também a própria Maria Madalena, narrando-o Mateus. Ou isto, portanto, foi dito assim para que naquela mulher se figurasse a Igreja das nações, que não creu em Cristo senão depois que subiu ao Pai; ou Jesus quis assim ser crido nele, isto é, assim ser tocado espiritualmente, que ele mesmo e o Pai são um. Nos mais íntimos sentimentos dele, com efeito, de certo modo sobe ao Pai aquele que nele tiver progredido de modo que reconheça o Pai como igual. Como, porém, ela não cria ainda carnalmente naquele a quem, como homem, chorava?
+
+@trecho Agostinho | 1 da Trindade (cap. 9)
+O tato, porém, como que põe fim ao conhecimento; e por isso não queria que nele estivesse o fim do coração atento a ele, para que se julgasse que era apenas isto que se via.
+
+@trecho Crisóstomo | hom. 85
+Ou de outro modo. Queria esta mulher ainda estar com Cristo, como também antes da paixão; e pela alegria nada de grande imaginava; embora a carne de Cristo se tivesse feito muito melhor ao ressuscitar. Afastando-a, pois, desta compreensão, disse: Não me toques, para que lhe fale com muita reverência: por isso nem aos discípulos aparece daí em diante conversando com eles, para que lhe atendam mais reverentemente. Dizendo, porém: Pois ainda não subi, mostra que para lá se apressa e se esforça. Aquele, porém, que deve ir para lá, e não mais conversar com os homens, não convinha vê-lo com a mesma mente com que antes: e isto manifesta em seguida, dizendo: Vai, porém, a meus irmãos; e dize-lhes: Subo a meu Pai e vosso Pai; meu Deus e vosso Deus.
+
+@trecho Hilário | 11 da Trindade (antes do meio)
+Para as suas outras impiedades costumam os hereges usar também este dito do Senhor, a fim de que, por isso de que o Pai dele é o Pai deles, e o Deus dele é o Deus deles, não esteja ele na natureza de Deus. Mas permanecendo na forma de Deus assumiu a forma de servo: e, falando Cristo Jesus isto aos homens na forma de servo, não se duvida de que o Pai seja para ele, como para os demais, por aquela parte pela qual é homem, e Deus seja para ele, como para todos, por aquela natureza pela qual é servo. Por fim, começou este mesmo discurso dizendo: Vou a meus irmãos. São, porém, irmãos para Deus pela carne; de resto, o Deus Unigênito, na exceção do Unigênito, está sem irmãos.
+
+@trecho Agostinho | tratado 121
+Ou de outro modo. Não, diz, Pai nosso, mas Pai meu, e Pai vosso. De um modo, portanto, meu, de outro, vosso: por natureza meu, por graça vosso. Nem disse Deus nosso, mas Deus meu, sob o qual eu sou homem; e Deus vosso, entre os quais eu mesmo também sou mediador.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 3, cap. 24)
+Então, pois, saiu do monumento, isto é, daquele lugar onde estava o espaço do horto diante da pedra escavada, e com ela as outras, às quais, segundo Marcos, assaltara o tremor e o pavor, e a ninguém, a saber, dos outros, diziam nada: por isso também aqui se diz: Veio Maria Madalena, anunciando aos discípulos: Vi o Senhor, e isto me disse.
+
+@trecho Gregório | hom. 25, no lugar citado
+Eis que a culpa do gênero humano é escondida lá de onde procedeu: porque, com efeito, no paraíso a mulher propinou ao varão a morte, do sepulcro a mulher anunciou aos varões a vida; e narra as palavras do seu vivificador, como narrara as palavras da serpente mortífera.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 3, cap. 24)
+Enquanto, porém, vinha com as outras, então, segundo Mateus, Jesus lhes saiu ao encontro, dizendo: Salve.” Assim, pois, concluamos que elas tiveram duas vezes a conversa dos anjos ao virem ao monumento, e também do próprio Senhor: uma vez, a saber, quando Maria julgou que era o hortelão; e outra, quando lhes saiu ao encontro no caminho, para as confirmar com a repetição: e assim veio Maria Madalena anunciando aos discípulos, não só ela, mas também as outras que Lucas menciona.
+
+@trecho Beda
+Misticamente, porém, Maria, que se interpreta senhora iluminada iluminadora, ou estrela do mar, significa a Igreja, que se diz Madalena, isto é, da torre: pois Magdalon em grego se diz, em latim, torre, por aquilo que se diz no Sl 60: “Tornou-se para mim torre de fortaleza.” Naquilo, porém, que esta mulher anunciou aos discípulos que Cristo ressuscitara, todos são advertidos, sobretudo aqueles a quem foi confiado o ofício de pregar, de que, se algo lhe foi revelado do céu, o ofereçam solicitamente aos próximos.
