@@ -1,0 +1,152 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 evangelho",
+   "latim": "et veniebant ad cum, et dicebant, Ave, rex Judaeorum",
+   "traducao": "e vinham a ele, e diziam: Salve, rei dos judeus",
+   "nota": "«cum» → «eum» (tabela D5, l455:1244:3020); o Evangelho citado por Agostinho no trecho 1 traz «ad eum»."
+  },
+  {
+   "bloco": "secao 1 trecho 1",
+   "latim": "Ad hoc pertinet quod idem praeses etiam cohortem suam permisit facere quae sequuntur; aut fortassis et jussit: dixit enim quid deinde fecerint milites, Pilatum tamen id jussisse non dixit",
+   "traducao": "A isto pertence que o mesmo governador permitiu também à sua coorte fazer o que segue; ou talvez até o ordenou: disse, com efeito, o que os soldados fizeram depois, mas não disse que Pilatos o tivesse ordenado",
+   "nota": "«fortassis» → «talvez» (frase afirmativa, no indicativo do latim «jussit»; o sentido é «ou talvez tenha ordenado»: perguntado em G); «cohortem» → «coorte»; «quid ... fecerint» (interrogativa indireta) → «o que ... fizeram»."
+  },
+  {
+   "bloco": "secao 1 trecho 2",
+   "latim": "Quia enim Pilatus dixit eum regem Judaeorum. schaema ei contumeliae de reliquo apponunt.",
+   "traducao": "Como Pilatos o dissera rei dos judeus, daí por diante lhe aplicam a figura da injúria.",
+   "nota": "O latim traz ponto depois de «Judaeorum» e minúscula em «schaema»: vírgula na tradução, e a frase é refeita em português; «schaema» (do grego) → «figura»; «de reliquo» → «daí por diante»; «Quia enim» causal → «Como»."
+  },
+  {
+   "bloco": "secao 1 trecho 3",
+   "latim": "quia, ut Origenes refert, unius sunt materiae coccus et purpura: cocculae enim inciduntur, et ex his guttae sanguinis fluunt, ex quibus utriusque generis tingitur vestimentum.",
+   "traducao": "porque, como refere Orígenes, são de uma só matéria o escarlate e a púrpura: cortam-se, com efeito, as bagas, e delas correm gotas de sangue, com as quais se tinge o vestido de um e de outro gênero.",
+   "nota": "«unius ... materiae» → «de uma só matéria» (o «só» antes do substantivo); «coccus» → «escarlate» e «cocculae» → «bagas» (pequenos grãos de que se tira o corante): sem precedente em portugues/; perguntado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 3",
+   "latim": "Purpura etiam vestitur, cum de triumphis sanctorum Martyrum gloriatur.",
+   "traducao": "Veste-se também de púrpura quando se gloria dos triunfos dos santos mártires.",
+   "nota": "O sujeito do verbo não vem dito (a Igreja): traduzi com «se» indeterminado e perguntei em G; «Martyrum» → «mártires» (minúscula)."
+  },
+  {
+   "bloco": "secao 1 trecho 4",
+   "latim": "Non autem injunctio principis erat quod faciebant, sed ad gratiam Judaicam hoc faciebant, quia neque circa initium ab illo jussi iverunt nocte",
+   "traducao": "O que faziam, porém, não era ordem do príncipe, mas faziam-no por favor aos judeus, porque nem no princípio, mandados por ele, foram de noite",
+   "nota": "«principis» → «príncipe» (Pilatos; o latim não diz «praeses»); «injunctio» → «ordem»; «jussi iverunt» → «mandados por ele, foram»."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "Ut autem convicium quod a militibus factum erat in eum, videntes respirent a passione, coronatum Jesum adduxit ad eos: unde sequitur Exivit iterum Pilatus foras",
+   "traducao": "Para que, porém, vendo o insulto que fora feito contra ele pelos soldados, descansem da paixão, levou-lhes Jesus coroado: por isso se segue: Saiu de novo Pilatos para fora",
+   "nota": "«videntes» (os judeus) e «respirent»; o latim traz «unde sequitur Exivit» sem sinal: pus dois-pontos e perguntei em G; «convicium» → «insulto»; «respirent a passione» → «descansem da paixão»."
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "latim": "ut haec ejus ludibria inimici libentissime viderent, et ulterius sanguinem non sit irent",
+   "traducao": "para que os inimigos vissem de muito bom grado estes escárnios dele, e não tivessem mais sede de sangue",
+   "nota": "«sit irent» → «sitirent» (D5, l456:2446:1825): «não tivessem mais sede de sangue»; «libentissime» → «de muito bom grado»."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "latim": "et unigenitus est Dei Filius, et rex a Deo constitutus super Sion montem sanctum ejus: et utrumque nunc demonstraret, nisi quanto erat potentior, tanto mallet esse patientior.",
+   "traducao": "ele é o Filho Unigênito de Deus, e o rei constituído por Deus sobre Sião, seu monte santo: e ambos os mostraria agora, se, quanto era mais poderoso, tanto não preferisse ser mais paciente.",
+   "nota": "«unigenitus» → «Unigênito» (a lição do ciclo 4 distingue de «unicus»); «utrumque» → «ambos»; «nisi quanto ... tanto» → «se, quanto ... tanto não»."
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "latim": "Ad invicem enim ipsis disputantibus silebat, implens propheticum illud (Isai. 53), quod «non aperuit os suum; in humilitate sua judicium ei sublatum est.»",
+   "traducao": "Enquanto eles disputavam entre si, com efeito, calava, cumprindo aquele dito profético (Is 53), que “não abriu a sua boca; na sua humildade foi-lhe tirado o juízo.”",
+   "nota": "«(Isai. 53)» → «(Is 53)» (os parênteses são do próprio texto, dentro da frase); «Ad invicem ... disputantibus» (ablativo absoluto) → «Enquanto eles disputavam entre si»."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "Hoc autem potest congruere ei quod Lucas commemorat. cap. 22. in accusatione Judaeorum dictum: «Hunc invenimus subvertentem gentem nostram:» ut adjungatur: Quia Filium. Dei se fecit.",
+   "traducao": "Isto, porém, pode concordar com o que Lucas recorda, cap. 22, dito na acusação dos judeus: “Achamos este subvertendo a nossa nação:” de modo que se acrescente: Porque se fez Filho de Deus.",
+   "nota": "Pontuação estranha: «commemorat. cap. 22. in accusatione» (pontos antes de minúscula) passa a vírgulas, e «Quia Filium. Dei» (ponto no meio) é traduzido sem o ponto; «cap. 22» é o número do latim (a passagem é Lc 23,2); «Quia» causal → «Porque»: perguntado em G; «commemorat» → «recorda»."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "latim": "Illi vero hoc dicentes non horruerunt; sed interficiunt eum pro quibus oportuerat adorare.",
+   "traducao": "Aqueles, porém, dizendo isto, não se horrorizaram; mas matam-no por causa daquilo por que convinha adorá-lo.",
+   "nota": "«pro quibus» (plural, sem antecedente claro) lido como «por causa daquilo por que»; perguntado em G; «oportuerat» → «convinha»."
+  },
+  {
+   "bloco": "secao 3 trecho 1",
+   "latim": "Pilatus timore concussus, rursus inquisitionem facit. unde dicitur:",
+   "traducao": "Pilatos, abalado pelo temor, de novo faz inquirição, por isso se diz:",
+   "nota": "Indicação «(hom. 85)» → «hom. 83» (D5, l457:836:945); o ponto antes de «unde» passa a vírgula."
+  },
+  {
+   "bloco": "secao 3 trecho 2",
+   "latim": "ut non frustra de illo prophetia (Isai. 53) processerit: «Sicut agnus coram tondente fuit sine voce, sic non aperuit os suum:» tunc utique quando interrogantibus non respondit",
+   "traducao": "para que não em vão tivesse saído a profecia sobre ele (Is 53): “Como cordeiro diante do tosquiador esteve sem voz, assim não abriu a sua boca:” então, certamente, quando, interrogado, não respondeu",
+   "nota": "«processerit» (consecutiva) → «tivesse saído»; «interrogantibus» → «interrogado» (a quem o interrogava)."
+  },
+  {
+   "bloco": "secao 3 trecho 3",
+   "latim": "ostendens quoniam non simpliciter et secundum aliorum consequentiam hoc fit, sed mystice consummatur.",
+   "traducao": "mostrando que isto não se faz simplesmente e segundo a consequência dos outros, mas se consuma misticamente.",
+   "nota": "«quoniam» após «ostendens» → «que»; «consequentiam» → «consequência»."
+  },
+  {
+   "bloco": "secao 3 trecho 3",
+   "latim": "Et nimirum si datum erat, neque hic neque illi obnoxii sunt criminibus; inaniter dicis. Hoc enim datum est, idest concessum; ac si diceret, Permisit hoc fieri; neque tamen propterea extra nequitiam sunt.",
+   "traducao": "E sem dúvida, se foi dado, nem este nem aqueles são réus de crimes; dizes em vão. Isto, com efeito, foi dado, isto é, concedido; como se dissesse: Permitiu que isto se fizesse; nem por isso, contudo, estão fora da maldade.",
+   "nota": "Objeção posta na boca de um interlocutor («dizes em vão»); «ac si diceret,» (vírgula antes da fala) → «como se dissesse:»; «nimirum» → «sem dúvida»."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "latim": "Discamus ergo quid dixit, quod et per Apostolum docuit Rom. 13, quia «non est potestas nisi a Deo:» et quia plus peccat qui potestati innocentem occidendum livore tradit, quam potestas Ipsa si eum timore alicujus majoris potestatis occidit.",
+   "traducao": "Aprendamos, pois, o que disse, o que também ensinou pelo Apóstolo, Rm 13, que “não há poder senão de Deus:” e que peca mais quem entrega por rancor ao poder um inocente para ser morto, do que o próprio poder, se o mata por temor de algum poder maior.",
+   "nota": "«quia» duplo depois de «docuit» → «que ... e que»; «Apostolum» → «o Apóstolo» (Paulo); «potestas Ipsa» (com «I» maiúsculo no latim) → «o próprio poder»; «occidendum» → «para ser morto»; perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "latim": "Talem quippe Deus dederat illi potestatem ut esset etiam sub Caesaris potestate: quapropter inquit: Non haberes adversum me potestatem ullam, idest quantulamcumque habes, nisi hoc ipsum, quidquid est tibi esset datum desuper.",
+   "traducao": "Tal poder, com efeito, Deus lhe dera, que estivesse também sob o poder de César: por isso diz: Não terias poder algum contra mim, isto é, o quanto quer que tenhas, se isto mesmo, o que quer que seja, não te fosse dado do alto.",
+   "nota": "«ut esset» (consecutiva) → «que estivesse»; «quapropter» → «por isso»; «quantulamcumque habes» → «o quanto quer que tenhas»; «quidquid est» → «o que quer que seja»; o texto «quidquid est tibi esset datum» tem dois verbos «est ... esset» seguidos: traduzi à letra e perguntei em G."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "latim": "Sed quia Scio quantum sit, non enim tantum est ut tibi omni modo liberum sit, propterea qui tradidit me tibi, majus peccatum habet.",
+   "traducao": "Mas porque Sei quanto é, não é, com efeito, tanto que te seja livre de todo modo, por isso quem me entregou a ti tem pecado maior.",
+   "nota": "«Scio» com maiúscula no latim: mantive «Sei» com maiúscula, como Parma imprime; o sujeito de «Scio» é o Senhor; «quantum sit» (interrogativa indireta) → «quanto é»."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "latim": "Dicit autem, Qui tradidit me tibi, idest Judas, vel etiam turba. Cum ergo patens responsum Jesus ediderit, quod nisi ego memetipsum praeberem, et Pater concederet, non haberes potestatem in me; ex hoc potius ipsum absolvere Pilatus satagebat",
+   "traducao": "Diz, porém: Quem me entregou a ti, isto é, Judas, ou também a turba. Como, pois, Jesus deu resposta patente, a saber, que, se eu mesmo não me oferecesse, e o Pai não o concedesse, não terias poder sobre mim; a partir disto, antes, Pilatos se esforçava por absolvê-lo",
+   "nota": "«vel etiam» (meio de frase) → «ou também»; «quod» (completivo, depois de «responsum») → «a saber, que»; «ediderit» → «deu»."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l455:1244:3020",
+   "bloco": "secao 1 evangelho",
+   "parma": "cum,",
+   "le": "eum",
+   "traducao": "vinham a ele",
+   "nota": "«cum» → «eum»."
+  },
+  {
+   "chave": "l456:2446:1825",
+   "bloco": "secao 1 trecho 7",
+   "parma": "sit irent:",
+   "le": "sitirent:",
+   "traducao": "tivessem mais sede de sangue",
+   "nota": "«sit irent» → «sitirent»."
+  },
+  {
+   "chave": "l457:836:945",
+   "bloco": null,
+   "parma": "85",
+   "le": "83",
+   "traducao": "Pilatos, abalado pelo temor",
+   "nota": "indicação «hom. 85» → «hom. 83»."
+  }
+ ],
+ "exames": {}
+}

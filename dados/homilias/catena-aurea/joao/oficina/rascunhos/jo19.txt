@@ -1,0 +1,81 @@
+@capitulo 19 | Parma p. 443–451
+@lingua pt-BR
+@original latim/jo19.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 6, 2026-12-31); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo19.json
+@parcial secoes 1-3
+
+@secao 1 | Vulgata Jo 19,1-5 | atual Jo 19,1-5 | Parma p. 443 (Evangelho), p. 444 (comentário)
+
+@evangelho
+Então, pois, Pilatos tomou Jesus e o flagelou. E os soldados, tecendo uma coroa de espinhos, impuseram-lha na cabeça, e o envolveram em veste de púrpura: e vinham a ele, e diziam: Salve, rei dos judeus; e davam-lhe bofetadas. Saiu de novo Pilatos para fora, e disse-lhes: Eis que vo-lo trago para fora, para que conheçais que não acho nele causa alguma. Saiu, pois, Jesus, trazendo a coroa de espinhos e o vestido de púrpura. E diz-lhes: Eis o homem.
+
+@trecho Agostinho | tratado 116
+Tendo os judeus clamado que não queriam que Jesus lhes fosse solto por Pilatos por causa da Páscoa, mas o ladrão Barrabás, acrescenta-se: Então, pois, Pilatos tomou Jesus, e o flagelou. Deve-se crer que Pilatos não fez isto por outra razão senão para que os judeus, saciados com as injúrias dele, julgassem bastar-lhes e deixassem de se enfurecer até a sua morte. A isto pertence que o mesmo governador permitiu também à sua coorte fazer o que segue; ou talvez até o ordenou: disse, com efeito, o que os soldados fizeram depois, mas não disse que Pilatos o tivesse ordenado: pois se segue: E os soldados, tecendo uma coroa de espinhos, impuseram-lha na cabeça, e o envolveram em veste de púrpura; e vinham a ele, e diziam: Salve, rei dos judeus, e davam-lhe bofetadas.
+
+@trecho Crisóstomo | hom. 83
+Como Pilatos o dissera rei dos judeus, daí por diante lhe aplicam a figura da injúria.
+
+@trecho Beda
+Pois em vez do diadema impuseram-lhe uma coroa de espinhos, e em vez do vestido de púrpura de que usavam os reis antigos, envolvem-no em veste de púrpura: onde não deve parecer contrário o que Mateus diz, que o envolveram numa clâmide escarlate, porque, como refere Orígenes, são de uma só matéria o escarlate e a púrpura: cortam-se, com efeito, as bagas, e delas correm gotas de sangue, com as quais se tinge o vestido de um e de outro gênero. E, embora os soldados o fizessem escarnecendo, contudo operavam para nós mistérios. Pois pela coroa de espinhos designa-se a assunção dos nossos pecados, que a terra do nosso corpo germina como espinhos. No vestido de púrpura significa-se a carne sujeita às paixões. Veste-se também de púrpura quando se gloria dos triunfos dos santos mártires.
+
+@trecho Crisóstomo | mesma hom.
+O que faziam, porém, não era ordem do príncipe, mas faziam-no por favor aos judeus, porque nem no princípio, mandados por ele, foram de noite; mas, comprazendo aos judeus por causa do dinheiro, ousavam tudo: diante de tantos e tais atos, porém, ele mesmo ficava calado. Tu, porém, ouvindo isto, tem continuamente em mente: e, vendo o rei do orbe da terra e Senhor dos anjos sofrer o ultraje e tudo suportar, imita-o em silêncio.
+
+@trecho Agostinho | tratado 116
+Assim, com efeito, cumpriam-se as coisas que Cristo dissera de si; assim os mártires eram formados para suportar tudo o que aos perseguidores aprouve fazer; assim o reino que não era deste mundo vencia o mundo soberbo não pela atrocidade de combater, mas pela humildade de padecer.
+
+@trecho Crisóstomo | hom. 83
+Para que, porém, vendo o insulto que fora feito contra ele pelos soldados, descansem da paixão, levou-lhes Jesus coroado: por isso se segue: Saiu de novo Pilatos para fora, e disse-lhes: Eis que vo-lo trago para fora, para que conheçais que não acho nele causa alguma.
+
+@trecho Agostinho | no lugar citado
+Daqui se vê que Pilatos não ignorava que isto fora feito pelos soldados, quer o tenha ordenado, quer o tenha permitido, a saber, pela causa que dissemos acima, para que os inimigos vissem de muito bom grado estes escárnios dele, e não tivessem mais sede de sangue: por isso se segue: Saiu, pois, Jesus, trazendo a coroa de espinhos e o vestido de púrpura: não ilustre pelo império, mas cheio de opróbrio. Segue-se: E diz-lhes: Eis o homem; como se dissesse: Se invejais o rei, poupai-o já, porque o vedes abatido: ferva a ignomínia, esfrie a inveja.
+
+@secao 2 | Vulgata Jo 19,6-8 | atual Jo 19,6-8 | Parma p. 443 (Evangelho), p. 444–445 (comentário)
+
+@evangelho
+Vendo-o, pois, os pontífices e os ministros, clamavam, dizendo: Crucifica-o, crucifica-o. Diz-lhes Pilatos: Tomai-o vós, e crucificai-o: eu, com efeito, não acho nele causa. Responderam-lhe os judeus: Nós temos uma lei, e segundo a lei deve morrer, porque se fez Filho de Deus. Ouvindo, pois, Pilatos esta palavra, temeu mais.
+
+@trecho Agostinho | tratado 116
+A inveja dos judeus não esfria pela ignomínia de Cristo: antes se inflama e cresce: por isso se diz: Vendo-o, pois, os pontífices e os ministros, clamavam, dizendo: Crucifica-o, crucifica-o.
+
+@trecho Crisóstomo | hom. 83
+Viu, pois, Pilatos que tudo se fazia em vão: por isso se segue: Diz-lhes Pilatos: Tomai-o vós, e crucificai-o. Esta palavra é de quem execra, e de quem os impele a uma coisa não permitida: eles mesmos, com efeito, o levavam para que isto se fizesse com o julgamento do governador. Aconteceu, porém, o contrário: ser ele absolvido pelo julgamento do governador: por isso se segue: Pois não acho nele causa: imediatamente, com efeito, o arranca das acusações: donde é manifesto que também as coisas anteriores concedeu por causa da insânia deles. Mas aos judeus, cães, nada disto converteu em vergonha: pois se segue: Responderam os judeus: Nós temos uma lei, e segundo a lei deve morrer, porque se fez Filho de Deus.
+
+@trecho Agostinho | como acima
+Eis outra inveja maior: aquela parecia pequena, como a de um poder régio pretendido com ousadia ilícita: e contudo Jesus não usurpou mentirosamente nenhum dos dois; mas ambos são verdadeiros: ele é o Filho Unigênito de Deus, e o rei constituído por Deus sobre Sião, seu monte santo: e ambos os mostraria agora, se, quanto era mais poderoso, tanto não preferisse ser mais paciente.
+
+@trecho Crisóstomo | hom. citada
+Enquanto eles disputavam entre si, com efeito, calava, cumprindo aquele dito profético (Is 53), que “não abriu a sua boca; na sua humildade foi-lhe tirado o juízo.”
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 3, cap. 8)
+Isto, porém, pode concordar com o que Lucas recorda, cap. 22, dito na acusação dos judeus: “Achamos este subvertendo a nossa nação:” de modo que se acrescente: Porque se fez Filho de Deus.
+
+@trecho Crisóstomo | hom. 83
+Pilatos, em verdade, teme depois de ouvi-los, e temeu que talvez fosse verdadeiro o que se dizia, e parecesse agir iniquamente: por isso se segue: Ouvindo, pois, Pilatos esta palavra, temeu mais. Não temeu porque ouviu a lei, porque era estrangeiro; mas temeu, antes, matar o Filho de Deus.
+
+@trecho Crisóstomo | mesma hom.
+Aqueles, porém, dizendo isto, não se horrorizaram; mas matam-no por causa daquilo por que convinha adorá-lo.
+
+@secao 3 | Vulgata Jo 19,9-12 | atual Jo 19,9-12 | Parma p. 443 (Evangelho), p. 445 (comentário)
+
+@evangelho
+E entrou de novo no pretório, e diz a Jesus: De onde és tu? Jesus, porém, não lhe deu resposta. Diz-lhe, pois, Pilatos: Não me falas? Não sabes que tenho poder de te crucificar, e tenho poder de te soltar? Respondeu Jesus: Não terias poder algum contra mim, se não te fosse dado do alto. Por isso, quem me entregou a ti tem pecado maior. E desde então Pilatos procurava soltá-lo.
+
+@trecho Crisóstomo | hom. 83
+Pilatos, abalado pelo temor, de novo faz inquirição, por isso se diz: E entrou de novo no pretório, e diz a Jesus: De onde és tu? Não pergunta mais, porém: Que fizeste? Segue-se: Jesus, porém, não lhe deu resposta. Pois quem ouviu que para isto nasci, e para isto vim, e que o meu reino não é daqui, embora devesse resistir e arrancá-lo, isto não fez, mas seguiu o ímpeto judaico. Por isso, então, nada lhe respondeu, porque em vão interrogava tudo. Mas também de outro modo, testemunhando-lhe as obras, não queria vencer com discursos e compor desculpas, mostrando que para isto veio.
+
+@trecho Agostinho | tratado 116
+Este silêncio de Nosso Senhor Jesus Cristo, comparadas as narrações de todos os evangelistas, acha-se que não aconteceu uma só vez: e diante do príncipe dos sacerdotes, e diante de Herodes, e diante do próprio Pilatos, para que não em vão tivesse saído a profecia sobre ele (Is 53): “Como cordeiro diante do tosquiador esteve sem voz, assim não abriu a sua boca:” então, certamente, quando, interrogado, não respondeu: embora, com efeito, tenha muitas vezes respondido a alguns que o interrogavam, contudo por causa daquelas ocasiões em que não quis responder, foi dada a semelhança do cordeiro, para que em seu silêncio fosse tido não por réu, mas por inocente; isto é, não como quem tem má consciência, convencido de seus pecados, mas como o manso que era imolado pelos pecados alheios.
+
+@trecho Crisóstomo | mesma hom.
+Como, pois, se calou, segue-se: Diz-lhe, pois, Pilatos: Não me falas? Não sabes que tenho poder de te crucificar, e tenho poder de te soltar? Vê como condenou a si mesmo. Se, com efeito, tudo está posto em ti, por causa de quê, não achando causa alguma, não absolves? Porque, pois, proferiu contra si mesmo, Respondeu Jesus: Não terias poder algum contra mim, se não te tivesse sido dado do alto: mostrando que isto não se faz simplesmente e segundo a consequência dos outros, mas se consuma misticamente. Para que, pois, ao ouvir isto, não julgues que ele foi arrancado de todo crime, acrescenta: Por isso quem me entregou a ti tem pecado maior. E sem dúvida, se foi dado, nem este nem aqueles são réus de crimes; dizes em vão. Isto, com efeito, foi dado, isto é, concedido; como se dissesse: Permitiu que isto se fizesse; nem por isso, contudo, estão fora da maldade.
+
+@trecho Agostinho | tratado 116
+Eis que respondeu. Portanto, quando não respondia, calava como ovelha, não como réu, ou doloso; quando respondia, ensinava como pastor. Aprendamos, pois, o que disse, o que também ensinou pelo Apóstolo, Rm 13, que “não há poder senão de Deus:” e que peca mais quem entrega por rancor ao poder um inocente para ser morto, do que o próprio poder, se o mata por temor de algum poder maior. Tal poder, com efeito, Deus lhe dera, que estivesse também sob o poder de César: por isso diz: Não terias poder algum contra mim, isto é, o quanto quer que tenhas, se isto mesmo, o que quer que seja, não te fosse dado do alto. Mas porque Sei quanto é, não é, com efeito, tanto que te seja livre de todo modo, por isso quem me entregou a ti tem pecado maior. Ele, com efeito, entregou-me ao teu poder por inveja; tu, porém, hás de exercer sobre mim o mesmo poder por temor. Nem por temor, sobretudo um homem inocente, deve o homem matar; mas fazê-lo por zelo é mal muito maior do que por temor: e por isso não diz: Quem me entregou a ti, ele tem pecado, como se aquele não tivesse; mas diz: Tem pecado maior, para que também se entendesse que o tem.
+
+@trecho Teofilato
+Diz, porém: Quem me entregou a ti, isto é, Judas, ou também a turba. Como, pois, Jesus deu resposta patente, a saber, que, se eu mesmo não me oferecesse, e o Pai não o concedesse, não terias poder sobre mim; a partir disto, antes, Pilatos se esforçava por absolvê-lo: por isso se segue: E desde então Pilatos procurava soltá-lo.
+
+@trecho Agostinho | como acima
+Lê as coisas anteriores, e acharás que já há muito ele procurava soltar Jesus. Desde então, pois, deve-se entender por causa disto, isto é, por esta causa, para que não tivesse pecado matando um inocente que lhe fora entregue.
