@@ -3,7 +3,7 @@
 @original latim/jo08.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 4, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo08.json
-@parcial secoes 1-12
+@parcial secoes 1-13
 
 @secao 1 | Vulgata Jo 8,1-11 | atual Jo 8,1-11 | Parma p. 350 (Evangelho), p. 350–351 (comentário)
 
@@ -640,3 +640,83 @@ Assim, pois, deve-se entender: Se alguém guardar o meu discurso, não verá a m
 
 @trecho Crisóstomo | hom. 54
 Diz, porém, guardar não só pela fé, mas também por vida pura. Ao mesmo tempo, porém, insinua também ocultamente que nada lhe podem fazer. Se, com efeito, quem guardar o seu discurso não morrerá para sempre, muito mais ele mesmo não pode morrer.
+
+@secao 13 | Vulgata Jo 8,52-56 | atual Jo 8,52-56 | Parma p. 350 (Evangelho), p. 363–364 (comentário)
+
+@evangelho
+Disseram, pois, os judeus: Agora conhecemos que tens demônio. Abraão morreu e os profetas, e tu dizes: Se alguém guardar o meu discurso, não provará a morte para sempre. Acaso és tu maior do que nosso pai Abraão, que morreu? E os profetas morreram, Quem fazes de ti mesmo? Respondeu Jesus: Se eu glorifico a mim mesmo, a minha glória nada é. É o meu Pai quem me glorifica, de quem vós dizeis que é vosso Deus, e não o conhecestes. Eu, porém, o conheço; e se eu disser que não o conheço, serei semelhante a vós, mentiroso. Mas eu o conheço, e guardo o discurso dele. Abraão, vosso pai, exultou para ver o meu dia: viu, e alegrou-se.
+
+@trecho Gregório | mesma hom.
+Assim como é necessário que os bons se tornem ainda melhores também pelas injúrias, assim os réprobos sempre se tornam piores pelo benefício: pois, recebida a pregação, os judeus de novo blasfemam: diz-se, com efeito: Disseram, pois, os judeus: Agora conhecemos que tens demônio.
+
+@trecho Orígenes | tomo 26
+Os que creem nas sagradas Escrituras compreendem que as coisas que, fora da reta razão, são praticadas pelos homens, não se fazem sem os demônios. Assim, pois, os judeus julgavam que Jesus dissera pela virtude de um demônio: Se alguém guardar o meu discurso, não verá a morte para sempre. Isto, porém, sofreram porque não perceberam a virtude de Deus: pois este, acerca de uma certa morte inimiga da razão, pela qual perecem os que delinquem, confessou isto; estes, porém, conjeturando que o que se diz é da morte comum, repreendem quem o diz, como se tivessem morrido Abraão e os profetas: por isso se acrescenta: Abraão morreu e os profetas; e tu dizes: Se alguém guardar o meu discurso, não provará a morte para sempre. Havendo alguma diferença entre provar a morte e vê-la, em lugar de Não verá a morte, trouxeram: Não provará a morte, como ouvintes incautos, confundindo o discurso do Senhor. Assim como, com efeito, o Senhor, na medida em que é pão vivo, é saboreável; naquilo, porém, que é sabedoria, é de beleza visível: assim também a morte, adversária dele, é tanto saboreável como visível. Quando, pois, alguém tiver permanecido por Jesus em lugar intelectual, não provará a morte, se conserva o estado, segundo aquilo de Mt 16: “Há dos que aqui estão em pé os que não provarão a morte.” Quando, porém, alguém tiver recebido o discurso de Cristo e o tiver guardado, não verá a morte.
+
+@trecho Crisóstomo | mesma hom.
+De novo, porém, por vanglória refugiam-se no parentesco: por isso se segue: Acaso és tu maior do que nosso pai Abraão, que morreu? Podiam também dizer: Acaso és tu maior do que Deus, cujo discurso, os que o ouviram morreram? Mas não dizem isto, porque o julgavam menor até do que Abraão.
+
+@trecho Orígenes | tomo 26
+Não discernem, com efeito, que é maior o que nasceu da Virgem, não só do que Abraão, mas também do que qualquer nascido de mulher. Nem diziam a verdade os judeus: Abraão morreu: ouviu, com efeito, a palavra de Cristo, e a guardou. E algo semelhante a isto dirás dos profetas, dos quais acrescentam: E os profetas morreram: pois também guardaram a palavra do Filho de Deus, quando a palavra do Senhor foi feita a Oseias, ou a Isaías, ou a Jeremias; e se algum outro a guardou, os próprios profetas a guardaram. Mentira, pois, dizem também nisto, Sabemos que tens demônio, e nisto, Abraão morreu e os profetas.
+
+@trecho Gregório | hom., como acima
+Porque, com efeito, aderiam à morte eterna, e não viam a mesma morte a que aderiam, enquanto olhavam apenas a morte da carne, tinham a vista turva no discurso da verdade. Acrescentam, porém: Quem fazes de ti mesmo?
+
+@trecho Teofilato
+Como se dissessem: Tu, que não és digno de nenhum cuidado, filho de carpinteiro da Galileia, furtas para ti a glória.
+
+@trecho Beda
+Quem fazes de ti mesmo? isto é, de que mérito ou de que dignidade queres ser tido? Abraão, contudo, tinha morrido no corpo, mas vivia na alma. Maior é, porém, a morte da alma que viverá para sempre, do que a do corpo que um dia morrerá.
+
+@trecho Orígenes | no lugar citado
+Era, porém, dos de vista fraca esta proferição: porque Jesus não se fez a si mesmo aquilo que é, mas recebeu do Pai: por isso se segue: Respondeu Jesus: Se eu glorifico a mim mesmo, a minha glória nada é.
+
+@trecho Crisóstomo | hom. 54
+Isto disse quanto à suspeita deles, como também acima em 5: O meu testemunho não é verdadeiro, se dou testemunho de mim mesmo.
+
+@trecho Beda
+Com estas palavras, porém, mostra que a glória da vida presente é nada.
+
+@trecho Agostinho | tratado 43 sobre João
+Disse isto, porém, por causa daquilo que tinham dito: Quem fazes de ti mesmo? Refere, com efeito, a sua glória ao Pai, de quem é: por isso acrescenta: É o meu Pai quem me glorifica. Desta palavra caluniam a nossa fé os arianos, e dizem: Eis que o Pai é maior, porque glorifica o Filho. Hereges, não lestes que o próprio Filho diz que glorifica o seu Pai?
+
+@trecho Alcuíno
+O Pai glorificou o Filho, porém, quando, no tempo do batismo e no monte, e no tempo da paixão, diante das multidões, foi feita a voz a ele, e depois da paixão o ressuscitou e o colocou à direita da sua majestade.
+
+@trecho Crisóstomo | mesma hom.
+Acrescentou, porém: de quem vós dizeis que é vosso Deus: queria, com efeito, mostrar que não só não o conheciam como Pai, mas nem como Deus.
+
+@trecho Teofilato
+Pois se conhecessem verdadeiramente o Pai, venerariam o seu Filho. Desprezam também a Deus, que na lei proibiu o homicídio, clamando contra Cristo, por isso acrescenta: E não o conhecestes.
+
+@trecho Alcuíno
+Como se dissesse: Vós o chamais carnalmente vosso Deus; servis-lhe por coisas temporais; e não o conhecestes, como se deve entendê-lo; não sabeis servi-lo espiritualmente.
+
+@trecho Agostinho | tratado 43
+Certos hereges dizem que o Deus anunciado no antigo testamento não é o Pai de Cristo, mas não sei que príncipe dos anjos maus. Contra eles, pois, chama seu Pai àquele que eles chamavam seu Deus, e não o conheceram: se, com efeito, o tivessem conhecido, teriam recebido o seu Filho. De si, porém, acrescenta: Eu, porém, o conheço. Para os que julgam segundo a carne, pôde também aqui parecer arrogante; mas não se evite a arrogância de tal modo que a verdade seja abandonada: por isso acrescenta: E se eu disser que não o conheço, serei semelhante a vós, mentiroso.
+
+@trecho Crisóstomo | mesma hom.
+Como se dissesse: Assim como vós, dizendo que o conheceis, mentis; assim também eu, se disser que não o conheço. Mas a máxima demonstração de que foi enviado por ele é isto que se segue: Mas eu o conheço.
+
+@trecho Teofilato
+Obtendo naturalmente o conhecimento dele; qual, com efeito, eu sou, tal é também o Pai, porque eu me conheço a mim mesmo e o conheço a ele. Oferece, porém, indício de que o conhece quando acrescenta: E guardo o discurso dele; chamando discurso aos mandamentos. Alguns, porém, entendem assim o que se diz: Guardo o discurso dele, isto é, a razão da sua substância: a mesma é, com efeito, a razão da substância do Pai e do Filho: e por isso conheço o Pai: pois também et se toma por quoniam, de modo que o sentido seja: Porque guardo o seu discurso.
+
+@trecho Agostinho | tratado 43
+O discurso do Pai também o dizia como Filho; e ele mesmo era o Verbo do Pai, o qual falava aos homens.
+
+@trecho Crisóstomo | mesma hom.
+E porque tinham dito: Acaso és tu maior do que nosso pai Abraão? nada expondo sobre a morte, mostra consequentemente que é maior do que Abraão, quando acrescenta: Abraão, vosso pai, exultou para ver o meu dia: viu e alegrou-se, a saber, por causa do benefício que tem de mim, como de alguém maior.
+
+@trecho Teofilato
+Como se dissesse: Teve o meu dia por desejável e cheio de alegria, não como de alguém “mínimo ou fortuito.
+
+@trecho Agostinho | tratado 43
+Não temeu, mas exultou para ver: crendo, certamente exultou esperando, para ver compreendendo o meu dia. Pode ser incerto, porém, se disse o dia temporal do Senhor, em que havia de vir na carne, ou o dia do Senhor, que não conhece nascimento nem ocaso. Mas eu não duvido de que o pai Abraão soube tudo: disse, com efeito, ao seu servo, que enviava: “Põe a mão sob a minha coxa, e jura-me pelo Deus do céu:” Gn 24. Qual foi, pois, aquele juramento, senão porque se significava que Deus viria na carne da descendência de Abraão?
+
+@trecho Gregório | hom. 15 sobre os Evangelhos
+Então também Abraão viu o dia do Senhor, quando, em figura da suma Trindade, acolheu em hospitalidade três anjos.
+
+@trecho Crisóstomo | hom. 54
+Ou então, chama seu dia ao dia da cruz, que Abraão prefigurou na oferta do carneiro e de Isaac, mostrando por isso que não foi a contragosto à paixão, e mostrando que eles são alheios a Abraão, se naquilo em que ele exultou estes se doem.
+
+@trecho Agostinho | tratado 43
+Qual foi, porém, a alegria do coração que via o Verbo permanente, esplendor que refulge nas mentes piedosas, Deus que permanece junto do Pai, e que um dia havia de vir na carne, sem se afastar do seio do Pai!
