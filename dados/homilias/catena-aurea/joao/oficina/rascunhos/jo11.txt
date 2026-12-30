@@ -1,0 +1,120 @@
+@capitulo 11 | Parma p. 378–386
+@lingua pt-BR
+@original latim/jo11.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 5, 2026-12-30); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo11.json
+@parcial secoes 1-3
+
+@secao 1 | Vulgata Jo 11,1-5 | atual Jo 11,1-5 | Parma p. 378 (Evangelho), p. 379 (comentário)
+
+@evangelho
+Havia, porém, um certo enfermo, Lázaro, de Betânia, do povoado de Maria e de Marta, suas irmãs. Maria era a que ungiu o Senhor com unguento, e enxugou os pés dele com os seus cabelos, cujo irmão Lázaro estava enfermo. Enviaram, pois, suas irmãs a ele, dizendo: Senhor, eis que aquele a quem amas está enfermo. Jesus, porém, ouvindo, disse-lhes: Esta enfermidade não é para a morte, mas pela glória de Deus, para que o Filho de Deus seja glorificado por ela. Jesus, porém, amava Marta e a sua irmã Maria e Lázaro.
+
+@trecho Beda
+O evangelista tinha dito que o Senhor passara para além do Jordão, e então aconteceu que Lázaro adoeceu: por isso se diz: Havia um certo enfermo, Lázaro, de Betânia. Daí é que em alguns exemplares se encontra posta a conjunção copulativa E, para que as palavras seguintes pareçam ligadas às anteriores. Lázaro se interpreta ajudado. Entre todos os mortos, com efeito, que o Senhor ressuscitou, este é mais ajudado por ele, a quem ressuscitou não só morto, mas de quatro dias.
+
+@trecho Agostinho | tratado 49
+Entre todos os milagres, com efeito, que o Senhor fez, a ressurreição de Lázaro é particularmente proclamada. Mas, se atentarmos em quem a fez, devemos antes deleitar-nos do que admirar-nos. Ressuscitou o homem aquele que fez o homem: é mais, com efeito, criar o homem do que ressuscitá-lo. Adoecia, porém, em Betânia Lázaro: por isso se diz: De Betânia, do povoado de Maria e de Marta, suas irmãs; povoado que era próximo de Jerusalém.
+
+@trecho Alcuíno
+E porque eram várias as mulheres deste nome, para que não errássemos quanto ao nome, indica-se por uma ação muito conhecida: pois se segue: Maria era a que ungiu o Senhor com unguento, e enxugou os pés dele com os seus cabelos, cujo irmão Lázaro estava enfermo.
+
+@trecho Crisóstomo | hom. 61
+Primeiro, pois, é necessário aprender isto, que esta não foi aquela meretriz que se lê em Lucas: esta, com efeito, foi honesta, e solícita em acolher Cristo.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 2, cap. 79)
+Ou de outro modo. Dizendo isto, João atesta Lucas, que narrou que isto foi feito na casa de um certo fariseu, Simão; já, portanto, Maria tinha feito isto. O que, porém, fez de novo em Betânia, é outra coisa, que não pertence à narração de Lucas, mas é narrada igualmente pelos três.
+
+@trecho Agostinho | Sobre as palavras do Senhor (sermão 52)
+A ruína inimiga do langor tinha, pois, invadido Lázaro; o incêndio voraz da febre consumia cada dia o corpo do miserável homem. Estavam presentes, porém, as duas irmãs ao enfermo, e, dolendo-se do infortúnio, ficavam continuamente junto ao leito do jovem doente: por isso se acrescenta logo a respeito delas: Enviaram, pois, suas irmãs a ele, dizendo: Senhor, eis que aquele a quem amas está enfermo.
+
+@trecho Agostinho | sobre João (tratado 49)
+Não disseram: Vem e sara; não ousaram dizer: Ordena ali, e aqui se fará; mas apenas: Eis que aquele a quem amas está enfermo.
+
+@trecho Crisóstomo | hom. 61
+Por isso, com efeito, querem atrair Cristo à misericórdia; ainda, com efeito, voltavam-se para ele como para um homem. Por isso, porém, não foram a Cristo, como o centurião e o régulo, mas enviam, porque confiavam veementemente em Cristo, por causa da muita familiaridade que tinham com ele e porque eram retidas pelo luto.
+
+@trecho Teofilato
+E porque eram mulheres, às quais não convém sair facilmente de casa. Exprimem, porém, muita devoção e grandeza de fé, dizendo: Eis que aquele a quem amas está enfermo: acreditavam, com efeito, haver tanto poder no Senhor que parecia admirável como a enfermidade pôde ocupar um varão que lhe era querido. Segue-se: Jesus, porém, ouvindo, disse-lhes: Esta enfermidade não é para a morte: porque a própria morte não era para a morte, mas antes para o milagre; feito o qual, os homens cressem em Cristo, e evitassem a verdadeira morte: por isso se segue: Mas pela glória de Deus. Onde o Senhor, obliquamente, disse-se Deus, contra os hereges que dizem que o Filho de Deus não é Deus. A glória, pois, de qual Deus? Ouve o que se segue: Para que o Filho de Deus seja glorificado por ela, a saber, a enfermidade.
+
+@trecho Crisóstomo
+Este ut, porém, não é causal, mas de evento: a enfermidade, com efeito, ocorreu por outra causa, mas ele se serviu dela para a glória.
+
+@ligacao
+Segue-se: Jesus, porém, amava Marta e a sua irmã Maria e Lázaro.
+
+@trecho Agostinho | tratado 49
+Ele enfermo, elas tristes, todos amados. Tinham, pois, esperança, porque eram amados por aquele que é consolador dos que sofrem e sanador dos enfermos.
+
+@trecho Crisóstomo
+Por isso também o evangelista nos ensina a não nos entristecermos, se alguma enfermidade ocorrer a homens bons e amigos de Deus.
+
+@secao 2 | Vulgata Jo 11,6-10 | atual Jo 11,6-10 | Parma p. 378 (Evangelho), p. 379 (comentário)
+
+@evangelho
+Quando, pois, ouviu que estava enfermo, então ficou no mesmo lugar dois dias. Depois disto, diz aos seus discípulos: Vamos de novo à Judeia. Dizem-lhe os discípulos: Rabi, há pouco procuravam os judeus apedrejar-te, e vais de novo para lá? Respondeu Jesus: Não são doze as horas do dia? Se alguém andar de dia, não tropeça, porque vê a luz deste mundo; se, porém, andar de noite, tropeça, porque a luz não está nele.
+
+@trecho Alcuíno
+O Senhor, anunciada a enfermidade de Lázaro, adiou curá-lo até que se completassem quatro dias, para ressuscitá-lo mais admiravelmente: por isso se diz: Quando, porém, ouviu que estava enfermo, então ficou no mesmo lugar dois dias.
+
+@trecho Crisóstomo | hom. 61
+A saber, para que expirasse e fosse sepultado e dissessem que fede, para que ninguém pudesse dizer que o ressuscitou ainda não morto, mas foi estupor, e não morte.
+
+@ligacao
+Segue-se: Depois disto, diz aos seus discípulos: Vamos de novo à Judeia.
+
+@trecho Agostinho | tratado 49
+Onde quase tinha sido apedrejado, porque parecia ter partido dali por isso, para não ser apedrejado. Partiu, com efeito, como homem; mas, ao voltar, como se tivesse esquecido a fraqueza, mostra o poder.
+
+@trecho Crisóstomo | como acima
+Em nenhum outro lugar, porém, o Senhor predisse aos discípulos aonde iria; mas aqui prediz, porque temiam veementemente, para não os perturbar de repente: pois se segue: Dizem-lhe os discípulos: Rabi, há pouco procuravam os judeus apedrejar-te, e tu vais de novo para lá? Temiam, com efeito, tanto por ele como por si mesmos; ainda não estavam, com efeito, firmados na fé.
+
+@trecho Agostinho | tratado 49
+Querendo, porém, os homens dar conselho a Deus, os discípulos ao mestre, repreendeu-os; por isso se segue: Respondeu Jesus: Não são doze as horas do dia? Para mostrar-se como dia, com efeito, escolheu doze discípulos. Nesta palavra, porém, não previa o próprio Judas, mas o seu sucessor. Caindo, com efeito, Judas, sucedeu Matias, e o número duodenário permaneceu. As horas, pois, são iluminadas pelo dia, para que, pela pregação das horas, o mundo creia no dia. Segui-me, pois, se não quereis tropeçar: por isso acrescenta: Se alguém andar de dia, não tropeça, porque vê a luz deste mundo; se, porém, andar de noite, tropeça, porque a luz não está nele.
+
+@trecho Crisóstomo | como acima
+Como se dissesse: Quem de nenhuma maldade tem consciência, nada sofrerá de astúcia; quem, porém, faz o mal, sofrerá. Portanto não convém temer: nada, com efeito, fizemos digno de morte. Ou de outro modo. Se alguém vê a luz deste mundo, está seguro; muito mais quem está comigo, se não se afastar de mim.
+
+@trecho Teofilato
+Alguns, porém, entendem este dia como o tempo que precede a paixão, e a noite, a própria paixão. Diz-lhes, pois: Enquanto é dia, isto é, enquanto ainda não se aproxima o tempo da paixão, não tropeçareis: não vos perseguirão, com efeito, os judeus: quando, porém, vier a noite, digo a própria paixão, desde então possuireis a noite das angústias.
+
+@secao 3 | Vulgata Jo 11,11-16 | atual Jo 11,11-16 | Parma p. 378 (Evangelho), p. 379–380 (comentário)
+
+@evangelho
+Isto disse, e depois disto lhes diz: Lázaro, nosso amigo, dorme; mas vou despertá-lo do sono. Disseram-lhe, pois, os seus discípulos: Senhor, se dorme, será salvo. Jesus, porém, tinha falado da morte dele; eles, porém, julgaram que falava do repouso do sono. Então, pois, Jesus lhes disse claramente: Lázaro morreu; e alegro-me por vós, para que creiais, porque eu não estava lá. Mas vamos a ele. Disse, pois, Tomé, que se chama Dídimo, aos condiscípulos: Vamos também nós e morramos com ele.
+
+@trecho Crisóstomo | hom. 61
+Posta uma confortação dos discípulos, aqui os conforta de outro modo, mostrando que não devem ir a Jerusalém, mas a Betânia: por isso se diz: Isto disse: e depois disto lhes diz: Lázaro, nosso amigo, dorme; mas vou despertá-lo do sono; como se dissesse: Não vou de novo para disputar contra os judeus; mas para despertar o nosso amigo: por isso, pois, diz Nosso amigo, para mostrar necessária a sua vinda.
+
+@trecho Agostinho | tratado... 49
+O que disse, porém, Dorme, disse a verdade. Para o Senhor dormia, para os homens, que não podiam ressuscitá-lo, estava morto: pois o Senhor o despertava do sepulcro com tanta facilidade quanta tu despertas o que dorme do leito. Disse, portanto, segundo o seu poder, que dorme, como também diz o Apóstolo, 1Ts 5: “Acerca dos que dormem, porém, não quero que ignoreis.” Chamou-os dormentes, porque anunciou que haviam de ressuscitar. Mas como importa naqueles que todos os dias dormem e se levantam, o que cada um vê em sonhos; uns sentem sonhos alegres, outros atormentadores: assim cada um dorme com a sua causa, desperta com a sua causa.
+
+@trecho Crisóstomo | hom. 61
+Os discípulos, porém, quiseram impedir a sua ida à Judeia: por isso se segue: Disseram-lhe, pois, os seus discípulos: Senhor, se dorme, será salvo: costuma ser, com efeito, o sono dos enfermos indício de saúde; como se dissessem: Se dorme, não é, pois, útil que tu vás despertá-lo.
+
+@trecho Agostinho | no lugar citado
+Como, pois, entenderam os discípulos, assim responderam: por isso se segue: Jesus, porém, tinha falado da morte dele; eles, porém, julgaram que falava do repouso do sono.
+
+@trecho Crisóstomo | mesma hom.
+Se, porém, alguém disser: Como não conheceram os discípulos que ele estava morto, pelo que disse: Vou despertá-lo? Seria, com efeito, tolice ele ir por tantos estádios para despertar Lázaro do sono: diremos isto, que julgavam que isto era um enigma, como muitos que ele falava.
+
+@trecho Agostinho | tratado 49
+Como, pois, dissera obscuramente: Dorme, manifesta o que dissera: por isso se segue: Então, pois, Jesus lhes disse claramente: Lázaro morreu.
+
+@trecho Crisóstomo | como acima
+Aqui, porém, não acrescentou: Vou ressuscitá-lo: não queria, com efeito, predizer com palavras o que devia certificar por obras, ensinando-nos a fugir em toda parte da vanglória; e que não convém prometer simplesmente.
+
+@ligacao
+Segue-se: E alegro-me por vós, para que creiais, porque eu não estava lá.
+
+@trecho Agostinho | tratado 49
+Tinha sido anunciado, com efeito, enfermo, não morto: mas como lhe ficaria oculto, a ele que criara, para cujas mãos saíra a alma do que morria? Diz, pois: Alegro-me por vós, para que creiais, porque eu não estava lá: para que já começassem a admirar-se, porque o Senhor podia dizer morto o que nem vira nem ouvira. Onde devemos lembrar que ainda a fé era edificada pelos milagres dos próprios discípulos, não para que começasse a ser, mas para que crescesse o que começara. O que diz, pois, Para que creiais, deve entender-se: para que creiais mais e mais robustamente.
+
+@trecho Teofilato
+Alguns, porém, entenderam isto assim. Alegro-me, diz, por vós: pois, não estando eu ali, contribui para a maior grandeza da vossa fé; porque, se tivesse estado presente, teria curado o enfermo, o que seria um sinal pequeno como indício do meu poder. Porque, porém, na minha ausência sobreveio a morte, sois antes corroborados na minha fé, quando virdes que posso ressuscitar até um defunto em putrefação.
+
+@trecho Crisóstomo | hom. 61
+Todos os discípulos, pois, temiam os judeus, mas Tomé acima dos outros: por isso se segue: Disse, pois, Tomé, que se chama Dídimo, aos condiscípulos: Vamos também nós, e morramos com ele: era, com efeito, mais fraco que os outros e mais infiel, depois se tornou mais forte que todos e irrepreensível, ele que sozinho percorreu o orbe da terra, e agitava-se no meio dos povos que queriam matá-lo.
+
+@trecho Beda
+Ou então, os discípulos, repreendidos pelas palavras anteriores do Senhor, não ousaram contradizer mais; mas Tomé, mais que todos, exorta os companheiros a irem e morrerem com ele: no que parece haver nele grande constância: falava, com efeito, como se pudesse fazer o que exortava os outros a fazer, esquecido da sua fragilidade, como também Pedro.

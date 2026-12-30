@@ -1,0 +1,173 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 evangelho",
+   "latim": "Miserunt ergo sorores ejus ad eum, dicentes: Donune, ecce quem amas infirmatur.",
+   "traducao": "Enviaram, pois, suas irmãs a ele, dizendo: Senhor, eis que aquele a quem amas está enfermo.",
+   "nota": "«Donune» (impressão) lido «Domine» → «Senhor»; «quem amas» → «aquele a quem amas»; perguntado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 4",
+   "latim": "Igitur primum quidem illud necessarium discere, quoniam haec non fuit illa meretrix quae in Luca legitur",
+   "traducao": "Primeiro, pois, é necessário aprender isto, que esta não foi aquela meretriz que se lê em Lucas",
+   "nota": "Frase sem verbo («necessarium discere»): acrescentei «é»; «illud ... quoniam» → «isto, que»; «in Luca» → «em Lucas»."
+  },
+  {
+   "bloco": "secao 1 trecho 4",
+   "latim": "haec enim honesta fuit, et studiosa circa Christi susceptionem",
+   "traducao": "esta, com efeito, foi honesta, e solícita em acolher Cristo",
+   "nota": "«studiosa circa susceptionem» → «solícita em acolher»."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "latim": "qui hoc in domo pharisaei cujusdam Simonis factum esse narravit jam itaque hoc Maria fecerat.",
+   "traducao": "que narrou que isto foi feito na casa de um certo fariseu, Simão; já, portanto, Maria tinha feito isto.",
+   "nota": "Faltam sinais entre «narravit» e «jam»: pus ponto e vírgula; perguntado em G; «pharisaei» → «fariseu» (minúscula)."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "Invaserat igitur Lazarum pernicies inimica languoris; miserandi hominis corpus quotidie edax febris incendium consumebat.",
+   "traducao": "A ruína inimiga do langor tinha, pois, invadido Lázaro; o incêndio voraz da febre consumia cada dia o corpo do miserável homem.",
+   "nota": "«pernicies inimica languoris» → «a ruína inimiga do langor»; «edax febris incendium» → «o incêndio voraz da febre»; «miserandi» → «miserável»."
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "latim": "Per hoc enim ad miserendum volunt attrahere Christum; adhuc enim ei quasi homini intendebant.",
+   "traducao": "Por isso, com efeito, querem atrair Cristo à misericórdia; ainda, com efeito, voltavam-se para ele como para um homem.",
+   "nota": "«intendebant» → «voltavam-se para»; «quasi homini» → «como para um homem»."
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "latim": "Multam autem devotionem et fidei magnitudinem exprimunt, dicentes Ecce quam amas infirmatur",
+   "traducao": "Exprimem, porém, muita devoção e grandeza de fé, dizendo: Eis que aquele a quem amas está enfermo",
+   "nota": "«quam» → «quem» (D5)."
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "latim": "Ubi ex obliquo Dominus Deum se dixit, contra haereticos qui dicunt, quod Filius Dei non sit Deus.",
+   "traducao": "Onde o Senhor, obliquamente, disse-se Deus, contra os hereges que dizem que o Filho de Deus não é Deus.",
+   "nota": "«Deum se dixit» → «disse-se Deus»; «ex obliquo» → «obliquamente»."
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "latim": "Hoc autem ut non est causale, sed eventus",
+   "traducao": "Este ut, porém, não é causal, mas de evento",
+   "nota": "«ut» citado como palavra, sem aspas no latim; deixei «ut» em latim (como «o ut» em jo12); perguntado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "latim": "nam evenit quidem aliunde infirmitas, usus est autem ea in gloria",
+   "traducao": "a enfermidade, com efeito, ocorreu por outra causa, mas ele se serviu dela para a glória",
+   "nota": "«aliunde» → «por outra causa» (de outra origem)."
+  },
+  {
+   "bloco": "secao 1 trecho 12",
+   "latim": "Per hoc etiam erudit nos Evangelista non tristari, si qua infirmitas facta fuerit circa bonos viros et Dei amicos.",
+   "traducao": "Por isso também o evangelista nos ensina a não nos entristecermos, se alguma enfermidade ocorrer a homens bons e amigos de Deus.",
+   "nota": "«circa bonos viros» → «a homens bons» («vir» no plural genérico: «homens»; alternativa: «varões»)."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "Ut enim diem se ostenderet, duodecim discipulos elegit.",
+   "traducao": "Para mostrar-se como dia, com efeito, escolheu doze discípulos.",
+   "nota": "«diem se ostenderet» → «mostrar-se como dia» (predicativo)."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "Me ergo sequimini, si non vultis offendere: unde subdit: Sj quis ambulaverit in die",
+   "traducao": "Segui-me, pois, se não quereis tropeçar: por isso acrescenta: Se alguém andar de dia",
+   "nota": "«Sj» (impressão) lido «Si»: traduzi «Se»; «sequimini» (imperativo do verbo «seguir») → «Segui-me»; «unde subdit:» → «por isso acrescenta:»; perguntado em G."
+  },
+  {
+   "bloco": "secao 2 trecho 6",
+   "latim": "Quasi dicat. Qui sibi nihil conscius est nequitiae, nihil patietur versutiae; qui vero mala agit, patietur.",
+   "traducao": "Como se dissesse: Quem de nenhuma maldade tem consciência, nada sofrerá de astúcia; quem, porém, faz o mal, sofrerá.",
+   "nota": "«Quasi dicat.» (ponto) → «Como se dissesse:» (lição: ponto antes de fala → dois-pontos); perguntado em G; «nihil conscius nequitiae» → «de nenhuma maldade tem consciência»."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "latim": "cum autem nox venerit, passionem propriam dico, ex tunc noctem possidebitis angustiarum.",
+   "traducao": "quando, porém, vier a noite, digo a própria paixão, desde então possuireis a noite das angústias.",
+   "nota": "«passionem propriam dico» → «digo a própria paixão»."
+  },
+  {
+   "bloco": "secao 3 trecho 2",
+   "latim": "Sed quomodo interest in ipsis qui quotidie dormiunt et exurgunt, quid quisque videat in somnis",
+   "traducao": "Mas como importa naqueles que todos os dias dormem e se levantam, o que cada um vê em sonhos",
+   "nota": "Construção obscura («Sed quomodo interest»): traduzi à letra («como importa»); perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "latim": "stultum enim erat eum ire per tot stadia ut Lazarum a somno excitaret",
+   "traducao": "Seria, com efeito, tolice ele ir por tantos estádios para despertar Lázaro do sono",
+   "nota": "«stultum erat» (irreal implícito) → «seria tolice»; «stadia» → «estádios»."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "latim": "istud dicemus, quoniam aestimabant hoc aenigma esse, qualia multa loquebatur.",
+   "traducao": "diremos isto, que julgavam que isto era um enigma, como muitos que ele falava.",
+   "nota": "«quoniam aestimabant» → «que julgavam»; «qualia multa loquebatur» → «como muitos que ele falava» (enigmas)."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "latim": "unde sequitur: Tunc ergo dixit cis Jesus manifeste: Lazarus mortuus est.",
+   "traducao": "por isso se segue: Então, pois, Jesus lhes disse claramente: Lázaro morreu.",
+   "nota": "«cis» → «eis» (tabela D5, l392:648:2394): «lhes»; «unde sequitur:» → «por isso se segue:»."
+  },
+  {
+   "bloco": "secao 3 trecho 8",
+   "latim": "Aeger enim, non mortuus fuerat nuntiatus: sed quomodo lateret eum qui creaverat, ad cujus manus anima morientis exierat?",
+   "traducao": "Tinha sido anunciado, com efeito, enfermo, não morto: mas como lhe ficaria oculto, a ele que criara, para cujas mãos saíra a alma do que morria?",
+   "nota": "«quomodo lateret» (subjuntivo deliberativo) → «como lhe ficaria oculto»; «ad cujus manus» → «para cujas mãos»."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "latim": "confert ad majoritatem fidei vestrae",
+   "traducao": "contribui para a maior grandeza da vossa fé",
+   "nota": "«majoritatem» (hapax) → «maior grandeza»; o Vivès traz «ad majoritatem»; perguntado em G. Antes dela: «nam cum illic non extiterim. confert»: ponto antes de minúscula → vírgula? Traduzi com ponto e vírgula."
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "latim": "igitur omnes discipuli quidem timebant Judaeos, super alios vero Thomas",
+   "traducao": "Todos os discípulos, pois, temiam os judeus, mas Tomé acima dos outros",
+   "nota": "O latim começa o bloco com «igitur» em minúscula (o Tesseract traz o mesmo); traduzi «pois»; perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "latim": "qui solus orbem terrarum percurrit, et in mediis plebibus volvebatur volentibus eum interficere",
+   "traducao": "ele que sozinho percorreu o orbe da terra, e agitava-se no meio dos povos que queriam matá-lo",
+   "nota": "«solus» → «sozinho»; «volvebatur» → «agitava-se»; «plebibus volentibus» → «povos que queriam»."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l391:1024:3263",
+   "bloco": "secao 1 trecho 9",
+   "parma": "quam",
+   "le": "quem",
+   "traducao": "aquele a quem amas está enfermo: acreditavam",
+   "nota": "«quam» → «quem»."
+  },
+  {
+   "chave": "l392:847:968",
+   "bloco": "secao 3 trecho 2",
+   "parma": "5",
+   "le": "1",
+   "traducao": "1Ts 5",
+   "nota": "«5» → «1»."
+  },
+  {
+   "chave": "l392:648:2394",
+   "bloco": "secao 3 trecho 6",
+   "parma": "cis",
+   "le": "eis",
+   "traducao": "Então, pois, Jesus lhes disse claramente: Lázaro morreu.",
+   "nota": "«cis» → «eis»."
+  }
+ ],
+ "exames": {
+  "secao 1 trecho 10: latim": "«ut» é palavra latina citada como palavra («Hoc autem ut non est causale»), sem aspas no latim; deixada em latim, como «o ut» em jo12; perguntado em G.",
+  "secao 3 trecho 2: algarismos": "«5 Thess. 5» → «1Ts 5»: o «5» inicial é erro de impressão por «1» (tabela D5, l392:847:968; assim Vivès); o segundo 5 está no latim."
+ }
+}
