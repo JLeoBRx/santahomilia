@@ -3,7 +3,7 @@
 @original latim/jo06.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 6, 2026-12-31); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo06.json
-@parcial secoes 1-3
+@parcial secoes 1-5
 
 @secao 1 | Vulgata Jo 6,1-14 | atual Jo 6,1-14 | Parma p. 326 (Evangelho), p. 327–330 (comentário)
 
@@ -265,3 +265,118 @@ Também na pessoa deles, o Senhor detesta aqueles, dentro da santa Igreja, que, 
 
 @trecho Beda
 Também aqueles que na oração buscam não as coisas eternas, mas as temporais, buscam Jesus não por Jesus, mas por outra coisa. Significa-se, porém, misticamente que os conventículos dos hereges carecem da hospedagem de Cristo e dos seus discípulos; e dizem-se sobrevindos outros navios, porque as heresias foram repentinas. Pela multidão, porém, que conheceu que Jesus não estava ali nem os seus discípulos, designam-se aqueles que, conhecendo os erros dos hereges, os deixam, e vêm à verdadeira fé.
+
+@secao 4 | Vulgata Jo 6,28-34 | atual Jo 6,28-34 | Parma p. 326 (Evangelho), p. 332–333 (comentário)
+
+@evangelho
+Disseram-lhe, pois: Que faremos para operar as obras de Deus? Respondeu Jesus, e disse-lhes: Esta é a obra de Deus: que creiais naquele que ele enviou. Disseram-lhe, pois: Que sinal, pois, fazes tu, para que vejamos e creiamos em ti? Que operas? Nossos pais comeram o maná no deserto, como está escrito: Pão do céu deu-lhes a comer. Disse-lhes, pois, Jesus: Em verdade, em verdade vos digo: não foi Moisés quem vos deu o pão do céu, mas meu Pai vos dá o verdadeiro pão do céu. Pois o pão verdadeiro é o que desce do céu, e dá vida ao mundo. Disseram-lhe, pois: Senhor, dá-nos sempre este pão.
+
+@trecho Alcuíno
+Tinham entendido que este alimento, que permanece para a vida eterna, é obra de Deus; e por isso perguntam o que deveriam fazer, para poderem operar este alimento, isto é, a obra de Deus; e é isto o que se diz: Disseram-lhe, pois: Que faremos para operar as obras de Deus?
+
+@trecho Beda
+Isto é, guardando que preceitos poderemos cumprir as obras de Deus?
+
+@trecho Crisóstomo | hom. 44
+Diziam isto, porém, não para aprender e fazer; mas querendo induzi-lo a fornecer alimento.
+
+@trecho Teofilato
+Cristo, porém, embora soubesse que isso em nada lhes aproveitava, contudo, pela utilidade comum, respondeu, e mostrou-lhes, antes, a todos os homens, qual é a obra de Deus: por isso se segue: Respondeu Jesus, e disse-lhes: Esta é a obra de Deus: que creiais naquele que ele enviou.
+
+@trecho Agostinho | tratado 25 sobre João
+Não diz, porém, Que creiais nele, mas que creiais nele como em quem se crê: pois nem logo quem crê a ele crê nele: com efeito, também os demônios criam a ele, e não criam nele; e nós cremos a Paulo, mas não em Paulo. Crer, pois, nele é, crendo, amar, crendo, estimar, crendo, ir a ele, e incorporar-se aos seus membros. Esta é a fé que Deus exige de nós, a que opera pela caridade. Distingue-se, contudo, a fé das obras, como diz o Apóstolo, Rm 3: “Que o homem é justificado pela fé, sem as obras da lei.” E há obras que parecem boas sem a fé de Cristo, e não são boas, porque não se referem àquele fim de que são boas: “o fim da lei, com efeito, é Cristo, para a justiça de todo o que crê;” Rm 10: e por isso não quis distinguir a fé da obra, mas disse que a própria fé é a obra de Deus: esta é, com efeito, a fé que opera pela caridade. Nem disse: Esta é a vossa obra; mas esta é a obra de Deus, que creiais nele, para que “quem se gloria, glorie-se no Senhor:” 2Cor 10. Crer, pois, nele é comer o alimento que permanece para a vida eterna. Para que preparas o dente e o ventre? Crê, e comeste. Como, pois, os convidava à fé, eles ainda buscavam sinais pelos quais cressem: os judeus, com efeito, buscam sinais; e é isto o que se segue: Disseram-lhe, pois: Que sinal, pois, fazes tu, para que vejamos e creiamos em ti? Que operas?
+
+@trecho Crisóstomo | hom. 44
+Nada mais irracional do que dizerem isto, estando o sinal diante das mãos, como se nenhum sinal já tivesse sido feito. Nem deixam ao Senhor a escolha do sinal a fazer; mas julgam levá-lo à necessidade de não fazer nenhum outro sinal senão tal como o que foi feito entre os seus pais; por isso se acrescenta: Nossos pais comeram o maná no deserto.
+
+@trecho Alcuíno
+E para que o maná não pareça, de modo algum, desprezível, exaltam-no com a autoridade do Salmo, dizendo: Como está escrito: Pão do céu deu-lhes a comer.
+
+@trecho Crisóstomo | hom. 42
+Tendo sido feitos muitos sinais, e no Egito, e no mar Vermelho, e no deserto, lembram-se sobretudo deste, porque o cobiçavam muito, pela tirania do ventre. Nem dizem, porém, que Deus o fez, para não parecerem igualá-lo a Deus; nem introduzem Moisés, para não parecerem rebaixar Cristo; mas põem um termo médio, dizendo: Nossos pais comeram o maná. Ou de outro modo.
+
+@trecho Agostinho | tratado 25
+O Senhor Jesus dizia-se tal que se antepunha a Moisés: Moisés, com efeito, não ousou dizer de si que daria um alimento que não perece. Atendiam, pois, a quão grandes coisas Moisés fizera; queriam ainda que se fizessem algumas maiores; como se dissessem: Tu prometes um alimento que não perece, e não operas tais coisas quais Moisés. Pães de cevada ele não deu, mas maná do céu.
+
+@trecho Crisóstomo | hom. 44
+Podia, porém, o Senhor dizer: Fiz milagres maiores do que Moisés; mas não era o tempo destas palavras; mas uma só coisa era a que ele procurava, a saber, conduzi-los ao alimento espiritual: por isso se segue: Diz-lhes, pois, Jesus: Em verdade, em verdade vos digo: não foi Moisés quem vos deu o pão do céu, mas meu Pai vos dá o verdadeiro pão do céu. Acaso não era do céu o maná? Como, pois, se diz do céu? Como também se dizem as aves do céu, e como se diz no Sl 17: “Trovejou do céu o Senhor.” Chamou, porém, não verdadeiro àquele pão, não porque fosse falso o milagre do maná; mas porque era figura, não a verdade. Não disse: Não Moisés deu, mas eu; mas pôs em lugar de Moisés Deus, e em lugar do maná, de fato, a si mesmo.
+
+@trecho Agostinho | tratado 25
+Como se dissesse: aquele maná significava isto, a saber, o alimento de que há pouco falei; e todos os sinais eram meus. Amastes os meus sinais; o que é significado, desprezais. Deus, com efeito, dá o pão que o próprio maná significou, a saber, o Senhor Jesus Cristo: por isso se segue: Pois o pão verdadeiro é o que desce do céu, e dá vida ao mundo.
+
+@trecho Beda
+Não, na verdade, aos elementos, mas aos homens habitantes do mundo.
+
+@trecho Teofilato
+Diz que ele mesmo é o pão verdadeiro, porque o principal significado pelo maná é o Filho unigênito de Deus, feito homem. Maná, com efeito, interpreta-se: Que é isto? pois os judeus, vendo-o, estupefatos, diziam um ao outro: Que é isto? O Filho de Deus feito homem é ele mesmo, sobretudo, o maná admirável, de modo que a qualquer um aconteça perguntar: Que é isto? Como o Filho de Deus é filho do homem? Como de duas naturezas se faz uma só pessoa?
+
+@trecho Alcuíno
+Aquele que, pela humanidade assumida, desceu do céu, e, pela divindade que assume, dá vida ao mundo.
+
+@trecho Teofilato
+Este pão, porém, existindo como vida segundo a natureza, como Filho do Pai vivo, faz a obra própria, porque vivifica todas as coisas. Assim como, com efeito, o pão da terra conserva a natureza frágil da carne, assim também Cristo, pelas operações do espírito, vivifica a alma, e faz também o corpo incorruptível, pois pela sua ressurreição se confere a incorrupção corporal: e por isso diz que dá vida ao mundo.
+
+@trecho Crisóstomo | hom. 44
+Não só aos judeus, mas ao orbe terrestre. Eles, porém, olhavam ainda para baixo: por isso se segue: Disseram-lhe, pois: Senhor, dá-nos sempre este pão. Dizendo ele, porém, que meu Pai vos dá o pão, não disseram: Pede que o dê, mas dá-nos.
+
+@trecho Agostinho | tratado 25
+Assim como, com efeito, a samaritana, a quem foi dito, acima em 4: Quem beber desta água, nunca terá sede, entendendo segundo o corpo, e querendo carecer de necessidade, disse: Dá-me, Senhor, desta água: assim também estes dizem: Dá-nos o pão que reconforte e não desfaleça.
+
+@secao 5 | Vulgata Jo 6,35-40 | atual Jo 6,35-40 | Parma p. 326 (Evangelho), p. 333–334 (comentário)
+
+@evangelho
+Disse-lhes, porém, Jesus: Eu sou o pão da vida. Quem vem a mim não terá fome; e quem crê em mim não terá sede jamais. Mas eu vos disse que também me vistes, e não crestes. Tudo o que me dá o Pai virá a mim; e ao que vem a mim não lançarei fora: porque desci do céu, não para fazer a minha vontade, mas a vontade daquele que me enviou. Esta é, com efeito, a vontade do Pai que me enviou: que de tudo o que me deu eu nada perca, mas o ressuscite no último dia. Esta é, porém, a vontade de meu Pai que me enviou: que todo aquele que vê o Filho e crê nele tenha a vida eterna: e eu o ressuscitarei no último dia.
+
+@trecho Crisóstomo | hom. 44
+Quanto ao mais, o Senhor vai induzi-los à tradição dos mistérios; e primeiro fala da sua divindade: por isso se diz: Disse-lhes, porém, Jesus: Eu sou o pão da vida. Não foi dito isto, com efeito, do seu corpo: dele, com efeito, diz no fim: O pão que eu darei é a minha carne. Mas por ora fala da divindade: pois a carne, por causa do Verbo do Senhor, é pão, porque se faz pão celeste para quem recebe o próprio Espírito.
+
+@trecho Teofilato
+Não disse, porém, Eu sou o pão do alimento, mas da vida: porque, estando todas as coisas mortíferas, Cristo nos vivificou por si mesmo. É, porém, pão não da vida costumeira, mas daquela que não é cortada pela morte: por isso se acrescenta: Quem vem a mim não terá fome; e quem crê em mim não terá sede jamais.
+
+@trecho Agostinho | tratado 25
+Quem vem a mim, isto é, quem crê em mim; e o que disse, Não terá fome, deve-se entender: E não terá sede jamais: por ambas as coisas, com efeito, se significa aquela eterna saciedade, onde não há nenhuma indigência.
+
+@trecho Teofilato
+Ou então, não terá sede nem fome; isto é, não se tornará enfastiado para ouvir a palavra de Deus, nem terá sede de sede intelectual; como se não tivesse a água do batismo e a santificação feita pelo Espírito.
+
+@trecho Agostinho | no lugar citado
+Desejais, pois, o pão do céu: tendes-o diante de vós, mas não o comeis: por isso se segue: Mas eu vos disse que também me vistes e não crestes.
+
+@trecho Alcuíno
+Como se dissesse: Não disse isto porque eu saiba que vós sereis saciados com este pão; mas antes digo-o para censura da vossa incredulidade, porque vedes e não credes.
+
+@trecho Crisóstomo | hom. 44
+Ou então, por aquilo que diz, Eu vos disse, insinua o testemunho das Escrituras, de que dissera acima em 5: Aquelas são as que dão testemunho de mim. E de novo dissera, ibid.: Porque vim em nome de meu Pai, e não me recebestes. Aquilo, porém, que diz, Que me vistes, insinua ocultamente os sinais.
+
+@trecho Agostinho | tratado 25
+Mas não por isso eu perdi o povo de Deus, porque vós vistes e não crestes: por isso se segue: Tudo o que me dá o Pai virá a mim, e ao que vem a mim não lançarei fora.
+
+@trecho Beda
+Diz de modo absoluto tudo, para mostrar a plenitude dos fiéis. Estes são, porém, os que o Pai dá ao Filho, quando, por oculta inspiração, os faz crer no Filho.
+
+@trecho Alcuíno
+Todo aquele, pois, que o Pai tiver atraído para que creia em mim, virá pela fé a mim, para se unir a mim; e ao que, pelos passos da fé e da boa operação, vier a mim, não lançarei fora; isto é, no segredo da consciência pura permanecerá comigo, e por fim o receberei na eterna bem-aventurança.
+
+@trecho Agostinho | tratado 25
+Aquele interior, com efeito, de onde não se sai para fora, é o grande santuário e doce segredo, sem fastio, sem amargura de maus pensamentos, sem interpelação das tentações e das dores; do qual se diz em Mt 25: “Entra no gozo do teu senhor.”
+
+@trecho Crisóstomo | hom. 44
+Por aquilo, porém, que diz, O que me dá o Pai, mostra que crer em Cristo não é coisa contingente, nem se realiza por pensamentos humanos; mas é coisa que precisa de revelação do alto, e de uma alma devota que receba a revelação: por isso não estão livres da acusação aqueles a quem o Pai não dá: precisamos, com efeito, também da vontade que vem de nós, para crer. Por isso, porém, toca a incredulidade deles, mostrando que quem não crê nele transgride a vontade do Pai. Paulo, porém, diz em 1Cor 15 que ele os entregou ao Pai: Quando tiver entregue, “(diz) o reino a Deus e Pai.” Assim como, pois, o Pai, dando, não se priva de si mesmo, assim também nem o Filho, entregando. Diz-se, porém, que o Filho entrega, porque por ele somos conduzidos ao Pai. E do Pai se disse em 1Cor 1, 9: Por quem fostes chamados à sociedade do seu Filho.” Assim, pois, quem vem a mim será salvo: porque por estes vim, e assumi a carne: por isso se segue: Porque desci do céu, não para fazer a minha vontade, mas a vontade daquele que me enviou. Que dizes? São outras as tuas coisas, e outras as dele? Para que ninguém suspeite isto, acrescentou: Esta é, porém, a vontade daquele que me enviou: que todo aquele que vê o Filho e crê nele tenha a vida eterna. Por isso, porém, também o Filho quer, porque o Filho vivifica os que quer: acima em 5. Que é, pois, o que diz? Não vim para fazer outra coisa senão o que o Pai quer, como se não tivesse vontade dividida do Pai: todas as coisas, com efeito, que são do Pai, são minhas. Mas isto não disse; mas reserva-o para o fim; as coisas excelsas, com efeito, por ora oculta.
+
+@trecho Agostinho | tratado 25
+Ou de outro modo. Por que não lança fora, acrescenta, dizendo: Porque desci do céu, não para fazer a minha vontade, mas a vontade daquele que me enviou. Por isso, com efeito, a alma saiu de Deus, porque era soberba. Pela soberba, com efeito, fomos lançados fora, pela humildade voltamos. O médico, com efeito, quando discute a doença, se cura aquilo que foi feito por alguma causa, e não cura a própria causa, parece sanar por um tempo; mas, permanecendo a causa, a doença volta. Para que, pois, fosse curada a causa de todas as doenças, isto é, a soberba, desceu, e fez-se humilde o Filho de Deus. Por que és soberbo, homem? O Filho de Deus fez-se humilde por ti. Envergonhar-te-ias talvez de imitar um homem humilde; imita ao menos o Deus humilde: esta é, com efeito, a recomendação da humildade. Não vim para fazer a minha vontade, mas a vontade daquele que me enviou: a soberba, com efeito, faz a sua vontade, a humildade, a vontade de Deus.
+
+@trecho Hilário | 3 da Trindade (depois do início)
+Não diz, pois, isto porque faça o que não quer; mas mostra a obediência sob o efeito da vontade, querendo ele mesmo cumprir a vontade do Pai.
+
+@trecho Agostinho | tratado 25 sobre João
+Por isso, pois, aquele que vier a mim, não o lançarei fora, porque não vim para fazer a minha vontade. Humilde vim ensinar a humildade: quem vem a mim incorpora-se a mim e faz-se humilde, porque não fará a sua vontade, mas a de Deus; e por isso não é lançado fora aquele que, sendo soberbo, foi lançado fora, pois a mim não pode vir senão o humilde: não é lançado fora senão a soberba; quem guarda a humildade, não cai da verdade. Por que, porém, por isso não lança fora aquele que vem a ele, porque não veio para fazer a sua vontade, mostra-o quando acrescenta. Esta é, com efeito, a vontade do Pai que me enviou: que de tudo o que me deu o Pai eu nada perca. Foi dado a ele aquele que guarda a humildade. “Não está a vontade na presença do Pai em que pereça um dos pequeninos:” Mt 18. Dos que se incham pode perecer, dos pequeninos nada perece: porque “ “se não fordes como este pequenino, não entrareis no reino dos céus:” ibid.
+
+@trecho Agostinho | A correção e a graça (cap. 9)
+Os que, pois, na providentíssima disposição de Deus foram previstos, predestinados, chamados, justificados, glorificados, ainda não renascidos, e até ainda não nascidos, já são filhos de Deus, e de modo algum podem perecer: estes, com efeito, vêm verdadeiramente a Cristo. Por ele, pois, é dada também a perseverança no bem até o fim: com efeito, não é dada senão aos que não perecerão: porque os que não perseveram perecerão.
+
+@trecho Crisóstomo | hom. 44
+Por aquilo, porém, que diz, Eu nada perca, não mostra que precisa do cuidado deles; mas diz isto por causa da salvação deles. Depois de dizer: Não perca, e não lançarei fora, acrescenta: Mas o ressuscite no último dia: porque na ressurreição comum os maus serão lançados fora, segundo aquilo de Mt 22: “Tomai-o, e lançai-o nas trevas exteriores.” Eles também serão perdidos, segundo aquilo de Mt 10: “Quem pode perder a alma e o corpo na geena.” Por isso, porém, muitas vezes introduz a ressurreição, para que não julguem a providência de Deus só pelas coisas presentes, mas esperem outra vida.
+
+@trecho Agostinho | tratado 25
+Vede, porém, como também aqui designa aquela dupla ressurreição. Quem vem a mim, ressurgirá agora, feito humilde nos meus membros. Segue-se, porém: Mas o ressuscitarei no último dia. Para expor, porém, o que dissera, Tudo o que me deu o Pai; e de novo o que dissera, Eu nada perca, acrescenta: Esta é, com efeito, a vontade de meu Pai que me enviou: que todo aquele que vê o Filho e crê nele tenha a vida eterna. Acima, no cap. 5, disse: Quem ouve a minha palavra, e crê naquele que me enviou; agora, porém: Quem vê o Filho, e crê nele. Não disse: E crê no Pai: isto é, com efeito, crer no Filho, o que é crer também no Pai: porque, assim como o Pai tem a vida em si mesmo, assim deu também ao Filho ter a vida em si mesmo; acima, no mesmo lugar: de modo que assim todo aquele que vê o Filho e crê nele tenha a vida eterna, crendo e passando à vida, como naquela primeira ressurreição: e porque esta não é a única, acrescenta a respeito da segunda: E eu o ressuscitarei no último dia.
