@@ -3,7 +3,7 @@
 @original latim/jo21.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 6, 2026-12-31); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo21.json
-@parcial secoes 1-2
+@parcial secoes 1-4
 
 @secao 1 | Vulgata Jo 21,1-11 | atual Jo 21,1-11 | Parma p. 458 (Evangelho), p. 459–461 (comentário)
 
@@ -131,3 +131,76 @@ O que devemos referir não às próprias demonstrações, mas aos dias; isto é,
 
 @trecho Agostinho | Harmonia dos evangelistas (liv. 3, cap. 26)
 Encontramos, porém, entre os quatro evangelistas, mencionado dez vezes que o Senhor foi visto depois da ressurreição. Uma vez junto ao monumento, pelas mulheres; a segunda, às mesmas, quando voltavam do monumento, no caminho; a terceira, a Pedro; a quarta, aos dois que iam ao povoado; a quinta, a muitos em Jerusalém, onde não estava Tomé; a sexta, onde o viu Tomé; a sétima, junto ao mar de Tiberíades: a oitava, a todos os onze no monte da Galileia, segundo Mateus; a nona, como diz Marcos, por último, aos que estavam reclinados, porque já não estavam na terra os que haveriam de banquetear-se com ele; a décima, no próprio dia da ascensão, não já na terra, mas elevado na nuvem.
+
+@secao 3 | Vulgata Jo 21,15-17 | atual Jo 21,15-17 | Parma p. 459 (Evangelho), p. 461–462 (comentário)
+
+@evangelho
+Como, pois, almoçaram, disse Jesus a Simão Pedro: Simão de João, amas-me mais do que estes? Diz-lhe: Sim, Senhor, tu sabes que te amo. Diz-lhe: Apascenta os meus cordeiros. Diz-lhe de novo: Simão de João, amas-me? Diz-lhe: Sim, Senhor, tu sabes que te amo. Diz-lhe de novo: Apascenta os meus cordeiros. Diz-lhe pela terceira vez: Simão de João, amas-me? Pedro entristeceu-se, porque lhe disse pela terceira vez: Amas-me? e disse-lhe: Senhor, tu sabes tudo, tu sabes que te amo. Diz-lhe: Apascenta as minhas ovelhas.
+
+@trecho Teofilato
+Terminado o almoço, confia a Pedro, e não aos outros, o encargo das ovelhas do mundo: por isso se diz: Como, pois, almoçaram, diz Jesus a Simão Pedro: Simão de João, amas-me mais do que estes?
+
+@trecho Agostinho | tratado 123
+O Senhor interroga, sabendo: sabia, com efeito, o Senhor que Pedro não só o amava, mas também que o amava mais do que todos.
+
+@trecho Alcuíno
+Diz-se, porém, Simão de João, isto é, filho de João, pai carnal. Misticamente, porém, Simão, obediente, e João, graça, são assim chamados pela graça e pelo mérito, isto é, obediente à graça de Deus, para que se mostre que os dons com que o abraça com mais ardente caridade são não do mérito humano, mas divinos.
+
+@trecho Agostinho | no sermão da Páscoa (sermão 149 do tempo)
+Enquanto o Senhor morria, porém, temeu e negou; ressurgindo, porém, o Senhor, semeou o amor, afugentou o temor: pois, quando negou, temeu morrer: ressurgido o Senhor, que haveria de temer, naquele em quem achasse a morte morta? Por isso se segue: Disse-lhe: Sim, Senhor, tu sabes que te amo. Ao que confessava o seu amor, porém, confiou as suas ovelhas: por isso se segue: Diz-lhe: Apascenta os meus cordeiros: como se não houvesse onde Pedro mostrasse o seu amor por Cristo, a não ser sendo pastor fiel sob o príncipe de todos os pastores.
+
+@trecho Crisóstomo | hom. 87
+O que, com efeito, nos dá sobretudo a benevolência que vem do alto é o cuidado dos próximos. Passando, porém, os outros, o Senhor fala a Pedro de tais coisas: era, com efeito, Pedro o mais eminente dos apóstolos, e a boca dos discípulos, e o vértice do colégio: por isso, apagada a negação, confia-lhe a presidência dos irmãos. E não lhe censura a negação, mas diz: Se me amas, preside aos irmãos, e o amor fervente que demonstraste em tudo, mostra-o agora: e a alma que disseste que haverias de pôr por mim, dá-a pelas minhas ovelhas.
+
+@ligacao
+Segue-se: Diz-lhe de novo: Simão de João, amas-me? Disse-lhe: Sim, Senhor, tu sabes que te amo.
+
+@trecho Agostinho | tratado 123
+Com razão se diz a Pedro: Amas-me? e responde: Amo-te, e lhe é dito: Apascenta os meus cordeiros: onde também se demonstra que um e o mesmo é o amor e a dileção: pois também o Senhor, por último, não disse: Estimas-me, mas Amas-me. Segue-se: Diz-lhe pela terceira vez: Simão de João, amas-me? Pela terceira vez o Senhor interroga se Pedro o estima. Retribui-se, com efeito, à negação tríplice a confissão tríplice; para que a língua não sirva menos ao amor do que ao temor; e não pareça que a morte iminente arrancou mais voz do que a vida presente.
+
+@trecho Crisóstomo | hom. 87
+Pela terceira vez também interroga, e pela terceira vez ordena o mesmo, mostrando quanto aprecia a presidência das próprias ovelhas, e que isto é sobretudo o sinal do seu amor.
+
+@trecho Teofilato | como acima
+Desde então também se arraigou o costume de que confessem três vezes os que vêm ao batismo.
+
+@trecho Crisóstomo | como acima
+Em seguida, interrogado pela terceira vez, perturbou-se; por isso se segue: Pedro entristeceu-se, porque lhe disse pela terceira vez: Amas-me? De novo temendo as coisas anteriores, para que, julgando que ama, se não amar, não seja repreendido, como também antes foi repreendido, julgando-se muito forte: por isso refugia-se no próprio Cristo: por isso se segue: E diz-lhe: Senhor, tu sabes tudo, isto é, as coisas inefáveis do coração, as presentes e as futuras.
+
+@trecho Agostinho | Sobre as palavras do Senhor
+Entristeceu-se, portanto, por isso: por ter sido muitas vezes interrogado por aquele que sabia o que interrogava, e que tinha dado o que ouvia. Respondeu, pois, com verdade, e do íntimo do coração proferiu a voz de quem ama, dizendo: Tu sabes que te amo.
+
+@trecho Agostinho | sobre João (tratado 124)
+Não acrescenta, porém, mais do que estes: respondeu, com efeito, o que sabia de si mesmo; não podia, com efeito, saber quanto era amado por qualquer outro quem não podia ver o coração de outro. Segue-se: Diz-lhe: Apascenta as minhas ovelhas; como se dissesse: Seja ofício do amor apascentar o rebanho do Senhor, como foi indício do temor negar o pastor.
+
+@trecho Teofilato
+Pode-se, porém, assinalar uma diferença entre cordeiros e ovelhas: Cordeiros são os que são introduzidos, ovelhas, porém, os perfeitos.
+
+@trecho Alcuíno
+Apascentar as ovelhas é, porém, confortar os que creem em Cristo, para que não desfaleçam na fé, prover os súditos, se necessário, dos auxílios terrenos, e prestar-lhes os exemplos das virtudes com a palavra da pregação, resistir aos adversários, corrigir os súditos que erram.
+
+@trecho Agostinho
+Os que, porém, apascentam as ovelhas de Cristo com este ânimo, de querer que sejam suas, não de Cristo, convencem-se de que amam a si mesmos, não a Cristo, pelo desejo ou de se gloriar, ou de dominar, ou de adquirir, não pela caridade de obedecer, e de socorrer, e de agradar a Deus. Não amemos, portanto, a nós, mas a ele, e, no apascentar as suas ovelhas, busquemos as coisas que são dele, não as que são nossas: quem, com efeito, ama a si mesmo, não a Deus, não se ama: quem, com efeito, não pode viver de si, morre certamente amando-se a si: não se ama, portanto, quem se ama para não viver. Quando, porém, é amado aquele de quem se vive, quem não se ama a si mesmo, por isso, para amar aquele de quem vive, ama-se mais.
+
+@trecho Agostinho | no sermão da Paixão
+Surgiram, porém, alguns servos infiéis, que dividiram o rebanho de Cristo, e com os seus furtos fizeram para si pecúlios: e ouves-os dizer: Aquelas ovelhas são minhas: que procuras com as minhas ovelhas? não te acharei com as minhas ovelhas. Se assim também nós dissermos minhas, e eles disserem suas; perdeu Cristo as suas ovelhas.
+
+@secao 4 | Vulgata Jo 21,18-19 | atual Jo 21,18-19 | Parma p. 459 (Evangelho), p. 462–463 (comentário)
+
+@evangelho
+Em verdade, em verdade te digo: quando eras mais jovem, cingias-te, e andavas aonde querias. Quando, porém, envelheceres, estenderás as tuas mãos, e outro te cingirá, e te conduzirá aonde tu não queres. Isto, porém, disse, significando com que morte havia de glorificar a Deus.
+
+@trecho Crisóstomo | hom. 87
+Tendo dito o Senhor a Pedro do amor que tinha por ele, prediz-lhe o martírio que havia de sofrer por ele; querendo ensinar-nos como convém amá-lo: por isso diz: Em verdade, em verdade te digo: quando eras mais jovem, cingias-te, e andavas aonde querias. Menciona a vida anterior; porque nas coisas seculares o jovem é, na verdade, útil, mas quem envelheceu, inútil. Nas coisas divinas, porém, não é assim; mas, quando sobrevém a velhice, então a virtude é mais clara, então a virilidade mais diligente, em nada impedida pela idade. Porque, portanto, Pedro sempre queria estar nos perigos com Cristo, diz-lhe: Tem confiança: assim cumprirei o teu desejo, de modo que convenha que padeças, velho, o que não padeceste sendo jovem: por isso se segue: Quando, porém, envelheceres: com o que se mostra que então não era nem jovem nem velho, mas varão perfeito.
+
+@trecho Orígenes | sobre Mateus
+E atende que não se encontra facilmente alguém, dos que forem aptos para esta obra, que passe depressa desta vida; por isso agora se diz a Pedro: Quando envelheceres, estenderás as tuas mãos.
+
+@trecho Agostinho | tratado 123
+Isto é, serás crucificado. Para isto, porém, que venhas, outro te cingirá, e te conduzirá aonde não queres. Primeiro disse o que se faria, e depois como se faria: não foi conduzido, com efeito, crucificado, mas havendo de ser crucificado, aonde não quereria. Queria, com efeito, estar solto do corpo com Cristo; mas, se pudesse ser, sem o incômodo da morte desejava a vida eterna: a esse incômodo veio sem querer; mas, querendo, venceu-o, e deixou este afeto de fraqueza, pelo qual ninguém quer morrer, a tal ponto natural que nem a velhice pôde tirá-lo ao bem-aventurado Pedro. Mas o incômodo da morte, por maior que seja, deve vencê-lo a força do amor com que é amado aquele que, sendo a nossa vida, quis também suportar a morte por nós. Pois, se não houvesse nenhum incômodo da morte, ou pequeno, não seria tão grande a glória do martírio.
+
+@trecho Crisóstomo | hom. 87
+Diz, pois: Aonde não queres, por causa da natural compaixão da alma, que é separada do corpo contra a vontade, dispensando Deus utilmente isto, para que muitos não infrinjam a si a morte violenta. Em seguida, levantando o ouvinte, o evangelista acrescentou: Isto, porém, disse, significando com que morte havia de glorificar a Deus. Não disse: Havia de morrer, para que aprendas que padecer por Cristo é glória e honra de quem padece. Se o ânimo, porém, não estivesse certo de que é o verdadeiro Deus, de modo algum toleraria a morte tendo-o em vista: donde resulta que a morte dos santos é certeza da glória divina.
+
+@trecho Agostinho | tratado 123
+Este fim achou aquele negador e amador, a saber, morrer, com perfeita dileção, pelo nome daquele com quem, com perversa pressa, prometera que haveria de morrer. Isto, com efeito, convinha: que primeiro Cristo morresse pela salvação de Pedro, depois Pedro pela pregação de Cristo.

@@ -114,6 +114,60 @@
    "latim": "Invenimus autem apud quatuor Evangelistas decies commemoratum Dominum visum esse post resurrectionem. Semel ad monumentum a mulieribus iterum eisdem regredientibus a monumento in itinere; tertio Petro; quarto duobus euntibus in castellum; quinto pluribus in Hierusalem, ubi non erat Thomas; sexto ubi vidit eum Thomas; septimo ad mare Tiberiadis: octavo omnibus undecim in monte Galilaeae secundum Matthaeum; nono, ut dicit Marcus, novissime recumbentibus, quia jam non erant in terra cum illo convivaturi; decimo ipso die ascensionis, non jam in terra, sed elevatum in nube.",
    "traducao": "Encontramos, porém, entre os quatro evangelistas, mencionado dez vezes que o Senhor foi visto depois da ressurreição. Uma vez junto ao monumento, pelas mulheres; a segunda, às mesmas, quando voltavam do monumento, no caminho; a terceira, a Pedro; a quarta, aos dois que iam ao povoado; a quinta, a muitos em Jerusalém, onde não estava Tomé; a sexta, onde o viu Tomé; a sétima, junto ao mar de Tiberíades: a oitava, a todos os onze no monte da Galileia, segundo Mateus; a nona, como diz Marcos, por último, aos que estavam reclinados, porque já não estavam na terra os que haveriam de banquetear-se com ele; a décima, no próprio dia da ascensão, não já na terra, mas elevado na nuvem.",
    "nota": "«in castellum» → «ao povoado» (precedente: «castellum» → «povoado»); «Hierusalem» → «Jerusalém»; «novissime recumbentibus» → «por último, aos que estavam reclinados»; «convivaturi» → «que haveriam de banquetear-se com ele»; «de conc. Evang.» → «Harmonia dos evangelistas» (a tabela traz «de cons. Evang.»; a abreviatura do latim difere: perguntado em G)."
+  },
+  {
+   "bloco": "secao 3 trecho 1",
+   "latim": "Finito prandio, commissionem ovium mundi Petro commendat, non aliis: unde dicitur: Cum ergo prandissent, dicit Simoni Petro Jesus: Simon Joannis, diligis me plus his?",
+   "traducao": "Terminado o almoço, confia a Pedro, e não aos outros, o encargo das ovelhas do mundo: por isso se diz: Como, pois, almoçaram, diz Jesus a Simão Pedro: Simão de João, amas-me mais do que estes?",
+   "nota": "«Finito prandio» (ablativo absoluto) → «Terminado o almoço»; «commissionem ovium mundi» → «o encargo das ovelhas do mundo»; o latim termina «his?.» com ponto solto: tirei o ponto; perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 3",
+   "latim": "Dicitur autem Simon Joannis, idest filius Joannis carnalis patris. Mystice autem Simon obediens, Joannes gratia et merito hoc nomine vocatur, idest obediens gratiae Dei, ut ostendatur, quod ardentiori eum caritate amplectitur, non meriti humani, sed divini esse munera.",
+   "traducao": "Diz-se, porém, Simão de João, isto é, filho de João, pai carnal. Misticamente, porém, Simão, obediente, e João, graça, são assim chamados pela graça e pelo mérito, isto é, obediente à graça de Deus, para que se mostre que os dons com que o abraça com mais ardente caridade são não do mérito humano, mas divinos.",
+   "nota": "«Simon obediens, Joannes gratia» → «Simão, obediente, e João, graça» (etimologias); «ardentiori eum caritate amplectitur» → «com que o abraça com mais ardente caridade»; «non meriti humani, sed divini esse munera» → «são não do mérito humano, mas divinos» (os «munera» são os dons): o texto é de sintaxe dura; perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "latim": "Dum autem Dominus moreretur, timuit et negavit; resurgens autem Dominus amorem inseruit, timorem fugavit: nam quando negavit, mori timuit: resurgente Domino quid timeret, in quo mortem mortuam reperiret?",
+   "traducao": "Enquanto o Senhor morria, porém, temeu e negou; ressurgindo, porém, o Senhor, semeou o amor, afugentou o temor: pois, quando negou, temeu morrer: ressurgido o Senhor, que haveria de temer, naquele em quem achasse a morte morta?",
+   "nota": "«resurgens autem Dominus amorem inseruit, timorem fugavit» → «ressurgindo, porém, o Senhor, semeou o amor, afugentou o temor»; «in quo mortem mortuam reperiret» → «naquele em quem achasse a morte morta» (subjuntivo de pergunta retórica); o ponto solto depois do «?» foi tirado e o «unde» ficou «por isso»; perguntado em G; indicação «in serm. Pas. (serm. 149 de temp.)» → «no sermão da Páscoa (sermão 149 do tempo)»."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "latim": "hom. 37",
+   "traducao": "hom. 87",
+   "nota": "Indicação «(hom. 37)»: o 37 é erro de impressão; lido 87 (D5, l474:1012:749), pois os blocos vizinhos citam a hom. 87 de Crisóstomo e as homilias 37 não são sobre este lugar; traduzi «hom. 87»."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "latim": "Merito dicitur Petro, Diligis me? et respondet, Amo te, eique dicitur: Pasce agnos meos: ubi etiam demonstratur unum atque idem esse amorem et dilectionem: nam etiam Dominus novissime non ait, Diligis me, sed Amas me.",
+   "traducao": "Com razão se diz a Pedro: Amas-me? e responde: Amo-te, e lhe é dito: Apascenta os meus cordeiros: onde também se demonstra que um e o mesmo é o amor e a dileção: pois também o Senhor, por último, não disse: Estimas-me, mas Amas-me.",
+   "nota": "«ubi etiam demonstratur unum atque idem esse amorem et dilectionem» → «onde também se demonstra que um e o mesmo é o amor e a dileção»; «diligis» → «amas» e «amas» → «estimas»: Agostinho distingue os dois verbos («Diligis me» / «Amas me»): traduzi «Amas-me?» para «Diligis me?» e «Estimas-me» para «Diligis me», e «Amas-me» para «Amas me» no fim; perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "latim": "Inde ergo contristatus est quod saepe interrogatus esset ab eo qui sciverat quod interrogabat, et donaverat quod audiebat. Veraciter ergo respondit, et de intimo cordis protulit amantis vocem",
+   "traducao": "Entristeceu-se, portanto, por isso: por ter sido muitas vezes interrogado por aquele que sabia o que interrogava, e que tinha dado o que ouvia. Respondeu, pois, com verdade, e do íntimo do coração proferiu a voz de quem ama",
+   "nota": "«quod saepe interrogatus esset ab eo qui sciverat quod interrogabat, et donaverat quod audiebat» → «por ter sido muitas vezes interrogado por aquele que sabia o que interrogava, e que tinha dado o que ouvia»; «de intimo cordis protulit amantis vocem» → «do íntimo do coração proferiu a voz de quem ama»; indicação «de Verb. Dom.» → «Sobre as palavras do Senhor» (sem forma na tabela; perguntado em G)."
+  },
+  {
+   "bloco": "secao 3 trecho 14",
+   "latim": "quisquis enim seipsam, non Deum amat, non amat se: qui enim non potest vivere de se, moritur utique amando se: non ergo se amat qui ne vivat se amat. Cum vero ille diligitur de quo vivitur, non se diligendo magis se diligit qui propterea non se diligit ut eum diligat de quo vivit.",
+   "traducao": "quem, com efeito, ama a si mesmo, não a Deus, não se ama: quem, com efeito, não pode viver de si, morre certamente amando-se a si: não se ama, portanto, quem se ama para não viver. Quando, porém, é amado aquele de quem se vive, quem não se ama a si mesmo, por isso, para amar aquele de quem vive, ama-se mais.",
+   "nota": "«seipsam» (forma feminina no latim, com «quisquis») → «a si mesmo»; «non potest vivere de se» → «não pode viver de si»; «non ergo se amat qui ne vivat se amat» → «não se ama, portanto, quem se ama para não viver»; o último período («Cum vero ille diligitur de quo vivitur») é obscuro; traduzi à letra; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "latim": "Et attende quod non facile invenitur quis, ex eis qui apti fuerint ad hoc opus, ut cito transeat de hac vita;",
+   "traducao": "E atende que não se encontra facilmente alguém, dos que forem aptos para esta obra, que passe depressa desta vida;",
+   "nota": "«quis, ex eis qui apti fuerint ad hoc opus, ut cito transeat» → «alguém, dos que forem aptos para esta obra, que passe depressa» (consecutiva implícita); «attende» → «atende» (apóstrofe a um só leitor: «tu»); indicação «super Matth.» → «sobre Mateus» (sem forma na tabela; perguntado em G)."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "latim": "Hoc est, crucifigeris. Ad hoc autem ut venias, alius te cinget, et ducet quo non vis.",
+   "traducao": "Isto é, serás crucificado. Para isto, porém, que venhas, outro te cingirá, e te conduzirá aonde não queres.",
+   "nota": "«Hoc est» → «Isto é»; «Ad hoc autem ut venias» é sintaxe dura (elíptica), traduzida à letra: «Para isto, porém, que venhas»; perguntado em G."
   }
  ],
  "erros_de_parma": [
@@ -148,9 +202,18 @@
    "le": "39",
    "traducao": "Sl 39: “Anunciei",
    "nota": "«59:» → «39»."
+  },
+  {
+   "chave": "l474:1012:749",
+   "bloco": null,
+   "parma": "37",
+   "le": "87",
+   "traducao": "hom. 87",
+   "nota": "«37» → «87» na indicação."
   }
  ],
  "exames": {
-  "secao 1 trecho 26: algarismos": "O latim traz «Psal. 59», e a tradução «Sl 39»: é o erro de impressão D5 l472:1701:3148, registrado na especificação e no log; o versículo citado é o Sl 39,6 pela numeração de Parma (a Vulgata não foi consultada). Não conferi na imagem."
+  "secao 1 trecho 26: algarismos": "O latim traz «Psal. 59», e a tradução «Sl 39»: é o erro de impressão D5 l472:1701:3148, registrado na especificação e no log; o versículo citado é o Sl 39,6 pela numeração de Parma (a Vulgata não foi consultada). Não conferi na imagem.",
+  "secao 3 ligacao 1: razao": "A ligação repete o Evangelho palavra por palavra: «Sequitur:» → «Segue-se:» e «Ait illi» → «Disse-lhe» têm uma palavra a menos em português, sem omissão de sentido (razão 0,94)."
  }
 }
