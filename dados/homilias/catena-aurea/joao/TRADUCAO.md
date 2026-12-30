@@ -205,6 +205,22 @@ ponto final, salvo o de abreviatura; nada se omite e nada se acrescenta). João 
 | in homil. (N in Evang.); in hom. (ut supra) | hom. N sobre os Evangelhos, a forma de «homil. N in Evang.»; hom., como acima (jo08-G-72) |
 | in sermone de Petro et Elia | no sermão sobre Pedro e Elias (jo18-G-17) |
 | Thren. N | Lm N (jo18-G-22) |
+| in epistolis | nas cartas (jo19-G-24) |
+| contra Helvidium (post medium) | contra Helvídio (depois do meio) (jo19-G-25) |
+| homilia N (por extenso) | hom. N, a forma de «homil. N» (jo20-G-02) |
+| hom. N ut supra, hom. N, ut supra, in homil. (N ut supra); hom. N ubi supra | hom. N, como acima; hom. N, no lugar citado (jo20-G-06). Só «(ubi supra)» é «no lugar citado», sem acrescentar a homilia (R-jo20-23) |
+| ante med. | antes do meio, como «post medium» → «depois do meio» (jo20-G-09) |
+| in serm. pasch.; in serm. Pas. (serm. N de temp.) | no sermão da Páscoa; no sermão da Páscoa (sermão N do tempo) (jo20-G-12; jo21-G-10) |
+| in serm. pass., in ser. Pass. | no sermão da Paixão, a forma de Marcos («in serm. Pass.») (jo20-G-17; jo21-G-12) |
+| N de civit. Dei, N de Civit. Dei, N De civit. Dei, N de civ. Dei (cap. N) | N da Cidade de Deus (cap. N), como «N da Trindade»; sem número, «A Cidade de Deus», a forma de Marcos (R-jo06-56 e 57) |
+| de conc. Evang., de conc. Evangel., de con. Evangelist. | Harmonia dos evangelistas, como «de cons. Evang.» (jo21-G-07; jo06-G-05) |
+| ut supra in Joan. | como acima, sobre João (R-jo06-59) |
+| tract. N et seq.; cap. N et seqq. | tratado N e seguintes; cap. N e seguintes (jo06-G-06) |
+| N Mor. (cap. N in nov. in antiq. N) | N dos Morais (cap. N nos novos, nos antigos N) (ciclo 6) |
+| quaest. N in princ. | questão N, no início (ciclo 6) |
+| de Correptione et Gratia | A correção e a graça (ciclo 6) |
+| de praedest. Sanctorum, de praedestinatione Sanctorum | A predestinação dos santos (ciclo 6) |
+| de quaest. nov. et vet. test. (qu. N) | Questões sobre o Novo e o Antigo Testamento (questão N) (ciclo 6) |
 
 Uma forma de João que não esteja aqui nem em Marcos: o tradutor a fixa no primeiro lugar
 em que aparece, pelas regras acima, e a registra no diário; o revisor a confirma e a põe
@@ -279,6 +295,10 @@ O glossário de Marcos vale. Termos de João fixados no piloto e confirmados pel
 | unicus (oposto a adoptatus) | único; «Unigênito» é só para «unigenitus» (R-jo12-25) |
 | Josephus, Balaam, praetorium | Josefo, Balaão, pretório (jo11-G-45) |
 | Cedron (torrens) | a torrente Cedron: «torrente» é feminino (R-jo18-01 a 05; jo18-G-04) |
+| Rabboni | Rabôni (jo20-G-05) |
+| Ebron, Arbea (Ebron et Arbeae); Jesus filius Navae | Hebron, Arbe; Jesus, filho de Nave (Josué, à letra) (jo19-G-16) |
+| locus Calvariae | o lugar do Calvário: «Calvariae» é genitivo singular (R-jo19-17) |
+| hyssopus | hissopo (R-jo19-29) |
 
 Termos próprios de João que o piloto ainda não encontrou (por exemplo Paraclitus,
 clarificare e claritas, manere e mansio): o tradutor os fixa no primeiro capítulo em que

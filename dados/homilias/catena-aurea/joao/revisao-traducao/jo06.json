@@ -6,7 +6,7 @@
  "original": "latim/jo06.txt",
  "traducao": "portugues/jo06.txt",
  "sha256_original": "347d24e9e651a579e3589152e69657f938d5ef6a2ee275cbee423d58503cc17a",
- "sha256_traducao": "53efcf6f4619857d8cf1ae968b903ff328aeb59c7a3f53b5878a6502fe061e8f",
+ "sha256_traducao": "71940985df437412eb8e9c1492114fb9114ed546865f1effbd28e221c1e4e8a1",
  "blocos_conferidos": [
   "secao 1 evangelho",
   "secao 1 trecho 1",
@@ -571,6 +571,18 @@
    "antes": "@trecho Agostinho | 21 A Cidade de Deus (cap. 27)",
    "depois": "@trecho Agostinho | 21 da Cidade de Deus (cap. 27)",
    "motivo": "R-jo06-57 (revisor): com o número do livro, «da Cidade de Deus», como «N da Trindade» e em jo08, jo20 e jo21 (uniformização do revisor)"
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "antes": "@trecho Beda | no cap. 5 de João",
+   "depois": "@trecho Beda | sobre o cap. 5 de João",
+   "motivo": "R-jo06-58 (revisor): a forma da tabela de `TRADUCAO.md` («in N cap. Joan.»), como em jo05 (uniformização do revisor; jo06-G-06)"
+  },
+  {
+   "bloco": "secao 1 trecho 45",
+   "antes": "como acima, em João",
+   "depois": "como acima, sobre João",
+   "motivo": "R-jo06-59 (revisor): «in Joan.» é «sobre João» (tabela de `TRADUCAO.md`; uniformização do revisor)"
   }
  ],
  "duvidas_de_traducao": [

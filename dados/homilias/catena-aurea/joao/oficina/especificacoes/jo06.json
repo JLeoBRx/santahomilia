@@ -341,6 +341,18 @@
    "antes": "@trecho Agostinho | 21 A Cidade de Deus (cap. 27)",
    "depois": "@trecho Agostinho | 21 da Cidade de Deus (cap. 27)",
    "motivo": "R-jo06-57 (revisor): com o número do livro, «da Cidade de Deus», como «N da Trindade» e em jo08, jo20 e jo21 (uniformização do revisor)"
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "antes": "@trecho Beda | no cap. 5 de João",
+   "depois": "@trecho Beda | sobre o cap. 5 de João",
+   "motivo": "R-jo06-58 (revisor): a forma da tabela de `TRADUCAO.md` («in N cap. Joan.»), como em jo05 (uniformização do revisor; jo06-G-06)"
+  },
+  {
+   "bloco": "secao 1 trecho 45",
+   "antes": "como acima, em João",
+   "depois": "como acima, sobre João",
+   "motivo": "R-jo06-59 (revisor): «in Joan.» é «sobre João» (tabela de `TRADUCAO.md`; uniformização do revisor)"
   }
  ],
  "duvidas": [

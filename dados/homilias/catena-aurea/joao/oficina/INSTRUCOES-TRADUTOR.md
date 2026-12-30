@@ -80,7 +80,8 @@ seções 5 a 27 foram o ciclo 1 (tarefa 2-03), revisto e fechado pelo revisor em
 pelo responsável em 29/12/2026), jo07 e jo12 (ciclo 4, revisto e fechado pelo
 revisor em 29/12/2026 e aprovado pelo responsável em 30/12/2026) e jo08, jo11,
 jo13 e jo18 (ciclo 5, revisto e fechado pelo revisor e aprovado pelo
-responsável em 30/12/2026), em `portugues/`: não os altere.
+responsável em 30/12/2026) e jo19, jo20, jo21 e jo06 (ciclo 6, revisto e
+fechado pelo revisor em 30/12/2026), em `portugues/`: não os altere.
 
 ## 3. Regras que não se quebram
 
@@ -136,8 +137,8 @@ Leia por inteiro, nesta ordem:
 3. `DIARIO-DA-TRADUCAO.md` (de João): as «Escolhas gerais» e as entradas do
    piloto (jo00 e jo01, seções 1 a 4), a do ciclo 1 (jo01, seções 5 a 27), as
    do ciclo 2 (jo03, jo02, jo09), as do ciclo 3 (jo04, jo05) e as do ciclo 4
-   (jo07, jo12) e as do ciclo 5 (jo08, jo11, jo13, jo18). São o modelo de
-   profundidade e de tom. E
+   (jo07, jo12), as do ciclo 5 (jo08, jo11, jo13, jo18) e as do ciclo 6 (jo19,
+   jo20, jo21, jo06). São o modelo de profundidade e de tom. E
    as «Escolhas gerais» de `../marcos/DIARIO-DA-TRADUCAO.md`.
 4. `portugues/jo00.txt` ao lado de `latim/jo00.txt`, e `portugues/jo01.txt` ao
    lado de `latim/jo01.txt` (o capítulo 1 inteiro, revisto): como o método fica
@@ -446,8 +447,8 @@ omitida, trecho inteiro mal entendido). Nesse caso:
 ## 10. Commits
 
 - **Mensagem:** em português, começando por «Catena João 2-03 (oficina):»,
-  seguida do que foi feito. Exemplo: «Catena João 2-03 (oficina): jo19
-  entregue para revisão (ciclo 6)».
+  seguida do que foi feito. Exemplo: «Catena João 2-03 (oficina): jo10
+  entregue para revisão (ciclo 7)».
 - **Antes de cada commit, confira o diff:**
   - que só mudou `joao/oficina/` (`git diff --cached --stat`);
   - que não há caminhos da máquina, e-mails ou identificadores de modelo:

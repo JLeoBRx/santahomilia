@@ -9150,3 +9150,3099 @@ Conferido na imagem, salvo quando se diz outra coisa; sem mudança no latim:
   subjungit. Ego in hoc natus sum» e em «tamquam dixerit. Ad hoc natus sum»; a tradução põe
   dois-pontos (lição do ciclo 5: o sinal antes da citação), o que dá duas frases a menos;
   ajustado pelo revisor (ciclo 5).
+
+## jo19 — Capítulo 19 (Jo 19,1-42), ciclo 6 (Parma p. 443–451)
+
+Tarefa 2-03, ciclo 6: capítulo traduzido pelo tradutor da oficina em 30/12/2026 (diário de
+trabalho em `oficina/diario-do-tradutor.md`, seção jo19; commits f741541, afd290d e f8940ac
+(parciais) e e3c083c (entrega)) e revisto pelo revisor em 30/12/2026, com as correções
+`R-jo19-01` a `R-jo19-41`, sem a 32, que caiu depois de aplicada (revisão do ciclo 6, em
+`oficina/revisao.md`) (`oficina/revisao.md`). Conferência em `revisao-traducao/jo19.json`
+(133 blocos, 0 erros; 4 avisos examinados; 106 dúvidas, 14 erros de Parma).
+
+A flagelação, a coroa de espinhos e o manto de púrpura, e «Eis o homem» (19,1-5);
+«Crucifica-o!», «Nós temos uma lei», e o temor de Pilatos: «Não terias poder algum sobre
+mim, se não te fosse dado do alto» (19,6-11); o tribunal no Litóstroto, a Parasceve e a hora
+sexta: «Eis o vosso rei», «Não temos rei senão César» (19,12-16); Jesus leva a cruz até o
+Calvário e é crucificado entre dois; o título em hebraico, grego e latim (19,17-22); as
+vestes repartidas e a túnica sem costura tirada à sorte (19,23-24); junto à cruz, a mãe e o
+discípulo: «Mulher, eis o teu filho» (19,25-27); «Tenho sede», o vinagre no hissopo e «Está
+consumado» (19,28-30); as pernas não quebradas e o lado aberto pela lança, de onde saem
+sangue e água (19,31-37); José de Arimateia e Nicodemos sepultam o corpo com aromas num
+sepulcro novo, no horto (19,38-42). Os trechos são de Agostinho (41), Crisóstomo (37),
+Teofilato (15), Beda (12), Jerônimo (3), Glosa (2), Alcuíno (1), Ambrósio (1) e Gregório
+(1).
+
+### Correções do latim de trabalho (regra D6)
+
+Achadas na revisão, ao ler a tradução ao lado do latim, e vistas na imagem de Parma
+(archive.org), ampliada. Pela regra permanente D6, o revisor as corrige no latim e as
+registra em `revisao/decisoes.tsv` (17 decisões de leitura). As notas das dúvidas que
+citavam a forma antiga foram completadas na especificação.
+
+- p. 445 (`l457:1258:376`, leitura «=Filium»): «Quia Fi-/lium Dei se fecit», sem ponto.
+- p. 445 (`l457:1451:545`, leitura «=scio»): «Sed quia scio quantum sit», com minúscula; o
+  OCR leu «Scio».
+- p. 445 (`l457:1452:204`, leitura «=ipsa»): «quam potestas ipsa si eum», com minúscula; o
+  OCR leu «Ipsa».
+- p. 446 (`l458:1229:2121`, leitura «=importat.»): «sextam horam importat.», com minúscula;
+  o OCR leu «Importat.».
+- p. 446 (`l458:1340:1380`, leitura «=Apostolus,»): «Apo-/stolus», dividida no fim da linha;
+  o OCR leu «ApoStolus».
+- p. 447 (`l459:1052:2517`, leitura «=»»): «ejus: » subjecit:», com a aspa de fecho da
+  citação do Salmo 2; o texto votado trazia dois-pontos no lugar da aspa.
+- p. 447 (`l459:1088:2493`, leitura «∅»): «ejus: » subjecit:»: a aspa fica no lugar do sinal
+  anterior, e este sinal sai.
+- p. 447 (`l459:1101:962`, leitura «=in»): «in cruce affixis»; o OCR leu «jn».
+- p. 448 (`l460:1305:2383`, leitura «=»»): «habete: » me-/rito», sem ponto depois da aspa.
+- p. 448 (`l460:1565:2703`, leitura «=si»): «Nam si religiosum est»; o OCR leu «sj».
+- p. 448 (`l460:246:2696`, leitura «=in»): «quia in unum omnes colligit»; o OCR leu «jn».
+- p. 448 (`l460:311:1563`, leitura «=sortem»): «Mittentes sortem super eis», com minúscula;
+  o OCR leu «Sortem».
+- p. 448 (`l460:962:837`, leitura «=»»): «mittentes, » totam», sem ponto depois da aspa.
+- p. 448 (`l460:986:1562`, leitura «=diceretur,»): «diceretur, quis tunicam», com vírgula; a
+  decisão anterior lia «=diceretur.» («como na imagem; o sinal é um ponto»).
+- p. 450 (`l462:2132:2461`, leitura «=inspiciens»): «qui latebat in eis inspiciens
+  thesaurum», com minúscula; o OCR leu «Inspiciens».
+- p. 450 (`l462:2221:1433`, leitura «=isto»): «quid isto vulnere salubrius», com minúscula;
+  o OCR leu «Isto».
+- p. 450 (`l462:2598:1371`, leitura «=!»): «reviviscunt ! Quid», sem ponto depois do «!».
+
+### O que fica como Parma imprime
+
+Conferido na imagem, salvo quando se diz outra coisa; sem mudança no latim:
+
+- seção 2, trecho 5: «Lucas commemorat. cap. 22.», com ponto depois do verbo: Parma imprime
+  assim; o número é erro de impressão (D5, «22» → «23»), e o ponto fica no latim.
+- seção 4, trecho 8: «hora quasi sexta Parasceve», sem ponto entre as frases, visto na
+  imagem: erro só de pontuação; a tradução o põe (jo19-G-12).
+- seção 7, trecho 9: «nihil eorum vitae proficitur»: Parma imprime «pro-/ficitur»; fica (a
+  tradução segue Parma).
+- seção 9, trecho 1: «timuit. Non timuit», sem nome de autor novo: Parma não imprime
+  cabeçalho; o bloco fica.
+- seção 10, trecho 3: «ut morerentur, ex ligno», sem o verbo do segundo membro: Parma
+  imprime assim; a tradução subentende «fossem retirados» (R-jo19-30; jo19-G-31).
+- seção 10, trecho 5: «unus sed militum lancea», com «sed» fora do lugar: Parma imprime
+  assim, em itálico; a tradução fica à letra (jo19-G-32).
+- notas dos editores de Parma: na p. 447 (imagem 459), a nota (1), depois de «scripsi
+  scripsi», diz «Augustinus (Ex edit. P. Nicolai)»; na p. 451 (imagem 463), a nota (5),
+  antes de «Ferunt autem pigmenta», diz «Chrysostomus, ut supra (Ex edit. P. Nicolai)».
+  Parma não imprime cabeçalho nesses lugares, e os blocos ficam como estão; a tradução não
+  passa as notas (jo19-G-20).
+- seção 11, trecho 19 (Beda): «Joseph interpretatur aptus pro acceptione boni operis»; a
+  nota (1) de Parma dá «Al. per acceptionem boni operis», e a leitura de Nicolai traz «per
+  augmentum boni operis». Fica «apto», como Parma; a nota fica registrada aqui (jo19-G-39).
+
+### Erros de impressão de Parma (D5)
+
+6 novos neste ciclo, acrescentados pelo revisor à tabela `revisao/erros-de-parma.tsv`
+(marcados na nota); os outros já estavam na tabela da Etapa 1.
+
+- **secao 1 evangelho** — Parma «cum,», lê-se «eum»: «vinham a ele». «cum» → «eum».
+- **secao 1 trecho 7** — Parma «sit irent:», lê-se «sitirent:»: «tivessem mais sede de
+  sangue». «sit irent» → «sitirent».
+- **None** — Parma «85», lê-se «83»: «Pilatos, abalado pelo temor». indicação «hom. 85» →
+  «hom. 83».
+- **None** — Parma «85», lê-se «83»: «Mas donde tendes como demonstrar isto». indicação
+  «hom. 85» → «hom. 83».
+- **secao 4 trecho 14** — Parma «scipsos», lê-se «seipsos»: «submeteram-se a si mesmos».
+  «scipsos» → «seipsos».
+- **secao 8 trecho 2** — Parma «suam», lê-se «sua»: «com a sua morte». «suam morte» → «sua
+  morte».
+- **secao 8 trecho 5** — Parma «alia», lê-se «alias»: «umas estavam de longe». «alia» →
+  «alias».
+- **secao 11 trecho 17** — Parma «25», lê-se «23»: «João, porém, aqui não contradiz os
+  outros». indicação «lib. 3, cap. 25» → «cap. 23».
+- **secao 2 trecho 5** — Parma «22.», lê-se «23»: «Lucas recorda, cap. 23,». «22» → «23».
+  Achado na revisão do ciclo 6 (D5, visto na imagem de Parma).
+- **secao 4 trecho 8** — Parma «2», lê-se «1»: «como diz o Apóstolo, 1Cor 5)». «2» → «1».
+  Achado na revisão do ciclo 6 (D5, visto na imagem de Parma).
+- **secao 7 trecho 9** — Parma «4:», lê-se «3»: «o Apóstolo em Ef 3:». «4» → «3». Achado na
+  revisão do ciclo 6 (D5, visto na imagem de Parma).
+- **secao 4 trecho 5** — Parma «judicium,», lê-se «judicum»: «como o tribunal é dos juízes,
+  assim». «judicium» → «judicum». Achado na revisão do ciclo 6 (D5, visto na imagem de
+  Parma).
+- **secao 8 trecho 2** — Parma «44», lê-se «84»: «@trecho Crisóstomo | hom. 84». «44» →
+  «84». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma).
+- **None** — Parma «82», lê-se «84»: «Julgando José estar extinto o furor dos judeus». «82»
+  → «84». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma).
+
+### Correções da revisão
+
+- **secao 1 trecho 2** — «Como Pilatos o dissera rei» → «Como, com efeito, Pilatos o dissera
+  rei». R-jo19-01 (revisor): «enim» sem tradução
+- **secao 1 trecho 6** — «descansem da paixão» → «descansem da própria paixão». R-jo19-02
+  (revisor): a paixão é deles (lição do ciclo 5)
+- **secao 1 trecho 7** — «ferva a ignomínia» → «ferve a ignomínia». R-jo19-03 (revisor):
+  «fervet», indicativo
+- **secao 2 trecho 2** — «ser ele absolvido pelo julgamento» → «ser ele antes absolvido pelo
+  julgamento». R-jo19-04 (revisor): «magis» sem tradução
+- **secao 2 trecho 2** — «Mas aos judeus, cães, nada disto converteu em vergonha» → «Mas
+  nada disto converteu à vergonha os judeus, cães». R-jo19-05 (revisor): ordem e regência
+- **secao 2 trecho 3** — «ele é o Filho Unigênito de Deus» → «ele é o Filho unigênito de
+  Deus». R-jo19-06 (revisor): glossário: «unigenitus» é adjetivo, com a minúscula de Parma
+- **secao 2 trecho 6** — «Pilatos, em verdade, teme depois de ouvi-los» → «Depois, Pilatos,
+  em verdade, teme pelas coisas ouvidas». R-jo19-07 (revisor): «Deinde ... ab ipsis auditis»
+- **secao 3 trecho 1** — «Pois quem ouviu que para isto nasci, e para isto vim, e que o meu
+  reino não é daqui,» → «Pois quem ouviu: Para isto nasci, e para isto vim, e: O meu reino
+  não é daqui,». R-jo19-08 (revisor): «quoniam» que abre fala não se traduz
+- **secao 3 trecho 4** — «o quanto quer que tenhas» → «por pouco que tenhas». R-jo19-09
+  (revisor): «quantulamcumque»
+- **secao 3 trecho 4** — «para que também se entendesse que o tem» → «para que entendesse
+  que também ele o tem». R-jo19-10 (revisor): «se habere intelligeret»: o sujeito é Pilatos
+- **secao 3 trecho 6** — «Desde então, pois, deve-se entender por causa disto» → «O desde
+  então, pois, deve-se entender: por causa disto». R-jo19-11 (revisor): a palavra citada
+  leva o artigo
+- **secao 4 trecho 8** — «e quando era levado e crucificado, e junto à sua cruz se faziam as
+  coisas que se narram feitas, completava-se a hora sexta inteira» → «e que, quando era
+  levado e crucificado, e junto à sua cruz se faziam as coisas que se narram feitas, se
+  completasse a hora sexta inteira». R-jo19-12 (revisor): ainda sob «ut intelligamus»
+- **secao 4 trecho 8** — «o crime de Cristo morto» → «o crime da morte de Cristo». R-jo19-13
+  (revisor): «facinus interfecti Christi»
+- **secao 4 trecho 8** — «mencionando antes a hora terceira, a exprimiu» → «lembrou antes a
+  hora terceira e a exprimiu». R-jo19-14 (revisor): construção
+- **secao 4 trecho 9** — «por erro do escritor» → «por erro do copista». R-jo19-15
+  (revisor): «scriptor» é o copista
+- **secao 4 trecho 9** — «dos escritores» → «dos copistas». R-jo19-16 (revisor):
+  «scriptorum» são os copistas
+- **secao 5 trecho 8** — «e as Calvárias, como dos decapitados, tomaram o nome» → «e tomaram
+  o nome de Calvário, como dos decapitados». R-jo19-17 (revisor): «Calvariae» é genitivo
+  singular; o sujeito é «loca» (jo19-G-16)
+- **secao 5 trecho 9** — «nisto cumprindo a profecia, de que “foi contado» → «nisto
+  cumprindo a profecia: “foi contado». R-jo19-18 (revisor): «quoniam» que abre a citação não
+  se traduz
+- **secao 7 trecho 4** — «para levarem inutilmente os seus panos» → «de modo que levariam
+  inutilmente os seus panos». R-jo19-19 (revisor): «ut» consecutivo
+- **secao 7 trecho 6** — «E acrescentou, Por inteiro:» → «E acrescentou: Por inteiro:».
+  R-jo19-20 (revisor): sinal antes do lema (lição do ciclo 5)
+- **secao 7 trecho 6** — «porque a um só reúne todos» → «porque reúne todos em um».
+  R-jo19-21 (revisor): «in unum colligit»
+- **secao 7 trecho 9** — «as mãos dos pendentes» → «as mãos pendentes». R-jo19-22 (revisor):
+  «pendentes manus»
+- **secao 8 trecho 1** — «perseguiam» → «levavam a cabo». R-jo19-23 (revisor):
+  «persequebantur»: falso amigo
+- **secao 8 trecho 3** — «pela gentilidade da família» → «pela linhagem da família».
+  R-jo19-24 (revisor): «gentilitas»
+- **secao 8 trecho 5** — «as mencionassem já de pé, de longe» → «as mencionassem já estando
+  de longe». R-jo19-25 (revisor): construção
+- **secao 8 trecho 9** — «agora, porém, já padecendo coisas humanas, de que fora feito
+  homem, recomendava-a com afeto humano» → «agora, porém, já padecendo coisas humanas,
+  recomendava com afeto humano aquela de quem fora feito homem». R-jo19-26 (revisor): «ex
+  qua»: a mãe
+- **secao 8 trecho 11** — «Não era, com efeito, dos que lhe tinham dito» → «Pois não deixava
+  de ser dos que lhe tinham dito». R-jo19-27 (revisor): «Neque enim non»: dupla negação; o
+  sentido estava invertido
+- **secao 9 trecho 3** — «esta, que cercaram, julgaram também tê-la cercado» → «a qual
+  cercaram, e julgaram tê-lo enganado». R-jo19-28 (revisor): «circumvenisse» é enganar (o
+  jogo «circumdederunt / circumvenisse»)
+- **secao 9 trecho 4** — «dizem que o caniço se chama hissopo» → «dizem que o hissopo se
+  chama caniço». R-jo19-29 (revisor): «hyssopum ... vocari arundinem»: estava invertido
+- **secao 10 trecho 3** — «Não as pernas seriam retiradas, mas aqueles a quem eram
+  quebradas, por isso, para que morressem, do madeiro, para que» → «Não que as pernas fossem
+  retiradas, mas que aqueles a quem eram quebradas para que morressem fossem retirados do
+  madeiro, para que». R-jo19-30 (revisor): construção
+- **secao 10 trecho 7** — «Feriu-lhe o lado, ou o machucou» → «Golpeou-lhe o lado, ou o
+  feriu». R-jo19-31 (revisor): «percussit, aut vulneravit»
+- **secao 11 trecho 17** — «que nada julgo mais amargo» → «do que a qual nada julgo mais
+  amargo». R-jo19-33 (revisor): «qua»: comparativo
+- **secao 2 trecho 5** — «Lucas recorda, cap. 22,» → «Lucas recorda, cap. 23,». R-jo19-34
+  (revisor): D5: Parma imprime «cap. 22»; a leitura é «23» (Lc 23,2)
+- **secao 4 trecho 8** — «como diz o Apóstolo, 2Cor 5)» → «como diz o Apóstolo, 1Cor 5)».
+  R-jo19-35 (revisor): D5: Parma imprime «2 Corinth. 5»; a leitura é «1» (1Cor 5,7)
+- **secao 7 trecho 9** — «o Apóstolo em Ef 4:» → «o Apóstolo em Ef 3:». R-jo19-36 (revisor):
+  D5: Parma imprime «Ephes. 4»; a leitura é «3» (Ef 3,18)
+- **secao 11 trecho 1** — «@trecho Crisóstomo | hom. 82» → «@trecho Crisóstomo | hom. 84».
+  R-jo19-37 (revisor): D5: Parma imprime «hom. 82»; a leitura é «84», a das indicações
+  vizinhas
+- **secao 11 trecho 15** — «@trecho Crisóstomo | hom. 44» → «@trecho Crisóstomo | hom. 84».
+  R-jo19-38 (revisor): D5: Parma imprime «hom. 44»; a leitura é «84», a das indicações
+  vizinhas
+- **secao 4 trecho 5** — «como o tribunal é o juízo, assim» → «como o tribunal é dos juízes,
+  assim». R-jo19-39 (revisor): D5: Parma imprime «judicium»; a leitura é «judicum», em
+  paralelo com «regum» e «doctorum»
+- **secao 6 trecho 3** — «seu monte santo: acrescentou: “Pede-me» → «seu monte santo:”
+  acrescentou: “Pede-me». R-jo19-40 (revisor): Parma fecha a citação do Sl 2 antes de
+  «subjecit» (D6 l459:1052:2517)
+- **secao 3 trecho 4** — «Mas porque Sei quanto é» → «Mas porque sei quanto é». R-jo19-41
+  (revisor): Parma imprime «scio», com minúscula (D6 l457:1451:545; jo19-G-09)
+
+### Escolhas, bloco a bloco
+
+- **secao 1 evangelho** — «et veniebant ad cum, et dicebant, Ave, rex Judaeorum» → «e vinham
+  a ele, e diziam: Salve, rei dos judeus». «cum» → «eum» (tabela D5, l455:1244:3020); o
+  Evangelho citado por Agostinho no trecho 1 traz «ad eum».
+- **secao 1 trecho 1** — «Ad hoc pertinet quod idem praeses etiam cohortem suam permisit
+  facere quae sequuntur; aut fortassis et jussit: dixit enim quid deinde fecerint milites,
+  Pilatum tamen id jussisse non dixit» → «A isto pertence que o mesmo governador permitiu
+  também à sua coorte fazer o que segue; ou talvez até o ordenou: disse, com efeito, o que
+  os soldados fizeram depois, mas não disse que Pilatos o tivesse ordenado». «fortassis» →
+  «talvez» (frase afirmativa, no indicativo do latim «jussit»; o sentido é «ou talvez tenha
+  ordenado»: perguntado em G); «cohortem» → «coorte»; «quid ... fecerint» (interrogativa
+  indireta) → «o que ... fizeram».
+- **secao 1 trecho 2** — «Quia enim Pilatus dixit eum regem Judaeorum. schaema ei
+  contumeliae de reliquo apponunt.» → «Como, com efeito, Pilatos o dissera rei dos judeus,
+  daí por diante lhe aplicam a figura da injúria.». O latim traz ponto depois de «Judaeorum»
+  e minúscula em «schaema»: vírgula na tradução, e a frase é refeita em português; «schaema»
+  (do grego) → «figura»; «de reliquo» → «daí por diante»; «Quia enim» causal → «Como».
+- **secao 1 trecho 3** — «quia, ut Origenes refert, unius sunt materiae coccus et purpura:
+  cocculae enim inciduntur, et ex his guttae sanguinis fluunt, ex quibus utriusque generis
+  tingitur vestimentum.» → «porque, como refere Orígenes, são de uma só matéria o escarlate
+  e a púrpura: cortam-se, com efeito, as bagas, e delas correm gotas de sangue, com as quais
+  se tinge o vestido de um e de outro gênero.». «unius ... materiae» → «de uma só matéria»
+  (o «só» antes do substantivo); «coccus» → «escarlate» e «cocculae» → «bagas» (pequenos
+  grãos de que se tira o corante): sem precedente em portugues/; perguntado em G.
+- **secao 1 trecho 3** — «Purpura etiam vestitur, cum de triumphis sanctorum Martyrum
+  gloriatur.» → «Veste-se também de púrpura quando se gloria dos triunfos dos santos
+  mártires.». O sujeito do verbo não vem dito (a Igreja): traduzi com «se» indeterminado e
+  perguntei em G; «Martyrum» → «mártires» (minúscula).
+- **secao 1 trecho 4** — «Non autem injunctio principis erat quod faciebant, sed ad gratiam
+  Judaicam hoc faciebant, quia neque circa initium ab illo jussi iverunt nocte» → «O que
+  faziam, porém, não era ordem do príncipe, mas faziam-no por favor aos judeus, porque nem
+  no princípio, mandados por ele, foram de noite». «principis» → «príncipe» (Pilatos; o
+  latim não diz «praeses»); «injunctio» → «ordem»; «jussi iverunt» → «mandados por ele,
+  foram».
+- **secao 1 trecho 6** — «Ut autem convicium quod a militibus factum erat in eum, videntes
+  respirent a passione, coronatum Jesum adduxit ad eos: unde sequitur Exivit iterum Pilatus
+  foras» → «Para que, porém, vendo o insulto que fora feito contra ele pelos soldados,
+  descansem da própria paixão, levou-lhes Jesus coroado: por isso se segue: Saiu de novo
+  Pilatos para fora». «videntes» (os judeus) e «respirent»; o latim traz «unde sequitur
+  Exivit» sem sinal: pus dois-pontos e perguntei em G; «convicium» → «insulto»; «respirent a
+  passione» → «descansem da paixão».
+- **secao 1 trecho 7** — «ut haec ejus ludibria inimici libentissime viderent, et ulterius
+  sanguinem non sit irent» → «para que os inimigos vissem de muito bom grado estes escárnios
+  dele, e não tivessem mais sede de sangue». «sit irent» → «sitirent» (D5, l456:2446:1825):
+  «não tivessem mais sede de sangue»; «libentissime» → «de muito bom grado».
+- **secao 2 trecho 3** — «et unigenitus est Dei Filius, et rex a Deo constitutus super Sion
+  montem sanctum ejus: et utrumque nunc demonstraret, nisi quanto erat potentior, tanto
+  mallet esse patientior.» → «ele é o Filho unigênito de Deus, e o rei constituído por Deus
+  sobre Sião, seu monte santo: e ambos os mostraria agora, se, quanto era mais poderoso,
+  tanto não preferisse ser mais paciente.». «unigenitus» → «Unigênito» (a lição do ciclo 4
+  distingue de «unicus»); «utrumque» → «ambos»; «nisi quanto ... tanto» → «se, quanto ...
+  tanto não».
+- **secao 2 trecho 4** — «Ad invicem enim ipsis disputantibus silebat, implens propheticum
+  illud (Isai. 53), quod «non aperuit os suum; in humilitate sua judicium ei sublatum est.»»
+  → «Enquanto eles disputavam entre si, com efeito, calava, cumprindo aquele dito profético
+  (Is 53), que “não abriu a sua boca; na sua humildade foi-lhe tirado o juízo.”». «(Isai.
+  53)» → «(Is 53)» (os parênteses são do próprio texto, dentro da frase); «Ad invicem ...
+  disputantibus» (ablativo absoluto) → «Enquanto eles disputavam entre si».
+- **secao 2 trecho 5** — «Hoc autem potest congruere ei quod Lucas commemorat. cap. 22. in
+  accusatione Judaeorum dictum: «Hunc invenimus subvertentem gentem nostram:» ut adjungatur:
+  Quia Filium Dei se fecit.» → «Isto, porém, pode concordar com o que Lucas recorda, cap.
+  23, dito na acusação dos judeus: “Achamos este subvertendo a nossa nação:” de modo que se
+  acrescente: Porque se fez Filho de Deus.». Pontuação estranha: «commemorat. cap. 22. in
+  accusatione» (pontos antes de minúscula) passa a vírgulas, e «Quia Filium. Dei» (ponto no
+  meio) é traduzido sem o ponto; «cap. 22» é o número do latim (a passagem é Lc 23,2);
+  «Quia» causal → «Porque»: perguntado em G; «commemorat» → «recorda». Revisor (ciclo 6):
+  «.» → «∅», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido
+  (D6).
+- **secao 2 trecho 7** — «Illi vero hoc dicentes non horruerunt; sed interficiunt eum pro
+  quibus oportuerat adorare.» → «Aqueles, porém, dizendo isto, não se horrorizaram; mas
+  matam-no por causa daquilo por que convinha adorá-lo.». «pro quibus» (plural, sem
+  antecedente claro) lido como «por causa daquilo por que»; perguntado em G; «oportuerat» →
+  «convinha».
+- **secao 3 trecho 1** — «Pilatus timore concussus, rursus inquisitionem facit. unde
+  dicitur:» → «Pilatos, abalado pelo temor, de novo faz inquirição, por isso se diz:».
+  Indicação «(hom. 85)» → «hom. 83» (D5, l457:836:945); o ponto antes de «unde» passa a
+  vírgula.
+- **secao 3 trecho 2** — «ut non frustra de illo prophetia (Isai. 53) processerit: «Sicut
+  agnus coram tondente fuit sine voce, sic non aperuit os suum:» tunc utique quando
+  interrogantibus non respondit» → «para que não em vão tivesse saído a profecia sobre ele
+  (Is 53): “Como cordeiro diante do tosquiador esteve sem voz, assim não abriu a sua boca:”
+  então, certamente, quando, interrogado, não respondeu». «processerit» (consecutiva) →
+  «tivesse saído»; «interrogantibus» → «interrogado» (a quem o interrogava).
+- **secao 3 trecho 3** — «ostendens quoniam non simpliciter et secundum aliorum
+  consequentiam hoc fit, sed mystice consummatur.» → «mostrando que isto não se faz
+  simplesmente e segundo a consequência dos outros, mas se consuma misticamente.». «quoniam»
+  após «ostendens» → «que»; «consequentiam» → «consequência».
+- **secao 3 trecho 3** — «Et nimirum si datum erat, neque hic neque illi obnoxii sunt
+  criminibus; inaniter dicis. Hoc enim datum est, idest concessum; ac si diceret, Permisit
+  hoc fieri; neque tamen propterea extra nequitiam sunt.» → «E sem dúvida, se foi dado, nem
+  este nem aqueles são réus de crimes; dizes em vão. Isto, com efeito, foi dado, isto é,
+  concedido; como se dissesse: Permitiu que isto se fizesse; nem por isso, contudo, estão
+  fora da maldade.». Objeção posta na boca de um interlocutor («dizes em vão»); «ac si
+  diceret,» (vírgula antes da fala) → «como se dissesse:»; «nimirum» → «sem dúvida».
+- **secao 3 trecho 4** — «Discamus ergo quid dixit, quod et per Apostolum docuit Rom. 13,
+  quia «non est potestas nisi a Deo:» et quia plus peccat qui potestati innocentem
+  occidendum livore tradit, quam potestas ipsa si eum timore alicujus majoris potestatis
+  occidit.» → «Aprendamos, pois, o que disse, o que também ensinou pelo Apóstolo, Rm 13, que
+  “não há poder senão de Deus:” e que peca mais quem entrega por rancor ao poder um inocente
+  para ser morto, do que o próprio poder, se o mata por temor de algum poder maior.». «quia»
+  duplo depois de «docuit» → «que ... e que»; «Apostolum» → «o Apóstolo» (Paulo); «potestas
+  Ipsa» (com «I» maiúsculo no latim) → «o próprio poder»; «occidendum» → «para ser morto»;
+  perguntado em G. Revisor (ciclo 6): «I» → «i», visto na imagem de Parma ampliada pelo
+  revisor (ciclo 6); o latim foi corrigido (D6).
+- **secao 3 trecho 4** — «Talem quippe Deus dederat illi potestatem ut esset etiam sub
+  Caesaris potestate: quapropter inquit: Non haberes adversum me potestatem ullam, idest
+  quantulamcumque habes, nisi hoc ipsum, quidquid est tibi esset datum desuper.» → «Tal
+  poder, com efeito, Deus lhe dera, que estivesse também sob o poder de César: por isso diz:
+  Não terias poder algum contra mim, isto é, por pouco que tenhas, se isto mesmo, o que quer
+  que seja, não te fosse dado do alto.». «ut esset» (consecutiva) → «que estivesse»;
+  «quapropter» → «por isso»; «quantulamcumque habes» → «o quanto quer que tenhas»; «quidquid
+  est» → «o que quer que seja»; o texto «quidquid est tibi esset datum» tem dois verbos «est
+  ... esset» seguidos: traduzi à letra e perguntei em G.
+- **secao 3 trecho 4** — «Sed quia scio quantum sit, non enim tantum est ut tibi omni modo
+  liberum sit, propterea qui tradidit me tibi, majus peccatum habet.» → «Mas porque sei
+  quanto é, não é, com efeito, tanto que te seja livre de todo modo, por isso quem me
+  entregou a ti tem pecado maior.». «Scio» com maiúscula no latim: mantive «Sei» com
+  maiúscula, como Parma imprime; o sujeito de «Scio» é o Senhor; «quantum sit»
+  (interrogativa indireta) → «quanto é». Revisor (ciclo 6): «S» → «s», visto na imagem de
+  Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6).
+- **secao 3 trecho 5** — «Dicit autem, Qui tradidit me tibi, idest Judas, vel etiam turba.
+  Cum ergo patens responsum Jesus ediderit, quod nisi ego memetipsum praeberem, et Pater
+  concederet, non haberes potestatem in me; ex hoc potius ipsum absolvere Pilatus satagebat»
+  → «Diz, porém: Quem me entregou a ti, isto é, Judas, ou também a turba. Como, pois, Jesus
+  deu resposta patente, a saber, que, se eu mesmo não me oferecesse, e o Pai não o
+  concedesse, não terias poder sobre mim; a partir disto, antes, Pilatos se esforçava por
+  absolvê-lo». «vel etiam» (meio de frase) → «ou também»; «quod» (completivo, depois de
+  «responsum») → «a saber, que»; «ediderit» → «deu».
+- **secao 4 evangelho** — «Pilatus autem, cum audisset hos sermones, adduxit foras Jesum, et
+  sedit pro tribunali in loco qui dicitur Lithostratos, hebraice autem Gabbatha.» →
+  «Pilatos, porém, ouvindo estas palavras, levou Jesus para fora, e sentou-se no tribunal,
+  no lugar que se chama Litóstrato, em hebraico, porém, Gabbata.». «sermones» → «palavras»;
+  «pro tribunali» → «no tribunal»; «Lithostratos» → «Litóstrato» e «Gabbatha» → «Gabbata»
+  (sem precedente em portugues/).
+- **secao 4 trecho 2** — «Sed unde habetis hoc demonstrare? A purpura, a diademate, a curru,
+  a militibus?» → «Mas donde tendes como demonstrar isto? Pela púrpura, pelo diadema, pelo
+  carro, pelos soldados?». Indicação «(hom. 85)» → «hom. 83» (D5, l457:2534:2198); «habetis
+  demonstrare» → «tendes como demonstrar»; «curru» → «carro».
+- **secao 4 trecho 3** — «Pilatus autem eorum legem non timuit ut occideret; sed magis
+  Filium Dei timuit, ne occideret.» → «Pilatos, porém, não temeu a lei deles de modo a
+  matar; mas temeu, antes, matar o Filho de Deus.». «non timuit ut occideret» lido como «não
+  temeu a lei de modo a matar» (a lei dos judeus não o fez recuar); perguntado em G; «magis»
+  → «antes».
+- **secao 4 trecho 5** — «Sicut enim tribunal est judicium, sic thronus vel solium regum, et
+  cathedra doctorum.» → «Pois, como o tribunal é dos juízes, assim o trono ou sólio é dos
+  reis, e a cátedra dos doutores.». Elipse do verbo no segundo membro («sic thronus ... est
+  regum»): completei «é» e perguntei em G; «vel» no meio → «ou»; «Glossa» é o autor do
+  trecho.
+- **secao 4 trecho 8** — «Quid est ergo quod Marcus dicit cap. 15: «Erat hora tertia quando
+  crucifixerunt eum,» nisi quia hora tertia crucifixus est Dominus linguis Judaeorum, hora
+  sexta manibus militum?» → «Que é, pois, o que Marcos diz no cap. 15: “Era a hora terceira
+  quando o crucificaram,” senão que na hora terceira o Senhor foi crucificado pelas línguas
+  dos judeus, na hora sexta pelas mãos dos soldados?». Citação de Mc 15,25; a vírgula dentro
+  da aspa fica; «nisi quia» → «senão que».
+- **secao 4 trecho 8** — «ex qua hora usque ad nonam sole obscurato, tenebras factas, trium
+  Evangelistarum, Matthaei, Marci et Lucae contestatur auctoritas.» → «e que a partir dessa
+  hora até a nona, escurecido o sol, se fizeram trevas, atesta a autoridade de três
+  evangelistas, Mateus, Marcos e Lucas.». «sole obscurato» (ablativo absoluto) → «escurecido
+  o sol»; «tenebras factas» (infinitiva dependente de «contestatur») → «se fizeram trevas»;
+  «Evangelistarum» → «evangelistas» (minúscula).
+- **secao 4 trecho 8** — «propterea Marcus ea hora qua Christus a militibus crucifixus est
+  praetermissa, tertiam potius horam recordatus expressit» → «por isso Marcos, omitida
+  aquela hora em que Cristo foi crucificado pelos soldados, lembrou antes a hora terceira e
+  a exprimiu». «praetermissa» (ablativo absoluto) → «omitida»; «recordatus» (depoente) →
+  «mencionando»; «potius» → «antes».
+- **secao 4 trecho 8** — «Est et alia hujus solutio quaestionis, ut non hic accipiatur hora
+  sexta diei: quia neque Joannes ait: Erat hora diei quasi sexta; sed ait: Erat parasceve
+  hora quasi sexta Parasceve autem latine praeparatio est» → «Há também outra solução desta
+  questão, a de que aqui não se tome a hora sexta do dia: porque João não diz: Era a hora do
+  dia quase sexta; mas diz: Era a parasceve, à hora quase sexta. Parasceve, porém, em latim
+  é preparação». Falta ponto entre «sexta» e «Parasceve»: pus ponto; «ut non ... accipiatur»
+  → «a de que ... não se tome»; «quia neque Joannes ait» → «porque João não diz».
+- **secao 4 trecho 8** — ««pascha enim nostrum (ut dicit Apostolus, 2 Corinth. 5) immolatus
+  est Christus:»» → «“pois a nossa Páscoa (como diz o Apóstolo, 1Cor 5) foi imolada,
+  Cristo:”». «ApoStolus» (S maiúsculo no meio) → «Apóstolo»; «2 Corinth. 5» → «2Cor 5» (o
+  número do latim; a passagem é 1Cor 5,7: perguntado em G); parênteses do texto mantidos.
+  Revisor (ciclo 6): «S» → «s», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o
+  latim foi corrigido (D6).
+- **secao 4 trecho 9** — «Solvunt autem quidam, quod ex peccato scriptoris contigerit apud
+  graecos: nam quaedam littera graeca nomine gamma cujus talis est figura γ, tertiam horam
+  importat: quaedam autem figura, quae ab eis vocatur episemon, quae talis est ϛ, sextam
+  horam importat.» → «Alguns resolvem, porém, que isto aconteceu por erro do copista entre
+  os gregos: pois certa letra grega de nome gama, cuja figura é assim γ, indica a hora
+  terceira; certa figura, porém, que por eles se chama episemon, que é assim ϛ, indica a
+  hora sexta.». «quidam» → «alguns»; «graecos» → «gregos» (minúscula); o grego (γ, ϛ) fica
+  igual; «importat» → «indica» (com «Importat» de I maiúsculo no latim). Revisor (ciclo 6):
+  «I» → «i», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido
+  (D6).
+- **secao 4 trecho 9** — «Ex negligentia ergo scriptorum, praecedens figura cedere potuit in
+  sequentem.» → «Por negligência, pois, dos copistas, a figura precedente pôde passar à
+  seguinte.». «cedere in» → «passar a»; «praecedens» → «precedente».
+- **secao 4 trecho 11** — «Quasi dicat: Ecce qualem hominem fatemini quod imperium vestrum
+  capesseret, humilis, ut nihil tale possit tentare.» → «Como se dissesse: Eis que espécie
+  de homem confessais que tomaria o vosso império: humilde, de modo que nada semelhante
+  possa tentar.». «Quasi dicat» → «Como se dissesse»; a frase tem construção apertada, e li
+  «qualem hominem» como objeto de «fatemini»; perguntado em G.
+- **secao 4 trecho 12** — «Amor etenim principatus versutum quid est, et animum sufficiens
+  perdere: propterea magis insistunt: unde sequitur: Illi autem clamabant, Tolle, tolle.» →
+  «O amor do principado, com efeito, é algo ardiloso, e capaz de perder a alma: por isso
+  insistem mais: por isso se segue: Eles, porém, clamavam: Tira-o, tira-o.». «animum ...
+  perdere» → «perder a alma»; a vírgula antes de «Tolle» passa a dois-pontos; «principatus»
+  → «principado».
+- **secao 4 trecho 14** — «Volentes scipsos submiserunt supplicio: propterea et Deus
+  tradidit eos» → «Querendo, submeteram-se a si mesmos ao suplício: por isso Deus também os
+  entregou». «scipsos» → «seipsos» (D5, l458:1799:181); «Volentes» → «Querendo».
+- **secao 4 trecho 14** — «quia enim concorditer negaverunt regnum Dei, dimisit eos in suum
+  judicium incidere: regnum enim Christi refutantes, id quod Caesaris est super seipsos
+  vocabant.» → «porque, com efeito, concordemente negaram o reino de Deus, deixou-os cair no
+  seu próprio juízo: rejeitando, com efeito, o reino de Cristo, chamavam sobre si mesmos o
+  que é de César.». «dimisit eos ... incidere» → «deixou-os cair»; «vocabant» → «chamavam»
+  (o domínio de César); «Caesaris est» → «é de César».
+- **secao 5 trecho 2** — «Potest enim hoc jam referri ad milites apparitores praesidis: nam
+  postea evidentius dicitur: Milites ergo cum crucifixissent eum» → «Isto pode, com efeito,
+  referir-se já aos soldados ajudantes do governador: pois depois se diz mais evidentemente:
+  Os soldados, pois, quando o crucificaram». «apparitores» → «ajudantes» (sem precedente em
+  portugues/); perguntado em G; citação de Jo 19,23.
+- **secao 5 trecho 4** — «Sed quodammodo, ut illic Isaac dimissus est, et mactatus est
+  aries; sic et hic divina natura manet impassibilis; sed humanitas, secundum quam aries
+  dicitur, tamquam errantis arietis Adae filius, hic mactata est.» → «Mas de certo modo,
+  como ali Isaac foi deixado ir e foi imolado o carneiro; assim também aqui a natureza
+  divina permanece impassível; mas a humanidade, segundo a qual se diz carneiro, como filho
+  do carneiro errante, Adão, aqui foi imolada.». «errantis arietis Adae filius»: li «Adae»
+  em aposição a «arietis»: «filho do carneiro errante, Adão»; perguntado em G; «mactatus» →
+  «imolado».
+- **secao 5 trecho 6** — «Videt impietas regem pro virga regni lignum sui portare supplicii:
+  videt pietas regem bajulantem lignum ad seipsum figendum, quod fixurus fuerat etiam in
+  frontibus regum: spernendum oculis impiorum, in quo erant gloriatura corda sanctorum» → «A
+  impiedade vê o rei levar, em vez da vara do reino, o lenho do seu suplício: a piedade vê o
+  rei carregando o lenho para nele ser cravado, o qual havia de fixar também nas frontes dos
+  reis: desprezível aos olhos dos ímpios, naquilo em que haviam de gloriar-se os corações
+  dos santos». «ad seipsum figendum» → «para nele ser cravado»; «fixurus fuerat» → «havia de
+  fixar»; «erant gloriatura» → «haviam de gloriar-se»; «sanctorum» → «santos».
+- **secao 5 trecho 8** — «Favorabilis interpretatio et mulcens aurem populi, nec tamen vera.
+  Extra urbem enim et foris portam loca sunt in quibus truncantur capita damnatorum, et
+  Calvariae, quasi decollatorum, sumpsere nomen.» → «Interpretação favorável e que afaga o
+  ouvido do povo, mas não verdadeira. Fora da cidade, com efeito, e fora da porta, há
+  lugares em que se cortam as cabeças dos condenados, e tomaram o nome de Calvário, como dos
+  decapitados.». Indicação «super Matth. (cap. 27)» → «sobre Mateus (cap. 27)»; «Calvariae»
+  (plural, os lugares) → «as Calvárias»; «sumpsere» → «tomaram».
+- **secao 5 trecho 8** — «Adam vero sepultum juxta Ebron et Arbeae in Jesu filii Navae
+  volumine legimus.» → «Adão, porém, lemos que foi sepultado junto a Hebron e Arbe no volume
+  de Jesus, filho de Nave.». «Ebron» → «Hebron», «Arbeae» → «Arbe», «Jesu filii Navae» →
+  «Jesus, filho de Nave» (o livro de Josué): sem precedente em portugues/; perguntado em G.
+- **secao 5 trecho 9** — «nisi soli Jesu. Ita inanes diaboli artes factae sunt.» → «senão só
+  a Jesus. Assim se tornaram vãs as artes do diabo.». «nulli ascripsit, nisi soli Jesu» → «a
+  ninguém os atribuiu senão só a Jesus» (o «só» antes do artigo).
+- **secao 5 trecho 9** — «in hoc prophetiam implentes, quoniam «cum iniquis reputatus est:»
+  Isai 53.» → «nisto cumprindo a profecia: “foi contado entre os iníquos:” Is 53.».
+  «quoniam» + citação → «de que»; «Isai 53» (sem ponto, como no latim) → «Is 53».
+- **secao 6 trecho 3** — «Sed Judaeorum tantum rex Christus est, an etiam Gentium? Immo et
+  Gentium: cum enim dixisset Psal. 2: «Ego autem sum constitutus rex ab eo super Sion montem
+  sanctum ejus:» subjecit: «Postula a me, et dabo tibi Gentes hereditatem tuam»» → «Mas
+  Cristo é rei só dos judeus, ou também das nações? Sim, também das nações: com efeito,
+  tendo dito no Sl 2: “Eu, porém, fui constituído rei por ele sobre Sião, seu monte santo:”
+  acrescentou: “Pede-me, e dar-te-ei as nações por herança”». Aspas: o latim abre duas e
+  fecha uma (a primeira não fecha antes de «subjecit»): mantive duas de abertura e uma de
+  fecho; «Gentium» → «nações»; «Psal. 2» → «Sl 2»; «tantum» → «só» (antes da palavra).
+  Revisor (ciclo 6): «∅» → «»», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o
+  latim foi corrigido (D6).
+- **secao 6 trecho 3** — «Magnum ergo volumus intelligi in hoc titulo sacramentum: quia
+  scilicet oleaster factus est particeps pinguedinis oleae, non olea particeps facta est
+  amaritudinis oleastri.» → «Queremos, pois, que se entenda neste título um grande mistério:
+  porque, a saber, a oliveira brava foi feita participante da seiva da oliveira, e não a
+  oliveira participante da amargura da oliveira brava.». «sacramentum» → «mistério»
+  (glossário); «oleaster» → «oliveira brava» e «pinguedinis» → «seiva» (sem precedente em
+  portugues/; alusão a Rm 11,17); perguntado em G.
+- **secao 6 trecho 6** — «Significat autem superscriptio triplici sermone figurata, Dominum
+  esse regem practicae, physicae, nec non theologiae.» → «Significa, porém, a inscrição
+  figurada em tríplice língua que o Senhor é rei da prática, da física e também da
+  teologia.». «triplici sermone» → «em tríplice língua» (sermo = língua no contexto);
+  «practicae, physicae» → «da prática, da física» (sem precedente em portugues/).
+- **secao 6 trecho 6** — «Demum. per hebraicas theologia praetenditur, dum Judaeis est
+  credita rerum divinarum agnitio» → «Por fim, pelas hebraicas se apresenta a teologia,
+  enquanto aos judeus foi confiado o conhecimento das coisas divinas.». O latim traz ponto
+  depois de «Demum» e não fecha o trecho com ponto: tirei o ponto do meio e fechei a frase;
+  «praetenditur» → «se apresenta»; «agnitio» → «conhecimento».
+- **secao 6 trecho 7** — «Nam haec quidem enuntiatio est, et communis sententia. Si vero
+  adjiciatur, Quoniam ipse dixit, ipsius petulantiae et extollentiae ostenderetur crimen
+  esse. Sed. Pilatus in priori stetit mente» → «Aquilo, com efeito, é uma enunciação, e
+  sentença comum. Se, porém, se acrescentasse: Ele disse, mostrar-se-ia que é crime da
+  petulância e da altivez dele. Mas Pilatos ficou no pensamento anterior». «Quoniam» que
+  abre a fala não se traduz; «Sed. Pilatus» (ponto no meio da frase) traduzido sem o ponto,
+  e perguntado em G; «extollentiae» → «altivez»; «petulantiae» → «petulância».
+- **secao 6 trecho 7** — «O ineffabilem vim divinae operationis etiam in cordibus
+  ignorantium! Nonne occulta vox quaedam Pilato intus quodam, si dici potest, clamoso
+  silentio personabat quod tanto ante in Psalmorum litteris prophetatum est: «Ne corrumpas
+  tituli inscriptionem?» Sed quid loquimini insani pontifices?» → «Ó força inefável da
+  operação divina, mesmo nos corações dos que ignoram! Acaso não ressoava a Pilatos uma voz
+  oculta, no íntimo, por um silêncio, por assim dizer, clamoroso, o que há tanto tempo foi
+  profetizado nas letras dos Salmos: “Não corrompas a inscrição do título?” Mas que dizeis,
+  insensatos pontífices?». O trecho de Crisóstomo traz aqui um texto de Agostinho (tratado
+  117), sem mudança de indicação: traduzi e perguntei em G se é bloco mal cortado;
+  «Psalmorum litteris» → «nas letras dos Salmos» (Sl 56 etc., sem número no latim); «quodam
+  ... silentio» → «por um ... silêncio».
+- **secao 7 trecho 1** — «Judicante Pilato; milites qui ei parebant crucifixerunt Jesum:
+  unde dicitur: Milites ergo, cum crucifixissent eum, acceperunt vestimenta ejus: et tamen
+  si voluntates, si clamores eorum cogitemus, Judaei magis crucifixerunt Sed de partitione
+  sortitioneque vestimentorum ejus» → «Julgando Pilatos; os soldados que lhe obedeciam
+  crucificaram Jesus: por isso se diz: Os soldados, pois, quando o crucificaram, tomaram as
+  suas vestes: e contudo, se considerarmos as vontades e os clamores deles, foram antes os
+  judeus que o crucificaram. Mas sobre a partilha e o sorteio das suas vestes». O ponto e
+  vírgula depois de «Pilato» fica; falta o ponto entre «crucifixerunt» e «Sed»: pus ponto;
+  «Judicante Pilato» (ablativo absoluto) → «Julgando Pilatos».
+- **secao 7 trecho 1** — «ceteri Evangelistae brevius et clause; iste vero apertissime
+  locutus est» → «os outros evangelistas falaram mais brevemente e de modo encoberto; este,
+  porém, falou muito abertamente». «clause» → «de modo encoberto» (advérbio de «clausus»;
+  sem precedente em portugues/); «apertissime» → «muito abertamente».
+- **secao 7 trecho 3** — «Alii vero dicunt, quod apud Palaestinam telas contexunt, non velut
+  apud nos texuntur, existente superius stamine, inferius vero texentibus; ut sic non versus
+  partem supremam textura protendat, sed e contra.» → «Outros, porém, dizem que na Palestina
+  tecem as telas, não como se tecem entre nós, estando em cima a urdidura, e embaixo os que
+  tecem; de modo que assim a tessitura não se estenda para a parte de cima, mas ao
+  contrário.». «existente superius stamine» (ablativo absoluto) → «estando em cima a
+  urdidura»; «e contra» → «ao contrário»; «protendat» → «se estenda».
+- **secao 7 trecho 6** — «Matthaeus dicendo, cap. 27: «Diviserunt vestimenta ejus, sortem
+  mittentes,» totam divisionem vestimentorum voluit intelligi» → «Mateus, dizendo, cap. 27:
+  “Repartiram as suas vestes, lançando sorte,” quis que toda a divisão das vestes se
+  entendesse». O ponto depois da aspa de fecho («,». totam») passou a vírgula: só de
+  pontuação; perguntado em G; «diviserunt» → «repartiram». Revisor (ciclo 6): «.» → «∅»,
+  visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6).
+- **secao 7 trecho 6** — «Marcus autem solus videtur intulisse aliquam quaestionem: dicendo
+  enim cap. 15: «Mittentes sortem super eis, quis quid tolleret» tamquam super omnibus
+  vestimentis, non super sola tunica sors missa sit, locutus videatur.» → «Marcos, porém,
+  parece ter introduzido sozinho alguma questão: dizendo, com efeito, cap. 15: “Lançando
+  sorte sobre elas, quem levaria o quê” parece ter falado como se a sorte tivesse sido
+  lançada sobre todas as vestes, não só sobre a túnica.». O latim traz «videtur ...
+  videatur» e a frase é apertada: li «tamquam ... sors missa sit» como o que Marcos parece
+  dizer; perguntado em G; «solus» → «sozinho»; «non super sola tunica» → «não só sobre a
+  túnica».
+- **secao 7 trecho 6** — «Si autem caritas et supereminentiorem habet viam, et supereminet
+  scientiae, et super omnia praecepta est, secundum illud Coloss. 3: «Super omnia autem haec
+  caritatem habete:» merito vestis, qua significatur, desuper contexta perhibetur.» → «Se,
+  porém, a caridade tem também caminho mais excelente, e sobreexcede a ciência, e está acima
+  de todos os preceitos, segundo aquilo de Cl 3: “Sobre todas estas coisas tende a
+  caridade:” com razão a veste, pela qual é significada, diz-se tecida de cima.». O ponto
+  depois da aspa de fecho («habete:». merito») passou a vírgula; «Coloss.» → «Cl»;
+  «supereminentiorem habet viam» → «tem caminho mais excelente» (alusão a 1Cor 12,31);
+  «perhibetur» → «diz-se». Revisor (ciclo 6): «.» → «∅», visto na imagem de Parma ampliada
+  pelo revisor (ciclo 6); o latim foi corrigido (D6).
+- **secao 7 trecho 9** — «Et tamen ea significari recte intelligitur quod ait Apostolus
+  Ephes. 4: «Quae sit latitudo, longitudo, altitudo, et profundum.»» → «E contudo entende-se
+  retamente que ela significa o que diz o Apóstolo em Ef 3: “Qual seja a largura, o
+  comprimento, a altura e a profundidade.”». «ea significari ... quod ait» → «ela significa
+  o que diz»; «Ephes. 4» é o número do latim (a passagem é Ef 3,18: perguntado em G);
+  «Apostolus» → «o Apóstolo».
+- **secao 7 trecho 9** — «profunda est in ea parte quae in terra figitur; ibi quippe occulta
+  est, sed cuncta ejus apparentia inde consurgunt, sicut bona nostra de profunditate gratiae
+  Dei, quae comprehendi non potest, universa procedunt.» → «profunda é na parte que se fixa
+  na terra; ali, com efeito, está oculta, mas todas as coisas que dela aparecem daí surgem,
+  como os nossos bens da profundidade da graça de Deus, que não pode ser compreendida, todos
+  procedem.». «cuncta ejus apparentia» → «todas as coisas que dela aparecem»; a comparação
+  «sicut ... procedunt» mantida com o verbo no fim.
+- **secao 7 trecho 9** — «Sed etsi crux Christi hoc solum significet quod ait Apostolus
+  Galat. 5: «Qui Christi sunt, carnem suam crucifixerunt cum passionibus et
+  concupiscentiis:» quam magnum bonum est!» → «Mas ainda que a cruz de Cristo signifique só
+  isto, o que diz o Apóstolo em Gl 5: “Os que são de Cristo crucificaram a sua carne com as
+  paixões e concupiscências:” quão grande bem é!». «hoc solum» → «só isto»; «Galat.» → «Gl»;
+  «concupiscentiis» → «concupiscências».
+- **secao 7 trecho 9** — «Quod signum nisi adhibeatur sive frontibus credentium, sive ipsi
+  aquae ex qua regenerantur, sive oleo, quo chrismate unguntur, sive sacrificio quo aluntur;
+  nihil eorum vitae proficitur.» → «Sinal que, se não for aplicado ou às frontes dos
+  crentes, ou à própria água de que são regenerados, ou ao óleo com que são ungidos com o
+  crisma, ou ao sacrifício com que são alimentados; nada disso aproveita à vida.». «nisi
+  adhibeatur sive ... sive» → «se não for aplicado ou ... ou»; «oleo, quo chrismate
+  unguntur» → «ao óleo com que são ungidos com o crisma»; «nihil eorum vitae proficitur» →
+  «nada disso aproveita à vida».
+- **secao 8 evangelho** — «Deinde dicit discipulo: Ecce mater tua. Et ex illa hora accepit
+  eam discipulus in suam.» → «Depois diz ao discípulo: Eis a tua mãe. E desde aquela hora o
+  discípulo a recebeu na sua.». «in suam» (sem substantivo no latim; Beda explica no último
+  trecho) → «na sua»; «Deinde» → «Depois».
+- **secao 8 trecho 2** — «Maria mater Domini ante crucem stabat filii. Nullus me hoc docuit
+  nisi sanctus Joannes Evangelista.» → «Maria, mãe do Senhor, estava diante da cruz do
+  filho. Ninguém me ensinou isto senão são João evangelista.». Indicação «in epistolis» (sem
+  parênteses no latim) → «nas cartas» (não está na tabela; perguntado em G); «Evangelista» →
+  «evangelista» (minúscula).
+- **secao 8 trecho 2** — «Pluris putavit quod victor suppliciorum, pietatis officia matri
+  exhibebat, quam quod regnum coeleste donabatur vitae aeternae.» → «Teve em maior conta o
+  fato de, vencedor dos suplícios, prestar à mãe os ofícios da piedade, do que o fato de se
+  dar o reino celeste da vida eterna.». «Pluris putavit» (genitivo de valor) → «Teve em
+  maior conta»; o sujeito subentendido é Cristo; «victor suppliciorum» → «vencedor dos
+  suplícios».
+- **secao 8 trecho 2** — «Ecce, inquit, filius tuus: ecce mater tua. Testabatur de cruce
+  Christus, et inter matrem atque discipulum dividebat pietatis officia.» → «Eis, diz ele, o
+  teu filho: eis a tua mãe. Cristo testava da cruz, e dividia entre a mãe e o discípulo os
+  ofícios da piedade.». «Testabatur» → «testava» (fazia testamento; o parágrafo seguinte
+  fala de «testamentum»); «inquit» → «diz ele».
+- **secao 8 trecho 2** — ««Lingua mea calamus scribae velociter scribentis:» Psal. 44.» →
+  «“A minha língua é a pena do escriba que escreve velozmente:” Sl 44.». «calamus» → «pena»;
+  «scribae» → «do escriba»; a citação (Sl 44,2) fica com o verbo «é» completado (o latim não
+  o traz).
+- **secao 8 trecho 2** — «Sed nec Maria minor quam matrem Christi decebat, fugientibus
+  Apostolis, ante crucem stabat, et piis spectabat oculis filii vulnera, quia spectabat non
+  in pignoris mortem, sed in mundi salutem» → «Mas Maria também não foi menor do que
+  convinha à mãe de Cristo: fugindo os apóstolos, estava diante da cruz, e olhava com olhos
+  piedosos as feridas do filho, porque olhava não a morte do penhor, mas a salvação do
+  mundo». «fugientibus Apostolis» (ablativo absoluto) → «fugindo os apóstolos» (minúscula);
+  «pignoris» → «do penhor» (o filho); «in ... mortem» → «a morte».
+- **secao 8 trecho 2** — «aut fortasse quia cognoverat per filii mortem mundi redemptionem,
+  aula regalis etiam suam morte putabat se aliquid publico addituram muneri» → «ou talvez
+  porque tivesse conhecido pela morte do filho a redenção do mundo, a corte régia julgava
+  que também com a sua morte acrescentaria algo ao dom público». «suam morte» → «sua morte»
+  (D5, l461:901:225); «aut fortasse ... cognoverat» → «ou talvez ... tivesse conhecido»
+  (subjuntivo); «aula regalis» (sem sentido claro como sujeito) traduzido à letra e
+  perguntado em G.
+- **secao 8 trecho 2** — «unde et dicit Psal. 87: «Factus sum homo sine adjutorio inter
+  mortuos liber.» Suscepit quidem affectum parentis, sed non quaesivit alterius auxilium.» →
+  «por isso também diz no Sl 87: “Fui feito homem sem ajuda, livre entre os mortos.”
+  Recebeu, sim, o afeto da mãe, mas não buscou o auxílio de outro.». «Psal. 87» → «Sl 87»;
+  «Suscepit quidem» → «Recebeu, sim».
+- **secao 8 trecho 3** — «Maria ista, quae in Marco et Matthaeo, Jacobi et Joseph mater
+  dicitur, fuit uxor Alphaei, et soror Mariae matris Domini, quam Mariam Cleophae nunc
+  Joannes cognominat» → «Esta Maria, que em Marcos e Mateus é dita mãe de Tiago e de José,
+  foi esposa de Alfeu, e irmã de Maria, mãe do Senhor, a quem João agora chama Maria de
+  Cléofas». Indicação «contra Helvidium (post medium)» → «contra Helvídio (depois do meio)»
+  (não está na tabela); «Jacobi» → «Tiago»; «Alphaei» → «Alfeu»; «cognominat» → «chama».
+- **secao 8 trecho 5** — «Nisi autem Matthaeus et Lucas Mariam Magdalene nominassent.
+  potuissemus dicere alias a longe, alia juxta crucem fuisse» → «Se, porém, Mateus e Lucas
+  não tivessem nomeado Maria Madalena, poderíamos dizer que umas estavam de longe, outras
+  junto à cruz». «alia» → «alias» (D5, l461:476:1740): «umas ... outras»; o ponto antes de
+  minúscula («nominassent. potuissemus») passa a vírgula; «Mariam Magdalene» → «Maria
+  Madalena».
+- **secao 8 trecho 5** — «Quid autem interest ad veritatem quod quasdam mulieres pariter
+  omnes, quasdam singuli nominaverunt?» → «Que importa, porém, à verdade que algumas
+  mulheres todos as tenham nomeado igualmente, e outras cada um as tenha nomeado
+  separadamente?». «quasdam ... pariter omnes, quasdam singuli» → «algumas ... todos ...
+  igualmente, e outras cada um ... separadamente»; «interest ad veritatem» → «importa à
+  verdade».
+- **secao 8 trecho 7** — «Dilectionis inditio Evangelista suam demonstrat personam: non quod
+  exceptis ceteris solus, sed prae ceteris familiarius propter privilegium castitatis a
+  Domino amabatur, quoniam virgo ab eo vocatus, virgo permansit in aevum.» → «O evangelista
+  mostra a sua pessoa pelo indício da dileção: não que, excluídos os outros, fosse amado só
+  ele, mas mais familiarmente do que os outros, pelo privilégio da castidade, era amado pelo
+  Senhor, porque, chamado por ele sendo virgem, permaneceu virgem para sempre.». «non quod
+  ... solus, sed ... amabatur» → «não que ... fosse amado só ele, mas ... era amado»;
+  «quoniam virgo ab eo vocatus» → «porque, chamado por ele sendo virgem»; «in aevum» → «para
+  sempre».
+- **secao 8 trecho 8** — «Papae! quanto discipulum honoravit honore! Sed ipse seipsum
+  occultat, moderate sapiens: si enim vellet gloriari, et causam utique adjecisset propter
+  quam amabatur: etenim conveniens est magnam quamdam et mirabilem esse causam.» → «Oh! com
+  que honra honrou o discípulo! Mas ele mesmo se oculta, sabiamente moderado: se, com
+  efeito, quisesse gloriar-se, teria certamente acrescentado também a causa por que era
+  amado: convém, com efeito, que seja alguma causa grande e admirável.». «Papae!»
+  (interjeição) → «Oh!» (a palavra latina daria aviso e não tem precedente); «moderate
+  sapiens» → «sabiamente moderado»; «vellet ... adjecisset» → «quisesse ... teria
+  acrescentado».
+- **secao 8 trecho 8** — «Quia vero conveniens erat matrem existentem dolore oppressam
+  procurationem quaerere, quia ipse aberat; discipulo qui diligebatur tradidit diligentiam
+  habituro: unde sequitur: Deinde dicit discipulo: Ecce mater tua.» → «Como, porém, convinha
+  que a mãe, oprimida pela dor, buscasse cuidado, porque ele estava ausente; entregou-a ao
+  discípulo que era amado, que haveria de ter diligência: por isso se segue: Depois diz ao
+  discípulo: Eis a tua mãe.». «procurationem quaerere» → «buscasse cuidado»; «aberat» →
+  «estava ausente»; «habituro» → «que haveria de ter»; «unde sequitur:» → «por isso se
+  segue:».
+- **secao 8 trecho 9** — «Tunc enim divina facturus, non divinitatis, sed humanitatis vel
+  infirmitatis matrem velut incognitam repellebat; nunc autem humana jam patiens, ex qua
+  factus fuerat homo, affectu commendabat humano.» → «Então, com efeito, prestes a fazer
+  coisas divinas, repelia como desconhecida a mãe, não da divindade, mas da humanidade ou da
+  fraqueza; agora, porém, já padecendo coisas humanas, recomendava com afeto humano aquela
+  de quem fora feito homem.». «non divinitatis, sed humanitatis» (genitivos de «matrem») →
+  «a mãe, não da divindade, mas da humanidade»; «ex qua» → «de que»; «velut incognitam» →
+  «como desconhecida».
+- **secao 8 trecho 11** — «Quia ergo matri, quam relinquebat, alterum pro se filium
+  quodammodo providebat, cur hoc fecerit ostendit in hoc quod subditur: Et ex illa hora
+  accepit eam discipulus in sua. Sed in quae sua Joannes matrem Domini accepit?» → «Porque,
+  pois, à mãe, que deixava, providenciava de algum modo outro filho em seu lugar, mostra por
+  que o fez naquilo que se acrescenta: E desde aquela hora o discípulo a recebeu nas suas.
+  Mas em quais coisas suas João recebeu a mãe do Senhor?». «in sua» (neutro plural) → «nas
+  suas»; «in quae sua» → «em quais coisas suas»; «cur ... fecerit» → «por que o fez»;
+  «alterum pro se filium» → «outro filho em seu lugar».
+- **secao 8 trecho 11** — «Suscepit ergo eam in sua, non praedia, quae nulla propria
+  possidebat, sed officia, quae propria dispensatione exequenda curabat.» → «Recebeu-a,
+  pois, nas suas coisas, não nas propriedades, que nenhuma possuía como própria, mas nos
+  ofícios, que cuidava de exercer por dispensação própria.». «praedia» → «propriedades»;
+  «exequenda» → «de exercer»; «in sua ... non praedia, ... sed officia» → «nas suas coisas,
+  não nas propriedades, ... mas nos ofícios».
+- **secao 8 trecho 12** — «Alia littera habet: Accepit eam discipulus in suam, quidam volunt
+  in suam matrem; sed congruentius subauditur in suam curam.» → «Outra redação tem: O
+  discípulo a recebeu na sua, alguns querem que seja na sua mãe; mas mais convenientemente
+  se subentende no seu cuidado.». «Alia littera» → «Outra redação»; «quidam volunt» →
+  «alguns querem»; «subauditur» → «se subentende».
+- **secao 9 evangelho** — «Vas autem erat positum aceto plenum.» → «Estava, porém, ali posto
+  um vaso cheio de vinagre.». «Vas ... positum» (neutro, o vaso) → «um vaso ... posto»; o
+  «ali» não está no latim: acrescentei só para a ordem portuguesa, e perguntei em G.
+- **secao 9 trecho 1** — «idest quod Scriptura praedixerat Psal. 68: «Et in siti mea
+  potaverunt me aceto:» dixit: Sitio, tamquam diceret: date quod estis.» → «isto é, o que a
+  Escritura predissera no Sl 68: “E na minha sede me deram a beber vinagre:” disse: Tenho
+  sede, como se dissesse: dai o que sois.». «idest» → «isto é»; «tamquam diceret» → «como se
+  dissesse»; «Psal. 68» → «Sl 68»; «date» (imperativo plural) → «dai».
+- **secao 9 trecho 1** — «Vas ergo positum erat aceto plenum: tamquam enim de pleno vase, de
+  iniquitate mundi hujus impletum cor habentes, velut spongia, cavernosis quodammodo, atque
+  tortuosis latibulis fraudulentum» → «O vaso, pois, estava posto cheio de vinagre: como,
+  com efeito, de um vaso cheio, tendo o coração cheio da iniquidade deste mundo, como
+  esponja, fraudulento em certo modo por esconderijos cavernosos e tortuosos». Frase
+  obscura: «habentes» (os judeus) liga-se a «cor impletum»; «fraudulentum» (neutro, o vaso)
+  concorda com «vas»; li «fraudulento» como o vaso e traduzi à letra, perguntado em G;
+  «velut spongia» → «como esponja».
+- **secao 9 trecho 3** — «Hyssopum autem, cui circumposuerunt spongiam aceto plenum, quoniam
+  herba est humilis et pectus purgat, Christi humilitatem congruenter accipimus; quam
+  circumdederunt, et se circumvenisse putaverunt» → «O hissopo, porém, em torno do qual
+  puseram a esponja cheia de vinagre, porque é erva humilde e purga o peito, entendemo-lo
+  convenientemente como a humildade de Cristo; a qual cercaram, e julgaram tê-lo enganado».
+  «cui circumposuerunt» → «em torno do qual puseram»; «quam circumdederunt, et se
+  circumvenisse putaverunt»: «circumvenire» (cercar ou enganar) com objeto subentendido;
+  traduzi «julgaram também tê-la cercado» e perguntei em G; «quoniam» causal → «porque».
+- **secao 9 trecho 4** — «Quidam vero hyssopum dicunt vocari arundinem: nam frondes habet
+  arundini consimiles.» → «Alguns, porém, dizem que o hissopo se chama caniço: pois tem
+  folhas muito semelhantes ao caniço.». «hyssopum ... vocari arundinem» (dois acusativos: o
+  hissopo é chamado caniço): li «o caniço se chama hissopo»; alternativa em G: «o hissopo se
+  chama caniço»; «consimiles» → «muito semelhantes».
+- **secao 9 trecho 6** — «Hic quaeri potest quomodo hic dicitur: Cum accepisset acetum, cum
+  alius Evangelista dicat (Matth. 27): «Noluit bibere.»» → «Aqui pode-se perguntar como aqui
+  se diz: Tendo recebido o vinagre, quando outro evangelista diz (Mt 27): “Não quis
+  beber.”». «cum» concessivo-temporal → «quando»; «Matth. 27» → «Mt 27»; parênteses e aspas
+  espelham o latim.
+- **secao 9 trecho 8** — «Spiritus autem hic pro anima ponitur: si enim aliud spiritum quam
+  animam Evangelista diceret, exeunte spiritu anima remansisset.» → «O espírito, porém, aqui
+  se põe pela alma: se, com efeito, o evangelista dissesse uma coisa o espírito e outra a
+  alma, saindo o espírito a alma teria permanecido.». Indicação «11 Moral. (cap. 3)» → «11
+  dos Morais (cap. 3)» (precedente em portugues/); «aliud spiritum quam animam» → «uma coisa
+  o espírito e outra a alma».
+- **secao 10 trecho 3** — «Non crura tollerentur, sed hi quibus ideo frangebantur ut
+  morerentur, ex ligno, ne pendentes in crucibus magnum diem festum sui diurni cruciatus
+  horrore foedarent.» → «Não que as pernas fossem retiradas, mas que aqueles a quem eram
+  quebradas para que morressem fossem retirados do madeiro, para que, pendentes nas cruzes,
+  não manchassem o grande dia de festa com o horror do seu suplício diurno.». Frase elíptica
+  (sem verbo depois de «sed hi»): o verbo «tollerentur» se subentende; traduzi sem completar
+  e perguntei em G; «ex ligno» → «do madeiro»; «sui» (dos pendentes) → «do seu».
+- **secao 10 trecho 4** — «Sic enim jubebatur in lege, non occidere solem in hominis
+  supplicio: vel quia noluerunt in die festo tortores aut homicidae censeri.» → «Assim, com
+  efeito, ordenava-se na lei que o sol não se pusesse sobre o suplício de um homem: ou
+  porque não quiseram ser tidos por algozes ou homicidas em dia de festa.». «occidere solem»
+  (infinitiva, «occidere» = pôr-se) → «que o sol não se pusesse»; «vel quia» → «ou porque».
+- **secao 10 trecho 5** — «unus sed militum lancea latus ejus aperuit.» → «mas um dos
+  soldados, com a lança, lhe abriu o lado.». O latim traz «unus sed militum lancea», com
+  «lancea» que o Evangelho não traz: mantive «com a lança»; perguntado em G.
+- **secao 10 trecho 6** — «Ut Judaeis complaceant, lanceant Christum, circa corpus exanime
+  contumelias inferentes; sed contumelia in signum prodiit» → «Para agradarem aos judeus,
+  lanceiam Cristo, infligindo ultrajes ao corpo exânime; mas o ultraje redundou em sinal».
+  «lanceant» → «lanceiam» (verbo sem precedente em portugues/); «in signum prodiit» →
+  «redundou em sinal».
+- **secao 10 trecho 7** — «O mors, unde mortui reviviscunt! Quid isto sanguine mundius, quid
+  isto vulnere salubrius?» → «Ó morte, de onde os mortos revivem! Que mais puro que este
+  sangue, que mais salutar que esta ferida?». O latim traz «!.» (ponto depois do ponto de
+  exclamação) e «Isto» com maiúscula: tirei o ponto e pus minúscula; perguntado em G.
+  Revisor (ciclo 6): «.» → «∅»; «I» → «i», visto na imagem de Parma ampliada pelo revisor
+  (ciclo 6); o latim foi corrigido (D6).
+- **secao 10 trecho 9** — «Erubescant igitur qui vinum in sacris non limphant mysteriis:
+  videntur enim non credere quod aqua de latere fluxerit.» → «Envergonhem-se, pois, os que
+  nos sagrados mistérios não misturam água ao vinho: parecem, com efeito, não crer que a
+  água fluiu do lado.». «limphant» (por «lymphant») → «misturam água ao»; perguntado em G;
+  «mysteriis» → «mistérios».
+- **secao 10 trecho 10** — «quod convenienter subjungit, convicium Christi enarrans, non
+  magnum aliquod et admirabile signum, ut sic suspectus sermo redderetur» → «o que
+  convenientemente acrescenta, narrando o ultraje de Cristo, e não algum sinal grande e
+  admirável, para que assim o discurso não se tornasse suspeito». «convicium» → «ultraje»;
+  «non magnum aliquod ... signum» → «e não algum sinal grande»; «sermo» → «discurso» (fora
+  do Evangelho).
+- **secao 10 trecho 10** — «et futura personans mysteria, et eum qui latebat in eis
+  inspiciens thesaurum.» → «e fazendo ressoar os mistérios futuros, e olhando para aquele
+  tesouro que neles se ocultava.». «Inspiciens» (maiúscula no meio da frase) e «eum ...
+  thesaurum» (dois acusativos): li «olhando para aquele tesouro que neles se ocultava»;
+  perguntado em G. Revisor (ciclo 6): «I» → «i», visto na imagem de Parma ampliada pelo
+  revisor (ciclo 6); o latim foi corrigido (D6).
+- **secao 10 trecho 11** — «quod praeceptum est eis qui celebrare pascha jussi sunt ovis
+  immolatione in veteri lege, quae dominicae passionis umbra praecesserant.» → «o que foi
+  ordenado aos que foram mandados celebrar a Páscoa pela imolação da ovelha na lei antiga,
+  que haviam precedido como sombra da paixão do Senhor.». «pascha» → «Páscoa»; «ovis»
+  (genitivo) → «da ovelha»; «quae ... praecesserant» (neutro plural, antecedente incerto) →
+  «que haviam precedido»; perguntado em G.
+- **secao 10 trecho 11** — «ubi promissus est Christus in ea qua crucifixus est carne
+  futurus.» → «onde foi prometido Cristo, que haveria de estar na carne em que foi
+  crucificado.». «futurus» (particípio futuro) → «que haveria de estar»; «in ea qua ...
+  carne» → «na carne em que».
+- **secao 11 trecho 1** — «Aestimans Joseph extinctum esse Judaeorum furorem Christo
+  crucifixo, cum fiducia accessit, ut deponendum funus procuraret» → «Julgando José estar
+  extinto o furor dos judeus, depois de crucificado Cristo, aproximou-se com confiança, para
+  providenciar que o cadáver fosse descido». «Aestimans ... extinctum esse» → «Julgando ...
+  estar extinto»; «deponendum funus» (gerundivo) → «que o cadáver fosse descido»; indicação
+  «(hom. 82)»: número que destoa (perguntado em G).
+- **secao 11 trecho 3** — «Et sepelit de reliquo, non ut condemnatum, sed ut magnum quemdam
+  et mirabilem» → «E sepulta, daí em diante, não como condenado, mas como alguém grande e
+  admirável». «de reliquo» → «daí em diante»; «sepelit» (presente) mantido.
+- **secao 11 trecho 4** — «In extremo enim illo officio funeri exhibendo, minus curavit de
+  Judaeis, quamvis soleret in Domino audiendo eorum inimicitias devitare.» → «Naquele último
+  ofício, com efeito, a prestar-se ao funeral, preocupou-se menos com os judeus, embora
+  costumasse, ao ouvir o Senhor, evitar as inimizades deles.». Indicação «de cons. Evang.»
+  (sem parênteses no latim) → «Harmonia dos evangelistas»; «funeri exhibendo» (gerundivo) →
+  «a prestar-se ao funeral»; «in Domino audiendo» → «ao ouvir o Senhor».
+- **secao 11 trecho 6** — «Ferunt autem pigmenta, quae maxime corpus apta sunt quamplurimum
+  conservare, et non permittere cito subjici corruptioni: adhuc enim ut de nudo homine
+  disponebant, sed tamen multam dilectionem demonstrabant.» → «Trazem, porém, aromas, que
+  são aptos para conservar o corpo o mais possível, e não permitir que logo se submeta à
+  corrupção: ainda, com efeito, dispunham como a respeito de um homem nu, mas contudo
+  demonstravam muita dileção.». «pigmenta» → «aromas»; «de nudo homine» → «a respeito de um
+  homem nu» (precedente de «nudum hominem»); «apta sunt ... conservare» → «são aptos para
+  conservar».
+- **secao 11 trecho 9** — «Neque autem hic Joannes aliis repugnat» → «João, porém, aqui não
+  contradiz os outros». Indicação «lib. 3, cap. 25» → «liv. 3, cap. 23» (D5, l463:661:2984;
+  Vivès «xxiii»); «repugnat» → «contradiz».
+- **secao 11 trecho 9** — «ut verum narret Joannes, quod non uno linteo, sed linteis
+  involutus sit» → «de modo que João narre a verdade, que foi envolvido não num só pano, mas
+  em panos de linho». «ut ... narret» → «de modo que ... narre»; «uno linteo» → «num só
+  pano»; «sudarium» → «sudário»; «sindon» → «lençol» (precedente); «institas» → «faixas».
+- **secao 11 trecho 11** — «Quia vero brevitate temporis urgebantur: nona enim hora mortuo
+  Christo, deinde accedentibus ad Pilatum et deponentibus Christi corpus, vespera imminebat»
+  → «Como, porém, eram urgidos pela brevidade do tempo: tendo morrido Cristo, com efeito, à
+  hora nona, e depois, quando se aproximavam de Pilatos e baixavam o corpo de Cristo, a
+  tarde se aproximava». Frase com «Quia vero» sem oração principal imediata (o principal é
+  «ideo ponunt»); traduzi à letra; indicação «(hom. 84)»: o número destoa de «hom. 82» e
+  «hom. 44» (G).
+- **secao 11 trecho 13** — «Per hoc etiam quod novum fuit sepulcrum, mystice datur intelligi
+  quod per Christi sepulturam omnes innovamur, morte et corruptione destructa.» → «Por isso
+  também, porque o sepulcro foi novo, dá-se a entender misticamente que pela sepultura de
+  Cristo todos somos renovados, destruídas a morte e a corrupção.». «Per hoc ... quod» →
+  «Por isso ... porque»; «datur intelligi» → «dá-se a entender»; ablativo absoluto →
+  «destruídas a morte e a corrupção».
+- **secao 11 trecho 14** — «quam coenam puram Judaei latine usitatius apud nos vocant» →
+  «que os judeus em latim, mais usualmente entre nós, chamam ceia pura». «Judaei» como
+  sujeito de «vocant» é estranho (o sentido pede «Latini»); traduzi à letra e perguntei em
+  G; indicação «(ut supra)» → «como acima».
+- **secao 11 trecho 15** — «et ut falsus ostenderetur is qui de furto sermo.» → «e para que
+  se mostrasse falso aquele discurso sobre o furto.». «is qui de furto sermo» sem verbo e
+  com «is qui» inesperado: traduzi «aquele discurso sobre o furto»; perguntado em G;
+  indicação «(hom. 44)» → «hom. 44»; «sermo» → «discurso».
+- **secao 11 trecho 16** — «Mystice autem Joseph interpretatur aptus pro acceptione boni
+  operis ad quod monemur» → «Misticamente, porém, José se interpreta apto, pela aceitação da
+  boa obra à qual somos exortados». «interpretatur aptus» sem aspas: traduzi «apto» sem
+  aspas; «pro acceptione» obscuro: perguntado em G.
+- **secao 11 trecho 17** — «considerando vocem illam Matth. 25: «Ite maledicti in ignem
+  aeternum,» qua nihil amarius aestimo.» → «considerando aquela voz de Mt 25: “Ide,
+  malditos, ao fogo eterno,” do que a qual nada julgo mais amargo.». «Matth. 25» → «Mt 25»;
+  «Ite» → «Ide»; «qua nihil amarius aestimo» → «que nada julgo mais amargo»; a voz do
+  Teofilato está na primeira pessoa.
+- **secao 11 trecho 17** — «Esto ergo Joseph, et tege Christi nuditatem non semel, sed
+  jugiter in tuo tumulo spirituali considerando reconde, cooperi, et misce myrrham et aloem
+  amaricantia» → «Sê, pois, José, e cobre a nudez de Cristo, não uma vez, mas continuamente:
+  no teu túmulo espiritual, considerando, esconde-o, cobre-o, e mistura mirra e aloés
+  amargos». Apóstrofe a um só ouvinte: «Esto» → «Sê», «tege» → «cobre»; a pontuação do latim
+  não separa «jugiter» de «in tuo tumulo»: li «reconde» com «in tuo tumulo»; perguntado em
+  G; «amaricantia» → «amargos».
+
+### Avisos examinados
+
+- **secao 4 trecho 8: frases** — O trecho de Agostinho (tratado 117) tem três períodos
+  longos no latim, com duas perguntas e várias orações ligadas por «ut», «quia» e
+  dois-pontos; a tradução os divide em cinco frases: a pergunta («Que é, pois, o que Marcos
+  diz ... soldados?»), o período final de «Para que entendamos ...», «Mas porque os judeus
+  ...», «Há também outra solução ...» e «Parasceve, porém, em latim é preparação ...». O
+  sentido e a ordem do latim não mudaram, e nada foi acrescentado.
+- **secao 2 trecho 5: algarismos** — O latim traz «cap. 22» e a tradução «cap. 23»: é o erro
+  D5 l457:883:264 (Lc 23,2); a diferença é a leitura registrada, não omissão.
+- **secao 4 trecho 8: algarismos** — O latim traz «2 Corinth. 5» e a tradução «1Cor 5»: é o
+  erro D5 l458:479:1425 (1Cor 5,7); a diferença é a leitura registrada, não omissão.
+- **secao 7 trecho 9: algarismos** — O latim traz «Ephes. 4» e a tradução «Ef 3»: é o erro
+  D5 l460:1755:536 (Ef 3,18); a diferença é a leitura registrada, não omissão.
+
+## jo20 — Capítulo 20 (Jo 20,1-31), ciclo 6 (Parma p. 452–458)
+
+Tarefa 2-03, ciclo 6: capítulo traduzido pelo tradutor da oficina em 30/12/2026 (diário de
+trabalho em `oficina/diario-do-tradutor.md`, seção jo20; commits 005c503 (parcial) e 0804395
+(entrega)) e revisto pelo revisor em 30/12/2026, com as correções `R-jo20-01` a `R-jo20-23`
+(`oficina/revisao.md`). Conferência em `revisao-traducao/jo20.json` (107 blocos, 0 erros; 0
+avisos examinados; 63 dúvidas, 9 erros de Parma).
+
+Maria Madalena vai ao monumento no primeiro dia da semana; Pedro e o outro discípulo correm,
+e veem os panos e o sudário (20,1-10); Maria chora junto ao monumento, vê os dois anjos e
+Jesus, que ela toma pelo hortelão: «Maria!», «Rabôni», «Não me toques» (20,11-18); Jesus no
+meio dos discípulos, com as portas fechadas: «Paz a vós», o sopro e «Recebei o Espírito
+Santo» (20,19-23); Tomé: «Se eu não vir», e, oito dias depois, «Meu Senhor e meu Deus» e
+«Bem-aventurados os que não viram e creram» (20,24-29); o fim do livro: «estas coisas foram
+escritas para que creiais» (20,30-31). Os trechos são de Agostinho (35), Crisóstomo (27),
+Gregório (22), Teofilato (7), Beda (5), Glosa (1), Hilário (1) e Alcuíno (1).
+
+### Correções do latim de trabalho (regra D6)
+
+Achadas na revisão, ao ler a tradução ao lado do latim, e vistas na imagem de Parma
+(archive.org), ampliada. Pela regra permanente D6, o revisor as corrige no latim e as
+registra em `revisao/decisoes.tsv` (1 decisões de leitura). As notas das dúvidas que citavam
+a forma antiga foram completadas na especificação.
+
+- p. 453 (`l465:1465:1064`, leitura «=Jesum»): «Jesum», com maiúscula; o OCR leu «jesum».
+- p. 456 (imagem 468; divisão S57, `revisao/segmentacao.json`): na seção 3, trecho 16, Parma
+  imprime «AUGUSTINUS, 4 de Trinit. (cap. 20).» na linha do nome do autor; a indicação tinha
+  ficado no começo do texto e foi para o cabeçalho do trecho, no latim e na tradução
+  (R-jo20-18; jo20-G-14).
+
+### O que fica como Parma imprime
+
+Conferido na imagem, salvo quando se diz outra coisa; sem mudança no latim:
+
+- seção 4, trecho 2: «in serm. pass. (4)»: Parma imprime assim; a nota (4) dos editores diz
+  «Seu serm. 3 in octava paschae, qui est 158 de tempore (Ex edit. P. Nicolai)». A tradução
+  fica «no sermão da Paixão», à letra, e a nota fica registrada aqui (jo20-G-17).
+- as citações que Parma abre ou fecha sem o par (seção 2, trecho 37, «Avete.».»; seção 4,
+  trecho 5, «non peribit.»») ficam como Parma as imprime, e a tradução segue as aspas uma a
+  uma (jo20-G-10 e G-17).
+
+### Erros de impressão de Parma (D5)
+
+6 novos neste ciclo, acrescentados pelo revisor à tabela `revisao/erros-de-parma.tsv`
+(marcados na nota); os outros já estavam na tabela da Etapa 1.
+
+- **secao 2 trecho 15** — Parma «comsolantur,», lê-se «consolantur»: «consolam».
+  «comsolantur» → «consolantur».
+- **secao 3 trecho 15** — Parma «animu», lê-se «animum»: «elevou o ânimo deles». «animu» →
+  «animum».
+- **secao 3 trecho 21** — Parma «eum», lê-se «cum»: «não estava com eles, quando veio
+  Jesus». «eum eis» → «cum eis».
+- **secao 1 trecho 6** — Parma «extenuatur,», lê-se «extenuantur»: «algumas relíquias das
+  trevas se extenuam». «extenuatur» → «extenuantur». Achado na revisão do ciclo 6 (D5, visto
+  na imagem de Parma).
+- **secao 2 trecho 14** — Parma «intrat», lê-se «intrant»: «mas aos poucos entram no
+  discurso». «intrat» → «intrant». Achado na revisão do ciclo 6 (D5, visto na imagem de
+  Parma).
+- **secao 2 trecho 14** — Parma «quodamodo», lê-se «quodammodo»: «de certo modo anunciavam a
+  alegria futura». «quodamodo» → «quodammodo». Achado na revisão do ciclo 6 (D5, visto na
+  imagem de Parma).
+- **secao 2 trecho 33** — Parma «Vado», lê-se «Vade»: «Vai a meus irmãos». «Vado» → «Vade».
+  Achado na revisão do ciclo 6 (D5, visto na imagem de Parma).
+- **secao 4 trecho 5** — Parma «praeciderent,», lê-se «praeciderentur»: «para que fossem
+  decepados». «praeciderent» → «praeciderentur». Achado na revisão do ciclo 6 (D5, visto na
+  imagem de Parma).
+- **secao 4 trecho 10** — Parma «soneti», lê-se «sonet»: «quão bem soa». «soneti» → «sonet».
+  Achado na revisão do ciclo 6 (D5, visto na imagem de Parma).
+
+### Correções da revisão
+
+- **secao 1 trecho 5** — «e um dos dias do sábado, o primeiro» → «e ao primeiro chamavam um
+  dos dias do sábado». R-jo20-01 (revisor): «unam autem ex sabbati diebus primum»: o
+  primeiro é chamado «um dos dias do sábado»
+- **secao 1 trecho 10** — «e a outro discípulo a quem Jesus amava» → «e ao outro discípulo a
+  quem Jesus amava». R-jo20-02 (revisor): como no Evangelho
+- **secao 1 trecho 11** — «Costuma mencionar-se assim, porque Jesus o amava» → «Costuma
+  mencionar-se assim: que Jesus o amava». R-jo20-03 (revisor): «quod»: que
+- **secao 2 trecho 4** — «e por natureza chorão» → «e por natureza dado às lágrimas».
+  R-jo20-04 (revisor): registro
+- **secao 2 trecho 14** — «mas aos poucos entra no discurso» → «mas aos poucos entram no
+  discurso». R-jo20-05 (revisor): D5: Parma imprime «intrat»; a leitura é «intrant» (o
+  sujeito é «Angeli»)
+- **secao 2 trecho 18** — «Aqui devem ser entendidos os anjos como tendo-se levantado, de
+  modo» → «Aqui se deve entender que os anjos se levantaram, de modo». R-jo20-06 (revisor):
+  construção
+- **secao 2 trecho 21** — «enviara como que as costas ao rosto do Senhor» → «voltara como
+  que as costas ao rosto do Senhor». R-jo20-07 (revisor): «quasi tergum in Domini faciem
+  miserat»
+- **secao 2 trecho 26** — «que o que ele mesmo sempre pensa, creia que ninguém mais ignora»
+  → «que aquele em quem ele mesmo sempre pensa, creia que nenhum outro o ignora». R-jo20-08
+  (revisor): «quem»: masculino
+- **secao 2 trecho 29** — «também a razão se acrescenta quando se acrescenta:» → «também se
+  dá a razão, quando se acrescenta:». R-jo20-09 (revisor): construção
+- **secao 2 trecho 30** — «ou Jesus quis assim ser crido nele, isto é, assim ser tocado
+  espiritualmente, que» → «ou Jesus quis que assim se cresse nele, isto é, que assim fosse
+  tocado espiritualmente: que». R-jo20-10 (revisor): construção
+- **secao 2 trecho 30** — «de modo que reconheça o Pai como igual» → «de modo que o
+  reconheça igual ao Pai». R-jo20-11 (revisor): «ut Patri agnoscat aequalem»: o sentido
+  estava trocado
+- **secao 2 trecho 33** — «São, porém, irmãos para Deus pela carne» → «Irmãos, porém, Deus
+  os tem pela carne». R-jo20-12 (revisor): «Fratres autem ex carne sunt Deo»
+- **secao 2 trecho 33** — «Vou a meus irmãos» → «Vai a meus irmãos». R-jo20-13 (revisor):
+  D5: Parma imprime «Vado»; a leitura é «Vade» (Jo 20,17, citado por Hilário)
+- **secao 2 trecho 34** — «e Deus vosso, entre os quais eu mesmo também sou mediador» → «e
+  Deus vosso, entre vós e o qual eu mesmo sou mediador». R-jo20-14 (revisor): «inter quos et
+  ipsum»: o sentido estava trocado
+- **secao 2 trecho 36** — «e narra as palavras do seu vivificador, como narrara as palavras
+  da serpente mortífera» → «e narra as palavras do seu vivificador aquela que narrara as
+  palavras da serpente mortífera». R-jo20-15 (revisor): «quae»: ela, sujeito
+- **secao 3 trecho 1** — «Estes pensamentos, pois, considerando, não deixou passar nem um só
+  dia» → «A eles, pois, que remoíam estas coisas, não deixou passar nem um só dia».
+  R-jo20-16 (revisor): «recogitantes»: os discípulos, objeto
+- **secao 3 trecho 12** — «porque naquele gênero estava na tristeza» → «porque aquele sexo
+  estava em tristezas». R-jo20-17 (revisor): «in tristitiis illud genus erat»
+- **secao 3 trecho 16** — «@trecho Agostinho 4 da Trindade (cap. 20). Aquele sopro» →
+  «@trecho Agostinho | 4 da Trindade (cap. 20) Aquele sopro». R-jo20-18 (revisor): S57: a
+  indicação vai para o cabeçalho, como no latim corrigido (jo20-G-14)
+- **secao 3 trecho 17** — «assim o Espírito é um e dois os dados, dados primeiro pelo Senhor
+  estando na terra, depois é dado do céu» → «assim o Espírito é um e os dons dois: primeiro
+  é dado pelo Senhor, estando na terra, depois é dado do céu». R-jo20-19 (revisor): «data»:
+  dons
+- **secao 3 trecho 20** — «e recebem a autoridade de desligar e ligar os que recebem o grau
+  de governo» → «e os que obtêm o grau de governo recebem a autoridade de desligar e de
+  ligar». R-jo20-20 (revisor): o sujeito é «qui ... sortiuntur»
+- **secao 4 trecho 1** — «admoestado pelos discípulos no meio deles» → «admoestado
+  entretanto pelos discípulos». R-jo20-21 (revisor): «in medio»: no intervalo
+- **secao 4 trecho 11** — «com efeito, só crê verdadeiramente aquele» → «com efeito, crê
+  verdadeiramente aquele». R-jo20-22 (revisor): «só» acrescentado
+- **secao 2 trecho 36** — «@trecho Gregório | hom. 25, no lugar citado Eis que a culpa» →
+  «@trecho Gregório | no lugar citado Eis que a culpa». R-jo20-23 (revisor): o latim traz só
+  «(ubi supra)»: nada se acrescenta à indicação (TRADUCAO.md, indicações)
+
+### Escolhas, bloco a bloco
+
+- **secao 1 evangelho** — «Una autem sabbati Maria Magdalene venit mane, cum adhuc tenebrae
+  essent, ad monumentum, et vidit lapidem revolutum a monumento.» → «No primeiro dia da
+  semana, porém, Maria Madalena veio de manhã, quando ainda havia trevas, ao monumento, e
+  viu a pedra removida do monumento.». «Una sabbati» → «No primeiro dia da semana»
+  (alternativa literal: «No primeiro do sábado»; perguntado em G); «cum adhuc tenebrae
+  essent» → «quando ainda havia trevas»; «Magdalene» → «Madalena» (precedente); «monumentum»
+  → «monumento» (precedente).
+- **secao 1 evangelho** — «et cum se inclinasset, vidit posita linteamina, non tamen
+  introivit.» → «e, tendo-se inclinado, viu postos os panos de linho, não entrou, contudo.».
+  «linteamina» → «panos de linho» (sem precedente específico: o capítulo 19 traz «lintea»
+  igual); «non tamen introivit» → «não entrou, contudo» (mantida a vírgula do latim).
+- **secao 1 trecho 2** — «sine dubio ceteris mulieribus quae Domino ministraverant plurimum
+  dilectione ferventior, ut non immerito Joannes solam commemoraret, tacitis eis qui cum
+  illa fuerant, sicut alii testantur.» → «sem dúvida muitíssimo mais fervorosa na dileção do
+  que as outras mulheres que tinham servido ao Senhor, de modo que não sem razão João
+  mencionasse só ela, silenciadas as que com ela estavam, como testemunham os outros.».
+  «ceteris mulieribus ... ferventior» (comparativo com dativo) → «mais fervorosa ... do que
+  as outras mulheres»; «solam» → «só ela»; indicação «de cons. Evang.» → «Harmonia dos
+  evangelistas».
+- **secao 1 trecho 3** — «Una autem sabbati est, quem jam diem dominicum propter Domini
+  resurrectionem mos christianus appellat, quem Matthaeus primam sabbati nominavit.» → «O
+  primeiro dia da semana, porém, é aquele que o costume cristão já chama dia do Senhor por
+  causa da ressurreição do Senhor, e que Mateus nomeou primeiro dia da semana.». «Una
+  sabbati» e «primam sabbati» → os dois «primeiro dia da semana» (o latim os distingue;
+  perguntado em G); «diem dominicum» → «dia do Senhor» (lição: «dominicus» não é
+  «dominical»); indicação «super Joannem (tract. 120)» → «sobre João (tratado 120)».
+- **secao 1 trecho 4** — «Dicitur ergo una sabbati, hoc est altera, sive prima die post
+  sabbatum.» → «Diz-se, pois, no primeiro dia da semana, isto é, no outro, ou no primeiro
+  dia depois do sábado.». «hoc est» → «isto é»; «altera» → «no outro» (o sentido de «altera»
+  aqui é incerto: segundo ou outro); perguntado em G.
+- **secao 1 trecho 6** — «Quod autem Marcus dicit capit. 16: «Valde mane oriente jam sole,»
+  non repugnat ei quod hic dicitur: Cum adhuc tenebrae essent» → «O que, porém, Marcos diz,
+  cap. 16: “Muito de manhã, já nascendo o sol,” não contradiz o que aqui se diz: Quando
+  ainda havia trevas». «capit.» → «cap.»; «oriente ... sole» → «nascendo o sol»; «repugnat»
+  → «contradiz» (precedente jo19).
+- **secao 1 trecho 6** — «die quippe surgente aliquae reliquiae tenebrarum tanto magis
+  extenuatur, quanto magis oritur lux.» → «pois, ao surgir o dia, algumas relíquias das
+  trevas se extenuam tanto mais quanto mais nasce a luz.». O latim traz «aliquae reliquiae
+  ... extenuatur» (verbo no singular com sujeito plural): traduzi «se extenuam»; perguntado
+  em G; «die ... surgente» → «ao surgir o dia».
+- **secao 1 trecho 6** — «tamquam sol ipse jam videretur super terram; sed potius, sicut
+  dicere solemus eis quibus volumus significare temporius aliquid faciendum. Orto jam sole,
+  dicitur, idest de proximo adveniente in has partes.» → «como se o próprio sol já se visse
+  sobre a terra; mas antes como costumamos dizer aos que queremos significar que algo se
+  deve fazer mais cedo. Nascido já o sol, diz-se, isto é, chegando de perto a estas
+  regiões.». «tamquam ... videretur» → «como se ... se visse»; «temporius» → «mais cedo»;
+  «idest» → «isto é»; «de proximo adveniente» → «chegando de perto» (o sentido é incerto:
+  perguntado em G).
+- **secao 1 trecho 14** — «Evangelista vero non privavit mulierem hac laude, nec verecundum
+  existimavit quod ab ea prius addiscerent. Audientes ergo illi, cum multo studio monumento
+  insistunt.» → «O evangelista, porém, não privou a mulher deste louvor, nem julgou
+  vergonhoso que aprendessem dela primeiro. Ouvindo, pois, eles, com muito empenho insistem
+  no monumento.». «cum multo studio» → «com muito empenho»; «monumento insistunt» →
+  «insistem no monumento» (literal; perguntado em G); «verecundum» → «vergonhoso».
+- **secao 1 trecho 17** — «Cum autem jam dixisset. Venerunt ad monumentum, regressus est, ut
+  narraret quomodo venerunt» → «Tendo, porém, já dito: Vieram ao monumento, voltou atrás,
+  para narrar como vieram». O ponto antes de maiúscula («dixisset. Venerunt») passou a
+  dois-pontos (lição do ciclo 5, antes da fala); indicação «(tract... 120)» (três pontos) →
+  «tratado 120»; perguntado em G.
+- **secao 1 trecho 18** — «ut non decipiaris ab his qui dicunt eum furto sublatum esse. Non
+  enim ita insensatus esset qui furaretur, ut circa rem superfluam tantum: studium
+  consumeret. Post. Petrum autem et Joannes introivit» → «para que não sejas enganado pelos
+  que dizem que ele foi levado por furto. Pois não seria tão insensato quem furtasse, a
+  ponto de gastar tamanho empenho em coisa supérflua. Depois de Pedro, porém, entrou também
+  João». Apóstrofe: «decipiaris» → «sejas enganado»; «tantum: studium» (dois-pontos no meio
+  da frase) e «Post. Petrum» (ponto no meio): traduzi sem esses sinais; perguntado em G;
+  «studium» → «empenho».
+- **secao 1 trecho 20** — «quia ab ortus sui tempore usque ad occasum pari et communi via,
+  etsi non pari et communi sensu, gentilitas cum synagoga decucurrit.» → «porque desde o
+  tempo do seu nascimento até o ocaso, por um caminho igual e comum, embora não por um
+  sentido igual e comum, a gentilidade correu junto com a sinagoga.». «gentilitas» → «a
+  gentilidade»; «decucurrit» → «correu junto»; «ortus sui» → «do seu nascimento».
+- **secao 1 trecho 21** — «Vel aliter. Intellige Petrum activum et promptum; Joannem vero
+  contemplativum et docilem rerum divinarum habuisse peritiam.» → «Ou de outro modo. Entende
+  que Pedro era ativo e pronto; e que João, contemplativo e dócil, teve perícia das coisas
+  divinas.». «Vel aliter.» → «Ou de outro modo.»; apóstrofe «Intellige» → «Entende»;
+  «docilem» → «dócil»; a frase prende «contemplativum et docilem» a João (perguntado em G).
+- **secao 2 evangelho** — «Conversa illa dicit ei, Rabboni, quod dicitur Magister.» →
+  «Voltando-se ela, diz-lhe: Rabôni, que se diz Mestre.». Vírgula antes da fala →
+  dois-pontos; «Rabboni» → «Rabôni» (o precedente do capítulo 1 traz «Rabi»; sem precedente
+  para esta forma: perguntado em G).
+- **secao 2 trecho 10** — «Quaesivit enim corpus, et minime invenit; perseveravit ut
+  quaereret: unde et contigit ut inveniret: actumque est ut desideria dilata crescentia
+  caperent quod invenissent.» → «Procurou, com efeito, o corpo, e de modo algum o encontrou;
+  perseverou em procurar: por isso aconteceu que encontrasse: e fez-se que os desejos
+  dilatados, crescendo, recebessem o que encontrariam.». «caperent quod invenissent» →
+  «recebessem o que encontrariam»; «minime» → «de modo algum»; indicação «(hom. 25 ubi
+  supra)» → «hom. 25, no lugar citado».
+- **secao 2 trecho 10** — «Ista itaque, quae sic amat, quae se ad monumentum quod
+  prospexerat, iterum inclinat; videamus quo fructu vis amoris in se ingeminat opus
+  inquisitionis: sequitur enim:» → «Esta, pois, que assim ama, que se inclina de novo ao
+  monumento que olhara, vejamos com que fruto a força do amor redobra em si a obra da busca:
+  segue-se, com efeito:». «videamus quo fructu ... ingeminat» → «vejamos com que fruto ...
+  redobra»; «sequitur enim:» → «segue-se, com efeito:».
+- **secao 2 trecho 12** — «An, quoniam qui graece Angeli dicuntur, latine sunt nuntii, isto
+  modo Christi Evangelium, velut a capite usque ad pedes, ab initio usque in finem signabant
+  esse nuntiandum?.» → «Acaso, porque os que em grego se dizem anjos são, em latim,
+  mensageiros, deste modo significavam que o Evangelho de Cristo devia ser anunciado, como
+  que da cabeça aos pés, do princípio ao fim?». «An» → «Acaso»; o latim fecha com «?.»
+  (ponto depois da interrogação): tirei o ponto; perguntado em G; «Angeli» → «anjos»
+  (minúscula, palavra citada com o artigo no plural).
+- **secao 2 trecho 13** — «Possumus etiam per duos Angelos duo testamenta agnoscere, quae
+  dum pari sensu incarnatum et mortuum, ac resurrexisse Dominum nuntiant, quasi testamentum
+  prius ad caput et testamentum posterius ad pedes sedet.» → «Podemos também reconhecer
+  pelos dois anjos os dois testamentos, os quais, enquanto com igual sentido anunciam que o
+  Senhor se encarnou e morreu e ressuscitou, como que o testamento anterior se senta à
+  cabeça e o testamento posterior aos pés.». «quae dum ... nuntiant» → «os quais, enquanto
+  ... anunciam»; «pari sensu» → «com igual sentido»; «quasi ... sedet» (verbo no singular
+  para os dois testamentos) mantido.
+- **secao 2 trecho 14** — «Angeli autem apparentes nihil de resurrectione dicunt; sed
+  paulatim in eum qui de resurrectione est intrat sermonem.» → «Os anjos, porém, ao
+  aparecerem, nada dizem sobre a ressurreição; mas aos poucos entram no discurso que é sobre
+  a ressurreição.». O sujeito de «intrat» não está dito (o que aparece é o anjo, mas o texto
+  passa ao singular): traduzi sem sujeito; «sermonem» → «discurso» (fora do Evangelho);
+  indicação «(ut supra)» → «como acima».
+- **secao 2 trecho 15** — «easdem lacrymas comsolantur, dum nobis Redemptoris nostri speciem
+  repromittunt.» → «essas mesmas lágrimas consolam, enquanto nos prometem de novo o aspecto
+  do nosso Redentor.». «comsolantur» → «consolantur» (D5, l466:427:3837): «consolam»;
+  «speciem» → «aspecto»; indicação «(homil. ead.)» → «mesma hom.».
+- **secao 2 trecho 16** — «Dominum suum vocat Domini sui corpus exanime, a toto partem
+  significans sicut omnes confitemur Jesum Christum Filium Dei sepultum, cum sola ejus
+  sepulta sit caro.» → «Chama seu Senhor ao corpo exânime do seu Senhor, significando a
+  parte pelo todo, como todos confessamos que Jesus Cristo, Filho de Deus, foi sepultado,
+  embora só a sua carne tenha sido sepultada.». «a toto partem significans» → «significando
+  a parte pelo todo» (o corpo é a parte, o Senhor o todo); «cum sola ejus sepulta sit caro»
+  → «embora só a sua carne tenha sido sepultada»; indicação «(tr. 121)» → «tratado 121».
+- **secao 2 trecho 19** — «Sed hora jam venerat, qua id quod nuntiatum quodammodo fuerat ab
+  Angelis flere prohibentibus, gaudium succederet flentibus» → «Mas já chegara a hora em que
+  aquilo que fora de certo modo anunciado pelos anjos que proibiam chorar, a alegria,
+  sucedesse aos que choravam». «id quod ... gaudium» (o que fora anunciado é a alegria):
+  traduzi «aquilo que ... a alegria» em aposição, perguntado em G; indicação «super Joan.
+  (tract. 121)» → «sobre João (tratado 121)».
+- **secao 2 trecho 20** — «Sed quare ad Angelos loquens, et nondum ab eis aliquid audiens,
+  convertitur retrorsum? Mihi videtur quod haec ea dicente, Christus post eam apparuit, et
+  Angeli considerantes Dominatorem, et figura et inspectione et motu confestim ostenderunt
+  quoniam Dominum viderunt» → «Mas por que, falando aos anjos, e ainda sem ouvir deles nada,
+  volta-se para trás? Parece-me que, enquanto ela dizia isto, Cristo apareceu atrás dela, e
+  os anjos, contemplando o Dominador, mostraram logo, pela figura, pelo olhar e pelo
+  movimento, que viram o Senhor». «Dominatorem» → «Dominador» (sem precedente em
+  portugues/); «inspectione» → «olhar»; «confestim» → «logo».
+- **secao 2 trecho 26** — «Sed quid est quod viso eo quem hortulanum credidit, cui necdum
+  dixerat quem quaerebat, ait: Domine, si tu sustulisti eum?. Sed vis amoris hoc agere solet
+  in animo» → «Mas que é isto: que, vendo aquele que creu hortelão, a quem ainda não dissera
+  quem procurava, diz: Senhor, se tu o levaste? Mas a força do amor costuma fazer isto no
+  ânimo». O latim traz «eum?.» (ponto depois da interrogação): tirei o ponto; perguntado em
+  G; «necdum» → «ainda não».
+- **secao 2 trecho 27** — «Sicut enim Judaeis quandoque immanifestus erat et praesens: ita
+  et loquens cum volebat, seipsum notum faciebat.» → «Assim como, com efeito, aos judeus por
+  vezes estava imanifesto e presente: assim também, falando, quando queria, fazia-se
+  conhecer.». «immanifestus» → «imanifesto» (sem precedente em portugues/); indicação «(hom.
+  85)» → «hom. 85».
+- **secao 2 trecho 29** — «in his namque verbis ostenditur, quod Maria amplecti voluit ejus
+  vestigia quem recognovit.» → «nestas palavras, com efeito, se mostra que Maria quis
+  abraçar os pés daquele que reconheceu.». «vestigia» → «os pés» (alternativa: «as pegadas»;
+  perguntado em G); «namque» → «com efeito».
+- **secao 2 trecho 30** — «dicens: «Palpate, et videte, quia spiritus carnem et ossa non
+  habet:» ut Lucas cap. 24 testatur.» → «dizendo: “Apalpai, e vede que um espírito não tem
+  carne e ossos:” como atesta Lucas cap. 24.». «quia» depois de «videte» é completivo →
+  «que»; «Palpate» → «Apalpai»; «testatur» → «atesta».
+- **secao 2 trecho 30** — «Quis autem tam sit absurdus ut dicat, eum a discipulis quidem
+  antequam ascendisset ad Patrem, se voluisse tangi, a mulieribus autem noluisse, nisi cum
+  ascendisset ad Patrem?. Sed leguntur etiam feminae post resurrectionem» → «Quem, porém,
+  seria tão absurdo que dissesse que ele quis ser tocado pelos discípulos antes de subir ao
+  Pai, mas não quis ser tocado pelas mulheres, senão depois que tivesse subido ao Pai? Mas
+  leem-se também mulheres que, depois da ressurreição». O latim traz «Patrem?.» (ponto
+  depois da interrogação): tirei o ponto; «leguntur» → «leem-se» (sem trema nem acento
+  antigo); «tam sit absurdus» → «seria tão absurdo».
+- **secao 2 trecho 30** — «Ejus quippe intimis sensibus quodammodo ascendit ad Patrem qui
+  sic in eo profecerit ut Patri agnoscat aequalem. Quomodo autem haec non carnaliter adhuc
+  in eum credebat quem sicut hominem flebat?» → «Nos mais íntimos sentimentos dele, com
+  efeito, de certo modo sobe ao Pai aquele que nele tiver progredido de modo que o reconheça
+  igual ao Pai. Como, porém, ela não cria ainda carnalmente naquele a quem, como homem,
+  chorava?». «Ejus» (de quem?) fica sem antecedente claro: traduzi «dele»; perguntado em G;
+  «haec» → «ela» (Maria); «ut Patri agnoscat aequalem» → «reconheça o Pai como igual».
+- **secao 2 trecho 31** — «Tactus autem tamquam finem facit notionis; ideoque nolebat in eo
+  esse finem intenti cordis in se, ut hoc quod videbatur tantummodo putaretur.» → «O tato,
+  porém, como que põe fim ao conhecimento; e por isso não queria que nele estivesse o fim do
+  coração atento a ele, para que se julgasse que era apenas isto que se via.». Indicação «1
+  de Trin. (cap. 9)» → «1 da Trindade (cap. 9)» (tabela); «tantummodo» → «apenas»; «finem
+  facit notionis» → «põe fim ao conhecimento».
+- **secao 2 trecho 33** — «In ceteras impietates suas etiam hoc dicto Domini uti solent
+  haeretici, ut per id quod Pater ejus Pater eorum est, et Deus ejus Deus eorum est, in
+  natura Dei non sit.» → «Para as suas outras impiedades costumam os hereges usar também
+  este dito do Senhor, a fim de que, por isso de que o Pai dele é o Pai deles, e o Deus dele
+  é o Deus deles, não esteja ele na natureza de Deus.». «In ceteras impietates suas» → «Para
+  as suas outras impiedades»; indicação «11 de Trin. (ante med.)» → «11 da Trindade (antes
+  do meio)» (a forma «ante med.» não está na tabela: perguntado em G); «haeretici» →
+  «hereges».
+- **secao 2 trecho 33** — «Fratres autem ex carne sunt Deo; ceterum unigenitus Deus in
+  unigeniti exceptione sine fratribus est.» → «Irmãos, porém, Deus os tem pela carne; de
+  resto, o Deus Unigênito, na exceção do Unigênito, está sem irmãos.». «unigenitus» →
+  «Unigênito» (diferente de «unicus»); «Fratres ... sunt Deo» → «São irmãos para Deus»; «in
+  unigeniti exceptione» → «na exceção do Unigênito».
+- **secao 2 trecho 35** — «Tunc ergo egressa est a monumento, hoc est ab illo loco ubi erat
+  horti spatium ante lapidem effossum, et cum illa aliae quas secundum Marcum invaserat
+  tremor et pavor, et nemini, scilicet aliorum, quidquam dicebant» → «Então, pois, saiu do
+  monumento, isto é, daquele lugar onde estava o espaço do horto diante da pedra escavada, e
+  com ela as outras, às quais, segundo Marcos, assaltara o tremor e o pavor, e a ninguém, a
+  saber, dos outros, diziam nada». «hoc est» → «isto é»; «scilicet» → «a saber»; «lapidem
+  effossum» → «pedra escavada»; «invaserat tremor et pavor» → «assaltara o tremor e o
+  pavor».
+- **secao 2 trecho 36** — «et dicta sui vivificatoris narrat quae mortiferi serpentis verba
+  narraverat.» → «e narra as palavras do seu vivificador aquela que narrara as palavras da
+  serpente mortífera.». «quae» (os mesmos que) → «como»; «vivificatoris» → «vivificador»;
+  «mortiferi» → «mortífera».
+- **secao 2 trecho 37** — «Dum autem cum aliis veniret, tunc secundum Matthaeum occurrit
+  illis Jesus dicens: Avete.». Sic ergo colligamus» → «Enquanto, porém, vinha com as outras,
+  então, segundo Mateus, Jesus lhes saiu ao encontro, dizendo: Salve.” Assim, pois,
+  concluamos». O latim traz só uma aspa de fecho («Avete.».»); mantive uma aspa de fecho e
+  perguntei em G; «Avete» → «Salve» (a saudação do Evangelho de Mt 28,9).
+- **secao 2 trecho 37** — «Sic ergo colligamus Angelorum collocutionem bis numero eas
+  habuisse venientes ad monumentum, et etiam ipsius Domini» → «Assim, pois, concluamos que
+  elas tiveram duas vezes a conversa dos anjos ao virem ao monumento, e também do próprio
+  Senhor». «Sic ergo colligamus» → «Assim, pois, concluamos»; «bis numero» → «duas vezes»;
+  «collocutionem» → «conversa».
+- **secao 2 trecho 38** — «propter illud quod dicitur in Psal. 60: «Factus est mihi turris
+  fortitudinis».» → «por aquilo que se diz no Sl 60: “Tornou-se para mim torre de
+  fortaleza.”». «Psal. 60» → «Sl 60»; o latim fecha a aspa sem ponto antes e pontua depois;
+  mirrei só as aspas.
+- **secao 2 trecho 38** — «Mystice autem Maria, quae interpretatur domina illuminata
+  illuminatrix, seu stella maris significat Ecclesiam, quae Magdalena, idest turrensis
+  dicitur» → «Misticamente, porém, Maria, que se interpreta senhora iluminada iluminadora,
+  ou estrela do mar, significa a Igreja, que se diz Madalena, isto é, da torre». «domina
+  illuminata illuminatrix» (sem vírgula) → «senhora iluminada iluminadora»; «turrensis» →
+  «da torre» (perguntado em G); «Magdalon» mantido como nome (transliteração).
+- **secao 2 trecho 38** — «ut si quid ei caelitus revelatum fuit, studiose proximis
+  propinent.» → «de que, se algo lhe foi revelado do céu, o ofereçam solicitamente aos
+  próximos.». «propinent» → «ofereçam» (alternativa: «deem de beber», como em «propinavit»);
+  «caelitus» → «do céu»; «studiose» → «solicitamente».
+- **secao 3 evangelho** — «Cum ergo sero esset die illo una sabbatorum, et fores essent
+  clausae ubi erant discipuli congregati propter metum Judaeorum, venit Jesus, et stetit in
+  medio, et dixit eis, Pax vobis; et cum hoc dixisset, ostendit eis manus et latus.» →
+  «Como, pois, já era tarde naquele dia, o primeiro dia da semana, e as portas estavam
+  fechadas onde estavam os discípulos reunidos por medo dos judeus, veio Jesus, e ficou em
+  pé no meio, e lhes disse: Paz a vós; e, tendo dito isto, mostrou-lhes as mãos e o lado.».
+  «una sabbatorum» → «o primeiro dia da semana» (como na seção 1); «fores» → «portas»; «Pax
+  vobis» → «Paz a vós»; vírgula antes da fala → dois-pontos (lição do ciclo 5).
+- **secao 3 evangelho** — «Quorum remiseritis peccata, remittuntur eis; et quorum:
+  retinueritis, retenta sunt.» → «Aqueles a quem perdoardes os pecados, são-lhes perdoados;
+  e aqueles a quem retiverdes, retidos estão.». Dois-pontos no meio da oração («quorum:
+  retinueritis»): tirei o sinal; perguntado em G; «retenta sunt» → «retidos estão».
+- **secao 3 evangelho** — «Dixerunt ergo ei alii discipuli. Vidimus Dominum. Ille autem
+  dixit eis: Nisi videro in manibus ejus fixuram clavorum, et mittam digitum meum in locum
+  clavorum, et mittam manum meam in latus ejus, non credam.» → «Disseram-lhe, pois, os
+  outros discípulos: Vimos o Senhor. Mas ele lhes disse: Se eu não vir nas suas mãos a marca
+  dos cravos, e não puser o meu dedo no lugar dos cravos, e não puser a minha mão no seu
+  lado, não crerei.». Ponto antes da fala («discipuli. Vidimus») → dois-pontos; «fixuram
+  clavorum» → «marca dos cravos» (sem precedente em portugues/); «nisi videro ... et mittam»
+  → «se eu não vir ... e não puser».
+- **secao 3 trecho 1** — «sed ex eo quod sciebant jam suscitatum esse, videre sitientibus et
+  timidis existentibus, cum sero factum esset, ipsis astitit: unde sequitur:» → «mas, pelo
+  fato de que sabiam que já ressuscitara, estando eles sedentos de ver e temerosos,
+  apresentou-se a eles quando se fez tarde: por isso se segue:». «videre sitientibus et
+  timidis existentibus» (dativos) → «estando eles sedentos de ver e temerosos»; «unde
+  sequitur:» → «por isso se segue:»; «neque per unam diem» → «nem um só dia».
+- **secao 3 trecho 4** — «Nonnulli autem de hac re ita moventur, ut pene periclitentur
+  afferentes contra miracula divina, praejudicia ratiocinationum suarum» → «Alguns, porém,
+  se perturbam tanto com este assunto, que quase correm perigo, apresentando contra os
+  milagres divinos os preconceitos dos seus raciocínios». Indicação «in serm. pasch.» (não
+  está na tabela) → «no sermão da Páscoa»; perguntado em G; «praejudicia» → «preconceitos».
+- **secao 3 trecho 7** — «Et quia ad illud corpus, quod videri poterat, fides intuentium
+  dubitabat, ostendit eis protinus manus et latus» → «E porque a fé dos que olhavam duvidava
+  quanto àquele corpo, que podia ser visto, mostrou-lhes logo as mãos e o lado». «ad illud
+  corpus» → «quanto àquele corpo»; «intuentium» → «dos que olhavam»; «protinus» → «logo».
+- **secao 3 trecho 9** — «Claritas, qua justi fulgebunt sicut sol in regno Patris sui, in
+  Christi corpore, cum resurrexit, ab oculis discipulorum potius abscondita fuisse quam
+  defuisse credenda est» → «A claridade, com que os justos resplandecerão como o sol no
+  reino de seu Pai, deve-se crer que no corpo de Cristo, quando ressuscitou, foi antes
+  escondida aos olhos dos discípulos do que faltou». «Claritas» → «claridade» (glossário);
+  indicação «22 de Civit. Dei (cap. 19)» → «22 da Cidade de Deus (cap. 19)» (sem forma na
+  tabela; perguntado em G); «abscondita fuisse quam defuisse» → «foi escondida ... do que
+  faltou».
+- **secao 3 trecho 12** — «dicente Domino, Gen. «In dolore paries.» Quia ergo universa
+  prohibentia sunt destructa, et directa sunt omnia; de reliquo subdit: Sicut misit me
+  Pater, et ego mitto vos.» → «dizendo o Senhor, Gn: “Em dor parirás.” Como, pois, todos os
+  impedimentos foram destruídos, e tudo foi endireitado; quanto ao resto acrescenta: Assim
+  como o Pai me enviou, também eu vos envio.». A citação «Gen.» vem sem número de capítulo:
+  traduzi «Gn»; perguntado em G; «de reliquo» → «quanto ao resto»; «universa prohibentia» →
+  «todos os impedimentos».
+- **secao 3 trecho 12** — «Mulieribus autem supra annuntiatum est gaudium, quia in
+  tristitiis illud genus erat, et hanc suscepit maledictionem» → «Às mulheres, porém, foi
+  anunciada acima a alegria, porque aquele sexo estava em tristezas, e recebeu esta
+  maldição». «illud genus» (o gênero feminino) → «aquele gênero»; «in tristitiis» → «na
+  tristeza».
+- **secao 3 trecho 14** — «Aequalem autem Patri Filium novimus; sed hic verba mediatoris
+  agnoscimus. Medium quippe se ostendit dicendo: Ille me et ego vos.» → «Sabemos, porém, que
+  o Filho é igual ao Pai; mas aqui reconhecemos palavras de mediador. Mostra-se, com efeito,
+  intermediário ao dizer: Ele a mim e eu a vós.». «Ille me et ego vos» é elíptica: completei
+  só os casos («a mim», «a vós»), sem acrescentar verbo; perguntado em G; «Medium» →
+  «intermediário» (sem precedente específico).
+- **secao 3 trecho 15** — «Sic igitur elevavit eorum animu et ab his quae facta sunt et a
+  dignitate mittentis» → «Assim, pois, elevou o ânimo deles, tanto pelo que fora feito como
+  pela dignidade de quem envia». «animu» → «animum» (D5, l468:1935:2297); «et ab his ... et
+  a dignitate» → «tanto pelo que ... como pela dignidade»; indicação «(hom. cit).» (sem
+  ponto) → «hom. citada».
+- **secao 3 trecho 16** — «@trecho Augustinus | 4 de Trinit. (cap. 20).» → «@trecho
+  Agostinho | 4 da Trindade (cap. 20)». O bloco não traz indicação no cabeçalho: ela vem no
+  começo do texto («4 de Trinit. (cap. 20).»); traduzi-a no lugar («4 da Trindade (cap.
+  20).») e perguntei em G; «demonstratio ... procedere» → «demonstração ... de que procede».
+  Revisor (ciclo 6): Parma imprime «AUGUSTINUS, 4 de Trinit. (cap. 20). Flatus», a indicação
+  na linha do nome do autor; ela foi para o cabeçalho do trecho (S57), no latim e na
+  tradução.
+- **secao 3 trecho 17** — «ita unus est Spiritus et duo data prius a consistente Domino in
+  terra, postmodum datur ex caelo» → «assim o Espírito é um e os dons dois: primeiro é dado
+  pelo Senhor, estando na terra, depois é dado do céu». Frase de pontuação e concordância
+  duvidosas («duo data ... datur»): traduzi à letra; perguntado em G; «consistente Domino» →
+  «pelo Senhor estando na terra».
+- **secao 3 trecho 21** — «Omnibus autem discipulis congregatis, solus Thomas deficiebat a
+  dispersione quae jam facta erat: unde dicitur: Thomas autem unus ex duodecim, qui dicitur
+  Didymus, non erat eum eis, quando venit Jesus.» → «Estando, porém, reunidos todos os
+  discípulos, só Tomé faltava, por causa da dispersão que já se fizera: por isso se diz:
+  Tomé, porém, um dos doze, que se chama Dídimo, não estava com eles, quando veio Jesus.».
+  «eum eis» → «cum eis» (D5, l469:1135:2770); «solus» → «só» antes de «Tomé»; «deficiebat a
+  dispersione» → «faltava, por causa da dispersão» (sentido incerto; perguntado em G).
+- **secao 3 trecho 22** — «Didymus graece latine geminus vel dubius propter dubium cor in
+  credendo: Thomas abyssus quia altitudinem divinitatis certa fide penetravit.» → «Dídimo,
+  em grego, em latim gêmeo ou duvidoso, pela dúvida do coração em crer: Tomé, abismo, porque
+  penetrou com fé certa a profundidade da divindade.». «Didymus» → «Dídimo» (precedente);
+  falta vírgula depois de «graece»: traduzi com vírgulas; perguntado em G.
+- **secao 4 evangelho** — «Dicit ei Jesus: Quia vidisti me, Thoma, credidisti: beati qui non
+  viderunt et crediderunt.» → «Diz-lhe Jesus: Porque me viste, Tomé, creste: bem-aventurados
+  os que não viram e creram.». «Quia» aqui é causal (o principal é «credidisti»), não abre
+  fala: «Porque»; perguntado em G; «beati» → «bem-aventurados» (precedente).
+- **secao 4 trecho 1** — «Considera dominatoris clementiam: qualiter et pro una anima
+  ostendit seipsum vulnera habentem, et accedit ut salvet unum.» → «Considera a clemência do
+  Dominador: como também por uma só alma mostrou a si mesmo com as feridas, e vem para
+  salvar um.». Apóstrofe: «Considera»; «dominatoris» → «Dominador» (como na seção 2);
+  indicação «(homil. 86)» → «hom. 86».
+- **secao 4 trecho 1** — «Non autem statim ei apparet, sed post dies octo, ut in medio a
+  discipulis admonitus accendatur in majus desiderium, et fidelior fieret in futurum» → «Não
+  lhe aparece, porém, logo, mas depois de oito dias, para que, admoestado entretanto pelos
+  discípulos, se acendesse em maior desejo, e se tornasse mais fiel no futuro». «in medio a
+  discipulis admonitus» → «admoestado pelos discípulos no meio deles»; «accendatur ...
+  fieret» (tempos diferentes no latim) → os dois no imperfeito.
+- **secao 4 trecho 2** — «Quaeris a me, et dicis, Si per ostia clausa intravit, ubi est
+  corporis modus? Et ego respondeo: Si super mare ambulavit, ubi est corporis pondus?» →
+  «Perguntas-me, e dizes: Se entrou por portas fechadas, onde está o modo do corpo? E eu
+  respondo: Se andou sobre o mar, onde está o peso do corpo?». Indicação «in serm. pass.»
+  (não está na tabela) → «no sermão da Paixão»; perguntado em G (pode ser «pasch.»); vírgula
+  antes da fala → dois-pontos.
+- **secao 4 trecho 5** — «Nescio autem quomodo etiam sic afficimur amore martyrum beatorum,
+  ut velimus in illo regno in eorum corporibus videre vulnerum cicatrices, quae pro Christi
+  nomine pertulerunt; et fortasse videbimus» → «Não sei, porém, de que modo também somos
+  afetados assim pelo amor dos mártires bem-aventurados, que queremos ver naquele reino, nos
+  corpos deles, as cicatrizes das feridas que suportaram pelo nome de Cristo; e talvez as
+  vejamos». «fortasse» → «talvez» + subjuntivo («vejamos»); «martyrum» → «mártires»
+  (minúscula); indicação «22 de civ. Dei (cap. 20)» → «22 da Cidade de Deus (cap. 20)».
+- **secao 4 trecho 5** — «quibus dictum est, Luc. 21: Capillus capitis vestri non peribit.»
+  Sed si hoc decebit in illo novo saeculo» → «aos quais foi dito, Lc 21: Um cabelo da vossa
+  cabeça não perecerá.” Mas se isto convier naquele novo século». O latim traz só a aspa de
+  fecho: mantive só a de fecho, e perguntei em G; «Luc. 21» → «Lc 21»; «decebit» →
+  «convier».
+- **secao 4 trecho 6** — «Palpandam autem carnem Dominus praebuit, quam clausis januis
+  introduxit: qua in re duo mira, et juxta humanam rationem valde sibi contraria ostendit» →
+  «O Senhor, porém, ofereceu a carne para ser palpada, ele que a introduziu de portas
+  fechadas: nesta coisa mostrou duas maravilhas, e muito contrárias entre si segundo a razão
+  humana». «Palpandam» (gerundivo) → «para ser palpada»; «qua in re» → «nesta coisa»;
+  indicação «in homil. (26 ut supra)» → «hom. 26, como acima».
+- **secao 4 trecho 10** — «velut cum dicimus: Audi, et vide quam bene soneti olfac, et vide
+  quam bene oleat; gusta et vide quam bene sapiat; tange, et vide quam bene caleat.» → «como
+  quando dizemos: Ouve, e vê quão bem soa; cheira, e vê quão bem cheira; prova e vê quão bem
+  sabe; toca, e vê quão bem aquece.». «soneti» é forma suspeita (provável «sonet;» seguido
+  de «olfac»): li «soa; cheira»; perguntado em G; «gusta» → «prova»; «caleat» → «aquece».
+- **secao 4 trecho 11** — «Sed cum Apostolus dicat, Hebr 11: «Fides est substantia
+  sperandarum rerum, argumentum non apparentium;» profecto liquet quia quae apparent, jam
+  fidem non habent, sed agnitionem Dum ergo vidit Thomas, dum palpavit» → «Mas como o
+  Apóstolo diz, Hb 11: “A fé é a substância das coisas que se esperam, a prova das que não
+  aparecem;” é evidente que as coisas que aparecem já não têm fé, mas conhecimento. Quando,
+  pois, Tomé viu, quando palpou». Falta ponto entre «agnitionem» e «Dum»: pus ponto; «Hebr
+  11» → «Hb 11»; «agnitionem» → «conhecimento»; indicação «(hom. 26 in Evang.)» → «hom. 26
+  sobre os Evangelhos».
+
+## jo21 — Capítulo 21 (Jo 21,1-25), ciclo 6 (Parma p. 458–464)
+
+Tarefa 2-03, ciclo 6: capítulo traduzido pelo tradutor da oficina em 30/12/2026 (diário de
+trabalho em `oficina/diario-do-tradutor.md`, seção jo21; commits 249ab3b e 79ab1a7
+(parciais) e 025287a (entrega)) e revisto pelo revisor em 30/12/2026, com as correções
+`R-jo21-01` a `R-jo21-26` (`oficina/revisao.md`). Conferência em
+`revisao-traducao/jo21.json` (83 blocos, 0 erros; 2 avisos examinados; 39 dúvidas, 10 erros
+de Parma).
+
+Jesus se manifesta junto ao mar de Tiberíades: a noite sem pesca, a rede lançada à direita,
+os cento e cinquenta e três peixes, e «É o Senhor!» (21,1-11); a refeição das brasas, do
+peixe e do pão (21,12-14); «Simão de João, amas-me mais do que estes?», três vezes, e
+«Apascenta as minhas ovelhas» (21,15-17); o martírio anunciado a Pedro, «outro te cingirá»,
+e «Segue-me» (21,18-19); o discípulo que Jesus amava: «Se eu quero que ele permaneça até que
+eu venha, que te importa?» (21,20-23); o testemunho do discípulo e os muitos outros feitos
+de Jesus (21,24-25). Os trechos são de Agostinho (27), Crisóstomo (19), Teofilato (10),
+Gregório (7), Beda (5), Glosa (2), Alcuíno (2) e Orígenes (1).
+
+### Correções do latim de trabalho (regra D6)
+
+Achadas na revisão, ao ler a tradução ao lado do latim, e vistas na imagem de Parma
+(archive.org), ampliada. Pela regra permanente D6, o revisor as corrige no latim e as
+registra em `revisao/decisoes.tsv` (0 decisões de leitura). As notas das dúvidas que citavam
+a forma antiga foram completadas na especificação.
+
+- p. 463 (imagem 475; divisão S58, `revisao/segmentacao.json`): na seção 5, trecho 7, o
+  «(())» do latim era a chamada da nota (6) de Parma («Al. et ideo eo quod etc.»), mal lida
+  pelo OCR; saiu do latim e da tradução (R-jo21-26; jo21-G-16).
+
+### O que fica como Parma imprime
+
+Conferido na imagem, salvo quando se diz outra coisa; sem mudança no latim:
+
+- seção 1, trecho 6: «doctrina ejus quasi venalis ostenderet»: decidido na Etapa 1 («como na
+  imagem»); fica a palavra de Parma, e a tradução a segue.
+- seção 1, trecho 10: «Miserunt ego», já registrado como erro de impressão (D5,
+  l471:1625:3401) na Etapa 1.
+- seção 5, trecho 10: «quoniam Petrus orbis terrarum inthronizavit magistrum»: Parma imprime
+  o nominativo «Petrus» (visto na imagem); fica à letra. Limitação: o sentido pede que
+  Cristo fez de Pedro o mestre do orbe; a tradução segue o latim de Parma.
+- as citações abertas sem fecho (seção 1, trecho 5, «Nemo mittens manum ad aratrum»; seção
+  5, trecho 7, «Cupio dissolvi, et esse cum Christo?») ficam como Parma as imprime
+  (jo21-G-01 e G-15).
+
+### Erros de impressão de Parma (D5)
+
+4 novos neste ciclo, acrescentados pelo revisor à tabela `revisao/erros-de-parma.tsv`
+(marcados na nota); os outros já estavam na tabela da Etapa 1.
+
+- **None** — Parma «84», lê-se «24»: «hom. 24, como acima». «84» → «24» na indicação.
+- **secao 1 trecho 10** — Parma «ego,», lê-se «ergo»: «Lançaram-na, pois, e já não podiam
+  puxá-la». «ego,» → «ergo».
+- **secao 1 trecho 21** — Parma «non», lê-se «nox»: «Quando era noite, porém, antes da
+  presença do sol Cristo». «non» → «nox».
+- **secao 1 trecho 26** — Parma «59:», lê-se «39»: «Sl 39: “Anunciei». «59:» → «39».
+- **None** — Parma «37», lê-se «87»: «hom. 87». «37» → «87» na indicação.
+- **secao 5 trecho 7** — Parma «cum», lê-se «eum»: «Ame-o, pois, Pedro». «cum» → «eum».
+- **secao 2 trecho 7** — Parma «omnes», lê-se «omne»: «todo este tempo». «omnes» → «omne».
+  Achado na revisão do ciclo 6 (D5, visto na imagem de Parma).
+- **secao 3 trecho 14** — Parma «seipsam,», lê-se «seipsum»: «ama a si mesmo, não a Deus».
+  «seipsam» → «seipsum». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma).
+- **secao 5 trecho 10** — Parma «hinc», lê-se «huic»: «a este foi confiada também a
+  presidência». «hinc» → «huic». Achado na revisão do ciclo 6 (D5, visto na imagem de
+  Parma).
+- **secao 6 trecho 1** — Parma «proponeret.», lê-se «proponere»: «calar as coisas mais
+  censuráveis: propor, porém, as que são claras.». «proponeret» → «proponere». Achado na
+  revisão do ciclo 6 (D5, visto na imagem de Parma).
+
+### Correções da revisão
+
+- **secao 1 trecho 6** — «mas militava com o seu próprio salário» → «mas militava à própria
+  custa». R-jo21-01 (revisor): «stipendio suo militaret»
+- **secao 1 trecho 8** — «Queriam ver juntos a pesca» → «Ao mesmo tempo, queriam ver a
+  pesca». R-jo21-02 (revisor): «simul»
+- **secao 1 trecho 22** — «que se lança contra os tumultos das causas e as ondas da vida
+  corruptível» → «que se embate nos tumultos das causas e nas ondas da vida corruptível».
+  R-jo21-03 (revisor): regência
+- **secao 1 trecho 23** — «Assim, com efeito, como neste lugar como será a Igreja» → «Assim,
+  com efeito, como neste lugar significou como será a Igreja». R-jo21-04 (revisor): verbo
+  suprido (jo21-G-05)
+- **secao 1 trecho 28** — «mas dar-lhe cumprimento» → «mas cumpri-la». R-jo21-05 (revisor):
+  registro
+- **secao 2 trecho 5** — «mas com silêncio e reverência sentavam-se atentos a ele muito» →
+  «mas com silêncio e muita reverência sentavam-se atentos a ele». R-jo21-06 (revisor):
+  ordem
+- **secao 2 trecho 7** — «, esses, portanto, naquele último convívio banqueteiam-se com a
+  presença da verdade, os que agora» → «, naquele último convívio, portanto, banqueteiam-se
+  com a presença da verdade os que agora». R-jo21-07 (revisor): construção (jo21-G-08)
+- **secao 2 trecho 10** — «porque já não estavam na terra os que haveriam de banquetear-se
+  com ele» → «porque já não haveriam de banquetear-se com ele na terra». R-jo21-08
+  (revisor): construção
+- **secao 3 trecho 3** — «Misticamente, porém, Simão, obediente, e João, graça, são assim
+  chamados pela graça e pelo mérito, isto é,» → «Misticamente, porém: Simão, obediente;
+  João, graça; e com razão é chamado por este nome, isto é,». R-jo21-09 (revisor):
+  construção
+- **secao 3 trecho 6** — «não disse: Estimas-me, mas Amas-me» → «não disse: Diligis me, mas:
+  Amas me». R-jo21-10 (revisor): a frase fala das próprias palavras latinas (precedente
+  «vectigal»)
+- **secao 3 trecho 6** — «se Pedro o estima» → «se Pedro o ama». R-jo21-11 (revisor):
+  «diligat»: «diligere» é amar (jo21-G-11)
+- **secao 3 trecho 4** — «Disse-lhe: Sim, Senhor» → «Diz-lhe: Sim, Senhor». R-jo21-12
+  (revisor): «Dicit ei», como no Evangelho
+- **secao 3 ligacao 1** — «Disse-lhe: Sim, Senhor» → «Diz-lhe: Sim, Senhor». R-jo21-13
+  (revisor): «Dicit ei», como no Evangelho
+- **secao 3 trecho 14** — «convencem-se de que amam a si mesmos» → «ficam convictos de amar
+  a si mesmos». R-jo21-14 (revisor): «convincuntur»
+- **secao 3 trecho 14** — «quem não se ama a si mesmo, por isso, para amar aquele de quem
+  vive, ama-se mais.» → «ama-se mais, não se amando, aquele que por isso não se ama: para
+  amar aquele de quem vive.». R-jo21-15 (revisor): construção
+- **secao 4 trecho 3** — «Queria, com efeito, estar solto do corpo com Cristo» → «Queria,
+  com efeito, solto do corpo, estar com Cristo». R-jo21-16 (revisor): «Cupio dissolvi, et
+  esse cum Christo»
+- **secao 4 trecho 4** — «para que muitos não infrinjam a si a morte violenta» → «para que
+  muitos não inflijam a si mesmos a morte violenta». R-jo21-17 (revisor): «inferant»
+- **secao 5 trecho 3** — «e não são desprezíveis tratadores» → «e estes não são desprezíveis
+  expositores». R-jo21-18 (revisor): «tractatores»
+- **secao 5 trecho 7** — «divinamente predicadas» → «divinamente anunciadas». R-jo21-19
+  (revisor): «praedicata»
+- **secao 5 trecho 7** — «ele permaneça até que eu venho, devendo retribuir os bens
+  sempiternos» → «ele permaneça até que eu venha para retribuir os bens sempiternos».
+  R-jo21-20 (revisor): construção
+- **secao 5 trecho 7** — «permaneça até que eu venho, para ser aperfeiçoada» → «permaneça
+  até que eu venha, para ser aperfeiçoada». R-jo21-21 (revisor): subjuntivo
+- **secao 5 trecho 8** — «não quero que consume pelo martírio, mas que espere» → «não quero
+  consumá-lo pelo martírio, mas que ele espere». R-jo21-22 (revisor): construção
+- **secao 5 trecho 10** — «daí lhe foi confiada também a presidência» → «a este foi confiada
+  também a presidência». R-jo21-23 (revisor): D5: Parma imprime «hinc»; a leitura é «huic»
+- **secao 6 trecho 1** — «calar as coisas mais censuráveis: propusesse, porém, as que são
+  claras.» → «calar as coisas mais censuráveis: propor, porém, as que são claras.».
+  R-jo21-24 (revisor): D5: Parma imprime «proponeret»; a leitura é «proponere» (jo21-G-18)
+- **secao 6 trecho 2** — «que a vontade de quem fala aparece como a de quem nem engana» →
+  «que aparece a vontade de quem fala e não engana». R-jo21-25 (revisor): construção
+- **secao 5 trecho 7** — «naquilo (()) que» → «naquilo que». R-jo21-26 (revisor): S58: a
+  chamada de nota «(6)» de Parma, lida «(())» pelo OCR, sai do latim (jo21-G-16)
+
+### Escolhas, bloco a bloco
+
+- **secao 1 evangelho** — «Dicit ergo eis Jesus: Pueri, nunquid pulmentarium habetis?» →
+  «Diz-lhes, pois, Jesus: Meninos, acaso tendes algo de comer?». «Pueri» → «Meninos»
+  (plural; não é apóstrofe a um só ouvinte); «nunquid pulmentarium habetis» → «acaso tendes
+  algo de comer» («Numquid» → «Acaso»); «pulmentarium» sem precedente em portugues/;
+  alternativa em G.
+- **secao 1 trecho 4** — «Quia vero neque Dominus cum eis continue erat, neque Spiritus
+  datus erat, neque aliquid tunc erat eis commissum, neque aliquid habebant, agere, artem
+  piscatoriam tractabant:» → «Como, porém, nem o Senhor estava continuamente com eles, nem o
+  Espírito fora dado, nem lhes estava então confiada coisa alguma, nem tinham algo que
+  fazer, dedicavam-se à arte da pesca:». «neque ... neque ... neque ... neque» → «nem ...
+  nem ... nem ... nem»; «aliquid habebant, agere» → «tinham algo que fazer» (a vírgula do
+  latim separa «habebant» de «agere»; pergunta em G); «artem piscatoriam tractabant» →
+  «dedicavam-se à arte da pesca».
+- **secao 1 trecho 5** — «Quaeri potest cur Petrus, qui piscator ante conversionem fuit,
+  post conversionem ad piscationem rediit; cum Veritas dicat, Luc. 9: «Nemo mittens manum ad
+  aratrum, et respiciens retro, aptus est regno Dei.» → «Pode-se perguntar por que Pedro,
+  que antes da conversão fora pescador, voltou à pesca depois da conversão, dizendo a
+  Verdade, Lc 9: “Ninguém que lança a mão ao arado e olha para trás é apto para o reino de
+  Deus.». A aspa de abertura «Nemo ... regno Dei.» fica sem a de fecho no latim: mantive só
+  a de abertura (“) e perguntei em G; «Veritas dicat» → «dizendo a Verdade» (maiúscula, como
+  nome de Cristo); «Luc. 9» → «Lc 9». Indicação «in hom. (in Evang. 24)» → «hom. 24 sobre os
+  Evangelhos»; a ordem do número difere da tabela; perguntado em G.
+- **secao 1 trecho 6** — «Et cur non invenit, cum Dominus promiserit dicens, Matth. 6:
+  «Quaerite primum regnum Dei et justitiam ejus, et haec omnia apponentur Vobis?» → «E por
+  que não achou, tendo o Senhor prometido, dizendo, Mt 6: “Buscai primeiro o reino de Deus e
+  a sua justiça, e todas estas coisas vos serão acrescentadas?». A citação «Quaerite ...
+  Vobis?» abre e fecha no latim; mantive o par “ ” e o «?» dentro; «apponentur Vobis» (com V
+  maiúsculo no latim) → «vos serão acrescentadas»; «Matth. 6» → «Mt 6».
+- **secao 1 trecho 6** — «nam quis alius pisces qui caperentur apposuit, qui non ob aliud
+  credendus est eis ingessisse penuriam, qua cogerentur ire piscatum, nisi dispositum volens
+  exhibere miraculum?» → «pois quem outro pôs os peixes que seriam apanhados, e que não por
+  outra razão se deve crer que lhes trouxe a penúria, pela qual fossem obrigados a ir
+  pescar, senão porque queria exibir o milagre que dispusera?». «quis alius ... apposuit,
+  qui non ob aliud credendus est eis ingessisse penuriam, qua cogerentur ire piscatum, nisi
+  dispositum volens exhibere miraculum» → «quem outro pôs ..., e que não por outra razão se
+  deve crer que lhes trouxe a penúria, pela qual fossem obrigados a ir pescar, senão porque
+  queria exibir o milagre»; o relativo «qui» tem por antecedente «quis alius» (o Senhor);
+  pergunta em G.
+- **secao 1 trecho 7** — «84 ut supra» → «hom. 24, como acima». Indicação «in hom. (84 ut
+  supra)»: o 84 é erro de impressão; lido 24 (D5, l471:1699:1568), pois o trecho cita a
+  «hom. 24» de Gregório e os blocos vizinhos trazem 24; traduzi «hom. 24, como acima».
+- **secao 1 trecho 7** — «Matthaeus vero ad telonii negotium non resedit Sunt enim pleraque
+  negotia quae sine peccatis exhiberi aut vix aut nullatenus possunt.» → «Mateus, porém, não
+  voltou a sentar-se ao ofício do telônio. Há, com efeito, muitos ofícios que sem pecados ou
+  dificilmente ou de modo nenhum podem ser exercidos.». «resedit» → «voltou a sentar-se» (de
+  «resideo»); «telonii negotium» → «ofício do telônio» (sem precedente em portugues/); falta
+  ponto depois de «resedit»: pus ponto; «aut vix aut nullatenus» → «ou dificilmente ou de
+  modo nenhum»; perguntado em G.
+- **secao 1 trecho 10** — «Miserunt ego, et jam non valebant» → «Lançaram-na, pois, e já não
+  podiam puxá-la». «Miserunt ego» → «Miserunt ergo» (D5, l471:1625:3401); traduzi
+  «Lançaram-na, pois» (como no Evangelho do mesmo capítulo).
+- **secao 1 trecho 17** — «Deinde aliud signum ponitur cum subditur: Ut ergo descenderunt in
+  terram, viderunt prunas positas, et piscem superpositum, et panem. Non enim adhuc ex
+  materia superposita operatur, sed ad id quod est mirabilius ducit signa, ostendens quoniam
+  et ex subjecta materia ante crucem miracula faciebat propter quamdam dispensationem.» →
+  «Em seguida põe-se outro sinal, quando se acrescenta: Como, pois, desceram à terra, viram
+  brasas postas, e um peixe posto por cima, e pão. Ainda não opera, com efeito, a partir de
+  matéria posta por cima, mas conduz os sinais ao que é mais admirável, mostrando que também
+  a partir de matéria subjacente fazia milagres antes da cruz, por certa dispensação.». «ex
+  subjecta materia» → «a partir de matéria subjacente»; «Non enim adhuc ex materia
+  superposita operatur» → «Ainda não opera, com efeito, a partir de matéria posta por cima»;
+  «ad id quod est mirabilius ducit signa» → «conduz os sinais ao que é mais admirável»;
+  obscuro; perguntado em G.
+- **secao 1 trecho 21** — «Cum autem non erat, ante solis Christi praesentiam» → «Quando era
+  noite, porém, antes da presença do sol Cristo». «non erat» → «nox erat» (D5,
+  l472:1208:3106): sem «nox» a frase não tem sujeito e o resto do trecho («ante solis
+  Christi praesentiam») pede a noite; «solis Christi» → «do sol Cristo».
+- **secao 1 trecho 23** — «Littus etiam finis est maris; et ideo finem significat saeculi.
+  Sicut enim in hoc loco qualiter in fine saeculi futura sit, ita Dominus alia piscatione
+  significavit Ecclesiam qualiter nunc sit» → «A praia também é o fim do mar; e por isso
+  significa o fim do século. Assim, com efeito, como neste lugar significou como será a
+  Igreja no fim do século, assim o Senhor significou com outra pesca a Igreja como é agora».
+  Frase obscura («Sicut enim in hoc loco qualiter in fine saeculi futura sit, ita ...»): o
+  verbo «significavit» está só no segundo membro; traduzi à letra, pondo «como será» e «como
+  é» como pedem os dois «qualiter»; perguntado em G.
+- **secao 1 trecho 23** — «Laxate, inquit Luc. 5, retia vestra in capturam:»» → «Lançai, diz
+  Lc 5, as vossas redes para a captura:”». A citação «Laxate ... in capturam:» abre e fecha
+  no latim; mantive o par “ ”; «inquit Luc. 5» dentro da citação → «diz Lc 5».
+- **secao 1 trecho 26** — «Psal. 59: «Annuntiavi» → «Sl 39: “Anunciei». «Psal. 59» → «Psal.
+  39» (D5, l472:1701:3148): o versículo «Annuntiavi, et locutus sum; multiplicati sunt super
+  numerum» é o Sl 39,6 (conferência pelo número de Parma; a Vulgata não foi consultada nesta
+  oficina, ver limitações); traduzi «Sl 39».
+- **secao 1 trecho 27** — «Ducamus etiam per trigonum decem et septem, veniunt quinquaginta
+  unum.» → «Conduzamos também dezessete por um triângulo: vêm cinquenta e um.». «Ducamus ...
+  per trigonum decem et septem» é elíptico: «ducere» em conta é «multiplicar» (17 × 3 = 51);
+  traduzi «Conduzamos também dezessete por um triângulo: vêm cinquenta e um», à letra;
+  alternativa em G; indicação «(homil. 24 in Evang.)» → «hom. 24 sobre os Evangelhos».
+- **secao 1 trecho 28** — «Cum enim dixisset Dominus Matth. 5: «Non veni solvere legem, sed
+  implere:» daturus Spiritum utique per quem lex posset impleri, paucis verbis interpositis
+  ait ibidem: «Qui fecerit et docuerit, magnus vocabitur in regno caelorum.»» → «Tendo dito,
+  com efeito, o Senhor, Mt 5: “Não vim abolir a lei, mas cumpri-la:” havendo de dar o
+  Espírito, por quem a lei pudesse ser cumprida, com poucas palavras interpostas diz ali
+  mesmo: “Quem fizer e ensinar, será chamado grande no reino dos céus.”». Duas citações,
+  cada uma com par de aspas no latim («Non veni ... implere:» e «Qui fecerit ...
+  caelorum.»): mantive os dois pares “ ”; «Matth. 5» → «Mt 5»; «daturus Spiritum» → «havendo
+  de dar o Espírito».
+- **secao 2 trecho 3** — «Corpora autem justorum quae in resurrectione futura sunt, neque
+  ligno vitae indigebunt, quo fiat ut nullo morbo, vel senectute inveterata moriantur, neque
+  ullis aliis corporalibus nutrimentis, quibus esuriendi atque sitiendi qualiscumque
+  molestia devitetur; quoniam certo et inviolabili munere immortalitatis induentur, ut non
+  nisi velint, possibilitate, non necessitate vescantur: non enim potestas, sed egestas
+  edendi et bibendi talibus corporibus auferetur; sicut et Salvator noster post
+  resurrectionem jam quidem in spirituali carne, sed tamen vera, cibum ac potum cum
+  discipulis sumpsit» → «Os corpos dos justos, porém, que haverão de existir na
+  ressurreição, nem precisarão da árvore da vida, para que não morram de nenhuma doença, nem
+  de velhice inveterada, nem de quaisquer outros alimentos corporais, pelos quais se evite o
+  incômodo, seja qual for, de ter fome e sede; porque serão revestidos de um dom certo e
+  inviolável de imortalidade, de modo que só se alimentem se quiserem, por possibilidade,
+  não por necessidade: não se tirará, com efeito, a potência, mas a carência de comer e de
+  beber a tais corpos; assim como também o nosso Salvador, depois da ressurreição, já em
+  carne espiritual, mas contudo verdadeira, tomou comida e bebida». «neque ligno vitae
+  indigebunt, quo fiat ut nullo morbo, vel senectute inveterata moriantur» → «nem precisarão
+  da árvore da vida, para que não morram de nenhuma doença, nem de velhice inveterada»;
+  «possibilitate, non necessitate» → «por possibilidade, não por necessidade»; «non enim
+  potestas, sed egestas edendi ... auferetur» → «não se tirará, com efeito, a potência, mas
+  a carência de comer»; indicação «13 de civit. Dei (cap. 22)» → «13 da Cidade de Deus (cap.
+  22)» (sem forma na tabela; G).
+- **secao 2 trecho 7** — «Per hoc etiam quod cum septem discipulis ultimum convivium
+  celebrat, eos tantummodo qui septiformi gratia sancti Spiritus pleni sunt; futuros secum
+  in aeterna refectione denuntiat» → «Também porque celebra o último convívio com sete
+  discípulos, anuncia». «septiformi gratia» → «graça setiforme»; «in aeterna refectione» →
+  «na refeição eterna»; o ponto e vírgula do latim depois de «pleni sunt;» tirado na
+  tradução, onde a oração «futuros secum ... denuntiat» é completiva; perguntado em G.
+- **secao 2 trecho 9** — «Quod non ad ipsas demonstrationes, sed ad dies referre debemus;
+  idest, primo die cum resurrexisset, et post octo, quando Thomas vidit et credidit, et hoc
+  die quando hoc de piscibus fecit, et deinde quoties voluit, usque ad diem quadragesimum
+  quo ascendit in caelum,» → «O que devemos referir não às próprias demonstrações, mas aos
+  dias; isto é, no primeiro dia, quando ressuscitou, e depois de oito dias, quando Tomé viu
+  e creu, e neste dia, quando fez isto com os peixes, e depois quantas vezes quis, até o dia
+  quadragésimo, em que subiu ao céu,». «referre debemus» → «devemos referir»; «idest» →
+  «isto é»; o bloco termina em vírgula no latim: mantive a vírgula; indicação «(ut supra)» →
+  «como acima»; perguntado em G.
+- **secao 2 trecho 10** — «Invenimus autem apud quatuor Evangelistas decies commemoratum
+  Dominum visum esse post resurrectionem. Semel ad monumentum a mulieribus iterum eisdem
+  regredientibus a monumento in itinere; tertio Petro; quarto duobus euntibus in castellum;
+  quinto pluribus in Hierusalem, ubi non erat Thomas; sexto ubi vidit eum Thomas; septimo ad
+  mare Tiberiadis: octavo omnibus undecim in monte Galilaeae secundum Matthaeum; nono, ut
+  dicit Marcus, novissime recumbentibus, quia jam non erant in terra cum illo convivaturi;
+  decimo ipso die ascensionis, non jam in terra, sed elevatum in nube.» → «Encontramos,
+  porém, entre os quatro evangelistas, mencionado dez vezes que o Senhor foi visto depois da
+  ressurreição. Uma vez junto ao monumento, pelas mulheres; a segunda, às mesmas, quando
+  voltavam do monumento, no caminho; a terceira, a Pedro; a quarta, aos dois que iam ao
+  povoado; a quinta, a muitos em Jerusalém, onde não estava Tomé; a sexta, onde o viu Tomé;
+  a sétima, junto ao mar de Tiberíades: a oitava, a todos os onze no monte da Galileia,
+  segundo Mateus; a nona, como diz Marcos, por último, aos que estavam reclinados, porque já
+  não haveriam de banquetear-se com ele na terra; a décima, no próprio dia da ascensão, não
+  já na terra, mas elevado na nuvem.». «in castellum» → «ao povoado» (precedente:
+  «castellum» → «povoado»); «Hierusalem» → «Jerusalém»; «novissime recumbentibus» → «por
+  último, aos que estavam reclinados»; «convivaturi» → «que haveriam de banquetear-se com
+  ele»; «de conc. Evang.» → «Harmonia dos evangelistas» (a tabela traz «de cons. Evang.»; a
+  abreviatura do latim difere: perguntado em G).
+- **secao 3 trecho 1** — «Finito prandio, commissionem ovium mundi Petro commendat, non
+  aliis: unde dicitur: Cum ergo prandissent, dicit Simoni Petro Jesus: Simon Joannis,
+  diligis me plus his?» → «Terminado o almoço, confia a Pedro, e não aos outros, o encargo
+  das ovelhas do mundo: por isso se diz: Como, pois, almoçaram, diz Jesus a Simão Pedro:
+  Simão de João, amas-me mais do que estes?». «Finito prandio» (ablativo absoluto) →
+  «Terminado o almoço»; «commissionem ovium mundi» → «o encargo das ovelhas do mundo»; o
+  latim termina «his?.» com ponto solto: tirei o ponto; perguntado em G.
+- **secao 3 trecho 3** — «Dicitur autem Simon Joannis, idest filius Joannis carnalis patris.
+  Mystice autem Simon obediens, Joannes gratia et merito hoc nomine vocatur, idest obediens
+  gratiae Dei, ut ostendatur, quod ardentiori eum caritate amplectitur, non meriti humani,
+  sed divini esse munera.» → «Diz-se, porém, Simão de João, isto é, filho de João, pai
+  carnal. Misticamente, porém: Simão, obediente; João, graça; e com razão é chamado por este
+  nome, isto é, obediente à graça de Deus, para que se mostre que os dons com que o abraça
+  com mais ardente caridade são não do mérito humano, mas divinos.». «Simon obediens,
+  Joannes gratia» → «Simão, obediente, e João, graça» (etimologias); «ardentiori eum
+  caritate amplectitur» → «com que o abraça com mais ardente caridade»; «non meriti humani,
+  sed divini esse munera» → «são não do mérito humano, mas divinos» (os «munera» são os
+  dons): o texto é de sintaxe dura; perguntado em G.
+- **secao 3 trecho 4** — «Dum autem Dominus moreretur, timuit et negavit; resurgens autem
+  Dominus amorem inseruit, timorem fugavit: nam quando negavit, mori timuit: resurgente
+  Domino quid timeret, in quo mortem mortuam reperiret?» → «Enquanto o Senhor morria, porém,
+  temeu e negou; ressurgindo, porém, o Senhor, semeou o amor, afugentou o temor: pois,
+  quando negou, temeu morrer: ressurgido o Senhor, que haveria de temer, naquele em quem
+  achasse a morte morta?». «resurgens autem Dominus amorem inseruit, timorem fugavit» →
+  «ressurgindo, porém, o Senhor, semeou o amor, afugentou o temor»; «in quo mortem mortuam
+  reperiret» → «naquele em quem achasse a morte morta» (subjuntivo de pergunta retórica); o
+  ponto solto depois do «?» foi tirado e o «unde» ficou «por isso»; perguntado em G;
+  indicação «in serm. Pas. (serm. 149 de temp.)» → «no sermão da Páscoa (sermão 149 do
+  tempo)».
+- **secao 3 trecho 5** — «hom. 37» → «hom. 87». Indicação «(hom. 37)»: o 37 é erro de
+  impressão; lido 87 (D5, l474:1012:749), pois os blocos vizinhos citam a hom. 87 de
+  Crisóstomo e as homilias 37 não são sobre este lugar; traduzi «hom. 87».
+- **secao 3 trecho 6** — «Merito dicitur Petro, Diligis me? et respondet, Amo te, eique
+  dicitur: Pasce agnos meos: ubi etiam demonstratur unum atque idem esse amorem et
+  dilectionem: nam etiam Dominus novissime non ait, Diligis me, sed Amas me.» → «Com razão
+  se diz a Pedro: Amas-me? e responde: Amo-te, e lhe é dito: Apascenta os meus cordeiros:
+  onde também se demonstra que um e o mesmo é o amor e a dileção: pois também o Senhor, por
+  último, não disse: Diligis me, mas: Amas me.». «ubi etiam demonstratur unum atque idem
+  esse amorem et dilectionem» → «onde também se demonstra que um e o mesmo é o amor e a
+  dileção»; «diligis» → «amas» e «amas» → «estimas»: Agostinho distingue os dois verbos
+  («Diligis me» / «Amas me»): traduzi «Amas-me?» para «Diligis me?» e «Estimas-me» para
+  «Diligis me», e «Amas-me» para «Amas me» no fim; perguntado em G.
+- **secao 3 trecho 10** — «Inde ergo contristatus est quod saepe interrogatus esset ab eo
+  qui sciverat quod interrogabat, et donaverat quod audiebat. Veraciter ergo respondit, et
+  de intimo cordis protulit amantis vocem» → «Entristeceu-se, portanto, por isso: por ter
+  sido muitas vezes interrogado por aquele que sabia o que interrogava, e que tinha dado o
+  que ouvia. Respondeu, pois, com verdade, e do íntimo do coração proferiu a voz de quem
+  ama». «quod saepe interrogatus esset ab eo qui sciverat quod interrogabat, et donaverat
+  quod audiebat» → «por ter sido muitas vezes interrogado por aquele que sabia o que
+  interrogava, e que tinha dado o que ouvia»; «de intimo cordis protulit amantis vocem» →
+  «do íntimo do coração proferiu a voz de quem ama»; indicação «de Verb. Dom.» → «Sobre as
+  palavras do Senhor» (sem forma na tabela; perguntado em G).
+- **secao 3 trecho 14** — «quisquis enim seipsam, non Deum amat, non amat se: qui enim non
+  potest vivere de se, moritur utique amando se: non ergo se amat qui ne vivat se amat. Cum
+  vero ille diligitur de quo vivitur, non se diligendo magis se diligit qui propterea non se
+  diligit ut eum diligat de quo vivit.» → «quem, com efeito, ama a si mesmo, não a Deus, não
+  se ama: quem, com efeito, não pode viver de si, morre certamente amando-se a si: não se
+  ama, portanto, quem se ama para não viver. Quando, porém, é amado aquele de quem se vive,
+  ama-se mais, não se amando, aquele que por isso não se ama: para amar aquele de quem
+  vive.». «seipsam» (forma feminina no latim, com «quisquis») → «a si mesmo»; «non potest
+  vivere de se» → «não pode viver de si»; «non ergo se amat qui ne vivat se amat» → «não se
+  ama, portanto, quem se ama para não viver»; o último período («Cum vero ille diligitur de
+  quo vivitur») é obscuro; traduzi à letra; perguntado em G.
+- **secao 4 trecho 2** — «Et attende quod non facile invenitur quis, ex eis qui apti fuerint
+  ad hoc opus, ut cito transeat de hac vita;» → «E atende que não se encontra facilmente
+  alguém, dos que forem aptos para esta obra, que passe depressa desta vida;». «quis, ex eis
+  qui apti fuerint ad hoc opus, ut cito transeat» → «alguém, dos que forem aptos para esta
+  obra, que passe depressa» (consecutiva implícita); «attende» → «atende» (apóstrofe a um só
+  leitor: «tu»); indicação «super Matth.» → «sobre Mateus» (sem forma na tabela; perguntado
+  em G).
+- **secao 4 trecho 3** — «Hoc est, crucifigeris. Ad hoc autem ut venias, alius te cinget, et
+  ducet quo non vis.» → «Isto é, serás crucificado. Para isto, porém, que venhas, outro te
+  cingirá, e te conduzirá aonde não queres.». «Hoc est» → «Isto é»; «Ad hoc autem ut venias»
+  é sintaxe dura (elíptica), traduzida à letra: «Para isto, porém, que venhas»; perguntado
+  em G.
+- **secao 5 trecho 3** — «Credo ut istius Evangelii quod per eum fuerat praedicaturus,
+  divinam excellentiam hoc modo altius commendaret.» → «Creio que, desse modo, recomendaria
+  mais altamente a divina excelência deste Evangelho, que havia de ser pregado por ele.».
+  «Credo ut ... commendaret» → «Creio que ... recomendaria» («ut» com subjuntivo depois de
+  «credo» → oração completiva); «istius Evangelii quod per eum fuerat praedicaturus» →
+  «deste Evangelho, que havia de ser pregado por ele»; o antecedente de «quod» é
+  «Evangelii»; perguntado em G.
+- **secao 5 trecho 7** — «Sed cur ejus discipulo quem prae ceteris diligebat, pro magno
+  munere longum in corpore donaverit somnum, cum beatum Petrum per ingentem martyrii gloriam
+  ab onere corporis absolverit, eique concesserit quod Paulus se concupiscere dixit Philip.
+  1: «Cupio dissolvi, et esse cum Christo? Si autem vere ibi fit quod semper sparsit fama,
+  aut ideo fit ut eo modo commendetur pretiosa ejus mors, quoniam non eam commendat
+  martyrium, aut propter aliquid aliud quod nos latet.» → «Mas por que ao seu discípulo, a
+  quem amava mais do que aos outros, como grande dom concedeu longo sono no corpo, ao passo
+  que livrou o bem-aventurado Pedro do peso do corpo pela imensa glória do martírio, e lhe
+  concedeu o que Paulo disse desejar, Fl 1: “Desejo ser desligado, e estar com Cristo? Se,
+  porém, ali de fato se faz o que a fama sempre espalhou, ou se faz para que assim se
+  recomende a sua morte preciosa, porque o martírio não a recomenda, ou por alguma outra
+  coisa que nos escapa.». «Sed cur ... donaverit somnum, cum ... absolverit, eique
+  concesserit» é uma pergunta indireta sem verbo principal; traduzi à letra, sem completar;
+  a citação de Fl 1 abre («) e não fecha no latim: mantive o “ aberto e o «?» solto dentro
+  dela; «Philip. 1» → «Fl 1»; perguntado em G; «Cupio dissolvi» → «Desejo ser desligado».
+- **secao 5 trecho 7** — «Quantum ipse sapio, meliorem qui plus diligit Christum, feliciorem
+  vero quem plus diligit Christus, facile responderem, si justitiam liberatoris nostri,
+  quemadmodum defenderem providerem.» → «Quanto eu entendo, responderia facilmente que é
+  melhor quem ama mais a Cristo, mais feliz, porém, aquele a quem Cristo ama mais, se
+  previsse como defenderia a justiça do nosso libertador.». «Quantum ipse sapio, meliorem
+  qui plus diligit Christum, feliciorem vero quem plus diligit Christus, facile responderem,
+  si justitiam liberatoris nostri, quemadmodum defenderem providerem» → «Quanto eu entendo,
+  responderia facilmente que é melhor quem ama mais a Cristo, mais feliz, porém, aquele a
+  quem Cristo ama mais, se previsse como defenderia a justiça do nosso libertador»:
+  «meliorem», «feliciorem» são acusativos de um infinitivo implícito («esse»); traduzi como
+  oração completiva; perguntado em G.
+- **secao 5 trecho 7** — «Duas vitas sibi divinitus praedicatas novit Ecclesia; quarum una
+  est in fide, altera in specie. Ista significata est per Apostolum Petrum propter
+  Apostolatus sui primatum, illa per Joannem; ideo huic dicitur, Sequere me, per imitationem
+  scilicet perferendi temporalia mala; de illo vero dicitur: Sic eum volo manere donec
+  veniam: quasi dicat: Tu me sequere per imitationem perferendi temporalia mala; ille maneat
+  donec sempiterna venio redditurus bona» → «A Igreja conhece duas vidas a ela divinamente
+  anunciadas, das quais uma é na fé, a outra na visão. Esta foi significada pelo apóstolo
+  Pedro por causa do primado do seu apostolado, aquela por João; por isso a este se diz:
+  Segue-me, a saber, pela imitação de suportar os males temporais; daquele, porém, se diz:
+  Assim quero que ele permaneça até que eu venha: como se dissesse: Tu, segue-me pela
+  imitação de suportar os males temporais; ele permaneça até que eu venha para retribuir os
+  bens sempiternos». «in fide, altera in specie» → «na fé, a outra na visão»; «Ista ...
+  illa» → «Esta ... aquela»; «ideo huic dicitur, Sequere me» → «por isso a este se diz:
+  Segue-me» («huic» sem antecedente claro; por sentido é Pedro; perguntado em G); «per
+  imitationem scilicet perferendi temporalia mala» → «a saber, pela imitação de suportar os
+  males temporais» («scilicet» → «a saber»); «ille maneat donec sempiterna venio redditurus
+  bona» → «ele permaneça até que eu venho, devendo retribuir os bens sempiternos» (o latim
+  traz «venio», presente).
+- **secao 5 trecho 7** — «Amet ergo cum Petrus» → «Ame-o, pois, Pedro». «cum Petrus» → «eum
+  Petrus» (D5, l475:2338:2770): «cum» preposição não tem o que reger («Amet ergo cum Petrus,
+  ut ...»); lido «eum», objeto de «Amet»: «Ame-o, pois, Pedro»; o parênteses vazio «(())»
+  mais adiante é do latim e fica; perguntado em G.
+- **secao 5 trecho 7** — «Nemo tamen istos insignes Apostolos separet: et in eo quod
+  significabat Petrus ambo erant, et in eo quod significabat Joannes ambo futuri erant.» →
+  «Ninguém, contudo, separe estes insignes apóstolos: e naquilo que Pedro significava ambos
+  estavam, e naquilo que João significava ambos haviam de estar.». «et in eo (()) quod
+  significabat Petrus ambo erant» → «e naquilo (()) que Pedro significava ambos estavam»: o
+  par de parênteses vazios «(())» é do latim e foi mantido para casar a contagem; perguntado
+  em G; «Apostolos» → «apóstolos» (minúscula). Revisor (ciclo 6): «(())» → «∅», visto na
+  imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6).
+- **secao 5 trecho 10** — «Quia igitur magna ei praedixerat Dominus, et orbem terrarum
+  commiserat, et martyrium praenuntiaverat, et amorem protestatus est ampliorem; volens et
+  Joannem communicatorem accipere, dixit: Hic autem quid? quasi diceret: Nonne eadem
+  nobiscum veniet via?» → «Porque, portanto, o Senhor lhe predissera grandes coisas, e lhe
+  confiara o orbe da terra, e lhe anunciara o martírio, e ele professou um amor maior;
+  querendo também receber João como companheiro, disse: E este? como se dissesse: Não virá
+  também conosco pelo mesmo caminho?». O sujeito muda no meio do período: «praedixerat
+  Dominus ... et amorem protestatus est ampliorem; volens et Joannem communicatorem
+  accipere, dixit» (o sujeito de «protestatus est» e de «dixit» é Pedro); traduzi «e ele
+  professou um amor maior; querendo também receber João como companheiro, disse»; perguntado
+  em G; «quasi diceret» → «como se dissesse» (fórmula fixa).
+- **secao 5 trecho 11** — «Quod vero dicitur: Dum venero quidam sic intellexerunt ac si
+  diceret: Quousque contra Judaeos, qui me crucifixerunt, veniam, percutiens illos baculo
+  Romanorum. Ajunt enim, hunc Apostolum usque ad Vespasiani tempus, cum Hierusalem capienda
+  erat, in locis illis conversatum. Vel dicit, Dum venero; idest, dum hunc volens dirigam ad
+  praedicandum te namque nunc dirigo ad orbis pontificatum: et in hoc sequere me; ipse vero
+  maneat hic donec et eum educam sicut te.» → «O que, porém, se diz: Até que eu venha,
+  alguns entenderam assim, como se dissesse: Até que eu venha contra os judeus, que me
+  crucificaram, ferindo-os com o bastão dos romanos. Dizem, com efeito, que este apóstolo
+  permaneceu naqueles lugares até o tempo de Vespasiano, quando Jerusalém ia ser tomada. Ou
+  diz: Até que eu venha; isto é, até que, querendo, eu o dirija a pregar; a ti, pois, dirijo
+  agora ao pontificado do orbe: e nisto segue-me; ele, porém, permaneça aqui até que eu o
+  conduza também como a ti.». «Dum venero quidam sic intellexerunt» não tem pontuação depois
+  da citação no latim; pus dois-pontos antes e vírgula depois; «percutiens illos baculo
+  Romanorum» → «ferindo-os com o bastão dos romanos»; «Vespasiani» → «Vespasiano» (sem
+  precedente em portugues/); «te namque nunc dirigo ad orbis pontificatum» sem pontuação
+  antes: pus ponto e vírgula; «Vel dicit» no meio do bloco → «Ou diz»; perguntado em G.
+- **secao 6 trecho 1** — «unde et alii Apostoli dicebant, Act. 2: «Nos sumus testes horum.»»
+  → «por isso também os outros apóstolos diziam, At 2: “Nós somos testemunhas destas
+  coisas.”». A citação «Nos sumus testes horum.» abre e fecha no latim: mantive o par “ ”;
+  «Act. 2» → «At 2»; «Apostoli» → «apóstolos» (minúscula).
+- **secao 6 trecho 1** — «Unde manifestum est quod nequaquam scripsi ut Christo gratiam
+  praestarem, cum tot existentibus non tot scripserim quot ceteri; sed horum plura reliqui,
+  contumelias et convicia in medium proponens. Eum autem qui ad gloriam alterius scribit
+  oportet e contrario, ea quae sunt exprobrabiliora tacere: quae vero sunt clara,
+  proponeret.» → «Daí é manifesto que de modo nenhum escrevi para prestar favor a Cristo,
+  pois, havendo tantos, não escrevi tantas coisas quantas os demais; mas deixei muitas
+  delas, propondo a público as injúrias e os ultrajes. Convém, porém, a quem escreve para a
+  glória de outro, ao contrário, calar as coisas mais censuráveis: propor, porém, as que são
+  claras.». A passagem passa à primeira pessoa («nequaquam scripsi ut Christo gratiam
+  praestarem») dentro do discurso de Crisóstomo; traduzi «escrevi» e «não escrevi tantas
+  coisas quantas os demais»; «contumelias et convicia in medium proponens» → «propondo a
+  público as injúrias e os ultrajes»; «oportet e contrario» → «Convém ... ao contrário»;
+  «proponeret» (imperfeito do subjuntivo, sem conjunção) → «propusesse»; perguntado em G.
+- **secao 6 trecho 2** — «quoniam sic verba rem quae indicatur excedunt, ut voluntas
+  loquentis nec fallentis appareat. Hunc loquendi modum graeco nomine hyperbolem vocant» →
+  «porque as palavras excedem de tal modo a coisa que se indica, que aparece a vontade de
+  quem fala e não engana. Este modo de falar chamam-no, com nome grego, hipérbole». «ut
+  voluntas loquentis nec fallentis appareat» → «que a vontade de quem fala aparece como a de
+  quem nem engana»; «graeco nomine hyperbolem vocant» → «chamam-no, com nome grego,
+  hipérbole» (a palavra grega aparece em letras latinas, sem grego no bloco); o bloco
+  termina sem ponto no latim («invenitur»): pus ponto; perguntado em G.
+
+### Avisos examinados
+
+- **secao 1 trecho 26: algarismos** — O latim traz «Psal. 59», e a tradução «Sl 39»: é o
+  erro de impressão D5 l472:1701:3148, registrado na especificação e no log; o versículo
+  citado é o Sl 39,6 pela numeração de Parma (a Vulgata não foi consultada). Não conferi na
+  imagem.
+- **secao 3 ligacao 1: razao** — A ligação repete o Evangelho palavra por palavra:
+  «Sequitur:» → «Segue-se:» e «Ait illi» → «Disse-lhe» têm uma palavra a menos em português,
+  sem omissão de sentido (razão 0,94).
+
+## jo06 — Capítulo 6 (Jo 6,1-72, numeração da Vulgata), ciclo 6 (Parma p. 326–341)
+
+Tarefa 2-03, ciclo 6: capítulo traduzido pelo tradutor da oficina em 30/12/2026 (diário de
+trabalho em `oficina/diario-do-tradutor.md`, seção jo06; commits 5e89239, 6642ecb, f1e1f4f e
+8c2aa0a (parciais) e 8cabd5f (entrega)) e revisto pelo revisor em 30/12/2026, com as
+correções `R-jo06-01` a `R-jo06-59` (`oficina/revisao.md`). Conferência em
+`revisao-traducao/jo06.json` (220 blocos, 0 erros; 5 avisos examinados; 89 dúvidas, 29 erros
+de Parma).
+
+A multiplicação dos cinco pães de cevada e dos dois peixes, junto ao mar de Tiberíades, e a
+multidão que quer arrebatá-lo para o fazer rei (6,1-15); Jesus caminha sobre o mar: «Sou eu,
+não temais» (6,16-21); a multidão o procura em Cafarnaum: «Trabalhai não pelo alimento que
+perece» e «a obra de Deus é que creiais naquele que ele enviou» (6,22-29); o maná e «Eu sou
+o pão da vida» (6,30-40); os judeus murmuram: «Ninguém pode vir a mim, se o Pai, que me
+enviou, não o atrair», e «serão todos ensináveis por Deus» (6,41-52); «Se não comerdes a
+carne do Filho do homem e não beberdes o seu sangue» (6,53-60); a palavra dura, «o espírito
+é que vivifica», os discípulos que se retiram, e Pedro: «Senhor, a quem iremos? Tu tens
+palavras de vida eterna» (6,61-72). Os trechos são de Agostinho (78), Crisóstomo (57),
+Teofilato (22), Beda (22), Alcuíno (21), Hilário (5), Gregório (2) e Glosa (1).
+
+### Correções do latim de trabalho (regra D6)
+
+Achadas na revisão, ao ler a tradução ao lado do latim, e vistas na imagem de Parma
+(archive.org), ampliada. Pela regra permanente D6, o revisor as corrige no latim e as
+registra em `revisao/decisoes.tsv` (9 decisões de leitura). As notas das dúvidas que citavam
+a forma antiga foram completadas na especificação.
+
+- p. 326 (`l338:349:4024`, leitura «=dixit:»): «Respondit eis Jesus, et dixit:»; o OCR leu
+  «dixi:».
+- p. 326 (`l338:720:3944`, leitura «=cum»): «Et cum invenissent eum» (Jo 6,25); o OCR leu
+  «eum».
+- p. 328 (`l340:672:781`, leitura «=certissime.»): «certissime.»; o OCR leu «certissimae.».
+- p. 329 (`l341:2503:3077`, leitura «=perfecte»): «perfe-/cte», dividida no fim da linha; o
+  OCR leu «perfectae».
+- p. 334 (`l346:1578:1349`, leitura «∅»): Parma imprime uma só aspa, no começo da linha (««
+  pullus iste»), e nenhuma antes de «nisi»; o OCR repetiu a aspa.
+- p. 337 (`l349:370:740`, leitura «=in»): «sed in aeternum.», em itálico, sem aspa; o OCR
+  leu «in»».
+- p. 338 (`l350:1965:2966`, leitura «=26»): «( tract. 26 )»; o OCR leu «Xxvi».
+- p. 340 (`l352:470:1159`, leitura «=Rom. 5;»): «nobis: » Rom. 5; ergo»; o OCR perdeu «5;».
+- p. 340 (`l352:977:590`, leitura «=in»): «quae in terra»; o OCR leu «jn».
+- p. 328 (imagem 340; divisão S59), p. 332 (imagem 344; S60), p. 337 (imagem 349; S61) e p.
+  338 (imagem 350; S62), `revisao/segmentacao.json`: quatro indicações que Parma imprime na
+  linha do nome do autor, em versalete, tinham ficado no começo do texto: «HILARIUS, 3 de
+  Trinitate» (seção 1, trecho 24), «HILARIUS, 8 de Trinitate.» (seção 3, trecho 14),
+  «AUGUSTINUS, 22 De civit. Dei (cap. 19).» (seção 9, trecho 8) e «HILARIUS, 8 de Trinitate
+  (post princ.)» (seção 10, trecho 9). Foram para o cabeçalho do trecho, no latim e na
+  tradução (jo06-G-08, G-14 e G-15). «(Eodem lib. cap. 28).», no trecho de Agostinho, fica
+  no texto, como Parma imprime.
+
+### O que fica como Parma imprime
+
+Conferido na imagem, salvo quando se diz outra coisa; sem mudança no latim:
+
+- seção 1, trecho 39: o cabeçalho «AU-/gustinus», em versalete: fica Agostinho, como Parma
+  imprime (outra edição dá Alcuíno; não se muda o autor da edição-base).
+- seção 2, trecho 4: «( Hom. 42 ).», dentro do trecho de Crisóstomo, sem nome de autor:
+  Parma imprime assim; fica no texto (jo06-G-05).
+- seção 3, trecho 6: «hom. 45»: o número aparece em vários trechos de Crisóstomo do
+  capítulo; fica como a edição o dá (jo06-G-07).
+- seção 6, trecho 14: «Si autem dixerimus, quod volunt discere»: fica à letra; não é erro de
+  Parma.
+- seção 7, trecho 3: «murmurando Ideo autem», sem ponto, visto na imagem: erro só de
+  pontuação; a tradução o põe (jo06-G-12).
+- seção 11, trecho 9: «Mar-/ciani (1)»: a nota (1) da p. 339 (imagem 351) diz «Nicolai
+  reponit Marcionis». A tradução fica «Marciano», como Parma, e a leitura de Nicolai fica
+  registrada aqui (jo06-G-16).
+- seção 11, trecho 21: a citação de 1Cor 4,7 abre aspas e não fecha: fica como Parma imprime
+  (jo06-G-16).
+- conferência com o Corpus Thomisticum (D8, só para conferir, sem cópia): onde ele diverge
+  de Parma e Parma não tem erro claro, a tradução segue Parma: «fuisse», «feci», «unde»,
+  «sit», «erit», «qua», «dicit», «contigit», «idest», «vobis» (Jl 2,23 da Vulgata),
+  «dimittetur», «vivificandus» e «erat».
+
+### Erros de impressão de Parma (D5)
+
+7 novos neste ciclo, acrescentados pelo revisor à tabela `revisao/erros-de-parma.tsv`
+(marcados na nota); os outros já estavam na tabela da Etapa 1.
+
+- **secao 1 trecho 1** — Parma «praenissis», lê-se «praemissis»: «discursos precedentes».
+  «praenissis» → «praemissis».
+- **secao 1 trecho 5** — Parma «studit», lê-se «studuit»: «não procurou, com efeito,
+  anunciar tudo». «studit» → «studuit».
+- **secao 1 trecho 7** — Parma «Jesus.», lê-se «Jesus,»: «Tendo Jesus levantado os olhos,
+  para que aprendêssemos». «Jesus.» → «Jesus,».
+- **secao 1 trecho 43** — Parma «ei», lê-se «et»: «o que era duro e fechado na lei». «ei» →
+  «et».
+- **secao 2 trecho 13** — Parma «eum», lê-se «cum»: «e, tendo subido ao navio etc.». «eum» →
+  «cum».
+- **secao 4 trecho 13** — Parma «contigat», lê-se «contingat»: «aconteça perguntar».
+  «contigat» → «contingat».
+- **secao 4 trecho 13** — Parma «Quia», lê-se «Quid»: «Que é isto?». «Quia» → «Quid».
+- **secao 4 trecho 10** — Parma «ei», lê-se «eis»: «Diz-lhes, pois, Jesus:». «ei» → «eis».
+- **secao 4 trecho 10** — Parma «dicit,», lê-se «dedit»: «Não Moisés deu, mas eu». «dicit,»
+  → «dedit».
+- **secao 5 evangelho** — Parma «vobis.», lê-se «vobis»: «Mas eu vos disse que também me
+  vistes». «vobis.» → «vobis».
+- **secao 5 trecho 3** — Parma «societas,», lê-se «satietas»: «aquela eterna saciedade».
+  «societas,» → «satietas».
+- **secao 5 trecho 12** — Parma «divinam», lê-se «divisam»: «como se não tivesse vontade
+  dividida do Pai». «divinam» → «divisam».
+- **secao 5 trecho 15** — Parma ««pullus», lê-se «pusillus»: «porque “se não fordes como
+  este pequenino». «pullus» → «pusillus».
+- **secao 6 trecho 6** — Parma «Domino.», lê-se «Domino,»: «Deleita-te no Senhor, e te dará
+  as petições do teu coração». «Domino.» → «Domino,».
+- **secao 6 trecho 9** — Parma «intregre», lê-se «integre»: «Assim como falamos
+  corretamente». «intregre» → «integre».
+- **secao 6 trecho 12** — Parma «Expressus», lê-se «Expressius»: «Mais expressamente,
+  contudo, está em Isaías». «Expressus» → «Expressius».
+- **secao 7 trecho 7** — Parma «sacrameni», lê-se «sacramenti»: «uma coisa é o mistério,
+  outra a virtude do mistério». «sacrameni» → «sacramenti».
+- **secao 9 trecho 1** — Parma «litgant», lê-se «litigant»: «não contendem uns com os
+  outros». «litgant» → «litigant».
+- **secao 10 evangelho** — Parma «Peter», lê-se «Pater»: «Como me enviou o Pai vivo, e eu
+  vivo pelo Pai». «Peter» → «Pater».
+- **secao 10 trecho 11** — Parma «carne.», lê-se «carne,»: «fossem julgadas desfalecidas de
+  si na carne, disse que a sua carne é pão». «carne.» → «carne,».
+- **secao 11 trecho 24** — Parma «indissolubitatis», lê-se «indissolubilitatis»: «não da
+  indissolubilidade do que se dizia». «indissolubitatis» → «indissolubilitatis».
+- **secao 11 trecho 27** — Parma «coactari:», lê-se «coarctari»: «constrangidos pela
+  vergonha». «coactari:» → «coarctari».
+- **secao 3 evangelho** — Parma «cis», lê-se «eis»: «Respondeu-lhes Jesus, e disse». «cis» →
+  «eis». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma).
+- **secao 1 trecho 5** — Parma «patientes,», lê-se «potientes»: «Desfrutando, porém, de
+  tamanha doutrina, eram movidos». «patientes» → «potientes». Achado na revisão do ciclo 6
+  (D5, visto na imagem de Parma).
+- **secao 1 trecho 20** — Parma «14:», lê-se «4»: «como diz Paulo, Rm 4:». «14» → «4».
+  Achado na revisão do ciclo 6 (D5, visto na imagem de Parma).
+- **secao 1 trecho 23** — Parma «eum», lê-se «cum»: «e por isso, quando fazia ocultamente
+  algum milagre». «eum» → «cum». Achado na revisão do ciclo 6 (D5, visto na imagem de
+  Parma).
+- **secao 5 trecho 15** — Parma «qui», lê-se «quia»: «e por isso não é lançado fora, porque,
+  sendo soberbo, foi lançado fora; a mim, com efeito,». «qui» → «quia». Achado na revisão do
+  ciclo 6 (D5, visto na imagem de Parma).
+- **secao 8 trecho 4** — Parma «11:», lê-se «10»: «dizendo, 1Cor 10: “Somos». «11» → «10».
+  Achado na revisão do ciclo 6 (D5, visto na imagem de Parma).
+- **secao 11 trecho 21** — Parma «2», lê-se «1»: «recebido? 1Cor 4.». «2» → «1». Achado na
+  revisão do ciclo 6 (D5, visto na imagem de Parma).
+
+### Correções da revisão
+
+- **secao 1 trecho 5** — «Com tamanha doutrina, porém, os pacientes eram movidos» →
+  «Desfrutando, porém, de tamanha doutrina, eram movidos». R-jo06-01 (revisor): D5: Parma
+  imprime «patientes»; a leitura é «potientes»
+- **secao 1 trecho 5** — «mas, de muitas coisas, as grandes e as poucas» → «mas, de muitas,
+  umas poucas e grandes». R-jo06-02 (revisor): construção
+- **secao 1 trecho 8** — «que sabia certíssimo» → «que sabia com toda a certeza». R-jo06-03
+  (revisor): D6: Parma imprime «certissime» (advérbio) (jo06-G-02)
+- **secao 1 trecho 8** — «Mas é outra coisa dizer que o tornava mais provado» → «Mas pode-se
+  dizer outra coisa: que o tornava mais provado». R-jo06-04 (revisor): «Sed aliud est
+  dicere»
+- **secao 1 trecho 15** — «com a maior frequência» → «como é muitíssimo usual». R-jo06-05
+  (revisor): «usitatissime»
+- **secao 1 trecho 32** — «se espantassem os que se tinham desvalorizado das cotidianas» →
+  «se espantassem aqueles para quem as cotidianas tinham perdido o valor». R-jo06-06
+  (revisor): construção
+- **secao 1 trecho 32** — «admiram-se aquilo os homens» → «daquilo se admiram os homens».
+  R-jo06-07 (revisor): construção
+- **secao 1 trecho 36** — «a medula da cevada, com efeito, tenacíssima, é coberta por palha»
+  → «a medula da cevada, com efeito, é coberta por palha tenacíssima». R-jo06-08 (revisor):
+  o adjetivo é da palha (jo06-G-04)
+- **secao 1 trecho 38** — «as quais duas pessoas prefiguravam» → «as quais duas pessoas,
+  contudo, prefiguravam». R-jo06-09 (revisor): «tamen» sem tradução
+- **secao 1 trecho 39** — «chamam-se varões, de forças» → «chamam-se viri, varões, de vires,
+  forças». R-jo06-10 (revisor): a frase dá a origem da palavra latina
+- **secao 2 evangelho** — «para o arrebatar e fazer rei» → «para o arrebatar e o fazer rei».
+  R-jo06-11 (revisor): construção
+- **secao 2 trecho 1** — «para o arrebatar e fazer rei» → «para o arrebatar e o fazer rei».
+  R-jo06-12 (revisor): como no Evangelho
+- **secao 2 trecho 3** — «reino que ora se reúne, ora é comprado» → «reino que agora se
+  reúne, agora é comprado». R-jo06-13 (revisor): registro
+- **secao 2 trecho 6** — «levantava-se, soprando um grande vento, de longe: não estava» →
+  «levantava-se, soprando um grande vento; pela distância: não estava». R-jo06-14 (revisor):
+  as três causas («a tempore», «a tempestate», a distância)
+- **secao 2 trecho 15** — «se espantam de que desfaleçam» → «se apavoram, temendo
+  desfalecer». R-jo06-15 (revisor): construção
+- **secao 2 trecho 16** — «no nossa barquinha» → «na nossa barquinha». R-jo06-16 (revisor):
+  concordância
+- **secao 2 trecho 16** — «isto é, habitar nos nossos corações» → «isto é, que habite nos
+  nossos corações». R-jo06-17 (revisor): construção
+- **secao 3 trecho 3** — «considerar a sua mente fácil» → «considerar a sua mente leviana».
+  R-jo06-18 (revisor): alternativa do tradutor (jo06-G-07)
+- **secao 3 trecho 4** — «Ora o retenham, ora o façam rei.» → «Agora, que o retenham; agora,
+  que o façam rei.». R-jo06-19 (revisor): a ironia de Agostinho
+- **secao 1 trecho 24** — «@trecho Hilário 3 da Trindade. Cinco pães» → «@trecho Hilário | 3
+  da Trindade Cinco pães». R-jo06-20 (revisor): S59: a indicação vai para o cabeçalho, como
+  no latim corrigido
+- **secao 3 trecho 14** — «@trecho Hilário 8 da Trindade. A natureza» → «@trecho Hilário | 8
+  da Trindade A natureza». R-jo06-21 (revisor): S60: a indicação vai para o cabeçalho, como
+  no latim corrigido (jo06-G-08)
+- **secao 3 trecho 15** — «isto é, nisto enviou-nos esta que traz o alimento» → «isto é,
+  nisto o enviou, trazendo-nos este alimento». R-jo06-22 (revisor): «hanc» concorda com
+  «escam» (jo06-G-08)
+- **secao 4 trecho 5** — «Não diz, porém, Que creiais nele, mas que creiais nele como em
+  quem se crê: pois nem logo quem crê a ele crê nele: com efeito, também os demônios criam a
+  ele, e não criam nele» → «Não diz, porém: Que lhe creiais, mas: Que creiais nele: pois nem
+  logo quem lhe crê crê nele: com efeito, também os demônios lhe criam, e não criam nele».
+  R-jo06-23 (revisor): «credatis ei» / «credatis in eum» (jo06-G-09)
+- **secao 4 trecho 5** — «crendo, amar, crendo, estimar» → «crendo, amar, crendo, querer
+  bem». R-jo06-24 (revisor): «diligere» distinto de «amare» no mesmo período
+- **secao 4 trecho 6** — «estando o sinal diante das mãos» → «tendo o sinal à mão».
+  R-jo06-25 (revisor): construção
+- **secao 4 trecho 10** — «e em lugar do maná, de fato, a si mesmo» → «e em lugar do maná, a
+  si mesmo». R-jo06-26 (revisor): «de fato» acrescentado
+- **secao 4 trecho 11** — «e todos os sinais eram meus» → «e todas as coisas eram sinais
+  meus». R-jo06-27 (revisor): «omnia signa mea erant»
+- **secao 5 trecho 13** — «quando discute a doença» → «quando combate a doença». R-jo06-28
+  (revisor): «discutit»
+- **secao 5 trecho 15** — «e por isso não é lançado fora aquele que, sendo soberbo, foi
+  lançado fora, pois a mim» → «e por isso não é lançado fora, porque, sendo soberbo, foi
+  lançado fora; a mim, com efeito,». R-jo06-29 (revisor): D5: Parma imprime «qui»; a leitura
+  é «quia» (jo06-G-10)
+- **secao 5 trecho 15** — «“Não está a vontade na presença do Pai em que pereça um dos
+  pequeninos:”» → «“Não é vontade diante do Pai que pereça um dos pequeninos:”». R-jo06-30
+  (revisor): construção
+- **secao 5 trecho 15** — «porque “ “se não fordes» → «porque “se não fordes». R-jo06-31
+  (revisor): D6: Parma imprime uma só aspa; o OCR a repetiu (jo06-G-10)
+- **secao 6 trecho 4** — «reza para que sejas atraído» → «ora para que sejas atraído».
+  R-jo06-32 (revisor): registro
+- **secao 6 trecho 6** — «Ário creu criatura» → «Ário creu-o criatura». R-jo06-33 (revisor):
+  objeto suprido
+- **secao 6 trecho 14** — «para que reza a Igreja» → «para que ora a Igreja». R-jo06-34
+  (revisor): registro
+- **secao 7 trecho 11** — «mas para” sempre» → «mas para sempre». R-jo06-35 (revisor): D6:
+  Parma não tem aspa («in aeternum» em itálico) (jo06-G-12)
+- **secao 8 trecho 4** — «dizendo, 1Cor 11: “Somos» → «dizendo, 1Cor 10: “Somos». R-jo06-36
+  (revisor): D5: Parma imprime «1 Corinth. 11»; a leitura é «10» (1Cor 10,17) (jo06-G-13)
+- **secao 9 trecho 6** — «e contudo quem o tomar, não viverá» → «e nem por isso quem o tomar
+  viverá». R-jo06-37 (revisor): «nec tamen qui eam sumpserit, vivet»
+- **secao 9 trecho 8** — «@trecho Agostinho 22 A Cidade de Deus (cap. 19). Há, porém» →
+  «@trecho Agostinho | 22 da Cidade de Deus (cap. 19) Há, porém». R-jo06-38 (revisor): S61:
+  a indicação vai para o cabeçalho, como no latim corrigido (jo06-G-14)
+- **secao 9 trecho 8** — «pelo qual sejam julgados mais gravemente do que, ao menos,
+  libertados mais tarde» → «pelo qual sejam antes julgados mais gravemente do que
+  libertados, ainda que mais tarde». R-jo06-39 (revisor): «quo judicentur gravius quam vel
+  tardius liberentur» (jo06-G-14)
+- **secao 9 trecho 9** — «de modo que os que os tomassem» → «de modo que os que o tomassem».
+  R-jo06-40 (revisor): concordância
+- **secao 10 trecho 3** — «de muitos bagos confluí» → «de muitos bagos conflui». R-jo06-41
+  (revisor): ortografia
+- **secao 10 trecho 3** — «e naquele em quem não permanece Cristo» → «e em quem não
+  permanece Cristo». R-jo06-42 (revisor): construção
+- **secao 10 trecho 6** — «não só até o mistério, mas na realidade» → «não apenas quanto ao
+  mistério, mas na realidade». R-jo06-43 (revisor): «sacramento tenus»
+- **secao 10 trecho 8** — «mas mostra a graça do mediador» → «mas mostrou a graça do
+  mediador». R-jo06-44 (revisor): tempo, em paralelo com «significavit»
+- **secao 10 trecho 9** — «@trecho Hilário 8 da Trindade (depois do início). Sobre a
+  verdade» → «@trecho Hilário | 8 da Trindade (depois do início) Sobre a verdade». R-jo06-45
+  (revisor): S62: a indicação vai para o cabeçalho, como no latim corrigido (jo06-G-15)
+- **secao 11 trecho 2** — «como que respondendo por si mesmos, porque não deviam.» → «como
+  que respondendo por si mesmos que não deviam.». R-jo06-46 (revisor): «quia non debebant»
+- **secao 11 trecho 14** — «Rm. Logo, é o espírito» → «Rm 5; logo, é o espírito». R-jo06-47
+  (revisor): D6: Parma imprime «Rom. 5;»; o OCR perdeu o número (jo06-G-16)
+- **secao 11 trecho 20** — «e para persuadi-los de que julguem Deus o Pai dele» → «e para
+  persuadi-los a julgar que Deus é o seu Pai». R-jo06-48 (revisor): «ut suadeat eis quod
+  Patrem ejus existiment Deum»
+- **secao 11 trecho 21** — «pois não é nada o crer» → «pois o crer não é um nada». R-jo06-49
+  (revisor): «non enim nihil est credere»
+- **secao 11 trecho 21** — «recebido? 2Cor 4.» → «recebido? 1Cor 4.». R-jo06-50 (revisor):
+  D5: Parma imprime «2 Corinth. 4»; a leitura é «1» (1Cor 4,7) (jo06-G-16)
+- **secao 11 trecho 21** — «de modo que nenhuma repreensão de Deus seria justa» → «de modo
+  que nenhuma repreensão a Deus seria justa». R-jo06-51 (revisor): «ita ut nulla Dei esset
+  justa reprehensio»
+- **secao 11 trecho 25** — «Não devi dizer assim» → «Não devia dizer assim». R-jo06-52
+  (revisor): «Non debui»
+- **secao 11 trecho 31** — «isto é: não sabiam» → «isto é, não sabiam». R-jo06-53 (revisor):
+  pontuação
+- **secao 11 trecho 33** — «foi subrogado outro» → «foi sub-rogado outro». R-jo06-54
+  (revisor): ortografia
+- **secao 1 trecho 20** — «como diz Paulo, Rm 14:» → «como diz Paulo, Rm 4:». R-jo06-55
+  (revisor): D5: Parma imprime «Rom. 14»; a leitura é «4» (Rm 4,17) (jo06-G-03)
+- **secao 9 trecho 8** — «@trecho Agostinho | 22 A Cidade de Deus (cap. 19)» → «@trecho
+  Agostinho | 22 da Cidade de Deus (cap. 19)». R-jo06-56 (revisor): com o número do livro,
+  «da Cidade de Deus», como «N da Trindade» e em jo08, jo20 e jo21 (uniformização do
+  revisor)
+- **secao 10 trecho 6** — «@trecho Agostinho | 21 A Cidade de Deus (cap. 27)» → «@trecho
+  Agostinho | 21 da Cidade de Deus (cap. 27)». R-jo06-57 (revisor): com o número do livro,
+  «da Cidade de Deus», como «N da Trindade» e em jo08, jo20 e jo21 (uniformização do
+  revisor)
+- **secao 2 trecho 7** — «@trecho Beda | no cap. 5 de João» → «@trecho Beda | sobre o cap. 5
+  de João». R-jo06-58 (revisor): a forma da tabela de `TRADUCAO.md` («in N cap. Joan.»),
+  como em jo05 (uniformização do revisor; jo06-G-06)
+- **secao 1 trecho 45** — «como acima, em João» → «como acima, sobre João». R-jo06-59
+  (revisor): «in Joan.» é «sobre João» (tabela de `TRADUCAO.md`; uniformização do revisor)
+
+### Escolhas, bloco a bloco
+
+- **secao 1 trecho 1** — «praenissis sermonibus» → «discursos precedentes». «praenissis» →
+  «praemissis» (D5, l339:882:1405): «praenissis» não é palavra; «sermonibus praemissis» (os
+  discursos precedentes) concorda com o sentido («furorem ex ... sermonibus natum»); «sermo»
+  → «discurso».
+- **secao 1 trecho 5** — «Tanta autem doctrina patientes, a signis magis movebantur, quod
+  grossioris mentis erat. «Signa enim (ut ait Paulus 1 Corinth. 14) non sunt data fidelibus,
+  sed infidelibus.»» → «Desfrutando, porém, de tamanha doutrina, eram movidos mais pelos
+  sinais, o que era de mente mais grosseira. “Os sinais, com efeito (como diz Paulo, 1Cor
+  14), não são dados aos fiéis, mas aos infiéis.”». «Tanta doctrina patientes» → «Com
+  tamanha doutrina, porém, os pacientes»: «doctrina» é ablativo (de meio); «a signis magis
+  movebantur, quod grossioris mentis erat» → «eram movidos mais pelos sinais, o que era de
+  mente mais grosseira»; a citação «Signa enim (ut ait Paulus 1 Corinth. 14) non sunt data
+  fidelibus, sed infidelibus.» abre e fecha no latim, com parêntese dentro: mantive o par “
+  ” e o parêntese; «1 Corinth. 14» → «1Cor 14»; «fidelibus ... infidelibus» → «aos fiéis ...
+  aos infiéis»; indicação «(hom. 40)» → «hom. 40» (o número difere dos vizinhos, hom. 41;
+  perguntado em G).
+- **secao 1 trecho 5** — «non enim studit universa annuntiare» → «não procurou, com efeito,
+  anunciar tudo». «studit» → «studuit» (D5, l339:1553:1800): «studit» não é forma de
+  «studere»; lido «studuit» (perfeito, como o «studuit» do começo do trecho); «universa
+  annuntiare» → «anunciar tudo».
+- **secao 1 trecho 7** — «Cum sublevasset oculos Jesus. ut disceremus» → «Tendo Jesus
+  levantado os olhos, para que aprendêssemos». «Jesus.» → «Jesus,» (D5, l339:1758:3107): o
+  ponto antes de «ut disceremus» corta a oração final; com vírgula, «ut disceremus» depende
+  de «Dixit»; o ponto solto depois de «hi?» (em «Unde ememus panes ut manducent hi?. Dixit»)
+  foi tirado na tradução; perguntado em G.
+- **secao 1 trecho 8** — «Neque etiam simpliciter sedebat cum discipulis suis, sed
+  diligenter loquens aliquid eis, et eos ad seipsum convertens. Deinde respiciens vidit
+  turbam ad se venientem. Cujus igitur gratia Philippum?» → «Nem sequer se sentava
+  simplesmente com os seus discípulos, mas falando-lhes diligentemente algo, e voltando-os
+  para si. Em seguida, olhando, viu a multidão que vinha a ele. Por que razão, pois,
+  Filipe?». «eos ad seipsum convertens» → «voltando-os para si»; «Cujus igitur gratia
+  Philippum?» (sem verbo) → «Por que razão, pois, Filipe?» (traduzi à letra, sem completar o
+  verbo; perguntado em G); indicação «(homil. 41)» → «hom. 41».
+- **secao 1 trecho 8** — «Nam si simpliciter factum esset, miraculum non tantum appareret;
+  nunc autem prius cogit confiteri inopiam, ut certius discat miraculi magnitudinem; unde
+  sequitur: Hoc autem dicebat tentans eum. Non quidem ignorans id quod debebat ab ipso dici;
+  sed humano more hoc dictum est. Sicut enim quod dicitur, Qui scrutatur corda hominum, non
+  ostendit ignorantiae scrutationem, sed certissimae cogitationis; ita cum hic dicit quod
+  tentavit eum, nihil aliud dicit quam quoniam sciebat certissime. Sed aliud est dicere,
+  quoniam probatiorem eum faciebat, per talem interrogationem inducens in certissimam signi
+  cognitionem. Propter hoc et Evangelista, ne infirmitate locutionis, minorationem aliquam
+  suspiceris, subjungit: Ipse enim sciebat quid esset facturus.» → «Pois, se se tivesse
+  feito simplesmente, o milagre não apareceria tanto; agora, porém, primeiro obriga a
+  confessar a carência, para que aprenda com mais certeza a grandeza do milagre; por isso se
+  segue: Dizia isto, porém, para o pôr à prova. Não por ignorar o que devia ser dito por
+  ele; mas isto foi dito à maneira humana. Assim como, com efeito, o que se diz, Aquele que
+  perscruta os corações dos homens, não mostra perscrutação de ignorância, mas de pensamento
+  certíssimo; assim, quando aqui diz que o pôs à prova, não diz outra coisa senão que sabia
+  com toda a certeza. Mas pode-se dizer outra coisa: que o tornava mais provado,
+  conduzindo-o, por tal interrogação, ao conhecimento certíssimo do sinal. Por isso também o
+  evangelista, para que, pela fraqueza da locução, não suspeites alguma diminuição,
+  acrescenta: Pois ele mesmo sabia o que havia de fazer.». «Qui scrutatur corda hominum» →
+  «Aquele que perscruta os corações dos homens»; «quoniam sciebat certissimae» → «que sabia
+  certíssimo» (o latim traz «certissimae», dativo/genitivo sem núcleo; traduzi à letra;
+  perguntado em G); «ne infirmitate locutionis, minorationem aliquam suspiceris» → «para
+  que, pela fraqueza da locução, não suspeites alguma diminuição» (apóstrofe a um só leitor:
+  «tu»); «Ipse enim sciebat quid esset facturus» → «Pois ele mesmo sabia o que havia de
+  fazer». Revisor (ciclo 6): «a» → «∅», visto na imagem de Parma ampliada pelo revisor
+  (ciclo 6); o latim foi corrigido (D6).
+- **secao 1 trecho 11** — ««Non habent necesse ire: date eis vos manducare.» Intelligitur
+  igitur, post haec verba Dominum inspexisse multitudinem, et dixisse Philippo quod Joannes
+  commemorat, alii autem praetermiserunt.» → «“Não têm necessidade de ir: dai-lhes vós de
+  comer.” Entende-se, portanto, que depois destas palavras o Senhor olhou para a multidão, e
+  disse a Filipe o que João menciona, e os outros omitiram.». A citação «Non habent necesse
+  ire: date eis vos manducare.» abre e fecha no latim: mantive o par “ ”; «date eis vos
+  manducare» → «dai-lhes vós de comer» (apóstrofe plural, sem «tu»).
+- **secao 1 trecho 20** — «Discamus autem hic qui voluptati attendimus quae comedebant
+  mirabiles viri illi et magni, et quantitatem eorum quae inferebantur, et vilitatem mensae
+  eorum. Nondum autem apparentibus panibus jussit eos discumbere, ut discas quoniam non
+  entia ut entia ei subsistunt, sicut Paulus ait Rom. 14: «Qui vocat ea quae non sunt,
+  tamquam ea quae sunt.» Sequitur enim: Dicit eis Jesus: Facite homines discumbere.» →
+  «Aprendamos aqui, nós que atendemos ao prazer, o que comiam aqueles homens admiráveis e
+  grandes, e a quantidade do que se servia, e a vileza da sua mesa. Não aparecendo ainda os
+  pães, mandou-os recostar-se, para que aprendas que as coisas que não existem existem para
+  ele como existentes, como diz Paulo, Rm 4: “O que chama as coisas que não são, como as que
+  são.” Segue-se, com efeito: Diz-lhes Jesus: Fazei que os homens se recostem.». «Discamus»
+  (exortativo) → «Aprendamos»; «qui voluptati attendimus» → «nós que atendemos ao prazer»;
+  «ut discas quoniam non entia ut entia ei subsistunt» → «para que aprendas que as coisas
+  que não existem existem para ele como existentes» (apóstrofe a um só leitor: «tu»); a
+  citação «Qui vocat ea quae non sunt, tamquam ea quae sunt.» abre e fecha no latim: mantive
+  o par “ ”; «Rom. 14» → «Rm 14» (mantive o número do latim; não conferi a referência
+  bíblica; perguntado em G).
+- **secao 1 trecho 21** — «Ad litteram homines discumbere dicimus jacendo comedere more
+  antiquo; unde sequitur: Erat autem fenum multum in loco.» → «Dizemos, à letra, que os
+  homens se recostam por comerem deitados, à maneira antiga; por isso se segue: Havia,
+  porém, muita erva no lugar.». «jacendo comedere more antiquo» → «por comerem deitados, à
+  maneira antiga»; «fenum» → «erva» («fenum» → «erva», como no Evangelho do bloco 1, na
+  glosa de Teofilato «herba viridis» e em Is 40 «Omnis caro fenum»; alternativa «feno»:
+  perguntado em G).
+- **secao 1 trecho 23** — «Sed quare paralyticum debens sanare non orat, neque suscitans
+  mortuos, neque mare quietans; hic autem orat gratias agens? Ut scilicet ostendat, eos qui
+  comestionem incipiunt, gratias agere oportere Deo. Sed et aliter in minoribus maxime orat,
+  ut discas quod non propter indigentiam orat. Si enim indigeret orare, multo magis in
+  majoribus hoc fecisset; quia vero illa ex auctoritate facit, manifestum est quod hic
+  condescendendo nobis, orat: et adhuc quoniam turba multa erat praesens, oportebat eis
+  suaderi quod secundum voluntatem Dei advenerat: et ideo eum occulte aliquod miraculum
+  faciebat, non orabat; sed coram multis orabat, ne crederent quod esset Deo contrarius» →
+  «Mas por que, devendo sanar o paralítico, não ora, nem ao ressuscitar os mortos, nem ao
+  acalmar o mar; aqui, porém, ora dando graças? Para mostrar, a saber, que os que começam a
+  refeição devem dar graças a Deus. Mas também de outro modo, nas coisas menores ora
+  sobretudo, para que aprendas que não ora por carência. Se, com efeito, precisasse orar,
+  muito mais o teria feito nas maiores; mas, como faz aquelas por autoridade, é manifesto
+  que aqui ora condescendendo conosco: e ainda porque a multidão era numerosa e estava
+  presente, convinha persuadi-los de que viera segundo a vontade de Deus: e por isso, quando
+  fazia ocultamente algum milagre, não orava; mas orava diante de muitos, para que não
+  cressem que era contrário a Deus». «debens sanare» → «devendo sanar»; «neque suscitans
+  mortuos, neque mare quietans» → «nem ao ressuscitar os mortos, nem ao acalmar o mar»; «Ut
+  scilicet ostendat, eos qui comestionem incipiunt, gratias agere oportere Deo» → «Para
+  mostrar, a saber, que os que começam a refeição devem dar graças a Deus» («oportere» →
+  «devem»; a fórmula «oportet» é «convém», mas aqui o infinitivo depende de «ostendat»:
+  traduzi «devem»); «ut discas» → «para que aprendas» (tu); o bloco termina sem ponto no
+  latim: mantive sem ponto; perguntado em G.
+- **secao 1 trecho 24** — «@trecho Hilarius | 3 de Trinitate.» → «@trecho Hilário | 3 da
+  Trindade». A indicação «3 de Trinitate.» vem dentro do texto, sem cabeçalho: traduzi-a no
+  lugar («3 da Trindade.»); pode ser corte errado de bloco; perguntado em G; «subrepunt in
+  frangentium manus quaedam fragmentorum procreationes» → «insinuam-se nas mãos dos que
+  partem certas produções de pedaços»; «est quod non erat, Videtur quod non intelligitur» →
+  «é o que não era, vê-se o que não se entende». Revisor (ciclo 6): Parma imprime a
+  indicação na linha do nome do autor, em versalete; ela foi para o cabeçalho do trecho
+  (S59), no latim e na tradução.
+- **secao 1 trecho 29** — «Nondum pleni fide Dominum vocant Prophetam, qui nondum Deum
+  dicere noverant; sed jam multum profecerant ex virtute miraculi, qui eum secernentes ab
+  aliis, Prophetam vocabant, sicut sciebant in populo illo Prophetas aliquando miracula
+  fecisse: nec falluntur si dicunt eum Prophetam, cum ipse Dominus vocaverit se Prophetam,
+  dicens Lucae 13: «Non capit Prophetam perire extra Hierusalem.»» → «Ainda não cheios de fé
+  chamam ao Senhor Profeta, eles que ainda não sabiam dizer Deus; mas já tinham progredido
+  muito pela virtude do milagre, eles que, separando-o dos outros, o chamavam Profeta, como
+  sabiam que naquele povo os profetas por vezes fizeram milagres: e não se enganam se o
+  dizem Profeta, pois o próprio Senhor se chamou Profeta, dizendo em Lc 13: “Não cabe que um
+  profeta pereça fora de Jerusalém.”». «Prophetam» → «Profeta» (maiúscula); «sicut sciebant
+  in populo illo Prophetas aliquando miracula fecisse» → «como sabiam que naquele povo os
+  profetas por vezes fizeram milagres» (minúscula para os profetas em geral); «Lucae 13» →
+  «Lc 13»; «Non capit Prophetam perire extra Hierusalem» → «Não cabe que um profeta pereça
+  fora de Jerusalém» (alternativa: «Não é possível...»; perguntado em G).
+- **secao 1 trecho 36** — «Quinque autem panes hordeacei significant veterem legem: sive
+  quia nondum spiritualibus, sed adhuc carnalibus data est lex, idest quinque corporis
+  sensibus deditis: nam et ipsae turbae quinque millia hominum fuerunt sive quia per Moysen
+  lex ipsa data est: Moyses enim quinque libros scripsit. Et quod hordeacei erant panes,
+  bene significavit vel ipsam legem, quae ita data erat ut in ea vitale animae alimentum
+  corporalibus sacramentis obtegeretur» → «Os cinco pães de cevada significam a lei antiga:
+  ou porque a lei foi dada ainda não aos espirituais, mas aos carnais, isto é, aos entregues
+  aos cinco sentidos do corpo: pois também as próprias multidões foram cinco mil homens; ou
+  porque a lei foi dada por Moisés: Moisés, com efeito, escreveu cinco livros. E o fato de
+  os pães serem de cevada, significou bem ou a própria lei, que fora dada de tal modo que
+  nela o alimento vital da alma se cobria com mistérios corporais». «sive ... sive» → «ou
+  ... ou»; «quinque corporis sensibus deditis» → «aos entregues aos cinco sentidos do
+  corpo»; «in ea vitale animae alimentum corporalibus sacramentis obtegeretur» → «nela o
+  alimento vital da alma se cobria com mistérios corporais» («sacramentum» → «mistério»,
+  glossário); «hordei enim medulla tenacissima palea tegitur» → «a medula da cevada, com
+  efeito, é cobertíssima por palha» («tenacissima» → «tenacíssima», adjetivo de «medulla»;
+  «tegitur» → «é coberta»; perguntado em G); indicação «lib. 83 Quaest. (quaest. 61 in
+  princ.)» → «Oitenta e três questões (questão 61, no início)».
+- **secao 1 trecho 40** — «Puer autem qui ista habebat, forte populus Israel erat, qui sensu
+  puerili ea portabat, nec manducabat. Illa enim quae portabat, clausa onerabant, aperta
+  pascebant.» → «O menino que tinha estas coisas, talvez fosse o povo de Israel, que as
+  levava com sentido pueril, e não as comia. As que levava, com efeito, fechadas o oneravam,
+  abertas o apascentavam.». «forte ... erat» → «talvez fosse» (talvez pede o subjuntivo; o
+  latim traz o indicativo «erat»; alternativa em G); «clausa onerabant, aperta pascebant» →
+  «fechadas o oneravam, abertas o apascentavam»; indicação «super Joan. (tract. 24)» →
+  «sobre João (tratado 24)».
+- **secao 1 trecho 41** — «Pulchre autem dicit: Haec quid sunt inter tantos? quia lex vetus
+  parum proficiebat, quousque eam suis manibus suscepit: idest, opere implevit, et eamdem
+  spiritualiter intelligendam esse docuit: Hebr 7: «quia lex neminem ducebat ad perfectum.»»
+  → «Bem diz, porém: Mas que é isto para tantos? porque a lei antiga pouco aproveitava, até
+  que ele a tomou em suas mãos: isto é, a cumpriu pela obra, e ensinou que ela mesma devia
+  ser entendida espiritualmente: Hb 7: “a lei não conduzia ninguém à perfeição.”». «Haec
+  quid sunt inter tantos?» é a citação do Evangelho; «quousque eam suis manibus suscepit» →
+  «até que ele a tomou em suas mãos»; a citação «quia lex neminem ducebat ad perfectum.»
+  abre e fecha no latim, com «Hebr 7» antes: «Hb 7»; mantive o par “ ”; o «quia» que abre a
+  citação bíblica não se traduz (lição: «quia» que abre fala); perguntado em G.
+- **secao 1 trecho 43** — «quod durum erat ei clausum in lege» → «o que era duro e fechado
+  na lei». «ei» → «et» (D5, l342:593:474): «quod durum erat ei clausum» não tem sentido com
+  «ei» (dativo sem referente); com «et», «durum et clausum» (duro e fechado); «Dominus etiam
+  tamquam frangendo et aperiendo» → «O Senhor também, como que partindo e abrindo».
+- **secao 1 trecho 44** — «Quia autem ignorantia populi erat in lege, propterea tentatio
+  Domini ignorantiam discipuli demonstrabat. Super fenum autem discumbebant, quia carnaliter
+  sapiebant, et in carnalibus quiescebant: «Omnis enim caro fenum:» Isa. 40.» → «Porque,
+  porém, havia ignorância do povo na lei, por isso a prova do Senhor demonstrava a
+  ignorância do discípulo. Recostavam-se, porém, sobre a erva, porque sentiam carnalmente, e
+  repousavam nas coisas carnais: “Toda carne, com efeito, é erva:” Is 40.». «propterea
+  tentatio Domini ignorantiam discipuli demonstrabat» → «por isso a prova do Senhor
+  demonstrava a ignorância do discípulo»; «Super fenum autem discumbebant» → «Recostavam-se,
+  porém, sobre a erva»; a citação «Omnis enim caro fenum:» abre e fecha no latim: mantive o
+  par “ ” e o dois-pontos dentro; «Isa. 40» → «Is 40».
+- **secao 2 trecho 2** — «Non autem repugnat quod Matth. cap. 14 dixit: «Ascendit in montem
+  solus orare:» neque enim causae orandi contraria est causa fugiendi: quandoquidem et hinc
+  Dominus doceat hanc esse nobis magnam causam orandi, quando est causa fugiendi.» → «Não
+  repugna, porém, o que Mt, cap. 14, disse: “Subiu ao monte, só, para orar:” pois a causa de
+  orar não é contrária à causa de fugir: visto que também daqui o Senhor ensina que esta é
+  para nós uma grande causa de orar, quando há causa de fugir.». A citação «Ascendit in
+  montem solus orare:» abre e fecha no latim: mantive o par “ ”; «neque enim causae orandi
+  contraria est causa fugiendi» → «pois a causa de orar não é contrária à causa de fugir»;
+  «quandoquidem et hinc Dominus doceat» (subjuntivo) → «visto que também daqui o Senhor
+  ensina»; indicação «de conc. Evangel. (lib. 2, cap. 74)» → «Harmonia dos evangelistas
+  (liv. 2, cap. 74)» (a abreviatura «conc.» difere da tabela «cons.»; perguntado em G).
+- **secao 2 trecho 3** — «Erit autem aliquando manifestum regnum ejus, quando erit aperta
+  claritas sanctorum ejus, post judicium ab eo factum. Discipuli autem et turbae credentes
+  in eum, putaverunt illum sic venisse ut jam regnaret. Hoc est velle rapere et facere eum
+  regem» → «Será, porém, algum dia manifesto o seu reino, quando for aberta a claridade dos
+  seus santos, depois do juízo por ele feito. Os discípulos e as multidões, porém, crendo
+  nele, pensaram que ele tinha vindo de modo a já reinar. Isto é querer arrebatá-lo e
+  fazê-lo rei». «quando erit aperta claritas sanctorum ejus, post judicium ab eo factum» →
+  «quando for aberta a claridade dos seus santos, depois do juízo por ele feito» («claritas»
+  → «claridade»); o bloco termina sem ponto no latim («facere eum regem»): mantive sem
+  ponto; perguntado em G.
+- **secao 2 trecho 4** — «Sic igitur Jesus dimittit discipulos et ascendit in montem. (Hom.
+  42).» → «Assim, pois, Jesus despede os discípulos e sobe ao monte. (Hom. 42).». A
+  indicação «(Hom. 42).» vem dentro do texto do bloco (a homilia 42 começa aqui); mantive-a
+  no lugar e perguntei em G se o bloco foi mal cortado; «Magistro» → «Mestre» (maiúscula, é
+  Cristo).
+- **secao 2 trecho 7** — «Eo genere locutionis, quo cum dubitando loquimur, solemus dicere,
+  ferme vigintiquinque aut prope triginta.» → «Com o gênero de locução com que, quando
+  falamos duvidando, costumamos dizer: perto de vinte e cinco ou quase trinta.». «cum
+  dubitando loquimur, solemus dicere» → «quando falamos duvidando, costumamos dizer»; «ferme
+  ... aut prope» → «perto de ... ou quase»; indicação «(in 5 cap. Joan.)» não está na
+  tabela: traduzi «no cap. 5 de João»; perguntado em G.
+- **secao 2 trecho 9** — «Non autem dixit, Ego sum Jesus: sed tantum, Ego sum: quia
+  familiares ejus erant, ideoque audita voce, facile potuerunt cognoscere magistrum; sive,
+  quod verius est, ut ostenderet se illum esse qui Moysi dixit, Exod. 3: «Ego sum qui sum.»»
+  → «Não disse, porém, Sou eu, Jesus: mas somente: Sou eu: porque eram familiares dele, e
+  por isso, ouvida a voz, puderam facilmente reconhecer o mestre; ou, o que é mais
+  verdadeiro, para mostrar que era aquele que disse a Moisés, Ex 3: “Eu sou aquele que
+  sou.”». «quia familiares ejus erant, ideoque audita voce, facile potuerunt cognoscere
+  magistrum» → «porque eram familiares dele, e por isso, ouvida a voz, puderam facilmente
+  reconhecer o mestre»; «sive, quod verius est» → «ou, o que é mais verdadeiro»; a citação
+  «Ego sum qui sum.» abre e fecha no latim; «Exod. 3» → «Ex 3»; «magistrum» → «mestre»
+  (minúscula, aqui o termo comum).
+- **secao 2 trecho 13** — «et eum ascendissent navim etc.» → «e, tendo subido ao navio
+  etc.». «eum» → «cum» (D5, l343:446:1000): a citação do Evangelho é «et cum ascendissent
+  navim»; «et eum ascendissent» não tem sentido; lido «cum»; o ponto de exclamação depois de
+  «quod!» (em «Non est autem adversum quod! Matthaeus») foi tirado na tradução; perguntado
+  em G.
+- **secao 2 trecho 15** — «Mystice autem pavit Dominus turbas et ascendit in montem: sic
+  enim de illo praedictum est Psal. 7: «Congregatio populorum circumdabit te; et propter
+  hanc in altum regredere;» idest, ut circumdet te congregatio populorum, regredere in
+  altum.» → «Misticamente, porém, o Senhor apascentou as multidões e subiu ao monte: assim,
+  com efeito, foi predito dele, Sl 7: “A congregação dos povos te cercará; e por causa dela
+  volta às alturas;” isto é, para que te cerque a congregação dos povos, volta às alturas.».
+  «Mystice» → «Misticamente»; a citação «Congregatio populorum circumdabit te; et propter
+  hanc in altum regredere;» abre e fecha no latim, com o ponto e vírgula dentro: mantive o
+  par “ ” e o ponto e vírgula; «Psal. 7» → «Sl 7»; «idest, ut circumdet te congregatio
+  populorum, regredere in altum» → «isto é, para que te cerque a congregação dos povos,
+  volta às alturas» (apóstrofe a um só ouvinte: «tu»); indicação «(tract. 25 et seq.)» →
+  «tratado 25 e seguintes» («et seq.» fora da tabela; perguntado em G).
+- **secao 2 trecho 15** — «Tenebrae jam factae erant; et merito, quia lux non erat; non enim
+  venerat ad illos Jesus. Quantum accedit finis mundi, crescunt errores, crescit iniquitas.
+  Lux denique caritas est, secundum illud 1 Joan. 2: «Qui odit fratrem suum, in tenebris
+  est.» Ipsi fluctus navem turbantes et tempestates et venti, clamores sunt maledicorum» →
+  «Já se tinham feito trevas; e com razão, porque não havia luz; Jesus, com efeito, não
+  viera a eles. Quanto mais se aproxima o fim do mundo, crescem os erros, cresce a
+  iniquidade. A luz, enfim, é a caridade, segundo aquilo de 1Jo 2: “Quem odeia o seu irmão
+  está nas trevas.” As próprias ondas que perturbam o navio, e as tempestades e os ventos,
+  são os clamores dos maldizentes». «Quantum accedit finis mundi, crescunt errores, crescit
+  iniquitas» → «Quanto mais se aproxima o fim do mundo, crescem os erros, cresce a
+  iniquidade»; «Lux denique caritas est, secundum illud 1 Joan. 2» → «A luz, enfim, é a
+  caridade, segundo aquilo de 1Jo 2»; a citação «Qui odit fratrem suum, in tenebris est.»
+  abre e fecha no latim; «Ipsi fluctus navem turbantes et tempestates et venti» → «As
+  próprias ondas que perturbam o navio, e as tempestades e os ventos» (a palavra «navem» é
+  do latim, e a «navicula» do trecho é a «barquinha»: «navem turbantes» → «que perturbam o
+  navio»).
+- **secao 2 trecho 15** — «Nec tamen venti et tempestas et fluctus et tenebrae id agebant ut
+  vel navis non promoveretur, vel soluta mergeretur: «qui enim perseveraverit usque in
+  finem, hic salvus erit:» Matth. 10.» → «Nem por isso, porém, os ventos e a tempestade e as
+  ondas e as trevas faziam com que ou o navio não avançasse, ou, desfeito, fosse submerso:
+  “quem, com efeito, perseverar até o fim, esse será salvo:” Mt 10.». «id agebant ut vel
+  navis non promoveretur, vel soluta mergeretur» → «faziam com que ou o navio não avançasse,
+  ou, desfeito, fosse submerso»; a citação «qui enim perseveraverit usque in finem, hic
+  salvus erit:» abre e fecha no latim; «Matth. 10» → «Mt 10».
+- **secao 3 evangelho** — «Et cum invenissent eum trans mare, dixerunt ei: Rabbi, quando huc
+  venisti? Respondit cis Jesus, et dixit: Amen amen dico vobis: quaeritis me, non quia
+  vidistis signa, sed quia manducastis ex panibus, et saturati estis.» → «E, tendo-o achado
+  do outro lado do mar, disseram-lhe: Rabi, quando vieste aqui? Respondeu-lhes Jesus, e
+  disse: Em verdade, em verdade vos digo: procurais-me, não porque vistes sinais, mas porque
+  comestes dos pães, e ficastes saciados.». O latim traz «Et eum invenissent eum»,
+  «Respondit cis Jesus, et dixi» e «Amen amen dico vobis» no mesmo bloco: são formas
+  suspeitas («eum» por «cum», «cis» por «eis», «dixi» por «dixit»); li «cum invenissent»,
+  «eis», «dixit» (sem corrigir o latim); «Rabbi» → «Rabi» (precedente de jo01); «Amen amen
+  dico vobis» → «Em verdade, em verdade vos digo»; «quia manducastis ex panibus» → «porque
+  comestes dos pães»; perguntado em G. Revisor (ciclo 6): «e» → «c»; «∅» → «t», visto na
+  imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6).
+- **secao 3 trecho 3** — «Dignum autem est et hinc conspicere facilem eorum mentem: qui enim
+  dicebant, Hic est Propheta; qui studebant rapere et facere eum regem, invenientes eum,
+  nihil tale consiliantur.» → «É digno, porém, também daqui considerar a sua mente leviana:
+  os que diziam, com efeito: Este é o Profeta; os que procuravam arrebatá-lo e fazê-lo rei,
+  achando-o, nada tal deliberam.». «facilem eorum mentem» → «a sua mente fácil» (leviana,
+  volúvel; alternativa em G); «qui studebant rapere et facere eum regem» → «os que
+  procuravam arrebatá-lo e fazê-lo rei»; «nihil tale consiliantur» → «nada tal deliberam».
+- **secao 3 trecho 6** — «Mansuetudo autem et lenitas non ubique est utilis; cum enim deses
+  fuerit discipulus et grossus, stimulo uti ad eum oportet: hoc et Filius Dei facit:
+  venientibus enim turbis et blandientibus ei dicendo: Rabbi quando huc venisti? ut ostendat
+  quod eum qui ab hominibus est honorem non concupiscit, sed solum inspicit eorum salutem» →
+  «A mansidão e a brandura, porém, não é útil em toda parte; quando, com efeito, o discípulo
+  for preguiçoso e grosseiro, convém usar com ele o aguilhão: isto também faz o Filho de
+  Deus: vindo, com efeito, as multidões e lisonjeando-o, dizendo: Rabi, quando vieste aqui?
+  para mostrar que não cobiça a honra que vem dos homens, mas só olha a salvação deles».
+  «cum enim deses fuerit discipulus et grossus, stimulo uti ad eum oportet» → «quando, com
+  efeito, o discípulo for preguiçoso e grosseiro, convém usar com ele o aguilhão» («oportet»
+  → «convém»); «eum qui ab hominibus est honorem non concupiscit» → «não cobiça a honra que
+  vem dos homens»; indicação «(hom. 45)»: o 45 destoa das homilias vizinhas (42 e 43);
+  traduzi o número do latim; perguntado em G.
+- **secao 3 trecho 11** — «Sed quia quidam, eo quod volunt pigre nutriri, abutuntur hoc
+  verbo; necessarium est inducere id quod est Pauli Ephes. 4: «Qui furabatur, jam non
+  furetur; magis autem laboret operando manibus suis, ut habeat unde tribuat necessitatem
+  patienti.»» → «Mas porque alguns, por quererem alimentar-se preguiçosamente, abusam desta
+  palavra; é necessário trazer o que é de Paulo, Ef 4: “Quem furtava, já não furte; antes
+  trabalhe, operando com as suas mãos, para ter de que dar a quem padece necessidade.”».
+  «abutuntur hoc verbo» → «abusam desta palavra»; «necessarium est inducere id quod est
+  Pauli Ephes. 4» → «é necessário trazer o que é de Paulo, Ef 4»; a citação «Qui furabatur
+  ... necessitatem patienti.» abre e fecha no latim: mantive o par “ ”; «unde tribuat
+  necessitatem patienti» → «de que dar a quem padece necessidade».
+- **secao 3 trecho 14** — «@trecho Hilarius | 8 de Trinitate.» → «@trecho Hilário | 8 da
+  Trindade». A indicação «8 de Trinitate.» vem dentro do texto, sem cabeçalho: traduzi-a no
+  lugar («8 da Trindade.»); pode ser corte errado de bloco; perguntado em G; «Signaculorum»
+  → «dos selos»; «ut omnem impressae in se speciei explicent formam» → «que expliquem toda a
+  forma da espécie impressa neles». Revisor (ciclo 6): Parma imprime a indicação na linha do
+  nome do autor, em versalete; ela foi para o cabeçalho do trecho (S60), no latim e na
+  tradução.
+- **secao 3 trecho 15** — «Vel signavit, idest in hoc misit hanc nobis afferentem escam; vel
+  signavit, idest revelavit per suum testimonium.» → «Ou então, selou, isto é, nisto o
+  enviou, trazendo-nos este alimento; ou selou, isto é, revelou pelo seu testemunho.». «Vel»
+  no começo do bloco → «Ou então,» (fórmula fixa); «misit hanc nobis afferentem escam» →
+  «enviou-nos esta que traz o alimento» (o latim traz «hanc», feminino, junto de «escam»;
+  traduzi à letra, sem completar; perguntado em G); «revelavit per suum testimonium» →
+  «revelou pelo seu testemunho»; indicação «(hom. 43)» → «hom. 43».
+- **secao 3 trecho 16** — «Mystice autem altera die, idest post ascensionem Christi, turba,
+  stans in bonis operibus, non jacens in terrenis voluptatibus, expectat ut veniat ad eos
+  Jesus. Una autem navis est una Ecclesia: sed et aliae naves quae superveniunt, sunt
+  conventicula haereticorum qui «quae sua sunt quaerunt, non quae Jesu Christi:» Philipp. 2;
+  unde convenienter eis dicitur: Quaeritis me, quia manducastis ex panibus.» →
+  «Misticamente, porém, no dia seguinte, isto é, depois da ascensão de Cristo, a multidão,
+  estando nas boas obras, não jazendo nos prazeres terrenos, espera que Jesus venha a eles.
+  Um só navio, porém, é uma só Igreja: mas também os outros navios que sobrevêm são os
+  conventículos dos hereges, que “buscam o que é seu, não o que é de Jesus Cristo:” Fl 2;
+  por isso convenientemente lhes é dito: Procurais-me, porque comestes dos pães.». «stans in
+  bonis operibus, non jacens in terrenis voluptatibus» → «estando nas boas obras, não
+  jazendo nos prazeres terrenos»; «conventicula haereticorum» → «conventículos dos hereges»;
+  a citação «quae sua sunt quaerunt, non quae Jesu Christi:» abre e fecha no latim, com
+  «Philipp. 2» depois: «Fl 2»; mantive o par “ ”; «Una autem navis est una Ecclesia» → «Um
+  só navio, porém, é uma só Igreja» (o «só» antes do artigo).
+- **secao 3 trecho 18** — «Per eorum etiam personam, Dominus illos intra sanctam Ecclesiam
+  detestatur qui per sacros ordines, ad Dominum propinquantes, non in eisdem ordinibus
+  virtutum merita, sed subsidia praesentis vitae exquirunt. Satiatos quippe de panibus
+  Dominum sequi, est de sancta Ecclesia temporalia alimenta sumpsisse; et non pro signis
+  Dominum, sed pro panibus quaerere, est ad religionis officium non pro augendis virtutibus,
+  sed pro requirendis subsidiis inhiare.» → «Também na pessoa deles, o Senhor detesta
+  aqueles, dentro da santa Igreja, que, pelas ordens sagradas, aproximando-se do Senhor, não
+  buscam nas mesmas ordens os méritos das virtudes, mas os auxílios da vida presente. Seguir
+  o Senhor, saciados de pães, é ter recebido da santa Igreja os alimentos temporais; e
+  procurar o Senhor não pelos sinais, mas pelos pães, é aspirar ao ofício da religião não
+  para aumentar as virtudes, mas para obter auxílios.». «per sacros ordines, ad Dominum
+  propinquantes» → «pelas ordens sagradas, aproximando-se do Senhor»; «Satiatos quippe de
+  panibus Dominum sequi, est de sancta Ecclesia temporalia alimenta sumpsisse» → «Seguir o
+  Senhor, saciados de pães, é ter recebido da santa Igreja os alimentos temporais»;
+  indicação «23 Mor. (cap. 17 in nov. in antiq. 26)» → «23 dos Morais (cap. 17 nos novos,
+  nos antigos 26)» (a forma «in nov. in antiq.» não está na tabela; perguntado em G).
+- **secao 4 trecho 5** — «Non autem dicit, Ut credatis ei, sed ut credatis in eum: non enim
+  continuo qui credit ei, credit in eum: nam et daemones credebant ei, et non credebant in
+  eum; et nos credimus Paulo, sed non in Paulum. Credere ergo in eum, est credendo amare,
+  credendo diligere, credendo in eum ire, et ejus membris incorporari. Ipsa est fides quam
+  de nobis exigit Deus, quae per dilectionem operatur. Discernitur tamen ab operibus fides,
+  sicut dicit Apostolus Rom. 3: «Justificari hominem per fidem sine operibus legis.» Et sunt
+  opera quae videntur bona sine fide Christi, et non sunt bona, quia non referuntur ad eum
+  finem ex quo sunt bona: «finis enim legis Christus ad justitiam omni credenti;» Rom. 10:
+  et ideo noluit discernere ab opere fidem sed ipsam fidem dixit esse opus Dei: ipsa est
+  enim fides quae per dilectionem operatur. Nec dixit, Hoc est opus vestrum; sed hoc est
+  opus Dei, ut credatis in eum, ut «qui gloriatur, in Domino glorietur:» 2 Corinth. 10.
+  Credere ergo in eum, est manducare cibum qui permanet in vitam aeternam. Ut quid paras
+  dentem et ventrem? Crede et manducasti. Quia ergo invitabat eos ad fidem, illi adhuc
+  quaerebant signa quibus crederent: Judaei enim signa quaerunt; et hoc est quod sequitur:
+  Dixerunt ergo ei: Quod ergo tu facis signum, ut videamus et credamus tibi? Quid operaris?»
+  → «Não diz, porém: Que lhe creiais, mas: Que creiais nele: pois nem logo quem lhe crê crê
+  nele: com efeito, também os demônios lhe criam, e não criam nele; e nós cremos a Paulo,
+  mas não em Paulo. Crer, pois, nele é, crendo, amar, crendo, querer bem, crendo, ir a ele,
+  e incorporar-se aos seus membros. Esta é a fé que Deus exige de nós, a que opera pela
+  caridade. Distingue-se, contudo, a fé das obras, como diz o Apóstolo, Rm 3: “Que o homem é
+  justificado pela fé, sem as obras da lei.” E há obras que parecem boas sem a fé de Cristo,
+  e não são boas, porque não se referem àquele fim de que são boas: “o fim da lei, com
+  efeito, é Cristo, para a justiça de todo o que crê;” Rm 10: e por isso não quis distinguir
+  a fé da obra, mas disse que a própria fé é a obra de Deus: esta é, com efeito, a fé que
+  opera pela caridade. Nem disse: Esta é a vossa obra; mas esta é a obra de Deus, que
+  creiais nele, para que “quem se gloria, glorie-se no Senhor:” 2Cor 10. Crer, pois, nele é
+  comer o alimento que permanece para a vida eterna. Para que preparas o dente e o ventre?
+  Crê, e comeste. Como, pois, os convidava à fé, eles ainda buscavam sinais pelos quais
+  cressem: os judeus, com efeito, buscam sinais; e é isto o que se segue: Disseram-lhe,
+  pois: Que sinal, pois, fazes tu, para que vejamos e creiamos em ti? Que operas?». «credere
+  ei» (dativo) → «crer a ele» e «credere in eum» (acusativo com «in») → «crer nele»; a
+  distinção é o ponto do texto: «Non autem dicit, Ut credatis ei, sed ut credatis in eum» →
+  «Não diz, porém, Que creiais nele, mas que creiais nele como em quem se crê»: o português
+  não distingue as duas formas, e acrescentei «como em quem se crê» (ver G); três citações
+  com par de aspas no latim: Rm 3 «Justificari ... legis.», Rm 10 «finis enim legis ...
+  credenti;» e 2Cor 10 «qui gloriatur ... glorietur:», mantidos em “ ”; «Ut quid paras
+  dentem et ventrem?» → «Para que preparas o dente e o ventre?» (apóstrofe, «tu»); «Judaei
+  enim signa quaerunt» → «os judeus, com efeito, buscam sinais»; indicação «(tract. 25 in
+  Joan.)» → «tratado 25 sobre João».
+- **secao 4 trecho 10** — «Licebat autem Domino dicere, quoniam Moyse majora miracula feci;
+  sed non erat tempus horum verborum nunc; sed unum erat ad quod studebat, scilicet ducere
+  eos ad escam spiritalem: unde sequitur: Dicit ergo ei Jesus:» → «Podia, porém, o Senhor
+  dizer: Fiz milagres maiores do que Moisés; mas não era o tempo destas palavras; mas uma só
+  coisa era a que ele procurava, a saber, conduzi-los ao alimento espiritual: por isso se
+  segue: Diz-lhes, pois, Jesus:». «quoniam Moyse majora miracula feci» → «Fiz milagres
+  maiores do que Moisés» (o «quoniam» que abre a fala não se traduz); «sed unum erat ad quod
+  studebat, scilicet ducere eos ad escam spiritalem» → «mas uma só coisa era a que ele
+  procurava, a saber, conduzi-los ao alimento espiritual» (o «só» antes do numeral); «Dicit
+  ergo ei Jesus» → «Diz-lhes, pois, Jesus» (lido «eis», D5 l345:566:2571).
+- **secao 4 trecho 10** — «Dicit ergo ei Jesus:» → «Diz-lhes, pois, Jesus:». «ei» → «eis»
+  (D5, l345:566:2571): o Evangelho traz «Dixit ergo eis Jesus» e fala a vários; lido «eis»;
+  tradução «Diz-lhes».
+- **secao 4 trecho 10** — «An non ex caelo erat manna? Qualiter igitur ex caelo dicitur?
+  Sicut et volucres caeli dicuntur, et sicut dicitur Psal. 17: «Intonuit de caelo Dominus.»»
+  → «Acaso não era do céu o maná? Como, pois, se diz do céu? Como também se dizem as aves do
+  céu, e como se diz no Sl 17: “Trovejou do céu o Senhor.”». «An non» → «Acaso não»
+  (glossário); «Sicut et volucres caeli dicuntur» → «Como também se dizem as aves do céu»; a
+  citação «Intonuit de caelo Dominus.» abre e fecha no latim: par “ ”; «Psal. 17» → «Sl 17».
+- **secao 4 trecho 10** — «Non Moyses dicit, sed ego» → «Não Moisés deu, mas eu». «dicit,» →
+  «dedit» (D5, l345:134:3059): «Non dixit, Non Moyses dicit, sed ego» não faz sentido com
+  «dicit»; lido «dedit», paralelo a «dedit vobis panem» do Evangelho; traduzi «Não disse:
+  Não Moisés deu, mas eu».
+- **secao 4 trecho 13** — «ita ut cuilibet contigat quaerere» → «de modo que a qualquer um
+  aconteça perguntar». «contigat» → «contingat» (D5, l345:2297:305): «contigat» não é forma
+  verbal; lido «contingat» (subjuntivo de «contingere», «aconteça»), exigido por «ita ut»;
+  traduzi «aconteça perguntar».
+- **secao 4 trecho 13** — «Quia est hoc?» → «Que é isto?». «Quia» → «Quid» (D5,
+  l345:1583:360): «Quia est hoc?» ao lado do «Quid est hoc?» de duas linhas antes; lido
+  «Quid»; traduzi «Que é isto?».
+- **secao 5 evangelho** — «Sed dixi vobis. quia et vidistis me» → «Mas eu vos disse que
+  também me vistes». «vobis.» → «vobis» (D5, l338:1899:2795): o ponto depois de «vobis»
+  antes de «quia» minúsculo separa o verbo da completiva; lido sem ponto; o «quia» é
+  completivo → «que» (não abre fala); traduzi «Mas eu vos disse que também me vistes».
+- **secao 5 trecho 3** — «aeterna illa societas» → «aquela eterna saciedade». «societas,» →
+  «satietas» (D5, l345:2153:2742): «societas» (sociedade) com a vírgula não combina com «ubi
+  nulla est egestas» (onde não há indigência); lido «satietas» («saciedade»); traduzi
+  «aquela eterna saciedade».
+- **secao 5 trecho 11** — «Illud enim intus, unde non exitur foras, est magnum penetrale et
+  dulce secretum, sine taedio, sine amaritudine malarum cogitationum, sine interpellatione
+  tentationum et dolorum; de quo dicitur Matth. 25: «Intra in gaudium domini tui.»» →
+  «Aquele interior, com efeito, de onde não se sai para fora, é o grande santuário e doce
+  segredo, sem fastio, sem amargura de maus pensamentos, sem interpelação das tentações e
+  das dores; do qual se diz em Mt 25: “Entra no gozo do teu senhor.”». «Illud enim intus,
+  unde non exitur foras» → «Aquele interior, com efeito, de onde não se sai para fora» (o
+  «intus» é advérbio nominalizado); a citação «Intra in gaudium domini tui.» abre e fecha no
+  latim: par “ ”; «Matth. 25» → «Mt 25»; indicação «(tract. 25)» → «tratado 25».
+- **secao 5 trecho 12** — «Per hoc autem quod dicit, Quod dat mihi Pater, ostendit quoniam
+  non contingens res est credere in Christum, neque cogitationibus humanis perficitur; sed
+  ea quae desuper revelatione indiget, et anima devota suscipiente revelationem: unde non
+  sunt ab accusatione eruti quibus non dat Pater: indigemus enim et ea quae ex nobis est
+  voluntate ad credendum.» → «Por aquilo, porém, que diz, O que me dá o Pai, mostra que crer
+  em Cristo não é coisa contingente, nem se realiza por pensamentos humanos; mas é coisa que
+  precisa de revelação do alto, e de uma alma devota que receba a revelação: por isso não
+  estão livres da acusação aqueles a quem o Pai não dá: precisamos, com efeito, também da
+  vontade que vem de nós, para crer.». «non contingens res est credere in Christum» → «crer
+  em Cristo não é coisa contingente»; «ea quae desuper revelatione indiget, et anima devota
+  suscipiente revelationem» → «é coisa que precisa de revelação do alto, e de uma alma
+  devota que receba a revelação»; «non sunt ab accusatione eruti quibus non dat Pater» →
+  «não estão livres da acusação aqueles a quem o Pai não dá».
+- **secao 5 trecho 12** — «Paulus autem 1 Corinth. 15 ait, quod ipse eos tradiderit Patri:
+  Cum tradiderit «(inquit) regnum Deo et Patri.»» → «Paulo, porém, diz em 1Cor 15 que ele os
+  entregou ao Pai: Quando tiver entregue, “(diz) o reino a Deus e Pai.”». «Paulus autem 1
+  Corinth. 15 ait, quod ipse eos tradiderit Patri» → «Paulo, porém, diz em 1Cor 15 que ele
+  os entregou ao Pai»; a citação «(inquit) regnum Deo et Patri.» abre e fecha no latim: par
+  “ ”, com «(inquit)» → «(diz)» entre parênteses; «Dicitur autem Filius tradere, quoniam per
+  eum ad Patrem adducimur» → «Diz-se, porém, que o Filho entrega, porque por ele somos
+  conduzidos ao Pai» («quoniam» causal → «porque»).
+- **secao 5 trecho 12** — «Et de Patre dictum est 1 Corinth. 1, 9: Per quem vocati estis in
+  societatem Filii ejus.»» → «E do Pai se disse em 1Cor 1, 9: Por quem fostes chamados à
+  sociedade do seu Filho.”». «1 Corinth. 1, 9» → «1Cor 1, 9»; o latim fecha a citação com
+  «»» sem abertura (só um » solto): tradução com ” solto, sem abrir “, para espelhar o
+  latim; perguntado em G; «in societatem Filii ejus» → «à sociedade do seu Filho».
+- **secao 5 trecho 12** — «quasi non habens divinam voluntatem a Patre» → «como se não
+  tivesse vontade dividida do Pai». «divinam» → «divisam» (D5, l346:967:2703): «habens
+  divinam voluntatem a Patre» (ter vontade divina «a Patre»?) não faz sentido, e «divisam
+  voluntatem a Patre» é «vontade dividida do Pai», que combina com «omnia enim quae Patris
+  sunt, mea sunt»; lido «divisam»; traduzi «como se não tivesse vontade dividida do Pai».
+- **secao 5 trecho 14** — «Non igitur hoc dicit quia faciat quod non velit; sed obedientiam
+  sub effectu voluntatis ostendit, volens ipse voluntatem Patris explere.» → «Não diz, pois,
+  isto porque faça o que não quer; mas mostra a obediência sob o efeito da vontade, querendo
+  ele mesmo cumprir a vontade do Pai.». «sub effectu voluntatis» → «sob o efeito da
+  vontade»; «volens ipse voluntatem Patris explere» → «querendo ele mesmo cumprir a vontade
+  do Pai»; indicação «3 de Trin. (post princ.)» → «3 da Trindade (depois do início)»: «post
+  princ.» não está na tabela, o precedente «depois do início» é de outro capítulo;
+  perguntado em G.
+- **secao 5 trecho 15** — «et ideo non ejicitur foras, qui cum superbus esset, projectus est
+  foras ad me enim venire non potest nisi humilis: non mittitur foras nisi superbia; qui
+  servat humilitatem, non labitur a veritate.» → «e por isso não é lançado fora, porque,
+  sendo soberbo, foi lançado fora; a mim, com efeito, não pode vir senão o humilde: não é
+  lançado fora senão a soberba; quem guarda a humildade, não cai da verdade.». «qui cum
+  superbus esset, projectus est foras ad me enim venire non potest nisi humilis» → «aquele
+  que, sendo soberbo, foi lançado fora, pois a mim não pode vir senão o humilde»: o latim
+  não traz ponto entre «foras» e «ad me»; resolvi com vírgula e «pois» e perguntei em G;
+  «non mittitur foras nisi superbia» → «não é lançado fora senão a soberba».
+- **secao 5 trecho 15** — «Ipse illi datus est qui servat humilitatem. «Non est voluntas in
+  conspectu Patris ut pereat unus de pusillis:» Matth. 18. De tumentibus potest perire, de
+  pusillis nihil perit:» → «Foi dado a ele aquele que guarda a humildade. “Não é vontade
+  diante do Pai que pereça um dos pequeninos:” Mt 18. Dos que se incham pode perecer, dos
+  pequeninos nada perece:». «Ipse illi datus est qui servat humilitatem» → «Foi dado a ele
+  aquele que guarda a humildade»; a citação «Non est voluntas in conspectu Patris ut pereat
+  unus de pusillis:» abre e fecha no latim: par “ ”; «Matth. 18» → «Mt 18»; «De tumentibus
+  potest perire, de pusillis nihil perit» → «Dos que se incham pode perecer, dos pequeninos
+  nada perece».
+- **secao 5 trecho 15** — «quia nisi fueritis sicut «pullus iste, non intrabitis in regnum
+  caelorum:» → «porque “se não fordes como este pequenino, não entrareis no reino dos
+  céus:». «« «pullus» → «pusillus» (D5, l346:1628:1333): «pullus iste» (este pintinho) não
+  combina com Mt 18,3-4 («sicut parvulus iste»); lido «pusillus iste» → «este pequenino» (o
+  mesmo termo de «pusillis» do trecho anterior); a segunda « solta, antes de «pullus», é
+  erro de impressão: espelhei no português as três aberturas e dois fechamentos do latim (“
+  “) e perguntei em G; «ibid.» fica «ibid.». Revisor (ciclo 6): ««» → «∅», visto na imagem
+  de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6).
+- **secao 5 trecho 16** — «Qui ergo in Dei providentissima dispositione praesciti,
+  praedestinati, vocati, justificati, glorificati sunt, etiam nondum renati, sed et nondum
+  nati, jam filii Dei sunt, et omnino perire non possunt: hi enim vere veniunt ad Christum.
+  Ab illo ergo datur etiam perseverantia in bono usque in finem: neque enim datur nisi eis
+  qui non peribunt:» → «Os que, pois, na providentíssima disposição de Deus foram previstos,
+  predestinados, chamados, justificados, glorificados, ainda não renascidos, e até ainda não
+  nascidos, já são filhos de Deus, e de modo algum podem perecer: estes, com efeito, vêm
+  verdadeiramente a Cristo. Por ele, pois, é dada também a perseverança no bem até o fim:
+  com efeito, não é dada senão aos que não perecerão:». «praesciti, praedestinati, vocati,
+  justificati, glorificati sunt» → «foram previstos, predestinados, chamados, justificados,
+  glorificados»; «etiam nondum renati, sed et nondum nati» → «ainda não renascidos, e até
+  ainda não nascidos»; «omnino perire non possunt» → «de modo algum podem perecer»;
+  indicação «de Correptione et Gratia (cap. 9)» → «A correção e a graça (cap. 9)» (obra sem
+  entrada na tabela; perguntado em G).
+- **secao 5 trecho 17** — «Per hoc autem quod dicit, Non perdam ex eo, non ostendit se
+  indigere eorum cura; sed hoc dicit propter eorum salutem. Postquam autem dixerat, Non
+  perdam ex eo, et non ejiciam foras, subjungit: Sed resuscitem eum in novissimo die: quia
+  in resurrectione communi mali ejicientur, secundum illud Matth. 22: «Tollite eum, et
+  ejicite eum in tenebras exteriores.» Ipsi etiam perdentur, secundum illud Matth. 10: «Qui
+  potest animam et corpus perdere in gehennam.»» → «Por aquilo, porém, que diz, Eu nada
+  perca, não mostra que precisa do cuidado deles; mas diz isto por causa da salvação deles.
+  Depois de dizer: Não perca, e não lançarei fora, acrescenta: Mas o ressuscite no último
+  dia: porque na ressurreição comum os maus serão lançados fora, segundo aquilo de Mt 22:
+  “Tomai-o, e lançai-o nas trevas exteriores.” Eles também serão perdidos, segundo aquilo de
+  Mt 10: “Quem pode perder a alma e o corpo na geena.”». «Non perdam ex eo» → «Eu nada
+  perca»; duas citações com par no latim: Mt 22 «Tollite eum, et ejicite eum in tenebras
+  exteriores.» e Mt 10 «Qui potest animam et corpus perdere in gehennam.»: pares “ ”; «quia
+  in resurrectione communi mali ejicientur» → «porque na ressurreição comum os maus serão
+  lançados fora»; «in gehennam» → «na geena».
+- **secao 5 trecho 18** — «Non dixit, Et credit in Patrem: hoc est enim credere in Filium,
+  quod et in Patrem: quia sicut Pater habet vitam in semetipso, sic dedit et Filio vitam
+  habere in semetipso; supra ibid.: ut sic omnis qui videt Filium et credit in eum, habeat
+  vitam aeternam, credendo et transeundo ad vitam, tamquam prima illa resurrectione: et quia
+  ipsa non est sola, subjungit de secunda: Et: ego resuscitabo eum in novissimo die.» → «Não
+  disse: E crê no Pai: isto é, com efeito, crer no Filho, o que é crer também no Pai:
+  porque, assim como o Pai tem a vida em si mesmo, assim deu também ao Filho ter a vida em
+  si mesmo; acima, no mesmo lugar: de modo que assim todo aquele que vê o Filho e crê nele
+  tenha a vida eterna, crendo e passando à vida, como naquela primeira ressurreição: e
+  porque esta não é a única, acrescenta a respeito da segunda: E eu o ressuscitarei no
+  último dia.». «hoc est enim credere in Filium, quod et in Patrem» → «isto é, com efeito,
+  crer no Filho, o que é crer também no Pai»; «supra ibid.» → «acima, no mesmo lugar»;
+  «credendo et transeundo ad vitam, tamquam prima illa resurrectione» → «crendo e passando à
+  vida, como naquela primeira ressurreição»; «Et: ego resuscitabo» traz «:» solto depois de
+  «Et»; tirei-o na tradução e perguntei em G.
+- **secao 6 trecho 6** — «Delectare in Domino. et dabit tibi petitiones cordis tui:» →
+  «Deleita-te no Senhor, e te dará as petições do teu coração:». «Domino.» → «Domino,» (D5,
+  l347:888:3142): o ponto antes de «et» minúsculo interrompe a citação de Sl 36; lido com
+  vírgula, como no Salmo; traduzi «Deleita-te no Senhor, e te dará as petições do teu
+  coração» (par “ ” e indicação «Psalm. 36» → «Sl 36»).
+- **secao 6 trecho 6** — «Traxit Petrum qui dixit, Matth. 16: «Tu es Christus Filius Dei
+  vivi:» unde ei dictum est, ibid.: «Non tibi revelavit caro et sanguis, sed Pater meus qui
+  in caelis est.»» → «Atraiu Pedro, que disse, Mt 16: “Tu és o Cristo, Filho do Deus vivo:”
+  por isso lhe foi dito, ibid.: “Não foi a carne e o sangue que te revelou, mas meu Pai que
+  está nos céus.”». duas citações com par no latim: Mt 16 «Tu es Christus Filius Dei vivi:»
+  e «Non tibi revelavit caro et sanguis, sed Pater meus qui in caelis est.»: pares “ ”;
+  «ibid.» → «ibid.» (precedente); «Matth. 16» → «Mt 16».
+- **secao 6 trecho 7** — «Vel attrahit Pater ad Filium per opera quae faciebat per illum.» →
+  «Ou então, o Pai atrai ao Filho pelas obras que fazia por meio dele.». «Vel» no começo do
+  bloco → «Ou então,» (fórmula fixa); «per opera quae faciebat per illum» → «pelas obras que
+  fazia por meio dele»; indicação «de quaest. nov. et vet. test. (qu. 79)» → «Questões sobre
+  o Novo e o Antigo Testamento (questão 79)» (obra sem entrada na tabela; perguntado em G).
+- **secao 6 trecho 8** — «Vides fidei dignitatem: quoniam non ab hominibus, neque per
+  homines, sed ab ipso Deo eam debeant addiscere. Magister enim praesidet omnibus paratus
+  existens sua tribuere, ad omnes suam doctrinam effundens. Si autem erunt omnes docibiles
+  Dei, qualiter quidam non credunt? Quia hoc de pluribus dictum est, sive quoniam omnes qui
+  volunt.» → «Vês a dignidade da fé: porque não de homens, nem por meio de homens, mas do
+  próprio Deus devem aprendê-la. O Mestre, com efeito, preside a todos, pronto a dar o que é
+  seu, derramando sobre todos a sua doutrina. Se, porém, todos serão ensináveis por Deus,
+  como alguns não creem? Porque isto se disse a respeito de muitos, ou de todos os que
+  querem.». «quoniam non ab hominibus, neque per homines, sed ab ipso Deo eam debeant
+  addiscere» → «porque não de homens, nem por meio de homens, mas do próprio Deus devem
+  aprendê-la»; «Magister enim praesidet omnibus paratus existens sua tribuere» → «O Mestre,
+  com efeito, preside a todos, pronto a dar o que é seu» («Magister», Cristo, maiúscula);
+  «Quia hoc de pluribus dictum est, sive quoniam omnes qui volunt» → «Porque isto se disse a
+  respeito de muitos, ou de todos os que querem» («quia» → «porque» na resposta; o «quoniam»
+  depois de «sive» → «de todos os que querem», o latim traz «sive quoniam» sem verbo: ver
+  G).
+- **secao 6 trecho 9** — «Sicut intregre loquimur» → «Assim como falamos corretamente».
+  «intregre» → «integre» (D5, l347:2212:2347): «intregre» não é palavra; lido «integre»
+  («corretamente», «por inteiro»), que combina com «loquimur»; traduzi «falamos
+  corretamente».
+- **secao 6 trecho 12** — «Hoc in Joele non invenitur, sed aliquid simile: dicitur enim ibi
+  cap. 2: «Filii Sion exultate, et laetamini in Domino Deo nostro: quia dedit vobis
+  doctorem.» Expressus tamen est in Isaia, ubi dicitur cap. 54: «Ponam universos filios tuos
+  doctos a Domino.»» → «Isto não se encontra em Joel, mas algo semelhante: diz-se, com
+  efeito, ali, cap. 2: “Filhos de Sião, exultai e alegrai-vos no Senhor nosso Deus: porque
+  vos deu um doutor.” Mais expressamente, contudo, está em Isaías, onde se diz, cap. 54:
+  “Porei todos os teus filhos ensinados pelo Senhor.”». duas citações com par no latim:
+  «Filii Sion exultate ... quia dedit vobis doctorem.» e «Ponam universos filios tuos doctos
+  a Domino.»: pares “ ”; «cap. 2» e «cap. 54» sem nome de livro depois de «ibi» e «Isaia»:
+  traduzi «ali, cap. 2» e «Isaías, ... cap. 54».
+- **secao 6 trecho 12** — «Expressus tamen est in Isaia» → «Mais expressamente, contudo,
+  está em Isaías». «Expressus» → «Expressius» (D5, l347:2164:3594): «Expressus tamen est in
+  Isaia» (particípio) não concorda com «hoc»; lido «expressius» (advérbio comparativo, «mais
+  expressamente»); traduzi «Mais expressamente, contudo, está em Isaías».
+- **secao 6 trecho 14** — «Itaque gratia quae occulte et humanis cordibus divina largitate
+  tribuitur, a nullo corde duro respuitur: ideo quippe tribuitur, ut cordis duritia primitus
+  auferatur. Cur ergo non omnes docet ut veniant ad Christum, nisi quia eos quos docet,
+  misericordia docet; quos autem non docet, judicio non docet? Si autem dixerimus, quod
+  volunt discere, quos non docet; respondebitur nobis, Et ubi est quod ei dicitur Psal. 84:
+  «Deus, tu convertens vivificabis nos?» Aut si non faciat volentes ex nolentibus Deus, ut
+  quid orat Ecclesia secundum praeceptum Domini pro persecutoribus suis? Non enim quisquam
+  dicere potest, Credidi, ut sic vocarer: praevenit quippe eum misericordia Dei, quia sic
+  est vocatus ut crederet.» → «Assim, a graça que ocultamente e nos corações humanos é
+  concedida por divina liberalidade, de nenhum coração duro é rejeitada: por isso, com
+  efeito, é concedida, para que primeiro se tire a dureza do coração. Por que, pois, não
+  ensina a todos para que venham a Cristo, senão porque aos que ensina, ensina por
+  misericórdia; aos que, porém, não ensina, não ensina por juízo? Se, porém, dissermos:
+  porque querem aprender aqueles a quem não ensina; responder-se-nos-á: E onde está o que
+  lhe é dito no Sl 84: “Deus, tu, voltando-te, nos vivificarás?” Ou, se Deus não faz
+  querentes os que não querem, para que ora a Igreja, segundo o preceito do Senhor, pelos
+  seus perseguidores? Ninguém, com efeito, pode dizer: Cri, para ser assim chamado:
+  preveniu-o, com efeito, a misericórdia de Deus, porque foi chamado de modo que cresse.».
+  «a nullo corde duro respuitur» → «de nenhum coração duro é rejeitada»; «quos docet,
+  misericordia docet; quos autem non docet, judicio non docet» → «aos que ensina, ensina por
+  misericórdia; aos que, porém, não ensina, não ensina por juízo»; a citação «Deus, tu
+  convertens vivificabis nos?» abre e fecha no latim: par “ ”; «Psal. 84» → «Sl 84»; «Si
+  autem dixerimus, quod volunt discere, quos non docet» → «Se, porém, dissermos: porque
+  querem aprender aqueles a quem não ensina» (a oração depois de «quod» traz a objeção;
+  tradução literal); «Credidi, ut sic vocarer» → «Cri, para ser assim chamado».
+- **secao 7 trecho 5** — «Hunc panem significavit manna; hunc panem significabat altare Dei.
+  Sacramenta haec sunt, et illa fuerunt: in signis diversa sunt; in re quae significatur,
+  paria sunt. Apostolum audi, 1 Corinth. 10: «Omnes eamdem escam spiritalem manducaverunt.»»
+  → «Este pão significou o maná; este pão significava o altar de Deus. Estes são mistérios,
+  e aqueles foram: nos sinais são diversos; na realidade que é significada, são iguais. Ouve
+  o Apóstolo, 1Cor 10: “Todos comeram o mesmo alimento espiritual.”». «Sacramenta haec sunt,
+  et illa fuerunt» → «Estes são mistérios, e aqueles foram» («sacramentum» → «mistério»);
+  «in signis diversa sunt; in re quae significatur, paria sunt» → «nos sinais são diversos;
+  na realidade que é significada, são iguais»; «Apostolum audi» → «Ouve o Apóstolo»
+  (apóstrofe a um só ouvinte: «tu»); a citação «Omnes eamdem escam spiritalem
+  manducaverunt.» abre e fecha no latim: par “ ”; «1 Corinth. 10» → «1Cor 10».
+- **secao 7 trecho 7** — «Sed numquid nos non morimur, qui manducamus panem descendentem de
+  caelo? Sic illi sunt mortui quemadmodum et nos sumus morituri, quantum attinet ad mortem
+  hujus corporis visibilem atque carnalem: quantum autem pertinet ad mortem spiritalem, qua
+  patres istorum mortui sunt, manducavit manna Moyses et multi qui Domino placuerunt, et
+  mortui non sunt: quia visibilem cibum spiritualiter intellexerunt, spiritualiter
+  gustaverunt, ut spiritualiter satiarentur. Nam et nos hodie accipimus visibilem cibum; sed
+  aliud est sacramentum, aliud virtus sacrameni: quoniam multi de altari accipiunt, et
+  accipiendo moriuntur: unde Apostolus 1 Corinth. 11: «Judicium sibi manducat et bibit.»
+  Panem ergo caelestem spiritualiter manducare, est innocentiam ad altare apportare;
+  peccata, etsi sint quotidiana, non sint mortifera: antequam ad altare accedatis, attendite
+  quid dicatis: «Dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris:»
+  Matth. 6.» → «Mas acaso nós não morremos, nós que comemos o pão que desce do céu? Aqueles
+  morreram assim como nós também havemos de morrer, quanto à morte visível e carnal deste
+  corpo: quanto, porém, à morte espiritual, pela qual morreram os pais deles, Moisés comeu o
+  maná e muitos que agradaram ao Senhor, e não morreram: porque entenderam espiritualmente o
+  alimento visível, saborearam-no espiritualmente, para serem espiritualmente saciados. Pois
+  também nós hoje recebemos um alimento visível; mas uma coisa é o mistério, outra a virtude
+  do mistério: porque muitos recebem do altar, e, recebendo, morrem: por isso o Apóstolo,
+  1Cor 11: “Come e bebe para si o juízo.” Comer espiritualmente o pão celeste é, pois, levar
+  ao altar a inocência; os pecados, ainda que sejam cotidianos, não sejam mortíferos: antes
+  que vos aproximeis do altar, atendei ao que dizeis: “Perdoa-nos as nossas dívidas, como
+  também nós perdoamos aos nossos devedores:” Mt 6.». «numquid» → «acaso» (glossário);
+  «quemadmodum et nos sumus morituri» → «assim como nós também havemos de morrer»; «quantum
+  attinet ad mortem hujus corporis visibilem atque carnalem» → «quanto à morte visível e
+  carnal deste corpo»; duas citações com par no latim: 1Cor 11 «Judicium sibi manducat et
+  bibit.» e Mt 6 «Dimitte nobis debita nostra ... nostris:»: pares “ ”; «Si dimittis,
+  dimittetur tibi: securus accede» → «Se perdoas, ser-te-á perdoado: aproxima-te seguro»
+  (apóstrofe: «tu»); «Panem ergo caelestem spiritualiter manducare, est innocentiam ad
+  altare apportare» → «Comer espiritualmente o pão celeste é, pois, levar ao altar a
+  inocência»; indicação «(tract. 26)» → «tratado 26».
+- **secao 7 trecho 7** — «aliud est sacramentum, aliud virtus sacrameni» → «uma coisa é o
+  mistério, outra a virtude do mistério». «sacrameni» → «sacramenti» (D5, l348:2092:3041):
+  «sacrameni» não é palavra; lido «sacramenti» (genitivo), em «virtus sacramenti»; traduzi
+  «a virtude do mistério» (glossário: «sacramentum» → «mistério»).
+- **secao 7 trecho 9** — «Per hoc scilicet quod incarnatus est. Non ergo prius solum fuit
+  homo, et postmodum assumpsit divinitatem, ut Nestorius fabulatur.» → «Por isso, a saber,
+  que se encarnou. Não foi, portanto, primeiro só homem, e depois assumiu a divindade, como
+  fabula Nestório.». «Per hoc scilicet quod incarnatus est» → «Por isso, a saber, que se
+  encarnou» (bloco sem verbo principal, que completa «qui de caelo descendi»); «Non ergo
+  prius solum fuit homo, et postmodum assumpsit divinitatem» → «Não foi, portanto, primeiro
+  só homem, e depois assumiu a divindade» (o «só» antes de «homem»); «Nestorius fabulatur» →
+  «como fabula Nestório» (verbo «fabular», sem precedente; perguntado em G).
+- **secao 7 trecho 11** — «Est autem mea vita vivificandus: unde sequitur: Si quis
+  manducaverit ex hoc pane, vivet, non tantum in praesenti per fidem et justitiam, sed in
+  aeternum.» → «Deve, porém, ser vivificado pela minha vida: por isso se segue: Se alguém
+  comer deste pão, viverá, não só no presente pela fé e pela justiça, mas para sempre.».
+  «Est autem mea vita vivificandus» → «Deve, porém, ser vivificado pela minha vida»
+  (gerundivo com «est»: obrigação); «non tantum in praesenti per fidem et justitiam» → «não
+  só no presente pela fé e pela justiça»; o latim traz «in»» com » solto, sem « de abertura;
+  mantive o ” solto («para” sempre») e perguntei em G. Revisor (ciclo 6): «»» → «∅», visto
+  na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6).
+- **secao 8 trecho 4** — «Quando autem caperet caro quod dixit panem carnem? Norunt autem
+  fideles corpus Christi, si corpus Christi esse non negligant: fiant corpus Christi, si
+  volunt vivere de spiritu Christi: de spiritu enim Christi non vivit nisi corpus Christi.
+  Numquid enim corpus meum vivit de spiritu tuo? Hunc panem exponit Apostolus dicens. 1
+  Corinth. 11: «Unum corpus multi sumus.» O sacramentum pietatis, o signum unitatis, o
+  vinculum caritatis! Qui vult vivere, accedat, credat, incorporetur ut vivificetur.» →
+  «Quando, porém, a carne poderia compreender que ele disse que o pão é carne? Conhecem,
+  porém, os fiéis o corpo de Cristo, se não negligenciam ser corpo de Cristo: tornem-se
+  corpo de Cristo, se querem viver do espírito de Cristo: do espírito de Cristo, com efeito,
+  não vive senão o corpo de Cristo. Acaso, com efeito, o meu corpo vive do teu espírito?
+  Este pão expõe o Apóstolo, dizendo, 1Cor 10: “Somos muitos um só corpo.” Ó mistério de
+  piedade, ó sinal de unidade, ó vínculo de caridade! Quem quer viver, aproxime-se, creia,
+  incorpore-se para ser vivificado.». «Quando autem caperet caro quod dixit panem carnem?» →
+  «Quando, porém, a carne poderia compreender que ele disse que o pão é carne?» («caperet» →
+  «poderia compreender», imperfeito do subjuntivo potencial); «Numquid enim corpus meum
+  vivit de spiritu tuo?» → «Acaso, com efeito, o meu corpo vive do teu espírito?»; «1
+  Corinth. 11» → «1Cor 11» (o latim traz «11» para uma citação de 1Cor 10,17: ver G); a
+  citação «Unum corpus multi sumus.» abre e fecha no latim: par “ ”; o latim traz «dicens. 1
+  Corinth. 11:» com ponto depois de «dicens»: resolvi com vírgula; «O sacramentum pietatis,
+  o signum unitatis, o vinculum caritatis!» → «Ó mistério de piedade, ó sinal de unidade, ó
+  vínculo de caridade!»; «Qui vult vivere, accedat, credat, incorporetur ut vivificetur» →
+  «Quem quer viver, aproxime-se, creia, incorpore-se para ser vivificado».
+- **secao 9 trecho 1** — «non litgant ad invicem» → «não contendem uns com os outros».
+  «litgant» → «litigant» (D5, l349:590:3803): «litgant» não é palavra; lido «litigant» (de
+  «litigare», como «litigabant» da frase anterior); traduzi «não contendem uns com os
+  outros».
+- **secao 9 trecho 8** — «@trecho Augustinus | 22 De civit. Dei (cap. 19).» → «@trecho
+  Agostinho | 22 da Cidade de Deus (cap. 19)». «De civit. Dei» não tem entrada na tabela:
+  traduzi «A Cidade de Deus» (perguntado em G); a indicação vem dentro do texto, sem
+  cabeçalho, e «(Eodem lib. cap. 28)» também → «(No mesmo livro, cap. 28)»; a citação de Gl
+  5 «Manifesta sunt opera carnis ... non possidebunt.» abre e fecha no latim: par “ ”;
+  «quomodolibet vixerint» → «como quer que tenham vivido»; «quoniam qui talia agunt»
+  (completivo, dentro da citação) → «que os que tais coisas praticam»; «idolorum servitus» →
+  «culto de ídolos». Revisor (ciclo 6): Parma imprime a indicação na linha do nome do autor,
+  em versalete; ela foi para o cabeçalho do trecho (S61), no latim e na tradução.
+- **secao 9 trecho 8** — «Quamobrem quomodo sit accipiendum quod hic dicitur, merito
+  quaeritur. Qui enim in ejus est corporis unitate, idest in Christianorum compage
+  membrorum, cujus corporis sacramentum fideles communicantes de altari sumere consueverunt,
+  ipse vere dicendus est manducare corpus et bibere sanguinem Christi; ac per hoc haeretici
+  et schismatici ab unitate corporis separati, possunt idem percipere sacramentum, sed non
+  sibi utile, immo vero etiam noxium, quo judicentur gravius quam vel tardius liberentur.
+  Nec illi etiam in perditis et damnabilibus moribus debent esse securi, qui per vitae
+  iniquitatem, ipsam vitae justitiam, quae est Christus, deserunt, sive fornicando, sive
+  aliquid hujusmodi faciendo: non enim isti dicendi sunt manducare corpus Christi, quoniam
+  nec in membris computandi sunt Christi. Ut enim alia taceam, non possunt simul esse membra
+  Christi et membra meretricis.» → «Por isso, pergunta-se com razão como se deve entender o
+  que aqui se diz. Quem, com efeito, está na unidade do corpo dele, isto é, na união dos
+  membros dos cristãos, cujo mistério do corpo os fiéis comungando costumam tomar do altar,
+  esse deve dizer-se verdadeiramente comer o corpo e beber o sangue de Cristo; e por isso os
+  hereges e cismáticos, separados da unidade do corpo, podem receber o mesmo mistério, mas
+  não útil para si, antes até nocivo, pelo qual sejam antes julgados mais gravemente do que
+  libertados, ainda que mais tarde. Nem devem estar seguros nos costumes perdidos e
+  condenáveis aqueles que, pela iniquidade da vida, abandonam a própria justiça da vida, que
+  é Cristo, ou fornicando, ou fazendo algo semelhante: estes, com efeito, não devem ser
+  ditos comer o corpo de Cristo, porque nem entre os membros de Cristo se devem contar.
+  Pois, para calar outras coisas, não podem ser ao mesmo tempo membros de Cristo e membros
+  de meretriz.». «Qui enim in ejus est corporis unitate, idest in Christianorum compage
+  membrorum» → «Quem, com efeito, está na unidade do corpo dele, isto é, na união dos
+  membros dos cristãos»; «possunt idem percipere sacramentum, sed non sibi utile, immo vero
+  etiam noxium, quo judicentur gravius quam vel tardius liberentur» → «podem receber o mesmo
+  mistério, mas não útil para si, antes até nocivo, pelo qual sejam julgados mais gravemente
+  do que, ao menos, libertados mais tarde» (a comparação com «vel tardius» é obscura;
+  perguntado em G); «ut alia taceam» → «para calar outras coisas»; «sacramentum» →
+  «mistério».
+- **secao 10 evangelho** — «Sicut misit me vivens Peter, et ego vivo propter Patrem» → «Como
+  me enviou o Pai vivo, e eu vivo pelo Pai». «Peter» → «Pater» (D5, l339:145:580): «Peter»
+  não é palavra latina; lido «Pater», como «vivens Pater» no trecho de Crisóstomo («Sicut
+  misit me vivens Pater»); traduzi «o Pai vivo».
+- **secao 10 trecho 5** — «Multi quidem, qui vel corde ficto carnem illam manducant et
+  sanguinem bibunt, vel cum manducaverint apostatae fiunt, numquid manent in Christo et
+  Christus in eis? Sed est profecto quidam modus manducandi illam carnem et bibendi illum
+  sanguinem, quo modo qui manducaverit et biberit, in Christo manet, et Christus in eo.» →
+  «Muitos, na verdade, que ou com coração fingido comem aquela carne e bebem o sangue, ou,
+  depois de comer, tornam-se apóstatas, acaso permanecem em Cristo e Cristo neles? Mas há
+  certamente um modo de comer aquela carne e de beber aquele sangue, modo pelo qual quem
+  comer e beber permanece em Cristo, e Cristo nele.». «numquid manent in Christo et Christus
+  in eis?» → «acaso permanecem em Cristo e Cristo neles?»; «quidam modus manducandi illam
+  carnem et bibendi illum sanguinem, quo modo qui manducaverit et biberit» → «um modo de
+  comer aquela carne e de beber aquele sangue, modo pelo qual quem comer e beber»; indicação
+  «de verb. Domini (serm. 11)» → «Sobre as palavras do Senhor (serm. 11)» (a obra «de Verbis
+  Domini» não tem forma na tabela; perguntado em G).
+- **secao 10 trecho 6** — «Hoc est, illi qui non sacramento tenus tantum, sed revera corpus
+  Christi manducant, et sanguinem bibunt.» → «Isto é, aqueles que não apenas quanto ao
+  mistério, mas na realidade comem o corpo de Cristo e bebem o sangue.». «non sacramento
+  tenus tantum, sed revera» → «não só até o mistério, mas na realidade» (a construção
+  «sacramento tenus» → «até o mistério»); indicação «21 de civit. Dei (capit. 27)» → «21 A
+  Cidade de Deus (cap. 27)» («capit.» → «cap.»).
+- **secao 10 trecho 9** — «@trecho Hilarius | 8 de Trinitate (post princ.).» → «@trecho
+  Hilário | 8 da Trindade (depois do início)». A indicação «8 de Trinitate (post princ.)»
+  vem dentro do texto, sem cabeçalho: traduzi «8 da Trindade (depois do início)»; pode ser
+  corte errado de bloco; «victuris nobis per eum ea conditione qua vivit ille per Patrem» →
+  «havendo nós de viver por ele na condição em que ele vive pelo Pai» (particípio futuro em
+  ablativo absoluto). Revisor (ciclo 6): Parma imprime a indicação na linha do nome do
+  autor, em versalete; ela foi para o cabeçalho do trecho (S62), no latim e na tradução.
+- **secao 10 trecho 10** — «Ut autem illum panem manducando vivamus, qui aeternam vitam ex
+  nobis habere non possumus, de caelo descendit: unde sequitur: Hic est panis qui de caelo
+  descendit.» → «Para que vivamos comendo aquele pão, nós, que não podemos ter de nós a vida
+  eterna, ele desceu do céu: por isso se segue: Este é o pão que desceu do céu.». «Ut autem
+  illum panem manducando vivamus, qui aeternam vitam ex nobis habere non possumus, de caelo
+  descendit» → «Para que vivamos comendo aquele pão, nós, que não podemos ter de nós a vida
+  eterna, ele desceu do céu» (o relativo «qui» retoma o «nos» de «vivamus»; o latim não traz
+  o pronome; perguntado em G); indicação «(tract. Xxvi)» → «tratado 26» (algarismos romanos
+  escritos «Xxvi»).
+- **secao 10 trecho 11** — «existimaretur in carne. panem carnem suam esse dixit» → «fossem
+  julgadas desfalecidas de si na carne, disse que a sua carne é pão». «carne.» → «carne,»
+  (D5, l350:1790:3379): o ponto depois de «carne» antes de «panem» minúsculo separa a oração
+  final de «dixit»; lido com vírgula; traduzi numa só frase: «para que ... não fossem
+  julgadas desfalecidas de si na carne, disse que a sua carne é pão».
+- **secao 10 trecho 16** — «Mystice autem Capharnaum, quae interpretatur villa pulcherrima,
+  significat mundum; synagoga vero Judaicum populum. Per hoc ergo ostenditur quod Dominus
+  per mysterium Incarnationis mundo apparens, Judaicum populum multa docuit, quae ipse
+  intellexit.» → «Misticamente, porém, Cafarnaum, que se interpreta vila belíssima,
+  significa o mundo; a sinagoga, porém, o povo judeu. Por isso se mostra que o Senhor,
+  aparecendo ao mundo pelo mistério da Encarnação, ensinou ao povo judeu muitas coisas, que
+  ele mesmo entendeu.». «Capharnaum, quae interpretatur villa pulcherrima» → «Cafarnaum, que
+  se interpreta vila belíssima»; «Judaicum populum multa docuit, quae ipse intellexit» →
+  «ensinou ao povo judeu muitas coisas, que ele mesmo entendeu» (a relativa «quae ipse
+  intellexit» é obscura; traduzi à letra; perguntado em G); «per mysterium Incarnationis» →
+  «pelo mistério da Encarnação».
+- **secao 11 trecho 9** — «Non ergo propter hoc putes quod de caelo corpus Christi
+  descenderit: hoc enim Marciani haeretici et Apollinaris est dictum; sed quia unus et idem
+  erat Filius Dei et hominis.» → «Por isso, pois, não penses que o corpo de Cristo desceu do
+  céu: isto, com efeito, foi dito pelo herege Marciano e por Apolinário; mas porque um e o
+  mesmo era o Filho de Deus e do homem.». «Non ergo propter hoc putes quod de caelo corpus
+  Christi descenderit» → «Por isso, pois, não penses que o corpo de Cristo desceu do céu»
+  (apóstrofe: «tu»); «hoc enim Marciani haeretici et Apollinaris est dictum» → «isto, com
+  efeito, foi dito pelo herege Marciano e por Apolinário» (o latim traz «Marciani», e o
+  precedente de portugues/ é «Marcião»; perguntado em G).
+- **secao 11 trecho 12** — «Non enim caro per seipsam mundat, sed per Verbum a quo suscepta
+  est; quod cum sit principium omnium, suscepta anima et carne, et animam credentium mundat
+  et carnem. Spiritus ergo est qui vivificat; caro non prodest quidquam; sicut illi
+  intellexerunt carnem. Non sic ego do ad manducandum carnem meam. Nec carnem debemus sapere
+  secundum carnem: proinde dicit: Verba quae ego locutus sum vobis, spiritus et vita sunt.»
+  → «Pois a carne não purifica por si mesma, mas pelo Verbo, por quem foi assumida; o qual,
+  sendo princípio de todas as coisas, assumidas alma e carne, purifica tanto a alma como a
+  carne dos que creem. É, pois, o espírito que vivifica; a carne de nada aproveita; como
+  eles entenderam a carne. Não é assim que dou a minha carne a comer. Nem devemos entender a
+  carne segundo a carne: por isso diz: As palavras que eu vos disse são espírito e vida.».
+  «quod cum sit principium omnium, suscepta anima et carne, et animam credentium mundat et
+  carnem» → «o qual, sendo princípio de todas as coisas, assumidas alma e carne, purifica
+  tanto a alma como a carne dos que creem» (o relativo «quod» retoma «Verbum»); «Nec carnem
+  debemus sapere secundum carnem» → «Nem devemos entender a carne segundo a carne» («sapere»
+  → «entender»; alternativa em G); indicação «de civ. Dei (cap. 24)» → «A Cidade de Deus
+  (cap. 24)».
+- **secao 11 trecho 14** — «Si ergo intellexisti spiritualiter, spiritus et vita tibi sunt;
+  si intellexisti carnaliter, etiam sic spiritus et vita sunt, sed tibi non sunt. Diximus
+  enim hic Dominum commendasse in manducatione carnis suae et potatione sanguinis sui, ut in
+  illo maneamus, et ipse in nobis. Hoc autem quid facit nisi caritas? «Caritas autem Dei
+  diffusa est in cordibus nostris per Spiritum sanctum qui datus est nobis:» Rom. 5; ergo
+  spiritus est qui vivificat.» → «Se, pois, entendeste espiritualmente, são para ti espírito
+  e vida; se entendeste carnalmente, também assim são espírito e vida, mas não são para ti.
+  Dissemos, com efeito, aqui que o Senhor recomendou, no comer a sua carne e beber o seu
+  sangue, que permaneçamos nele, e ele em nós. Isto, porém, que faz senão a caridade? “A
+  caridade de Deus, porém, foi derramada em nossos corações pelo Espírito Santo que nos foi
+  dado:” Rm 5; logo, é o espírito que vivifica.». «Si ergo intellexisti spiritualiter,
+  spiritus et vita tibi sunt; si intellexisti carnaliter, etiam sic spiritus et vita sunt,
+  sed tibi non sunt» → «Se, pois, entendeste espiritualmente, são para ti espírito e vida;
+  se entendeste carnalmente, também assim são espírito e vida, mas não são para ti»; a
+  citação «Caritas autem Dei diffusa est ... qui datus est nobis:» abre e fecha no latim:
+  par “ ”; «Rom.» sem número (Rm 5,5): traduzi «Rm.» e perguntei em G; «Hoc autem quid facit
+  nisi caritas?» → «Isto, porém, que faz senão a caridade?». Revisor (ciclo 6): «∅» → «5;»,
+  visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6).
+- **secao 11 trecho 16** — «Non dixit, Sunt quidam in vobis qui non intelligunt; sed causam
+  dicit quare non intelligant. Propheta enim dixit: «Nisi credideritis, non intelligetis:»
+  Isa. 7: nam qui resistit, quomodo vivificatur? Adversarius enim radio lucis quo
+  penetrandus est non avertit faciem, sed claudit mentem. Credant et aperiant, et
+  illuminabuntur.» → «Não disse: Há alguns entre vós que não entendem; mas diz a causa por
+  que não entendem. Disse, com efeito, o profeta: “Se não crerdes, não entendereis:” Is 7:
+  pois quem resiste, como é vivificado? O adversário, com efeito, ao raio de luz pelo qual
+  deve ser penetrado não desvia o rosto, mas fecha a mente. Creiam e abram, e serão
+  iluminados.». «Propheta enim dixit» → «Disse, com efeito, o profeta» (minúscula, é
+  Isaías); a citação «Nisi credideritis, non intelligetis:» abre e fecha no latim: par “ ”;
+  «Isa. 7» → «Is 7»; «nam qui resistit, quomodo vivificatur?» → «pois quem resiste, como é
+  vivificado?»; «Adversarius enim radio lucis quo penetrandus est non avertit faciem, sed
+  claudit mentem» → «O adversário, com efeito, ao raio de luz pelo qual deve ser penetrado
+  não desvia o rosto, mas fecha a mente».
+- **secao 11 trecho 21** — «Ergo et credere datur nobis: non enim nihil est credere. Si
+  autem magnum quid est, gaude quia credidisti, sed noli extolli: «quid enim habes quod non
+  accepisti? 2 Corinth. 4. Hoc autem donum» → «Logo, também o crer nos é dado: pois o crer
+  não é um nada. Se, porém, é algo grande, alegra-te de que creste, mas não queiras
+  ensoberbecer-te: “que tens, com efeito, que não tenhas recebido? 1Cor 4. Que este dom».
+  «non enim nihil est credere» → «pois não é nada o crer»; «gaude quia credidisti, sed noli
+  extolli» → «alegra-te de que creste, mas não queiras ensoberbecer-te» (apóstrofe: «tu»); o
+  latim traz «quid enim habes quod non accepisti? 2 Corinth. 4.» com « de abertura e sem »
+  de fechamento: tradução com “ solto, sem fechar, espelhando o latim (perguntado em G).
+- **secao 11 trecho 23** — «Ecce praecisi a corpore vitam perdiderunt: quia in corpore nec
+  fuerunt, inter non credentes, et ipsi reputati sunt. Abierunt retro non pauci, sed multi
+  post satanam non post Christum, quomodo de quibusdam feminis dicit Apostolus 1 ad Timoth.
+  5: «Quaedam conversae sunt retro post satanam.»» → «Eis que, cortados do corpo, perderam a
+  vida: porque no corpo nem estiveram, e foram tidos entre os que não creem. Voltaram atrás
+  não poucos, mas muitos, atrás de satanás, não atrás de Cristo, como diz o Apóstolo de
+  certas mulheres, 1Tm 5: “Algumas voltaram-se para trás, após satanás.”». «Ecce praecisi a
+  corpore vitam perdiderunt: quia in corpore nec fuerunt, inter non credentes, et ipsi
+  reputati sunt» → «Eis que, cortados do corpo, perderam a vida: porque no corpo nem
+  estiveram, e foram tidos entre os que não creem»; «Abierunt retro non pauci, sed multi
+  post satanam non post Christum» → «Voltaram atrás não poucos, mas muitos, atrás de
+  satanás, não atrás de Cristo»; «1 ad Timoth. 5» → «1Tm 5»; a citação «Quaedam conversae
+  sunt retro post satanam.» abre e fecha no latim: par “ ”; «Petrum autem non repulit
+  Dominus retro ire post satanam, sed fecit post se ire» → «Pedro, porém, o Senhor não o
+  repeliu para que fosse atrás, após satanás, mas fê-lo ir atrás de si».
+- **secao 11 trecho 24** — «Quaeret autem aliquis: quod tempus erat verba dispensandi his
+  quae constructa erant nocentia Multa quidem utilitas et necessitas.» → «Perguntará, porém,
+  alguém: que tempo era de dispensar palavras às coisas que haviam sido construídas nocivas?
+  Muita, na verdade, a utilidade e a necessidade.». «quod tempus erat verba dispensandi his
+  quae constructa erant nocentia» → «que tempo era de dispensar palavras às coisas que
+  haviam sido construídas nocivas» (o latim não traz «?»; resolvi como pergunta indireta;
+  «constructa ... nocentia», obscuro: perguntado em G); o bloco não traz indicação de
+  homilia.
+- **secao 11 trecho 24** — «non indissolubitatis eorum quae dicebantur» → «não da
+  indissolubilidade do que se dizia». «indissolubitatis» → «indissolubilitatis» (D5,
+  l352:1580:1276): «indissolubitatis» não é palavra; lido «indissolubilitatis» (genitivo de
+  «indissolubilitas»); traduzi «indissolubilidade».
+- **secao 11 trecho 27** — «nolens eos verecundia coactari:» → «não querendo que fossem
+  constrangidos pela vergonha;». «coactari:» → «coarctari» (D5, l352:1941:2641): «coactari»
+  com os dois-pontos fica solto depois de «verecundia» e antes de «ex necessitate enim
+  detineri par esset ac si abirent»; lido «coarctari» («constranger», «apertar»), sem
+  dois-pontos: traduzi «constrangidos pela vergonha;» (o ponto e vírgula liga as duas
+  orações).
+- **secao 11 trecho 31** — «Quia vero Petrus dixerat, Et nos credimus, Dominus de collegio
+  credentium excipit Judam: unde sequitur; Respondit eis Jesus: Nonne ego vos duodecim
+  elegi, et unus ex vobis diabolus est? Quod autem dicit tale est. Ne aestimetis quod quia
+  secuti estis me, non redarguam malos. Dignum autem est hic quaerere, quare nunc nihil
+  dicunt discipuli; sed postea (infra 13) formidantes dicunt, Numquid ego sum, Domine? Sed
+  nondum Petrus audierat, «Vade retro me satana:» Matth. 16:» → «Como Pedro dissera, E nós
+  cremos, o Senhor exclui Judas do colégio dos que creem: por isso se segue; Respondeu-lhes
+  Jesus: Não vos escolhi eu, os doze, e um de vós é diabo? O que diz, porém, é isto. Não
+  julgueis que, porque me seguistes, não repreenderei os maus. É digno, porém, perguntar
+  aqui por que agora os discípulos nada dizem; mas depois (abaixo em 13) temendo dizem:
+  Acaso sou eu, Senhor? Mas Pedro ainda não ouvira: “Vai para trás de mim, satanás:” Mt
+  16:». «Quia vero Petrus dixerat, Et nos credimus, Dominus de collegio credentium excipit
+  Judam» → «Como Pedro dissera, E nós cremos, o Senhor exclui Judas do colégio dos que
+  creem»; «Ne aestimetis quod quia secuti estis me, non redarguam malos» → «Não julgueis
+  que, porque me seguistes, não repreenderei os maus»; «(infra 13)» → «(abaixo em 13)»; a
+  citação «Vade retro me satana:» abre e fecha no latim: par “ ”; «Matth. 16» → «Mt 16».
+
+### Avisos examinados
+
+- **secao 4 trecho 3: razao** — O latim «Hoc autem dicebant, non ut discant et faciant; sed
+  ad cibi exhibitionem eum inducere volentes» tem 15 palavras e a tradução, 14: a diferença
+  vem de «ad cibi exhibitionem» (3 palavras) → «a fornecer alimento» (3 palavras) e do «eum
+  ... inducere» → «induzi-lo» (clítico em uma palavra); nada foi omitido nem acrescentado.
+- **secao 11 trecho 28: razao** — O latim «Quasi dicat: Repellis nos a te: da nobis alterum
+  ad quem ibimus, si te relinquimus.» tem 15 palavras e a tradução «Como se dissesse:
+  Repeles-nos de ti: dá-nos outro a quem iremos, se te deixamos.», 14: a diferença vem de
+  «Repellis nos» (2 palavras) → «Repeles-nos» (1 palavra com pronome ligado); nada foi
+  omitido nem acrescentado.
+- **secao 1 trecho 20: algarismos** — O latim traz «Rom. 14» e a tradução «Rm 4»: é o erro
+  D5 l340:2505:1801 (Rm 4,17); a diferença é a leitura registrada, não omissão.
+- **secao 8 trecho 4: algarismos** — O latim traz «1 Corinth. 11» e a tradução «1Cor 10»: é
+  o erro D5 l349:280:3291 (1Cor 10,17); a diferença é a leitura registrada, não omissão.
+- **secao 11 trecho 21: algarismos** — O latim traz «2 Corinth. 4» e a tradução «1Cor 4»: é
+  o erro D5 l352:262:3154 (1Cor 4,7); a diferença é a leitura registrada, não omissão.

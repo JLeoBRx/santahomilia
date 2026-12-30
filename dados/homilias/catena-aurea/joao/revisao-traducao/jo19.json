@@ -6,7 +6,7 @@
  "original": "latim/jo19.txt",
  "traducao": "portugues/jo19.txt",
  "sha256_original": "eb3ccd2ee9d64fa9fa42030c808918a49fba49dd03ce5d5361a7744d9578cb3a",
- "sha256_traducao": "038b73d65efc867933f3ababfa60c5ef3f09ed0768448b7c6866d1b37a59a8c2",
+ "sha256_traducao": "03dc24c026273598e927feb64ac150f9f23a9dffae19cc5beb2300819eeb5a63",
  "blocos_conferidos": [
   "secao 1 evangelho",
   "secao 1 trecho 1",
@@ -330,12 +330,6 @@
    "motivo": "R-jo19-31 (revisor): «percussit, aut vulneravit»"
   },
   {
-   "bloco": "secao 11 trecho 6",
-   "antes": "como a respeito de um homem nu",
-   "depois": "como a respeito de um mero homem",
-   "motivo": "R-jo19-32 (revisor): «de nudo homine»: um mero homem"
-  },
-  {
    "bloco": "secao 11 trecho 17",
    "antes": "que nada julgo mais amargo",
    "depois": "do que a qual nada julgo mais amargo",
@@ -382,6 +376,12 @@
    "antes": "seu monte santo: acrescentou: “Pede-me",
    "depois": "seu monte santo:” acrescentou: “Pede-me",
    "motivo": "R-jo19-40 (revisor): Parma fecha a citação do Sl 2 antes de «subjecit» (D6 l459:1052:2517)"
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "antes": "Mas porque Sei quanto é",
+   "depois": "Mas porque sei quanto é",
+   "motivo": "R-jo19-41 (revisor): Parma imprime «scio», com minúscula (D6 l457:1451:545; jo19-G-09)"
   }
  ],
  "duvidas_de_traducao": [
@@ -496,7 +496,7 @@
   {
    "bloco": "secao 3 trecho 4",
    "latim": "Sed quia scio quantum sit, non enim tantum est ut tibi omni modo liberum sit, propterea qui tradidit me tibi, majus peccatum habet.",
-   "traducao": "Mas porque Sei quanto é, não é, com efeito, tanto que te seja livre de todo modo, por isso quem me entregou a ti tem pecado maior.",
+   "traducao": "Mas porque sei quanto é, não é, com efeito, tanto que te seja livre de todo modo, por isso quem me entregou a ti tem pecado maior.",
    "nota": "«Scio» com maiúscula no latim: mantive «Sei» com maiúscula, como Parma imprime; o sujeito de «Scio» é o Senhor; «quantum sit» (interrogativa indireta) → «quanto é». Revisor (ciclo 6): «S» → «s», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6)."
   },
   {
@@ -964,7 +964,7 @@
   {
    "bloco": "secao 11 trecho 6",
    "latim": "Ferunt autem pigmenta, quae maxime corpus apta sunt quamplurimum conservare, et non permittere cito subjici corruptioni: adhuc enim ut de nudo homine disponebant, sed tamen multam dilectionem demonstrabant.",
-   "traducao": "Trazem, porém, aromas, que são aptos para conservar o corpo o mais possível, e não permitir que logo se submeta à corrupção: ainda, com efeito, dispunham como a respeito de um mero homem, mas contudo demonstravam muita dileção.",
+   "traducao": "Trazem, porém, aromas, que são aptos para conservar o corpo o mais possível, e não permitir que logo se submeta à corrupção: ainda, com efeito, dispunham como a respeito de um homem nu, mas contudo demonstravam muita dileção.",
    "nota": "«pigmenta» → «aromas»; «de nudo homine» → «a respeito de um homem nu» (precedente de «nudum hominem»); «apta sunt ... conservare» → «são aptos para conservar»."
   },
   {

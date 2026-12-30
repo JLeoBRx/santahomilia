@@ -507,7 +507,7 @@
      {
       "id": "2-03",
       "titulo": "Ciclos de tradução (jo01 completo a jo21), com revisão e correções aplicadas pelo revisor",
-      "estado": "em andamento: ciclos 1 a 5 concluídos e aprovados; ciclo 6 autorizado",
+      "estado": "em andamento: ciclos 1 a 5 concluídos e aprovados; ciclo 6 revisto e fechado, aguarda a aprovação do responsável",
       "plano": "joao/oficina/revisao.md, «Plano dos lotes», na ordem do calendário: ciclo 1, jo01 (seções 5 a 27, calibragem); ciclo 2, jo03, jo02 e jo09; ciclo 3, jo04 e jo05; ciclo 4, jo07 e jo12; ciclo 5, jo08, jo11, jo13 e jo18; ciclo 6, jo19, jo20, jo21 e jo06; ciclo 7, jo10, jo14, jo15, jo16 e jo17. Cada lote depende da autorização do responsável. Os ciclos 5 a 7 foram refeitos na revisão do ciclo 4 (29/12/2026), a pedido do responsável («Vmaos fazer rodadas com quantidade maiores para evitar eu ter que repassar muitas etapas»): os cinco ciclos do plano original (5 a 9) passaram a três, com cerca de 32.000 a 37.000 palavras latinas cada um; o plano original fica em «plano_original» e no caderno do revisor.",
       "ciclos": [
        {
@@ -651,8 +651,39 @@
        {
         "ciclo": 6,
         "capitulos": "jo19, jo20, jo21 e jo06",
-        "estado": "autorizado; aguarda a entrega do tradutor",
-        "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 30/12/2026 (UTC), à pergunta «Aprova o ciclo 5 e autoriza o ciclo 6 (jo19, jo20, jo21, jo06)?»"
+        "estado": "entregue, revisto e fechado pelo revisor: jo19, jo20, jo21 e jo06 estão em joao/portugues/; aguarda a aprovação do responsável",
+        "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 30/12/2026 (UTC), à pergunta «Aprova o ciclo 5 e autoriza o ciclo 6 (jo19, jo20, jo21, jo06)?»",
+        "entregas": [
+         {
+          "capitulo": "jo19",
+          "entregue": "2026-12-30, pelo tradutor da oficina (commits f741541, afd290d e f8940ac, parciais, e e3c083c, do capítulo; entrega do lote em d02bfec: rascunho, especificação e diário de trabalho em joao/oficina/)",
+          "revisao": "2026-12-30, pelo revisor: APROVADO PARA FECHAMENTO com 40 correções (R-jo19-01 a R-jo19-41, sem a R-jo19-32) aplicadas pelo revisor com «aplicar-revisao»; perguntas jo19-G-01 a jo19-G-40 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org), ampliada, e falhas do latim corrigidas pela regra D6 (joao/oficina/revisao.md, revisão do ciclo 6)",
+          "fechamento": "2026-12-30: joao/portugues/jo19.txt; conferência em joao/revisao-traducao/jo19.json (133 blocos, 0 erros, 4 avisos examinados; 40 mudanças, 106 dúvidas, 14 erros de Parma); entrada no diário oficial (joao/DIARIO-DA-TRADUCAO.md)"
+         },
+         {
+          "capitulo": "jo20",
+          "entregue": "2026-12-30, pelo tradutor da oficina (commit 005c503, parcial, e 0804395, do capítulo; entrega do lote em d02bfec: rascunho, especificação e diário de trabalho em joao/oficina/)",
+          "revisao": "2026-12-30, pelo revisor: APROVADO PARA FECHAMENTO com 23 correções (R-jo20-01 a R-jo20-23) aplicadas pelo revisor com «aplicar-revisao»; perguntas jo20-G-01 a jo20-G-18 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org), ampliada, e falhas do latim corrigidas pela regra D6 (joao/oficina/revisao.md, revisão do ciclo 6)",
+          "fechamento": "2026-12-30: joao/portugues/jo20.txt; conferência em joao/revisao-traducao/jo20.json (107 blocos, 0 erros, 0 avisos examinados; 23 mudanças, 63 dúvidas, 9 erros de Parma); entrada no diário oficial (joao/DIARIO-DA-TRADUCAO.md)"
+         },
+         {
+          "capitulo": "jo21",
+          "entregue": "2026-12-30, pelo tradutor da oficina (commits 249ab3b e 79ab1a7, parciais, e 025287a, do capítulo; entrega do lote em d02bfec: rascunho, especificação e diário de trabalho em joao/oficina/)",
+          "revisao": "2026-12-30, pelo revisor: APROVADO PARA FECHAMENTO com 26 correções (R-jo21-01 a R-jo21-26) aplicadas pelo revisor com «aplicar-revisao»; perguntas jo21-G-01 a jo21-G-18 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org), ampliada, e falhas do latim corrigidas pela regra D6 (joao/oficina/revisao.md, revisão do ciclo 6)",
+          "fechamento": "2026-12-30: joao/portugues/jo21.txt; conferência em joao/revisao-traducao/jo21.json (83 blocos, 0 erros, 2 avisos examinados; 26 mudanças, 39 dúvidas, 10 erros de Parma); entrada no diário oficial (joao/DIARIO-DA-TRADUCAO.md)"
+         },
+         {
+          "capitulo": "jo06",
+          "entregue": "2026-12-30, pelo tradutor da oficina (commits 5e89239, 6642ecb, f1e1f4f e 8c2aa0a, parciais, e 8cabd5f, do capítulo; entrega do lote em d02bfec: rascunho, especificação e diário de trabalho em joao/oficina/)",
+          "revisao": "2026-12-30, pelo revisor: APROVADO PARA FECHAMENTO com 59 correções (R-jo06-01 a R-jo06-59) aplicadas pelo revisor com «aplicar-revisao»; perguntas jo06-G-01 a jo06-G-16 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org), ampliada, e falhas do latim corrigidas pela regra D6 (joao/oficina/revisao.md, revisão do ciclo 6)",
+          "fechamento": "2026-12-30: joao/portugues/jo06.txt; conferência em joao/revisao-traducao/jo06.json (220 blocos, 0 erros, 5 avisos examinados; 59 mudanças, 89 dúvidas, 29 erros de Parma); entrada no diário oficial (joao/DIARIO-DA-TRADUCAO.md)"
+         }
+        ],
+        "correcoes_do_latim": "Regra D6, na revisão do ciclo 6 (30/12/2026), cada caso visto na imagem de Parma ampliada: 27 decisões de leitura em joao/revisao/decisoes.tsv (17 em jo19, 1 em jo20, 9 em jo06): maiúsculas que o OCR pôs no meio da frase («Ipsa», «Scio», «Sortem», «Isto», «Inspiciens»), letras mal lidas («jn», «jesum», «dixi» por «dixit», «certissimae» por «certissime», «Xxvi» por «26»), sinais que Parma não imprime (pontos depois de aspas e do «!», uma aspa repetida) e um número perdido («Rom. 5;»). 23 erros de impressão novos de Parma (D5) entraram em joao/revisao/erros-de-parma.tsv (268 linhas): oito números (Lc 23, 1Cor 5, Ef 3, hom. 84 duas vezes, Rm 4, 1Cor 10 e 1Cor 4) e quinze palavras («judicium», «extenuatur», «intrat», «quodamodo», «Vado», «praeciderent», «soneti», «omnes», «seipsam», «hinc», «proponeret», «cis», «patientes», «eum», «qui»); as decisões que eles substituíram ficaram citadas na nota, com o histórico. Seis divisões novas em joao/revisao/segmentacao.json: S57 e S59 a S62 passam ao cabeçalho as indicações que Parma imprime na linha do nome do autor e que tinham ficado no começo do texto; S58 tira do texto a chamada de nota «(6)» que o OCR lera «(())». O latim de jo06, jo19, jo20 e jo21 foi gerado de novo (colacao_joao.py gerar: 10.878 decisões, 0 dúvidas pendentes). Relatadas em joao/oficina/revisao.md, revisão do ciclo 6, e no diário oficial, com a página.",
+        "tabelas": "Formas de indicação do ciclo («in epistolis», «contra Helvidium», «homilia N», «hom. N ut supra» e «ubi supra», «ante med.», «in serm. pasch.», «in serm. Pas. (serm. N de temp.)», «in ser. Pass.», «N de civit. Dei», «de conc. Evang.», «ut supra in Joan.», «tract. N et seq.», «in nov. in antiq.», «quaest. N in princ.», «de Correptione et Gratia», «de praedest. Sanctorum», «de quaest. nov. et vet. test.») e nomes fixados (Rabôni; Hebron, Arbe, Jesus, filho de Nave; o lugar do Calvário; hissopo) postos nas tabelas de joao/TRADUCAO.md.",
+        "correcoes_que_cairam": "R-jo19-32 (passava «de nudo homine» a «um mero homem») caiu depois de aplicada: o precedente aprovado é «homem nu» (jo01, jo08 e jo18; lição do ciclo 5), e jo19 voltou à forma do tradutor antes do fechamento.",
+        "limitacoes": "jo21, seção 5, trecho 10: Parma imprime «quoniam Petrus orbis terrarum inthronizavit magistrum», e o sentido pede que Cristo fez de Pedro o mestre do orbe; a tradução segue o latim de Parma (jo21-G-17). As notas dos editores de Parma que atribuem um texto a outro autor ou dão outra leitura (jo19, p. 447 e 451; jo06, p. 339; jo20, a nota do sermão de Agostinho) ficam registradas no diário oficial, não traduzidas.",
+        "para_o_fecho_da_etapa_2": "«de verb. Dom. (serm. N)» é «Sobre as palavras do Senhor (sermão N)» na tabela e em jo01, jo02, jo08 e jo11, mas «(serm. N)» em jo05 e jo06, para o mesmo latim."
        }
       ],
       "plano_original": "joao/oficina/revisao.md, «Plano dos lotes», na ordem do calendário: ciclo 1, jo01 (seções 5 a 27, calibragem); ciclo 2, jo03, jo02 e jo09; ciclo 3, jo04 e jo05; ciclo 4, jo07 e jo12; ciclo 5, jo08 e jo11; ciclo 6, jo13, jo18 e jo19; ciclo 7, jo20, jo21 e jo06; ciclo 8, jo10, jo14 e jo15; ciclo 9, jo16 e jo17. Cada lote depende da autorização do responsável. (plano da tarefa 2-02, de 27/12/2026; os ciclos 5 a 9 foram refeitos na revisão do ciclo 4: ver «plano»)"
