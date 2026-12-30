@@ -160,11 +160,10 @@ Da revisão de jo08, jo11, jo13 e jo18 (30/12/2026; revisão completa abaixo):
 
 ## Próxima tarefa
 
-**Ciclo 6 (jo19, jo20, jo21, jo06): aguarda a autorização do responsável.**
-O ciclo 5 (jo08, jo11, jo13, jo18) foi entregue em 30/12/2026 e revisto e
-fechado pelo revisor no mesmo dia (revisão abaixo): os quatro capítulos estão em
-`portugues/`. Quando o responsável aprovar o ciclo 5 e autorizar o ciclo 6, o
-tradutor:
+**Ciclo 6 (jo19, jo20, jo21, jo06): autorizado pelo responsável em 30/12/2026.**
+O ciclo 5 (jo08, jo11, jo13, jo18) foi entregue em 30/12/2026, revisto e
+fechado pelo revisor no mesmo dia (revisão abaixo) e aprovado pelo responsável
+em 30/12/2026: os quatro capítulos estão em `portugues/`. O tradutor:
 
 1. lê as lições acima, as de Marcos, as do piloto e as dos ciclos 1 a 5, e a
    revisão do ciclo 5 (abaixo), com as respostas às suas perguntas;

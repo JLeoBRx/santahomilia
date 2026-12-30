@@ -507,7 +507,7 @@
      {
       "id": "2-03",
       "titulo": "Ciclos de tradução (jo01 completo a jo21), com revisão e correções aplicadas pelo revisor",
-      "estado": "em andamento: ciclos 1 a 4 concluídos e aprovados; ciclo 5 revisto e fechado pelo revisor, aguarda a aprovação do responsável; ciclo 6 aguarda a autorização do responsável",
+      "estado": "em andamento: ciclos 1 a 5 concluídos e aprovados; ciclo 6 autorizado",
       "plano": "joao/oficina/revisao.md, «Plano dos lotes», na ordem do calendário: ciclo 1, jo01 (seções 5 a 27, calibragem); ciclo 2, jo03, jo02 e jo09; ciclo 3, jo04 e jo05; ciclo 4, jo07 e jo12; ciclo 5, jo08, jo11, jo13 e jo18; ciclo 6, jo19, jo20, jo21 e jo06; ciclo 7, jo10, jo14, jo15, jo16 e jo17. Cada lote depende da autorização do responsável. Os ciclos 5 a 7 foram refeitos na revisão do ciclo 4 (29/12/2026), a pedido do responsável («Vmaos fazer rodadas com quantidade maiores para evitar eu ter que repassar muitas etapas»): os cinco ciclos do plano original (5 a 9) passaram a três, com cerca de 32.000 a 37.000 palavras latinas cada um; o plano original fica em «plano_original» e no caderno do revisor.",
       "ciclos": [
        {
@@ -612,7 +612,7 @@
        {
         "ciclo": 5,
         "capitulos": "jo08, jo11, jo13 e jo18",
-        "estado": "revisto e fechado pelo revisor em 30/12/2026: jo08, jo11, jo13 e jo18 entregues, revistos e fechados; os quatro capítulos estão em joao/portugues/; aguarda a aprovação do responsável",
+        "estado": "concluído e aprovado pelo responsável: jo08, jo11, jo13 e jo18 entregues, revistos e fechados; os quatro capítulos estão em joao/portugues/",
         "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 30/12/2026 (UTC), à pergunta «Aprova o ciclo 4 (jo07, jo12) e autoriza o ciclo 5 (jo08, jo11, jo13, jo18)?»",
         "entregas": [
          {
@@ -645,7 +645,14 @@
         "tabelas": "Formas de indicação do ciclo («tom. eod.», «in homil. (N in Evang.)», «in hom. (ut supra)», «in sermone de Petro et Elia», «Thren. N») e nomes fixados (Josefo, Balaão, pretório; a torrente Cedron, com «torrente» feminino) postos nas tabelas de joao/TRADUCAO.md.",
         "correcoes_que_cairam": "Antes de aplicar ou de fechar, quatro correções anotadas caíram: R-jo08-74 (passava «Palavras de Deus» a minúscula, contra as maiúsculas de Parma que os critérios de João mandam seguir; jo08-G-71), R-jo13-23 (tirava a aspa que Parma imprime em «iniquitatem; « sed»; jo13-G-19), R-jo18-19 (a divisão do bloco, feita à mão com a S56) e, em jo11, a correção que tirava a aspa antes de «Gentes», que Parma imprime (jo11-G-40; anotada antes da imagem, não chegou a ser numerada).",
         "limitacoes": "jo08, seção 3, trecho 8: «(supra 5)» acompanha uma frase de Jo 12,47; o número não é erro claro de impressão e fica como a edição o dá (jo08-G-17). jo08, seção 11, trecho 8: «Psal. 71» para um texto do Sl 72,2 fica como a edição o dá, pela regra das referências (jo08-G-65).",
-        "para_o_fecho_da_etapa_2": "Três pontos tocam capítulos já aprovados e ficam para o fecho: jo01 traduz «Quia» que abre fala por «Que» (R-jo01-52, 53, 56 e 58), e o glossário manda não traduzir, como o «Quoniam» de jo03; o sepulcro de Lázaro é «monumento» em jo11 e jo12, e jo05 traz «sepulcros» para o mesmo latim; jo03 (latim, linha 306) traz «Estimo», que em jo08 Parma imprime «Æstimo»: a ver na imagem no fecho."
+        "para_o_fecho_da_etapa_2": "Três pontos tocam capítulos já aprovados e ficam para o fecho: jo01 traduz «Quia» que abre fala por «Que» (R-jo01-52, 53, 56 e 58), e o glossário manda não traduzir, como o «Quoniam» de jo03; o sepulcro de Lázaro é «monumento» em jo11 e jo12, e jo05 traz «sepulcros» para o mesmo latim; jo03 (latim, linha 306) traz «Estimo», que em jo08 Parma imprime «Æstimo»: a ver na imagem no fecho.",
+        "aprovacao": "«Aprovar e autorizar», resposta do responsável, em 30/12/2026 (UTC), à pergunta «Aprova o ciclo 5 e autoriza o ciclo 6 (jo19, jo20, jo21, jo06)?»"
+       },
+       {
+        "ciclo": 6,
+        "capitulos": "jo19, jo20, jo21 e jo06",
+        "estado": "autorizado; aguarda a entrega do tradutor",
+        "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 30/12/2026 (UTC), à pergunta «Aprova o ciclo 5 e autoriza o ciclo 6 (jo19, jo20, jo21, jo06)?»"
        }
       ],
       "plano_original": "joao/oficina/revisao.md, «Plano dos lotes», na ordem do calendário: ciclo 1, jo01 (seções 5 a 27, calibragem); ciclo 2, jo03, jo02 e jo09; ciclo 3, jo04 e jo05; ciclo 4, jo07 e jo12; ciclo 5, jo08 e jo11; ciclo 6, jo13, jo18 e jo19; ciclo 7, jo20, jo21 e jo06; ciclo 8, jo10, jo14 e jo15; ciclo 9, jo16 e jo17. Cada lote depende da autorização do responsável. (plano da tarefa 2-02, de 27/12/2026; os ciclos 5 a 9 foram refeitos na revisão do ciclo 4: ver «plano»)"
