@@ -3,7 +3,7 @@
 @original latim/jo06.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 6, 2026-12-31); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo06.json
-@parcial secoes 1-5
+@parcial secoes 1-6
 
 @secao 1 | Vulgata Jo 6,1-14 | atual Jo 6,1-14 | Parma p. 326 (Evangelho), p. 327–330 (comentário)
 
@@ -380,3 +380,56 @@ Por aquilo, porém, que diz, Eu nada perca, não mostra que precisa do cuidado d
 
 @trecho Agostinho | tratado 25
 Vede, porém, como também aqui designa aquela dupla ressurreição. Quem vem a mim, ressurgirá agora, feito humilde nos meus membros. Segue-se, porém: Mas o ressuscitarei no último dia. Para expor, porém, o que dissera, Tudo o que me deu o Pai; e de novo o que dissera, Eu nada perca, acrescenta: Esta é, com efeito, a vontade de meu Pai que me enviou: que todo aquele que vê o Filho e crê nele tenha a vida eterna. Acima, no cap. 5, disse: Quem ouve a minha palavra, e crê naquele que me enviou; agora, porém: Quem vê o Filho, e crê nele. Não disse: E crê no Pai: isto é, com efeito, crer no Filho, o que é crer também no Pai: porque, assim como o Pai tem a vida em si mesmo, assim deu também ao Filho ter a vida em si mesmo; acima, no mesmo lugar: de modo que assim todo aquele que vê o Filho e crê nele tenha a vida eterna, crendo e passando à vida, como naquela primeira ressurreição: e porque esta não é a única, acrescenta a respeito da segunda: E eu o ressuscitarei no último dia.
+
+@secao 6 | Vulgata Jo 6,41-46 | atual Jo 6,41-46 | Parma p. 326 (Evangelho), p. 334–336 (comentário)
+
+@evangelho
+Murmuravam, pois, os judeus a respeito dele, porque dissera: Eu sou o pão vivo, que desci do céu: e diziam: Não é este Jesus, filho de José, de quem nós conhecemos o pai e a mãe? Como, pois, diz este: Desci do céu? Respondeu, pois, Jesus, e disse-lhes: Não murmureis uns com os outros. Ninguém pode vir a mim, se o Pai, que me enviou, não o tiver atraído: e eu o ressuscitarei no último dia. Está escrito nos Profetas: Todos serão ensináveis por Deus. Todo aquele que ouviu do Pai, e aprendeu, vem a mim: não que alguém tenha visto o Pai; senão aquele que é de Deus, este viu o Pai.
+
+@trecho Crisóstomo | hom. 45
+Os judeus, julgando alcançar uma comida carnal, não se perturbavam, até que depois desconfiaram: por isso se diz: Murmuravam, pois, os judeus a respeito dele, porque dissera: Eu sou o pão vivo, que desci do céu. Pareciam, na verdade, perturbar-se por ele ter dito que descera do céu; mas não era isto o que causava a perturbação, e sim o fato de não esperarem alcançar a mesa corporal. Contudo, ainda o veneravam, porque o sinal era recente; e por isso não o contradiziam manifestamente, mas, murmurando, mostravam a sua perturbação. O que, porém, disseram murmurando, acrescenta-se: E diziam: Não é este Jesus, filho de José, de quem conhecemos o pai e a mãe? Como, pois, diz este: Desci do céu?
+
+@trecho Agostinho | tratado 26
+Estavam eles, porém, longe do pão do céu, e não sabiam ter fome dele: este pão, com efeito, busca a fome do homem interior.
+
+@trecho Crisóstomo | hom. 45
+É manifesto, com efeito, que ainda não conheciam a sua geração admirável; por isso o dizem ainda filho de José. Mas não são repreendidos: não lhes respondeu, com efeito: Não sou filho de José, porque não podiam ouvir aquele parto admirável. Se, porém, não podiam ouvir manifestamente aquele que é segundo a carne, muito menos a geração superior, inefável.
+
+@trecho Agostinho | tratado 26
+Dos homens, com efeito, assumiu a carne, mas não ao modo dos homens: pois, tendo o Pai no céu, escolheu a mãe na terra, e lá nasceu sem mãe e aqui sem pai. O que, pois, respondeu a tais murmuradores, acrescenta-se: Respondeu, pois, Jesus, e disse-lhes: Não murmureis uns com os outros; como se dissesse: Sei por que não tendes fome assim, a ponto de não entenderdes nem procurardes este pão. Ninguém pode vir a mim, se o Pai que me enviou não o tiver atraído. Grande recomendação da graça: ninguém vem senão atraído. Quem ele atrai e quem não atrai; por que atrai este e não atrai aquele, não queiras julgar, se não queres errar. Recebe uma vez, e entende: se não és atraído, reza para que sejas atraído.
+
+@trecho Crisóstomo | hom. 45
+Aqui, porém, saltam os Maniqueus, dizendo que nada está posto em nosso poder. Mas isto não destrói o que está em nós, e sim mostra que precisamos de auxílio divino: mostra, com efeito, aqui, não aquele que vem contra a vontade, mas aquele que sofre muito combate.
+
+@trecho Agostinho | tratado 26
+Mas se somos atraídos a Cristo contra a vontade, cremos contra a vontade: então se emprega a violência, não se excita a vontade. Mas entrar na Igreja alguém pode sem querer; crer não pode senão querendo: “com o coração, com efeito, se crê para a justiça:” Se, pois, vem contra a vontade quem é atraído; não crê; se não crê, não vem: não corremos, com efeito, a Cristo andando, mas crendo; nem nos aproximamos por movimento do corpo, mas pela vontade do coração: portanto és atraído pela vontade. Que é, porém, ser atraído pela vontade? “Deleita-te no Senhor, e te dará as petições do teu coração:” Sl 36. Há certo prazer do coração, para o qual é doce aquele pão celeste. Ora, se ao poeta foi lícito dizer: “Cada um é atraído pelo seu prazer:” com quanto mais força devemos nós dizer que é atraído a Cristo o homem que se deleita com a verdade, com a bem-aventurança, com a justiça, com a vida sempiterna, que tudo isso é Cristo? Acaso os sentidos do corpo têm os seus prazeres, e o ânimo é deixado sem os seus prazeres? Dá-me um que ame, que deseje, que arda, que suspire pela fonte da pátria eterna; e sabe o que digo. Mas por que quis dizer: Quem o Pai tiver atraído? Se havemos de ser atraídos, sejamos atraídos por aquele a quem diz uma que o ama, Ct 1: “Atrai-me após ti.” Mas advirtamos o que quis que se entendesse. O Pai atrai ao Filho os que por isso creem no Filho, porque pensam que ele tem Deus por Pai. Deus, com efeito, Pai gerou o Filho igual a si: e quem pensa, e na sua fé sente e rumina que aquele em quem crê é igual ao Pai, a esse o Pai atrai ao Filho. Ário creu criatura: não o atraiu o Pai. Fotino diz: Cristo é só homem. Quem assim crê, não o atrai o Pai. Atraiu Pedro, que disse, Mt 16: “Tu és o Cristo, Filho do Deus vivo:” por isso lhe foi dito, ibid.: “Não foi a carne e o sangue que te revelou, mas meu Pai que está nos céus.” Essa revelação é a própria atração. Se, com efeito, os que se revelam entre delícias terrenas aos que amam atraem, não atrairá o Cristo revelado pelo Pai? Que deseja, com efeito, mais fortemente a alma do que a verdade? Mas aqui os homens têm fome, lá serão saciados; por isso acrescentou: E eu o ressuscitarei no último dia: como se dissesse: Será saciado daquilo de que aqui também tem sede, na ressurreição dos mortos, porque eu o ressuscitarei.
+
+@trecho Agostinho | Questões sobre o Novo e o Antigo Testamento (questão 79)
+Ou então, o Pai atrai ao Filho pelas obras que fazia por meio dele.
+
+@trecho Crisóstomo | hom. 45
+Não é pequena a dignidade do Filho, se o Pai conduz; e ele mesmo ressuscita, não dividindo as obras com o Pai, mas mostrando a igualdade de poder. Depois mostra o modo segundo o qual o Pai atrai, dizendo: Está escrito nos Profetas: E todos serão ensináveis por Deus. Vês a dignidade da fé: porque não de homens, nem por meio de homens, mas do próprio Deus devem aprendê-la. O Mestre, com efeito, preside a todos, pronto a dar o que é seu, derramando sobre todos a sua doutrina. Se, porém, todos serão ensináveis por Deus, como alguns não creem? Porque isto se disse a respeito de muitos, ou de todos os que querem.
+
+@trecho Agostinho | A predestinação dos santos (cap. 8)
+Ou de outro modo. Assim como falamos corretamente quando, de algum mestre de letras que está só na cidade, dizemos: Este ensina aqui as letras a todos: não porque todos aprendam, mas porque ninguém aprende ali as letras senão por ele; assim dizemos com razão: Deus ensina a todos a vir a Cristo: não porque todos venham, mas porque ninguém vem de outro modo.
+
+@trecho Agostinho | sobre João (tratado 25)
+Ou de outro modo. Todos os homens daquele reino serão ensináveis por Deus, não ouvirão dos homens: e se aqui ouvem dos homens, contudo o que entendem lhes é dado dentro. Introduzo o estrépito das palavras nos vossos ouvidos, a não ser que o revele aquele que está dentro. Como, pois, ó judeus, podeis reconhecer-me, vós a quem o Pai não ensinou?
+
+@trecho Beda
+Diz, porém, no plural, Nos Profetas: porque todos os profetas, cheios de um só e mesmo espírito, embora profetizassem coisas diversas, contudo tendiam ao mesmo fim: por isso, com qualquer deles todos os outros concordavam, como com o profeta Joel, que diz: Todos serão ensináveis por Deus.
+
+@trecho Glosa
+Isto não se encontra em Joel, mas algo semelhante: diz-se, com efeito, ali, cap. 2: “Filhos de Sião, exultai e alegrai-vos no Senhor nosso Deus: porque vos deu um doutor.” Mais expressamente, contudo, está em Isaías, onde se diz, cap. 54: “Porei todos os teus filhos ensinados pelo Senhor.”
+
+@trecho Crisóstomo | hom. 45
+O que é, na verdade, o principal; porque antes aprendiam por meio de homens as coisas que são de Deus: agora, porém, por meio do Filho único de Deus e do Espírito Santo.
+
+@trecho Agostinho | A predestinação dos santos (cap. 8 e seguintes)
+Todos os ensináveis por Deus vêm ao Filho, porque ouviram e aprenderam do Pai pelo Filho: por isso se acrescenta: Todo aquele que ouviu do Pai, e aprendeu, vem a mim. Se, porém, todo aquele que ouviu do Pai e aprendeu, vem, certamente todo aquele que não vem, não ouve do Pai nem aprendeu. Muito afastada dos sentidos da carne está esta escola, em que o Pai é ouvido e ensina, para que se venha ao Filho; e não age isto com o ouvido da carne, mas do coração, onde está também o próprio Filho; porque ele é o Verbo dele, por quem o Pai assim ensina; está também junto o Espírito Santo: aprendemos, com efeito, que as obras da Trindade são inseparáveis. Mas ao Pai isto é atribuído principalmente, porque dele procedem o Filho e o Espírito Santo. Assim, a graça que ocultamente e nos corações humanos é concedida por divina liberalidade, de nenhum coração duro é rejeitada: por isso, com efeito, é concedida, para que primeiro se tire a dureza do coração. Por que, pois, não ensina a todos para que venham a Cristo, senão porque aos que ensina, ensina por misericórdia; aos que, porém, não ensina, não ensina por juízo? Se, porém, dissermos: porque querem aprender aqueles a quem não ensina; responder-se-nos-á: E onde está o que lhe é dito no Sl 84: “Deus, tu, voltando-te, nos vivificarás?” Ou, se Deus não faz querentes os que não querem, para que reza a Igreja, segundo o preceito do Senhor, pelos seus perseguidores? Ninguém, com efeito, pode dizer: Cri, para ser assim chamado: preveniu-o, com efeito, a misericórdia de Deus, porque foi chamado de modo que cresse.
+
+@trecho Agostinho | sobre João (tratado 26)
+Eis, pois, como o Pai atrai ensinando sobre a verdade, não impondo necessidade: atrair, com efeito, é próprio de Deus. Todo aquele que ouviu do Pai, e aprendeu, vem a mim. Que então? Cristo nada ensinou? E o fato de que os homens não viram o Pai como mestre, e viram o Filho? O Filho, pois, dizia, mas o Pai ensinava. Se, com efeito, eu, sendo homem, ensino aquele que ouviu a minha palavra; também o Pai ensina aquele que ouviu o seu Verbo. Ele mesmo, porém, expõe isto e nos mostra o que dissera, acrescentando logo: Não que alguém tenha visto o Pai; senão aquele que é de Deus, este viu o Pai; como se dissesse: Para que talvez não digais entre vós, quando vos digo: Todo aquele que ouviu do Pai, e aprendeu: Nunca vimos o Pai: como poderemos aprender dele? ouvi-o de mim mesmo. Eu conheço o Pai, sou dele, como a palavra é daquele de quem é a palavra: não a que soa e passa, mas a que permanece com quem diz, e atrai quem ouve.
+
+@trecho Crisóstomo | hom. 45
+Todos, na verdade, somos de Deus. Aquilo, porém, que é principal e próprio do Filho, aqui não o pôs, por causa da fraqueza dos ouvintes.

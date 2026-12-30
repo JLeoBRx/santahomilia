@@ -330,6 +330,54 @@
    "latim": "Non dixit, Et credit in Patrem: hoc est enim credere in Filium, quod et in Patrem: quia sicut Pater habet vitam in semetipso, sic dedit et Filio vitam habere in semetipso; supra ibid.: ut sic omnis qui videt Filium et credit in eum, habeat vitam aeternam, credendo et transeundo ad vitam, tamquam prima illa resurrectione: et quia ipsa non est sola, subjungit de secunda: Et: ego resuscitabo eum in novissimo die.",
    "traducao": "Não disse: E crê no Pai: isto é, com efeito, crer no Filho, o que é crer também no Pai: porque, assim como o Pai tem a vida em si mesmo, assim deu também ao Filho ter a vida em si mesmo; acima, no mesmo lugar: de modo que assim todo aquele que vê o Filho e crê nele tenha a vida eterna, crendo e passando à vida, como naquela primeira ressurreição: e porque esta não é a única, acrescenta a respeito da segunda: E eu o ressuscitarei no último dia.",
    "nota": "«hoc est enim credere in Filium, quod et in Patrem» → «isto é, com efeito, crer no Filho, o que é crer também no Pai»; «supra ibid.» → «acima, no mesmo lugar»; «credendo et transeundo ad vitam, tamquam prima illa resurrectione» → «crendo e passando à vida, como naquela primeira ressurreição»; «Et: ego resuscitabo» traz «:» solto depois de «Et»; tirei-o na tradução e perguntei em G."
+  },
+  {
+   "bloco": "secao 6 trecho 6",
+   "latim": "Delectare in Domino. et dabit tibi petitiones cordis tui:",
+   "traducao": "Deleita-te no Senhor, e te dará as petições do teu coração:",
+   "nota": "«Domino.» → «Domino,» (D5, l347:888:3142): o ponto antes de «et» minúsculo interrompe a citação de Sl 36; lido com vírgula, como no Salmo; traduzi «Deleita-te no Senhor, e te dará as petições do teu coração» (par “ ” e indicação «Psalm. 36» → «Sl 36»)."
+  },
+  {
+   "bloco": "secao 6 trecho 6",
+   "latim": "Traxit Petrum qui dixit, Matth. 16: «Tu es Christus Filius Dei vivi:» unde ei dictum est, ibid.: «Non tibi revelavit caro et sanguis, sed Pater meus qui in caelis est.»",
+   "traducao": "Atraiu Pedro, que disse, Mt 16: “Tu és o Cristo, Filho do Deus vivo:” por isso lhe foi dito, ibid.: “Não foi a carne e o sangue que te revelou, mas meu Pai que está nos céus.”",
+   "nota": "duas citações com par no latim: Mt 16 «Tu es Christus Filius Dei vivi:» e «Non tibi revelavit caro et sanguis, sed Pater meus qui in caelis est.»: pares “ ”; «ibid.» → «ibid.» (precedente); «Matth. 16» → «Mt 16»."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "latim": "Vel attrahit Pater ad Filium per opera quae faciebat per illum.",
+   "traducao": "Ou então, o Pai atrai ao Filho pelas obras que fazia por meio dele.",
+   "nota": "«Vel» no começo do bloco → «Ou então,» (fórmula fixa); «per opera quae faciebat per illum» → «pelas obras que fazia por meio dele»; indicação «de quaest. nov. et vet. test. (qu. 79)» → «Questões sobre o Novo e o Antigo Testamento (questão 79)» (obra sem entrada na tabela; perguntado em G)."
+  },
+  {
+   "bloco": "secao 6 trecho 8",
+   "latim": "Vides fidei dignitatem: quoniam non ab hominibus, neque per homines, sed ab ipso Deo eam debeant addiscere. Magister enim praesidet omnibus paratus existens sua tribuere, ad omnes suam doctrinam effundens. Si autem erunt omnes docibiles Dei, qualiter quidam non credunt? Quia hoc de pluribus dictum est, sive quoniam omnes qui volunt.",
+   "traducao": "Vês a dignidade da fé: porque não de homens, nem por meio de homens, mas do próprio Deus devem aprendê-la. O Mestre, com efeito, preside a todos, pronto a dar o que é seu, derramando sobre todos a sua doutrina. Se, porém, todos serão ensináveis por Deus, como alguns não creem? Porque isto se disse a respeito de muitos, ou de todos os que querem.",
+   "nota": "«quoniam non ab hominibus, neque per homines, sed ab ipso Deo eam debeant addiscere» → «porque não de homens, nem por meio de homens, mas do próprio Deus devem aprendê-la»; «Magister enim praesidet omnibus paratus existens sua tribuere» → «O Mestre, com efeito, preside a todos, pronto a dar o que é seu» («Magister», Cristo, maiúscula); «Quia hoc de pluribus dictum est, sive quoniam omnes qui volunt» → «Porque isto se disse a respeito de muitos, ou de todos os que querem» («quia» → «porque» na resposta; o «quoniam» depois de «sive» → «de todos os que querem», o latim traz «sive quoniam» sem verbo: ver G)."
+  },
+  {
+   "bloco": "secao 6 trecho 9",
+   "latim": "Sicut intregre loquimur",
+   "traducao": "Assim como falamos corretamente",
+   "nota": "«intregre» → «integre» (D5, l347:2212:2347): «intregre» não é palavra; lido «integre» («corretamente», «por inteiro»), que combina com «loquimur»; traduzi «falamos corretamente»."
+  },
+  {
+   "bloco": "secao 6 trecho 12",
+   "latim": "Hoc in Joele non invenitur, sed aliquid simile: dicitur enim ibi cap. 2: «Filii Sion exultate, et laetamini in Domino Deo nostro: quia dedit vobis doctorem.» Expressus tamen est in Isaia, ubi dicitur cap. 54: «Ponam universos filios tuos doctos a Domino.»",
+   "traducao": "Isto não se encontra em Joel, mas algo semelhante: diz-se, com efeito, ali, cap. 2: “Filhos de Sião, exultai e alegrai-vos no Senhor nosso Deus: porque vos deu um doutor.” Mais expressamente, contudo, está em Isaías, onde se diz, cap. 54: “Porei todos os teus filhos ensinados pelo Senhor.”",
+   "nota": "duas citações com par no latim: «Filii Sion exultate ... quia dedit vobis doctorem.» e «Ponam universos filios tuos doctos a Domino.»: pares “ ”; «cap. 2» e «cap. 54» sem nome de livro depois de «ibi» e «Isaia»: traduzi «ali, cap. 2» e «Isaías, ... cap. 54»."
+  },
+  {
+   "bloco": "secao 6 trecho 12",
+   "latim": "Expressus tamen est in Isaia",
+   "traducao": "Mais expressamente, contudo, está em Isaías",
+   "nota": "«Expressus» → «Expressius» (D5, l347:2164:3594): «Expressus tamen est in Isaia» (particípio) não concorda com «hoc»; lido «expressius» (advérbio comparativo, «mais expressamente»); traduzi «Mais expressamente, contudo, está em Isaías»."
+  },
+  {
+   "bloco": "secao 6 trecho 14",
+   "latim": "Itaque gratia quae occulte et humanis cordibus divina largitate tribuitur, a nullo corde duro respuitur: ideo quippe tribuitur, ut cordis duritia primitus auferatur. Cur ergo non omnes docet ut veniant ad Christum, nisi quia eos quos docet, misericordia docet; quos autem non docet, judicio non docet? Si autem dixerimus, quod volunt discere, quos non docet; respondebitur nobis, Et ubi est quod ei dicitur Psal. 84: «Deus, tu convertens vivificabis nos?» Aut si non faciat volentes ex nolentibus Deus, ut quid orat Ecclesia secundum praeceptum Domini pro persecutoribus suis? Non enim quisquam dicere potest, Credidi, ut sic vocarer: praevenit quippe eum misericordia Dei, quia sic est vocatus ut crederet.",
+   "traducao": "Assim, a graça que ocultamente e nos corações humanos é concedida por divina liberalidade, de nenhum coração duro é rejeitada: por isso, com efeito, é concedida, para que primeiro se tire a dureza do coração. Por que, pois, não ensina a todos para que venham a Cristo, senão porque aos que ensina, ensina por misericórdia; aos que, porém, não ensina, não ensina por juízo? Se, porém, dissermos: porque querem aprender aqueles a quem não ensina; responder-se-nos-á: E onde está o que lhe é dito no Sl 84: “Deus, tu, voltando-te, nos vivificarás?” Ou, se Deus não faz querentes os que não querem, para que reza a Igreja, segundo o preceito do Senhor, pelos seus perseguidores? Ninguém, com efeito, pode dizer: Cri, para ser assim chamado: preveniu-o, com efeito, a misericórdia de Deus, porque foi chamado de modo que cresse.",
+   "nota": "«a nullo corde duro respuitur» → «de nenhum coração duro é rejeitada»; «quos docet, misericordia docet; quos autem non docet, judicio non docet» → «aos que ensina, ensina por misericórdia; aos que, porém, não ensina, não ensina por juízo»; a citação «Deus, tu convertens vivificabis nos?» abre e fecha no latim: par “ ”; «Psal. 84» → «Sl 84»; «Si autem dixerimus, quod volunt discere, quos non docet» → «Se, porém, dissermos: porque querem aprender aqueles a quem não ensina» (a oração depois de «quod» traz a objeção; tradução literal); «Credidi, ut sic vocarer» → «Cri, para ser assim chamado»."
   }
  ],
  "erros_de_parma": [
@@ -436,6 +484,30 @@
    "le": "pusillus",
    "traducao": "se não fordes como este pequenino",
    "nota": "«pullus» → «pusillus»."
+  },
+  {
+   "chave": "l347:888:3142",
+   "bloco": "secao 6 trecho 6",
+   "parma": "Domino.",
+   "le": "Domino,",
+   "traducao": "Deleita-te no Senhor, e te dará as petições do teu coração",
+   "nota": "«Domino.» → «Domino,»."
+  },
+  {
+   "chave": "l347:2212:2347",
+   "bloco": "secao 6 trecho 9",
+   "parma": "intregre",
+   "le": "integre",
+   "traducao": "Assim como falamos corretamente",
+   "nota": "«intregre» → «integre»."
+  },
+  {
+   "chave": "l347:2164:3594",
+   "bloco": "secao 6 trecho 12",
+   "parma": "Expressus",
+   "le": "Expressius",
+   "traducao": "Mais expressamente, contudo, está em Isaías",
+   "nota": "«Expressus» → «Expressius»."
   }
  ],
  "exames": {
