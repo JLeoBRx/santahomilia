@@ -3,7 +3,7 @@
 @original latim/jo13.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 5, 2026-12-30); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo13.json
-@parcial secoes 1-2
+@parcial secoes 1-3
 
 @secao 1 | Vulgata Jo 13,1-5 | atual Jo 13,1-5 | Parma p. 394 (Evangelho), p. 394–396 (comentário)
 
@@ -137,3 +137,92 @@ Ou então, porque os próprios discípulos, estando lavados, não tinham necessi
 
 @trecho Crisóstomo | hom. 69
 Ou de outro modo. Não os chama limpos para que os julgues livres dos pecados, não tendo sido ainda oferecida a vítima; mas fala da limpeza que é do conhecimento: pois já tinham sido arrancados do erro judaico.
+
+@secao 3 | Vulgata Jo 13,12-20 | atual Jo 13,12-20 | Parma p. 394 (Evangelho), p. 397–399 (comentário)
+
+@evangelho
+Depois, pois, que lhes lavou os pés, tomou as suas vestes; e, tendo-se reclinado de novo, disse-lhes: Sabeis o que vos fiz? Vós me chamais Mestre e Senhor; e dizeis bem, pois o sou. Se, pois, eu, Senhor e Mestre, vos lavei os pés, também vós deveis lavar os pés uns aos outros: pois dei-vos o exemplo, para que, como eu vos fiz, assim também vós façais. Em verdade, em verdade vos digo: não é o servo maior que o seu senhor, nem o apóstolo maior que aquele que o enviou. Se sabeis estas coisas, sereis bem-aventurados se as fizerdes. Não falo de todos vós: eu sei quais escolhi: mas para que se cumpra a Escritura: Quem come o pão comigo, levantará contra mim o seu calcanhar. Desde agora vos digo, antes que aconteça, para que, quando tiver acontecido, creiais que eu sou. Em verdade, em verdade vos digo: quem recebe a quem eu enviar, a mim recebe; e quem me recebe, recebe aquele que me enviou.
+
+@trecho Agostinho | tratado 58
+Lembrado o Senhor de ter prometido a Pedro o conhecimento do seu feito, dizendo: Saberás depois, começa agora a ensinar o que é que fez: por isso se diz: Depois, pois, que lhes lavou os pés, tomou as suas vestes: e, tendo-se reclinado de novo, disse-lhes: Sabeis o que vos fiz?
+
+@trecho Orígenes | tomo 32
+Que ou se profira em forma de pergunta, para mostrar a grandeza do feito, ou em forma de ordem, para erguer-lhes o entendimento.
+
+@trecho Alcuíno
+Misticamente, porém, cumprida a purificação da nossa redenção pela efusão do seu sangue, tomou as suas vestes, ressurgindo do sepulcro ao terceiro dia, e revestido do mesmo corpo, já imortal, e, tendo-se reclinado, subindo ao céu, reclinando-se à direita da divindade paterna, dali há de vir para julgar.
+
+@trecho Crisóstomo | hom. 70
+Já não fala, porém, só a Pedro, mas a todos, dizendo: Vós me chamais Mestre e Senhor: nisto toma para si o juízo deles; depois, para que estas palavras não se julguem de favor a eles, acrescenta: E dizeis bem, pois o sou.
+
+@trecho Agostinho | mesmo tratado
+Ao homem foi ordenado, Pr 27. Não te louve a tua boca, mas louve-te a boca do teu próximo:” é perigoso, com efeito, comprazer-se em si aquele que deve cuidar de não ser soberbo. Aquele, porém, que está acima de tudo, por mais que se louve, não se exalta mais alto. Nem se pode dizer com razão que Deus é arrogante: pois a nós convém conhecer a Deus, não a ele; e ninguém o conhece, se não se der a conhecer aquele mesmo que o conhece. Se, pois, quisesse, ao não se louvar, evitar como que a arrogância, negar-nos-ia a sabedoria. Como, porém, a verdade temeria a arrogância? E, na verdade, que se diga mestre, ninguém o censuraria, nem mesmo quem o julgasse nada mais que homem; porque professa aquilo que os próprios homens, em quaisquer artes, professam sem arrogância a tal ponto que se chamam professores; que, porém, se diga Senhor dos discípulos, sendo estes, segundo o século, livres de nascimento, quem o suportaria num homem? Mas quando Deus fala, não há elevação de tão grande altura, nem mentira da verdade: a nós convém submeter-nos àquela altura, servir à verdade. Dizeis bem, pois, chamando-me Mestre e Senhor, porque o sou: pois se eu não fosse o que dizeis, diríeis mal.
+
+@trecho Orígenes | tomo 32
+E aqueles, na verdade, não dizem bem, Senhor, aos quais se dirá em Mt 7: “Apartai-vos de mim, vós que operais a iniquidade; “mas os apóstolos dizem bem, Mestre e Senhor: pois não os dominava a maldade, mas o Verbo de Deus.
+
+@ligacao
+Segue-se: Se, pois, eu, Senhor e Mestre, vos lavei os pés, também vós deveis lavar os pés uns aos outros.
+
+@trecho Crisóstomo | hom. 70
+Toma o exemplo das coisas maiores, para que operemos o que é menor: pois ele, na verdade, é o Senhor; nós, porém, o fazemos a conservos, se o fizermos: e por isso acrescenta: Pois dei-vos o exemplo, para que, como eu vos fiz, assim também vós façais.
+
+@trecho Beda
+O Senhor fez primeiro pelas obras o que depois ensinou com palavras, conforme aquilo de At 1; “Jesus começou a fazer e a ensinar.”
+
+@trecho Agostinho | tratado 58
+Isto é, beato Pedro, o que ignoravas; isto te prometeu que depois saberias.
+
+@trecho Orígenes | tomo 32
+Deve-se considerar, porém, se é necessário que qualquer um que queira aperfeiçoar a disciplina de Jesus siga, como obra devida, o lavacro dos pés sensíveis: por causa do que ele diz: Deveis lavar os pés uns aos outros. Mas este costume ou não se faz, ou muito raramente.
+
+@trecho Agostinho | mesmo tratado
+Há, com efeito, entre muitos o costume desta humildade, quando se recebem uns aos outros em hospitalidade, e os irmãos o fazem uns aos outros, também com a obra mesma visível. Muito melhor é, com efeito, e sem controvérsia mais verdadeiro, que se faça também com as mãos; para que o cristão não desdenhe fazer o que Cristo fez. Quando, com efeito, o corpo se inclina aos pés dos irmãos, também no próprio coração se excita, ou, se já havia, se confirma o afeto de humildade. Mas, excetuado este entendimento moral, acaso poderá também um irmão limpar um irmão do contágio da falta? Mas confessemos uns aos outros os nossos delitos, perdoemo-nos uns aos outros os delitos, e rezemos uns pelos outros pelos nossos delitos; e assim, de certo modo, lavemos uns aos outros os pés.
+
+@trecho Orígenes | tomo 32
+Ou de outro modo. Este lavacro espiritual dos pés, de que se falou, principalmente, na verdade, por ninguém pode ser realizado senão só por Jesus: secundariamente, porém, por seus discípulos, aos quais disse: Deveis lavar os pés uns aos outros. Jesus, com efeito, lavou os pés dos discípulos enquanto Mestre, e dos servos enquanto Senhor. Este, porém, é o fim do mestre: que faça o discípulo como ele mesmo; o que se mostra no Salvador, que, mais que os demais mestres e senhores, quer que os seus discípulos se tornem como mestre e senhor, não tendo o espírito de servidão, mas o espírito de filiação, no qual clamam: “Abba, Pai:” Rm 8. Antes, pois, que se tornem mestre e senhor, precisam do lavacro dos pés, como discípulos insuficientes e ainda sábios segundo o espírito de servidão; quando, porém, algum deles alcança o estado de mestre e de senhor, então poderá imitar aquele que lavou os pés dos discípulos, e lavar pela doutrina como mestre.
+
+@trecho Crisóstomo | mesma hom.
+Provocando-os ainda a lavar os pés, acrescenta: Em verdade, em verdade vos digo: não é o servo maior que o seu senhor, nem o apóstolo maior que aquele que o enviou; como se dissesse: Se, pois, estas coisas foram feitas por mim, muito mais convém que sejam feitas por vós.
+
+@trecho Teofilato
+Necessariamente também aqui admoesta os apóstolos: pois, como haviam de alcançar dignidades, uns maiores, outros menores, para que não se levantem uns contra os outros, serena a consciência de todos.
+
+@trecho Beda
+Mas, porque saber o bem e não o fazer não pertence à bem-aventurança, mas à condenação, conforme aquilo de Tg 4: “Para quem sabe o bem e não o faz, há pecado:” acrescenta: Se sabeis estas coisas, sereis bem-aventurados se as fizerdes.
+
+@trecho Crisóstomo | hom. citada
+Pois saber é, na verdade, de todos; fazer, porém, não é de todos. Depois, não repreende abertamente o traidor, mas veladamente, quando se acrescenta: Não falo de todos vós.
+
+@trecho Agostinho | tratado 59
+Como se dissesse: Há entre vós quem não será bem-aventurado, nem as faz. Eu sei quais escolhi. Quais, senão os que serão bem-aventurados, fazendo o que ordenou? Não foi, pois, escolhido Judas. Que é, então, que diz em outro lugar (acima em 6): Não vos escolhi eu, os doze? Ou foi ele escolhido para algo, para o que era sem dúvida necessário, não, porém, para a bem-aventurança, da qual diz: Sereis bem-aventurados, se as fizerdes?
+
+@trecho Orígenes | tratado 32
+Ou de outro modo. Não julgo que se possa corretamente referir o que se diz, Não falo de todos vós, ao que foi dito, Sereis bem-aventurados se as fizerdes: pois tudo isto é verdadeiro dizer-se tanto de Judas como de qualquer outro: Bem-aventurado tal, se fizer isto. Reportemos, porém, estas coisas àquele dito: Não é o servo maior que o seu senhor, nem o apóstolo maior que aquele que o enviou. Judas, com efeito, sendo servo do pecado, não era servo do Verbo divino, nem apóstolo, tendo o diabo entrado no seu coração. Tendo, pois, o Senhor conhecido quais são os seus, não conheceu os alheios a si: por isso não disse: Eu conheço todos os presentes; mas: eu sei quais escolhi; como se dissesse: Conheço os meus escolhidos.
+
+@trecho Crisóstomo | hom. 70
+Depois, para que não entristeça a muitos com o seu discurso, acrescenta: Mas para que se cumpra a Escritura: Quem come o pão comigo, levantará o seu calcanhar contra mim; mostrando que não é entregue sem que ele o saiba; o que era sobretudo suficiente para reter Judas. E não disse: Entregar-me-á; mas levantará contra mim o seu calcanhar, querendo representar o dolo e a ocultação das insídias.
+
+@trecho Agostinho | tratado 59
+Que é, com efeito, Levantará o seu calcanhar sobre mim, senão: Pisar-me-á? no que Judas, seu traidor, é alcançado.
+
+@trecho Crisóstomo | mesma hom.
+Diz, porém, Quem come o pão comigo; isto é, quem foi nutrido por mim, quem participou da minha mesa: para que, se alguma vez sofrermos algum mal da parte de servos ou de alguns mais vis, não nos escandalizemos, olhando para o exemplo de Judas, que, tendo obtido bens infinitos, retribuiu o benfeitor com o contrário.
+
+@trecho Agostinho | mesmo tratado
+Aqueles, pois, que eram escolhidos, comiam o Senhor; aquele comia o pão do Senhor contra o Senhor: aqueles, a vida; aquele, a pena. “Quem, com efeito, come indignamente (diz o Apóstolo, 1Cor 11), come para si o juízo.”
+
+@ligacao
+Segue-se: Desde agora vos digo, antes que aconteça, para que, quando tiver acontecido, creiais que eu sou, aquele de quem, a saber, aquela Escritura falou antes.
+
+@trecho Orígenes | tratado 32 sobre João
+Não foi dito, porém, aos apóstolos, Para que creiais, como se não cressem; mas foi dito como se equivalesse ao que é: para que, crendo, trabalheis, perseverando na credulidade, sem buscar nenhuma ocasião de recusa: pois, além das coisas que tinham os discípulos como fazendo para a fé, alcançaram também isto, ver cumprida a Escritura predita.
+
+@trecho Crisóstomo | hom. 71
+Como, pois, os discípulos haviam de sair a pregar, e de padecer muitas coisas, consola-os de dois modos: de um modo, por si mesmo, quando diz: Sereis bem-aventurados, se as fizerdes; de outro modo, porém, consolou-os por parte de outros, a saber, porque dos homens obterão muito cuidado: por isso acrescenta: Em verdade, em verdade vos digo: quem recebe a quem eu enviar, a mim recebe; e quem me recebe, recebe aquele que me enviou.
+
+@trecho Orígenes | no lugar citado
+Quem, com efeito, recebe aquele que Jesus envia, recebe Jesus, que está no enviado; e quem recebe Jesus, recebe o Pai. Portanto, quem recebe aquele que Jesus envia, recebe o Pai que envia. Pode também este discurso ser: Quem recebe aquele que eu enviar, chega até a minha recepção; quem, porém, não me recebe por algum dos meus apóstolos, mas me recebe quando venho às almas, recebe o Pai, para que não só eu permaneça nele, mas também o Pai.
+
+@trecho Agostinho | mesmo tratado
+Os arianos, porém, quando ouvem isto, correm logo aos degraus do seu dogma, dizendo: Quanto o Apóstolo dista do Senhor, tanto o Filho do Pai. Mas, como o Senhor disse, acima em 10: Eu e o Pai somos um, não deixou nenhuma suspeita de distância. Como, pois, vamos receber estas palavras do Senhor, Quem me recebe, recebe aquele que me enviou, em que Pai e Filho são de uma só natureza, parecerá consequente, porque disse: Quem recebe a quem eu enviar, a mim recebe, que o Filho e o apóstolo sejam de uma só natureza. Poderia parecer que disse assim: Quem recebe a quem eu enviar, recebe-me segundo o homem; quem, porém, me recebe segundo Deus, recebe aquele que me enviou. Mas, quando dizia isto, não se recomendava por ele a unidade de natureza, mas, naquele que é enviado, a autoridade de quem envia. Se, pois, atenderes a Cristo em Pedro, verás no discípulo o preceptor; se, porém, ao Pai no Filho, acharás no Unigênito o genitor.
