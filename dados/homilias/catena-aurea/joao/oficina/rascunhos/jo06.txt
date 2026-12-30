@@ -3,7 +3,6 @@
 @original latim/jo06.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 6, 2026-12-31); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo06.json
-@parcial secoes 1-10
 
 @secao 1 | Vulgata Jo 6,1-14 | atual Jo 6,1-14 | Parma p. 326 (Evangelho), p. 327–330 (comentário)
 
@@ -573,3 +572,116 @@ Se, com efeito, foi possível, sem messe e trigo e outras coisas semelhantes, co
 
 @trecho Beda
 Misticamente, porém, Cafarnaum, que se interpreta vila belíssima, significa o mundo; a sinagoga, porém, o povo judeu. Por isso se mostra que o Senhor, aparecendo ao mundo pelo mistério da Encarnação, ensinou ao povo judeu muitas coisas, que ele mesmo entendeu.
+
+@secao 11 | Vulgata Jo 6,61-72 | atual Jo 6,60-71 | Parma p. 327 (Evangelho), p. 339–341 (comentário)
+
+@evangelho
+Muitos, pois, dos seus discípulos, ouvindo, disseram: Dura é esta palavra: e quem pode ouvi-la? Sabendo, porém, Jesus em si mesmo que os seus discípulos murmuravam disto, disse-lhes: Isto vos escandaliza? E se virdes o Filho do homem subir para onde estava antes? É o espírito que vivifica; a carne de nada aproveita. As palavras que eu vos disse são espírito e vida. Mas há alguns de vós que não creem. Sabia, com efeito, Jesus desde o princípio quem eram os que criam, e quem o havia de entregar. E dizia: Por isso vos disse que ninguém pode vir a mim, se não lhe for dado por meu Pai. A partir daí, muitos dos seus discípulos voltaram atrás, e já não andavam com ele. Disse, pois, Jesus aos doze: Acaso também vós quereis ir-vos? Respondeu-lhe, pois, Simão Pedro: Senhor, a quem iremos? Tens palavras de vida eterna. E nós cremos e conhecemos que tu és o Cristo, Filho de Deus. Respondeu-lhe Jesus: Não vos escolhi eu, os doze, e um de vós é diabo? Dizia isto, porém, de Judas, filho de Simão Iscariotes: este, com efeito, havia de entregá-lo, sendo um dos doze.
+
+@trecho Agostinho | tratado 27
+Dizendo Jesus tais coisas, não creram que dizia algo grande, e que encobria alguma graça naquelas palavras: mas entenderam como quiseram, e ao modo dos homens, que Jesus podia, ou se dispunha, a distribuir aos que nele creem a carne, de que estava revestido o Verbo, como que despedaçada: por isso se diz: Muitos, pois, ouvindo, não dos inimigos, mas dos seus discípulos, disseram: Dura é esta palavra.
+
+@trecho Crisóstomo | hom. 46
+Isto é, difícil de aceitar, excedendo a fraqueza deles: pensavam, com efeito, que ele falava acima de si mesmo, coisas maiores do que a sua própria dignidade, e disseram: Quem pode ouvi-lo? como que respondendo por si mesmos, porque não deviam.
+
+@trecho Agostinho | tratado 27
+Se, porém, os discípulos acharam duro este discurso, que dizer dos inimigos? E contudo convinha assim que se dissesse o que não fosse entendido pelos homens; o segredo de Deus deve tornar atentos, não adversos.
+
+@trecho Teofilato
+Quando, porém, ouves que os seus discípulos murmuravam, não entendas estes como os que o são de fato, mas aqueles que pareciam ser instruídos por ele no hábito e na figura. Pois entre os discípulos havia alguns do povo, que eram chamados seus discípulos, porque ficavam muito tempo com os discípulos.
+
+@trecho Agostinho | tratado 27
+Disseram, porém, estas coisas entre si de modo que não fossem ouvidos por ele; mas ele, que as conhecia neles mesmos, ouvia-as em si mesmo: por isso se segue: Sabendo, porém, Jesus em si mesmo que os seus discípulos murmuravam disto, disse-lhes: Isto vos escandaliza?
+
+@trecho Alcuíno
+A saber, o que vos disse: comer a minha carne e beber o meu sangue.
+
+@trecho Crisóstomo | hom. 46
+Era, porém, sinal da sua divindade trazer à luz as coisas ocultas: por isso se segue: E se virdes o Filho do homem subir para onde estava antes: subentenda-se: que direis? Isto também fez em Natanael, dizendo: Porque te disse: Vi-te debaixo da figueira, crês: verás coisas maiores do que estas. Não une, pois, questões a questões; mas quer induzi-los pela grandeza das doutrinas e pela multidão. Não diz, pois, isto querendo lançar os discípulos no escândalo, mas querendo dissolver o seu escândalo: pois, enquanto julgam que ele nasceu de José, não aceitam as coisas ditas. Os que, porém, haviam de crer que desceu do céu e que para lá sobe, atendem mais facilmente às coisas que se diziam.
+
+@trecho Agostinho | tratado 27
+Ou de outro modo. Daqui resolve o que os comovera: pensavam, com efeito, que ele iria distribuir o seu corpo; ele, porém, disse que subiria ao céu, certamente inteiro. Quando virdes, diz, o Filho do homem subir para onde estava antes. Certamente ao menos então vereis que não é do modo que pensais que ele distribui o seu corpo, e que a sua graça não se consome com mordidas. O Filho do homem Cristo, porém, começou a estar aqui na terra pela Virgem Maria, onde assumiu a carne da terra: que quer, pois, dizer o que diz, Quando virdes o Filho do homem subir para onde estava antes, senão que entendamos que Cristo, Deus e homem, é uma só pessoa, não duas? para que a nossa fé não seja quaternidade, mas Trindade. Assim, pois, estava o Filho do homem no céu, como o Filho de Deus estava na terra: o Filho de Deus na terra na carne assumida; o Filho do homem no céu na unidade da pessoa.
+
+@trecho Teofilato
+Por isso, pois, não penses que o corpo de Cristo desceu do céu: isto, com efeito, foi dito pelo herege Marciano e por Apolinário; mas porque um e o mesmo era o Filho de Deus e do homem.
+
+@trecho Crisóstomo | hom. 46
+Por isso, porém, introduz também outra solução, dizendo: É o espírito que vivifica; a carne de nada aproveita. O que diz, porém, é isto. Convém ouvir espiritualmente as coisas que são a meu respeito; quem, porém, ouve carnalmente, nada aproveita. Entender carnalmente é ver simplesmente as coisas propostas, e nada mais imaginar. Convém, porém, não julgar assim; mas inspecionar todos os mistérios com os olhos interiores, o que é sempre ouvir espiritualmente. Carnal era duvidar de como pode dar-nos a carne para comer. Que então? Não é verdadeira a carne? Antes, certamente: pelo que diz, A carne de nada aproveita, não o diz da sua carne, mas da carne daquele que recebia carnalmente as coisas que se diziam.
+
+@trecho Agostinho | tratado 27
+Ou de outro modo. A carne de nada aproveita. Mas como eles entenderam? A carne, com efeito, entenderam-na como a que num cadáver é dilacerada, ou no açougue é vendida, não como a que é vivificada pelo espírito. Aproxime-se o espírito da carne, e aproveita muitíssimo: pois, se a carne nada aproveitasse, o Verbo não se faria carne, para habitar em nós; mas o espírito, por meio da carne, operou algo em nós para a nossa salvação.
+
+@trecho Agostinho | A Cidade de Deus (cap. 24)
+Pois a carne não purifica por si mesma, mas pelo Verbo, por quem foi assumida; o qual, sendo princípio de todas as coisas, assumidas alma e carne, purifica tanto a alma como a carne dos que creem. É, pois, o espírito que vivifica; a carne de nada aproveita; como eles entenderam a carne. Não é assim que dou a minha carne a comer. Nem devemos entender a carne segundo a carne: por isso diz: As palavras que eu vos disse são espírito e vida.
+
+@trecho Crisóstomo | hom. 46
+Isto é, são espirituais, nada tendo de carnal, nem consequência natural; mas foram tiradas de toda necessidade tal que há na terra, e das leis que aqui estão postas.
+
+@trecho Agostinho | tratado 27
+Se, pois, entendeste espiritualmente, são para ti espírito e vida; se entendeste carnalmente, também assim são espírito e vida, mas não são para ti. Dissemos, com efeito, aqui que o Senhor recomendou, no comer a sua carne e beber o seu sangue, que permaneçamos nele, e ele em nós. Isto, porém, que faz senão a caridade? “A caridade de Deus, porém, foi derramada em nossos corações pelo Espírito Santo que nos foi dado:” Rm. Logo, é o espírito que vivifica.
+
+@trecho Crisóstomo | como acima
+E porque falou acima da audição carnal, acrescenta: Mas há alguns de vós que não creem. Dizendo: Alguns, excetuou os discípulos; mostrou, porém, a sua dignidade, revelando as coisas ocultas.
+
+@trecho Agostinho | tratado 27
+Não disse: Há alguns entre vós que não entendem; mas diz a causa por que não entendem. Disse, com efeito, o profeta: “Se não crerdes, não entendereis:” Is 7: pois quem resiste, como é vivificado? O adversário, com efeito, ao raio de luz pelo qual deve ser penetrado não desvia o rosto, mas fecha a mente. Creiam e abram, e serão iluminados.
+
+@trecho Crisóstomo | no lugar citado
+E para que aprendas que Cristo conhecera estas coisas antes destas palavras, e não depois que murmuraram e se escandalizaram, acrescenta o evangelista, dizendo: Sabia, com efeito, Jesus desde o princípio quais eram os que haviam de crer, e quem o havia de entregar.
+
+@trecho Teofilato
+Querendo o evangelista mostrar-nos por isso que antes da constituição do mundo conhecia todas as coisas; o que era indício de divindade.
+
+@trecho Agostinho | tratado 27
+Mas depois que o Senhor distinguiu os que creem dos que não creem, expressou a causa por que não creem: por isso se segue: E dizia: Por isso vos disse que ninguém pode vir a mim, se não lhe for dado por meu Pai.
+
+@trecho Crisóstomo | hom. 46
+Como se dissesse: Não me perturbam nem me causam estupor os que não creem. Conheço aqueles a quem o Pai deu. Disse isto, porém, para mostrar que não cobiçava a glória deles ao dizê-lo: e para persuadi-los de que julguem Deus o Pai dele, e não José.
+
+@trecho Agostinho | tratado 27
+Logo, também o crer nos é dado: pois não é nada o crer. Se, porém, é algo grande, alegra-te de que creste, mas não queiras ensoberbecer-te: “que tens, com efeito, que não tenhas recebido? 2Cor 4. Que este dom seja dado a uns e não seja dado a outros, de modo algum duvida quem não quer repugnar às sagradas letras manifestíssimas. Por que, porém, não é dado a todos, não deve mover o fiel, que crê que de um só todos estão em condenação justíssima; de modo que nenhuma repreensão de Deus seria justa, ainda que ninguém fosse daí libertado; donde consta que é grande graça que muitíssimos sejam libertados. Por que, porém, liberta este antes que aquele, inescrutáveis são os seus juízos, e insondáveis os seus caminhos.
+
+@ligacao
+Segue-se: A partir daí muitos dos seus discípulos voltaram atrás, e já não andavam com ele.
+
+@trecho Crisóstomo | hom. 46
+Não disse: Retiraram-se, mas voltaram atrás, da audição que é segundo a virtude, e perderam a fé que antes tinham.
+
+@trecho Agostinho | tratado 27
+Eis que, cortados do corpo, perderam a vida: porque no corpo nem estiveram, e foram tidos entre os que não creem. Voltaram atrás não poucos, mas muitos, atrás de satanás, não atrás de Cristo, como diz o Apóstolo de certas mulheres, 1Tm 5: “Algumas voltaram-se para trás, após satanás.” Pedro, porém, o Senhor não o repeliu para que fosse atrás, após satanás, mas fê-lo ir atrás de si.
+
+@trecho Crisóstomo
+Perguntará, porém, alguém: que tempo era de dispensar palavras às coisas que haviam sido construídas nocivas? Muita, na verdade, a utilidade e a necessidade. Como, com efeito, insistiam pedindo alimento corporal, e lembrando-se daquele que foi dado no tempo dos pais, mostrando que todas aquelas coisas eram tipo, lembrou o alimento espiritual. Não convinha, pois, escandalizar-se, mas era conveniente interrogar: por isso foi escândalo da demência deles, não da indissolubilidade do que se dizia.
+
+@trecho Agostinho | tratado 27
+E isto também talvez tenha sido feito para nossa consolação: porque às vezes acontece que um homem diga a verdade, e o que diz não seja compreendido, e aqueles que ouvem se escandalizem e se afastem. Arrepende-se, porém, o homem de ter dito o que é verdadeiro: diz, com efeito, consigo o homem: Não devi dizer assim: e assim aconteceu ao Senhor. Disse e perdeu muitos: mas ele não se perturba, porque desde o princípio sabia quais não eram os que criam. Nós, se isto nos acontecer, perturbamo-nos: encontremos consolo no Senhor, e contudo digamos as palavras com cautela.
+
+@trecho Beda
+Sabia, porém, o Senhor, dos outros discípulos que ficaram, se queriam ir-se; mas contudo interrogou-os, para que a fé deles fosse mostrada, e proposta aos outros para ser imitada: por isso se segue: Disse, pois, Jesus aos doze: Acaso também vós quereis ir-vos?
+
+@trecho Crisóstomo | hom. 46
+Convinha, porém, que fossem atraídos por este modo; pois, se os tivesse louvado, teriam sofrido algo humano, julgando que faziam um favor a Cristo por não o deixarem: mostrando, porém, que não precisava do seguimento deles, mais os reteve. Não lhes disse, porém: Ide-vos: isto seria, com efeito, expulsá-los; mas interrogou-os se queriam ir-se, tirando-lhes a coação e a necessidade, e não querendo que fossem constrangidos pela vergonha; ser retido por necessidade, com efeito, seria igual a se fossem embora. Pedro, porém, amante dos irmãos, conservador da amizade, responde por todo o colégio: por isso se segue: Respondeu-lhe, pois, Simão Pedro: Senhor, a quem iremos?
+
+@trecho Agostinho | tratado 27
+Como se dissesse: Repeles-nos de ti: dá-nos outro a quem iremos, se te deixamos.
+
+@trecho Crisóstomo | mesma hom.
+Esta palavra, porém, mostra grande amizade: porque, a saber, Cristo lhes era mais honroso do que os pais e as mães. Depois, para que não pareça dizer isto porque não houvesse quem os recebesse, acrescenta: Tens palavras de vida eterna. Ouvindo, com efeito, o mestre dizer: Eu o ressuscitarei, e terá a vida eterna, mostra que se lembra das palavras ditas, E os judeus diziam, na verdade, Este é o filho de José: este, porém, diz, E nós cremos, e conhecemos que tu és o Cristo, Filho de Deus.
+
+@trecho Agostinho | tratado 27
+Cremos, com efeito, para conhecermos: pois, se quiséssemos primeiro conhecer, depois crer, nem poderíamos crer. Isto cremos e conhecemos, que tu és o Cristo, Filho de Deus, isto é, que tu mesmo és a vida eterna, e não dás na tua carne e sangue senão o que és.
+
+@trecho Crisóstomo | mesma hom.
+Como Pedro dissera, E nós cremos, o Senhor exclui Judas do colégio dos que creem: por isso se segue; Respondeu-lhes Jesus: Não vos escolhi eu, os doze, e um de vós é diabo? O que diz, porém, é isto. Não julgueis que, porque me seguistes, não repreenderei os maus. É digno, porém, perguntar aqui por que agora os discípulos nada dizem; mas depois (abaixo em 13) temendo dizem: Acaso sou eu, Senhor? Mas Pedro ainda não ouvira: “Vai para trás de mim, satanás:” Mt 16: e por isso não teve temor. Agora também não diz: Um de vós me entregará; mas é diabo: isto é: não sabiam o que se dizia; mas julgavam que só se censurava a malícia. Acusam aqui, porém, os gentios insensatamente a Cristo: a sua escolha, com efeito, não faz violência às coisas futuras; mas está posto na vontade o salvar-se e o perecer.
+
+@trecho Beda
+Ou então, deve-se dizer que a uma coisa escolheu os onze, e a outra o um: escolheu os onze, para que perseverassem na dignidade apostólica; escolheu o um, para que pelo ofício da sua traição operasse a salvação do gênero humano.
+
+@trecho Agostinho | tratado 27
+Foi escolhido este, com efeito, de quem, contra a sua vontade e sem o saber, viesse algo de grande bem. Assim como, com efeito, os iníquos usam mal das obras boas de Deus; assim, ao contrário, Deus usa bem das obras más dos homens. Que há de pior do que Judas? Mas do mal dele fez bom uso o Senhor: suportou ser entregue, para nos redimir. Pode também assim entender-se o que diz, Escolhi os doze: porque foi consagrado o número duodenário daqueles que haviam de anunciar a Trindade pelos quatro pontos cardeais do mundo. Não é porque dali pereceu um que a honra daquele número foi retirada: pois no lugar do que pereceu foi subrogado outro.
+
+@trecho Gregório | 13 dos Morais (cap. 17 ou nos exemplares novos 12)
+Pelo nome de cabeça, porém, entende-se o corpo, quando se diz de um homem perverso: Um de vós é diabo; por isso o evangelista, expondo, acrescenta: Dizia isto, porém, de Judas, filho de Simão Iscariotes; este, com efeito, havia de entregá-lo, sendo um dos doze.
+
+@trecho Crisóstomo | mesma hom.
+Considera a sabedoria de Cristo: nem, com efeito, Cristo o manifestou, para não o tornar sem vergonha e assim mais litigioso; nem permitiu que se ocultasse, para que, julgando-se oculto, não operasse sem temor.
