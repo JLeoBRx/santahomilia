@@ -354,6 +354,186 @@
    "latim": "Quoniam ergo nos accepturi sumus haec verba dominica",
    "traducao": "Como, pois, vamos receber estas palavras do Senhor",
    "nota": "«Quoniam» causal → «Como» (início de período); alternativa «Porque»."
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "latim": "Innuit ergo huic Simon Petrus, et dixit ei: Quis est quo dicit?",
+   "traducao": "Acenou, pois, a este Simão Pedro, e disse-lhe: Quem é aquele de quem fala?",
+   "nota": "«Innuit» → «Acenou»; «quo dicit» (ablativo sem «de») → «aquele de quem fala»: li o ablativo como «de quo» (Crisóstomo cita «de quo dicit»); perguntado em G."
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "latim": "Respondit Jesus: Ille est cui ego intinctum panem porrexero: et cum intinxisset panem, dedit Judae Simonis Iscariotis.",
+   "traducao": "Respondeu Jesus: É aquele a quem eu der o pão molhado: e, tendo molhado o pão, deu-o a Judas, de Simão Iscariotes.",
+   "nota": "«intinctum panem porrexero» → «der o pão molhado» (futuro anterior); «Judae Simonis Iscariotis» → «a Judas, de Simão Iscariotes» (como na seção 1)."
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "latim": "Hoc autem nemo scivit discumbentium ad quid dixerit ei.",
+   "traducao": "Isto, porém, nenhum dos que estavam à mesa soube para que lho disse.",
+   "nota": "«discumbentium» → «dos que estavam à mesa»; «ad quid» → «para que»."
+  },
+  {
+   "bloco": "secao 4 trecho 1",
+   "latim": "Quia Dominus Apostolis debentibus orbem terrarum universum percurrere, exhibuerat duplicem consolationem praedictam; cogitans quod utraque proditor privatus est, turbatur",
+   "traducao": "Como o Senhor, devendo os apóstolos percorrer todo o orbe da terra, lhes dera a dupla consolação já dita, pensando que dela o traidor foi privado de ambas, turba-se",
+   "nota": "«Quia» causal inicial → «Como»; construção difícil: «utraque ... privatus est» («de ambas») ligado a «proditor»; «orbem terrarum» → «orbe da terra»; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "latim": "ut Judaeos, quibus Dominus ab eo traderetur, adduceret.",
+   "traducao": "para trazer os judeus, aos quais o Senhor seria entregue por ele.",
+   "nota": "«Judaeos» → «judeus» (minúscula); «adduceret» sem objeto expresso de sujeito (o traidor)."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "latim": "Hoc etiam Dominus significare sua turbatione dignatus est, quod quando ex falsis fratribus aliquot separari, etiam ante messem, urgens causa compellit, fieri sine Ecclesiae turbatione non possit.",
+   "traducao": "Também isto dignou-se o Senhor significar com a sua turbação: que, quando uma causa premente força a separar alguns dos falsos irmãos, mesmo antes da colheita, não pode fazer-se sem turbação da Igreja.",
+   "nota": "«quod quando ... non possit» (subjuntivo) → «que, quando ... não pode fazer-se»; «Ecclesiae» → «Igreja»."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "latim": "Quod autem turbatur, infirmos in suo corpore, hoc est in sua Ecclesia, consolatur, ut si qui suorum morte imminente turbantur, non se reprobos putent.",
+   "traducao": "Quanto a turbar-se, porém, consola os fracos no seu corpo, isto é, na sua Igreja, para que, se alguns dos seus se turbarem com a morte iminente, não se julguem réprobos.",
+   "nota": "«Quod autem turbatur» → «Quanto a turbar-se»; «hoc est» → «isto é»."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "latim": "quanto magis haec dicenda sunt de Jesu sanctorum praemiatore?",
+   "traducao": "quanto mais se deve dizer isto de Jesus, o remunerador dos santos?",
+   "nota": "«praemiatore» → «remunerador»; «sanctorum» → «santos» (minúscula)."
+  },
+  {
+   "bloco": "secao 4 trecho 4",
+   "latim": "Pereant igitur argumenta Stoicorum, qui negant in sapientem cadere perturbationem animorum; qui profecto, sicut vanitatem aestimant veritatem, sic stuporem deputant sanitatem.",
+   "traducao": "Pereçam, pois, os argumentos dos estoicos, que negam que a perturbação dos ânimos recaia no sábio; os quais, sem dúvida, assim como estimam vaidade a verdade, assim reputam estupor a sanidade.",
+   "nota": "«Stoicorum» → «estoicos» (sem precedente em portugues/); «qui profecto» → «os quais, sem dúvida»; «cadere in» → «recaia no»."
+  },
+  {
+   "bloco": "secao 4 trecho 5",
+   "latim": "Et nimirum nullius sibi ipsis conscii mali, tamen enuntiationem Christi propriis cogitationibus credibiliorem putabant.",
+   "traducao": "E sem dúvida, não sendo conscientes de nenhum mal em si mesmos, julgavam contudo o anúncio de Cristo mais digno de crédito que os seus próprios pensamentos.",
+   "nota": "«nimirum» → «sem dúvida»; «credibiliorem» → «mais digno de crédito»; a frase não tem verbo para «conscii» (supri o gerúndio «sendo»); perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "Erat enim haec eorum consuetudo qui sacras nobis litteras ministrarunt, ut quando ab aliquo eorum divina narrabatur historia, cum ad seipsum veniret, tamquam de alio loqueretur.",
+   "traducao": "Era, com efeito, este o costume dos que nos serviram as sagradas letras, que, quando por algum deles se narrava a história divina, ao chegar a si mesmo, falasse como de outro.",
+   "nota": "«ministrarunt» → «serviram» (forma contracta de «ministraverunt»); «ut ... loqueretur» → «que ... falasse» (completivo de consuetudo)."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "Quid enim deperit veritatis, quando et res ipsa dicitur, et quodammodo dicentis jactantia devitatur?",
+   "traducao": "Que se perde, com efeito, para a verdade, quando se diz também a própria coisa, e de algum modo se evita a jactância de quem fala?",
+   "nota": "«veritatis» → «veritati» (tabela D5, l411:1481:1915): dativo, «para a verdade»; «jactantia» → «jactância»."
+  },
+  {
+   "bloco": "secao 4 trecho 11",
+   "latim": "Aestimo autem quod etiam hoc protendit, quod Joannes recumbens Verbo, ac in secretioribus pausans, incumbebat gremio Verbi.",
+   "traducao": "Julgo, porém, que isto também estende: que João, reclinando-se no Verbo, e repousando nas coisas mais secretas, se reclinava no regaço do Verbo.",
+   "nota": "«Verbo» (Cristo) maiúscula; «protendit» → «estende» (sem objeto claro); «pausans» → «repousando»; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 12",
+   "latim": "ne aestimes quod Petrus ei ut majori existenti innueret nam sequitur:",
+   "traducao": "para que não julgues que Pedro lhe fez sinal como a quem era maior, pois se segue:",
+   "nota": "Falta pontuação antes de «nam»: pus vírgula; «nam sequitur» → «pois se segue»; apóstrofe: «aestimes» → «julgues»; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 15",
+   "latim": "exprimitur tamquam per majorem et abundantiorem gratiam, specialis Jesu discipulus esse.",
+   "traducao": "exprime-se que, como por maior e mais abundante graça, é o discípulo especial de Jesus.",
+   "nota": "Construção: oração infinitiva «specialis ... discipulus esse» como sujeito de «exprimitur»; traduzi «exprime-se que ... é»; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 18",
+   "latim": "Et modus ipse manifestationis conversurus erat: quia enim ob mensationem verecundatus non est, eodem pane communicans verecundari debuit.",
+   "traducao": "E o próprio modo da manifestação havia de converter: pois, porque não se envergonhou da comensalidade, devia envergonhar-se participando do mesmo pão.",
+   "nota": "«conversurus erat» (sem objeto) → «havia de converter»; «mensationem» → «comensalidade»; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 18",
+   "latim": "Non, ut putant quidam negligenter legentes, tunc Judas solus Christi corpus accepit",
+   "traducao": "Não, como julgam alguns que leem negligentemente, recebeu então Judas só o corpo de Cristo",
+   "nota": "«quidam» → «alguns»; «solus» → «só» antes do substantivo («só o corpo»: o «só» vai antes do artigo, porém aqui o latim põe «solus» junto a Judas; li «Judas só»); perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 18",
+   "latim": "fortassis per panis tinctionem illius significans fictionem: non enim omnia quae tinguntur abluuntur; sed ut inficiantur, nonnulla tinguntur.",
+   "traducao": "talvez significando, pela tintura do pão, o fingimento dele: pois nem tudo o que se tinge se lava; mas algumas coisas se tingem para serem manchadas.",
+   "nota": "«fortassis» → «talvez» (com particípio, sem verbo finito); «fictionem» → «fingimento»; «nonnulla» → «algumas coisas»."
+  },
+  {
+   "bloco": "secao 4 trecho 19",
+   "latim": "Quamobrem nobis cavendum est ne diabolus intrudat in cor nostrum aliquid ignitorum telorum suorum: nam si intruserit, insidiatur deinde ut et jpse introeat.",
+   "traducao": "Por isso devemos cuidar de que o diabo não intrometa no nosso coração algum dos seus dardos inflamados: pois, se o intrometer, acecha depois para entrar também ele mesmo.",
+   "nota": "«jpse» (impressão) lido «ipse»; «cavendum est» → «devemos cuidar de que»; «ignitorum telorum» → «dardos inflamados»."
+  },
+  {
+   "bloco": "secao 4 trecho 20",
+   "latim": "Donec enim fuit in collegio, non audebat insilire, sed extrorsum immittebat; quando vero eum manifestum fecit et expulit, libere in eum de cetero exilivit.",
+   "traducao": "Enquanto, com efeito, esteve no colégio, não ousava saltar dentro, mas lançava de fora; quando, porém, o manifestou e expulsou, saltou livremente nele daí por diante.",
+   "nota": "«collegio» → «colégio» (no sentido de grupo dos apóstolos); «exilivit» → «saltou»; sujeito de «fecit et expulit»: Cristo (li assim); perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 21",
+   "latim": "cum Lucas dicat cap. 22: «Intravit autem satanas in Judam; et abiit, et locutus est cum principibus sacerdotum.»",
+   "traducao": "dizendo Lucas, cap. 22: “Entrou, porém, satanás em Judas; e foi, e falou com os príncipes dos sacerdotes.”",
+   "nota": "«cum ... dicat» → «dizendo» (concessivo/causal em subjuntivo; alternativa «embora diga Lucas»); «sacerdotum» → «sacerdotes» (minúscula)."
+  },
+  {
+   "bloco": "secao 4 trecho 24",
+   "latim": "Cui autem id ambiguum est quoniam potuit vel Judae vel satanae Dominus dixisse, Quod facis, fac citius, provocans adversarium ad pugnam, vel proditorem ad subministrandum dispensationi quae erat futura salubris saeculo",
+   "traducao": "Para quem, porém, é ambíguo que o Senhor pôde ter dito, O que fazes, faze-o mais depressa, ou a Judas ou a satanás, provocando o adversário ao combate, ou o traidor a servir à dispensação que havia de ser salutar ao século",
+   "nota": "«Cui ... ambiguum est quoniam» → «Para quem é ambíguo que»; «vel ... vel» → «ou ... ou»; «subministrandum» → «servir»."
+  },
+  {
+   "bloco": "secao 4 trecho 26",
+   "latim": "non praecipientis est neque consiliantis, sed exprobrantis, et ostendentis quoniam ipse nolebat suam proditionem impedire.",
+   "traducao": "não é de quem ordena nem de quem aconselha, mas de quem exprobra, e mostra que ele mesmo não queria impedir a sua traição.",
+   "nota": "«exprobrantis» → «de quem exprobra» (sem precedente); «quoniam» completivo → «que»."
+  },
+  {
+   "bloco": "secao 4 trecho 26",
+   "latim": "Multam utique quis hic dubitationem inveniet, si interrogantibus discipulis, Quis est? dixit, Cui ego intingens panem dabo, et tamen non intellexerunt: nisi dicatur, quod latenter dixit, ut nullus audiret",
+   "traducao": "Muita dúvida achará aqui, sem dúvida, alguém, se, perguntando os discípulos, Quem é? disse: Aquele a quem eu, molhando o pão, der, e contudo não entenderam: a não ser que se diga que disse ocultamente, para que ninguém ouvisse",
+   "nota": "«utique quis» → «sem dúvida, alguém»; «nisi dicatur» → «a não ser que se diga»; «latenter» → «ocultamente»."
+  },
+  {
+   "bloco": "secao 4 trecho 27",
+   "latim": "Tunc primum ecclesiasticae pecuniae forma est instituta, ut intelligeremus, quod praecepit non cogitandum esse de crastino, non ad hoc esse praeceptum ut nihil pecuniae servetur a sanctis",
+   "traducao": "Então foi instituída pela primeira vez a forma do dinheiro eclesiástico, para que entendêssemos que, quando preceituou que não se pensasse no amanhã, o preceito não era para que nada de dinheiro fosse guardado pelos santos",
+   "nota": "«non cogitandum esse» (gerundivo) → «que não se pensasse»; «sanctis» → «santos»."
+  },
+  {
+   "bloco": "secao 4 trecho 28",
+   "latim": "Qui autem non peram, non virgam, non aes jubet deferre, loculos ferebat ad inopum ministerium; ut discas quoniam valde pauperem et mundo crucifixum, hujus oportet partis multam facere procurationem",
+   "traducao": "Quem, porém, manda não levar nem alforje, nem vara, nem dinheiro, levava a bolsa para o ministério dos pobres; para que aprendas que, sendo muito pobre e crucificado para o mundo, convém fazer muito cuidado desta parte",
+   "nota": "Apóstrofe: «discas» → «aprendas»; «oportet» → «convém»; «aes» → «dinheiro»; «peram» → «alforje»; «procurationem» → «cuidado»."
+  },
+  {
+   "bloco": "secao 4 trecho 29",
+   "latim": "Non frustra autem requiram, quare super hoc quod est, Et accipiens panem, non adjicitur. Et manducans. Numquid igitur accepto pane non manducavit Judas?",
+   "traducao": "Não em vão, porém, perguntarei por que sobre isto, E recebendo o pão, não se acrescenta: E comendo. Acaso, pois, Judas, tendo recebido o pão, não comeu?",
+   "nota": "«requiram» (subjuntivo) → «perguntarei» (exortativo/deliberativo); o ponto antes de «Et manducans» fica como ponto; «Numquid» → «Acaso»."
+  },
+  {
+   "bloco": "secao 4 trecho 29",
+   "latim": "Post panem enim forsan acceptum a Juda, non esum, qui semel in cor ejus immiserat ut magistrum prodat, timore ductus ne quod immissum fuerat evanesceret usu panis, quam cito panem Judas recepit, introivit in eum, et statim domum excessit.",
+   "traducao": "Depois do pão, com efeito, talvez recebido por Judas, não o comer, ele que uma vez lançara no seu coração que entregasse o mestre, conduzido pelo temor de que o que fora lançado se desvanecesse pelo uso do pão, assim que Judas recebeu o pão, entrou nele, e logo saiu da casa.",
+   "nota": "Frase sem verbo principal («non esum»); «forsan» → «talvez» (particípio, sem verbo); «prodat» (presente depois de «immiserat») → «entregasse»; construção obscura; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 31",
+   "latim": "Nox etiam sensibilis instar extitit obductae noctis in anima Judae.",
+   "traducao": "A noite também sensível foi como a imagem da noite que se estendera na alma de Judas.",
+   "nota": "«instar» → «como a imagem»; «obductae» → «que se estendera»; o Vivès e o Tesseract trazem a mesma forma; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 32",
+   "latim": "dum non rediturus ad veniam, ad traditionis perfidiam nocte Judas exisse perhibetur.",
+   "traducao": "dado que Judas, que não voltaria para o perdão, é referido como tendo saído de noite para a perfídia da traição.",
+   "nota": "«2 Moral. (cap. 2)» → «2 dos Morais (cap. 2)» (tabela); «dum non rediturus» → «dado que ... não voltaria»; «perhibetur» → «é referido»."
   }
  ],
  "erros_de_parma": [
@@ -396,6 +576,14 @@
    "le": "aliquibus",
    "traducao": "de alguns mais vis",
    "nota": "«aliquis bus» → «aliquibus»."
+  },
+  {
+   "chave": "l411:1481:1915",
+   "bloco": "secao 4 trecho 9",
+   "parma": "veritatis,",
+   "le": "veritati",
+   "traducao": "para a verdade",
+   "nota": "«veritatis» → «veritati»."
   }
  ],
  "exames": {}

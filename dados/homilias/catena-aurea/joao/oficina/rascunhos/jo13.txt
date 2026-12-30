@@ -3,7 +3,7 @@
 @original latim/jo13.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 5, 2026-12-30); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo13.json
-@parcial secoes 1-3
+@parcial secoes 1-4
 
 @secao 1 | Vulgata Jo 13,1-5 | atual Jo 13,1-5 | Parma p. 394 (Evangelho), p. 394–396 (comentário)
 
@@ -226,3 +226,110 @@ Quem, com efeito, recebe aquele que Jesus envia, recebe Jesus, que está no envi
 
 @trecho Agostinho | mesmo tratado
 Os arianos, porém, quando ouvem isto, correm logo aos degraus do seu dogma, dizendo: Quanto o Apóstolo dista do Senhor, tanto o Filho do Pai. Mas, como o Senhor disse, acima em 10: Eu e o Pai somos um, não deixou nenhuma suspeita de distância. Como, pois, vamos receber estas palavras do Senhor, Quem me recebe, recebe aquele que me enviou, em que Pai e Filho são de uma só natureza, parecerá consequente, porque disse: Quem recebe a quem eu enviar, a mim recebe, que o Filho e o apóstolo sejam de uma só natureza. Poderia parecer que disse assim: Quem recebe a quem eu enviar, recebe-me segundo o homem; quem, porém, me recebe segundo Deus, recebe aquele que me enviou. Mas, quando dizia isto, não se recomendava por ele a unidade de natureza, mas, naquele que é enviado, a autoridade de quem envia. Se, pois, atenderes a Cristo em Pedro, verás no discípulo o preceptor; se, porém, ao Pai no Filho, acharás no Unigênito o genitor.
+
+@secao 4 | Vulgata Jo 13,21-30 | atual Jo 13,21-30 | Parma p. 394 (Evangelho), p. 399–401 (comentário)
+
+@evangelho
+Tendo Jesus dito isto, turbou-se em espírito, e protestou, e disse: Em verdade, em verdade vos digo: que um de vós me entregará. Olhavam, pois, uns para os outros os discípulos, hesitando sobre de quem falava. Estava, pois, reclinado um de seus discípulos no seio de Jesus, aquele a quem Jesus amava. Acenou, pois, a este Simão Pedro, e disse-lhe: Quem é aquele de quem fala? Ele, então, tendo-se reclinado sobre o peito de Jesus, diz-lhe: Senhor, quem é? Respondeu Jesus: É aquele a quem eu der o pão molhado: e, tendo molhado o pão, deu-o a Judas, de Simão Iscariotes. E, depois do bocado, entrou nele satanás: e disse-lhe Jesus: O que fazes, faze-o mais depressa. Isto, porém, nenhum dos que estavam à mesa soube para que lho disse. Alguns, com efeito, pensavam, porque Judas tinha a bolsa, que Jesus lhe dissera: Compra o que nos é necessário para a festa: ou que desse algo aos pobres. Tendo, pois, aquele recebido o bocado, saiu logo. Era, porém, noite.
+
+@trecho Crisóstomo | hom. 71
+Como o Senhor, devendo os apóstolos percorrer todo o orbe da terra, lhes dera a dupla consolação já dita, pensando que dela o traidor foi privado de ambas, turba-se; e isto significa o evangelista dizendo: Tendo Jesus dito isto, turbou-se em espírito, e protestou, e disse: Em verdade, em verdade vos digo: que um de vós me entregará.
+
+@trecho Agostinho | tratado 60
+Isto não lhe veio então à mente pela primeira vez; mas, porque já ia exprimir o traidor, para que não ficasse oculto entre os demais, por isso se turbou em espírito: e porque o próprio traidor já ia sair, para trazer os judeus, aos quais o Senhor seria entregue por ele. Turbou-o a paixão iminente, e o perigo dos mais próximos, e as mãos pendentes do traidor, cujo ânimo fora previamente conhecido. Também isto dignou-se o Senhor significar com a sua turbação: que, quando uma causa premente força a separar alguns dos falsos irmãos, mesmo antes da colheita, não pode fazer-se sem turbação da Igreja. Turbou-se, porém, não na carne, mas no espírito: o espírito, com efeito, em tais escândalos turba-se não por perversidade, mas por caridade; para que, talvez, na separação de alguns joios, não se arranque ao mesmo tempo também algum trigo. Quer, pois, compadecendo-se do próprio Judas que perecia, quer pela sua morte que se aproximava, turbou-se; não por fraqueza de ânimo, mas por poder se turba: não se turba, com efeito, por obrigação de alguém, mas turbou-se a si mesmo, como foi dito acima. Quanto a turbar-se, porém, consola os fracos no seu corpo, isto é, na sua Igreja, para que, se alguns dos seus se turbarem com a morte iminente, não se julguem réprobos.
+
+@trecho Orígenes | tomo 32
+No que diz, com efeito, Turbou-se em espírito, o que é humano, a saber, a paixão, provinha da exuberância do espírito: pois se qualquer santo vive, age e padece no espírito, quanto mais se deve dizer isto de Jesus, o remunerador dos santos?
+
+@trecho Agostinho | tratado 60
+Pereçam, pois, os argumentos dos estoicos, que negam que a perturbação dos ânimos recaia no sábio; os quais, sem dúvida, assim como estimam vaidade a verdade, assim reputam estupor a sanidade. Turbe-se claramente o ânimo do cristão, não por miséria, mas por misericórdia. Diz, porém, Um de vós, em número, não em mérito; em aparência, não em virtude.
+
+@trecho Crisóstomo | hom. 71
+Como, porém, não disse nominalmente, infunde de novo o temor em todos: por isso se segue: Olhavam, pois, uns para os outros os discípulos, hesitando sobre de quem falava. E sem dúvida, não sendo conscientes de nenhum mal em si mesmos, julgavam contudo o anúncio de Cristo mais digno de crédito que os seus próprios pensamentos.
+
+@trecho Agostinho | tratado 61
+Assim também havia neles para com o seu mestre piedosa caridade, de modo que, contudo, a fraqueza humana os estimulava um contra o outro.
+
+@trecho Orígenes | tomo 32
+Lembravam-se também, como homens que eram, de que é alterável o afeto dos ainda adiantados, e suscetível o apetite de coisas contrárias às que antes haviam querido.
+
+@trecho Crisóstomo | mesma hom.
+Tremendo, porém, todos, e o próprio cume, a saber, Pedro, temendo, João, como amado, reclinou-se no seio de Jesus: por isso se segue: Estava, pois, reclinado um de seus discípulos no seio de Jesus, aquele a quem Jesus amava.
+
+@trecho Agostinho | mesmo tratado
+Este é João, de quem é este Evangelho, como depois manifesta. Era, com efeito, este o costume dos que nos serviram as sagradas letras, que, quando por algum deles se narrava a história divina, ao chegar a si mesmo, falasse como de outro. Que se perde, com efeito, para a verdade, quando se diz também a própria coisa, e de algum modo se evita a jactância de quem fala?
+
+@trecho Crisóstomo | hom. citada
+Se, porém, procuras saber a causa de tal familiaridade, era coisa de amor: por isso diz: A quem Jesus amava: pois, embora também os outros fossem amados, este, contudo, mais que os outros.
+
+@trecho Orígenes | como acima
+Julgo, porém, que isto também estende: que João, reclinando-se no Verbo, e repousando nas coisas mais secretas, se reclinava no regaço do Verbo.
+
+@trecho Crisóstomo | mesma hom.
+Queria também mostrar que ele mesmo era alheio ao crime; e isto também diz, para que não julgues que Pedro lhe fez sinal como a quem era maior, pois se segue: Acenou, pois, a este Simão Pedro, e diz-lhe: Quem é aquele de quem fala? Em toda parte, com efeito, Pedro é achado a lançar-se por amor; e porque foi primeiro repreendido, não falou, mas por mediação de João quer aprender. Em toda parte, com efeito, a Escritura mostra Pedro fervoroso, e tendo familiaridade com João.
+
+@trecho Agostinho | mesmo tratado
+Deve-se notar, porém, a locução: dizer algo não soando, mas só acenando. Acenou, diz, e diz; isto é, acenando diz. Se, com efeito, se diz algo pensando, como aquilo: “Disseram entre si;” quanto mais acenando, onde já fora, por quaisquer sinais, se manifesta o que foi concebido no coração?
+
+@trecho Orígenes | tratado 32
+Ou então, acenou primeiro e depois, não contente com o aceno, disse-lhe: Dize quem é aquele de quem fala.
+
+@ligacao
+Segue-se: Ele, então, tendo-se reclinado sobre o peito de Jesus, diz-lhe: Senhor, quem é?
+
+@trecho Agostinho | tratado 61
+O que agora diz sobre o peito, pouco antes dissera no seio. Ou de outro modo. Primeiro, na verdade, jazendo no seio de Jesus, subiu e reclinou-se sobre o peito; como se, não se tendo reclinado sobre o peito, mas permanecendo jazendo no seio, de modo algum o Senhor lhe tivesse entregue a palavra que Pedro desejara saber. Por isso, porque por último se reclinou sobre o peito, exprime-se que, como por maior e mais abundante graça, é o discípulo especial de Jesus.
+
+@trecho Beda
+Que se tenha reclinado no seio e sobre o peito não foi só indício de amor presente, mas também sinal de coisa futura: a saber, que dali haveria de tomar a voz, que depois emitiria, inaudita em todos os séculos.
+
+@trecho Agostinho | como acima
+Pelo seio, com efeito, que outra coisa se significa senão o segredo? Este é, sem dúvida, o seio do peito, o segredo da sabedoria.
+
+@trecho Crisóstomo | mesma hom.
+Nem então, porém, o Senhor manifestou nominalmente o traidor: pois se segue: Respondeu Jesus: É aquele a quem eu der o pão molhado. E o próprio modo da manifestação havia de converter: pois, porque não se envergonhou da comensalidade, devia envergonhar-se participando do mesmo pão. Segue-se: E, tendo molhado o pão, deu-o a Judas, de Simão Iscariotes. Não, como julgam alguns que leem negligentemente, recebeu então Judas só o corpo de Cristo: deve-se entender, com efeito, que o Senhor já havia distribuído a todos eles os mistérios do seu corpo e sangue, onde estava também o próprio Judas, como narra Lucas; e por fim se chegou àquilo em que, segundo a narração de João, o Senhor, por meio do bocado molhado e estendido, exprime o seu traidor: talvez significando, pela tintura do pão, o fingimento dele: pois nem tudo o que se tinge se lava; mas algumas coisas se tingem para serem manchadas. Se, porém, esta tintura significa algo de bom, seguiu-se com razão, para esse mesmo bem ingrato, a condenação: pois se segue: E depois do bocado, então entrou nele satanás.
+
+@trecho Orígenes | tratado 32
+Atende que primeiro, na verdade, não entrou satanás em Judas, mas lançou-lhe no coração somente que entregasse o mestre; depois do pão, porém, entrou nele. Por isso devemos cuidar de que o diabo não intrometa no nosso coração algum dos seus dardos inflamados: pois, se o intrometer, acecha depois para entrar também ele mesmo.
+
+@trecho Crisóstomo | mesma hom.
+Enquanto, com efeito, esteve no colégio, não ousava saltar dentro, mas lançava de fora; quando, porém, o manifestou e expulsou, saltou livremente nele daí por diante.
+
+@trecho Agostinho | tratado 62
+Ou então, entrou nele, para possuir mais plenamente quem já lhe fora entregue: pois não deixava de estar nele quando pactuou com os judeus sobre o preço de entregar o Senhor, dizendo Lucas, cap. 22: “Entrou, porém, satanás em Judas; e foi, e falou com os príncipes dos sacerdotes.” Tal já viera para ceiar: mas depois do pão entrou nele, não para tentar ainda um alheio, mas para possuir o que era seu.
+
+@trecho Orígenes | como acima
+Convinha, com efeito, como julgo, por causa da oferta do pão, que fosse retirado do indigno o bem que acreditava ter; privado dele, tornou-se capaz da entrada de satanás nele.
+
+@trecho Agostinho | tratado 62
+Dizem, porém, alguns: Acaso mereceu isto o pão estendido da mesa de Cristo, que depois dele entrasse no discípulo satanás? Aos quais respondemos que daqui antes somos ensinados quanto se deve evitar receber mal o bem: se, com efeito, é repreendido quem não discerne, isto é, não distingue dos demais alimentos o corpo do Senhor, como é condenado quem, fingindo-se amigo, se aproxima da sua mesa, sendo inimigo?
+
+@ligacao
+Segue-se: E diz-lhe Jesus: O que fazes, faze-o mais depressa.
+
+@trecho Orígenes | tratado 32
+Para quem, porém, é ambíguo que o Senhor pôde ter dito, O que fazes, faze-o mais depressa, ou a Judas ou a satanás, provocando o adversário ao combate, ou o traidor a servir à dispensação que havia de ser salutar ao século; a qual queria que não se retardasse nem se protraísse mais, mas que, quanto possível, se amadurecesse.
+
+@trecho Agostinho | tratado 42
+Não ordenou, contudo, o crime, mas predisse-o; não tanto enfurecendo-se para a perdição do pérfido, quanto apressando-se para a salvação dos fiéis.
+
+@trecho Crisóstomo | mesma hom.
+Isto, com efeito, que diz, O que fazes, faze-o mais depressa, não é de quem ordena nem de quem aconselha, mas de quem exprobra, e mostra que ele mesmo não queria impedir a sua traição. Segue-se: Isto, porém, nenhum dos que estavam à mesa soube para que lho disse. Muita dúvida achará aqui, sem dúvida, alguém, se, perguntando os discípulos, Quem é? disse: Aquele a quem eu, molhando o pão, der, e contudo não entenderam: a não ser que se diga que disse ocultamente, para que ninguém ouvisse; e por isso João, residindo sobre o peito, interroga, como ao ouvido, para que o traidor não se tornasse manifesto. Talvez, com efeito, se Cristo o tivesse manifestado, Pedro o tivesse matado. Por isso diz que nenhum dos que estavam reclinados o conheceu, mas nem João: não julgou, com efeito, de modo algum que um discípulo chegasse a tanta iniquidade: pois, como estava longe de tal iniquidade, não suspeitava isto dos outros. Ignoraram, pois, a verdadeira causa do que foi dito por Cristo. O que, porém, julgavam, mostra o evangelista, ao acrescentar: Alguns pensavam, porque Judas tinha a bolsa, que Jesus lhe dissera: Compra o que nos é necessário para a festa; ou que desse algo aos pobres.
+
+@trecho Agostinho | tratado 62
+Tinha, pois, o Senhor a bolsa, e, guardando o que era oferecido pelos fiéis, distribuía tanto para as necessidades dos seus como para outros necessitados. Então foi instituída pela primeira vez a forma do dinheiro eclesiástico, para que entendêssemos que, quando preceituou que não se pensasse no amanhã, o preceito não era para que nada de dinheiro fosse guardado pelos santos: mas para que não se sirva a Deus por causa destas coisas, e por temor da penúria se abandone a justiça.
+
+@trecho Crisóstomo | hom. 71
+E sem dúvida nenhum dos discípulos trazia dinheiro; mas por isto que diz aqui, insinua ocultamente que algumas mulheres o nutriam dos seus bens. Quem, porém, manda não levar nem alforje, nem vara, nem dinheiro, levava a bolsa para o ministério dos pobres; para que aprendas que, sendo muito pobre e crucificado para o mundo, convém fazer muito cuidado desta parte: fazia, com efeito, muitas coisas dispensando para a nossa doutrina.
+
+@trecho Orígenes | tratado 32
+Assim, pois, o Salvador dizia a Judas: O que fazes, faze-o mais depressa; e o traidor só nisto obedeceu por ora ao mestre: tendo recebido, com efeito, o pão, não teve demora alguma: por isso se segue: Tendo, pois, aquele recebido o bocado, saiu logo. E de fato saiu, não só retirando-se da casa em que estava retido; mas saiu inteiramente de Jesus. Eu, porém, opino que, tendo entrado satanás em Judas depois do pão, não suportava estar no mesmo lugar com Jesus: pois nenhuma conformidade há de Jesus com satanás. Não em vão, porém, perguntarei por que sobre isto, E recebendo o pão, não se acrescenta: E comendo. Acaso, pois, Judas, tendo recebido o pão, não comeu? Depois do pão, com efeito, talvez recebido por Judas, não o comer, ele que uma vez lançara no seu coração que entregasse o mestre, conduzido pelo temor de que o que fora lançado se desvanecesse pelo uso do pão, assim que Judas recebeu o pão, entrou nele, e logo saiu da casa. De outro modo também não sem propriedade se dirá que, assim como quem indignamente come o pão do Senhor, ou bebe o seu cálice, come e bebe para prejuízo seu; assim o pão de Jesus foi dado aos outros para a salvação, a Judas para dano, para que depois do pão entrasse nele satanás
+
+@trecho Crisóstomo | como acima
+Acrescenta, porém: Era, porém, noite, para que aprendas a temeridade de Judas, que nem o tempo o reteve do ímpeto.
+
+@trecho Orígenes | tratado 32
+A noite também sensível foi como a imagem da noite que se estendera na alma de Judas.
+
+@trecho Gregório | 2 dos Morais (cap. 2)
+Pela qualidade do tempo, com efeito, exprime-se o fim da ação: dado que Judas, que não voltaria para o perdão, é referido como tendo saído de noite para a perfídia da traição.
