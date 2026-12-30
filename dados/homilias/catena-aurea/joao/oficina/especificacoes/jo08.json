@@ -828,6 +828,84 @@
    "latim": "Quale autem gaudium fuit cordis videntis Verbum manens, splendorem piis mentibus refulgentem",
    "traducao": "Qual foi, porém, a alegria do coração que via o Verbo permanente, esplendor que refulge nas mentes piedosas",
    "nota": "Concordâncias «Verbum manens», «splendorem ... refulgentem» (acusativos de «videntis»): traduzi «o Verbo permanente, esplendor que refulge»; alternativa: «o Verbo que permanece, o esplendor que refulge»."
+  },
+  {
+   "bloco": "secao 14 evangelho",
+   "latim": "antequam Abraham fieret, ego sum, Tulerunt ergo lapides ut jacerent in eum.",
+   "traducao": "antes que Abraão fosse feito, eu sou, Tomaram, pois, pedras para atirá-las contra ele.",
+   "nota": "«fieret» → «fosse feito»; a vírgula antes de «Tulerunt» (maiúscula) fica; perguntado em G; «in eum» → «contra ele»."
+  },
+  {
+   "bloco": "secao 14 trecho 2",
+   "latim": "Tunc autem triginta trium annorum erat quare ergo non dixerunt, Quadraginta annos nondum habes, sed quinquaginta?",
+   "traducao": "Naquele tempo, porém, tinha trinta e três anos; por que, pois, não disseram: Ainda não tens quarenta anos, mas cinquenta?",
+   "nota": "Faltam sinais entre «erat» e «quare»: pus ponto e vírgula; Vivès traz «erat : quare», Tesseract «erat quare»; perguntado em G."
+  },
+  {
+   "bloco": "secao 14 trecho 2",
+   "latim": "Respondent tamen quidam quod per quinquagesimum annum ex reverentia jubilaeum nominant, in quo et captivos manumittebant et emptitiis possessionibus caedebant.",
+   "traducao": "Respondem, contudo, alguns que pelo quinquagésimo ano, por reverência, chamam jubileu, no qual também libertavam os cativos e renunciavam às posses compradas.",
+   "nota": "«caedebant» traduzido como «cedebant» (renunciavam): Vivès traz «cedebant» e Tesseract «eedebant»; o Arquivo não foi achado; perguntado em G; «emptitiis possessionibus» → «posses compradas» (alternativa: «propriedades adquiridas»)."
+  },
+  {
+   "bloco": "secao 14 trecho 3",
+   "latim": "Ante enim praeteriti temporis est, sum vero praesentis",
+   "traducao": "Antes, com efeito, é de tempo passado, sou, porém, de presente",
+   "nota": "«Ante» e «sum» nomeados como palavras (sem aspas no latim, sem aspas na tradução); alternativa: pôr aspas."
+  },
+  {
+   "bloco": "secao 14 trecho 3",
+   "latim": "secundum illud Exod. 3: «Ego sum qui sum.»",
+   "traducao": "segundo aquilo de Ex 3: “Eu sou aquele que sou.”",
+   "nota": "«Exod.» → «Ex»; «Ego sum qui sum» → «Eu sou aquele que sou»."
+  },
+  {
+   "bloco": "secao 14 trecho 3",
+   "latim": "Ante ergo vel post Abraham habuit esse, qui et accedere potuit per exhibitionem praesentiae, et recedere per cursum vitae.",
+   "traducao": "Antes, pois, ou depois de Abraão teve o ser aquele que também pôde aproximar-se pela exibição da presença, e retirar-se pelo curso da vida.",
+   "nota": "«habuit esse» → «teve o ser»; «qui» → «aquele que»."
+  },
+  {
+   "bloco": "secao 14 trecho 4",
+   "latim": "Quia vero creatura est Abraham, non dixit. Antequam Abraham esset, sed antequam fieret",
+   "traducao": "Porque, na verdade, Abraão é criatura, não disse: Antes que Abraão fosse, mas: antes que fosse feito",
+   "nota": "Ponto depois de «dixit» antes de maiúscula/fala → dois-pontos (lição); perguntado em G; «Quia vero» → «Porque, na verdade,»."
+  },
+  {
+   "bloco": "secao 14 trecho 6",
+   "latim": "Tanta duritia quo curreret, nisi ad similes, scilicet lapides?.",
+   "traducao": "Tamanha dureza para onde correria senão para os semelhantes, a saber, as pedras?.",
+   "nota": "O latim traz «?.» no fim da frase; mantive; nenhuma testemunha foi achada; «scilicet» → «a saber»; perguntado em G."
+  },
+  {
+   "bloco": "secao 14 trecho 6",
+   "latim": "Quia vero postquam cuncta quae ad eum spectabant, docendo perfecerat, hi lapides injiciunt, deserit eos quasi correctionem non suscipientes",
+   "traducao": "Mas porque, depois de ter completado ensinando tudo o que a ele dizia respeito, estes lançam pedras, ele os abandona como os que não recebem correção",
+   "nota": "«Quia vero postquam» → «Mas porque, depois de»; «docendo perfecerat» → «ter completado ensinando»; «correctionem non suscipientes» → «os que não recebem correção»."
+  },
+  {
+   "bloco": "secao 14 trecho 6",
+   "latim": "sed caelica potestate invisibilem insidiantibus, se se constituens, per medium illorum exivit.",
+   "traducao": "mas, constituindo-se invisível por poder celeste aos que o espreitavam, saiu pelo meio deles.",
+   "nota": "«se se» → «se» (tabela D5, l377:153:742): a linha termina em «se» e a seguinte começa com «se»; «caelica potestate» → «poder celeste»."
+  },
+  {
+   "bloco": "secao 14 trecho 7",
+   "latim": "Qui si divinitatis suae potentiam exercere voluisset, tacito nutu mentis suis eos actibus ligaret, aut in poenas subitae mortis obrueret.",
+   "traducao": "Se ele quisesse exercer o poder da sua divindade, com um aceno tácito da mente os prenderia pelos seus próprios atos, ou os esmagaria com as penas de morte súbita.",
+   "nota": "«Qui si» → «Se ele» (relativo conectivo); irreal: «voluisset ... ligaret ... obrueret» → «quisesse ... prenderia ... esmagaria»; «in poenas» → «com as penas»."
+  },
+  {
+   "bloco": "secao 14 trecho 11",
+   "latim": "Mystice autem quot malas cogitationes quis assumit, quasi tot lapides in Jesum mittit; ac deinde quantum ad se pertinet, si ad deliberationem transit, Jesum extinguit.",
+   "traducao": "Misticamente, porém, quantos maus pensamentos alguém acolhe, tantas pedras, por assim dizer, atira em Jesus; e depois, no que lhe diz respeito, se passa à deliberação, extingue Jesus.",
+   "nota": "«quot ... tot» → «quantos ... tantas»; «quasi» → «por assim dizer»; «assumit» → «acolhe»; «mittit» → «atira»."
+  },
+  {
+   "bloco": "secao 14 trecho 12",
+   "latim": "Eam quippe quam non invenit humilem, veritas fugit mentem.",
+   "traducao": "A verdade, com efeito, foge da mente que não encontra humilde.",
+   "nota": "Ordem do latim («Eam ... mentem ... veritas fugit»): li «mentem» como complemento de «fugit» com o relativo «quam non invenit humilem»; perguntado em G."
   }
  ],
  "erros_de_parma": [
@@ -998,6 +1076,14 @@
    "le": "fassus",
    "traducao": "confessou isto",
    "nota": "«falsus» → «fassus»."
+  },
+  {
+   "chave": "l377:153:742",
+   "bloco": "secao 14 trecho 6",
+   "parma": "se se",
+   "le": "se",
+   "traducao": "constituindo-se invisível",
+   "nota": "«se se» → «se»."
   }
  ],
  "exames": {

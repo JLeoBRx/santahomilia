@@ -1,9 +1,8 @@
 @capitulo 8 | Parma p. 350–365
 @lingua pt-BR
 @original latim/jo08.txt (texto latino de trabalho, Parma, Etapa 1)
-@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 4, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 5, 2026-12-30); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo08.json
-@parcial secoes 1-13
 
 @secao 1 | Vulgata Jo 8,1-11 | atual Jo 8,1-11 | Parma p. 350 (Evangelho), p. 350–351 (comentário)
 
@@ -720,3 +719,44 @@ Ou então, chama seu dia ao dia da cruz, que Abraão prefigurou na oferta do car
 
 @trecho Agostinho | tratado 43
 Qual foi, porém, a alegria do coração que via o Verbo permanente, esplendor que refulge nas mentes piedosas, Deus que permanece junto do Pai, e que um dia havia de vir na carne, sem se afastar do seio do Pai!
+
+@secao 14 | Vulgata Jo 8,57-59 | atual Jo 8,57-59 | Parma p. 350 (Evangelho), p. 364–365 (comentário)
+
+@evangelho
+Disseram-lhe, pois, os judeus: Ainda não tens cinquenta anos, e viste Abraão? Disse-lhes, pois, Jesus: Em verdade, em verdade vos digo: antes que Abraão fosse feito, eu sou, Tomaram, pois, pedras para atirá-las contra ele. Jesus, porém, escondeu-se, e saiu do templo.
+
+@trecho Gregório | hom. 18 sobre os Evangelhos
+As mentes carnais dos judeus, ouvindo as palavras de Cristo, não levantam os olhos da carne, enquanto nele só ponderam a idade da carne: por isso se diz: Disseram-lhe, pois, os judeus: Ainda não tens cinquenta anos e viste Abraão? como se dissessem: Muitos são os cursos de anos desde que Abraão morreu, e como viu o teu dia? Carnalmente, com efeito, entenderam isto.
+
+@trecho Teofilato
+Naquele tempo, porém, tinha trinta e três anos; por que, pois, não disseram: Ainda não tens quarenta anos, mas cinquenta? Supérflua é uma questão deste tipo: disseram, com efeito, simplesmente como lhes ocorreu. Respondem, contudo, alguns que pelo quinquagésimo ano, por reverência, chamam jubileu, no qual também libertavam os cativos e renunciavam às posses compradas.
+
+@trecho Gregório | mesma hom.
+Aos quais o nosso Redentor benignamente afasta da consideração da sua carne, e atrai à contemplação da divindade: por isso se segue: Disse-lhes, pois, Jesus: Em verdade, em verdade vos digo: antes que Abraão fosse feito, eu sou. Antes, com efeito, é de tempo passado, sou, porém, de presente; e porque a divindade não tem tempo passado e futuro, mas tem sempre o ser, não diz: Antes de Abraão eu fui, mas: antes de Abraão eu sou: segundo aquilo de Ex 3: “Eu sou aquele que sou.” Antes, pois, ou depois de Abraão teve o ser aquele que também pôde aproximar-se pela exibição da presença, e retirar-se pelo curso da vida.
+
+@trecho Agostinho | tratado 53
+Porque, na verdade, Abraão é criatura, não disse: Antes que Abraão fosse, mas: antes que fosse feito; nem disse: Eu fui feito: pois no princípio era o Verbo.
+
+@trecho Gregório | mesma hom.
+Mas não podendo as mentes dos infiéis suportar estas palavras de eternidade, procuravam esmagar aquele a quem não podiam compreender: por isso se segue: Tomaram, pois, pedras os judeus, para atirá-las contra ele.
+
+@trecho Agostinho | tratado 43
+Tamanha dureza para onde correria senão para os semelhantes, a saber, as pedras?. Mas porque, depois de ter completado ensinando tudo o que a ele dizia respeito, estes lançam pedras, ele os abandona como os que não recebem correção: por isso se acrescenta: Jesus, porém, escondeu-se, e saiu do templo. Não se escondeu, porém, em um canto do templo como quem teme, nem refugiando-se numa casinha, nem desviando-se para trás de um muro ou de uma coluna; mas, constituindo-se invisível por poder celeste aos que o espreitavam, saiu pelo meio deles. Jesus, porém, escondeu-se, e saiu do templo.
+
+@trecho Gregório | hom. 18, como acima
+Se ele quisesse exercer o poder da sua divindade, com um aceno tácito da mente os prenderia pelos seus próprios atos, ou os esmagaria com as penas de morte súbita. Mas quem viera padecer não queria exercer o juízo.
+
+@trecho Agostinho | como acima
+Mais devia, com efeito, ser recomendada a sabedoria do que exercido o poder.
+
+@trecho Alcuíno
+Também por isso fugiu, porque ainda não tinha chegado a hora da paixão, e porque ele mesmo não tinha escolhido este gênero de morte.
+
+@trecho Agostinho | tratado 42
+Portanto, como homem fugiu das pedras; mas ai daqueles de cujos corações de pedra fugiu Deus.
+
+@trecho Beda
+Misticamente, porém, quantos maus pensamentos alguém acolhe, tantas pedras, por assim dizer, atira em Jesus; e depois, no que lhe diz respeito, se passa à deliberação, extingue Jesus.
+
+@trecho Gregório | mesma hom.
+Que significa, porém, o Senhor ao esconder-se, senão que a própria verdade se esconde aos que desprezam seguir as suas palavras? A verdade, com efeito, foge da mente que não encontra humilde. Que nos diz, porém, com este exemplo, senão que, mesmo quando podemos resistir, evitemos humildemente a ira dos soberbos?
