@@ -1,0 +1,133 @@
+@capitulo 21 | Parma p. 458–464
+@lingua pt-BR
+@original latim/jo21.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 6, 2026-12-31); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo21.json
+@parcial secoes 1-2
+
+@secao 1 | Vulgata Jo 21,1-11 | atual Jo 21,1-11 | Parma p. 458 (Evangelho), p. 459–461 (comentário)
+
+@evangelho
+Depois disto, Jesus manifestou-se de novo junto ao mar de Tiberíades. Manifestou-se, porém, assim. Estavam juntos Simão Pedro, e Tomé, que se chama Dídimo, e Natanael, que era de Caná da Galileia, e os filhos de Zebedeu, e outros dois dos seus discípulos. Simão Pedro diz-lhes: Vou pescar. Dizem-lhe: Vamos também nós contigo. E saíram, e subiram ao navio, e naquela noite nada apanharam. Chegada, porém, a manhã, Jesus ficou em pé na praia; os discípulos, contudo, não conheceram que era Jesus. Diz-lhes, pois, Jesus: Meninos, acaso tendes algo de comer? Responderam-lhe: Não. Diz-lhes: Lançai a rede à direita do barco, e achareis. Lançaram-na, pois, e já não podiam puxá-la por causa da multidão de peixes. Diz, pois, aquele discípulo a quem Jesus amava, a Pedro: É o Senhor. Simão Pedro, ao ouvir que era o Senhor, cingiu-se com a túnica, pois estava nu, e lançou-se ao mar. Os outros discípulos, porém, vieram no barco (pois não estavam longe da terra, mas a cerca de duzentos côvados), arrastando a rede de peixes. Como, pois, desceram à terra, viram brasas postas, e um peixe posto por cima, e pão. Diz-lhes Jesus: Trazei dos peixes que apanhastes agora. Subiu Simão Pedro, e arrastou a rede para a terra, cheia de grandes peixes, cento e cinquenta e três: e, sendo tantos, a rede não se rompeu.
+
+@trecho Agostinho | tratado 122
+O que o evangelista tinha acabado de dizer antes indica como que o fim deste livro; mas narra-se aqui em seguida de que modo o Senhor se manifestou junto ao mar de Tiberíades: por isso se diz: Depois disto, Jesus manifestou-se de novo junto ao mar de Tiberíades.
+
+@trecho Crisóstomo | hom. 86
+Diz, porém, Depois, porque não andava continuamente com eles, como antes. Diz também: Manifestou-se, porque não seria visto se não condescendesse: porque o corpo era incorruptível. Menciona, porém, o lugar, mostrando que o Senhor lhes tirara muito do temor, de modo que eles mesmos se afastam de casa, não mais encerrados em casa, mas tinham ido à Galileia, evitando o perigo dos judeus.
+
+@trecho Beda
+Segundo o costume, porém, o evangelista primeiro referiu a causa, depois narra de que modo se deu o fato: por isso se segue: Manifestou-se, porém, assim.
+
+@trecho Crisóstomo | mesma hom.
+Como, porém, nem o Senhor estava continuamente com eles, nem o Espírito fora dado, nem lhes estava então confiada coisa alguma, nem tinham algo que fazer, dedicavam-se à arte da pesca: por isso se segue: Manifestou-se, porém, assim. Estavam juntos Simão Pedro, e Tomé, que se chama Dídimo, e Natanael, que era de Caná da Galileia, que foi chamado, a saber, por Filipe, e os filhos de Zebedeu, a saber, Tiago e João, e outros dois dos seus discípulos. Simão Pedro diz-lhes: Vou pescar.
+
+@trecho Gregório | hom. 24 sobre os Evangelhos
+Pode-se perguntar por que Pedro, que antes da conversão fora pescador, voltou à pesca depois da conversão, dizendo a Verdade, Lc 9: “Ninguém que lança a mão ao arado e olha para trás é apto para o reino de Deus.
+
+@trecho Agostinho | tratado 122
+Se isto tivessem feito os discípulos, tendo morrido Jesus, antes que ressuscitasse dos mortos, pensaríamos que o fizeram por aquela desesperança que lhes ocupara os ânimos. Mas agora, depois que ele lhes foi devolvido vivo do sepulcro, depois de terem visto os lugares das feridas, depois de terem recebido o Espírito Santo pelo sopro dele, de repente tornam a ser o que tinham sido, pescadores não de homens, mas de peixes. Deve-se responder, pois, que não lhes foi proibido buscar o sustento necessário pela sua arte lícita, salva a integridade do seu apostolado, se alguma vez não tivessem outra coisa de que viver. Se, com efeito, o bem-aventurado Paulo, com o poder que certamente tinha com os demais pregadores do Evangelho, não usava dele como os demais, mas militava com o seu próprio salário, para que a sua doutrina não mostrasse como que venal às nações inteiramente alheias ao nome de Cristo, e, educado de outro modo, aprendeu a arte que não conhecia, para que, enquanto o doutor se mantém com as suas mãos, nenhum ouvinte fosse onerado; quanto mais o bem-aventurado Pedro, que já fora pescador, fez o que sabia, se naquele tempo presente não achou outra coisa de que viver. Mas alguém responderá: E por que não achou, tendo o Senhor prometido, dizendo, Mt 6: “Buscai primeiro o reino de Deus e a sua justiça, e todas estas coisas vos serão acrescentadas?” Sem dúvida o Senhor cumpriu também o que prometeu: pois quem outro pôs os peixes que seriam apanhados, e que não por outra razão se deve crer que lhes trouxe a penúria, pela qual fossem obrigados a ir pescar, senão porque queria exibir o milagre que dispusera?
+
+@trecho Gregório | hom. 24, como acima
+Portanto, o ofício que antes da conversão existiu sem pecado, repeti-lo também depois da conversão não foi culpa: por isso, depois da sua conversão, Pedro voltou à pesca; Mateus, porém, não voltou a sentar-se ao ofício do telônio. Há, com efeito, muitos ofícios que sem pecados ou dificilmente ou de modo nenhum podem ser exercidos. Os que, portanto, levam ao pecado, a estes é necessário que depois da conversão o ânimo não volte.
+
+@trecho Crisóstomo | hom. 86
+Os outros discípulos, porém, seguiam Pedro: por isso se diz: Dizem-lhe: Vamos também nós contigo: estavam, com efeito, daí em diante ligados uns aos outros. Queriam ver juntos a pesca. Segue-se: E saíram, e subiram ao navio. De noite, porém, pescavam, porque ainda estavam temerosos.
+
+@trecho Gregório | no lugar citado
+Fez-se aos discípulos grande a dificuldade da pesca, para que, vindo o mestre, fosse grande a sublimidade da admiração: por isso se segue: E naquela noite nada apanharam.
+
+@trecho Crisóstomo | hom. 86
+Aos discípulos que trabalhavam e se afligiam, assiste Jesus: por isso se segue: Chegada a manhã, Jesus ficou em pé na praia; os discípulos, contudo, não conheceram que era Jesus. Não se mostrou logo a si mesmo a eles, mas quis também entabular conversa com eles: e primeiro lhes fala com mais humanidade; pois se segue: Diz-lhes Jesus: Meninos, acaso tendes algo de comer? Diz isto, porém, como se quisesse comprar deles alguma coisa. Como, porém, temeram, mostrou-lhes um sinal, pelo qual conhecessem: segue-se, com efeito: Disse-lhes: Lançai a rede à direita do barco, e achareis. Muitas coisas, porém, se fizeram em consequência: a primeira delas é que foram apanhados muitos peixes: por isso se segue: Lançaram-na, pois, e já não podiam puxá-la por causa da multidão de peixes. Mas no reconhecimento de Cristo, Pedro e João mostraram os seus modos próprios. João, com efeito, era mais perspicaz; e por isso foi o primeiro a conhecer Cristo: por isso se segue: Diz, pois, aquele discípulo a quem Jesus amava, a Pedro: É o Senhor.
+
+@trecho Beda
+Com este indício, como muitas vezes, assim também aqui demonstra a sua pessoa. Conheceu, porém, primeiro o Senhor ou pelo milagre desta pesca, ou pelo som da voz já conhecida, ou lembrando-se da primeira pesca.
+
+@trecho Crisóstomo | hom. citada
+Pedro, porém, era mais fervoroso, e por isso foi mais prontamente a Cristo: segue-se, com efeito: Simão Pedro, ao ouvir que era o Senhor, cingiu-se com a túnica, pois estava nu.
+
+@trecho Beda
+Diz-se, porém, que Pedro estava nu em comparação com as demais vestes que costumava usar; como costumamos dizer, quando vemos alguém vestido com uma veste simples: Por que andas nu? Ou pode-se entender que, à maneira dos pescadores, andava nu pelo empenho de pescar.
+
+@trecho Teofilato
+O fato de Pedro ter-se cingido, porém, é sinal de pudor: cingiu-se, com efeito, com um manto de linho, que os pescadores fenícios e tírios enrolam em volta de si, quando estão nus, ou também põem sobre as demais vestes.
+
+@trecho Beda
+Com o mesmo ardor com que fizera também muitas outras coisas, veio a Jesus: por isso se segue: E lançou-se ao mar; os outros discípulos, porém, vieram no barco. Não se deve, contudo, entender que Pedro veio sobre as ondas, mas ou a nado, ou com os próprios pés, porque estavam perto da terra: segue-se, com efeito: Pois não estavam longe da terra, mas a cerca de duzentos côvados.
+
+@trecho Glosa
+É uma intercalação: segue-se, com efeito: Arrastando a rede de peixes: de modo que seja esta a ordem da letra: Os outros discípulos vieram no barco arrastando a rede de peixes: pois não estavam longe etc.
+
+@trecho Crisóstomo | hom. 86
+Em seguida põe-se outro sinal, quando se acrescenta: Como, pois, desceram à terra, viram brasas postas, e um peixe posto por cima, e pão. Ainda não opera, com efeito, a partir de matéria posta por cima, mas conduz os sinais ao que é mais admirável, mostrando que também a partir de matéria subjacente fazia milagres antes da cruz, por certa dispensação.
+
+@trecho Agostinho | tratado 122
+Não se deve entender aqui, porém, que também o pão estava posto por cima das brasas; mas como se dissesse: Viram brasas postas, e um peixe posto por cima das brasas, e viram o pão.
+
+@trecho Crisóstomo | mesma hom.
+Para mostrar, porém, que não era fantasma o que se fez, manda trazer dos peixes por eles apanhados: segue-se, com efeito: Diz-lhe Jesus: Trazei dos peixes que apanhastes agora: Em seguida foi também outro sinal que, pela multidão de peixes, a rede não se rompeu: por isso se segue: Subiu Simão Pedro, e arrastou a rede para a terra, cheia de grandes peixes, cento e cinquenta e três: e, sendo tantos, a rede não se rompeu.
+
+@trecho Agostinho | tratado 123
+Misticamente, porém, na captura dos peixes recomendou o mistério da Igreja, qual será na última ressurreição dos mortos. E a recomendá-lo vale que, como se fosse um fim interposto do livro, fosse também como que um proêmio da narração que se seguiria. O fato de os discípulos serem sete naquela pesca, porém, significa, pelo seu número septenário, o fim do tempo: o tempo, com efeito, se desenrola em sete dias.
+
+@trecho Teofilato
+Quando era noite, porém, antes da presença do sol Cristo, os profetas nada apanharam: porque, embora tentassem corrigir uma só nação, Israel, ela caía frequentemente na idolatria.
+
+@trecho Gregório | hom. 24 sobre os Evangelhos
+Pode-se perguntar, porém, por que, trabalhando os discípulos no mar, ficou em pé na praia, depois da sua ressurreição, aquele que antes da sua ressurreição andou diante dos discípulos sobre as ondas do mar. Mas o mar significa o século presente, que se lança contra os tumultos das causas e as ondas da vida corruptível; pela solidez da praia, porém, se figura a perpetuidade do repouso eterno. Porque, portanto, os discípulos ainda estavam nas ondas da vida mortal, trabalhavam no mar; porque, porém, o nosso Redentor já tinha passado além da corrupção da carne, depois da sua ressurreição estava na praia.
+
+@trecho Agostinho | tratado 122
+A praia também é o fim do mar; e por isso significa o fim do século. Assim, com efeito, como neste lugar como será a Igreja no fim do século, assim o Senhor significou com outra pesca a Igreja como é agora: por isso ali Jesus não estava na praia, mas, subindo a um navio, que era o de Simão, pediu-lhe que o afastasse um pouco da terra. Na outra pesca não se lançam as redes à direita, para não significarem só os bons; nem à esquerda, para não significarem só os maus: mas indiferentemente, “Lançai, diz Lc 5, as vossas redes para a captura:” para que entendamos misturados bons e maus: aqui, porém, diz: Lançai à direita do barco a rede, para significar os que estavam à direita, só os bons. Aquilo fez no início da sua pregação, isto depois da sua ressurreição: mostrando daí que aquela captura de peixes significa os bons e os maus, que agora tem a Igreja; esta, porém, somente os bons, que ela terá para sempre, completada no fim deste século a ressurreição dos mortos. Aqueles, porém, que pertencem à ressurreição da vida, isto é, à direita, e entre as redes do nome cristão estão presos, só na praia, isto é, no fim do século, quando tiverem ressuscitado, aparecerão; por isso não puderam puxar as redes de modo a despejar no navio os peixes que tinham apanhado, como se fez com os outros. A Igreja tem, porém, estes da direita, depois do fim desta vida, no sono da paz, como que escondidos no fundo, até que a rede chegue à praia. O fato de, na primeira pesca, serem duas barquinhas, e neste lugar duzentos côvados, como cem e cem, penso que está figurado por causa dos eleitos de um e outro gênero, da circuncisão e do prepúcio.
+
+@trecho Beda
+Ou então, pelos duzentos côvados se exprime a dupla virtude da caridade: pelo amor, com efeito, de Deus e do próximo nos aproximamos de Cristo. O peixe assado, porém, é Cristo padecente: ele dignou-se esconder-se nas águas do gênero humano, quis ser apanhado pelo laço da nossa noite; e, tendo-se feito para nós peixe pela humanidade, mostrou-se-nos pão, reconfortando-nos com a sua divindade.
+
+@trecho Gregório | hom. 24, como acima
+A Pedro, porém, foi confiada a santa Igreja; a ele especialmente se diz: Apascenta as minhas ovelhas. O que, portanto, depois se abre na voz, agora se significa na obra. Ele, com efeito, traz os peixes à solidez da praia, porque mostra aos fiéis a estabilidade da pátria eterna. Fez isto com palavras, fez com cartas, faz diariamente com sinais de milagres. Mas, quando se diz que a rede está cheia de grandes peixes, acrescenta-se também quantos: e é isto que se acrescenta: Cheia de grandes peixes, cento e cinquenta e três.
+
+@trecho Agostinho | tratado 122
+Na outra pesca o número de peixes não se exprime, como se ali se fizesse o que foi predito pelo Profeta. Sl 39: “Anunciei, e falei; multiplicaram-se acima do número;” aqui, porém, o número é certo: do qual se deve dar a razão. O número, com efeito, que significa a lei, é dez, por causa do decálogo. Quando, porém, se chega à lei da graça, isto é, à letra do espírito, de certo modo ao número denário se acrescenta o septenário; pelo número septenário, com efeito, se significa o Espírito Santo, ao qual propriamente pertence a santificação. Primeiro, com efeito, soou na lei a santificação no sétimo dia. Também o profeta Isaías o recomenda pela obra, ou dom, septenário. Quando, portanto, ao denário da lei se junta o Espírito Santo pelo número septenário, fazem-se dezessete, número que, crescendo de um até si mesmo, somados todos, chega a cento e cinquenta e três.
+
+@trecho Gregório | hom. 24 sobre os Evangelhos
+Conduzamos também dezessete por um triângulo: vêm cinquenta e um. No quinquagésimo ano, porém, todo o povo repousava de toda obra. Mas o verdadeiro repouso está na unidade: onde, com efeito, há o rasgão da divisão, não há verdadeiro repouso.
+
+@trecho Agostinho | como acima
+Não são significados, portanto, apenas cento e cinquenta e três santos que ressuscitarão para a vida eterna, mas todos os que pertencem à graça do Espírito são figurados por este número: número que também tem três vezes o número cinquenta, e além disso os próprios três, por causa do mistério da Trindade. O cinquenta, porém, completa-se multiplicando sete por sete, e com o acréscimo de um. Acrescenta-se, porém, um, para significar que eles são um. Não foi dito em vão, porém, que eram grandes. Tendo dito, com efeito, o Senhor, Mt 5: “Não vim abolir a lei, mas dar-lhe cumprimento:” havendo de dar o Espírito, por quem a lei pudesse ser cumprida, com poucas palavras interpostas diz ali mesmo: “Quem fizer e ensinar, será chamado grande no reino dos céus.” Na primeira pesca, porém, a rede se rompia, para significar os cismas; aqui, porém, como naquela suma paz dos santos não haverá cismas, convinha ao evangelista dizer em consequência: E, sendo tantos, isto é, tão grandes, a rede não se rompeu, como se olhasse para aquilo em que se rompeu, e, em comparação com aquele mal, recomendasse este bem.
+
+@secao 2 | Vulgata Jo 21,12-14 | atual Jo 21,12-14 | Parma p. 458–459 (Evangelho), p. 461 (comentário)
+
+@evangelho
+Diz-lhes Jesus: Vinde, almoçai. E ninguém ousava, dos que estavam à mesa, interrogá-lo: Tu, quem és? sabendo que era o Senhor. E veio Jesus, e tomou o pão, e dava-lho, e o peixe semelhantemente. Esta já foi a terceira vez que Jesus se manifestou aos seus discípulos, depois de ressuscitar dos mortos.
+
+@trecho Agostinho | tratado 123
+Terminada a pesca, o Senhor os chama ao almoço: por isso se diz: Diz-lhes Jesus: Vinde, almoçai.
+
+@trecho Crisóstomo | hom. 86
+Aqui, na verdade, não diz que comeu com eles; mas Lucas o diz. Isto se fazia, porém, não como se a natureza, daí em diante, precisasse de alimentos, mas por condescendência, feita para a demonstração da ressurreição.
+
+@trecho Agostinho | 13 da Cidade de Deus (cap. 22)
+Os corpos dos justos, porém, que haverão de existir na ressurreição, nem precisarão da árvore da vida, para que não morram de nenhuma doença, nem de velhice inveterada, nem de quaisquer outros alimentos corporais, pelos quais se evite o incômodo, seja qual for, de ter fome e sede; porque serão revestidos de um dom certo e inviolável de imortalidade, de modo que só se alimentem se quiserem, por possibilidade, não por necessidade: não se tirará, com efeito, a potência, mas a carência de comer e de beber a tais corpos; assim como também o nosso Salvador, depois da ressurreição, já em carne espiritual, mas contudo verdadeira, tomou comida e bebida com os discípulos, não por carência de alimentos, mas pelo poder com que também podia isto.
+
+@ligacao
+Segue-se: E ninguém ousava, dos que estavam à mesa, interrogá-lo: Tu, quem és? sabendo que era o Senhor; como se se dissesse:
+
+@trecho Agostinho | sobre João (mesmo tratado)
+Ninguém ousava duvidar de que era ele: tão grande era, com efeito, a evidência da verdade, que nenhum deles ousaria não só negar, mas nem sequer duvidar: porque, se alguém duvidasse, certamente interrogaria.
+
+@trecho Crisóstomo | hom. citada
+Ou então, diz isto porque daí em diante não confiavam em falar-lhe como antes; mas com silêncio e reverência sentavam-se atentos a ele muito, e, vendo a forma na verdade alterada, e cheia de muita admiração, muito estupefatos não queriam interrogar. Mas o temor, por saberem que é o Senhor, detinha a interrogação; e só comiam o que lhes dava com o poder anterior. Aqui, porém, não olha para o céu, nem faz aquelas coisas humanas, mostrando que se faziam por graça de condescendência: por isso se acrescenta: E veio Jesus, e tomou o pão, e dava-lho; e os peixes semelhantemente.
+
+@trecho Agostinho | tratado 123
+Misticamente, porém, o peixe assado é Cristo padecente; ele é também o pão que desceu do céu; a ele se incorpora a Igreja para participar da bem-aventurança sempiterna: por isso foi dito: Trazei dos peixes que apanhastes agora: para que todos nós que temos esta esperança, por aquele número septenário de discípulos, pelo qual neste lugar a nossa universalidade pode ser entendida como figurada, soubéssemos que comungamos de tão grande mistério, e que somos associados à mesma bem-aventurança.
+
+@trecho Gregório | hom. 24 sobre os Evangelhos
+Também porque celebra o último convívio com sete discípulos, anuncia que só os que estão cheios da graça setiforme do Espírito Santo estarão com ele na refeição eterna; todo este tempo se desenrola em sete dias, e muitas vezes pelo número septenário se designa a perfeição, esses, portanto, naquele último convívio banqueteiam-se com a presença da verdade, os que agora, pelo empenho da perfeição, transcendem as coisas terrenas.
+
+@trecho Crisóstomo | hom. 86
+Como, porém, não conversava continuamente com eles, nem semelhantemente como antes, acrescenta o evangelista, dizendo: Esta já foi a terceira vez que Jesus se manifestou aos seus discípulos, depois de ressuscitar dos mortos.
+
+@trecho Agostinho | como acima
+O que devemos referir não às próprias demonstrações, mas aos dias; isto é, no primeiro dia, quando ressuscitou, e depois de oito dias, quando Tomé viu e creu, e neste dia, quando fez isto com os peixes, e depois quantas vezes quis, até o dia quadragésimo, em que subiu ao céu,
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 3, cap. 26)
+Encontramos, porém, entre os quatro evangelistas, mencionado dez vezes que o Senhor foi visto depois da ressurreição. Uma vez junto ao monumento, pelas mulheres; a segunda, às mesmas, quando voltavam do monumento, no caminho; a terceira, a Pedro; a quarta, aos dois que iam ao povoado; a quinta, a muitos em Jerusalém, onde não estava Tomé; a sexta, onde o viu Tomé; a sétima, junto ao mar de Tiberíades: a oitava, a todos os onze no monte da Galileia, segundo Mateus; a nona, como diz Marcos, por último, aos que estavam reclinados, porque já não estavam na terra os que haveriam de banquetear-se com ele; a décima, no próprio dia da ascensão, não já na terra, mas elevado na nuvem.
