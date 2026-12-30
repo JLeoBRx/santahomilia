@@ -1,5 +1,348 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "secao 1 trecho 5",
+   "antes": "Com tamanha doutrina, porém, os pacientes eram movidos",
+   "depois": "Desfrutando, porém, de tamanha doutrina, eram movidos",
+   "motivo": "R-jo06-01 (revisor): D5: Parma imprime «patientes»; a leitura é «potientes»"
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "antes": "mas, de muitas coisas, as grandes e as poucas",
+   "depois": "mas, de muitas, umas poucas e grandes",
+   "motivo": "R-jo06-02 (revisor): construção"
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "antes": "que sabia certíssimo",
+   "depois": "que sabia com toda a certeza",
+   "motivo": "R-jo06-03 (revisor): D6: Parma imprime «certissime» (advérbio) (jo06-G-02)"
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "antes": "Mas é outra coisa dizer que o tornava mais provado",
+   "depois": "Mas pode-se dizer outra coisa: que o tornava mais provado",
+   "motivo": "R-jo06-04 (revisor): «Sed aliud est dicere»"
+  },
+  {
+   "bloco": "secao 1 trecho 15",
+   "antes": "com a maior frequência",
+   "depois": "como é muitíssimo usual",
+   "motivo": "R-jo06-05 (revisor): «usitatissime»"
+  },
+  {
+   "bloco": "secao 1 trecho 32",
+   "antes": "se espantassem os que se tinham desvalorizado das cotidianas",
+   "depois": "se espantassem aqueles para quem as cotidianas tinham perdido o valor",
+   "motivo": "R-jo06-06 (revisor): construção"
+  },
+  {
+   "bloco": "secao 1 trecho 32",
+   "antes": "admiram-se aquilo os homens",
+   "depois": "daquilo se admiram os homens",
+   "motivo": "R-jo06-07 (revisor): construção"
+  },
+  {
+   "bloco": "secao 1 trecho 36",
+   "antes": "a medula da cevada, com efeito, tenacíssima, é coberta por palha",
+   "depois": "a medula da cevada, com efeito, é coberta por palha tenacíssima",
+   "motivo": "R-jo06-08 (revisor): o adjetivo é da palha (jo06-G-04)"
+  },
+  {
+   "bloco": "secao 1 trecho 38",
+   "antes": "as quais duas pessoas prefiguravam",
+   "depois": "as quais duas pessoas, contudo, prefiguravam",
+   "motivo": "R-jo06-09 (revisor): «tamen» sem tradução"
+  },
+  {
+   "bloco": "secao 1 trecho 39",
+   "antes": "chamam-se varões, de forças",
+   "depois": "chamam-se viri, varões, de vires, forças",
+   "motivo": "R-jo06-10 (revisor): a frase dá a origem da palavra latina"
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "antes": "para o arrebatar e fazer rei",
+   "depois": "para o arrebatar e o fazer rei",
+   "motivo": "R-jo06-11 (revisor): construção"
+  },
+  {
+   "bloco": "secao 2 trecho 1",
+   "antes": "para o arrebatar e fazer rei",
+   "depois": "para o arrebatar e o fazer rei",
+   "motivo": "R-jo06-12 (revisor): como no Evangelho"
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "antes": "reino que ora se reúne, ora é comprado",
+   "depois": "reino que agora se reúne, agora é comprado",
+   "motivo": "R-jo06-13 (revisor): registro"
+  },
+  {
+   "bloco": "secao 2 trecho 6",
+   "antes": "levantava-se, soprando um grande vento, de longe: não estava",
+   "depois": "levantava-se, soprando um grande vento; pela distância: não estava",
+   "motivo": "R-jo06-14 (revisor): as três causas («a tempore», «a tempestate», a distância)"
+  },
+  {
+   "bloco": "secao 2 trecho 15",
+   "antes": "se espantam de que desfaleçam",
+   "depois": "se apavoram, temendo desfalecer",
+   "motivo": "R-jo06-15 (revisor): construção"
+  },
+  {
+   "bloco": "secao 2 trecho 16",
+   "antes": "no nossa barquinha",
+   "depois": "na nossa barquinha",
+   "motivo": "R-jo06-16 (revisor): concordância"
+  },
+  {
+   "bloco": "secao 2 trecho 16",
+   "antes": "isto é, habitar nos nossos corações",
+   "depois": "isto é, que habite nos nossos corações",
+   "motivo": "R-jo06-17 (revisor): construção"
+  },
+  {
+   "bloco": "secao 3 trecho 3",
+   "antes": "considerar a sua mente fácil",
+   "depois": "considerar a sua mente leviana",
+   "motivo": "R-jo06-18 (revisor): alternativa do tradutor (jo06-G-07)"
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "antes": "Ora o retenham, ora o façam rei.",
+   "depois": "Agora, que o retenham; agora, que o façam rei.",
+   "motivo": "R-jo06-19 (revisor): a ironia de Agostinho"
+  },
+  {
+   "bloco": "secao 1 trecho 24",
+   "antes": "@trecho Hilário\n3 da Trindade. Cinco pães",
+   "depois": "@trecho Hilário | 3 da Trindade\nCinco pães",
+   "motivo": "R-jo06-20 (revisor): S59: a indicação vai para o cabeçalho, como no latim corrigido"
+  },
+  {
+   "bloco": "secao 3 trecho 14",
+   "antes": "@trecho Hilário\n8 da Trindade. A natureza",
+   "depois": "@trecho Hilário | 8 da Trindade\nA natureza",
+   "motivo": "R-jo06-21 (revisor): S60: a indicação vai para o cabeçalho, como no latim corrigido (jo06-G-08)"
+  },
+  {
+   "bloco": "secao 3 trecho 15",
+   "antes": "isto é, nisto enviou-nos esta que traz o alimento",
+   "depois": "isto é, nisto o enviou, trazendo-nos este alimento",
+   "motivo": "R-jo06-22 (revisor): «hanc» concorda com «escam» (jo06-G-08)"
+  },
+  {
+   "bloco": "secao 4 trecho 5",
+   "antes": "Não diz, porém, Que creiais nele, mas que creiais nele como em quem se crê: pois nem logo quem crê a ele crê nele: com efeito, também os demônios criam a ele, e não criam nele",
+   "depois": "Não diz, porém: Que lhe creiais, mas: Que creiais nele: pois nem logo quem lhe crê crê nele: com efeito, também os demônios lhe criam, e não criam nele",
+   "motivo": "R-jo06-23 (revisor): «credatis ei» / «credatis in eum» (jo06-G-09)"
+  },
+  {
+   "bloco": "secao 4 trecho 5",
+   "antes": "crendo, amar, crendo, estimar",
+   "depois": "crendo, amar, crendo, querer bem",
+   "motivo": "R-jo06-24 (revisor): «diligere» distinto de «amare» no mesmo período"
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "antes": "estando o sinal diante das mãos",
+   "depois": "tendo o sinal à mão",
+   "motivo": "R-jo06-25 (revisor): construção"
+  },
+  {
+   "bloco": "secao 4 trecho 10",
+   "antes": "e em lugar do maná, de fato, a si mesmo",
+   "depois": "e em lugar do maná, a si mesmo",
+   "motivo": "R-jo06-26 (revisor): «de fato» acrescentado"
+  },
+  {
+   "bloco": "secao 4 trecho 11",
+   "antes": "e todos os sinais eram meus",
+   "depois": "e todas as coisas eram sinais meus",
+   "motivo": "R-jo06-27 (revisor): «omnia signa mea erant»"
+  },
+  {
+   "bloco": "secao 5 trecho 13",
+   "antes": "quando discute a doença",
+   "depois": "quando combate a doença",
+   "motivo": "R-jo06-28 (revisor): «discutit»"
+  },
+  {
+   "bloco": "secao 5 trecho 15",
+   "antes": "e por isso não é lançado fora aquele que, sendo soberbo, foi lançado fora, pois a mim",
+   "depois": "e por isso não é lançado fora, porque, sendo soberbo, foi lançado fora; a mim, com efeito,",
+   "motivo": "R-jo06-29 (revisor): D5: Parma imprime «qui»; a leitura é «quia» (jo06-G-10)"
+  },
+  {
+   "bloco": "secao 5 trecho 15",
+   "antes": "“Não está a vontade na presença do Pai em que pereça um dos pequeninos:”",
+   "depois": "“Não é vontade diante do Pai que pereça um dos pequeninos:”",
+   "motivo": "R-jo06-30 (revisor): construção"
+  },
+  {
+   "bloco": "secao 5 trecho 15",
+   "antes": "porque “ “se não fordes",
+   "depois": "porque “se não fordes",
+   "motivo": "R-jo06-31 (revisor): D6: Parma imprime uma só aspa; o OCR a repetiu (jo06-G-10)"
+  },
+  {
+   "bloco": "secao 6 trecho 4",
+   "antes": "reza para que sejas atraído",
+   "depois": "ora para que sejas atraído",
+   "motivo": "R-jo06-32 (revisor): registro"
+  },
+  {
+   "bloco": "secao 6 trecho 6",
+   "antes": "Ário creu criatura",
+   "depois": "Ário creu-o criatura",
+   "motivo": "R-jo06-33 (revisor): objeto suprido"
+  },
+  {
+   "bloco": "secao 6 trecho 14",
+   "antes": "para que reza a Igreja",
+   "depois": "para que ora a Igreja",
+   "motivo": "R-jo06-34 (revisor): registro"
+  },
+  {
+   "bloco": "secao 7 trecho 11",
+   "antes": "mas para” sempre",
+   "depois": "mas para sempre",
+   "motivo": "R-jo06-35 (revisor): D6: Parma não tem aspa («in aeternum» em itálico) (jo06-G-12)"
+  },
+  {
+   "bloco": "secao 8 trecho 4",
+   "antes": "dizendo, 1Cor 11: “Somos",
+   "depois": "dizendo, 1Cor 10: “Somos",
+   "motivo": "R-jo06-36 (revisor): D5: Parma imprime «1 Corinth. 11»; a leitura é «10» (1Cor 10,17) (jo06-G-13)"
+  },
+  {
+   "bloco": "secao 9 trecho 6",
+   "antes": "e contudo quem o tomar, não viverá",
+   "depois": "e nem por isso quem o tomar viverá",
+   "motivo": "R-jo06-37 (revisor): «nec tamen qui eam sumpserit, vivet»"
+  },
+  {
+   "bloco": "secao 9 trecho 8",
+   "antes": "@trecho Agostinho\n22 A Cidade de Deus (cap. 19). Há, porém",
+   "depois": "@trecho Agostinho | 22 da Cidade de Deus (cap. 19)\nHá, porém",
+   "motivo": "R-jo06-38 (revisor): S61: a indicação vai para o cabeçalho, como no latim corrigido (jo06-G-14)"
+  },
+  {
+   "bloco": "secao 9 trecho 8",
+   "antes": "pelo qual sejam julgados mais gravemente do que, ao menos, libertados mais tarde",
+   "depois": "pelo qual sejam antes julgados mais gravemente do que libertados, ainda que mais tarde",
+   "motivo": "R-jo06-39 (revisor): «quo judicentur gravius quam vel tardius liberentur» (jo06-G-14)"
+  },
+  {
+   "bloco": "secao 9 trecho 9",
+   "antes": "de modo que os que os tomassem",
+   "depois": "de modo que os que o tomassem",
+   "motivo": "R-jo06-40 (revisor): concordância"
+  },
+  {
+   "bloco": "secao 10 trecho 3",
+   "antes": "de muitos bagos confluí",
+   "depois": "de muitos bagos conflui",
+   "motivo": "R-jo06-41 (revisor): ortografia"
+  },
+  {
+   "bloco": "secao 10 trecho 3",
+   "antes": "e naquele em quem não permanece Cristo",
+   "depois": "e em quem não permanece Cristo",
+   "motivo": "R-jo06-42 (revisor): construção"
+  },
+  {
+   "bloco": "secao 10 trecho 6",
+   "antes": "não só até o mistério, mas na realidade",
+   "depois": "não apenas quanto ao mistério, mas na realidade",
+   "motivo": "R-jo06-43 (revisor): «sacramento tenus»"
+  },
+  {
+   "bloco": "secao 10 trecho 8",
+   "antes": "mas mostra a graça do mediador",
+   "depois": "mas mostrou a graça do mediador",
+   "motivo": "R-jo06-44 (revisor): tempo, em paralelo com «significavit»"
+  },
+  {
+   "bloco": "secao 10 trecho 9",
+   "antes": "@trecho Hilário\n8 da Trindade (depois do início). Sobre a verdade",
+   "depois": "@trecho Hilário | 8 da Trindade (depois do início)\nSobre a verdade",
+   "motivo": "R-jo06-45 (revisor): S62: a indicação vai para o cabeçalho, como no latim corrigido (jo06-G-15)"
+  },
+  {
+   "bloco": "secao 11 trecho 2",
+   "antes": "como que respondendo por si mesmos, porque não deviam.",
+   "depois": "como que respondendo por si mesmos que não deviam.",
+   "motivo": "R-jo06-46 (revisor): «quia non debebant»"
+  },
+  {
+   "bloco": "secao 11 trecho 14",
+   "antes": "Rm. Logo, é o espírito",
+   "depois": "Rm 5; logo, é o espírito",
+   "motivo": "R-jo06-47 (revisor): D6: Parma imprime «Rom. 5;»; o OCR perdeu o número (jo06-G-16)"
+  },
+  {
+   "bloco": "secao 11 trecho 20",
+   "antes": "e para persuadi-los de que julguem Deus o Pai dele",
+   "depois": "e para persuadi-los a julgar que Deus é o seu Pai",
+   "motivo": "R-jo06-48 (revisor): «ut suadeat eis quod Patrem ejus existiment Deum»"
+  },
+  {
+   "bloco": "secao 11 trecho 21",
+   "antes": "pois não é nada o crer",
+   "depois": "pois o crer não é um nada",
+   "motivo": "R-jo06-49 (revisor): «non enim nihil est credere»"
+  },
+  {
+   "bloco": "secao 11 trecho 21",
+   "antes": "recebido? 2Cor 4.",
+   "depois": "recebido? 1Cor 4.",
+   "motivo": "R-jo06-50 (revisor): D5: Parma imprime «2 Corinth. 4»; a leitura é «1» (1Cor 4,7) (jo06-G-16)"
+  },
+  {
+   "bloco": "secao 11 trecho 21",
+   "antes": "de modo que nenhuma repreensão de Deus seria justa",
+   "depois": "de modo que nenhuma repreensão a Deus seria justa",
+   "motivo": "R-jo06-51 (revisor): «ita ut nulla Dei esset justa reprehensio»"
+  },
+  {
+   "bloco": "secao 11 trecho 25",
+   "antes": "Não devi dizer assim",
+   "depois": "Não devia dizer assim",
+   "motivo": "R-jo06-52 (revisor): «Non debui»"
+  },
+  {
+   "bloco": "secao 11 trecho 31",
+   "antes": "isto é: não sabiam",
+   "depois": "isto é, não sabiam",
+   "motivo": "R-jo06-53 (revisor): pontuação"
+  },
+  {
+   "bloco": "secao 11 trecho 33",
+   "antes": "foi subrogado outro",
+   "depois": "foi sub-rogado outro",
+   "motivo": "R-jo06-54 (revisor): ortografia"
+  },
+  {
+   "bloco": "secao 1 trecho 20",
+   "antes": "como diz Paulo, Rm 14:",
+   "depois": "como diz Paulo, Rm 4:",
+   "motivo": "R-jo06-55 (revisor): D5: Parma imprime «Rom. 14»; a leitura é «4» (Rm 4,17) (jo06-G-03)"
+  },
+  {
+   "bloco": "secao 9 trecho 8",
+   "antes": "@trecho Agostinho | 22 A Cidade de Deus (cap. 19)",
+   "depois": "@trecho Agostinho | 22 da Cidade de Deus (cap. 19)",
+   "motivo": "R-jo06-56 (revisor): com o número do livro, «da Cidade de Deus», como «N da Trindade» e em jo08, jo20 e jo21 (uniformização do revisor)"
+  },
+  {
+   "bloco": "secao 10 trecho 6",
+   "antes": "@trecho Agostinho | 21 A Cidade de Deus (cap. 27)",
+   "depois": "@trecho Agostinho | 21 da Cidade de Deus (cap. 27)",
+   "motivo": "R-jo06-57 (revisor): com o número do livro, «da Cidade de Deus», como «N da Trindade» e em jo08, jo20 e jo21 (uniformização do revisor)"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "secao 1 trecho 1",
@@ -10,7 +353,7 @@
   {
    "bloco": "secao 1 trecho 5",
    "latim": "Tanta autem doctrina patientes, a signis magis movebantur, quod grossioris mentis erat. «Signa enim (ut ait Paulus 1 Corinth. 14) non sunt data fidelibus, sed infidelibus.»",
-   "traducao": "Com tamanha doutrina, porém, os pacientes eram movidos mais pelos sinais, o que era de mente mais grosseira. “Os sinais, com efeito (como diz Paulo, 1Cor 14), não são dados aos fiéis, mas aos infiéis.”",
+   "traducao": "Desfrutando, porém, de tamanha doutrina, eram movidos mais pelos sinais, o que era de mente mais grosseira. “Os sinais, com efeito (como diz Paulo, 1Cor 14), não são dados aos fiéis, mas aos infiéis.”",
    "nota": "«Tanta doctrina patientes» → «Com tamanha doutrina, porém, os pacientes»: «doctrina» é ablativo (de meio); «a signis magis movebantur, quod grossioris mentis erat» → «eram movidos mais pelos sinais, o que era de mente mais grosseira»; a citação «Signa enim (ut ait Paulus 1 Corinth. 14) non sunt data fidelibus, sed infidelibus.» abre e fecha no latim, com parêntese dentro: mantive o par “ ” e o parêntese; «1 Corinth. 14» → «1Cor 14»; «fidelibus ... infidelibus» → «aos fiéis ... aos infiéis»; indicação «(hom. 40)» → «hom. 40» (o número difere dos vizinhos, hom. 41; perguntado em G)."
   },
   {
@@ -33,9 +376,9 @@
   },
   {
    "bloco": "secao 1 trecho 8",
-   "latim": "Nam si simpliciter factum esset, miraculum non tantum appareret; nunc autem prius cogit confiteri inopiam, ut certius discat miraculi magnitudinem; unde sequitur: Hoc autem dicebat tentans eum. Non quidem ignorans id quod debebat ab ipso dici; sed humano more hoc dictum est. Sicut enim quod dicitur, Qui scrutatur corda hominum, non ostendit ignorantiae scrutationem, sed certissimae cogitationis; ita cum hic dicit quod tentavit eum, nihil aliud dicit quam quoniam sciebat certissimae. Sed aliud est dicere, quoniam probatiorem eum faciebat, per talem interrogationem inducens in certissimam signi cognitionem. Propter hoc et Evangelista, ne infirmitate locutionis, minorationem aliquam suspiceris, subjungit: Ipse enim sciebat quid esset facturus.",
-   "traducao": "Pois, se se tivesse feito simplesmente, o milagre não apareceria tanto; agora, porém, primeiro obriga a confessar a carência, para que aprenda com mais certeza a grandeza do milagre; por isso se segue: Dizia isto, porém, para o pôr à prova. Não por ignorar o que devia ser dito por ele; mas isto foi dito à maneira humana. Assim como, com efeito, o que se diz, Aquele que perscruta os corações dos homens, não mostra perscrutação de ignorância, mas de pensamento certíssimo; assim, quando aqui diz que o pôs à prova, não diz outra coisa senão que sabia certíssimo. Mas é outra coisa dizer que o tornava mais provado, conduzindo-o, por tal interrogação, ao conhecimento certíssimo do sinal. Por isso também o evangelista, para que, pela fraqueza da locução, não suspeites alguma diminuição, acrescenta: Pois ele mesmo sabia o que havia de fazer.",
-   "nota": "«Qui scrutatur corda hominum» → «Aquele que perscruta os corações dos homens»; «quoniam sciebat certissimae» → «que sabia certíssimo» (o latim traz «certissimae», dativo/genitivo sem núcleo; traduzi à letra; perguntado em G); «ne infirmitate locutionis, minorationem aliquam suspiceris» → «para que, pela fraqueza da locução, não suspeites alguma diminuição» (apóstrofe a um só leitor: «tu»); «Ipse enim sciebat quid esset facturus» → «Pois ele mesmo sabia o que havia de fazer»."
+   "latim": "Nam si simpliciter factum esset, miraculum non tantum appareret; nunc autem prius cogit confiteri inopiam, ut certius discat miraculi magnitudinem; unde sequitur: Hoc autem dicebat tentans eum. Non quidem ignorans id quod debebat ab ipso dici; sed humano more hoc dictum est. Sicut enim quod dicitur, Qui scrutatur corda hominum, non ostendit ignorantiae scrutationem, sed certissimae cogitationis; ita cum hic dicit quod tentavit eum, nihil aliud dicit quam quoniam sciebat certissime. Sed aliud est dicere, quoniam probatiorem eum faciebat, per talem interrogationem inducens in certissimam signi cognitionem. Propter hoc et Evangelista, ne infirmitate locutionis, minorationem aliquam suspiceris, subjungit: Ipse enim sciebat quid esset facturus.",
+   "traducao": "Pois, se se tivesse feito simplesmente, o milagre não apareceria tanto; agora, porém, primeiro obriga a confessar a carência, para que aprenda com mais certeza a grandeza do milagre; por isso se segue: Dizia isto, porém, para o pôr à prova. Não por ignorar o que devia ser dito por ele; mas isto foi dito à maneira humana. Assim como, com efeito, o que se diz, Aquele que perscruta os corações dos homens, não mostra perscrutação de ignorância, mas de pensamento certíssimo; assim, quando aqui diz que o pôs à prova, não diz outra coisa senão que sabia com toda a certeza. Mas pode-se dizer outra coisa: que o tornava mais provado, conduzindo-o, por tal interrogação, ao conhecimento certíssimo do sinal. Por isso também o evangelista, para que, pela fraqueza da locução, não suspeites alguma diminuição, acrescenta: Pois ele mesmo sabia o que havia de fazer.",
+   "nota": "«Qui scrutatur corda hominum» → «Aquele que perscruta os corações dos homens»; «quoniam sciebat certissimae» → «que sabia certíssimo» (o latim traz «certissimae», dativo/genitivo sem núcleo; traduzi à letra; perguntado em G); «ne infirmitate locutionis, minorationem aliquam suspiceris» → «para que, pela fraqueza da locução, não suspeites alguma diminuição» (apóstrofe a um só leitor: «tu»); «Ipse enim sciebat quid esset facturus» → «Pois ele mesmo sabia o que havia de fazer». Revisor (ciclo 6): «a» → «∅», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6)."
   },
   {
    "bloco": "secao 1 trecho 11",
@@ -46,7 +389,7 @@
   {
    "bloco": "secao 1 trecho 20",
    "latim": "Discamus autem hic qui voluptati attendimus quae comedebant mirabiles viri illi et magni, et quantitatem eorum quae inferebantur, et vilitatem mensae eorum. Nondum autem apparentibus panibus jussit eos discumbere, ut discas quoniam non entia ut entia ei subsistunt, sicut Paulus ait Rom. 14: «Qui vocat ea quae non sunt, tamquam ea quae sunt.» Sequitur enim: Dicit eis Jesus: Facite homines discumbere.",
-   "traducao": "Aprendamos aqui, nós que atendemos ao prazer, o que comiam aqueles homens admiráveis e grandes, e a quantidade do que se servia, e a vileza da sua mesa. Não aparecendo ainda os pães, mandou-os recostar-se, para que aprendas que as coisas que não existem existem para ele como existentes, como diz Paulo, Rm 14: “O que chama as coisas que não são, como as que são.” Segue-se, com efeito: Diz-lhes Jesus: Fazei que os homens se recostem.",
+   "traducao": "Aprendamos aqui, nós que atendemos ao prazer, o que comiam aqueles homens admiráveis e grandes, e a quantidade do que se servia, e a vileza da sua mesa. Não aparecendo ainda os pães, mandou-os recostar-se, para que aprendas que as coisas que não existem existem para ele como existentes, como diz Paulo, Rm 4: “O que chama as coisas que não são, como as que são.” Segue-se, com efeito: Diz-lhes Jesus: Fazei que os homens se recostem.",
    "nota": "«Discamus» (exortativo) → «Aprendamos»; «qui voluptati attendimus» → «nós que atendemos ao prazer»; «ut discas quoniam non entia ut entia ei subsistunt» → «para que aprendas que as coisas que não existem existem para ele como existentes» (apóstrofe a um só leitor: «tu»); a citação «Qui vocat ea quae non sunt, tamquam ea quae sunt.» abre e fecha no latim: mantive o par “ ”; «Rom. 14» → «Rm 14» (mantive o número do latim; não conferi a referência bíblica; perguntado em G)."
   },
   {
@@ -63,9 +406,9 @@
   },
   {
    "bloco": "secao 1 trecho 24",
-   "latim": "3 de Trinitate. Quinque igitur panes offeruntur turbae, et franguntur: subrepunt in frangentium manus quaedam fragmentorum procreationes, non imminuitur unde praefringitur; et tamen praefringentis manum fragmenta occupant: non sensus, non visus profectum tam conspicabilis operationis assequitur; est quod non erat, Videtur quod non intelligitur: solum superest ut Deus omnia posse credatur.",
-   "traducao": "3 da Trindade. Cinco pães, pois, são oferecidos à multidão, e são partidos: insinuam-se nas mãos dos que partem certas produções de pedaços, não diminui aquilo de que se parte; e contudo os pedaços ocupam a mão de quem parte: nem o sentido nem a vista alcançam o proveito de tão visível operação; é o que não era, vê-se o que não se entende: só resta que se creia que Deus pode todas as coisas.",
-   "nota": "A indicação «3 de Trinitate.» vem dentro do texto, sem cabeçalho: traduzi-a no lugar («3 da Trindade.»); pode ser corte errado de bloco; perguntado em G; «subrepunt in frangentium manus quaedam fragmentorum procreationes» → «insinuam-se nas mãos dos que partem certas produções de pedaços»; «est quod non erat, Videtur quod non intelligitur» → «é o que não era, vê-se o que não se entende»."
+   "latim": "@trecho Hilarius | 3 de Trinitate.",
+   "traducao": "@trecho Hilário | 3 da Trindade",
+   "nota": "A indicação «3 de Trinitate.» vem dentro do texto, sem cabeçalho: traduzi-a no lugar («3 da Trindade.»); pode ser corte errado de bloco; perguntado em G; «subrepunt in frangentium manus quaedam fragmentorum procreationes» → «insinuam-se nas mãos dos que partem certas produções de pedaços»; «est quod non erat, Videtur quod non intelligitur» → «é o que não era, vê-se o que não se entende». Revisor (ciclo 6): Parma imprime a indicação na linha do nome do autor, em versalete; ela foi para o cabeçalho do trecho (S59), no latim e na tradução."
   },
   {
    "bloco": "secao 1 trecho 29",
@@ -159,14 +502,14 @@
   },
   {
    "bloco": "secao 3 evangelho",
-   "latim": "Et eum invenissent eum trans mare, dixerunt ei: Rabbi, quando huc venisti? Respondit cis Jesus, et dixi: Amen amen dico vobis: quaeritis me, non quia vidistis signa, sed quia manducastis ex panibus, et saturati estis.",
+   "latim": "Et cum invenissent eum trans mare, dixerunt ei: Rabbi, quando huc venisti? Respondit cis Jesus, et dixit: Amen amen dico vobis: quaeritis me, non quia vidistis signa, sed quia manducastis ex panibus, et saturati estis.",
    "traducao": "E, tendo-o achado do outro lado do mar, disseram-lhe: Rabi, quando vieste aqui? Respondeu-lhes Jesus, e disse: Em verdade, em verdade vos digo: procurais-me, não porque vistes sinais, mas porque comestes dos pães, e ficastes saciados.",
-   "nota": "O latim traz «Et eum invenissent eum», «Respondit cis Jesus, et dixi» e «Amen amen dico vobis» no mesmo bloco: são formas suspeitas («eum» por «cum», «cis» por «eis», «dixi» por «dixit»); li «cum invenissent», «eis», «dixit» (sem corrigir o latim); «Rabbi» → «Rabi» (precedente de jo01); «Amen amen dico vobis» → «Em verdade, em verdade vos digo»; «quia manducastis ex panibus» → «porque comestes dos pães»; perguntado em G."
+   "nota": "O latim traz «Et eum invenissent eum», «Respondit cis Jesus, et dixi» e «Amen amen dico vobis» no mesmo bloco: são formas suspeitas («eum» por «cum», «cis» por «eis», «dixi» por «dixit»); li «cum invenissent», «eis», «dixit» (sem corrigir o latim); «Rabbi» → «Rabi» (precedente de jo01); «Amen amen dico vobis» → «Em verdade, em verdade vos digo»; «quia manducastis ex panibus» → «porque comestes dos pães»; perguntado em G. Revisor (ciclo 6): «e» → «c»; «∅» → «t», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6)."
   },
   {
    "bloco": "secao 3 trecho 3",
    "latim": "Dignum autem est et hinc conspicere facilem eorum mentem: qui enim dicebant, Hic est Propheta; qui studebant rapere et facere eum regem, invenientes eum, nihil tale consiliantur.",
-   "traducao": "É digno, porém, também daqui considerar a sua mente fácil: os que diziam, com efeito: Este é o Profeta; os que procuravam arrebatá-lo e fazê-lo rei, achando-o, nada tal deliberam.",
+   "traducao": "É digno, porém, também daqui considerar a sua mente leviana: os que diziam, com efeito: Este é o Profeta; os que procuravam arrebatá-lo e fazê-lo rei, achando-o, nada tal deliberam.",
    "nota": "«facilem eorum mentem» → «a sua mente fácil» (leviana, volúvel; alternativa em G); «qui studebant rapere et facere eum regem» → «os que procuravam arrebatá-lo e fazê-lo rei»; «nihil tale consiliantur» → «nada tal deliberam»."
   },
   {
@@ -183,14 +526,14 @@
   },
   {
    "bloco": "secao 3 trecho 14",
-   "latim": "8 de Trinitate. Signaculorum autem natura est ut omnem impressae in se speciei explicent formam, et nihil minus ex eo in se habeant unde signantur; et dum totum accipiunt quod imprimitur, totum ex se praeferunt quidquid impressum est. Verbum igitur hoc ad divinae nativitatis non proficit exemplum: quia in signaculis et materies sit, et diversitas, et impressio, per quam mollioribus naturis, validiorum generum species imprimuntur. Unigenitus vero Deus et per sacramentum salutis nostrae hominis Filius, volens proprietatis nobis paternae in se signare speciem, signatum se a Deo ait, ut per hoc potestas in eo dandae ad aeternitatem escae intelligi possit",
-   "traducao": "8 da Trindade. A natureza dos selos, porém, é que expliquem toda a forma da espécie impressa neles, e nada menos tenham em si daquilo por que são selados; e, enquanto recebem tudo o que se imprime, apresentam de si tudo o que foi impresso. Esta palavra, portanto, não vale como exemplo do nascimento divino: porque nos selos há matéria, e diversidade, e impressão, pela qual em naturezas mais moles se imprimem as espécies de gêneros mais firmes. O Deus Unigênito, porém, e, pelo mistério da nossa salvação, Filho do homem, querendo selar em si, para nós, a espécie da propriedade paterna, diz que foi selado por Deus, para que por isso se pudesse entender nele o poder de dar o alimento para a eternidade",
-   "nota": "A indicação «8 de Trinitate.» vem dentro do texto, sem cabeçalho: traduzi-a no lugar («8 da Trindade.»); pode ser corte errado de bloco; perguntado em G; «Signaculorum» → «dos selos»; «ut omnem impressae in se speciei explicent formam» → «que expliquem toda a forma da espécie impressa neles»."
+   "latim": "@trecho Hilarius | 8 de Trinitate.",
+   "traducao": "@trecho Hilário | 8 da Trindade",
+   "nota": "A indicação «8 de Trinitate.» vem dentro do texto, sem cabeçalho: traduzi-a no lugar («8 da Trindade.»); pode ser corte errado de bloco; perguntado em G; «Signaculorum» → «dos selos»; «ut omnem impressae in se speciei explicent formam» → «que expliquem toda a forma da espécie impressa neles». Revisor (ciclo 6): Parma imprime a indicação na linha do nome do autor, em versalete; ela foi para o cabeçalho do trecho (S60), no latim e na tradução."
   },
   {
    "bloco": "secao 3 trecho 15",
    "latim": "Vel signavit, idest in hoc misit hanc nobis afferentem escam; vel signavit, idest revelavit per suum testimonium.",
-   "traducao": "Ou então, selou, isto é, nisto enviou-nos esta que traz o alimento; ou selou, isto é, revelou pelo seu testemunho.",
+   "traducao": "Ou então, selou, isto é, nisto o enviou, trazendo-nos este alimento; ou selou, isto é, revelou pelo seu testemunho.",
    "nota": "«Vel» no começo do bloco → «Ou então,» (fórmula fixa); «misit hanc nobis afferentem escam» → «enviou-nos esta que traz o alimento» (o latim traz «hanc», feminino, junto de «escam»; traduzi à letra, sem completar; perguntado em G); «revelavit per suum testimonium» → «revelou pelo seu testemunho»; indicação «(hom. 43)» → «hom. 43»."
   },
   {
@@ -208,7 +551,7 @@
   {
    "bloco": "secao 4 trecho 5",
    "latim": "Non autem dicit, Ut credatis ei, sed ut credatis in eum: non enim continuo qui credit ei, credit in eum: nam et daemones credebant ei, et non credebant in eum; et nos credimus Paulo, sed non in Paulum. Credere ergo in eum, est credendo amare, credendo diligere, credendo in eum ire, et ejus membris incorporari. Ipsa est fides quam de nobis exigit Deus, quae per dilectionem operatur. Discernitur tamen ab operibus fides, sicut dicit Apostolus Rom. 3: «Justificari hominem per fidem sine operibus legis.» Et sunt opera quae videntur bona sine fide Christi, et non sunt bona, quia non referuntur ad eum finem ex quo sunt bona: «finis enim legis Christus ad justitiam omni credenti;» Rom. 10: et ideo noluit discernere ab opere fidem sed ipsam fidem dixit esse opus Dei: ipsa est enim fides quae per dilectionem operatur. Nec dixit, Hoc est opus vestrum; sed hoc est opus Dei, ut credatis in eum, ut «qui gloriatur, in Domino glorietur:» 2 Corinth. 10. Credere ergo in eum, est manducare cibum qui permanet in vitam aeternam. Ut quid paras dentem et ventrem? Crede et manducasti. Quia ergo invitabat eos ad fidem, illi adhuc quaerebant signa quibus crederent: Judaei enim signa quaerunt; et hoc est quod sequitur: Dixerunt ergo ei: Quod ergo tu facis signum, ut videamus et credamus tibi? Quid operaris?",
-   "traducao": "Não diz, porém, Que creiais nele, mas que creiais nele como em quem se crê: pois nem logo quem crê a ele crê nele: com efeito, também os demônios criam a ele, e não criam nele; e nós cremos a Paulo, mas não em Paulo. Crer, pois, nele é, crendo, amar, crendo, estimar, crendo, ir a ele, e incorporar-se aos seus membros. Esta é a fé que Deus exige de nós, a que opera pela caridade. Distingue-se, contudo, a fé das obras, como diz o Apóstolo, Rm 3: “Que o homem é justificado pela fé, sem as obras da lei.” E há obras que parecem boas sem a fé de Cristo, e não são boas, porque não se referem àquele fim de que são boas: “o fim da lei, com efeito, é Cristo, para a justiça de todo o que crê;” Rm 10: e por isso não quis distinguir a fé da obra, mas disse que a própria fé é a obra de Deus: esta é, com efeito, a fé que opera pela caridade. Nem disse: Esta é a vossa obra; mas esta é a obra de Deus, que creiais nele, para que “quem se gloria, glorie-se no Senhor:” 2Cor 10. Crer, pois, nele é comer o alimento que permanece para a vida eterna. Para que preparas o dente e o ventre? Crê, e comeste. Como, pois, os convidava à fé, eles ainda buscavam sinais pelos quais cressem: os judeus, com efeito, buscam sinais; e é isto o que se segue: Disseram-lhe, pois: Que sinal, pois, fazes tu, para que vejamos e creiamos em ti? Que operas?",
+   "traducao": "Não diz, porém: Que lhe creiais, mas: Que creiais nele: pois nem logo quem lhe crê crê nele: com efeito, também os demônios lhe criam, e não criam nele; e nós cremos a Paulo, mas não em Paulo. Crer, pois, nele é, crendo, amar, crendo, querer bem, crendo, ir a ele, e incorporar-se aos seus membros. Esta é a fé que Deus exige de nós, a que opera pela caridade. Distingue-se, contudo, a fé das obras, como diz o Apóstolo, Rm 3: “Que o homem é justificado pela fé, sem as obras da lei.” E há obras que parecem boas sem a fé de Cristo, e não são boas, porque não se referem àquele fim de que são boas: “o fim da lei, com efeito, é Cristo, para a justiça de todo o que crê;” Rm 10: e por isso não quis distinguir a fé da obra, mas disse que a própria fé é a obra de Deus: esta é, com efeito, a fé que opera pela caridade. Nem disse: Esta é a vossa obra; mas esta é a obra de Deus, que creiais nele, para que “quem se gloria, glorie-se no Senhor:” 2Cor 10. Crer, pois, nele é comer o alimento que permanece para a vida eterna. Para que preparas o dente e o ventre? Crê, e comeste. Como, pois, os convidava à fé, eles ainda buscavam sinais pelos quais cressem: os judeus, com efeito, buscam sinais; e é isto o que se segue: Disseram-lhe, pois: Que sinal, pois, fazes tu, para que vejamos e creiamos em ti? Que operas?",
    "nota": "«credere ei» (dativo) → «crer a ele» e «credere in eum» (acusativo com «in») → «crer nele»; a distinção é o ponto do texto: «Non autem dicit, Ut credatis ei, sed ut credatis in eum» → «Não diz, porém, Que creiais nele, mas que creiais nele como em quem se crê»: o português não distingue as duas formas, e acrescentei «como em quem se crê» (ver G); três citações com par de aspas no latim: Rm 3 «Justificari ... legis.», Rm 10 «finis enim legis ... credenti;» e 2Cor 10 «qui gloriatur ... glorietur:», mantidos em “ ”; «Ut quid paras dentem et ventrem?» → «Para que preparas o dente e o ventre?» (apóstrofe, «tu»); «Judaei enim signa quaerunt» → «os judeus, com efeito, buscam sinais»; indicação «(tract. 25 in Joan.)» → «tratado 25 sobre João»."
   },
   {
@@ -298,20 +641,20 @@
   {
    "bloco": "secao 5 trecho 15",
    "latim": "et ideo non ejicitur foras, qui cum superbus esset, projectus est foras ad me enim venire non potest nisi humilis: non mittitur foras nisi superbia; qui servat humilitatem, non labitur a veritate.",
-   "traducao": "e por isso não é lançado fora aquele que, sendo soberbo, foi lançado fora, pois a mim não pode vir senão o humilde: não é lançado fora senão a soberba; quem guarda a humildade, não cai da verdade.",
+   "traducao": "e por isso não é lançado fora, porque, sendo soberbo, foi lançado fora; a mim, com efeito, não pode vir senão o humilde: não é lançado fora senão a soberba; quem guarda a humildade, não cai da verdade.",
    "nota": "«qui cum superbus esset, projectus est foras ad me enim venire non potest nisi humilis» → «aquele que, sendo soberbo, foi lançado fora, pois a mim não pode vir senão o humilde»: o latim não traz ponto entre «foras» e «ad me»; resolvi com vírgula e «pois» e perguntei em G; «non mittitur foras nisi superbia» → «não é lançado fora senão a soberba»."
   },
   {
    "bloco": "secao 5 trecho 15",
    "latim": "Ipse illi datus est qui servat humilitatem. «Non est voluntas in conspectu Patris ut pereat unus de pusillis:» Matth. 18. De tumentibus potest perire, de pusillis nihil perit:",
-   "traducao": "Foi dado a ele aquele que guarda a humildade. “Não está a vontade na presença do Pai em que pereça um dos pequeninos:” Mt 18. Dos que se incham pode perecer, dos pequeninos nada perece:",
+   "traducao": "Foi dado a ele aquele que guarda a humildade. “Não é vontade diante do Pai que pereça um dos pequeninos:” Mt 18. Dos que se incham pode perecer, dos pequeninos nada perece:",
    "nota": "«Ipse illi datus est qui servat humilitatem» → «Foi dado a ele aquele que guarda a humildade»; a citação «Non est voluntas in conspectu Patris ut pereat unus de pusillis:» abre e fecha no latim: par “ ”; «Matth. 18» → «Mt 18»; «De tumentibus potest perire, de pusillis nihil perit» → «Dos que se incham pode perecer, dos pequeninos nada perece»."
   },
   {
    "bloco": "secao 5 trecho 15",
-   "latim": "quia nisi fueritis sicut ««pullus iste, non intrabitis in regnum caelorum:",
-   "traducao": "porque “ “se não fordes como este pequenino, não entrareis no reino dos céus:",
-   "nota": "«« «pullus» → «pusillus» (D5, l346:1628:1333): «pullus iste» (este pintinho) não combina com Mt 18,3-4 («sicut parvulus iste»); lido «pusillus iste» → «este pequenino» (o mesmo termo de «pusillis» do trecho anterior); a segunda « solta, antes de «pullus», é erro de impressão: espelhei no português as três aberturas e dois fechamentos do latim (“ “) e perguntei em G; «ibid.» fica «ibid.»."
+   "latim": "quia nisi fueritis sicut «pullus iste, non intrabitis in regnum caelorum:",
+   "traducao": "porque “se não fordes como este pequenino, não entrareis no reino dos céus:",
+   "nota": "«« «pullus» → «pusillus» (D5, l346:1628:1333): «pullus iste» (este pintinho) não combina com Mt 18,3-4 («sicut parvulus iste»); lido «pusillus iste» → «este pequenino» (o mesmo termo de «pusillis» do trecho anterior); a segunda « solta, antes de «pullus», é erro de impressão: espelhei no português as três aberturas e dois fechamentos do latim (“ “) e perguntei em G; «ibid.» fica «ibid.». Revisor (ciclo 6): ««» → «∅», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6)."
   },
   {
    "bloco": "secao 5 trecho 16",
@@ -376,7 +719,7 @@
   {
    "bloco": "secao 6 trecho 14",
    "latim": "Itaque gratia quae occulte et humanis cordibus divina largitate tribuitur, a nullo corde duro respuitur: ideo quippe tribuitur, ut cordis duritia primitus auferatur. Cur ergo non omnes docet ut veniant ad Christum, nisi quia eos quos docet, misericordia docet; quos autem non docet, judicio non docet? Si autem dixerimus, quod volunt discere, quos non docet; respondebitur nobis, Et ubi est quod ei dicitur Psal. 84: «Deus, tu convertens vivificabis nos?» Aut si non faciat volentes ex nolentibus Deus, ut quid orat Ecclesia secundum praeceptum Domini pro persecutoribus suis? Non enim quisquam dicere potest, Credidi, ut sic vocarer: praevenit quippe eum misericordia Dei, quia sic est vocatus ut crederet.",
-   "traducao": "Assim, a graça que ocultamente e nos corações humanos é concedida por divina liberalidade, de nenhum coração duro é rejeitada: por isso, com efeito, é concedida, para que primeiro se tire a dureza do coração. Por que, pois, não ensina a todos para que venham a Cristo, senão porque aos que ensina, ensina por misericórdia; aos que, porém, não ensina, não ensina por juízo? Se, porém, dissermos: porque querem aprender aqueles a quem não ensina; responder-se-nos-á: E onde está o que lhe é dito no Sl 84: “Deus, tu, voltando-te, nos vivificarás?” Ou, se Deus não faz querentes os que não querem, para que reza a Igreja, segundo o preceito do Senhor, pelos seus perseguidores? Ninguém, com efeito, pode dizer: Cri, para ser assim chamado: preveniu-o, com efeito, a misericórdia de Deus, porque foi chamado de modo que cresse.",
+   "traducao": "Assim, a graça que ocultamente e nos corações humanos é concedida por divina liberalidade, de nenhum coração duro é rejeitada: por isso, com efeito, é concedida, para que primeiro se tire a dureza do coração. Por que, pois, não ensina a todos para que venham a Cristo, senão porque aos que ensina, ensina por misericórdia; aos que, porém, não ensina, não ensina por juízo? Se, porém, dissermos: porque querem aprender aqueles a quem não ensina; responder-se-nos-á: E onde está o que lhe é dito no Sl 84: “Deus, tu, voltando-te, nos vivificarás?” Ou, se Deus não faz querentes os que não querem, para que ora a Igreja, segundo o preceito do Senhor, pelos seus perseguidores? Ninguém, com efeito, pode dizer: Cri, para ser assim chamado: preveniu-o, com efeito, a misericórdia de Deus, porque foi chamado de modo que cresse.",
    "nota": "«a nullo corde duro respuitur» → «de nenhum coração duro é rejeitada»; «quos docet, misericordia docet; quos autem non docet, judicio non docet» → «aos que ensina, ensina por misericórdia; aos que, porém, não ensina, não ensina por juízo»; a citação «Deus, tu convertens vivificabis nos?» abre e fecha no latim: par “ ”; «Psal. 84» → «Sl 84»; «Si autem dixerimus, quod volunt discere, quos non docet» → «Se, porém, dissermos: porque querem aprender aqueles a quem não ensina» (a oração depois de «quod» traz a objeção; tradução literal); «Credidi, ut sic vocarer» → «Cri, para ser assim chamado»."
   },
   {
@@ -405,14 +748,14 @@
   },
   {
    "bloco": "secao 7 trecho 11",
-   "latim": "Est autem mea vita vivificandus: unde sequitur: Si quis manducaverit ex hoc pane, vivet, non tantum in praesenti per fidem et justitiam, sed in» aeternum.",
-   "traducao": "Deve, porém, ser vivificado pela minha vida: por isso se segue: Se alguém comer deste pão, viverá, não só no presente pela fé e pela justiça, mas para” sempre.",
-   "nota": "«Est autem mea vita vivificandus» → «Deve, porém, ser vivificado pela minha vida» (gerundivo com «est»: obrigação); «non tantum in praesenti per fidem et justitiam» → «não só no presente pela fé e pela justiça»; o latim traz «in»» com » solto, sem « de abertura; mantive o ” solto («para” sempre») e perguntei em G."
+   "latim": "Est autem mea vita vivificandus: unde sequitur: Si quis manducaverit ex hoc pane, vivet, non tantum in praesenti per fidem et justitiam, sed in aeternum.",
+   "traducao": "Deve, porém, ser vivificado pela minha vida: por isso se segue: Se alguém comer deste pão, viverá, não só no presente pela fé e pela justiça, mas para sempre.",
+   "nota": "«Est autem mea vita vivificandus» → «Deve, porém, ser vivificado pela minha vida» (gerundivo com «est»: obrigação); «non tantum in praesenti per fidem et justitiam» → «não só no presente pela fé e pela justiça»; o latim traz «in»» com » solto, sem « de abertura; mantive o ” solto («para” sempre») e perguntei em G. Revisor (ciclo 6): «»» → «∅», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6)."
   },
   {
    "bloco": "secao 8 trecho 4",
    "latim": "Quando autem caperet caro quod dixit panem carnem? Norunt autem fideles corpus Christi, si corpus Christi esse non negligant: fiant corpus Christi, si volunt vivere de spiritu Christi: de spiritu enim Christi non vivit nisi corpus Christi. Numquid enim corpus meum vivit de spiritu tuo? Hunc panem exponit Apostolus dicens. 1 Corinth. 11: «Unum corpus multi sumus.» O sacramentum pietatis, o signum unitatis, o vinculum caritatis! Qui vult vivere, accedat, credat, incorporetur ut vivificetur.",
-   "traducao": "Quando, porém, a carne poderia compreender que ele disse que o pão é carne? Conhecem, porém, os fiéis o corpo de Cristo, se não negligenciam ser corpo de Cristo: tornem-se corpo de Cristo, se querem viver do espírito de Cristo: do espírito de Cristo, com efeito, não vive senão o corpo de Cristo. Acaso, com efeito, o meu corpo vive do teu espírito? Este pão expõe o Apóstolo, dizendo, 1Cor 11: “Somos muitos um só corpo.” Ó mistério de piedade, ó sinal de unidade, ó vínculo de caridade! Quem quer viver, aproxime-se, creia, incorpore-se para ser vivificado.",
+   "traducao": "Quando, porém, a carne poderia compreender que ele disse que o pão é carne? Conhecem, porém, os fiéis o corpo de Cristo, se não negligenciam ser corpo de Cristo: tornem-se corpo de Cristo, se querem viver do espírito de Cristo: do espírito de Cristo, com efeito, não vive senão o corpo de Cristo. Acaso, com efeito, o meu corpo vive do teu espírito? Este pão expõe o Apóstolo, dizendo, 1Cor 10: “Somos muitos um só corpo.” Ó mistério de piedade, ó sinal de unidade, ó vínculo de caridade! Quem quer viver, aproxime-se, creia, incorpore-se para ser vivificado.",
    "nota": "«Quando autem caperet caro quod dixit panem carnem?» → «Quando, porém, a carne poderia compreender que ele disse que o pão é carne?» («caperet» → «poderia compreender», imperfeito do subjuntivo potencial); «Numquid enim corpus meum vivit de spiritu tuo?» → «Acaso, com efeito, o meu corpo vive do teu espírito?»; «1 Corinth. 11» → «1Cor 11» (o latim traz «11» para uma citação de 1Cor 10,17: ver G); a citação «Unum corpus multi sumus.» abre e fecha no latim: par “ ”; o latim traz «dicens. 1 Corinth. 11:» com ponto depois de «dicens»: resolvi com vírgula; «O sacramentum pietatis, o signum unitatis, o vinculum caritatis!» → «Ó mistério de piedade, ó sinal de unidade, ó vínculo de caridade!»; «Qui vult vivere, accedat, credat, incorporetur ut vivificetur» → «Quem quer viver, aproxime-se, creia, incorpore-se para ser vivificado»."
   },
   {
@@ -423,14 +766,14 @@
   },
   {
    "bloco": "secao 9 trecho 8",
-   "latim": "22 De civit. Dei (cap. 19). Sunt autem quidam liberationem ab aeterno supplicio hominibus promittentes Christi baptismate ablutis qui participes sunt corporis ejus, quomodolibet vixerint, propter illud quod dicitur hic. (Eodem lib. cap. 28). Sed contradicit eis Apostolus dicens Galat. 5: «Manifesta sunt opera carnis, quae sunt fornicatio, immunditia, impudicitia, luxuria, idolorum servitus, veneficia, inimicitiae, contentiones, aemulationes, irae, rixae, dissensiones, sectae, invidiae, homicidia, ebrietates, comessationes, et his similia: quae praedico, sicut praedixi, quoniam qui talia agunt, regnum Dei non possidebunt.»",
-   "traducao": "22 A Cidade de Deus (cap. 19). Há, porém, alguns que prometem aos homens a libertação do suplício eterno, aos lavados pelo batismo de Cristo que são partícipes do seu corpo, como quer que tenham vivido, por causa do que aqui se diz. (No mesmo livro, cap. 28). Mas contradiz-lhes o Apóstolo, dizendo, Gl 5: “São manifestas as obras da carne, que são fornicação, imundície, impudicícia, luxúria, culto de ídolos, feitiçarias, inimizades, contendas, emulações, iras, rixas, dissensões, seitas, invejas, homicídios, embriaguezes, glutonarias, e coisas semelhantes: das quais vos previno, como já previni, que os que tais coisas praticam não possuirão o reino de Deus.”",
-   "nota": "«De civit. Dei» não tem entrada na tabela: traduzi «A Cidade de Deus» (perguntado em G); a indicação vem dentro do texto, sem cabeçalho, e «(Eodem lib. cap. 28)» também → «(No mesmo livro, cap. 28)»; a citação de Gl 5 «Manifesta sunt opera carnis ... non possidebunt.» abre e fecha no latim: par “ ”; «quomodolibet vixerint» → «como quer que tenham vivido»; «quoniam qui talia agunt» (completivo, dentro da citação) → «que os que tais coisas praticam»; «idolorum servitus» → «culto de ídolos»."
+   "latim": "@trecho Augustinus | 22 De civit. Dei (cap. 19).",
+   "traducao": "@trecho Agostinho | 22 da Cidade de Deus (cap. 19)",
+   "nota": "«De civit. Dei» não tem entrada na tabela: traduzi «A Cidade de Deus» (perguntado em G); a indicação vem dentro do texto, sem cabeçalho, e «(Eodem lib. cap. 28)» também → «(No mesmo livro, cap. 28)»; a citação de Gl 5 «Manifesta sunt opera carnis ... non possidebunt.» abre e fecha no latim: par “ ”; «quomodolibet vixerint» → «como quer que tenham vivido»; «quoniam qui talia agunt» (completivo, dentro da citação) → «que os que tais coisas praticam»; «idolorum servitus» → «culto de ídolos». Revisor (ciclo 6): Parma imprime a indicação na linha do nome do autor, em versalete; ela foi para o cabeçalho do trecho (S61), no latim e na tradução."
   },
   {
    "bloco": "secao 9 trecho 8",
    "latim": "Quamobrem quomodo sit accipiendum quod hic dicitur, merito quaeritur. Qui enim in ejus est corporis unitate, idest in Christianorum compage membrorum, cujus corporis sacramentum fideles communicantes de altari sumere consueverunt, ipse vere dicendus est manducare corpus et bibere sanguinem Christi; ac per hoc haeretici et schismatici ab unitate corporis separati, possunt idem percipere sacramentum, sed non sibi utile, immo vero etiam noxium, quo judicentur gravius quam vel tardius liberentur. Nec illi etiam in perditis et damnabilibus moribus debent esse securi, qui per vitae iniquitatem, ipsam vitae justitiam, quae est Christus, deserunt, sive fornicando, sive aliquid hujusmodi faciendo: non enim isti dicendi sunt manducare corpus Christi, quoniam nec in membris computandi sunt Christi. Ut enim alia taceam, non possunt simul esse membra Christi et membra meretricis.",
-   "traducao": "Por isso, pergunta-se com razão como se deve entender o que aqui se diz. Quem, com efeito, está na unidade do corpo dele, isto é, na união dos membros dos cristãos, cujo mistério do corpo os fiéis comungando costumam tomar do altar, esse deve dizer-se verdadeiramente comer o corpo e beber o sangue de Cristo; e por isso os hereges e cismáticos, separados da unidade do corpo, podem receber o mesmo mistério, mas não útil para si, antes até nocivo, pelo qual sejam julgados mais gravemente do que, ao menos, libertados mais tarde. Nem devem estar seguros nos costumes perdidos e condenáveis aqueles que, pela iniquidade da vida, abandonam a própria justiça da vida, que é Cristo, ou fornicando, ou fazendo algo semelhante: estes, com efeito, não devem ser ditos comer o corpo de Cristo, porque nem entre os membros de Cristo se devem contar. Pois, para calar outras coisas, não podem ser ao mesmo tempo membros de Cristo e membros de meretriz.",
+   "traducao": "Por isso, pergunta-se com razão como se deve entender o que aqui se diz. Quem, com efeito, está na unidade do corpo dele, isto é, na união dos membros dos cristãos, cujo mistério do corpo os fiéis comungando costumam tomar do altar, esse deve dizer-se verdadeiramente comer o corpo e beber o sangue de Cristo; e por isso os hereges e cismáticos, separados da unidade do corpo, podem receber o mesmo mistério, mas não útil para si, antes até nocivo, pelo qual sejam antes julgados mais gravemente do que libertados, ainda que mais tarde. Nem devem estar seguros nos costumes perdidos e condenáveis aqueles que, pela iniquidade da vida, abandonam a própria justiça da vida, que é Cristo, ou fornicando, ou fazendo algo semelhante: estes, com efeito, não devem ser ditos comer o corpo de Cristo, porque nem entre os membros de Cristo se devem contar. Pois, para calar outras coisas, não podem ser ao mesmo tempo membros de Cristo e membros de meretriz.",
    "nota": "«Qui enim in ejus est corporis unitate, idest in Christianorum compage membrorum» → «Quem, com efeito, está na unidade do corpo dele, isto é, na união dos membros dos cristãos»; «possunt idem percipere sacramentum, sed non sibi utile, immo vero etiam noxium, quo judicentur gravius quam vel tardius liberentur» → «podem receber o mesmo mistério, mas não útil para si, antes até nocivo, pelo qual sejam julgados mais gravemente do que, ao menos, libertados mais tarde» (a comparação com «vel tardius» é obscura; perguntado em G); «ut alia taceam» → «para calar outras coisas»; «sacramentum» → «mistério»."
   },
   {
@@ -448,14 +791,14 @@
   {
    "bloco": "secao 10 trecho 6",
    "latim": "Hoc est, illi qui non sacramento tenus tantum, sed revera corpus Christi manducant, et sanguinem bibunt.",
-   "traducao": "Isto é, aqueles que não só até o mistério, mas na realidade comem o corpo de Cristo e bebem o sangue.",
+   "traducao": "Isto é, aqueles que não apenas quanto ao mistério, mas na realidade comem o corpo de Cristo e bebem o sangue.",
    "nota": "«non sacramento tenus tantum, sed revera» → «não só até o mistério, mas na realidade» (a construção «sacramento tenus» → «até o mistério»); indicação «21 de civit. Dei (capit. 27)» → «21 A Cidade de Deus (cap. 27)» («capit.» → «cap.»)."
   },
   {
    "bloco": "secao 10 trecho 9",
-   "latim": "8 de Trinitate (post princ.). De veritate Igitur carnis et sanguinis Christi non relictus est ambigendi locus; nunc enim ex ipsius Domini professione, et fide nostra, vere caro est et vere sanguis est. Hoc ergo vitae nostrae causa est, quod in nobis carnalibus manentem per carnem Christum habemus, victuris nobis per eum ea conditione qua vivit ille per Patrem. Si ergo nos naturaliter secundum carnem per eum vivimus, idest naturam carnis suae adepti;",
-   "traducao": "8 da Trindade (depois do início). Sobre a verdade, pois, da carne e do sangue de Cristo não se deixou lugar para duvidar; agora, com efeito, pela profissão do próprio Senhor, e pela nossa fé, é verdadeiramente carne e verdadeiramente sangue. Isto é, pois, a causa da nossa vida, que temos Cristo, pela carne, permanecendo em nós carnais, havendo nós de viver por ele na condição em que ele vive pelo Pai. Se, pois, nós vivemos por ele naturalmente segundo a carne, isto é, tendo adquirido a natureza da sua carne;",
-   "nota": "A indicação «8 de Trinitate (post princ.)» vem dentro do texto, sem cabeçalho: traduzi «8 da Trindade (depois do início)»; pode ser corte errado de bloco; «victuris nobis per eum ea conditione qua vivit ille per Patrem» → «havendo nós de viver por ele na condição em que ele vive pelo Pai» (particípio futuro em ablativo absoluto)."
+   "latim": "@trecho Hilarius | 8 de Trinitate (post princ.).",
+   "traducao": "@trecho Hilário | 8 da Trindade (depois do início)",
+   "nota": "A indicação «8 de Trinitate (post princ.)» vem dentro do texto, sem cabeçalho: traduzi «8 da Trindade (depois do início)»; pode ser corte errado de bloco; «victuris nobis per eum ea conditione qua vivit ille per Patrem» → «havendo nós de viver por ele na condição em que ele vive pelo Pai» (particípio futuro em ablativo absoluto). Revisor (ciclo 6): Parma imprime a indicação na linha do nome do autor, em versalete; ela foi para o cabeçalho do trecho (S62), no latim e na tradução."
   },
   {
    "bloco": "secao 10 trecho 10",
@@ -489,9 +832,9 @@
   },
   {
    "bloco": "secao 11 trecho 14",
-   "latim": "Si ergo intellexisti spiritualiter, spiritus et vita tibi sunt; si intellexisti carnaliter, etiam sic spiritus et vita sunt, sed tibi non sunt. Diximus enim hic Dominum commendasse in manducatione carnis suae et potatione sanguinis sui, ut in illo maneamus, et ipse in nobis. Hoc autem quid facit nisi caritas? «Caritas autem Dei diffusa est in cordibus nostris per Spiritum sanctum qui datus est nobis:» Rom. ergo spiritus est qui vivificat.",
-   "traducao": "Se, pois, entendeste espiritualmente, são para ti espírito e vida; se entendeste carnalmente, também assim são espírito e vida, mas não são para ti. Dissemos, com efeito, aqui que o Senhor recomendou, no comer a sua carne e beber o seu sangue, que permaneçamos nele, e ele em nós. Isto, porém, que faz senão a caridade? “A caridade de Deus, porém, foi derramada em nossos corações pelo Espírito Santo que nos foi dado:” Rm. Logo, é o espírito que vivifica.",
-   "nota": "«Si ergo intellexisti spiritualiter, spiritus et vita tibi sunt; si intellexisti carnaliter, etiam sic spiritus et vita sunt, sed tibi non sunt» → «Se, pois, entendeste espiritualmente, são para ti espírito e vida; se entendeste carnalmente, também assim são espírito e vida, mas não são para ti»; a citação «Caritas autem Dei diffusa est ... qui datus est nobis:» abre e fecha no latim: par “ ”; «Rom.» sem número (Rm 5,5): traduzi «Rm.» e perguntei em G; «Hoc autem quid facit nisi caritas?» → «Isto, porém, que faz senão a caridade?»."
+   "latim": "Si ergo intellexisti spiritualiter, spiritus et vita tibi sunt; si intellexisti carnaliter, etiam sic spiritus et vita sunt, sed tibi non sunt. Diximus enim hic Dominum commendasse in manducatione carnis suae et potatione sanguinis sui, ut in illo maneamus, et ipse in nobis. Hoc autem quid facit nisi caritas? «Caritas autem Dei diffusa est in cordibus nostris per Spiritum sanctum qui datus est nobis:» Rom. 5; ergo spiritus est qui vivificat.",
+   "traducao": "Se, pois, entendeste espiritualmente, são para ti espírito e vida; se entendeste carnalmente, também assim são espírito e vida, mas não são para ti. Dissemos, com efeito, aqui que o Senhor recomendou, no comer a sua carne e beber o seu sangue, que permaneçamos nele, e ele em nós. Isto, porém, que faz senão a caridade? “A caridade de Deus, porém, foi derramada em nossos corações pelo Espírito Santo que nos foi dado:” Rm 5; logo, é o espírito que vivifica.",
+   "nota": "«Si ergo intellexisti spiritualiter, spiritus et vita tibi sunt; si intellexisti carnaliter, etiam sic spiritus et vita sunt, sed tibi non sunt» → «Se, pois, entendeste espiritualmente, são para ti espírito e vida; se entendeste carnalmente, também assim são espírito e vida, mas não são para ti»; a citação «Caritas autem Dei diffusa est ... qui datus est nobis:» abre e fecha no latim: par “ ”; «Rom.» sem número (Rm 5,5): traduzi «Rm.» e perguntei em G; «Hoc autem quid facit nisi caritas?» → «Isto, porém, que faz senão a caridade?». Revisor (ciclo 6): «∅» → «5;», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6)."
   },
   {
    "bloco": "secao 11 trecho 16",
@@ -502,7 +845,7 @@
   {
    "bloco": "secao 11 trecho 21",
    "latim": "Ergo et credere datur nobis: non enim nihil est credere. Si autem magnum quid est, gaude quia credidisti, sed noli extolli: «quid enim habes quod non accepisti? 2 Corinth. 4. Hoc autem donum",
-   "traducao": "Logo, também o crer nos é dado: pois não é nada o crer. Se, porém, é algo grande, alegra-te de que creste, mas não queiras ensoberbecer-te: “que tens, com efeito, que não tenhas recebido? 2Cor 4. Que este dom",
+   "traducao": "Logo, também o crer nos é dado: pois o crer não é um nada. Se, porém, é algo grande, alegra-te de que creste, mas não queiras ensoberbecer-te: “que tens, com efeito, que não tenhas recebido? 1Cor 4. Que este dom",
    "nota": "«non enim nihil est credere» → «pois não é nada o crer»; «gaude quia credidisti, sed noli extolli» → «alegra-te de que creste, mas não queiras ensoberbecer-te» (apóstrofe: «tu»); o latim traz «quid enim habes quod non accepisti? 2 Corinth. 4.» com « de abertura e sem » de fechamento: tradução com “ solto, sem fechar, espelhando o latim (perguntado em G)."
   },
   {
@@ -638,7 +981,7 @@
    "bloco": "secao 5 trecho 15",
    "parma": "«pullus",
    "le": "pusillus",
-   "traducao": "se não fordes como este pequenino",
+   "traducao": "porque “se não fordes como este pequenino",
    "nota": "«pullus» → «pusillus»."
   },
   {
@@ -712,10 +1055,69 @@
    "le": "coarctari",
    "traducao": "constrangidos pela vergonha",
    "nota": "«coactari:» → «coarctari»."
+  },
+  {
+   "chave": "l338:1275:3980",
+   "bloco": "secao 3 evangelho",
+   "parma": "cis",
+   "le": "eis",
+   "traducao": "Respondeu-lhes Jesus, e disse",
+   "nota": "«cis» → «eis». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
+  },
+  {
+   "chave": "l339:348:2709",
+   "bloco": "secao 1 trecho 5",
+   "parma": "patientes,",
+   "le": "potientes",
+   "traducao": "Desfrutando, porém, de tamanha doutrina, eram movidos",
+   "nota": "«patientes» → «potientes». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
+  },
+  {
+   "chave": "l340:2505:1801",
+   "bloco": "secao 1 trecho 20",
+   "parma": "14:",
+   "le": "4",
+   "traducao": "como diz Paulo, Rm 4:",
+   "nota": "«14» → «4». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
+  },
+  {
+   "chave": "l340:1763:3470",
+   "bloco": "secao 1 trecho 23",
+   "parma": "eum",
+   "le": "cum",
+   "traducao": "e por isso, quando fazia ocultamente algum milagre",
+   "nota": "«eum» → «cum». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
+  },
+  {
+   "chave": "l346:1716:652",
+   "bloco": "secao 5 trecho 15",
+   "parma": "qui",
+   "le": "quia",
+   "traducao": "e por isso não é lançado fora, porque, sendo soberbo, foi lançado fora; a mim, com efeito,",
+   "nota": "«qui» → «quia». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
+  },
+  {
+   "chave": "l349:280:3291",
+   "bloco": "secao 8 trecho 4",
+   "parma": "11:",
+   "le": "10",
+   "traducao": "dizendo, 1Cor 10: “Somos",
+   "nota": "«11» → «10». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
+  },
+  {
+   "chave": "l352:262:3154",
+   "bloco": "secao 11 trecho 21",
+   "parma": "2",
+   "le": "1",
+   "traducao": "recebido? 1Cor 4.",
+   "nota": "«2» → «1». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
   }
  ],
  "exames": {
   "secao 4 trecho 3: razao": "O latim «Hoc autem dicebant, non ut discant et faciant; sed ad cibi exhibitionem eum inducere volentes» tem 15 palavras e a tradução, 14: a diferença vem de «ad cibi exhibitionem» (3 palavras) → «a fornecer alimento» (3 palavras) e do «eum ... inducere» → «induzi-lo» (clítico em uma palavra); nada foi omitido nem acrescentado.",
-  "secao 11 trecho 28: razao": "O latim «Quasi dicat: Repellis nos a te: da nobis alterum ad quem ibimus, si te relinquimus.» tem 15 palavras e a tradução «Como se dissesse: Repeles-nos de ti: dá-nos outro a quem iremos, se te deixamos.», 14: a diferença vem de «Repellis nos» (2 palavras) → «Repeles-nos» (1 palavra com pronome ligado); nada foi omitido nem acrescentado."
+  "secao 11 trecho 28: razao": "O latim «Quasi dicat: Repellis nos a te: da nobis alterum ad quem ibimus, si te relinquimus.» tem 15 palavras e a tradução «Como se dissesse: Repeles-nos de ti: dá-nos outro a quem iremos, se te deixamos.», 14: a diferença vem de «Repellis nos» (2 palavras) → «Repeles-nos» (1 palavra com pronome ligado); nada foi omitido nem acrescentado.",
+  "secao 1 trecho 20: algarismos": "O latim traz «Rom. 14» e a tradução «Rm 4»: é o erro D5 l340:2505:1801 (Rm 4,17); a diferença é a leitura registrada, não omissão.",
+  "secao 8 trecho 4: algarismos": "O latim traz «1 Corinth. 11» e a tradução «1Cor 10»: é o erro D5 l349:280:3291 (1Cor 10,17); a diferença é a leitura registrada, não omissão.",
+  "secao 11 trecho 21: algarismos": "O latim traz «2 Corinth. 4» e a tradução «1Cor 4»: é o erro D5 l352:262:3154 (1Cor 4,7); a diferença é a leitura registrada, não omissão."
  }
 }

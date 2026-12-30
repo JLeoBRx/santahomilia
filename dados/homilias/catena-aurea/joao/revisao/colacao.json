@@ -1,6 +1,6 @@
 {
  "segmentacao": {
-  "registradas": 56,
+  "registradas": 62,
   "aplicadas": [
    "S01",
    "S02",
@@ -55,7 +55,13 @@
    "S53",
    "S54",
    "S55",
-   "S56"
+   "S56",
+   "S57",
+   "S58",
+   "S59",
+   "S60",
+   "S61",
+   "S62"
   ],
   "cobertas_pela_ferramenta": [
    "S44",
@@ -68,14 +74,14 @@
  },
  "estatisticas": {
   "so_a_base": 898,
-  "unanime": 144929,
-  "decisao": 10841,
-  "maioria": 31024,
+  "unanime": 144904,
+  "decisao": 10878,
+  "maioria": 31020,
   "consenso_das_tres": 286,
   "consenso_de_letras": 320,
-  "lexico": 5286,
+  "lexico": 5284,
   "autor": 2475,
-  "pontuacao": 5405,
+  "pontuacao": 5399,
   "frequencia": 74,
   "duvida": 4,
   "acrescentada": 4,
@@ -88,8 +94,8 @@
   "tirada": 252
  },
  "decisoes": {
-  "registradas": 10841,
-  "aplicadas": 10841,
+  "registradas": 10878,
+  "aplicadas": 10878,
   "sem_lugar": []
  },
  "duvidas_pendentes": 0,

@@ -1,5 +1,144 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "secao 1 trecho 5",
+   "antes": "e um dos dias do sábado, o primeiro",
+   "depois": "e ao primeiro chamavam um dos dias do sábado",
+   "motivo": "R-jo20-01 (revisor): «unam autem ex sabbati diebus primum»: o primeiro é chamado «um dos dias do sábado»"
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "antes": "e a outro discípulo a quem Jesus amava",
+   "depois": "e ao outro discípulo a quem Jesus amava",
+   "motivo": "R-jo20-02 (revisor): como no Evangelho"
+  },
+  {
+   "bloco": "secao 1 trecho 11",
+   "antes": "Costuma mencionar-se assim, porque Jesus o amava",
+   "depois": "Costuma mencionar-se assim: que Jesus o amava",
+   "motivo": "R-jo20-03 (revisor): «quod»: que"
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "antes": "e por natureza chorão",
+   "depois": "e por natureza dado às lágrimas",
+   "motivo": "R-jo20-04 (revisor): registro"
+  },
+  {
+   "bloco": "secao 2 trecho 14",
+   "antes": "mas aos poucos entra no discurso",
+   "depois": "mas aos poucos entram no discurso",
+   "motivo": "R-jo20-05 (revisor): D5: Parma imprime «intrat»; a leitura é «intrant» (o sujeito é «Angeli»)"
+  },
+  {
+   "bloco": "secao 2 trecho 18",
+   "antes": "Aqui devem ser entendidos os anjos como tendo-se levantado, de modo",
+   "depois": "Aqui se deve entender que os anjos se levantaram, de modo",
+   "motivo": "R-jo20-06 (revisor): construção"
+  },
+  {
+   "bloco": "secao 2 trecho 21",
+   "antes": "enviara como que as costas ao rosto do Senhor",
+   "depois": "voltara como que as costas ao rosto do Senhor",
+   "motivo": "R-jo20-07 (revisor): «quasi tergum in Domini faciem miserat»"
+  },
+  {
+   "bloco": "secao 2 trecho 26",
+   "antes": "que o que ele mesmo sempre pensa, creia que ninguém mais ignora",
+   "depois": "que aquele em quem ele mesmo sempre pensa, creia que nenhum outro o ignora",
+   "motivo": "R-jo20-08 (revisor): «quem»: masculino"
+  },
+  {
+   "bloco": "secao 2 trecho 29",
+   "antes": "também a razão se acrescenta quando se acrescenta:",
+   "depois": "também se dá a razão, quando se acrescenta:",
+   "motivo": "R-jo20-09 (revisor): construção"
+  },
+  {
+   "bloco": "secao 2 trecho 30",
+   "antes": "ou Jesus quis assim ser crido nele, isto é, assim ser tocado espiritualmente, que",
+   "depois": "ou Jesus quis que assim se cresse nele, isto é, que assim fosse tocado espiritualmente: que",
+   "motivo": "R-jo20-10 (revisor): construção"
+  },
+  {
+   "bloco": "secao 2 trecho 30",
+   "antes": "de modo que reconheça o Pai como igual",
+   "depois": "de modo que o reconheça igual ao Pai",
+   "motivo": "R-jo20-11 (revisor): «ut Patri agnoscat aequalem»: o sentido estava trocado"
+  },
+  {
+   "bloco": "secao 2 trecho 33",
+   "antes": "São, porém, irmãos para Deus pela carne",
+   "depois": "Irmãos, porém, Deus os tem pela carne",
+   "motivo": "R-jo20-12 (revisor): «Fratres autem ex carne sunt Deo»"
+  },
+  {
+   "bloco": "secao 2 trecho 33",
+   "antes": "Vou a meus irmãos",
+   "depois": "Vai a meus irmãos",
+   "motivo": "R-jo20-13 (revisor): D5: Parma imprime «Vado»; a leitura é «Vade» (Jo 20,17, citado por Hilário)"
+  },
+  {
+   "bloco": "secao 2 trecho 34",
+   "antes": "e Deus vosso, entre os quais eu mesmo também sou mediador",
+   "depois": "e Deus vosso, entre vós e o qual eu mesmo sou mediador",
+   "motivo": "R-jo20-14 (revisor): «inter quos et ipsum»: o sentido estava trocado"
+  },
+  {
+   "bloco": "secao 2 trecho 36",
+   "antes": "e narra as palavras do seu vivificador, como narrara as palavras da serpente mortífera",
+   "depois": "e narra as palavras do seu vivificador aquela que narrara as palavras da serpente mortífera",
+   "motivo": "R-jo20-15 (revisor): «quae»: ela, sujeito"
+  },
+  {
+   "bloco": "secao 3 trecho 1",
+   "antes": "Estes pensamentos, pois, considerando, não deixou passar nem um só dia",
+   "depois": "A eles, pois, que remoíam estas coisas, não deixou passar nem um só dia",
+   "motivo": "R-jo20-16 (revisor): «recogitantes»: os discípulos, objeto"
+  },
+  {
+   "bloco": "secao 3 trecho 12",
+   "antes": "porque naquele gênero estava na tristeza",
+   "depois": "porque aquele sexo estava em tristezas",
+   "motivo": "R-jo20-17 (revisor): «in tristitiis illud genus erat»"
+  },
+  {
+   "bloco": "secao 3 trecho 16",
+   "antes": "@trecho Agostinho\n4 da Trindade (cap. 20). Aquele sopro",
+   "depois": "@trecho Agostinho | 4 da Trindade (cap. 20)\nAquele sopro",
+   "motivo": "R-jo20-18 (revisor): S57: a indicação vai para o cabeçalho, como no latim corrigido (jo20-G-14)"
+  },
+  {
+   "bloco": "secao 3 trecho 17",
+   "antes": "assim o Espírito é um e dois os dados, dados primeiro pelo Senhor estando na terra, depois é dado do céu",
+   "depois": "assim o Espírito é um e os dons dois: primeiro é dado pelo Senhor, estando na terra, depois é dado do céu",
+   "motivo": "R-jo20-19 (revisor): «data»: dons"
+  },
+  {
+   "bloco": "secao 3 trecho 20",
+   "antes": "e recebem a autoridade de desligar e ligar os que recebem o grau de governo",
+   "depois": "e os que obtêm o grau de governo recebem a autoridade de desligar e de ligar",
+   "motivo": "R-jo20-20 (revisor): o sujeito é «qui ... sortiuntur»"
+  },
+  {
+   "bloco": "secao 4 trecho 1",
+   "antes": "admoestado pelos discípulos no meio deles",
+   "depois": "admoestado entretanto pelos discípulos",
+   "motivo": "R-jo20-21 (revisor): «in medio»: no intervalo"
+  },
+  {
+   "bloco": "secao 4 trecho 11",
+   "antes": "com efeito, só crê verdadeiramente aquele",
+   "depois": "com efeito, crê verdadeiramente aquele",
+   "motivo": "R-jo20-22 (revisor): «só» acrescentado"
+  },
+  {
+   "bloco": "secao 2 trecho 36",
+   "antes": "@trecho Gregório | hom. 25, no lugar citado\nEis que a culpa",
+   "depois": "@trecho Gregório | no lugar citado\nEis que a culpa",
+   "motivo": "R-jo20-23 (revisor): o latim traz só «(ubi supra)»: nada se acrescenta à indicação (TRADUCAO.md, indicações)"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "secao 1 evangelho",
@@ -112,7 +251,7 @@
   {
    "bloco": "secao 2 trecho 14",
    "latim": "Angeli autem apparentes nihil de resurrectione dicunt; sed paulatim in eum qui de resurrectione est intrat sermonem.",
-   "traducao": "Os anjos, porém, ao aparecerem, nada dizem sobre a ressurreição; mas aos poucos entra no discurso que é sobre a ressurreição.",
+   "traducao": "Os anjos, porém, ao aparecerem, nada dizem sobre a ressurreição; mas aos poucos entram no discurso que é sobre a ressurreição.",
    "nota": "O sujeito de «intrat» não está dito (o que aparece é o anjo, mas o texto passa ao singular): traduzi sem sujeito; «sermonem» → «discurso» (fora do Evangelho); indicação «(ut supra)» → «como acima»."
   },
   {
@@ -172,7 +311,7 @@
   {
    "bloco": "secao 2 trecho 30",
    "latim": "Ejus quippe intimis sensibus quodammodo ascendit ad Patrem qui sic in eo profecerit ut Patri agnoscat aequalem. Quomodo autem haec non carnaliter adhuc in eum credebat quem sicut hominem flebat?",
-   "traducao": "Nos mais íntimos sentimentos dele, com efeito, de certo modo sobe ao Pai aquele que nele tiver progredido de modo que reconheça o Pai como igual. Como, porém, ela não cria ainda carnalmente naquele a quem, como homem, chorava?",
+   "traducao": "Nos mais íntimos sentimentos dele, com efeito, de certo modo sobe ao Pai aquele que nele tiver progredido de modo que o reconheça igual ao Pai. Como, porém, ela não cria ainda carnalmente naquele a quem, como homem, chorava?",
    "nota": "«Ejus» (de quem?) fica sem antecedente claro: traduzi «dele»; perguntado em G; «haec» → «ela» (Maria); «ut Patri agnoscat aequalem» → «reconheça o Pai como igual»."
   },
   {
@@ -190,7 +329,7 @@
   {
    "bloco": "secao 2 trecho 33",
    "latim": "Fratres autem ex carne sunt Deo; ceterum unigenitus Deus in unigeniti exceptione sine fratribus est.",
-   "traducao": "São, porém, irmãos para Deus pela carne; de resto, o Deus Unigênito, na exceção do Unigênito, está sem irmãos.",
+   "traducao": "Irmãos, porém, Deus os tem pela carne; de resto, o Deus Unigênito, na exceção do Unigênito, está sem irmãos.",
    "nota": "«unigenitus» → «Unigênito» (diferente de «unicus»); «Fratres ... sunt Deo» → «São irmãos para Deus»; «in unigeniti exceptione» → «na exceção do Unigênito»."
   },
   {
@@ -202,7 +341,7 @@
   {
    "bloco": "secao 2 trecho 36",
    "latim": "et dicta sui vivificatoris narrat quae mortiferi serpentis verba narraverat.",
-   "traducao": "e narra as palavras do seu vivificador, como narrara as palavras da serpente mortífera.",
+   "traducao": "e narra as palavras do seu vivificador aquela que narrara as palavras da serpente mortífera.",
    "nota": "«quae» (os mesmos que) → «como»; «vivificatoris» → «vivificador»; «mortiferi» → «mortífera»."
   },
   {
@@ -286,7 +425,7 @@
   {
    "bloco": "secao 3 trecho 12",
    "latim": "Mulieribus autem supra annuntiatum est gaudium, quia in tristitiis illud genus erat, et hanc suscepit maledictionem",
-   "traducao": "Às mulheres, porém, foi anunciada acima a alegria, porque naquele gênero estava na tristeza, e recebeu esta maldição",
+   "traducao": "Às mulheres, porém, foi anunciada acima a alegria, porque aquele sexo estava em tristezas, e recebeu esta maldição",
    "nota": "«illud genus» (o gênero feminino) → «aquele gênero»; «in tristitiis» → «na tristeza»."
   },
   {
@@ -303,14 +442,14 @@
   },
   {
    "bloco": "secao 3 trecho 16",
-   "latim": "Flatus ergo ille corporeus substantia Spiritus sancti non fuit, sed demonstratio per congruam significationem non tantum a Patre, sed etiam a Filio procedere Spiritum sanctum.",
-   "traducao": "Aquele sopro corpóreo, pois, não foi a substância do Espírito Santo, mas demonstração, por significação conveniente, de que o Espírito Santo procede não só do Pai, mas também do Filho.",
-   "nota": "O bloco não traz indicação no cabeçalho: ela vem no começo do texto («4 de Trinit. (cap. 20).»); traduzi-a no lugar («4 da Trindade (cap. 20).») e perguntei em G; «demonstratio ... procedere» → «demonstração ... de que procede»."
+   "latim": "@trecho Augustinus | 4 de Trinit. (cap. 20).",
+   "traducao": "@trecho Agostinho | 4 da Trindade (cap. 20)",
+   "nota": "O bloco não traz indicação no cabeçalho: ela vem no começo do texto («4 de Trinit. (cap. 20).»); traduzi-a no lugar («4 da Trindade (cap. 20).») e perguntei em G; «demonstratio ... procedere» → «demonstração ... de que procede». Revisor (ciclo 6): Parma imprime «AUGUSTINUS, 4 de Trinit. (cap. 20). Flatus», a indicação na linha do nome do autor; ela foi para o cabeçalho do trecho (S57), no latim e na tradução."
   },
   {
    "bloco": "secao 3 trecho 17",
    "latim": "ita unus est Spiritus et duo data prius a consistente Domino in terra, postmodum datur ex caelo",
-   "traducao": "assim o Espírito é um e dois os dados, dados primeiro pelo Senhor estando na terra, depois é dado do céu",
+   "traducao": "assim o Espírito é um e os dons dois: primeiro é dado pelo Senhor, estando na terra, depois é dado do céu",
    "nota": "Frase de pontuação e concordância duvidosas («duo data ... datur»): traduzi à letra; perguntado em G; «consistente Domino» → «pelo Senhor estando na terra»."
   },
   {
@@ -340,7 +479,7 @@
   {
    "bloco": "secao 4 trecho 1",
    "latim": "Non autem statim ei apparet, sed post dies octo, ut in medio a discipulis admonitus accendatur in majus desiderium, et fidelior fieret in futurum",
-   "traducao": "Não lhe aparece, porém, logo, mas depois de oito dias, para que, admoestado pelos discípulos no meio deles, se acendesse em maior desejo, e se tornasse mais fiel no futuro",
+   "traducao": "Não lhe aparece, porém, logo, mas depois de oito dias, para que, admoestado entretanto pelos discípulos, se acendesse em maior desejo, e se tornasse mais fiel no futuro",
    "nota": "«in medio a discipulis admonitus» → «admoestado pelos discípulos no meio deles»; «accendatur ... fieret» (tempos diferentes no latim) → os dois no imperfeito."
   },
   {
@@ -404,6 +543,54 @@
    "le": "cum",
    "traducao": "não estava com eles, quando veio Jesus",
    "nota": "«eum eis» → «cum eis»."
+  },
+  {
+   "chave": "l464:1251:3732",
+   "bloco": "secao 1 trecho 6",
+   "parma": "extenuatur,",
+   "le": "extenuantur",
+   "traducao": "algumas relíquias das trevas se extenuam",
+   "nota": "«extenuatur» → «extenuantur». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
+  },
+  {
+   "chave": "l466:1023:3328",
+   "bloco": "secao 2 trecho 14",
+   "parma": "intrat",
+   "le": "intrant",
+   "traducao": "mas aos poucos entram no discurso",
+   "nota": "«intrat» → «intrant». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
+  },
+  {
+   "chave": "l466:409:3609",
+   "bloco": "secao 2 trecho 14",
+   "parma": "quodamodo",
+   "le": "quodammodo",
+   "traducao": "de certo modo anunciavam a alegria futura",
+   "nota": "«quodamodo» → «quodammodo». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
+  },
+  {
+   "chave": "l467:1797:949",
+   "bloco": "secao 2 trecho 33",
+   "parma": "Vado",
+   "le": "Vade",
+   "traducao": "Vai a meus irmãos",
+   "nota": "«Vado» → «Vade». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
+  },
+  {
+   "chave": "l470:561:857",
+   "bloco": "secao 4 trecho 5",
+   "parma": "praeciderent,",
+   "le": "praeciderentur",
+   "traducao": "para que fossem decepados",
+   "nota": "«praeciderent» → «praeciderentur». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
+  },
+  {
+   "chave": "l470:1895:238",
+   "bloco": "secao 4 trecho 10",
+   "parma": "soneti",
+   "le": "sonet",
+   "traducao": "quão bem soa",
+   "nota": "«soneti» → «sonet». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
   }
  ],
  "exames": {}

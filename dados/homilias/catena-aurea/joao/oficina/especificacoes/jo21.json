@@ -1,5 +1,162 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "secao 1 trecho 6",
+   "antes": "mas militava com o seu próprio salário",
+   "depois": "mas militava à própria custa",
+   "motivo": "R-jo21-01 (revisor): «stipendio suo militaret»"
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "antes": "Queriam ver juntos a pesca",
+   "depois": "Ao mesmo tempo, queriam ver a pesca",
+   "motivo": "R-jo21-02 (revisor): «simul»"
+  },
+  {
+   "bloco": "secao 1 trecho 22",
+   "antes": "que se lança contra os tumultos das causas e as ondas da vida corruptível",
+   "depois": "que se embate nos tumultos das causas e nas ondas da vida corruptível",
+   "motivo": "R-jo21-03 (revisor): regência"
+  },
+  {
+   "bloco": "secao 1 trecho 23",
+   "antes": "Assim, com efeito, como neste lugar como será a Igreja",
+   "depois": "Assim, com efeito, como neste lugar significou como será a Igreja",
+   "motivo": "R-jo21-04 (revisor): verbo suprido (jo21-G-05)"
+  },
+  {
+   "bloco": "secao 1 trecho 28",
+   "antes": "mas dar-lhe cumprimento",
+   "depois": "mas cumpri-la",
+   "motivo": "R-jo21-05 (revisor): registro"
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "antes": "mas com silêncio e reverência sentavam-se atentos a ele muito",
+   "depois": "mas com silêncio e muita reverência sentavam-se atentos a ele",
+   "motivo": "R-jo21-06 (revisor): ordem"
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "antes": ", esses, portanto, naquele último convívio banqueteiam-se com a presença da verdade, os que agora",
+   "depois": ", naquele último convívio, portanto, banqueteiam-se com a presença da verdade os que agora",
+   "motivo": "R-jo21-07 (revisor): construção (jo21-G-08)"
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "antes": "porque já não estavam na terra os que haveriam de banquetear-se com ele",
+   "depois": "porque já não haveriam de banquetear-se com ele na terra",
+   "motivo": "R-jo21-08 (revisor): construção"
+  },
+  {
+   "bloco": "secao 3 trecho 3",
+   "antes": "Misticamente, porém, Simão, obediente, e João, graça, são assim chamados pela graça e pelo mérito, isto é,",
+   "depois": "Misticamente, porém: Simão, obediente; João, graça; e com razão é chamado por este nome, isto é,",
+   "motivo": "R-jo21-09 (revisor): construção"
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "antes": "não disse: Estimas-me, mas Amas-me",
+   "depois": "não disse: Diligis me, mas: Amas me",
+   "motivo": "R-jo21-10 (revisor): a frase fala das próprias palavras latinas (precedente «vectigal»)"
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "antes": "se Pedro o estima",
+   "depois": "se Pedro o ama",
+   "motivo": "R-jo21-11 (revisor): «diligat»: «diligere» é amar (jo21-G-11)"
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "antes": "Disse-lhe: Sim, Senhor",
+   "depois": "Diz-lhe: Sim, Senhor",
+   "motivo": "R-jo21-12 (revisor): «Dicit ei», como no Evangelho"
+  },
+  {
+   "bloco": "secao 3 ligacao 1",
+   "antes": "Disse-lhe: Sim, Senhor",
+   "depois": "Diz-lhe: Sim, Senhor",
+   "motivo": "R-jo21-13 (revisor): «Dicit ei», como no Evangelho"
+  },
+  {
+   "bloco": "secao 3 trecho 14",
+   "antes": "convencem-se de que amam a si mesmos",
+   "depois": "ficam convictos de amar a si mesmos",
+   "motivo": "R-jo21-14 (revisor): «convincuntur»"
+  },
+  {
+   "bloco": "secao 3 trecho 14",
+   "antes": "quem não se ama a si mesmo, por isso, para amar aquele de quem vive, ama-se mais.",
+   "depois": "ama-se mais, não se amando, aquele que por isso não se ama: para amar aquele de quem vive.",
+   "motivo": "R-jo21-15 (revisor): construção"
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "antes": "Queria, com efeito, estar solto do corpo com Cristo",
+   "depois": "Queria, com efeito, solto do corpo, estar com Cristo",
+   "motivo": "R-jo21-16 (revisor): «Cupio dissolvi, et esse cum Christo»"
+  },
+  {
+   "bloco": "secao 4 trecho 4",
+   "antes": "para que muitos não infrinjam a si a morte violenta",
+   "depois": "para que muitos não inflijam a si mesmos a morte violenta",
+   "motivo": "R-jo21-17 (revisor): «inferant»"
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "antes": "e não são desprezíveis tratadores",
+   "depois": "e estes não são desprezíveis expositores",
+   "motivo": "R-jo21-18 (revisor): «tractatores»"
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "antes": "divinamente predicadas",
+   "depois": "divinamente anunciadas",
+   "motivo": "R-jo21-19 (revisor): «praedicata»"
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "antes": "ele permaneça até que eu venho, devendo retribuir os bens sempiternos",
+   "depois": "ele permaneça até que eu venha para retribuir os bens sempiternos",
+   "motivo": "R-jo21-20 (revisor): construção"
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "antes": "permaneça até que eu venho, para ser aperfeiçoada",
+   "depois": "permaneça até que eu venha, para ser aperfeiçoada",
+   "motivo": "R-jo21-21 (revisor): subjuntivo"
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "antes": "não quero que consume pelo martírio, mas que espere",
+   "depois": "não quero consumá-lo pelo martírio, mas que ele espere",
+   "motivo": "R-jo21-22 (revisor): construção"
+  },
+  {
+   "bloco": "secao 5 trecho 10",
+   "antes": "daí lhe foi confiada também a presidência",
+   "depois": "a este foi confiada também a presidência",
+   "motivo": "R-jo21-23 (revisor): D5: Parma imprime «hinc»; a leitura é «huic»"
+  },
+  {
+   "bloco": "secao 6 trecho 1",
+   "antes": "calar as coisas mais censuráveis: propusesse, porém, as que são claras.",
+   "depois": "calar as coisas mais censuráveis: propor, porém, as que são claras.",
+   "motivo": "R-jo21-24 (revisor): D5: Parma imprime «proponeret»; a leitura é «proponere» (jo21-G-18)"
+  },
+  {
+   "bloco": "secao 6 trecho 2",
+   "antes": "que a vontade de quem fala aparece como a de quem nem engana",
+   "depois": "que aparece a vontade de quem fala e não engana",
+   "motivo": "R-jo21-25 (revisor): construção"
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "antes": "naquilo (()) que",
+   "depois": "naquilo que",
+   "motivo": "R-jo21-26 (revisor): S58: a chamada de nota «(6)» de Parma, lida «(())» pelo OCR, sai do latim (jo21-G-16)"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "secao 1 evangelho",
@@ -64,7 +221,7 @@
   {
    "bloco": "secao 1 trecho 23",
    "latim": "Littus etiam finis est maris; et ideo finem significat saeculi. Sicut enim in hoc loco qualiter in fine saeculi futura sit, ita Dominus alia piscatione significavit Ecclesiam qualiter nunc sit",
-   "traducao": "A praia também é o fim do mar; e por isso significa o fim do século. Assim, com efeito, como neste lugar como será a Igreja no fim do século, assim o Senhor significou com outra pesca a Igreja como é agora",
+   "traducao": "A praia também é o fim do mar; e por isso significa o fim do século. Assim, com efeito, como neste lugar significou como será a Igreja no fim do século, assim o Senhor significou com outra pesca a Igreja como é agora",
    "nota": "Frase obscura («Sicut enim in hoc loco qualiter in fine saeculi futura sit, ita ...»): o verbo «significavit» está só no segundo membro; traduzi à letra, pondo «como será» e «como é» como pedem os dois «qualiter»; perguntado em G."
   },
   {
@@ -88,7 +245,7 @@
   {
    "bloco": "secao 1 trecho 28",
    "latim": "Cum enim dixisset Dominus Matth. 5: «Non veni solvere legem, sed implere:» daturus Spiritum utique per quem lex posset impleri, paucis verbis interpositis ait ibidem: «Qui fecerit et docuerit, magnus vocabitur in regno caelorum.»",
-   "traducao": "Tendo dito, com efeito, o Senhor, Mt 5: “Não vim abolir a lei, mas dar-lhe cumprimento:” havendo de dar o Espírito, por quem a lei pudesse ser cumprida, com poucas palavras interpostas diz ali mesmo: “Quem fizer e ensinar, será chamado grande no reino dos céus.”",
+   "traducao": "Tendo dito, com efeito, o Senhor, Mt 5: “Não vim abolir a lei, mas cumpri-la:” havendo de dar o Espírito, por quem a lei pudesse ser cumprida, com poucas palavras interpostas diz ali mesmo: “Quem fizer e ensinar, será chamado grande no reino dos céus.”",
    "nota": "Duas citações, cada uma com par de aspas no latim («Non veni ... implere:» e «Qui fecerit ... caelorum.»): mantive os dois pares “ ”; «Matth. 5» → «Mt 5»; «daturus Spiritum» → «havendo de dar o Espírito»."
   },
   {
@@ -112,7 +269,7 @@
   {
    "bloco": "secao 2 trecho 10",
    "latim": "Invenimus autem apud quatuor Evangelistas decies commemoratum Dominum visum esse post resurrectionem. Semel ad monumentum a mulieribus iterum eisdem regredientibus a monumento in itinere; tertio Petro; quarto duobus euntibus in castellum; quinto pluribus in Hierusalem, ubi non erat Thomas; sexto ubi vidit eum Thomas; septimo ad mare Tiberiadis: octavo omnibus undecim in monte Galilaeae secundum Matthaeum; nono, ut dicit Marcus, novissime recumbentibus, quia jam non erant in terra cum illo convivaturi; decimo ipso die ascensionis, non jam in terra, sed elevatum in nube.",
-   "traducao": "Encontramos, porém, entre os quatro evangelistas, mencionado dez vezes que o Senhor foi visto depois da ressurreição. Uma vez junto ao monumento, pelas mulheres; a segunda, às mesmas, quando voltavam do monumento, no caminho; a terceira, a Pedro; a quarta, aos dois que iam ao povoado; a quinta, a muitos em Jerusalém, onde não estava Tomé; a sexta, onde o viu Tomé; a sétima, junto ao mar de Tiberíades: a oitava, a todos os onze no monte da Galileia, segundo Mateus; a nona, como diz Marcos, por último, aos que estavam reclinados, porque já não estavam na terra os que haveriam de banquetear-se com ele; a décima, no próprio dia da ascensão, não já na terra, mas elevado na nuvem.",
+   "traducao": "Encontramos, porém, entre os quatro evangelistas, mencionado dez vezes que o Senhor foi visto depois da ressurreição. Uma vez junto ao monumento, pelas mulheres; a segunda, às mesmas, quando voltavam do monumento, no caminho; a terceira, a Pedro; a quarta, aos dois que iam ao povoado; a quinta, a muitos em Jerusalém, onde não estava Tomé; a sexta, onde o viu Tomé; a sétima, junto ao mar de Tiberíades: a oitava, a todos os onze no monte da Galileia, segundo Mateus; a nona, como diz Marcos, por último, aos que estavam reclinados, porque já não haveriam de banquetear-se com ele na terra; a décima, no próprio dia da ascensão, não já na terra, mas elevado na nuvem.",
    "nota": "«in castellum» → «ao povoado» (precedente: «castellum» → «povoado»); «Hierusalem» → «Jerusalém»; «novissime recumbentibus» → «por último, aos que estavam reclinados»; «convivaturi» → «que haveriam de banquetear-se com ele»; «de conc. Evang.» → «Harmonia dos evangelistas» (a tabela traz «de cons. Evang.»; a abreviatura do latim difere: perguntado em G)."
   },
   {
@@ -124,7 +281,7 @@
   {
    "bloco": "secao 3 trecho 3",
    "latim": "Dicitur autem Simon Joannis, idest filius Joannis carnalis patris. Mystice autem Simon obediens, Joannes gratia et merito hoc nomine vocatur, idest obediens gratiae Dei, ut ostendatur, quod ardentiori eum caritate amplectitur, non meriti humani, sed divini esse munera.",
-   "traducao": "Diz-se, porém, Simão de João, isto é, filho de João, pai carnal. Misticamente, porém, Simão, obediente, e João, graça, são assim chamados pela graça e pelo mérito, isto é, obediente à graça de Deus, para que se mostre que os dons com que o abraça com mais ardente caridade são não do mérito humano, mas divinos.",
+   "traducao": "Diz-se, porém, Simão de João, isto é, filho de João, pai carnal. Misticamente, porém: Simão, obediente; João, graça; e com razão é chamado por este nome, isto é, obediente à graça de Deus, para que se mostre que os dons com que o abraça com mais ardente caridade são não do mérito humano, mas divinos.",
    "nota": "«Simon obediens, Joannes gratia» → «Simão, obediente, e João, graça» (etimologias); «ardentiori eum caritate amplectitur» → «com que o abraça com mais ardente caridade»; «non meriti humani, sed divini esse munera» → «são não do mérito humano, mas divinos» (os «munera» são os dons): o texto é de sintaxe dura; perguntado em G."
   },
   {
@@ -142,7 +299,7 @@
   {
    "bloco": "secao 3 trecho 6",
    "latim": "Merito dicitur Petro, Diligis me? et respondet, Amo te, eique dicitur: Pasce agnos meos: ubi etiam demonstratur unum atque idem esse amorem et dilectionem: nam etiam Dominus novissime non ait, Diligis me, sed Amas me.",
-   "traducao": "Com razão se diz a Pedro: Amas-me? e responde: Amo-te, e lhe é dito: Apascenta os meus cordeiros: onde também se demonstra que um e o mesmo é o amor e a dileção: pois também o Senhor, por último, não disse: Estimas-me, mas Amas-me.",
+   "traducao": "Com razão se diz a Pedro: Amas-me? e responde: Amo-te, e lhe é dito: Apascenta os meus cordeiros: onde também se demonstra que um e o mesmo é o amor e a dileção: pois também o Senhor, por último, não disse: Diligis me, mas: Amas me.",
    "nota": "«ubi etiam demonstratur unum atque idem esse amorem et dilectionem» → «onde também se demonstra que um e o mesmo é o amor e a dileção»; «diligis» → «amas» e «amas» → «estimas»: Agostinho distingue os dois verbos («Diligis me» / «Amas me»): traduzi «Amas-me?» para «Diligis me?» e «Estimas-me» para «Diligis me», e «Amas-me» para «Amas me» no fim; perguntado em G."
   },
   {
@@ -154,7 +311,7 @@
   {
    "bloco": "secao 3 trecho 14",
    "latim": "quisquis enim seipsam, non Deum amat, non amat se: qui enim non potest vivere de se, moritur utique amando se: non ergo se amat qui ne vivat se amat. Cum vero ille diligitur de quo vivitur, non se diligendo magis se diligit qui propterea non se diligit ut eum diligat de quo vivit.",
-   "traducao": "quem, com efeito, ama a si mesmo, não a Deus, não se ama: quem, com efeito, não pode viver de si, morre certamente amando-se a si: não se ama, portanto, quem se ama para não viver. Quando, porém, é amado aquele de quem se vive, quem não se ama a si mesmo, por isso, para amar aquele de quem vive, ama-se mais.",
+   "traducao": "quem, com efeito, ama a si mesmo, não a Deus, não se ama: quem, com efeito, não pode viver de si, morre certamente amando-se a si: não se ama, portanto, quem se ama para não viver. Quando, porém, é amado aquele de quem se vive, ama-se mais, não se amando, aquele que por isso não se ama: para amar aquele de quem vive.",
    "nota": "«seipsam» (forma feminina no latim, com «quisquis») → «a si mesmo»; «non potest vivere de se» → «não pode viver de si»; «non ergo se amat qui ne vivat se amat» → «não se ama, portanto, quem se ama para não viver»; o último período («Cum vero ille diligitur de quo vivitur») é obscuro; traduzi à letra; perguntado em G."
   },
   {
@@ -190,7 +347,7 @@
   {
    "bloco": "secao 5 trecho 7",
    "latim": "Duas vitas sibi divinitus praedicatas novit Ecclesia; quarum una est in fide, altera in specie. Ista significata est per Apostolum Petrum propter Apostolatus sui primatum, illa per Joannem; ideo huic dicitur, Sequere me, per imitationem scilicet perferendi temporalia mala; de illo vero dicitur: Sic eum volo manere donec veniam: quasi dicat: Tu me sequere per imitationem perferendi temporalia mala; ille maneat donec sempiterna venio redditurus bona",
-   "traducao": "A Igreja conhece duas vidas a ela divinamente predicadas, das quais uma é na fé, a outra na visão. Esta foi significada pelo apóstolo Pedro por causa do primado do seu apostolado, aquela por João; por isso a este se diz: Segue-me, a saber, pela imitação de suportar os males temporais; daquele, porém, se diz: Assim quero que ele permaneça até que eu venha: como se dissesse: Tu, segue-me pela imitação de suportar os males temporais; ele permaneça até que eu venho, devendo retribuir os bens sempiternos",
+   "traducao": "A Igreja conhece duas vidas a ela divinamente anunciadas, das quais uma é na fé, a outra na visão. Esta foi significada pelo apóstolo Pedro por causa do primado do seu apostolado, aquela por João; por isso a este se diz: Segue-me, a saber, pela imitação de suportar os males temporais; daquele, porém, se diz: Assim quero que ele permaneça até que eu venha: como se dissesse: Tu, segue-me pela imitação de suportar os males temporais; ele permaneça até que eu venha para retribuir os bens sempiternos",
    "nota": "«in fide, altera in specie» → «na fé, a outra na visão»; «Ista ... illa» → «Esta ... aquela»; «ideo huic dicitur, Sequere me» → «por isso a este se diz: Segue-me» («huic» sem antecedente claro; por sentido é Pedro; perguntado em G); «per imitationem scilicet perferendi temporalia mala» → «a saber, pela imitação de suportar os males temporais» («scilicet» → «a saber»); «ille maneat donec sempiterna venio redditurus bona» → «ele permaneça até que eu venho, devendo retribuir os bens sempiternos» (o latim traz «venio», presente)."
   },
   {
@@ -201,9 +358,9 @@
   },
   {
    "bloco": "secao 5 trecho 7",
-   "latim": "Nemo tamen istos insignes Apostolos separet: et in eo (()) quod significabat Petrus ambo erant, et in eo quod significabat Joannes ambo futuri erant.",
-   "traducao": "Ninguém, contudo, separe estes insignes apóstolos: e naquilo (()) que Pedro significava ambos estavam, e naquilo que João significava ambos haviam de estar.",
-   "nota": "«et in eo (()) quod significabat Petrus ambo erant» → «e naquilo (()) que Pedro significava ambos estavam»: o par de parênteses vazios «(())» é do latim e foi mantido para casar a contagem; perguntado em G; «Apostolos» → «apóstolos» (minúscula)."
+   "latim": "Nemo tamen istos insignes Apostolos separet: et in eo quod significabat Petrus ambo erant, et in eo quod significabat Joannes ambo futuri erant.",
+   "traducao": "Ninguém, contudo, separe estes insignes apóstolos: e naquilo que Pedro significava ambos estavam, e naquilo que João significava ambos haviam de estar.",
+   "nota": "«et in eo (()) quod significabat Petrus ambo erant» → «e naquilo (()) que Pedro significava ambos estavam»: o par de parênteses vazios «(())» é do latim e foi mantido para casar a contagem; perguntado em G; «Apostolos» → «apóstolos» (minúscula). Revisor (ciclo 6): «(())» → «∅», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6)."
   },
   {
    "bloco": "secao 5 trecho 10",
@@ -226,13 +383,13 @@
   {
    "bloco": "secao 6 trecho 1",
    "latim": "Unde manifestum est quod nequaquam scripsi ut Christo gratiam praestarem, cum tot existentibus non tot scripserim quot ceteri; sed horum plura reliqui, contumelias et convicia in medium proponens. Eum autem qui ad gloriam alterius scribit oportet e contrario, ea quae sunt exprobrabiliora tacere: quae vero sunt clara, proponeret.",
-   "traducao": "Daí é manifesto que de modo nenhum escrevi para prestar favor a Cristo, pois, havendo tantos, não escrevi tantas coisas quantas os demais; mas deixei muitas delas, propondo a público as injúrias e os ultrajes. Convém, porém, a quem escreve para a glória de outro, ao contrário, calar as coisas mais censuráveis: propusesse, porém, as que são claras.",
+   "traducao": "Daí é manifesto que de modo nenhum escrevi para prestar favor a Cristo, pois, havendo tantos, não escrevi tantas coisas quantas os demais; mas deixei muitas delas, propondo a público as injúrias e os ultrajes. Convém, porém, a quem escreve para a glória de outro, ao contrário, calar as coisas mais censuráveis: propor, porém, as que são claras.",
    "nota": "A passagem passa à primeira pessoa («nequaquam scripsi ut Christo gratiam praestarem») dentro do discurso de Crisóstomo; traduzi «escrevi» e «não escrevi tantas coisas quantas os demais»; «contumelias et convicia in medium proponens» → «propondo a público as injúrias e os ultrajes»; «oportet e contrario» → «Convém ... ao contrário»; «proponeret» (imperfeito do subjuntivo, sem conjunção) → «propusesse»; perguntado em G."
   },
   {
    "bloco": "secao 6 trecho 2",
    "latim": "quoniam sic verba rem quae indicatur excedunt, ut voluntas loquentis nec fallentis appareat. Hunc loquendi modum graeco nomine hyperbolem vocant",
-   "traducao": "porque as palavras excedem de tal modo a coisa que se indica, que a vontade de quem fala aparece como a de quem nem engana. Este modo de falar chamam-no, com nome grego, hipérbole",
+   "traducao": "porque as palavras excedem de tal modo a coisa que se indica, que aparece a vontade de quem fala e não engana. Este modo de falar chamam-no, com nome grego, hipérbole",
    "nota": "«ut voluntas loquentis nec fallentis appareat» → «que a vontade de quem fala aparece como a de quem nem engana»; «graeco nomine hyperbolem vocant» → «chamam-no, com nome grego, hipérbole» (a palavra grega aparece em letras latinas, sem grego no bloco); o bloco termina sem ponto no latim («invenitur»): pus ponto; perguntado em G."
   }
  ],
@@ -284,6 +441,38 @@
    "le": "eum",
    "traducao": "Ame-o, pois, Pedro",
    "nota": "«cum» → «eum»."
+  },
+  {
+   "chave": "l473:1619:1284",
+   "bloco": "secao 2 trecho 7",
+   "parma": "omnes",
+   "le": "omne",
+   "traducao": "todo este tempo",
+   "nota": "«omnes» → «omne». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
+  },
+  {
+   "chave": "l474:2553:762",
+   "bloco": "secao 3 trecho 14",
+   "parma": "seipsam,",
+   "le": "seipsum",
+   "traducao": "ama a si mesmo, não a Deus",
+   "nota": "«seipsam» → «seipsum». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
+  },
+  {
+   "chave": "l476:1300:1387",
+   "bloco": "secao 5 trecho 10",
+   "parma": "hinc",
+   "le": "huic",
+   "traducao": "a este foi confiada também a presidência",
+   "nota": "«hinc» → «huic». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
+  },
+  {
+   "chave": "l476:2261:2017",
+   "bloco": "secao 6 trecho 1",
+   "parma": "proponeret.",
+   "le": "proponere",
+   "traducao": "calar as coisas mais censuráveis: propor, porém, as que são claras.",
+   "nota": "«proponeret» → «proponere». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
   }
  ],
  "exames": {

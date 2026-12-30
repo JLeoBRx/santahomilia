@@ -184,7 +184,7 @@ describe('Catena Aurea, João, Etapa 1: tabela conferida e erros de Parma (1-04)
     const erros = fs.readFileSync(path.join(C, 'joao/revisao/erros-de-parma.tsv'), 'utf8').split('\n').filter((l) => l);
     assert.equal(erros[0], 'chave\tcapitulo\tpagina\tgrau\tparma\ta_traducao_le\tcontexto\tnota_da_decisao\tobservacao');
     const linhas = erros.slice(1).map((l) => l.split('\t'));
-    assert.equal(linhas.length, 245);
+    assert.equal(linhas.length, 268);
     const dec = new Map(fs.readFileSync(path.join(C, 'joao/revisao/decisoes.tsv'), 'utf8').split('\n')
       .filter((l) => l && !l.startsWith('#')).slice(1).map((l) => l.split('\t')).map((c) => [c[0], c[3]]));
     const so = (t) => t.replace(/\s+/g, ' ');

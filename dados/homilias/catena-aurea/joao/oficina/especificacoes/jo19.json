@@ -1,5 +1,246 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "secao 1 trecho 2",
+   "antes": "Como Pilatos o dissera rei",
+   "depois": "Como, com efeito, Pilatos o dissera rei",
+   "motivo": "R-jo19-01 (revisor): «enim» sem tradução"
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "antes": "descansem da paixão",
+   "depois": "descansem da própria paixão",
+   "motivo": "R-jo19-02 (revisor): a paixão é deles (lição do ciclo 5)"
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "antes": "ferva a ignomínia",
+   "depois": "ferve a ignomínia",
+   "motivo": "R-jo19-03 (revisor): «fervet», indicativo"
+  },
+  {
+   "bloco": "secao 2 trecho 2",
+   "antes": "ser ele absolvido pelo julgamento",
+   "depois": "ser ele antes absolvido pelo julgamento",
+   "motivo": "R-jo19-04 (revisor): «magis» sem tradução"
+  },
+  {
+   "bloco": "secao 2 trecho 2",
+   "antes": "Mas aos judeus, cães, nada disto converteu em vergonha",
+   "depois": "Mas nada disto converteu à vergonha os judeus, cães",
+   "motivo": "R-jo19-05 (revisor): ordem e regência"
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "antes": "ele é o Filho Unigênito de Deus",
+   "depois": "ele é o Filho unigênito de Deus",
+   "motivo": "R-jo19-06 (revisor): glossário: «unigenitus» é adjetivo, com a minúscula de Parma"
+  },
+  {
+   "bloco": "secao 2 trecho 6",
+   "antes": "Pilatos, em verdade, teme depois de ouvi-los",
+   "depois": "Depois, Pilatos, em verdade, teme pelas coisas ouvidas",
+   "motivo": "R-jo19-07 (revisor): «Deinde ... ab ipsis auditis»"
+  },
+  {
+   "bloco": "secao 3 trecho 1",
+   "antes": "Pois quem ouviu que para isto nasci, e para isto vim, e que o meu reino não é daqui,",
+   "depois": "Pois quem ouviu: Para isto nasci, e para isto vim, e: O meu reino não é daqui,",
+   "motivo": "R-jo19-08 (revisor): «quoniam» que abre fala não se traduz"
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "antes": "o quanto quer que tenhas",
+   "depois": "por pouco que tenhas",
+   "motivo": "R-jo19-09 (revisor): «quantulamcumque»"
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "antes": "para que também se entendesse que o tem",
+   "depois": "para que entendesse que também ele o tem",
+   "motivo": "R-jo19-10 (revisor): «se habere intelligeret»: o sujeito é Pilatos"
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "antes": "Desde então, pois, deve-se entender por causa disto",
+   "depois": "O desde então, pois, deve-se entender: por causa disto",
+   "motivo": "R-jo19-11 (revisor): a palavra citada leva o artigo"
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "antes": "e quando era levado e crucificado, e junto à sua cruz se faziam as coisas que se narram feitas, completava-se a hora sexta inteira",
+   "depois": "e que, quando era levado e crucificado, e junto à sua cruz se faziam as coisas que se narram feitas, se completasse a hora sexta inteira",
+   "motivo": "R-jo19-12 (revisor): ainda sob «ut intelligamus»"
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "antes": "o crime de Cristo morto",
+   "depois": "o crime da morte de Cristo",
+   "motivo": "R-jo19-13 (revisor): «facinus interfecti Christi»"
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "antes": "mencionando antes a hora terceira, a exprimiu",
+   "depois": "lembrou antes a hora terceira e a exprimiu",
+   "motivo": "R-jo19-14 (revisor): construção"
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "antes": "por erro do escritor",
+   "depois": "por erro do copista",
+   "motivo": "R-jo19-15 (revisor): «scriptor» é o copista"
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "antes": "dos escritores",
+   "depois": "dos copistas",
+   "motivo": "R-jo19-16 (revisor): «scriptorum» são os copistas"
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "antes": "e as Calvárias, como dos decapitados, tomaram o nome",
+   "depois": "e tomaram o nome de Calvário, como dos decapitados",
+   "motivo": "R-jo19-17 (revisor): «Calvariae» é genitivo singular; o sujeito é «loca» (jo19-G-16)"
+  },
+  {
+   "bloco": "secao 5 trecho 9",
+   "antes": "nisto cumprindo a profecia, de que “foi contado",
+   "depois": "nisto cumprindo a profecia: “foi contado",
+   "motivo": "R-jo19-18 (revisor): «quoniam» que abre a citação não se traduz"
+  },
+  {
+   "bloco": "secao 7 trecho 4",
+   "antes": "para levarem inutilmente os seus panos",
+   "depois": "de modo que levariam inutilmente os seus panos",
+   "motivo": "R-jo19-19 (revisor): «ut» consecutivo"
+  },
+  {
+   "bloco": "secao 7 trecho 6",
+   "antes": "E acrescentou, Por inteiro:",
+   "depois": "E acrescentou: Por inteiro:",
+   "motivo": "R-jo19-20 (revisor): sinal antes do lema (lição do ciclo 5)"
+  },
+  {
+   "bloco": "secao 7 trecho 6",
+   "antes": "porque a um só reúne todos",
+   "depois": "porque reúne todos em um",
+   "motivo": "R-jo19-21 (revisor): «in unum colligit»"
+  },
+  {
+   "bloco": "secao 7 trecho 9",
+   "antes": "as mãos dos pendentes",
+   "depois": "as mãos pendentes",
+   "motivo": "R-jo19-22 (revisor): «pendentes manus»"
+  },
+  {
+   "bloco": "secao 8 trecho 1",
+   "antes": "perseguiam",
+   "depois": "levavam a cabo",
+   "motivo": "R-jo19-23 (revisor): «persequebantur»: falso amigo"
+  },
+  {
+   "bloco": "secao 8 trecho 3",
+   "antes": "pela gentilidade da família",
+   "depois": "pela linhagem da família",
+   "motivo": "R-jo19-24 (revisor): «gentilitas»"
+  },
+  {
+   "bloco": "secao 8 trecho 5",
+   "antes": "as mencionassem já de pé, de longe",
+   "depois": "as mencionassem já estando de longe",
+   "motivo": "R-jo19-25 (revisor): construção"
+  },
+  {
+   "bloco": "secao 8 trecho 9",
+   "antes": "agora, porém, já padecendo coisas humanas, de que fora feito homem, recomendava-a com afeto humano",
+   "depois": "agora, porém, já padecendo coisas humanas, recomendava com afeto humano aquela de quem fora feito homem",
+   "motivo": "R-jo19-26 (revisor): «ex qua»: a mãe"
+  },
+  {
+   "bloco": "secao 8 trecho 11",
+   "antes": "Não era, com efeito, dos que lhe tinham dito",
+   "depois": "Pois não deixava de ser dos que lhe tinham dito",
+   "motivo": "R-jo19-27 (revisor): «Neque enim non»: dupla negação; o sentido estava invertido"
+  },
+  {
+   "bloco": "secao 9 trecho 3",
+   "antes": "esta, que cercaram, julgaram também tê-la cercado",
+   "depois": "a qual cercaram, e julgaram tê-lo enganado",
+   "motivo": "R-jo19-28 (revisor): «circumvenisse» é enganar (o jogo «circumdederunt / circumvenisse»)"
+  },
+  {
+   "bloco": "secao 9 trecho 4",
+   "antes": "dizem que o caniço se chama hissopo",
+   "depois": "dizem que o hissopo se chama caniço",
+   "motivo": "R-jo19-29 (revisor): «hyssopum ... vocari arundinem»: estava invertido"
+  },
+  {
+   "bloco": "secao 10 trecho 3",
+   "antes": "Não as pernas seriam retiradas, mas aqueles a quem eram quebradas, por isso, para que morressem, do madeiro, para que",
+   "depois": "Não que as pernas fossem retiradas, mas que aqueles a quem eram quebradas para que morressem fossem retirados do madeiro, para que",
+   "motivo": "R-jo19-30 (revisor): construção"
+  },
+  {
+   "bloco": "secao 10 trecho 7",
+   "antes": "Feriu-lhe o lado, ou o machucou",
+   "depois": "Golpeou-lhe o lado, ou o feriu",
+   "motivo": "R-jo19-31 (revisor): «percussit, aut vulneravit»"
+  },
+  {
+   "bloco": "secao 11 trecho 6",
+   "antes": "como a respeito de um homem nu",
+   "depois": "como a respeito de um mero homem",
+   "motivo": "R-jo19-32 (revisor): «de nudo homine»: um mero homem"
+  },
+  {
+   "bloco": "secao 11 trecho 17",
+   "antes": "que nada julgo mais amargo",
+   "depois": "do que a qual nada julgo mais amargo",
+   "motivo": "R-jo19-33 (revisor): «qua»: comparativo"
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "antes": "Lucas recorda, cap. 22,",
+   "depois": "Lucas recorda, cap. 23,",
+   "motivo": "R-jo19-34 (revisor): D5: Parma imprime «cap. 22»; a leitura é «23» (Lc 23,2)"
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "antes": "como diz o Apóstolo, 2Cor 5)",
+   "depois": "como diz o Apóstolo, 1Cor 5)",
+   "motivo": "R-jo19-35 (revisor): D5: Parma imprime «2 Corinth. 5»; a leitura é «1» (1Cor 5,7)"
+  },
+  {
+   "bloco": "secao 7 trecho 9",
+   "antes": "o Apóstolo em Ef 4:",
+   "depois": "o Apóstolo em Ef 3:",
+   "motivo": "R-jo19-36 (revisor): D5: Parma imprime «Ephes. 4»; a leitura é «3» (Ef 3,18)"
+  },
+  {
+   "bloco": "secao 11 trecho 1",
+   "antes": "@trecho Crisóstomo | hom. 82",
+   "depois": "@trecho Crisóstomo | hom. 84",
+   "motivo": "R-jo19-37 (revisor): D5: Parma imprime «hom. 82»; a leitura é «84», a das indicações vizinhas"
+  },
+  {
+   "bloco": "secao 11 trecho 15",
+   "antes": "@trecho Crisóstomo | hom. 44",
+   "depois": "@trecho Crisóstomo | hom. 84",
+   "motivo": "R-jo19-38 (revisor): D5: Parma imprime «hom. 44»; a leitura é «84», a das indicações vizinhas"
+  },
+  {
+   "bloco": "secao 4 trecho 5",
+   "antes": "como o tribunal é o juízo, assim",
+   "depois": "como o tribunal é dos juízes, assim",
+   "motivo": "R-jo19-39 (revisor): D5: Parma imprime «judicium»; a leitura é «judicum», em paralelo com «regum» e «doctorum»"
+  },
+  {
+   "bloco": "secao 6 trecho 3",
+   "antes": "seu monte santo: acrescentou: “Pede-me",
+   "depois": "seu monte santo:” acrescentou: “Pede-me",
+   "motivo": "R-jo19-40 (revisor): Parma fecha a citação do Sl 2 antes de «subjecit» (D6 l459:1052:2517)"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "secao 1 evangelho",
@@ -16,7 +257,7 @@
   {
    "bloco": "secao 1 trecho 2",
    "latim": "Quia enim Pilatus dixit eum regem Judaeorum. schaema ei contumeliae de reliquo apponunt.",
-   "traducao": "Como Pilatos o dissera rei dos judeus, daí por diante lhe aplicam a figura da injúria.",
+   "traducao": "Como, com efeito, Pilatos o dissera rei dos judeus, daí por diante lhe aplicam a figura da injúria.",
    "nota": "O latim traz ponto depois de «Judaeorum» e minúscula em «schaema»: vírgula na tradução, e a frase é refeita em português; «schaema» (do grego) → «figura»; «de reliquo» → «daí por diante»; «Quia enim» causal → «Como»."
   },
   {
@@ -40,7 +281,7 @@
   {
    "bloco": "secao 1 trecho 6",
    "latim": "Ut autem convicium quod a militibus factum erat in eum, videntes respirent a passione, coronatum Jesum adduxit ad eos: unde sequitur Exivit iterum Pilatus foras",
-   "traducao": "Para que, porém, vendo o insulto que fora feito contra ele pelos soldados, descansem da paixão, levou-lhes Jesus coroado: por isso se segue: Saiu de novo Pilatos para fora",
+   "traducao": "Para que, porém, vendo o insulto que fora feito contra ele pelos soldados, descansem da própria paixão, levou-lhes Jesus coroado: por isso se segue: Saiu de novo Pilatos para fora",
    "nota": "«videntes» (os judeus) e «respirent»; o latim traz «unde sequitur Exivit» sem sinal: pus dois-pontos e perguntei em G; «convicium» → «insulto»; «respirent a passione» → «descansem da paixão»."
   },
   {
@@ -52,7 +293,7 @@
   {
    "bloco": "secao 2 trecho 3",
    "latim": "et unigenitus est Dei Filius, et rex a Deo constitutus super Sion montem sanctum ejus: et utrumque nunc demonstraret, nisi quanto erat potentior, tanto mallet esse patientior.",
-   "traducao": "ele é o Filho Unigênito de Deus, e o rei constituído por Deus sobre Sião, seu monte santo: e ambos os mostraria agora, se, quanto era mais poderoso, tanto não preferisse ser mais paciente.",
+   "traducao": "ele é o Filho unigênito de Deus, e o rei constituído por Deus sobre Sião, seu monte santo: e ambos os mostraria agora, se, quanto era mais poderoso, tanto não preferisse ser mais paciente.",
    "nota": "«unigenitus» → «Unigênito» (a lição do ciclo 4 distingue de «unicus»); «utrumque» → «ambos»; «nisi quanto ... tanto» → «se, quanto ... tanto não»."
   },
   {
@@ -63,9 +304,9 @@
   },
   {
    "bloco": "secao 2 trecho 5",
-   "latim": "Hoc autem potest congruere ei quod Lucas commemorat. cap. 22. in accusatione Judaeorum dictum: «Hunc invenimus subvertentem gentem nostram:» ut adjungatur: Quia Filium. Dei se fecit.",
-   "traducao": "Isto, porém, pode concordar com o que Lucas recorda, cap. 22, dito na acusação dos judeus: “Achamos este subvertendo a nossa nação:” de modo que se acrescente: Porque se fez Filho de Deus.",
-   "nota": "Pontuação estranha: «commemorat. cap. 22. in accusatione» (pontos antes de minúscula) passa a vírgulas, e «Quia Filium. Dei» (ponto no meio) é traduzido sem o ponto; «cap. 22» é o número do latim (a passagem é Lc 23,2); «Quia» causal → «Porque»: perguntado em G; «commemorat» → «recorda»."
+   "latim": "Hoc autem potest congruere ei quod Lucas commemorat. cap. 22. in accusatione Judaeorum dictum: «Hunc invenimus subvertentem gentem nostram:» ut adjungatur: Quia Filium Dei se fecit.",
+   "traducao": "Isto, porém, pode concordar com o que Lucas recorda, cap. 23, dito na acusação dos judeus: “Achamos este subvertendo a nossa nação:” de modo que se acrescente: Porque se fez Filho de Deus.",
+   "nota": "Pontuação estranha: «commemorat. cap. 22. in accusatione» (pontos antes de minúscula) passa a vírgulas, e «Quia Filium. Dei» (ponto no meio) é traduzido sem o ponto; «cap. 22» é o número do latim (a passagem é Lc 23,2); «Quia» causal → «Porque»: perguntado em G; «commemorat» → «recorda». Revisor (ciclo 6): «.» → «∅», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6)."
   },
   {
    "bloco": "secao 2 trecho 7",
@@ -99,21 +340,21 @@
   },
   {
    "bloco": "secao 3 trecho 4",
-   "latim": "Discamus ergo quid dixit, quod et per Apostolum docuit Rom. 13, quia «non est potestas nisi a Deo:» et quia plus peccat qui potestati innocentem occidendum livore tradit, quam potestas Ipsa si eum timore alicujus majoris potestatis occidit.",
+   "latim": "Discamus ergo quid dixit, quod et per Apostolum docuit Rom. 13, quia «non est potestas nisi a Deo:» et quia plus peccat qui potestati innocentem occidendum livore tradit, quam potestas ipsa si eum timore alicujus majoris potestatis occidit.",
    "traducao": "Aprendamos, pois, o que disse, o que também ensinou pelo Apóstolo, Rm 13, que “não há poder senão de Deus:” e que peca mais quem entrega por rancor ao poder um inocente para ser morto, do que o próprio poder, se o mata por temor de algum poder maior.",
-   "nota": "«quia» duplo depois de «docuit» → «que ... e que»; «Apostolum» → «o Apóstolo» (Paulo); «potestas Ipsa» (com «I» maiúsculo no latim) → «o próprio poder»; «occidendum» → «para ser morto»; perguntado em G."
+   "nota": "«quia» duplo depois de «docuit» → «que ... e que»; «Apostolum» → «o Apóstolo» (Paulo); «potestas Ipsa» (com «I» maiúsculo no latim) → «o próprio poder»; «occidendum» → «para ser morto»; perguntado em G. Revisor (ciclo 6): «I» → «i», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6)."
   },
   {
    "bloco": "secao 3 trecho 4",
    "latim": "Talem quippe Deus dederat illi potestatem ut esset etiam sub Caesaris potestate: quapropter inquit: Non haberes adversum me potestatem ullam, idest quantulamcumque habes, nisi hoc ipsum, quidquid est tibi esset datum desuper.",
-   "traducao": "Tal poder, com efeito, Deus lhe dera, que estivesse também sob o poder de César: por isso diz: Não terias poder algum contra mim, isto é, o quanto quer que tenhas, se isto mesmo, o que quer que seja, não te fosse dado do alto.",
+   "traducao": "Tal poder, com efeito, Deus lhe dera, que estivesse também sob o poder de César: por isso diz: Não terias poder algum contra mim, isto é, por pouco que tenhas, se isto mesmo, o que quer que seja, não te fosse dado do alto.",
    "nota": "«ut esset» (consecutiva) → «que estivesse»; «quapropter» → «por isso»; «quantulamcumque habes» → «o quanto quer que tenhas»; «quidquid est» → «o que quer que seja»; o texto «quidquid est tibi esset datum» tem dois verbos «est ... esset» seguidos: traduzi à letra e perguntei em G."
   },
   {
    "bloco": "secao 3 trecho 4",
-   "latim": "Sed quia Scio quantum sit, non enim tantum est ut tibi omni modo liberum sit, propterea qui tradidit me tibi, majus peccatum habet.",
+   "latim": "Sed quia scio quantum sit, non enim tantum est ut tibi omni modo liberum sit, propterea qui tradidit me tibi, majus peccatum habet.",
    "traducao": "Mas porque Sei quanto é, não é, com efeito, tanto que te seja livre de todo modo, por isso quem me entregou a ti tem pecado maior.",
-   "nota": "«Scio» com maiúscula no latim: mantive «Sei» com maiúscula, como Parma imprime; o sujeito de «Scio» é o Senhor; «quantum sit» (interrogativa indireta) → «quanto é»."
+   "nota": "«Scio» com maiúscula no latim: mantive «Sei» com maiúscula, como Parma imprime; o sujeito de «Scio» é o Senhor; «quantum sit» (interrogativa indireta) → «quanto é». Revisor (ciclo 6): «S» → «s», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6)."
   },
   {
    "bloco": "secao 3 trecho 5",
@@ -142,7 +383,7 @@
   {
    "bloco": "secao 4 trecho 5",
    "latim": "Sicut enim tribunal est judicium, sic thronus vel solium regum, et cathedra doctorum.",
-   "traducao": "Pois, como o tribunal é o juízo, assim o trono ou sólio é dos reis, e a cátedra dos doutores.",
+   "traducao": "Pois, como o tribunal é dos juízes, assim o trono ou sólio é dos reis, e a cátedra dos doutores.",
    "nota": "Elipse do verbo no segundo membro («sic thronus ... est regum»): completei «é» e perguntei em G; «vel» no meio → «ou»; «Glossa» é o autor do trecho."
   },
   {
@@ -160,7 +401,7 @@
   {
    "bloco": "secao 4 trecho 8",
    "latim": "propterea Marcus ea hora qua Christus a militibus crucifixus est praetermissa, tertiam potius horam recordatus expressit",
-   "traducao": "por isso Marcos, omitida aquela hora em que Cristo foi crucificado pelos soldados, mencionando antes a hora terceira, a exprimiu",
+   "traducao": "por isso Marcos, omitida aquela hora em que Cristo foi crucificado pelos soldados, lembrou antes a hora terceira e a exprimiu",
    "nota": "«praetermissa» (ablativo absoluto) → «omitida»; «recordatus» (depoente) → «mencionando»; «potius» → «antes»."
   },
   {
@@ -171,20 +412,20 @@
   },
   {
    "bloco": "secao 4 trecho 8",
-   "latim": "«pascha enim nostrum (ut dicit ApoStolus, 2 Corinth. 5) immolatus est Christus:»",
-   "traducao": "“pois a nossa Páscoa (como diz o Apóstolo, 2Cor 5) foi imolada, Cristo:”",
-   "nota": "«ApoStolus» (S maiúsculo no meio) → «Apóstolo»; «2 Corinth. 5» → «2Cor 5» (o número do latim; a passagem é 1Cor 5,7: perguntado em G); parênteses do texto mantidos."
+   "latim": "«pascha enim nostrum (ut dicit Apostolus, 2 Corinth. 5) immolatus est Christus:»",
+   "traducao": "“pois a nossa Páscoa (como diz o Apóstolo, 1Cor 5) foi imolada, Cristo:”",
+   "nota": "«ApoStolus» (S maiúsculo no meio) → «Apóstolo»; «2 Corinth. 5» → «2Cor 5» (o número do latim; a passagem é 1Cor 5,7: perguntado em G); parênteses do texto mantidos. Revisor (ciclo 6): «S» → «s», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6)."
   },
   {
    "bloco": "secao 4 trecho 9",
-   "latim": "Solvunt autem quidam, quod ex peccato scriptoris contigerit apud graecos: nam quaedam littera graeca nomine gamma cujus talis est figura γ, tertiam horam importat: quaedam autem figura, quae ab eis vocatur episemon, quae talis est ϛ, sextam horam Importat.",
-   "traducao": "Alguns resolvem, porém, que isto aconteceu por erro do escritor entre os gregos: pois certa letra grega de nome gama, cuja figura é assim γ, indica a hora terceira; certa figura, porém, que por eles se chama episemon, que é assim ϛ, indica a hora sexta.",
-   "nota": "«quidam» → «alguns»; «graecos» → «gregos» (minúscula); o grego (γ, ϛ) fica igual; «importat» → «indica» (com «Importat» de I maiúsculo no latim)."
+   "latim": "Solvunt autem quidam, quod ex peccato scriptoris contigerit apud graecos: nam quaedam littera graeca nomine gamma cujus talis est figura γ, tertiam horam importat: quaedam autem figura, quae ab eis vocatur episemon, quae talis est ϛ, sextam horam importat.",
+   "traducao": "Alguns resolvem, porém, que isto aconteceu por erro do copista entre os gregos: pois certa letra grega de nome gama, cuja figura é assim γ, indica a hora terceira; certa figura, porém, que por eles se chama episemon, que é assim ϛ, indica a hora sexta.",
+   "nota": "«quidam» → «alguns»; «graecos» → «gregos» (minúscula); o grego (γ, ϛ) fica igual; «importat» → «indica» (com «Importat» de I maiúsculo no latim). Revisor (ciclo 6): «I» → «i», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6)."
   },
   {
    "bloco": "secao 4 trecho 9",
    "latim": "Ex negligentia ergo scriptorum, praecedens figura cedere potuit in sequentem.",
-   "traducao": "Por negligência, pois, dos escritores, a figura precedente pôde passar à seguinte.",
+   "traducao": "Por negligência, pois, dos copistas, a figura precedente pôde passar à seguinte.",
    "nota": "«cedere in» → «passar a»; «praecedens» → «precedente»."
   },
   {
@@ -232,7 +473,7 @@
   {
    "bloco": "secao 5 trecho 8",
    "latim": "Favorabilis interpretatio et mulcens aurem populi, nec tamen vera. Extra urbem enim et foris portam loca sunt in quibus truncantur capita damnatorum, et Calvariae, quasi decollatorum, sumpsere nomen.",
-   "traducao": "Interpretação favorável e que afaga o ouvido do povo, mas não verdadeira. Fora da cidade, com efeito, e fora da porta, há lugares em que se cortam as cabeças dos condenados, e as Calvárias, como dos decapitados, tomaram o nome.",
+   "traducao": "Interpretação favorável e que afaga o ouvido do povo, mas não verdadeira. Fora da cidade, com efeito, e fora da porta, há lugares em que se cortam as cabeças dos condenados, e tomaram o nome de Calvário, como dos decapitados.",
    "nota": "Indicação «super Matth. (cap. 27)» → «sobre Mateus (cap. 27)»; «Calvariae» (plural, os lugares) → «as Calvárias»; «sumpsere» → «tomaram»."
   },
   {
@@ -250,14 +491,14 @@
   {
    "bloco": "secao 5 trecho 9",
    "latim": "in hoc prophetiam implentes, quoniam «cum iniquis reputatus est:» Isai 53.",
-   "traducao": "nisto cumprindo a profecia, de que “foi contado entre os iníquos:” Is 53.",
+   "traducao": "nisto cumprindo a profecia: “foi contado entre os iníquos:” Is 53.",
    "nota": "«quoniam» + citação → «de que»; «Isai 53» (sem ponto, como no latim) → «Is 53»."
   },
   {
    "bloco": "secao 6 trecho 3",
-   "latim": "Sed Judaeorum tantum rex Christus est, an etiam Gentium? Immo et Gentium: cum enim dixisset Psal. 2: «Ego autem sum constitutus rex ab eo super Sion montem sanctum ejus: subjecit: «Postula a me, et dabo tibi Gentes hereditatem tuam»",
-   "traducao": "Mas Cristo é rei só dos judeus, ou também das nações? Sim, também das nações: com efeito, tendo dito no Sl 2: “Eu, porém, fui constituído rei por ele sobre Sião, seu monte santo: acrescentou: “Pede-me, e dar-te-ei as nações por herança”",
-   "nota": "Aspas: o latim abre duas e fecha uma (a primeira não fecha antes de «subjecit»): mantive duas de abertura e uma de fecho; «Gentium» → «nações»; «Psal. 2» → «Sl 2»; «tantum» → «só» (antes da palavra)."
+   "latim": "Sed Judaeorum tantum rex Christus est, an etiam Gentium? Immo et Gentium: cum enim dixisset Psal. 2: «Ego autem sum constitutus rex ab eo super Sion montem sanctum ejus:» subjecit: «Postula a me, et dabo tibi Gentes hereditatem tuam»",
+   "traducao": "Mas Cristo é rei só dos judeus, ou também das nações? Sim, também das nações: com efeito, tendo dito no Sl 2: “Eu, porém, fui constituído rei por ele sobre Sião, seu monte santo:” acrescentou: “Pede-me, e dar-te-ei as nações por herança”",
+   "nota": "Aspas: o latim abre duas e fecha uma (a primeira não fecha antes de «subjecit»): mantive duas de abertura e uma de fecho; «Gentium» → «nações»; «Psal. 2» → «Sl 2»; «tantum» → «só» (antes da palavra). Revisor (ciclo 6): «∅» → «»», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6)."
   },
   {
    "bloco": "secao 6 trecho 3",
@@ -309,9 +550,9 @@
   },
   {
    "bloco": "secao 7 trecho 6",
-   "latim": "Matthaeus dicendo, cap. 27: «Diviserunt vestimenta ejus, sortem mittentes,». totam divisionem vestimentorum voluit intelligi",
+   "latim": "Matthaeus dicendo, cap. 27: «Diviserunt vestimenta ejus, sortem mittentes,» totam divisionem vestimentorum voluit intelligi",
    "traducao": "Mateus, dizendo, cap. 27: “Repartiram as suas vestes, lançando sorte,” quis que toda a divisão das vestes se entendesse",
-   "nota": "O ponto depois da aspa de fecho («,». totam») passou a vírgula: só de pontuação; perguntado em G; «diviserunt» → «repartiram»."
+   "nota": "O ponto depois da aspa de fecho («,». totam») passou a vírgula: só de pontuação; perguntado em G; «diviserunt» → «repartiram». Revisor (ciclo 6): «.» → «∅», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6)."
   },
   {
    "bloco": "secao 7 trecho 6",
@@ -321,14 +562,14 @@
   },
   {
    "bloco": "secao 7 trecho 6",
-   "latim": "Si autem caritas et supereminentiorem habet viam, et supereminet scientiae, et super omnia praecepta est, secundum illud Coloss. 3: «Super omnia autem haec caritatem habete:». merito vestis, qua significatur, desuper contexta perhibetur.",
+   "latim": "Si autem caritas et supereminentiorem habet viam, et supereminet scientiae, et super omnia praecepta est, secundum illud Coloss. 3: «Super omnia autem haec caritatem habete:» merito vestis, qua significatur, desuper contexta perhibetur.",
    "traducao": "Se, porém, a caridade tem também caminho mais excelente, e sobreexcede a ciência, e está acima de todos os preceitos, segundo aquilo de Cl 3: “Sobre todas estas coisas tende a caridade:” com razão a veste, pela qual é significada, diz-se tecida de cima.",
-   "nota": "O ponto depois da aspa de fecho («habete:». merito») passou a vírgula; «Coloss.» → «Cl»; «supereminentiorem habet viam» → «tem caminho mais excelente» (alusão a 1Cor 12,31); «perhibetur» → «diz-se»."
+   "nota": "O ponto depois da aspa de fecho («habete:». merito») passou a vírgula; «Coloss.» → «Cl»; «supereminentiorem habet viam» → «tem caminho mais excelente» (alusão a 1Cor 12,31); «perhibetur» → «diz-se». Revisor (ciclo 6): «.» → «∅», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6)."
   },
   {
    "bloco": "secao 7 trecho 9",
    "latim": "Et tamen ea significari recte intelligitur quod ait Apostolus Ephes. 4: «Quae sit latitudo, longitudo, altitudo, et profundum.»",
-   "traducao": "E contudo entende-se retamente que ela significa o que diz o Apóstolo em Ef 4: “Qual seja a largura, o comprimento, a altura e a profundidade.”",
+   "traducao": "E contudo entende-se retamente que ela significa o que diz o Apóstolo em Ef 3: “Qual seja a largura, o comprimento, a altura e a profundidade.”",
    "nota": "«ea significari ... quod ait» → «ela significa o que diz»; «Ephes. 4» é o número do latim (a passagem é Ef 3,18: perguntado em G); «Apostolus» → «o Apóstolo»."
   },
   {
@@ -436,7 +677,7 @@
   {
    "bloco": "secao 8 trecho 9",
    "latim": "Tunc enim divina facturus, non divinitatis, sed humanitatis vel infirmitatis matrem velut incognitam repellebat; nunc autem humana jam patiens, ex qua factus fuerat homo, affectu commendabat humano.",
-   "traducao": "Então, com efeito, prestes a fazer coisas divinas, repelia como desconhecida a mãe, não da divindade, mas da humanidade ou da fraqueza; agora, porém, já padecendo coisas humanas, de que fora feito homem, recomendava-a com afeto humano.",
+   "traducao": "Então, com efeito, prestes a fazer coisas divinas, repelia como desconhecida a mãe, não da divindade, mas da humanidade ou da fraqueza; agora, porém, já padecendo coisas humanas, recomendava com afeto humano aquela de quem fora feito homem.",
    "nota": "«non divinitatis, sed humanitatis» (genitivos de «matrem») → «a mãe, não da divindade, mas da humanidade»; «ex qua» → «de que»; «velut incognitam» → «como desconhecida»."
   },
   {
@@ -478,13 +719,13 @@
   {
    "bloco": "secao 9 trecho 3",
    "latim": "Hyssopum autem, cui circumposuerunt spongiam aceto plenum, quoniam herba est humilis et pectus purgat, Christi humilitatem congruenter accipimus; quam circumdederunt, et se circumvenisse putaverunt",
-   "traducao": "O hissopo, porém, em torno do qual puseram a esponja cheia de vinagre, porque é erva humilde e purga o peito, entendemo-lo convenientemente como a humildade de Cristo; esta, que cercaram, julgaram também tê-la cercado",
+   "traducao": "O hissopo, porém, em torno do qual puseram a esponja cheia de vinagre, porque é erva humilde e purga o peito, entendemo-lo convenientemente como a humildade de Cristo; a qual cercaram, e julgaram tê-lo enganado",
    "nota": "«cui circumposuerunt» → «em torno do qual puseram»; «quam circumdederunt, et se circumvenisse putaverunt»: «circumvenire» (cercar ou enganar) com objeto subentendido; traduzi «julgaram também tê-la cercado» e perguntei em G; «quoniam» causal → «porque»."
   },
   {
    "bloco": "secao 9 trecho 4",
    "latim": "Quidam vero hyssopum dicunt vocari arundinem: nam frondes habet arundini consimiles.",
-   "traducao": "Alguns, porém, dizem que o caniço se chama hissopo: pois tem folhas muito semelhantes ao caniço.",
+   "traducao": "Alguns, porém, dizem que o hissopo se chama caniço: pois tem folhas muito semelhantes ao caniço.",
    "nota": "«hyssopum ... vocari arundinem» (dois acusativos: o hissopo é chamado caniço): li «o caniço se chama hissopo»; alternativa em G: «o hissopo se chama caniço»; «consimiles» → «muito semelhantes»."
   },
   {
@@ -502,7 +743,7 @@
   {
    "bloco": "secao 10 trecho 3",
    "latim": "Non crura tollerentur, sed hi quibus ideo frangebantur ut morerentur, ex ligno, ne pendentes in crucibus magnum diem festum sui diurni cruciatus horrore foedarent.",
-   "traducao": "Não as pernas seriam retiradas, mas aqueles a quem eram quebradas, por isso, para que morressem, do madeiro, para que, pendentes nas cruzes, não manchassem o grande dia de festa com o horror do seu suplício diurno.",
+   "traducao": "Não que as pernas fossem retiradas, mas que aqueles a quem eram quebradas para que morressem fossem retirados do madeiro, para que, pendentes nas cruzes, não manchassem o grande dia de festa com o horror do seu suplício diurno.",
    "nota": "Frase elíptica (sem verbo depois de «sed hi»): o verbo «tollerentur» se subentende; traduzi sem completar e perguntei em G; «ex ligno» → «do madeiro»; «sui» (dos pendentes) → «do seu»."
   },
   {
@@ -525,9 +766,9 @@
   },
   {
    "bloco": "secao 10 trecho 7",
-   "latim": "O mors, unde mortui reviviscunt!. Quid isto sanguine mundius, quid Isto vulnere salubrius?",
+   "latim": "O mors, unde mortui reviviscunt! Quid isto sanguine mundius, quid isto vulnere salubrius?",
    "traducao": "Ó morte, de onde os mortos revivem! Que mais puro que este sangue, que mais salutar que esta ferida?",
-   "nota": "O latim traz «!.» (ponto depois do ponto de exclamação) e «Isto» com maiúscula: tirei o ponto e pus minúscula; perguntado em G."
+   "nota": "O latim traz «!.» (ponto depois do ponto de exclamação) e «Isto» com maiúscula: tirei o ponto e pus minúscula; perguntado em G. Revisor (ciclo 6): «.» → «∅»; «I» → «i», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6)."
   },
   {
    "bloco": "secao 10 trecho 9",
@@ -543,9 +784,9 @@
   },
   {
    "bloco": "secao 10 trecho 10",
-   "latim": "et futura personans mysteria, et eum qui latebat in eis Inspiciens thesaurum.",
+   "latim": "et futura personans mysteria, et eum qui latebat in eis inspiciens thesaurum.",
    "traducao": "e fazendo ressoar os mistérios futuros, e olhando para aquele tesouro que neles se ocultava.",
-   "nota": "«Inspiciens» (maiúscula no meio da frase) e «eum ... thesaurum» (dois acusativos): li «olhando para aquele tesouro que neles se ocultava»; perguntado em G."
+   "nota": "«Inspiciens» (maiúscula no meio da frase) e «eum ... thesaurum» (dois acusativos): li «olhando para aquele tesouro que neles se ocultava»; perguntado em G. Revisor (ciclo 6): «I» → «i», visto na imagem de Parma ampliada pelo revisor (ciclo 6); o latim foi corrigido (D6)."
   },
   {
    "bloco": "secao 10 trecho 11",
@@ -580,7 +821,7 @@
   {
    "bloco": "secao 11 trecho 6",
    "latim": "Ferunt autem pigmenta, quae maxime corpus apta sunt quamplurimum conservare, et non permittere cito subjici corruptioni: adhuc enim ut de nudo homine disponebant, sed tamen multam dilectionem demonstrabant.",
-   "traducao": "Trazem, porém, aromas, que são aptos para conservar o corpo o mais possível, e não permitir que logo se submeta à corrupção: ainda, com efeito, dispunham como a respeito de um homem nu, mas contudo demonstravam muita dileção.",
+   "traducao": "Trazem, porém, aromas, que são aptos para conservar o corpo o mais possível, e não permitir que logo se submeta à corrupção: ainda, com efeito, dispunham como a respeito de um mero homem, mas contudo demonstravam muita dileção.",
    "nota": "«pigmenta» → «aromas»; «de nudo homine» → «a respeito de um homem nu» (precedente de «nudum hominem»); «apta sunt ... conservare» → «são aptos para conservar»."
   },
   {
@@ -628,7 +869,7 @@
   {
    "bloco": "secao 11 trecho 17",
    "latim": "considerando vocem illam Matth. 25: «Ite maledicti in ignem aeternum,» qua nihil amarius aestimo.",
-   "traducao": "considerando aquela voz de Mt 25: “Ide, malditos, ao fogo eterno,” que nada julgo mais amargo.",
+   "traducao": "considerando aquela voz de Mt 25: “Ide, malditos, ao fogo eterno,” do que a qual nada julgo mais amargo.",
    "nota": "«Matth. 25» → «Mt 25»; «Ite» → «Ide»; «qua nihil amarius aestimo» → «que nada julgo mais amargo»; a voz do Teofilato está na primeira pessoa."
   },
   {
@@ -702,9 +943,60 @@
    "le": "23",
    "traducao": "João, porém, aqui não contradiz os outros",
    "nota": "indicação «lib. 3, cap. 25» → «cap. 23»."
+  },
+  {
+   "chave": "l457:883:264",
+   "bloco": "secao 2 trecho 5",
+   "parma": "22.",
+   "le": "23",
+   "traducao": "Lucas recorda, cap. 23,",
+   "nota": "«22» → «23». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
+  },
+  {
+   "chave": "l458:479:1425",
+   "bloco": "secao 4 trecho 8",
+   "parma": "2",
+   "le": "1",
+   "traducao": "como diz o Apóstolo, 1Cor 5)",
+   "nota": "«2» → «1». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
+  },
+  {
+   "chave": "l460:1755:536",
+   "bloco": "secao 7 trecho 9",
+   "parma": "4:",
+   "le": "3",
+   "traducao": "o Apóstolo em Ef 3:",
+   "nota": "«4» → «3». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
+  },
+  {
+   "chave": "l457:2341:3054",
+   "bloco": "secao 4 trecho 5",
+   "parma": "judicium,",
+   "le": "judicum",
+   "traducao": "como o tribunal é dos juízes, assim",
+   "nota": "«judicium» → «judicum». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
+  },
+  {
+   "chave": "l463:2259:2419",
+   "bloco": "secao 8 trecho 2",
+   "parma": "44",
+   "le": "84",
+   "traducao": "@trecho Crisóstomo | hom. 84",
+   "nota": "«44» → «84». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
+  },
+  {
+   "chave": "l462:2263:3487",
+   "bloco": null,
+   "parma": "82",
+   "le": "84",
+   "traducao": "Julgando José estar extinto o furor dos judeus",
+   "nota": "«82» → «84». Achado na revisão do ciclo 6 (D5, visto na imagem de Parma)."
   }
  ],
  "exames": {
-  "secao 4 trecho 8: frases": "O trecho de Agostinho (tratado 117) tem três períodos longos no latim, com duas perguntas e várias orações ligadas por «ut», «quia» e dois-pontos; a tradução os divide em cinco frases: a pergunta («Que é, pois, o que Marcos diz ... soldados?»), o período final de «Para que entendamos ...», «Mas porque os judeus ...», «Há também outra solução ...» e «Parasceve, porém, em latim é preparação ...». O sentido e a ordem do latim não mudaram, e nada foi acrescentado."
+  "secao 4 trecho 8: frases": "O trecho de Agostinho (tratado 117) tem três períodos longos no latim, com duas perguntas e várias orações ligadas por «ut», «quia» e dois-pontos; a tradução os divide em cinco frases: a pergunta («Que é, pois, o que Marcos diz ... soldados?»), o período final de «Para que entendamos ...», «Mas porque os judeus ...», «Há também outra solução ...» e «Parasceve, porém, em latim é preparação ...». O sentido e a ordem do latim não mudaram, e nada foi acrescentado.",
+  "secao 2 trecho 5: algarismos": "O latim traz «cap. 22» e a tradução «cap. 23»: é o erro D5 l457:883:264 (Lc 23,2); a diferença é a leitura registrada, não omissão.",
+  "secao 4 trecho 8: algarismos": "O latim traz «2 Corinth. 5» e a tradução «1Cor 5»: é o erro D5 l458:479:1425 (1Cor 5,7); a diferença é a leitura registrada, não omissão.",
+  "secao 7 trecho 9: algarismos": "O latim traz «Ephes. 4» e a tradução «Ef 3»: é o erro D5 l460:1755:536 (Ef 3,18); a diferença é a leitura registrada, não omissão."
  }
 }

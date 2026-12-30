@@ -450,6 +450,54 @@
    "antes": "id accepit AUGUSTINUS (tract. 112). Numquid",
    "depois": "id accepit\n\n@trecho Augustinus | (tract. 112).\nNumquid",
    "evidencia": "Trecho de Agostinho colado ao de Crisóstomo: Parma imprime «Evangelista vero et de praesenti morte id accepit» no fim da linha e «AUGUSTINUS ( tract. 112 ). Numquid autem non erant postea morituri?» na seguinte, o nome em versalete (p. 437, imagem 449). A ferramenta não abriu o trecho; achado na revisão do ciclo 5 de João (tarefa 2-03)."
+  },
+  {
+   "id": "S57",
+   "capitulo": 20,
+   "tipo": "mover para a indicação",
+   "antes": "@trecho Augustinus\n4 de Trinit. (cap. 20). Flatus ergo",
+   "depois": "@trecho Augustinus | 4 de Trinit. (cap. 20).\nFlatus ergo",
+   "evidencia": "A indicação ficou no começo do texto do trecho e não na indicação: Parma imprime «AUGUSTINUS, 4 de Trinit. (cap. 20). Flatus ergo ille» na mesma linha, o nome em versalete (p. 456, imagem 468). achado na revisão do ciclo 6 de João (tarefa 2-03)."
+  },
+  {
+   "id": "S58",
+   "capitulo": 21,
+   "tipo": "tirar chamada de nota",
+   "antes": "et in eo (()) quod",
+   "depois": "et in eo quod",
+   "evidencia": "«(())» é a chamada «(6)» de uma nota dos editores de Parma, lida mal pelo OCR, e por isso não saiu com as outras chamadas; a nota (6) da página diz «Al. et ideo eo quod etc.» (p. 463, imagem 475). A chamada sai do texto, como as outras; achado na revisão do ciclo 6 de João (tarefa 2-03)."
+  },
+  {
+   "id": "S59",
+   "capitulo": 6,
+   "tipo": "mover para a indicação",
+   "antes": "@trecho Hilarius\n3 de Trinitate. Quinque igitur",
+   "depois": "@trecho Hilarius | 3 de Trinitate.\nQuinque igitur",
+   "evidencia": "A indicação ficou no começo do texto do trecho e não na indicação: Parma imprime «HILARIUS, 3 de Trinitate. Quinque igitur» na mesma linha, o nome em versalete (p. 328, imagem 340). achado na revisão do ciclo 6 de João (tarefa 2-03)."
+  },
+  {
+   "id": "S60",
+   "capitulo": 6,
+   "tipo": "mover para a indicação",
+   "antes": "@trecho Hilarius\n8 de Trinitate. Signaculorum",
+   "depois": "@trecho Hilarius | 8 de Trinitate.\nSignaculorum",
+   "evidencia": "A indicação ficou no começo do texto do trecho e não na indicação: Parma imprime «HILARIUS, 8 de Trinitate. Signaculorum» na mesma linha, o nome em versalete (p. 332, imagem 344). achado na revisão do ciclo 6 de João (tarefa 2-03)."
+  },
+  {
+   "id": "S61",
+   "capitulo": 6,
+   "tipo": "mover para a indicação",
+   "antes": "@trecho Augustinus\n22 De civit. Dei (cap. 19). Sunt autem",
+   "depois": "@trecho Augustinus | 22 De civit. Dei (cap. 19).\nSunt autem",
+   "evidencia": "A indicação ficou no começo do texto do trecho e não na indicação: Parma imprime «AUGUSTINUS, 22 De civit. Dei (cap. 19). Sunt autem» na mesma linha, o nome em versalete (p. 337, imagem 349). A segunda indicação, «(Eodem lib. cap. 28)», fica no texto, como Parma a imprime; achado na revisão do ciclo 6 de João (tarefa 2-03)."
+  },
+  {
+   "id": "S62",
+   "capitulo": 6,
+   "tipo": "mover para a indicação",
+   "antes": "@trecho Hilarius\n8 de Trinitate (post princ.). De veritate",
+   "depois": "@trecho Hilarius | 8 de Trinitate (post princ.).\nDe veritate",
+   "evidencia": "A indicação ficou no começo do texto do trecho e não na indicação: Parma imprime «HILARIUS, 8 de Trinitate (post princ.). De veritate» na mesma linha, o nome em versalete (p. 338, imagem 350). achado na revisão do ciclo 6 de João (tarefa 2-03)."
   }
  ]
 }
