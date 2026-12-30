@@ -1,7 +1,7 @@
 @capitulo 10 | Parma p. 370–378
 @lingua pt-BR
 @original latim/jo10.txt (texto latino de trabalho, Parma, Etapa 1)
-@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 6, 2026-12-31); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 7, 2026-12-30); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo10.json
 
 @secao 1 | Vulgata Jo 10,1-6 | atual Jo 10,1-6 | Parma p. 370 (Evangelho), p. 371–372 (comentário)
