@@ -1,0 +1,74 @@
+@capitulo 10 | Parma p. 370–378
+@lingua pt-BR
+@original latim/jo10.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 6, 2026-12-31); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo10.json
+@parcial secoes 1-1
+
+@secao 1 | Vulgata Jo 10,1-6 | atual Jo 10,1-6 | Parma p. 370 (Evangelho), p. 371–372 (comentário)
+
+@evangelho
+Em verdade, em verdade vos digo: quem não entra pela porta no redil das ovelhas, mas sobe por outra parte, esse é ladrão e salteador: quem, porém, entra pela porta, é pastor das ovelhas. A este o porteiro abre, e as ovelhas ouvem a sua voz. E chama pelo nome as suas próprias ovelhas, e as conduz para fora. E, quando tiver feito sair as suas próprias ovelhas, vai adiante delas; e as ovelhas o seguem, porque conhecem a sua voz. Ao estranho, porém, não seguem, mas fogem dele, porque não conhecem a voz dos estranhos. Este provérbio lhes disse Jesus; eles, porém, não entenderam o que lhes dizia.
+
+@trecho Crisóstomo | hom. 58
+Como o Senhor tinha discorrido sobre a cegueira dos judeus, para que não digam: Não é por nossa cegueira que não nos aproximamos de ti, mas nos afastamos de ti, como quem foge de um errante; quer mostrar que não é errante, mas pastor, pondo os sinais do ladrão e do pastor. E primeiro mostra quem é o errante e ladrão, dizendo: Em verdade, em verdade vos digo: quem não entra pela porta no redil das ovelhas, mas sobe por outra parte, esse é ladrão e salteador. Aqui, porém, insinua ocultamente tanto os que foram antes dele, como os que depois dele hão de vir, o Anticristo e os pseudocristos. Chamou, porém, porta as Escrituras: estas, com efeito, abrem o conhecimento de Deus, estas guardam as ovelhas, e não deixam que os lobos sobrevenham, fechando aos hereges a entrada. Quem, pois, não usa das Escrituras, mas sobe por outra parte, isto é, faz para si outro caminho, e não legítimo, este é ladrão. Diz, porém, Sobe, e não Entra, à semelhança do ladrão que quer transpor o muro, e tudo faz com perigo. Dizendo, porém, Por outra parte, insinuou ocultamente também os escribas, que ensinavam mandamentos e doutrinas de homens, e prevaricavam contra a lei. Se, porém, abaixo, diz que ele mesmo é a porta, não convém perturbar-se: pois proclama de modo diferente que ele é pastor e ovelha: porque nos conduz ao Pai, diz-se porta; porque, porém, cuida de nós, pastor.
+
+@trecho Agostinho | tratado 45
+Ou de outro modo. Muitos são os que, segundo certo costume desta vida, se dizem homens bons, que observam, por assim dizer, as coisas mandadas na lei, e não são cristãos, e quase sempre se jactam como os fariseus: Acaso também nós somos cegos? Como, porém, tudo isso que fazem, e não sabem a que fim referir, fazem-no em vão, o Senhor propôs uma semelhança do seu rebanho e da porta pela qual se entra no redil, dizendo: Em verdade, em verdade vos digo: quem não entra pela porta no redil das ovelhas, mas sobe por outra parte, esse é ladrão e salteador. Digam, pois, os pagãos, ou os judeus, ou os hereges: Vivemos bem: se não entram pela porta, que lhes aproveita? Para isto, com efeito, deve aproveitar a cada um o viver bem: para que lhe seja dado viver sempre: porque não se devem dizer que vivem bem os que ignoram, por cegueira, o fim do bem viver, ou o desprezam, por orgulho. Não há, porém, para ninguém verdadeira esperança de viver sempre, se não conhecer a vida, que é Cristo, e por esta porta entrar no redil. Quem, pois, quer entrar no redil, entre pela porta: não só pregue Cristo, mas busque a glória de Cristo, não a sua. Humilde, porém, é a porta, Cristo: quem entra por esta porta, convém que seja humilde, para poder entrar de cabeça sã. Quem, porém, não se humilha, mas se exalta, quer subir pelo muro; por isso é exaltado para cair. Procuram, pois, quase sempre tais homens persuadir até os homens a viver bem e a não ser cristãos: querem subir por outra parte, e roubar e matar. Tais, pois, são ladrões, porque o que é alheio dizem seu; salteadores, porque o que furtam matam.
+
+@trecho Crisóstomo | hom. 58
+Viste como descreveu o ladrão: considera também a definição do pastor: segue-se, com efeito: Quem, porém, entra pela porta, é pastor das ovelhas.
+
+@trecho Agostinho | Sobre as palavras do Senhor (sermão 49)
+Entra pela porta quem entra por Cristo, quem imita a paixão de Cristo, quem conhece a humildade de Cristo; para que, tendo-se Deus feito homem por nós, o homem conheça que não é Deus, mas homem. Quem, com efeito, quer parecer Deus sendo homem, não imita aquele que, sendo Deus, se fez homem. A ti, porém, não se diz: Sê algo menos do que és; mas: Reconhece o que és.
+
+@ligacao
+Segue-se: A este o porteiro abre.
+
+@trecho Crisóstomo | como acima
+Nada impede chamar porteiro a Moisés: ele é, com efeito, aquele a quem foram confiados os oráculos de Deus.
+
+@trecho Teofilato
+Ou então, o porteiro é o Espírito Santo, por quem as Escrituras, abertas para nós, indicam Cristo.
+
+@trecho Agostinho | tratado 46
+Ou de outro modo. Devemos entender que o porteiro é o próprio Senhor: pois entre si são muito mais diversos nas coisas humanas o pastor e a porta do que o porteiro e a porta; e contudo o Senhor se disse pastor e porta. Por que, pois, não entenderemos que ele é também o porteiro? Ele, com efeito, abre-se a si mesmo, que se expõe a si mesmo. Se procuras outra pessoa para porteiro, vê que o porteiro talvez seja o Espírito Santo, de quem o Senhor diz, abaixo em 16: Ele vos ensinará toda a verdade. A porta é Cristo, que é a verdade. Quem abre a porta senão quem ensina a verdade? Deve-se, porém, cuidar de que o porteiro não seja julgado maior que a porta, porque nas casas dos homens o porteiro é posto à frente da porta, e não a porta à frente do porteiro.
+
+@trecho Crisóstomo | hom. 58
+Como, porém, diziam que ele era enganador, e isto o certificavam pela infidelidade deles mesmos, dizendo, acima em 7: Algum dos príncipes creu nele? mostra agora que, por não lhe darem atenção, são excluídos da ordem das ovelhas: por isso se segue: As ovelhas ouvem a sua voz. Se, com efeito, é próprio do pastor entrar pela porta legítima, pela qual ele mesmo entrou; da congregação das ovelhas se afastam os que não o ouvem.
+
+@ligacao
+Segue-se: E chama pelo nome as suas próprias ovelhas.
+
+@trecho Agostinho | tratado 45
+Conhece, com efeito, os nomes dos predestinados: por isso diz aos discípulos, Lc 19: “Alegrai-vos de que os vossos nomes estão escritos no céu.”
+
+@ligacao
+Segue-se: E as conduz para fora.
+
+@trecho Crisóstomo | hom. 58
+Conduzia para fora as ovelhas quando as enviava, não para fora dos lobos, mas no meio dos lobos. Parece, porém, insinuar ocultamente também o cego: com efeito, a ele o conduziu para fora chamando-o do meio dos judeus, e ele ouviu a sua voz
+
+@trecho Agostinho | no lugar citado
+Mas também quem mais faz sair as ovelhas, senão quem lhes perdoa os pecados, para que, libertas das duras cadeias, possam segui-lo? Segue-se, com efeito: E, quando tiver feito sair as suas próprias ovelhas, vai adiante delas.
+
+@trecho Glosa
+Faz sair, com efeito, as ovelhas das trevas da ignorância para a luz, quando vai adiante delas, como na coluna de nuvem e de fogo.
+
+@trecho Crisóstomo | hom. 58
+Sem dúvida os pastores fazem o contrário, seguindo as ovelhas; mas ele mostra que faz o contrário, porque conduz as ovelhas à verdade.
+
+@trecho Agostinho | tratado 45
+E quem é que precedeu as ovelhas senão aquele que “ressuscitado dos mortos já não morre” Rm 6, e disse ao Pai, abaixo em 17: Os que me deste, quero que onde eu estou estejam também comigo?
+
+@ligacao
+Segue-se: E as ovelhas o seguem, porque conhecem a sua voz; ao estranho, porém, não seguem, mas fogem dele, porque não conhecem a voz dos estranhos.
+
+@trecho Crisóstomo | no lugar citado
+Chama estranhos os que andavam em torno de Teudas e de Judas, ou os que depois haverão de enganar outros, os pseudoapóstolos: para que não se diga que é um deles, separa-se deles em muitas coisas. Primeiro, pela doutrina das Escrituras, pelas quais Cristo conduzia os homens a si: eles, porém, afastavam os homens delas. Segundo, pela obediência das ovelhas: pois nele, na verdade, os homens creram não só vivo, mas também morto; a eles, porém, abandonaram logo.
+
+@trecho Teofilato
+Significa também o Anticristo, que, enganando por pouco tempo, não terá seguidores depois da sua morte.
+
+@trecho Agostinho | tratado 45
+Mas como se resolverá esta questão? Ouvem a voz de Cristo, às vezes, os que não são ovelhas; Judas, com efeito, ouviu, mas era lobo; e não ouvem as ovelhas: alguns, com efeito, dos que crucificaram Cristo, não ouviram, mas eram ovelhas. Mas dirá alguém: Quando não ouviam, não eram ovelhas: a voz ouvida mudou-os, e de lobos fez ovelhas. A mim, porém, ainda me move que por meio de Ezequiel o Senhor repreende os pastores, e diz entre outras coisas das ovelhas, cap. 34: “Não fizestes voltar a errante:” e diz errante, e chama-a ovelha. Não erraria, se ouvisse a voz do pastor; mas errou porque ouviu a voz de um estranho. Digo, pois: “O Senhor conhece os que são seus;” 2Tm 2: conhece os previstos, conhece os predestinados. Estes são as ovelhas, algumas vezes eles mesmos não o sabem; mas o pastor as conhece: muitas ovelhas, com efeito, estão fora, e muitos lobos dentro. Fala, pois, dos predestinados. Há, porém, alguma voz do pastor em que as ovelhas não ouvem os estranhos, em que as não ovelhas não ouvem Cristo. Qual é esta voz? “Quem perseverar até o fim, esse será salvo:” Mt 10. Esta voz não a negligencia o que é próprio, não a ouve o estranho. Segue-se: Este provérbio lhes disse Jesus; eles, porém, não entenderam o que lhes dizia. O Senhor, com efeito, apascenta com as coisas manifestas, exercita com as obscuras. Quando, porém, dois ouvem as palavras do Evangelho, um ímpio, outro piedoso, e talvez sejam tais que ambos não entendam: um diz: É verdade o que disse, e é bom o que disse; mas nós não entendemos: este, porque crê, já bate; é digno de que se lhe abra, se persistir em bater: outro diz: Nada disse; o qual ainda ouvirá, Is 7: “Se não crerdes, não entendereis.”
