@@ -1,0 +1,267 @@
+@capitulo 6 | Parma p. 326–341
+@lingua pt-BR
+@original latim/jo06.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 6, 2026-12-31); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo06.json
+@parcial secoes 1-3
+
+@secao 1 | Vulgata Jo 6,1-14 | atual Jo 6,1-14 | Parma p. 326 (Evangelho), p. 327–330 (comentário)
+
+@evangelho
+Depois disto, Jesus foi para o outro lado do mar da Galileia, que é o de Tiberíades; e seguia-o uma grande multidão, porque via os sinais que fazia sobre os que estavam enfermos. Subiu, pois, Jesus ao monte, e ali se sentava com os seus discípulos. Estava, porém, próxima a Páscoa, dia de festa dos judeus. Tendo, pois, Jesus levantado os olhos, e tendo visto que uma multidão muito grande vinha a ele, disse a Filipe: Donde compraremos pães para que estes comam? Dizia isto, porém, para o pôr à prova: pois ele mesmo sabia o que havia de fazer. Respondeu-lhe Filipe: Duzentos denários de pão não lhes bastam, para que cada um receba um pouco. Diz-lhe um dos seus discípulos, André, irmão de Simão Pedro: Está aqui um menino que tem cinco pães de cevada e dois peixes. Mas que é isto para tantos? Disse, pois, Jesus: Fazei que os homens se recostem. Havia, porém, muita erva no lugar. Recostaram-se, pois, os varões, em número de cerca de cinco mil. Tomou, pois, Jesus os pães, e, tendo dado graças, distribuiu-os aos que estavam recostados; semelhantemente também dos peixes, quanto queriam. Como, porém, ficaram saciados, disse aos seus discípulos: Recolhei os pedaços que sobraram, para que não se percam. Recolheram, pois, e encheram doze cestos de pedaços, dos cinco pães de cevada e dos dois peixes, que sobraram aos que tinham comido. Aqueles homens, pois, tendo visto o sinal que Jesus fizera, diziam: Este é verdadeiramente o Profeta que há de vir ao mundo.
+
+@trecho Crisóstomo | hom. 41
+Assim como os dardos, quando caem em algo duro, com grande ímpeto são dispersados para cá e para lá; mas, apanhados em algo mais mole, fixam-se e param: assim também, se atacarmos com ímpeto homens audazes, enfurecem-se mais; se, porém, cedermos, facilmente abrandamos a sua insânia. Por isso Cristo mitigou, retirando-se, o furor nascido dos discursos precedentes, indo à Galileia; não, contudo, aos mesmos lugares de onde subira a Jerusalém: não foi, com efeito, a Caná da Galileia, mas além do mar: por isso diz: Depois disto, Jesus foi para o outro lado do mar da Galileia, que é o de Tiberíades.
+
+@trecho Alcuíno
+Este mar, segundo a diversidade dos lugares, é chamado por diversos nomes; mas, quanto ao lugar presente, chama-se mar da Galileia pela província, e de Tiberíades pela cidade. Chama-se mar, porém, não porque a água seja amarga; mas, segundo o modo hebraico, as reuniões de todas as águas chamam-se mares: mar que o Senhor também atravessa frequentemente, para dispensar a palavra da pregação aos povos que ali moravam.
+
+@trecho Teofilato
+Passa, com efeito, de lugar em lugar provando a vontade do povo, e tornando mais ávidos e mais solícitos os homens de cada cidade: por isso se segue: E seguia-o uma grande multidão: porque via os sinais que fazia sobre os que estavam enfermos.
+
+@trecho Alcuíno
+A saber, que iluminava cegos, e outras coisas semelhantes. E deve-se saber que os que sanava no corpo, esses reformava igualmente na alma.
+
+@trecho Crisóstomo | hom. 40
+Com tamanha doutrina, porém, os pacientes eram movidos mais pelos sinais, o que era de mente mais grosseira. “Os sinais, com efeito (como diz Paulo, 1Cor 14), não são dados aos fiéis, mas aos infiéis.” Mais sábios, porém, eram aqueles de quem se diz em Mateus, cap. 6, que se espantavam com a sua doutrina. Mas por que não diz quais sinais viam ele fazer? Porque este evangelista procurou consumir a maior parte do livro nos discursos do Senhor. Segue-se: Subiu Jesus ao monte, e ali se sentava com os seus discípulos. Subiu ao monte, na verdade, por causa do sinal que havia de fazer. Mas o fato de ter feito subir consigo os discípulos era acusação da multidão que não o seguia. Subiu também ao monte, ensinando-nos a repousar dos tumultos e da perturbação que há no mundo: apta, com efeito, para a filosofia é a solidão. Segue-se: Estava, porém, próxima a Páscoa, dia de festa dos judeus. Vê como em todo um ano o evangelista não nos ensinou nada mais sobre os sinais de Cristo do que o fato de ter sanado o paralítico e o filho do régulo: não procurou, com efeito, anunciar tudo, mas, de muitas coisas, as grandes e as poucas. Como, pois, não subiu ao dia de festa? Pouco a pouco, com efeito, dissolvia a lei, tomando ocasião da malícia judaica.
+
+@trecho Teofilato
+Porque, com efeito, os judeus o perseguiam, tomando ocasião para retirar-se, excluiu a lei, insinuando aos que a observavam que, chegando a verdade, toda figura cessa; e que não se sujeita às leis, para celebrar as festas legais. E vê isto: que não era a festa de Cristo, mas dos judeus.
+
+@trecho Beda
+Se alguém, porém, considerar com diligência as palavras dos evangelistas, facilmente conhecerá que houve o espaço de um ano entre a decapitação de João e a paixão do Senhor. Com efeito, dizendo Mateus que o Senhor, ouvida a morte de João, retirou-se para um lugar deserto, e ali apascentou as multidões; e dizendo João que estava próxima a Páscoa dos judeus quando apascentou as multidões, demonstra-se claramente que, estando iminente a festividade pascal, João foi decapitado. Decorrido, porém, o espaço de um ano, Cristo padeceu na mesma festividade. Segue-se: Tendo, pois, Jesus levantado os olhos, e tendo visto que uma multidão muito grande vinha a ele, disse a Filipe: Donde compraremos pães para que estes comam? Disse: Tendo Jesus levantado os olhos, para que aprendêssemos que não erguia os olhos para cá e para lá; mas sentava-se com pudor, atento, com os seus discípulos.
+
+@trecho Crisóstomo | hom. 41
+Nem sequer se sentava simplesmente com os seus discípulos, mas falando-lhes diligentemente algo, e voltando-os para si. Em seguida, olhando, viu a multidão que vinha a ele. Por que razão, pois, Filipe? Sabia, com efeito, que a reunião dos seus discípulos precisava de maior doutrina. Tal era, porém, Filipe, que depois disse, abaixo em 14: Mostra-nos o Pai, e isso nos basta. Por isso, pois, primeiro o instruía. Pois, se se tivesse feito simplesmente, o milagre não apareceria tanto; agora, porém, primeiro obriga a confessar a carência, para que aprenda com mais certeza a grandeza do milagre; por isso se segue: Dizia isto, porém, para o pôr à prova. Não por ignorar o que devia ser dito por ele; mas isto foi dito à maneira humana. Assim como, com efeito, o que se diz, Aquele que perscruta os corações dos homens, não mostra perscrutação de ignorância, mas de pensamento certíssimo; assim, quando aqui diz que o pôs à prova, não diz outra coisa senão que sabia certíssimo. Mas é outra coisa dizer que o tornava mais provado, conduzindo-o, por tal interrogação, ao conhecimento certíssimo do sinal. Por isso também o evangelista, para que, pela fraqueza da locução, não suspeites alguma diminuição, acrescenta: Pois ele mesmo sabia o que havia de fazer.
+
+@trecho Alcuíno
+Interroga, pois, não para aprender o que ignora, mas para mostrar ao discípulo ainda rude a sua própria lentidão, que ele mesmo não podia ponderar em si.
+
+@trecho Teofilato
+Ou então, também para mostrá-lo aos outros, não como quem ignora o coração dele.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 2, cap. 46)
+Mas, se o Senhor, segundo a narração de João, tendo visto as multidões, perguntou a Filipe, pondo-o à prova, donde se podiam dar alimentos àquelas, pode causar dúvida como é verdade o que outros narraram, que antes os discípulos disseram ao Senhor que despedisse as multidões. Ao que ele respondeu, segundo Mateus, cap. 14: “Não têm necessidade de ir: dai-lhes vós de comer.” Entende-se, portanto, que depois destas palavras o Senhor olhou para a multidão, e disse a Filipe o que João menciona, e os outros omitiram.
+
+@trecho Crisóstomo | hom. 41
+Ou de outro modo. Uma coisa são aquelas, outra são estas, não feitas nos mesmos tempos.
+
+@trecho Teofilato
+Pondo, pois, o Senhor Filipe à prova para ver se tinha fé, achou-o ainda sujeito às paixões humanas: o que fica claro pelo que se segue: Respondeu-lhe Filipe: Duzentos denários de pão não lhes bastam, para que cada um receba um pouco.
+
+@trecho Alcuíno
+Nisto mostrou a sua lentidão: pois, se compreendesse perfeitamente a respeito do criador, não desconfiaria da largueza do poder dele.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 2, cap. 46)
+O que, porém, Filipe aqui em João responde, isto Marcos menciona como respondido pelos discípulos, querendo que se entenda que Filipe respondeu isto pela boca dos demais; embora também pudesse pôr, com a maior frequência, o número plural pelo singular.
+
+@trecho Teofilato
+Mas também a André o Senhor achou semelhante a Filipe, embora contemplando mais altamente a respeito dele: segue-se, com efeito: Diz-lhe um dos seus discípulos, André, irmão de Simão Pedro: Está aqui um menino que tem cinco pães de cevada e dois peixes.
+
+@trecho Crisóstomo | hom. 41
+Julgo, na verdade, que não sem causa ele diz isso: mas porque tinha ouvido o sinal que Eliseu fizera com pães de cevada: apascentou, com efeito, com vinte pães cem homens. Subiu, pois, com a mente a algo elevado; mas ao cume não pôde chegar: o que fica claro pelo que acrescenta: Mas que é isto para tantos? Julgava, com efeito, que quem fazia milagres havia de fazer, de menos, menos coisas, e de mais, mais coisas; mas isto não era verdade: semelhantemente, com efeito, lhe era fácil apascentar as multidões com mais e com menos: não precisava, com efeito, de matéria subjacente; mas, para que as criaturas não parecessem alheias à sua sabedoria, serve-se das próprias criaturas como matéria dos milagres.
+
+@trecho Teofilato
+Sejam confundidos os Maniqueus, que dizem que os pães e todas as coisas deste gênero foram criados por um Deus mau: porque Jesus Cristo, Filho do Deus bom, multiplicou os pães: pois, se fossem criaturas más, de modo algum o bom teria multiplicado coisas más.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 2, cap. 44)
+O que, porém, André sugeriu em João a respeito dos cinco pães e dos dois peixes, isto os demais, pondo o número plural pelo singular, referiram da pessoa dos discípulos.
+
+@trecho Crisóstomo | hom. 41
+Aprendamos aqui, nós que atendemos ao prazer, o que comiam aqueles homens admiráveis e grandes, e a quantidade do que se servia, e a vileza da sua mesa. Não aparecendo ainda os pães, mandou-os recostar-se, para que aprendas que as coisas que não existem existem para ele como existentes, como diz Paulo, Rm 14: “O que chama as coisas que não são, como as que são.” Segue-se, com efeito: Diz-lhes Jesus: Fazei que os homens se recostem.
+
+@trecho Alcuíno
+Dizemos, à letra, que os homens se recostam por comerem deitados, à maneira antiga; por isso se segue: Havia, porém, muita erva no lugar.
+
+@trecho Teofilato
+Isto é, erva verde: era, com efeito, a Páscoa, que se celebrava no primeiro mês da primavera. Segue-se: Recostaram-se, pois, os varões, em número de cerca de cinco mil. Só os varões são contados pelo evangelista, porque seguia o costume legal. Pois Moisés contou o povo dos vinte anos para cima, sem fazer menção das mulheres; insinuando que tudo o que é viril e juvenil é digno e honrado diante de Deus. Segue-se: Tomou, pois, Jesus o pão, e, tendo dado graças, distribuiu-o aos que estavam recostados: semelhantemente também dos peixes, quanto queriam.
+
+@trecho Crisóstomo | hom. 41
+Mas por que, devendo sanar o paralítico, não ora, nem ao ressuscitar os mortos, nem ao acalmar o mar; aqui, porém, ora dando graças? Para mostrar, a saber, que os que começam a refeição devem dar graças a Deus. Mas também de outro modo, nas coisas menores ora sobretudo, para que aprendas que não ora por carência. Se, com efeito, precisasse orar, muito mais o teria feito nas maiores; mas, como faz aquelas por autoridade, é manifesto que aqui ora condescendendo conosco: e ainda porque a multidão era numerosa e estava presente, convinha persuadi-los de que viera segundo a vontade de Deus: e por isso, quando fazia ocultamente algum milagre, não orava; mas orava diante de muitos, para que não cressem que era contrário a Deus
+
+@trecho Hilário
+3 da Trindade. Cinco pães, pois, são oferecidos à multidão, e são partidos: insinuam-se nas mãos dos que partem certas produções de pedaços, não diminui aquilo de que se parte; e contudo os pedaços ocupam a mão de quem parte: nem o sentido nem a vista alcançam o proveito de tão visível operação; é o que não era, vê-se o que não se entende: só resta que se creia que Deus pode todas as coisas.
+
+@trecho Agostinho | tratado 24
+Donde, com efeito, multiplica de poucos grãos as searas, daí multiplicou nas suas mãos cinco pães: havia, com efeito, poder nas mãos de Cristo, e aqueles cinco pães eram como sementes, não confiadas à terra, mas multiplicadas por aquele que fez a terra.
+
+@trecho Crisóstomo | hom. 41
+Vê, porém, quanta é a diferença entre o servo e o senhor: pois os profetas, como que tendo a graça por medida, assim faziam os milagres; Cristo, porém, fazendo-os com virtude absoluta, operava tudo com muita superabundância. Segue-se: Como, porém, ficaram saciados, disse aos seus discípulos: Recolhei os pedaços que sobraram, para que não se percam. Recolheram, pois, e encheram doze cestos de pedaços. Esta ostentação, na verdade, não foi supérflua, mas para que não julgassem fantasia o que se fez; por isso fez também o milagre a partir de matéria subjacente. Mas por que não deu às multidões os pedaços para levar, mas aos discípulos? Porque a estes sobretudo queria instruir, que haviam de ser mestres do orbe terrestre. Eu, porém, não só admiro a multidão dos pães que se fez, mas também a certeza das sobras: porque nem fez que sobrasse mais nem menos, mas tanto quanto queria; a saber, doze cestos, segundo o número dos doze apóstolos.
+
+@trecho Teofilato
+Aprendemos, porém, do milagre realizado, a não nos tornarmos pusilânimes nas estreitezas da pobreza.
+
+@trecho Beda
+As multidões, porém, tendo visto o sinal que fez o Senhor, admiravam-se, porque ainda não o tinham conhecido como Deus: e por isso o evangelista acrescenta: Aqueles homens, pois, porque eram carnais, e entendiam carnalmente, tendo visto o sinal que fizera, diziam: Este é verdadeiramente o Profeta que há de vir ao mundo.
+
+@trecho Alcuíno
+Ainda não cheios de fé chamam ao Senhor Profeta, eles que ainda não sabiam dizer Deus; mas já tinham progredido muito pela virtude do milagre, eles que, separando-o dos outros, o chamavam Profeta, como sabiam que naquele povo os profetas por vezes fizeram milagres: e não se enganam se o dizem Profeta, pois o próprio Senhor se chamou Profeta, dizendo em Lc 13: “Não cabe que um profeta pereça fora de Jerusalém.”
+
+@trecho Agostinho | tratado 24
+Assim, porém, Cristo é Profeta e Senhor dos profetas, como é anjo e Senhor dos anjos: pelo fato de ter anunciado o presente, era anjo; pelo fato de ter predito o futuro, era Profeta; pelo fato de o Verbo se ter feito carne, era Senhor dos anjos e dos profetas: nenhum profeta, com efeito, é sem a palavra de Deus.
+
+@trecho Crisóstomo | hom. 41
+Pelo fato, porém, de dizerem: Que há de vir ao mundo, é manifesto que esperavam um certo Profeta principal; e por isso o que se diz, Este é verdadeiramente o Profeta, põe-se em grego com o acréscimo do artigo, para mostrar, a saber, que ele é distinto dos outros profetas.
+
+@trecho Agostinho | tratado 24
+Deve-se considerar, porém, o que se diz: porque Deus não é uma substância tal que possa ser vista pelos olhos, e os seus milagres, com os quais rege todo o mundo e administra toda a criação, perderam o valor pela assiduidade; reservou para si certas coisas que faria em tempo oportuno, fora do curso habitual e da ordem da natureza, para que, vendo coisas não maiores, mas insólitas, se espantassem os que se tinham desvalorizado das cotidianas. Maior milagre é, com efeito, o governo de todo o mundo do que a saciedade de cinco mil homens com cinco pães: e contudo ninguém se admira disto; admiram-se aquilo os homens, não porque seja maior, mas porque é raro. Nem basta, porém, olhar isto nos milagres de Cristo: porque o Senhor está no monte, o Verbo de Deus está no alto: portanto, não jaz como que humildemente, nem deve ser passado de passagem.
+
+@trecho Alcuíno
+Misticamente, com efeito, pelo nome de mar se designa o século turbulento. Logo, porém, que Cristo foi ao mar da nossa mortalidade nascendo, pisou-o morrendo, atravessou-o ressurgindo, seguiram-no, crendo e imitando, as multidões dos crentes reunidos de ambos os povos.
+
+@trecho Beda
+Então, porém, o Senhor subiu ao monte quando subiu ao céu, o que se designa pelo monte.
+
+@trecho Alcuíno
+O fato, com efeito, de, deixadas embaixo as multidões, subir com os discípulos às coisas mais altas, mostra que aos simples se devem confiar preceitos menores, aos mais perfeitos os mais altos: o fato de, estando iminente a Páscoa, os reconfortar, significa que todo aquele que deseja ser reconfortado com o pão da palavra divina e com o corpo e o sangue do Senhor deve celebrar a Páscoa espiritual, isto é, passar dos vícios às virtudes. Os olhos do Senhor são os dons espirituais, que, quando o Senhor misericordiosamente concede aos seus eleitos, então dirige para eles os seus olhos: isto é, dispensa o olhar da piedade.
+
+@trecho Agostinho | Oitenta e três questões (questão 61, no início)
+Os cinco pães de cevada significam a lei antiga: ou porque a lei foi dada ainda não aos espirituais, mas aos carnais, isto é, aos entregues aos cinco sentidos do corpo: pois também as próprias multidões foram cinco mil homens; ou porque a lei foi dada por Moisés: Moisés, com efeito, escreveu cinco livros. E o fato de os pães serem de cevada, significou bem ou a própria lei, que fora dada de tal modo que nela o alimento vital da alma se cobria com mistérios corporais: a medula da cevada, com efeito, tenacíssima, é coberta por palha: ou o próprio povo ainda não despojado do desejo carnal, que, como palha, aderia ao seu coração.
+
+@trecho Beda
+A cevada é também pasto dos jumentos, e alimento dos servos: e a lei antiga foi dada a servos e jumentos, isto é, aos carnais.
+
+@trecho Agostinho | Oitenta e três questões (questão 61)
+Os dois peixes, porém, que davam sabor suave ao pão, parecem significar aquelas duas pessoas pelas quais aquele povo era regido, a saber, a real e a sacerdotal; as quais duas pessoas prefiguravam o nosso Senhor, pois ele sustentou ambas.
+
+@trecho Agostinho
+Ou então, os dois peixes significam os ditos ou escritos dos profetas e dos salmistas; e, enquanto o cinco se refere aos cinco sentidos do corpo, o mil se refere à perfeição. Os que se esforçam por reger perfeitamente os cinco sentidos do corpo chamam-se varões, de forças; a quem a moleza feminina não corrompe: mas vivem sóbria e castamente, e merecem ser recreados pela doçura da sabedoria celeste.
+
+@trecho Agostinho | sobre João (tratado 24)
+O menino que tinha estas coisas, talvez fosse o povo de Israel, que as levava com sentido pueril, e não as comia. As que levava, com efeito, fechadas o oneravam, abertas o apascentavam.
+
+@trecho Beda
+Bem diz, porém: Mas que é isto para tantos? porque a lei antiga pouco aproveitava, até que ele a tomou em suas mãos: isto é, a cumpriu pela obra, e ensinou que ela mesma devia ser entendida espiritualmente: Hb 7: “a lei não conduzia ninguém à perfeição.”
+
+@trecho Agostinho | sobre João (no lugar citado)
+Partindo-se, porém, os pães, multiplicaram-se. Os cinco livros de Moisés, com efeito, quando são expostos como que partindo, isto é, discorrendo, fizeram muitos livros.
+
+@trecho Agostinho | Oitenta e três questões (questão 61)
+O Senhor também, como que partindo e abrindo o que era duro e fechado na lei, a cumpriu por meio dos discípulos, quando lhes abriu as Escrituras depois da ressurreição.
+
+@trecho Agostinho | sobre João (tratado 24)
+Porque, porém, havia ignorância do povo na lei, por isso a prova do Senhor demonstrava a ignorância do discípulo. Recostavam-se, porém, sobre a erva, porque sentiam carnalmente, e repousavam nas coisas carnais: “Toda carne, com efeito, é erva:” Is 40. Aqueles, porém, se enchem dos pães do Senhor que cumprem com obras o que ouvem com os ouvidos.
+
+@trecho Agostinho | como acima, em João
+Que são, porém, os pedaços, senão o que o povo não podia comer? Que resta, portanto, senão que as coisas mais secretas da inteligência, que a multidão não pode captar, sejam confiadas àqueles que são idôneos e podem ensinar também outros, como eram os apóstolos? Por isso também foram enchidos doze cestos.
+
+@trecho Alcuíno
+Com os cestos, com efeito, se cumprem ofícios servis. Os cestos são, pois, os apóstolos e os seus imitadores, os quais, embora no presente sejam desprezíveis, estão por dentro repletos das riquezas dos mistérios espirituais. Diz-se, porém, que os apóstolos foram cestos, porque pelos apóstolos a fé da santa Trindade devia ser pregada nas quatro partes do mundo. O fato de não ter querido fazer pães novos, mas ter multiplicado os trazidos, significa que não reprovou a Escritura antiga, mas, abrindo-a, a patenteou.
+
+@secao 2 | Vulgata Jo 6,15-21 | atual Jo 6,15-21 | Parma p. 326 (Evangelho), p. 330–331 (comentário)
+
+@evangelho
+Jesus, pois, tendo conhecido que viriam para o arrebatar e fazer rei, fugiu de novo ao monte, ele só. Como, porém, se fez tarde, desceram os seus discípulos ao mar; e, tendo subido ao navio, foram para o outro lado do mar, a Cafarnaum. E já se tinham feito trevas, e Jesus não viera a eles; o mar, porém, levantava-se, soprando um grande vento. Tendo, pois, remado cerca de vinte e cinco ou trinta estádios, veem Jesus andando sobre o mar, e aproximando-se do navio; e temeram. Ele, porém, diz-lhes: Sou eu: não temais. Quiseram, pois, recebê-lo no navio, e logo o navio estava na terra a que iam.
+
+@trecho Beda
+As multidões, visto tão grande milagre, entenderam-no piedoso e poderoso; e por isso quiseram fazê-lo rei: os homens, com efeito, querem ter um rei piedoso para reger e poderoso para defender. O Senhor, pois, conhecendo isto, fugiu ao monte; isto é, subiu depressa: por isso se diz: Jesus, pois, tendo conhecido que viriam para o arrebatar e fazer rei, fugiu de novo ao monte, ele só. Dá-se, pois, a entender que o Senhor, quando estava sentado no monte com os seus discípulos, e via as multidões que vinham a ele, tinha descido do monte, e nos lugares mais baixos apascentara as multidões. Pois como pode ser que de novo fugisse ao monte, se antes não tivesse descido do monte?
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 2, cap. 74)
+Não repugna, porém, o que Mt, cap. 14, disse: “Subiu ao monte, só, para orar:” pois a causa de orar não é contrária à causa de fugir: visto que também daqui o Senhor ensina que esta é para nós uma grande causa de orar, quando há causa de fugir.
+
+@trecho Agostinho | tratado 25
+Havia, porém, um rei que temia ser feito rei; nem era tal rei que fosse feito pelos homens, mas tal que desse o reino aos homens: sempre, na verdade, ele reina com o Pai, segundo é Filho de Deus. Predisseram, porém, os profetas o reino dele também segundo o fato de Cristo ter-se feito homem, e fez cristãos os seus fiéis, que são o reino dele; reino que ora se reúne, ora é comprado com o sangue de Cristo. Será, porém, algum dia manifesto o seu reino, quando for aberta a claridade dos seus santos, depois do juízo por ele feito. Os discípulos e as multidões, porém, crendo nele, pensaram que ele tinha vindo de modo a já reinar. Isto é querer arrebatá-lo e fazê-lo rei
+
+@trecho Crisóstomo | hom. 41
+Vê, porém, quanta é a força da gula. Já não têm cuidado da transgressão do sábado, já não zelam por Deus; mas todas as coisas foram removidas, estando cheio o ventre; e ele já era Profeta entre eles, e queriam entronizá-lo rei. Cristo, porém, foge, ensinando-nos a desprezar as dignidades mundanas. Assim, pois, Jesus despede os discípulos e sobe ao monte. (Hom. 42). Eles, porém, deixados pelo Mestre, como se fez tarde, desceram ao mar. E é isto que se acrescenta: Como, porém, se fez tarde, desceram os seus discípulos ao mar. E até a tarde, na verdade, o esperaram, julgando que viria a eles; feita, porém, a tarde, já não suportam não procurá-lo (tão grande amor os detinha) mas, inflamados de amor, subiram ao navio: por isso se segue: E, tendo subido ao navio, foram para o outro lado do mar, a Cafarnaum. Iam, na verdade, a Cafarnaum julgando que ali o encontrariam.
+
+@trecho Agostinho | tratado 25
+Assim, pois, disse o fim, e volta para expor como vieram: porque atravessaram navegando pelo lago: e, enquanto navegavam, expõe, recapitulando, o que acontecera, dizendo: E já se tinham feito trevas, e Jesus não viera a eles.
+
+@trecho Crisóstomo | hom. 42
+Não é sem causa que o evangelista designa o tempo, mas para mostrar por isso o seu forte amor. Não disseram, com efeito: Já é tarde, e chega a noite: mas, inflamados de amor, subiram ao navio. Muitas eram, porém, as coisas que os impediam. Pelo tempo, por isso se diz: E já se tinham feito trevas; pela tempestade, por isso se segue: O mar, porém, levantava-se, soprando um grande vento, de longe: não estava, com efeito, perto da terra: por isso se diz: Tendo, pois, remado cerca de vinte e cinco ou trinta estádios.
+
+@trecho Beda | no cap. 5 de João
+Com o gênero de locução com que, quando falamos duvidando, costumamos dizer: perto de vinte e cinco ou quase trinta.
+
+@trecho Crisóstomo | hom. 42
+E por último, pelo inopinado: por isso se segue: Veem Jesus andando sobre o mar, e aproximando-se. Aparece-lhes, na verdade, depois de os ter despedido; ali ensinando-lhes o que é o abandono e excitando maior amor; aqui, porém, mostrando o seu poder: por isso, pois, eles se perturbavam: por isso se segue: E temeram. Estando eles perturbados, o Senhor lhes dá conforto: por isso se segue: Ele, porém, diz-lhes: Sou eu; não temais.
+
+@trecho Beda
+Não disse, porém, Sou eu, Jesus: mas somente: Sou eu: porque eram familiares dele, e por isso, ouvida a voz, puderam facilmente reconhecer o mestre; ou, o que é mais verdadeiro, para mostrar que era aquele que disse a Moisés, Ex 3: “Eu sou aquele que sou.”
+
+@trecho Crisóstomo | hom. 42
+Por isso, porém, lhes apareceu, para mostrar que é ele quem dissolverá a tempestade. Isto, com efeito, mostra o evangelista, acrescentando: Quiseram, pois, recebê-lo no navio, e logo estava o navio na terra a que iam; proporcionou-lhes, com efeito, tranquila navegação. Não subiu, porém, ao navio, querendo operar maior milagre, e revelar mais abertamente a sua divindade.
+
+@trecho Teofilato
+Vê, com efeito, três milagres. O primeiro é que andava sobre o mar; o segundo é que mitiga as ondas; o terceiro é que logo fez o navio ir à terra a que iam: pois muito distavam da terra quando o Senhor lhes apareceu.
+
+@trecho Crisóstomo | hom. 42
+À multidão, porém, Jesus não se mostrou andando sobre o mar, porque este sinal excedia a fraqueza deles; mas nem aos discípulos foi visto por muito tempo fazendo isto, mas logo desapareceu deles.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 2, cap. 47)
+Não é, porém, contrário que Mateus tenha dito primeiro que ele mandou os discípulos subir à barquinha, e precedê-lo para o outro lado do estreito, até que despedisse as multidões; e depois, despedidas as multidões, subiu ao monte, só, para orar: João, porém, menciona primeiro que ele estava só no monte, e depois diz: Como, porém, se fez tarde, desceram os seus discípulos ao mar, e, tendo subido ao navio etc. Quem, com efeito, não veria que João, recapitulando, disse depois o que foi feito pelos discípulos, o que Jesus já mandara antes de fugir ao monte?
+
+@trecho Crisóstomo | hom. 42
+Ou de outro modo. Parece-me que este sinal é outro que o posto em Mateus: então, com efeito, não o receberam logo, agora, porém, foram persuadidos a recebê-lo logo; e então, na verdade, ainda permanecia a tempestade sacudindo o navio, agora, porém, com a voz sobreveio a tranquilidade. Muitas vezes, com efeito, faz os mesmos sinais, para que se tornem facilmente aceitáveis.
+
+@trecho Agostinho | tratado 25 e seguintes
+Misticamente, porém, o Senhor apascentou as multidões e subiu ao monte: assim, com efeito, foi predito dele, Sl 7: “A congregação dos povos te cercará; e por causa dela volta às alturas;” isto é, para que te cerque a congregação dos povos, volta às alturas. Por que, porém, se disse: Fugiu? Pois, se não quisesse, não seria retido. Significou, portanto, algo ao fugir: a saber, que a sua altura não pôde ser entendida: tudo o que, com efeito, não entenderes, dizes: Foge de mim. Logo, fugiu ao monte, ele só, porque subiu acima de todos os céus. Posto ele, porém, no alto, os discípulos na barquinha padeciam a tempestade: aquela barquinha prefigurava a Igreja. Já se tinham feito trevas; e com razão, porque não havia luz; Jesus, com efeito, não viera a eles. Quanto mais se aproxima o fim do mundo, crescem os erros, cresce a iniquidade. A luz, enfim, é a caridade, segundo aquilo de 1Jo 2: “Quem odeia o seu irmão está nas trevas.” As próprias ondas que perturbam o navio, e as tempestades e os ventos, são os clamores dos maldizentes: daí a caridade esfria, donde crescem as ondas, e o navio é perturbado. Nem por isso, porém, os ventos e a tempestade e as ondas e as trevas faziam com que ou o navio não avançasse, ou, desfeito, fosse submerso: “quem, com efeito, perseverar até o fim, esse será salvo:” Mt 10. O número cinco, porém, pertence à lei; são os cinco livros de Moisés: logo, o número vinte e cinco significa a lei: porque cinco vezes cinco fazem vinte e cinco. Mas a esta lei, antes que viesse o Evangelho, faltava a perfeição, que se compreende no número seis. Multipliquem-se, pois, os cinco por seis, para que a lei se cumpra pelo Evangelho, de modo que seis vezes cinco façam trinta. Aos que cumprem a lei, pois, veio Jesus calcando as ondas; isto é, tendo debaixo dos pés todos os tumores do mundo, premendo todas as altitudes do século; e contudo são tão grandes as tribulações que até os próprios que creem em Jesus se espantam de que desfaleçam.
+
+@trecho Teofilato
+Quando, porém, homens ou demônios se esforçam por mover-nos pelo temor, ouçamos Cristo dizendo: Sou eu, não temais; isto é, eu sempre assisto, e como Deus permaneço e nunca passo: não percais a fé em mim por falsos terrores. Vê também como o Senhor não assistiu no princípio do perigo, mas no fim. Permite, com efeito, que estejamos no meio dos perigos, para que, combatendo nas tribulações, nos tornemos mais provados, e para que recorramos só a ele, que é poderoso para nos livrar das coisas inesperadas. Quando, com efeito, o intelecto humano não puder prover a si, então chega a salvação divina. Se também quisermos receber Cristo no nossa barquinha, isto é, habitar nos nossos corações, logo nos acharemos na terra a que queremos ir, isto é, no céu.
+
+@trecho Beda
+Como, porém, esta barquinha não leva os preguiçosos, mas os que remam fortemente, significa-se que na Igreja não os indolentes e moles, mas os fortes e os que perseveram nas boas obras chegam ao porto da salvação eterna.
+
+@secao 3 | Vulgata Jo 6,22-27 | atual Jo 6,22-27 | Parma p. 326 (Evangelho), p. 331–332 (comentário)
+
+@evangelho
+No dia seguinte, a multidão que estava do outro lado do mar viu que não havia ali outra barquinha, senão uma; e que Jesus não entrara com os seus discípulos no navio, mas que só os seus discípulos tinham partido. Sobrevieram, porém, outros navios de Tiberíades, perto do lugar onde comeram o pão, dando graças a Deus. Tendo, pois, a multidão visto que Jesus não estava ali, nem os seus discípulos, subiram às barquinhas, e foram a Cafarnaum, procurando Jesus. E, tendo-o achado do outro lado do mar, disseram-lhe: Rabi, quando vieste aqui? Respondeu-lhes Jesus, e disse: Em verdade, em verdade vos digo: procurais-me, não porque vistes sinais, mas porque comestes dos pães, e ficastes saciados. Trabalhai não pelo alimento que perece, mas pelo que permanece para a vida eterna; o qual o Filho do homem vos dará. A este, com efeito, o Pai, Deus, selou.
+
+@trecho Crisóstomo | hom. 42
+O Senhor, embora não tenha mostrado manifestamente às multidões como andou sobre o mar, deu-lhes contudo suspeitar ocultamente o que se fizera; e isto o evangelista mostra, dizendo: No dia seguinte, a multidão que estava do outro lado do mar viu que não havia ali outra barquinha, senão uma; e que Jesus não entrara com os seus discípulos no navio; mas que só os seus discípulos tinham partido. Que era isto, com efeito, senão suspeitar que, passando o mar a pé, se retirara? Não se pode, com efeito, dizer que passou em outra barquinha, porque havia ali uma só, na qual subiram os seus discípulos, com os quais ele não entrara.
+
+@trecho Agostinho | tratado 25
+Foi-lhes, porém, insinuado tão grande milagre. Vieram, pois, também outros navios junto ao lugar onde tinham comido o pão, nos quais as multidões o seguiram; e é isto que se acrescenta: Sobrevieram, porém, outros navios procurando-o.
+
+@trecho Crisóstomo | hom. 42
+Mas, contudo, vindo depois de tão grande milagre, não lhe perguntaram como passou, nem se preocuparam em aprender tão grande milagre: segue-se, com efeito: E, tendo-o achado do outro lado do mar, disseram-lhe: Rabi, quando vieste aqui? A não ser que alguém diga que aqui quando foi dito por eles em vez de como. É digno, porém, também daqui considerar a sua mente fácil: os que diziam, com efeito: Este é o Profeta; os que procuravam arrebatá-lo e fazê-lo rei, achando-o, nada tal deliberam.
+
+@trecho Agostinho | tratado 25
+Eis, com efeito, que aquele que fugira ao monte fala, perturbado, com as próprias multidões. Ora o retenham, ora o façam rei. Mas ele, depois do mistério do milagre, acrescenta também o discurso, e aqueles cujo ventre saciou com pães, sacia-lhes a mente com discursos.
+
+@trecho Alcuíno
+Aquele que, com efeito, deu o exemplo de fugir ao louvor e ao império terreno, dá o exemplo aos doutores de como devem insistir na pregação.
+
+@trecho Crisóstomo | hom. 45
+A mansidão e a brandura, porém, não é útil em toda parte; quando, com efeito, o discípulo for preguiçoso e grosseiro, convém usar com ele o aguilhão: isto também faz o Filho de Deus: vindo, com efeito, as multidões e lisonjeando-o, dizendo: Rabi, quando vieste aqui? para mostrar que não cobiça a honra que vem dos homens, mas só olha a salvação deles, responde-lhes repreendendo, querendo não só corrigir, mas também revelar a mente deles: por isso se segue: Respondeu-lhes Jesus, e disse: Em verdade, em verdade vos digo: procurais-me, não porque vistes sinais, mas porque comestes dos pães, e ficastes saciados.
+
+@trecho Agostinho | tratado 25
+Como se dissesse: Procurais-me por causa da carne, não por causa do espírito.
+
+@trecho Crisóstomo | hom. 43
+Depois da repreensão, porém, junta-lhes a doutrina, dizendo: Trabalhai, não pelo alimento que perece, mas pelo que permanece para a vida eterna; como se dissesse: Vós buscais um alimento temporal; eu, porém, nutri os vossos corpos, para que por isso buscásseis aquele alimento que dá não a vida temporânea, mas a eterna.
+
+@trecho Alcuíno
+O alimento corpóreo reconforta apenas a carne do homem exterior; e, recebido uma só vez, não basta, se não for recebido cada dia; o alimento espiritual, porém, permanece para sempre, e concede saciedade perpétua e imortalidade.
+
+@trecho Agostinho | tratado 25
+Insinua-se a si mesmo, porém, como este alimento, como nas coisas seguintes se esclarece; como se dissesse: Procurais-me por outra coisa: procurai-me por mim.
+
+@trecho Crisóstomo | hom. 43
+Mas porque alguns, por quererem alimentar-se preguiçosamente, abusam desta palavra; é necessário trazer o que é de Paulo, Ef 4: “Quem furtava, já não furte; antes trabalhe, operando com as suas mãos, para ter de que dar a quem padece necessidade.” Mas também ele mesmo, vindo a Corinto, morava com Áquila e Priscila e trabalhava. Dizendo, porém: Não trabalheis pelo alimento que perece, não insinua que convém ser preguiçoso, mas que convém trabalhar e dar: este, com efeito, é o alimento que não perece: trabalhar, porém, pelo alimento que perece, é afeiçoar-se às coisas seculares. Isto, pois, disse, porque eles nenhum cuidado da fé tinham, mas só queriam encher o ventre, nada trabalhando: e isto convenientemente chamou alimento que perece.
+
+@trecho Agostinho | tratado 25
+Assim como, porém, dissera à samaritana, acima em 4: Se soubesses quem te pede de beber, terias pedido a ele, e ele te daria água viva; assim também aqui acrescenta: O qual o Filho do homem vos dará.
+
+@trecho Alcuíno
+Quando, porém, recebes pela mão do sacerdote o corpo de Cristo, não atendas ao sacerdote que vês, mas àquele que não vês. O sacerdote é dispensador deste alimento, não o autor. O Filho do homem dá-se a si mesmo a nós, para que nós permaneçamos nele e ele em nós. Não recebais este Filho do homem como aos outros filhos dos homens: é, com efeito, posto à parte por certa graça, e excetuado do número de todos: este, com efeito, é Filho do homem e Filho de Deus; e é isto que acrescenta: A este, com efeito, o Pai, Deus, selou. Selar é pôr um selo; como se dissesse: Não me desprezeis, porque sou Filho do homem: sou, com efeito, Filho do homem de tal modo que o Pai Deus me selou, isto é, me deu algo próprio, pelo qual eu não fosse confundido com o gênero humano, mas por mim fosse libertado o gênero humano.
+
+@trecho Hilário
+8 da Trindade. A natureza dos selos, porém, é que expliquem toda a forma da espécie impressa neles, e nada menos tenham em si daquilo por que são selados; e, enquanto recebem tudo o que se imprime, apresentam de si tudo o que foi impresso. Esta palavra, portanto, não vale como exemplo do nascimento divino: porque nos selos há matéria, e diversidade, e impressão, pela qual em naturezas mais moles se imprimem as espécies de gêneros mais firmes. O Deus Unigênito, porém, e, pelo mistério da nossa salvação, Filho do homem, querendo selar em si, para nós, a espécie da propriedade paterna, diz que foi selado por Deus, para que por isso se pudesse entender nele o poder de dar o alimento para a eternidade, porque conteria em si toda a plenitude da forma paterna do Deus que o sela.
+
+@trecho Crisóstomo | hom. 43
+Ou então, selou, isto é, nisto enviou-nos esta que traz o alimento; ou selou, isto é, revelou pelo seu testemunho.
+
+@trecho Alcuíno
+Misticamente, porém, no dia seguinte, isto é, depois da ascensão de Cristo, a multidão, estando nas boas obras, não jazendo nos prazeres terrenos, espera que Jesus venha a eles. Um só navio, porém, é uma só Igreja: mas também os outros navios que sobrevêm são os conventículos dos hereges, que “buscam o que é seu, não o que é de Jesus Cristo:” Fl 2; por isso convenientemente lhes é dito: Procurais-me, porque comestes dos pães.
+
+@trecho Agostinho | tratado 25
+Quantos também não procuram Jesus senão para que lhes faça bem segundo o tempo. Um tem negócio, procura a intercessão dos clérigos: outro é oprimido por um mais poderoso, foge à Igreja: dificilmente se procura Jesus por Jesus.
+
+@trecho Gregório | 23 dos Morais (cap. 17 nos novos, nos antigos 26)
+Também na pessoa deles, o Senhor detesta aqueles, dentro da santa Igreja, que, pelas ordens sagradas, aproximando-se do Senhor, não buscam nas mesmas ordens os méritos das virtudes, mas os auxílios da vida presente. Seguir o Senhor, saciados de pães, é ter recebido da santa Igreja os alimentos temporais; e procurar o Senhor não pelos sinais, mas pelos pães, é aspirar ao ofício da religião não para aumentar as virtudes, mas para obter auxílios.
+
+@trecho Beda
+Também aqueles que na oração buscam não as coisas eternas, mas as temporais, buscam Jesus não por Jesus, mas por outra coisa. Significa-se, porém, misticamente que os conventículos dos hereges carecem da hospedagem de Cristo e dos seus discípulos; e dizem-se sobrevindos outros navios, porque as heresias foram repentinas. Pela multidão, porém, que conheceu que Jesus não estava ali nem os seus discípulos, designam-se aqueles que, conhecendo os erros dos hereges, os deixam, e vêm à verdadeira fé.

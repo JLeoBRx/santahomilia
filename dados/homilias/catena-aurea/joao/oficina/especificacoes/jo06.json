@@ -1,0 +1,252 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 trecho 1",
+   "latim": "praenissis sermonibus",
+   "traducao": "discursos precedentes",
+   "nota": "«praenissis» → «praemissis» (D5, l339:882:1405): «praenissis» não é palavra; «sermonibus praemissis» (os discursos precedentes) concorda com o sentido («furorem ex ... sermonibus natum»); «sermo» → «discurso»."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "latim": "Tanta autem doctrina patientes, a signis magis movebantur, quod grossioris mentis erat. «Signa enim (ut ait Paulus 1 Corinth. 14) non sunt data fidelibus, sed infidelibus.»",
+   "traducao": "Com tamanha doutrina, porém, os pacientes eram movidos mais pelos sinais, o que era de mente mais grosseira. “Os sinais, com efeito (como diz Paulo, 1Cor 14), não são dados aos fiéis, mas aos infiéis.”",
+   "nota": "«Tanta doctrina patientes» → «Com tamanha doutrina, porém, os pacientes»: «doctrina» é ablativo (de meio); «a signis magis movebantur, quod grossioris mentis erat» → «eram movidos mais pelos sinais, o que era de mente mais grosseira»; a citação «Signa enim (ut ait Paulus 1 Corinth. 14) non sunt data fidelibus, sed infidelibus.» abre e fecha no latim, com parêntese dentro: mantive o par “ ” e o parêntese; «1 Corinth. 14» → «1Cor 14»; «fidelibus ... infidelibus» → «aos fiéis ... aos infiéis»; indicação «(hom. 40)» → «hom. 40» (o número difere dos vizinhos, hom. 41; perguntado em G)."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "latim": "non enim studit universa annuntiare",
+   "traducao": "não procurou, com efeito, anunciar tudo",
+   "nota": "«studit» → «studuit» (D5, l339:1553:1800): «studit» não é forma de «studere»; lido «studuit» (perfeito, como o «studuit» do começo do trecho); «universa annuntiare» → «anunciar tudo»."
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "latim": "Cum sublevasset oculos Jesus. ut disceremus",
+   "traducao": "Tendo Jesus levantado os olhos, para que aprendêssemos",
+   "nota": "«Jesus.» → «Jesus,» (D5, l339:1758:3107): o ponto antes de «ut disceremus» corta a oração final; com vírgula, «ut disceremus» depende de «Dixit»; o ponto solto depois de «hi?» (em «Unde ememus panes ut manducent hi?. Dixit») foi tirado na tradução; perguntado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "latim": "Neque etiam simpliciter sedebat cum discipulis suis, sed diligenter loquens aliquid eis, et eos ad seipsum convertens. Deinde respiciens vidit turbam ad se venientem. Cujus igitur gratia Philippum?",
+   "traducao": "Nem sequer se sentava simplesmente com os seus discípulos, mas falando-lhes diligentemente algo, e voltando-os para si. Em seguida, olhando, viu a multidão que vinha a ele. Por que razão, pois, Filipe?",
+   "nota": "«eos ad seipsum convertens» → «voltando-os para si»; «Cujus igitur gratia Philippum?» (sem verbo) → «Por que razão, pois, Filipe?» (traduzi à letra, sem completar o verbo; perguntado em G); indicação «(homil. 41)» → «hom. 41»."
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "latim": "Nam si simpliciter factum esset, miraculum non tantum appareret; nunc autem prius cogit confiteri inopiam, ut certius discat miraculi magnitudinem; unde sequitur: Hoc autem dicebat tentans eum. Non quidem ignorans id quod debebat ab ipso dici; sed humano more hoc dictum est. Sicut enim quod dicitur, Qui scrutatur corda hominum, non ostendit ignorantiae scrutationem, sed certissimae cogitationis; ita cum hic dicit quod tentavit eum, nihil aliud dicit quam quoniam sciebat certissimae. Sed aliud est dicere, quoniam probatiorem eum faciebat, per talem interrogationem inducens in certissimam signi cognitionem. Propter hoc et Evangelista, ne infirmitate locutionis, minorationem aliquam suspiceris, subjungit: Ipse enim sciebat quid esset facturus.",
+   "traducao": "Pois, se se tivesse feito simplesmente, o milagre não apareceria tanto; agora, porém, primeiro obriga a confessar a carência, para que aprenda com mais certeza a grandeza do milagre; por isso se segue: Dizia isto, porém, para o pôr à prova. Não por ignorar o que devia ser dito por ele; mas isto foi dito à maneira humana. Assim como, com efeito, o que se diz, Aquele que perscruta os corações dos homens, não mostra perscrutação de ignorância, mas de pensamento certíssimo; assim, quando aqui diz que o pôs à prova, não diz outra coisa senão que sabia certíssimo. Mas é outra coisa dizer que o tornava mais provado, conduzindo-o, por tal interrogação, ao conhecimento certíssimo do sinal. Por isso também o evangelista, para que, pela fraqueza da locução, não suspeites alguma diminuição, acrescenta: Pois ele mesmo sabia o que havia de fazer.",
+   "nota": "«Qui scrutatur corda hominum» → «Aquele que perscruta os corações dos homens»; «quoniam sciebat certissimae» → «que sabia certíssimo» (o latim traz «certissimae», dativo/genitivo sem núcleo; traduzi à letra; perguntado em G); «ne infirmitate locutionis, minorationem aliquam suspiceris» → «para que, pela fraqueza da locução, não suspeites alguma diminuição» (apóstrofe a um só leitor: «tu»); «Ipse enim sciebat quid esset facturus» → «Pois ele mesmo sabia o que havia de fazer»."
+  },
+  {
+   "bloco": "secao 1 trecho 11",
+   "latim": "«Non habent necesse ire: date eis vos manducare.» Intelligitur igitur, post haec verba Dominum inspexisse multitudinem, et dixisse Philippo quod Joannes commemorat, alii autem praetermiserunt.",
+   "traducao": "“Não têm necessidade de ir: dai-lhes vós de comer.” Entende-se, portanto, que depois destas palavras o Senhor olhou para a multidão, e disse a Filipe o que João menciona, e os outros omitiram.",
+   "nota": "A citação «Non habent necesse ire: date eis vos manducare.» abre e fecha no latim: mantive o par “ ”; «date eis vos manducare» → «dai-lhes vós de comer» (apóstrofe plural, sem «tu»)."
+  },
+  {
+   "bloco": "secao 1 trecho 20",
+   "latim": "Discamus autem hic qui voluptati attendimus quae comedebant mirabiles viri illi et magni, et quantitatem eorum quae inferebantur, et vilitatem mensae eorum. Nondum autem apparentibus panibus jussit eos discumbere, ut discas quoniam non entia ut entia ei subsistunt, sicut Paulus ait Rom. 14: «Qui vocat ea quae non sunt, tamquam ea quae sunt.» Sequitur enim: Dicit eis Jesus: Facite homines discumbere.",
+   "traducao": "Aprendamos aqui, nós que atendemos ao prazer, o que comiam aqueles homens admiráveis e grandes, e a quantidade do que se servia, e a vileza da sua mesa. Não aparecendo ainda os pães, mandou-os recostar-se, para que aprendas que as coisas que não existem existem para ele como existentes, como diz Paulo, Rm 14: “O que chama as coisas que não são, como as que são.” Segue-se, com efeito: Diz-lhes Jesus: Fazei que os homens se recostem.",
+   "nota": "«Discamus» (exortativo) → «Aprendamos»; «qui voluptati attendimus» → «nós que atendemos ao prazer»; «ut discas quoniam non entia ut entia ei subsistunt» → «para que aprendas que as coisas que não existem existem para ele como existentes» (apóstrofe a um só leitor: «tu»); a citação «Qui vocat ea quae non sunt, tamquam ea quae sunt.» abre e fecha no latim: mantive o par “ ”; «Rom. 14» → «Rm 14» (mantive o número do latim; não conferi a referência bíblica; perguntado em G)."
+  },
+  {
+   "bloco": "secao 1 trecho 21",
+   "latim": "Ad litteram homines discumbere dicimus jacendo comedere more antiquo; unde sequitur: Erat autem fenum multum in loco.",
+   "traducao": "Dizemos, à letra, que os homens se recostam por comerem deitados, à maneira antiga; por isso se segue: Havia, porém, muita erva no lugar.",
+   "nota": "«jacendo comedere more antiquo» → «por comerem deitados, à maneira antiga»; «fenum» → «erva» («fenum» → «erva», como no Evangelho do bloco 1, na glosa de Teofilato «herba viridis» e em Is 40 «Omnis caro fenum»; alternativa «feno»: perguntado em G)."
+  },
+  {
+   "bloco": "secao 1 trecho 23",
+   "latim": "Sed quare paralyticum debens sanare non orat, neque suscitans mortuos, neque mare quietans; hic autem orat gratias agens? Ut scilicet ostendat, eos qui comestionem incipiunt, gratias agere oportere Deo. Sed et aliter in minoribus maxime orat, ut discas quod non propter indigentiam orat. Si enim indigeret orare, multo magis in majoribus hoc fecisset; quia vero illa ex auctoritate facit, manifestum est quod hic condescendendo nobis, orat: et adhuc quoniam turba multa erat praesens, oportebat eis suaderi quod secundum voluntatem Dei advenerat: et ideo eum occulte aliquod miraculum faciebat, non orabat; sed coram multis orabat, ne crederent quod esset Deo contrarius",
+   "traducao": "Mas por que, devendo sanar o paralítico, não ora, nem ao ressuscitar os mortos, nem ao acalmar o mar; aqui, porém, ora dando graças? Para mostrar, a saber, que os que começam a refeição devem dar graças a Deus. Mas também de outro modo, nas coisas menores ora sobretudo, para que aprendas que não ora por carência. Se, com efeito, precisasse orar, muito mais o teria feito nas maiores; mas, como faz aquelas por autoridade, é manifesto que aqui ora condescendendo conosco: e ainda porque a multidão era numerosa e estava presente, convinha persuadi-los de que viera segundo a vontade de Deus: e por isso, quando fazia ocultamente algum milagre, não orava; mas orava diante de muitos, para que não cressem que era contrário a Deus",
+   "nota": "«debens sanare» → «devendo sanar»; «neque suscitans mortuos, neque mare quietans» → «nem ao ressuscitar os mortos, nem ao acalmar o mar»; «Ut scilicet ostendat, eos qui comestionem incipiunt, gratias agere oportere Deo» → «Para mostrar, a saber, que os que começam a refeição devem dar graças a Deus» («oportere» → «devem»; a fórmula «oportet» é «convém», mas aqui o infinitivo depende de «ostendat»: traduzi «devem»); «ut discas» → «para que aprendas» (tu); o bloco termina sem ponto no latim: mantive sem ponto; perguntado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 24",
+   "latim": "3 de Trinitate. Quinque igitur panes offeruntur turbae, et franguntur: subrepunt in frangentium manus quaedam fragmentorum procreationes, non imminuitur unde praefringitur; et tamen praefringentis manum fragmenta occupant: non sensus, non visus profectum tam conspicabilis operationis assequitur; est quod non erat, Videtur quod non intelligitur: solum superest ut Deus omnia posse credatur.",
+   "traducao": "3 da Trindade. Cinco pães, pois, são oferecidos à multidão, e são partidos: insinuam-se nas mãos dos que partem certas produções de pedaços, não diminui aquilo de que se parte; e contudo os pedaços ocupam a mão de quem parte: nem o sentido nem a vista alcançam o proveito de tão visível operação; é o que não era, vê-se o que não se entende: só resta que se creia que Deus pode todas as coisas.",
+   "nota": "A indicação «3 de Trinitate.» vem dentro do texto, sem cabeçalho: traduzi-a no lugar («3 da Trindade.»); pode ser corte errado de bloco; perguntado em G; «subrepunt in frangentium manus quaedam fragmentorum procreationes» → «insinuam-se nas mãos dos que partem certas produções de pedaços»; «est quod non erat, Videtur quod non intelligitur» → «é o que não era, vê-se o que não se entende»."
+  },
+  {
+   "bloco": "secao 1 trecho 29",
+   "latim": "Nondum pleni fide Dominum vocant Prophetam, qui nondum Deum dicere noverant; sed jam multum profecerant ex virtute miraculi, qui eum secernentes ab aliis, Prophetam vocabant, sicut sciebant in populo illo Prophetas aliquando miracula fecisse: nec falluntur si dicunt eum Prophetam, cum ipse Dominus vocaverit se Prophetam, dicens Lucae 13: «Non capit Prophetam perire extra Hierusalem.»",
+   "traducao": "Ainda não cheios de fé chamam ao Senhor Profeta, eles que ainda não sabiam dizer Deus; mas já tinham progredido muito pela virtude do milagre, eles que, separando-o dos outros, o chamavam Profeta, como sabiam que naquele povo os profetas por vezes fizeram milagres: e não se enganam se o dizem Profeta, pois o próprio Senhor se chamou Profeta, dizendo em Lc 13: “Não cabe que um profeta pereça fora de Jerusalém.”",
+   "nota": "«Prophetam» → «Profeta» (maiúscula); «sicut sciebant in populo illo Prophetas aliquando miracula fecisse» → «como sabiam que naquele povo os profetas por vezes fizeram milagres» (minúscula para os profetas em geral); «Lucae 13» → «Lc 13»; «Non capit Prophetam perire extra Hierusalem» → «Não cabe que um profeta pereça fora de Jerusalém» (alternativa: «Não é possível...»; perguntado em G)."
+  },
+  {
+   "bloco": "secao 1 trecho 36",
+   "latim": "Quinque autem panes hordeacei significant veterem legem: sive quia nondum spiritualibus, sed adhuc carnalibus data est lex, idest quinque corporis sensibus deditis: nam et ipsae turbae quinque millia hominum fuerunt sive quia per Moysen lex ipsa data est: Moyses enim quinque libros scripsit. Et quod hordeacei erant panes, bene significavit vel ipsam legem, quae ita data erat ut in ea vitale animae alimentum corporalibus sacramentis obtegeretur",
+   "traducao": "Os cinco pães de cevada significam a lei antiga: ou porque a lei foi dada ainda não aos espirituais, mas aos carnais, isto é, aos entregues aos cinco sentidos do corpo: pois também as próprias multidões foram cinco mil homens; ou porque a lei foi dada por Moisés: Moisés, com efeito, escreveu cinco livros. E o fato de os pães serem de cevada, significou bem ou a própria lei, que fora dada de tal modo que nela o alimento vital da alma se cobria com mistérios corporais",
+   "nota": "«sive ... sive» → «ou ... ou»; «quinque corporis sensibus deditis» → «aos entregues aos cinco sentidos do corpo»; «in ea vitale animae alimentum corporalibus sacramentis obtegeretur» → «nela o alimento vital da alma se cobria com mistérios corporais» («sacramentum» → «mistério», glossário); «hordei enim medulla tenacissima palea tegitur» → «a medula da cevada, com efeito, é cobertíssima por palha» («tenacissima» → «tenacíssima», adjetivo de «medulla»; «tegitur» → «é coberta»; perguntado em G); indicação «lib. 83 Quaest. (quaest. 61 in princ.)» → «Oitenta e três questões (questão 61, no início)»."
+  },
+  {
+   "bloco": "secao 1 trecho 40",
+   "latim": "Puer autem qui ista habebat, forte populus Israel erat, qui sensu puerili ea portabat, nec manducabat. Illa enim quae portabat, clausa onerabant, aperta pascebant.",
+   "traducao": "O menino que tinha estas coisas, talvez fosse o povo de Israel, que as levava com sentido pueril, e não as comia. As que levava, com efeito, fechadas o oneravam, abertas o apascentavam.",
+   "nota": "«forte ... erat» → «talvez fosse» (talvez pede o subjuntivo; o latim traz o indicativo «erat»; alternativa em G); «clausa onerabant, aperta pascebant» → «fechadas o oneravam, abertas o apascentavam»; indicação «super Joan. (tract. 24)» → «sobre João (tratado 24)»."
+  },
+  {
+   "bloco": "secao 1 trecho 41",
+   "latim": "Pulchre autem dicit: Haec quid sunt inter tantos? quia lex vetus parum proficiebat, quousque eam suis manibus suscepit: idest, opere implevit, et eamdem spiritualiter intelligendam esse docuit: Hebr 7: «quia lex neminem ducebat ad perfectum.»",
+   "traducao": "Bem diz, porém: Mas que é isto para tantos? porque a lei antiga pouco aproveitava, até que ele a tomou em suas mãos: isto é, a cumpriu pela obra, e ensinou que ela mesma devia ser entendida espiritualmente: Hb 7: “a lei não conduzia ninguém à perfeição.”",
+   "nota": "«Haec quid sunt inter tantos?» é a citação do Evangelho; «quousque eam suis manibus suscepit» → «até que ele a tomou em suas mãos»; a citação «quia lex neminem ducebat ad perfectum.» abre e fecha no latim, com «Hebr 7» antes: «Hb 7»; mantive o par “ ”; o «quia» que abre a citação bíblica não se traduz (lição: «quia» que abre fala); perguntado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 43",
+   "latim": "quod durum erat ei clausum in lege",
+   "traducao": "o que era duro e fechado na lei",
+   "nota": "«ei» → «et» (D5, l342:593:474): «quod durum erat ei clausum» não tem sentido com «ei» (dativo sem referente); com «et», «durum et clausum» (duro e fechado); «Dominus etiam tamquam frangendo et aperiendo» → «O Senhor também, como que partindo e abrindo»."
+  },
+  {
+   "bloco": "secao 1 trecho 44",
+   "latim": "Quia autem ignorantia populi erat in lege, propterea tentatio Domini ignorantiam discipuli demonstrabat. Super fenum autem discumbebant, quia carnaliter sapiebant, et in carnalibus quiescebant: «Omnis enim caro fenum:» Isa. 40.",
+   "traducao": "Porque, porém, havia ignorância do povo na lei, por isso a prova do Senhor demonstrava a ignorância do discípulo. Recostavam-se, porém, sobre a erva, porque sentiam carnalmente, e repousavam nas coisas carnais: “Toda carne, com efeito, é erva:” Is 40.",
+   "nota": "«propterea tentatio Domini ignorantiam discipuli demonstrabat» → «por isso a prova do Senhor demonstrava a ignorância do discípulo»; «Super fenum autem discumbebant» → «Recostavam-se, porém, sobre a erva»; a citação «Omnis enim caro fenum:» abre e fecha no latim: mantive o par “ ” e o dois-pontos dentro; «Isa. 40» → «Is 40»."
+  },
+  {
+   "bloco": "secao 2 trecho 2",
+   "latim": "Non autem repugnat quod Matth. cap. 14 dixit: «Ascendit in montem solus orare:» neque enim causae orandi contraria est causa fugiendi: quandoquidem et hinc Dominus doceat hanc esse nobis magnam causam orandi, quando est causa fugiendi.",
+   "traducao": "Não repugna, porém, o que Mt, cap. 14, disse: “Subiu ao monte, só, para orar:” pois a causa de orar não é contrária à causa de fugir: visto que também daqui o Senhor ensina que esta é para nós uma grande causa de orar, quando há causa de fugir.",
+   "nota": "A citação «Ascendit in montem solus orare:» abre e fecha no latim: mantive o par “ ”; «neque enim causae orandi contraria est causa fugiendi» → «pois a causa de orar não é contrária à causa de fugir»; «quandoquidem et hinc Dominus doceat» (subjuntivo) → «visto que também daqui o Senhor ensina»; indicação «de conc. Evangel. (lib. 2, cap. 74)» → «Harmonia dos evangelistas (liv. 2, cap. 74)» (a abreviatura «conc.» difere da tabela «cons.»; perguntado em G)."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "latim": "Erit autem aliquando manifestum regnum ejus, quando erit aperta claritas sanctorum ejus, post judicium ab eo factum. Discipuli autem et turbae credentes in eum, putaverunt illum sic venisse ut jam regnaret. Hoc est velle rapere et facere eum regem",
+   "traducao": "Será, porém, algum dia manifesto o seu reino, quando for aberta a claridade dos seus santos, depois do juízo por ele feito. Os discípulos e as multidões, porém, crendo nele, pensaram que ele tinha vindo de modo a já reinar. Isto é querer arrebatá-lo e fazê-lo rei",
+   "nota": "«quando erit aperta claritas sanctorum ejus, post judicium ab eo factum» → «quando for aberta a claridade dos seus santos, depois do juízo por ele feito» («claritas» → «claridade»); o bloco termina sem ponto no latim («facere eum regem»): mantive sem ponto; perguntado em G."
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "latim": "Sic igitur Jesus dimittit discipulos et ascendit in montem. (Hom. 42).",
+   "traducao": "Assim, pois, Jesus despede os discípulos e sobe ao monte. (Hom. 42).",
+   "nota": "A indicação «(Hom. 42).» vem dentro do texto do bloco (a homilia 42 começa aqui); mantive-a no lugar e perguntei em G se o bloco foi mal cortado; «Magistro» → «Mestre» (maiúscula, é Cristo)."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "latim": "Eo genere locutionis, quo cum dubitando loquimur, solemus dicere, ferme vigintiquinque aut prope triginta.",
+   "traducao": "Com o gênero de locução com que, quando falamos duvidando, costumamos dizer: perto de vinte e cinco ou quase trinta.",
+   "nota": "«cum dubitando loquimur, solemus dicere» → «quando falamos duvidando, costumamos dizer»; «ferme ... aut prope» → «perto de ... ou quase»; indicação «(in 5 cap. Joan.)» não está na tabela: traduzi «no cap. 5 de João»; perguntado em G."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "latim": "Non autem dixit, Ego sum Jesus: sed tantum, Ego sum: quia familiares ejus erant, ideoque audita voce, facile potuerunt cognoscere magistrum; sive, quod verius est, ut ostenderet se illum esse qui Moysi dixit, Exod. 3: «Ego sum qui sum.»",
+   "traducao": "Não disse, porém, Sou eu, Jesus: mas somente: Sou eu: porque eram familiares dele, e por isso, ouvida a voz, puderam facilmente reconhecer o mestre; ou, o que é mais verdadeiro, para mostrar que era aquele que disse a Moisés, Ex 3: “Eu sou aquele que sou.”",
+   "nota": "«quia familiares ejus erant, ideoque audita voce, facile potuerunt cognoscere magistrum» → «porque eram familiares dele, e por isso, ouvida a voz, puderam facilmente reconhecer o mestre»; «sive, quod verius est» → «ou, o que é mais verdadeiro»; a citação «Ego sum qui sum.» abre e fecha no latim; «Exod. 3» → «Ex 3»; «magistrum» → «mestre» (minúscula, aqui o termo comum)."
+  },
+  {
+   "bloco": "secao 2 trecho 13",
+   "latim": "et eum ascendissent navim etc.",
+   "traducao": "e, tendo subido ao navio etc.",
+   "nota": "«eum» → «cum» (D5, l343:446:1000): a citação do Evangelho é «et cum ascendissent navim»; «et eum ascendissent» não tem sentido; lido «cum»; o ponto de exclamação depois de «quod!» (em «Non est autem adversum quod! Matthaeus») foi tirado na tradução; perguntado em G."
+  },
+  {
+   "bloco": "secao 2 trecho 15",
+   "latim": "Mystice autem pavit Dominus turbas et ascendit in montem: sic enim de illo praedictum est Psal. 7: «Congregatio populorum circumdabit te; et propter hanc in altum regredere;» idest, ut circumdet te congregatio populorum, regredere in altum.",
+   "traducao": "Misticamente, porém, o Senhor apascentou as multidões e subiu ao monte: assim, com efeito, foi predito dele, Sl 7: “A congregação dos povos te cercará; e por causa dela volta às alturas;” isto é, para que te cerque a congregação dos povos, volta às alturas.",
+   "nota": "«Mystice» → «Misticamente»; a citação «Congregatio populorum circumdabit te; et propter hanc in altum regredere;» abre e fecha no latim, com o ponto e vírgula dentro: mantive o par “ ” e o ponto e vírgula; «Psal. 7» → «Sl 7»; «idest, ut circumdet te congregatio populorum, regredere in altum» → «isto é, para que te cerque a congregação dos povos, volta às alturas» (apóstrofe a um só ouvinte: «tu»); indicação «(tract. 25 et seq.)» → «tratado 25 e seguintes» («et seq.» fora da tabela; perguntado em G)."
+  },
+  {
+   "bloco": "secao 2 trecho 15",
+   "latim": "Tenebrae jam factae erant; et merito, quia lux non erat; non enim venerat ad illos Jesus. Quantum accedit finis mundi, crescunt errores, crescit iniquitas. Lux denique caritas est, secundum illud 1 Joan. 2: «Qui odit fratrem suum, in tenebris est.» Ipsi fluctus navem turbantes et tempestates et venti, clamores sunt maledicorum",
+   "traducao": "Já se tinham feito trevas; e com razão, porque não havia luz; Jesus, com efeito, não viera a eles. Quanto mais se aproxima o fim do mundo, crescem os erros, cresce a iniquidade. A luz, enfim, é a caridade, segundo aquilo de 1Jo 2: “Quem odeia o seu irmão está nas trevas.” As próprias ondas que perturbam o navio, e as tempestades e os ventos, são os clamores dos maldizentes",
+   "nota": "«Quantum accedit finis mundi, crescunt errores, crescit iniquitas» → «Quanto mais se aproxima o fim do mundo, crescem os erros, cresce a iniquidade»; «Lux denique caritas est, secundum illud 1 Joan. 2» → «A luz, enfim, é a caridade, segundo aquilo de 1Jo 2»; a citação «Qui odit fratrem suum, in tenebris est.» abre e fecha no latim; «Ipsi fluctus navem turbantes et tempestates et venti» → «As próprias ondas que perturbam o navio, e as tempestades e os ventos» (a palavra «navem» é do latim, e a «navicula» do trecho é a «barquinha»: «navem turbantes» → «que perturbam o navio»)."
+  },
+  {
+   "bloco": "secao 2 trecho 15",
+   "latim": "Nec tamen venti et tempestas et fluctus et tenebrae id agebant ut vel navis non promoveretur, vel soluta mergeretur: «qui enim perseveraverit usque in finem, hic salvus erit:» Matth. 10.",
+   "traducao": "Nem por isso, porém, os ventos e a tempestade e as ondas e as trevas faziam com que ou o navio não avançasse, ou, desfeito, fosse submerso: “quem, com efeito, perseverar até o fim, esse será salvo:” Mt 10.",
+   "nota": "«id agebant ut vel navis non promoveretur, vel soluta mergeretur» → «faziam com que ou o navio não avançasse, ou, desfeito, fosse submerso»; a citação «qui enim perseveraverit usque in finem, hic salvus erit:» abre e fecha no latim; «Matth. 10» → «Mt 10»."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "latim": "Et eum invenissent eum trans mare, dixerunt ei: Rabbi, quando huc venisti? Respondit cis Jesus, et dixi: Amen amen dico vobis: quaeritis me, non quia vidistis signa, sed quia manducastis ex panibus, et saturati estis.",
+   "traducao": "E, tendo-o achado do outro lado do mar, disseram-lhe: Rabi, quando vieste aqui? Respondeu-lhes Jesus, e disse: Em verdade, em verdade vos digo: procurais-me, não porque vistes sinais, mas porque comestes dos pães, e ficastes saciados.",
+   "nota": "O latim traz «Et eum invenissent eum», «Respondit cis Jesus, et dixi» e «Amen amen dico vobis» no mesmo bloco: são formas suspeitas («eum» por «cum», «cis» por «eis», «dixi» por «dixit»); li «cum invenissent», «eis», «dixit» (sem corrigir o latim); «Rabbi» → «Rabi» (precedente de jo01); «Amen amen dico vobis» → «Em verdade, em verdade vos digo»; «quia manducastis ex panibus» → «porque comestes dos pães»; perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 3",
+   "latim": "Dignum autem est et hinc conspicere facilem eorum mentem: qui enim dicebant, Hic est Propheta; qui studebant rapere et facere eum regem, invenientes eum, nihil tale consiliantur.",
+   "traducao": "É digno, porém, também daqui considerar a sua mente fácil: os que diziam, com efeito: Este é o Profeta; os que procuravam arrebatá-lo e fazê-lo rei, achando-o, nada tal deliberam.",
+   "nota": "«facilem eorum mentem» → «a sua mente fácil» (leviana, volúvel; alternativa em G); «qui studebant rapere et facere eum regem» → «os que procuravam arrebatá-lo e fazê-lo rei»; «nihil tale consiliantur» → «nada tal deliberam»."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "latim": "Mansuetudo autem et lenitas non ubique est utilis; cum enim deses fuerit discipulus et grossus, stimulo uti ad eum oportet: hoc et Filius Dei facit: venientibus enim turbis et blandientibus ei dicendo: Rabbi quando huc venisti? ut ostendat quod eum qui ab hominibus est honorem non concupiscit, sed solum inspicit eorum salutem",
+   "traducao": "A mansidão e a brandura, porém, não é útil em toda parte; quando, com efeito, o discípulo for preguiçoso e grosseiro, convém usar com ele o aguilhão: isto também faz o Filho de Deus: vindo, com efeito, as multidões e lisonjeando-o, dizendo: Rabi, quando vieste aqui? para mostrar que não cobiça a honra que vem dos homens, mas só olha a salvação deles",
+   "nota": "«cum enim deses fuerit discipulus et grossus, stimulo uti ad eum oportet» → «quando, com efeito, o discípulo for preguiçoso e grosseiro, convém usar com ele o aguilhão» («oportet» → «convém»); «eum qui ab hominibus est honorem non concupiscit» → «não cobiça a honra que vem dos homens»; indicação «(hom. 45)»: o 45 destoa das homilias vizinhas (42 e 43); traduzi o número do latim; perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 11",
+   "latim": "Sed quia quidam, eo quod volunt pigre nutriri, abutuntur hoc verbo; necessarium est inducere id quod est Pauli Ephes. 4: «Qui furabatur, jam non furetur; magis autem laboret operando manibus suis, ut habeat unde tribuat necessitatem patienti.»",
+   "traducao": "Mas porque alguns, por quererem alimentar-se preguiçosamente, abusam desta palavra; é necessário trazer o que é de Paulo, Ef 4: “Quem furtava, já não furte; antes trabalhe, operando com as suas mãos, para ter de que dar a quem padece necessidade.”",
+   "nota": "«abutuntur hoc verbo» → «abusam desta palavra»; «necessarium est inducere id quod est Pauli Ephes. 4» → «é necessário trazer o que é de Paulo, Ef 4»; a citação «Qui furabatur ... necessitatem patienti.» abre e fecha no latim: mantive o par “ ”; «unde tribuat necessitatem patienti» → «de que dar a quem padece necessidade»."
+  },
+  {
+   "bloco": "secao 3 trecho 14",
+   "latim": "8 de Trinitate. Signaculorum autem natura est ut omnem impressae in se speciei explicent formam, et nihil minus ex eo in se habeant unde signantur; et dum totum accipiunt quod imprimitur, totum ex se praeferunt quidquid impressum est. Verbum igitur hoc ad divinae nativitatis non proficit exemplum: quia in signaculis et materies sit, et diversitas, et impressio, per quam mollioribus naturis, validiorum generum species imprimuntur. Unigenitus vero Deus et per sacramentum salutis nostrae hominis Filius, volens proprietatis nobis paternae in se signare speciem, signatum se a Deo ait, ut per hoc potestas in eo dandae ad aeternitatem escae intelligi possit",
+   "traducao": "8 da Trindade. A natureza dos selos, porém, é que expliquem toda a forma da espécie impressa neles, e nada menos tenham em si daquilo por que são selados; e, enquanto recebem tudo o que se imprime, apresentam de si tudo o que foi impresso. Esta palavra, portanto, não vale como exemplo do nascimento divino: porque nos selos há matéria, e diversidade, e impressão, pela qual em naturezas mais moles se imprimem as espécies de gêneros mais firmes. O Deus Unigênito, porém, e, pelo mistério da nossa salvação, Filho do homem, querendo selar em si, para nós, a espécie da propriedade paterna, diz que foi selado por Deus, para que por isso se pudesse entender nele o poder de dar o alimento para a eternidade",
+   "nota": "A indicação «8 de Trinitate.» vem dentro do texto, sem cabeçalho: traduzi-a no lugar («8 da Trindade.»); pode ser corte errado de bloco; perguntado em G; «Signaculorum» → «dos selos»; «ut omnem impressae in se speciei explicent formam» → «que expliquem toda a forma da espécie impressa neles»."
+  },
+  {
+   "bloco": "secao 3 trecho 15",
+   "latim": "Vel signavit, idest in hoc misit hanc nobis afferentem escam; vel signavit, idest revelavit per suum testimonium.",
+   "traducao": "Ou então, selou, isto é, nisto enviou-nos esta que traz o alimento; ou selou, isto é, revelou pelo seu testemunho.",
+   "nota": "«Vel» no começo do bloco → «Ou então,» (fórmula fixa); «misit hanc nobis afferentem escam» → «enviou-nos esta que traz o alimento» (o latim traz «hanc», feminino, junto de «escam»; traduzi à letra, sem completar; perguntado em G); «revelavit per suum testimonium» → «revelou pelo seu testemunho»; indicação «(hom. 43)» → «hom. 43»."
+  },
+  {
+   "bloco": "secao 3 trecho 16",
+   "latim": "Mystice autem altera die, idest post ascensionem Christi, turba, stans in bonis operibus, non jacens in terrenis voluptatibus, expectat ut veniat ad eos Jesus. Una autem navis est una Ecclesia: sed et aliae naves quae superveniunt, sunt conventicula haereticorum qui «quae sua sunt quaerunt, non quae Jesu Christi:» Philipp. 2; unde convenienter eis dicitur: Quaeritis me, quia manducastis ex panibus.",
+   "traducao": "Misticamente, porém, no dia seguinte, isto é, depois da ascensão de Cristo, a multidão, estando nas boas obras, não jazendo nos prazeres terrenos, espera que Jesus venha a eles. Um só navio, porém, é uma só Igreja: mas também os outros navios que sobrevêm são os conventículos dos hereges, que “buscam o que é seu, não o que é de Jesus Cristo:” Fl 2; por isso convenientemente lhes é dito: Procurais-me, porque comestes dos pães.",
+   "nota": "«stans in bonis operibus, non jacens in terrenis voluptatibus» → «estando nas boas obras, não jazendo nos prazeres terrenos»; «conventicula haereticorum» → «conventículos dos hereges»; a citação «quae sua sunt quaerunt, non quae Jesu Christi:» abre e fecha no latim, com «Philipp. 2» depois: «Fl 2»; mantive o par “ ”; «Una autem navis est una Ecclesia» → «Um só navio, porém, é uma só Igreja» (o «só» antes do artigo)."
+  },
+  {
+   "bloco": "secao 3 trecho 18",
+   "latim": "Per eorum etiam personam, Dominus illos intra sanctam Ecclesiam detestatur qui per sacros ordines, ad Dominum propinquantes, non in eisdem ordinibus virtutum merita, sed subsidia praesentis vitae exquirunt. Satiatos quippe de panibus Dominum sequi, est de sancta Ecclesia temporalia alimenta sumpsisse; et non pro signis Dominum, sed pro panibus quaerere, est ad religionis officium non pro augendis virtutibus, sed pro requirendis subsidiis inhiare.",
+   "traducao": "Também na pessoa deles, o Senhor detesta aqueles, dentro da santa Igreja, que, pelas ordens sagradas, aproximando-se do Senhor, não buscam nas mesmas ordens os méritos das virtudes, mas os auxílios da vida presente. Seguir o Senhor, saciados de pães, é ter recebido da santa Igreja os alimentos temporais; e procurar o Senhor não pelos sinais, mas pelos pães, é aspirar ao ofício da religião não para aumentar as virtudes, mas para obter auxílios.",
+   "nota": "«per sacros ordines, ad Dominum propinquantes» → «pelas ordens sagradas, aproximando-se do Senhor»; «Satiatos quippe de panibus Dominum sequi, est de sancta Ecclesia temporalia alimenta sumpsisse» → «Seguir o Senhor, saciados de pães, é ter recebido da santa Igreja os alimentos temporais»; indicação «23 Mor. (cap. 17 in nov. in antiq. 26)» → «23 dos Morais (cap. 17 nos novos, nos antigos 26)» (a forma «in nov. in antiq.» não está na tabela; perguntado em G)."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l339:882:1405",
+   "bloco": "secao 1 trecho 1",
+   "parma": "praenissis",
+   "le": "praemissis",
+   "traducao": "discursos precedentes",
+   "nota": "«praenissis» → «praemissis»."
+  },
+  {
+   "chave": "l339:1553:1800",
+   "bloco": "secao 1 trecho 5",
+   "parma": "studit",
+   "le": "studuit",
+   "traducao": "não procurou, com efeito, anunciar tudo",
+   "nota": "«studit» → «studuit»."
+  },
+  {
+   "chave": "l339:1758:3107",
+   "bloco": "secao 1 trecho 7",
+   "parma": "Jesus.",
+   "le": "Jesus,",
+   "traducao": "Tendo Jesus levantado os olhos, para que aprendêssemos",
+   "nota": "«Jesus.» → «Jesus,»."
+  },
+  {
+   "chave": "l342:593:474",
+   "bloco": "secao 1 trecho 43",
+   "parma": "ei",
+   "le": "et",
+   "traducao": "o que era duro e fechado na lei",
+   "nota": "«ei» → «et»."
+  },
+  {
+   "chave": "l343:446:1000",
+   "bloco": "secao 2 trecho 13",
+   "parma": "eum",
+   "le": "cum",
+   "traducao": "e, tendo subido ao navio etc.",
+   "nota": "«eum» → «cum»."
+  }
+ ],
+ "exames": {}
+}
