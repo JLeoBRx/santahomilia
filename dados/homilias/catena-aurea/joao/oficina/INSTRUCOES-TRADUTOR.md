@@ -81,7 +81,7 @@ pelo responsável em 29/12/2026), jo07 e jo12 (ciclo 4, revisto e fechado pelo
 revisor em 29/12/2026 e aprovado pelo responsável em 30/12/2026) e jo08, jo11,
 jo13 e jo18 (ciclo 5, revisto e fechado pelo revisor e aprovado pelo
 responsável em 30/12/2026) e jo19, jo20, jo21 e jo06 (ciclo 6, revisto e
-fechado pelo revisor em 30/12/2026), em `portugues/`: não os altere.
+fechado pelo revisor e aprovado pelo responsável em 30/12/2026), em `portugues/`: não os altere.
 
 ## 3. Regras que não se quebram
 

@@ -507,7 +507,7 @@
      {
       "id": "2-03",
       "titulo": "Ciclos de tradução (jo01 completo a jo21), com revisão e correções aplicadas pelo revisor",
-      "estado": "em andamento: ciclos 1 a 5 concluídos e aprovados; ciclo 6 revisto e fechado, aguarda a aprovação do responsável",
+      "estado": "em andamento: ciclos 1 a 6 concluídos e aprovados; ciclo 7 autorizado",
       "plano": "joao/oficina/revisao.md, «Plano dos lotes», na ordem do calendário: ciclo 1, jo01 (seções 5 a 27, calibragem); ciclo 2, jo03, jo02 e jo09; ciclo 3, jo04 e jo05; ciclo 4, jo07 e jo12; ciclo 5, jo08, jo11, jo13 e jo18; ciclo 6, jo19, jo20, jo21 e jo06; ciclo 7, jo10, jo14, jo15, jo16 e jo17. Cada lote depende da autorização do responsável. Os ciclos 5 a 7 foram refeitos na revisão do ciclo 4 (29/12/2026), a pedido do responsável («Vmaos fazer rodadas com quantidade maiores para evitar eu ter que repassar muitas etapas»): os cinco ciclos do plano original (5 a 9) passaram a três, com cerca de 32.000 a 37.000 palavras latinas cada um; o plano original fica em «plano_original» e no caderno do revisor.",
       "ciclos": [
        {
@@ -651,7 +651,7 @@
        {
         "ciclo": 6,
         "capitulos": "jo19, jo20, jo21 e jo06",
-        "estado": "entregue, revisto e fechado pelo revisor: jo19, jo20, jo21 e jo06 estão em joao/portugues/; aguarda a aprovação do responsável",
+        "estado": "concluído e aprovado pelo responsável: jo19, jo20, jo21 e jo06 entregues, revistos e fechados; os quatro capítulos estão em joao/portugues/",
         "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 30/12/2026 (UTC), à pergunta «Aprova o ciclo 5 e autoriza o ciclo 6 (jo19, jo20, jo21, jo06)?»",
         "entregas": [
          {
@@ -683,7 +683,14 @@
         "tabelas": "Formas de indicação do ciclo («in epistolis», «contra Helvidium», «homilia N», «hom. N ut supra» e «ubi supra», «ante med.», «in serm. pasch.», «in serm. Pas. (serm. N de temp.)», «in ser. Pass.», «N de civit. Dei», «de conc. Evang.», «ut supra in Joan.», «tract. N et seq.», «in nov. in antiq.», «quaest. N in princ.», «de Correptione et Gratia», «de praedest. Sanctorum», «de quaest. nov. et vet. test.») e nomes fixados (Rabôni; Hebron, Arbe, Jesus, filho de Nave; o lugar do Calvário; hissopo) postos nas tabelas de joao/TRADUCAO.md.",
         "correcoes_que_cairam": "R-jo19-32 (passava «de nudo homine» a «um mero homem») caiu depois de aplicada: o precedente aprovado é «homem nu» (jo01, jo08 e jo18; lição do ciclo 5), e jo19 voltou à forma do tradutor antes do fechamento.",
         "limitacoes": "jo21, seção 5, trecho 10: Parma imprime «quoniam Petrus orbis terrarum inthronizavit magistrum», e o sentido pede que Cristo fez de Pedro o mestre do orbe; a tradução segue o latim de Parma (jo21-G-17). As notas dos editores de Parma que atribuem um texto a outro autor ou dão outra leitura (jo19, p. 447 e 451; jo06, p. 339; jo20, a nota do sermão de Agostinho) ficam registradas no diário oficial, não traduzidas.",
-        "para_o_fecho_da_etapa_2": "«de verb. Dom. (serm. N)» é «Sobre as palavras do Senhor (sermão N)» na tabela e em jo01, jo02, jo08 e jo11, mas «(serm. N)» em jo05 e jo06, para o mesmo latim."
+        "para_o_fecho_da_etapa_2": "«de verb. Dom. (serm. N)» é «Sobre as palavras do Senhor (sermão N)» na tabela e em jo01, jo02, jo08 e jo11, mas «(serm. N)» em jo05 e jo06, para o mesmo latim.",
+        "aprovacao": "«Aprovar e autorizar», resposta do responsável, em 30/12/2026 (UTC), à pergunta «Aprova o ciclo 6 e autoriza o ciclo 7 (jo10, jo14, jo15, jo16, jo17)?»"
+       },
+       {
+        "ciclo": 7,
+        "capitulos": "jo10, jo14, jo15, jo16 e jo17",
+        "estado": "autorizado; aguarda a entrega do tradutor",
+        "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 30/12/2026 (UTC), à pergunta «Aprova o ciclo 6 e autoriza o ciclo 7 (jo10, jo14, jo15, jo16, jo17)?»"
        }
       ],
       "plano_original": "joao/oficina/revisao.md, «Plano dos lotes», na ordem do calendário: ciclo 1, jo01 (seções 5 a 27, calibragem); ciclo 2, jo03, jo02 e jo09; ciclo 3, jo04 e jo05; ciclo 4, jo07 e jo12; ciclo 5, jo08 e jo11; ciclo 6, jo13, jo18 e jo19; ciclo 7, jo20, jo21 e jo06; ciclo 8, jo10, jo14 e jo15; ciclo 9, jo16 e jo17. Cada lote depende da autorização do responsável. (plano da tarefa 2-02, de 27/12/2026; os ciclos 5 a 9 foram refeitos na revisão do ciclo 4: ver «plano»)"

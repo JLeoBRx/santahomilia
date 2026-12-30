@@ -172,11 +172,11 @@ Da revisão de jo19, jo20, jo21 e jo06 (30/12/2026; revisão completa abaixo):
 
 ## Próxima tarefa
 
-**Ciclo 7 (jo10, jo14, jo15, jo16, jo17): aguarda a autorização do responsável.**
-O ciclo 6 (jo19, jo20, jo21, jo06) foi entregue em 30/12/2026 e revisto e
-fechado pelo revisor no mesmo dia (revisão abaixo): os quatro capítulos estão em
-`portugues/`. É o último lote do plano. Quando o responsável aprovar o ciclo 6 e
-autorizar o ciclo 7, o tradutor:
+**Ciclo 7 (jo10, jo14, jo15, jo16, jo17): autorizado pelo responsável em 30/12/2026.**
+O ciclo 6 (jo19, jo20, jo21, jo06) foi entregue em 30/12/2026, revisto e
+fechado pelo revisor no mesmo dia (revisão abaixo) e aprovado pelo responsável
+em 30/12/2026: os quatro capítulos estão em `portugues/`. É o último lote do
+plano. O tradutor:
 
 1. lê as lições acima, as de Marcos, as do piloto e as dos ciclos 1 a 6, e a
    revisão do ciclo 6 (abaixo), com as respostas às suas perguntas;
