@@ -3,7 +3,6 @@
 @original latim/jo19.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 6, 2026-12-31); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo19.json
-@parcial secoes 1-8
 
 @secao 1 | Vulgata Jo 19,1-5 | atual Jo 19,1-5 | Parma p. 443 (Evangelho), p. 444 (comentário)
 
@@ -275,3 +274,153 @@ Porque, pois, à mãe, que deixava, providenciava de algum modo outro filho em s
 
 @trecho Beda
 Outra redação tem: O discípulo a recebeu na sua, alguns querem que seja na sua mãe; mas mais convenientemente se subentende no seu cuidado.
+
+@secao 9 | Vulgata Jo 19,28-30 | atual Jo 19,28-30 | Parma p. 444 (Evangelho), p. 449–450 (comentário)
+
+@evangelho
+Depois, sabendo Jesus que tudo estava consumado, para que se cumprisse a Escritura, disse: Tenho sede. Estava, porém, ali posto um vaso cheio de vinagre. Eles, pois, pondo em torno de hissopo uma esponja cheia de vinagre, a ofereceram à sua boca. Tendo, pois, Jesus recebido o vinagre, disse: Está consumado; e, inclinada a cabeça, entregou o espírito.
+
+@trecho Agostinho | tratado 119
+Padecia todas estas coisas o que aparecia homem, e ele mesmo as dispunha todas, o que se ocultava Deus: por isso se diz: Depois, sabendo que tudo estava consumado, para que se cumprisse a Escritura, isto é, o que a Escritura predissera no Sl 68: “E na minha sede me deram a beber vinagre:” disse: Tenho sede, como se dissesse: dai o que sois. Os judeus, com efeito, eram eles mesmos o vinagre, degenerando do vinho dos patriarcas e dos profetas. O vaso, pois, estava posto cheio de vinagre: como, com efeito, de um vaso cheio, tendo o coração cheio da iniquidade deste mundo, como esponja, fraudulento em certo modo por esconderijos cavernosos e tortuosos: por isso se segue: Eles, porém, pondo em torno de hissopo uma esponja cheia de vinagre, a ofereceram à sua boca.
+
+@trecho Crisóstomo | hom. 84
+Com efeito, nem pelo que viam se tornaram mansos, mas enfureciam-se mais, e lhe davam de beber, oferecendo as taças dos condenados: por isso, com efeito, o hissopo fora posto junto.
+
+@trecho Agostinho | como acima
+O hissopo, porém, em torno do qual puseram a esponja cheia de vinagre, porque é erva humilde e purga o peito, entendemo-lo convenientemente como a humildade de Cristo; esta, que cercaram, julgaram também tê-la cercado: pois pela humildade de Cristo somos purificados. E não perturbe como puderam aproximar da sua boca a esponja, a ele que fora elevado da terra na cruz: pois, como se lê nos outros evangelistas, o que este omitiu, foi feito num caniço, para que a tal bebida na esponja fosse levantada às alturas da cruz.
+
+@trecho Teofilato
+Alguns, porém, dizem que o caniço se chama hissopo: pois tem folhas muito semelhantes ao caniço.
+
+@ligacao
+Segue-se: Tendo, pois, Jesus recebido o vinagre, disse: Está consumado.
+
+@trecho Agostinho | mesmo tratado
+Que, senão o que a profecia predissera tanto antes?
+
+@trecho Beda
+Aqui pode-se perguntar como aqui se diz: Tendo recebido o vinagre, quando outro evangelista diz (Mt 27): “Não quis beber.” Mas isto facilmente se resolve: porque não o recebeu para beber, mas para cumprir o que estava escrito.
+
+@trecho Agostinho | no lugar citado
+Em seguida, porque nada restara que ainda convinha fazer-se antes que morresse, segue-se: E, inclinada a cabeça, entregou o espírito, cumpridas todas as coisas que esperava para que se cumprissem, como aquele que tinha o poder de depor a sua alma, e de novamente tomá-la.
+
+@trecho Gregório | 11 dos Morais (cap. 3)
+O espírito, porém, aqui se põe pela alma: se, com efeito, o evangelista dissesse uma coisa o espírito e outra a alma, saindo o espírito a alma teria permanecido.
+
+@trecho Crisóstomo | hom. 84
+Não, porém, porque expirou, inclinou a cabeça, mas porque inclinou a cabeça, então expirou: por tudo isso indicou o evangelista que ele mesmo era o Senhor de todos.
+
+@trecho Agostinho | tratado 119
+Quem, com efeito, dorme assim quando quiser, como Jesus morreu quando quis? Quão grande é o poder, digno de ser esperado ou temido, do que julga, se apareceu tão grande o do que morre?
+
+@trecho Teofilato
+O Senhor, porém, entregou o espírito a Deus Pai, mostrando que de modo algum as almas dos santos permanecem nos túmulos, mas chegam às mãos do Pai de todos, sendo os pecadores levados ao lugar das penas, a saber, ao inferno.
+
+@secao 10 | Vulgata Jo 19,31-37 | atual Jo 19,31-37 | Parma p. 444 (Evangelho), p. 450 (comentário)
+
+@evangelho
+Os judeus, pois, porque era a parasceve, para que os corpos não permanecessem na cruz no sábado (pois era grande aquele dia de sábado), rogaram a Pilatos que lhes fossem quebradas as pernas e fossem retirados. Vieram, pois, os soldados, e quebraram, na verdade, as pernas do primeiro, e do outro que foi crucificado com ele; tendo, porém, chegado a Jesus, como viram que já estava morto, não lhe quebraram as pernas; mas um dos soldados lhe abriu o lado, e logo saiu sangue e água. E o que viu deu testemunho, e verdadeiro é o seu testemunho; e ele sabe que diz coisas verdadeiras, para que também vós creiais. Estas coisas, com efeito, foram feitas para que se cumprisse a Escritura: Não quebrareis osso dele: e outra vez diz outra Escritura: Verão aquele a quem traspassaram.
+
+@trecho Crisóstomo | hom. 84
+Os judeus, que engoliam o camelo, mas coavam o mosquito, depois de terem operado tão grande audácia, calculam diligentemente sobre o dia: por isso se diz: Os judeus, pois, porque era a parasceve, para que os corpos não permanecessem na cruz no sábado.
+
+@trecho Beda
+Parasceve, isto é, preparação, foi chamada a sexta-feira, porque naquele dia os filhos de Israel preparavam para si alimentos duplos. Era, com efeito, grande aquele dia de sábado; a saber, por causa da solenidade pascal.
+
+@ligacao
+Rogaram a Pilatos que lhes fossem quebradas as pernas.
+
+@trecho Agostinho | tratado 120
+Não as pernas seriam retiradas, mas aqueles a quem eram quebradas, por isso, para que morressem, do madeiro, para que, pendentes nas cruzes, não manchassem o grande dia de festa com o horror do seu suplício diurno.
+
+@trecho Teofilato
+Assim, com efeito, ordenava-se na lei que o sol não se pusesse sobre o suplício de um homem: ou porque não quiseram ser tidos por algozes ou homicidas em dia de festa.
+
+@trecho Crisóstomo | mesma hom.
+Vê, porém, como a verdade é forte: pelos esforços deles, com efeito, a profecia se cumpre: por isso se acrescenta: Vieram, pois, os soldados, e quebraram, na verdade, as pernas do primeiro, e do outro que foi crucificado com ele; tendo, porém, chegado a Jesus, como viram que já estava morto, não lhe quebraram as pernas; mas um dos soldados, com a lança, lhe abriu o lado.
+
+@trecho Teofilato
+Para agradarem aos judeus, lanceiam Cristo, infligindo ultrajes ao corpo exânime; mas o ultraje redundou em sinal: pois que o sangue mane de um corpo extinto é milagroso.
+
+@trecho Agostinho | tratado 120
+O evangelista usou de uma palavra vigilante, para não dizer: Feriu-lhe o lado, ou o machucou, mas abriu, para que ali, de certo modo, se escancarasse a porta da vida, de onde manaram os mistérios da Igreja, sem os quais não se entra na vida que é verdadeiramente vida: por isso se segue: E logo saiu sangue e água. Aquele sangue foi derramado em remissão dos pecados: aquela água tempera o cálice salutar: ela proporciona o banho e a bebida. Isto prenunciava o fato de Noé ter sido mandado fazer uma porta no lado da arca, por onde entrassem os animais que não haviam de perecer no dilúvio, pelos quais se prefigurava a Igreja. Por isso a primeira mulher foi feita do lado do varão que dormia; e aqui o segundo Adão, inclinada a cabeça, dormiu na cruz, para que dali lhe fosse formada a esposa por aquilo que fluiu do lado do que dormia. Ó morte, de onde os mortos revivem! Que mais puro que este sangue, que mais salutar que esta ferida?
+
+@trecho Crisóstomo | hom. 84
+E porque daqui os sagrados mistérios recebem princípio; quando te aproximares do cálice tremendo, aproxima-te como quem vai beber da própria costela de Cristo.
+
+@trecho Teofilato
+Envergonhem-se, pois, os que nos sagrados mistérios não misturam água ao vinho: parecem, com efeito, não crer que a água fluiu do lado. Pode, porém, alguém dizer caluniosamente que havia no corpo alguma virtude vital, e por isso o sangue fluiu; mas a água, ao manar, foi sinal inexpugnável; e por isso o evangelista acrescenta: E o que viu deu testemunho.
+
+@trecho Crisóstomo | no mesmo lugar
+Como se dissesse: Não ouviu de outros, mas ele mesmo, presente, viu. E verdadeiro é o seu testemunho: o que convenientemente acrescenta, narrando o ultraje de Cristo, e não algum sinal grande e admirável, para que assim o discurso não se tornasse suspeito; mas ele mesmo disse isto, fechando as bocas dos hereges, e fazendo ressoar os mistérios futuros, e olhando para aquele tesouro que neles se ocultava.
+
+@ligacao
+Segue-se: E ele sabe que diz coisas verdadeiras, para que também vós creiais.
+
+@trecho Agostinho | tratado 120
+Sabe, com efeito, o que viu, a cujo testemunho creia o que não viu. Apresentou, porém, dois testemunhos das Escrituras, um para cada uma das coisas que narrou terem sido feitas. Pois porque dissera: Não quebraram as pernas de Jesus: acrescentou: Estas coisas, com efeito, foram feitas para que se cumprisse a Escritura: Não quebrareis osso dele: o que foi ordenado aos que foram mandados celebrar a Páscoa pela imolação da ovelha na lei antiga, que haviam precedido como sombra da paixão do Senhor. Do mesmo modo, porque acrescentara: Um dos soldados, com a lança, lhe abriu o lado: a isto pertence o outro testemunho que acrescenta, dizendo: E outra vez diz outra Escritura: Verão aquele a quem traspassaram: onde foi prometido Cristo, que haveria de estar na carne em que foi crucificado.
+
+@trecho Jerônimo
+Este testemunho, porém, foi tirado de Zacarias.
+
+@secao 11 | Vulgata Jo 19,38-42 | atual Jo 19,38-42 | Parma p. 444 (Evangelho), p. 450–451 (comentário)
+
+@evangelho
+Depois disto, porém, rogou a Pilatos José de Arimateia, por ser discípulo de Jesus, oculto, porém, por medo dos judeus, que retirasse o corpo de Jesus. E Pilatos o permitiu. Veio, pois, e retirou o corpo de Jesus. Veio também Nicodemos, que viera a Jesus de noite pela primeira vez, trazendo uma mistura de mirra e de aloés, cerca de cem libras. Tomaram, pois, o corpo de Jesus, e o ligaram em panos de linho, com aromas, como é costume entre os judeus sepultar. Havia, porém, no lugar onde foi crucificado, um horto, e no horto um monumento novo, no qual ainda ninguém fora posto. Ali, pois, por causa da parasceve dos judeus, porque o monumento estava perto, puseram Jesus.
+
+@trecho Crisóstomo | hom. 82
+Julgando José estar extinto o furor dos judeus, depois de crucificado Cristo, aproximou-se com confiança, para providenciar que o cadáver fosse descido: por isso se diz: Depois disto, porém, rogou a Pilatos José de Arimateia.
+
+@trecho Beda
+Arimateia é a própria Ramata, cidade de Elcana e de Samuel. Do céu, porém, foi providenciado que fosse rico, para poder aproximar-se do governador; e que fosse justo, para merecer receber o corpo do Senhor: por isso se segue: Que retirasse o corpo de Jesus, por ser discípulo de Jesus.
+
+@trecho Crisóstomo | mesma hom.
+Não dos doze, mas dos setenta: porque nenhum dos doze se aproximou. E se alguém tomar o temor dos judeus por causa, este era detido pelo mesmo temor: por isso se diz: Oculto, porém, por medo dos judeus. Mas era muito insigne, e conhecido de Pilatos: por isso também alcançou graça; e é isto o que se acrescenta: E Pilatos o permitiu. E sepulta, daí em diante, não como condenado, mas como alguém grande e admirável: por isso se acrescenta: Veio, pois, e retirou o corpo de Jesus.
+
+@trecho Agostinho | Harmonia dos evangelistas
+Naquele último ofício, com efeito, a prestar-se ao funeral, preocupou-se menos com os judeus, embora costumasse, ao ouvir o Senhor, evitar as inimizades deles.
+
+@trecho Beda
+Abrandada, com efeito, de algum modo a crueldade deles, porque se alegravam de terem prevalecido contra Cristo, pediu o corpo, porque não parecia ter vindo por causa do discipulado, mas da piedade, para prestar o ofício ao funeral; o que os homens costumam prestar não só aos bons, mas também aos maus. Junta-se-lhe também Nicodemos: por isso se segue: Veio também Nicodemos, que viera a Jesus de noite pela primeira vez, trazendo uma mistura de mirra e de aloés, cerca de cem libras.
+
+@trecho Agostinho | tratado 120
+Não se deve pontuar de modo que digamos: Pela primeira vez trazendo uma mistura de mirra, mas de modo que o que foi dito pela primeira vez pertença ao sentido anterior. Nicodemos, com efeito, viera a Jesus de noite pela primeira vez, o que o mesmo João narrou nas partes anteriores do seu Evangelho. Aqui, portanto, deve-se entender que Nicodemos veio a Jesus não só então, mas então pela primeira vez; mas veio depois, para tornar-se, ao ouvir, discípulo de Cristo. Trazem, porém, aromas, que são aptos para conservar o corpo o mais possível, e não permitir que logo se submeta à corrupção: ainda, com efeito, dispunham como a respeito de um homem nu, mas contudo demonstravam muita dileção.
+
+@trecho Beda
+Deve-se notar, porém, que o unguento foi simples: porque não teriam licença de compô-lo de aromas diversos.
+
+@ligacao
+Segue-se: Tomaram, pois, o corpo de Jesus, e o ligaram em panos de linho, com aromas, como é costume entre os judeus sepultar.
+
+@trecho Agostinho | tratado 120
+Nisto o evangelista advertiu que, em ofícios deste gênero que se prestam aos mortos, deve-se observar o costume de cada povo. Era, porém, costume daquele povo que os corpos dos mortos fossem temperados com vários aromas, para que se conservassem mais tempo ilesos.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 3, cap. 23)
+João, porém, aqui não contradiz os outros: pois aqueles que silenciaram Nicodemos não afirmaram que o Senhor foi sepultado só por José, embora tenham feito menção só dele: ou porque aqueles disseram que foi envolvido por José num só lençol, não impediram por isso que se entendesse que também outros panos de linho puderam ser trazidos por Nicodemos, e acrescentados; de modo que João narre a verdade, que foi envolvido não num só pano, mas em panos de linho: embora também por causa do sudário que se aplicava à cabeça, e das faixas com que todo o corpo foi atado, porque todos eram de linho, mesmo se ali houve um só lençol, muito verdadeiramente se pôde dizer: Ligaram-no em panos de linho: panos de linho, com efeito, se dizem em geral os que se tecem de linho.
+
+@trecho Beda
+Daqui desceu o costume da Igreja de que o corpo do Senhor seja consagrado não em sedas e tecidos de ouro, mas em lençol limpo.
+
+@trecho Crisóstomo | hom. 84
+Como, porém, eram urgidos pela brevidade do tempo: tendo morrido Cristo, com efeito, à hora nona, e depois, quando se aproximavam de Pilatos e baixavam o corpo de Cristo, a tarde se aproximava: por isso o põem no monumento mais próximo: por isso se acrescenta: Havia, porém, no lugar onde foi crucificado, um horto, e no horto um monumento novo, no qual ainda ninguém fora posto: o que foi feito por dispensação, para que não se julgasse ter sido feita a ressurreição de algum outro, que jazesse com ele.
+
+@trecho Agostinho | tratado 120
+Assim como também no útero da Virgem Maria ninguém antes dele, ninguém depois dele foi concebido: assim neste monumento ninguém antes dele, ninguém depois dele foi sepultado.
+
+@trecho Teofilato
+Por isso também, porque o sepulcro foi novo, dá-se a entender misticamente que pela sepultura de Cristo todos somos renovados, destruídas a morte e a corrupção. Atende também à abundância da pobreza assumida por nós: pois quem em vida não teve casa, depois da morte também é recolhido em sepulcro alheio, e estando nu, é coberto por José.
+
+@ligacao
+Segue-se: Ali, pois, por causa da parasceve dos judeus, porque o monumento estava perto, puseram Jesus.
+
+@trecho Agostinho | como acima
+Quer que se entenda apressada a sepultura, para que não anoitecesse, quando já, por causa da parasceve, que os judeus em latim, mais usualmente entre nós, chamam ceia pura, não era lícito fazer algo semelhante.
+
+@trecho Crisóstomo | hom. 44
+O sepulcro, porém, foi mais próximo, para que os discípulos pudessem aproximar-se com facilidade, e tornar-se observadores do que acontecia, estando o lugar perto; e para que fossem testemunhas da sepultura também os inimigos que guardavam o sepulcro, e para que se mostrasse falso aquele discurso sobre o furto.
+
+@trecho Beda
+Misticamente, porém, José se interpreta apto, pela aceitação da boa obra à qual somos exortados, para que mereçamos receber dignamente o corpo do Senhor.
+
+@trecho Teofilato
+Agora também, de certo modo, Cristo é mortificado junto aos avarentos no pobre que padece fome. Sê, pois, José, e cobre a nudez de Cristo, não uma vez, mas continuamente: no teu túmulo espiritual, considerando, esconde-o, cobre-o, e mistura mirra e aloés amargos, considerando aquela voz de Mt 25: “Ide, malditos, ao fogo eterno,” que nada julgo mais amargo.

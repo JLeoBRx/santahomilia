@@ -456,6 +456,186 @@
    "latim": "Alia littera habet: Accepit eam discipulus in suam, quidam volunt in suam matrem; sed congruentius subauditur in suam curam.",
    "traducao": "Outra redação tem: O discípulo a recebeu na sua, alguns querem que seja na sua mãe; mas mais convenientemente se subentende no seu cuidado.",
    "nota": "«Alia littera» → «Outra redação»; «quidam volunt» → «alguns querem»; «subauditur» → «se subentende»."
+  },
+  {
+   "bloco": "secao 9 evangelho",
+   "latim": "Vas autem erat positum aceto plenum.",
+   "traducao": "Estava, porém, ali posto um vaso cheio de vinagre.",
+   "nota": "«Vas ... positum» (neutro, o vaso) → «um vaso ... posto»; o «ali» não está no latim: acrescentei só para a ordem portuguesa, e perguntei em G."
+  },
+  {
+   "bloco": "secao 9 trecho 1",
+   "latim": "idest quod Scriptura praedixerat Psal. 68: «Et in siti mea potaverunt me aceto:» dixit: Sitio, tamquam diceret: date quod estis.",
+   "traducao": "isto é, o que a Escritura predissera no Sl 68: “E na minha sede me deram a beber vinagre:” disse: Tenho sede, como se dissesse: dai o que sois.",
+   "nota": "«idest» → «isto é»; «tamquam diceret» → «como se dissesse»; «Psal. 68» → «Sl 68»; «date» (imperativo plural) → «dai»."
+  },
+  {
+   "bloco": "secao 9 trecho 1",
+   "latim": "Vas ergo positum erat aceto plenum: tamquam enim de pleno vase, de iniquitate mundi hujus impletum cor habentes, velut spongia, cavernosis quodammodo, atque tortuosis latibulis fraudulentum",
+   "traducao": "O vaso, pois, estava posto cheio de vinagre: como, com efeito, de um vaso cheio, tendo o coração cheio da iniquidade deste mundo, como esponja, fraudulento em certo modo por esconderijos cavernosos e tortuosos",
+   "nota": "Frase obscura: «habentes» (os judeus) liga-se a «cor impletum»; «fraudulentum» (neutro, o vaso) concorda com «vas»; li «fraudulento» como o vaso e traduzi à letra, perguntado em G; «velut spongia» → «como esponja»."
+  },
+  {
+   "bloco": "secao 9 trecho 3",
+   "latim": "Hyssopum autem, cui circumposuerunt spongiam aceto plenum, quoniam herba est humilis et pectus purgat, Christi humilitatem congruenter accipimus; quam circumdederunt, et se circumvenisse putaverunt",
+   "traducao": "O hissopo, porém, em torno do qual puseram a esponja cheia de vinagre, porque é erva humilde e purga o peito, entendemo-lo convenientemente como a humildade de Cristo; esta, que cercaram, julgaram também tê-la cercado",
+   "nota": "«cui circumposuerunt» → «em torno do qual puseram»; «quam circumdederunt, et se circumvenisse putaverunt»: «circumvenire» (cercar ou enganar) com objeto subentendido; traduzi «julgaram também tê-la cercado» e perguntei em G; «quoniam» causal → «porque»."
+  },
+  {
+   "bloco": "secao 9 trecho 4",
+   "latim": "Quidam vero hyssopum dicunt vocari arundinem: nam frondes habet arundini consimiles.",
+   "traducao": "Alguns, porém, dizem que o caniço se chama hissopo: pois tem folhas muito semelhantes ao caniço.",
+   "nota": "«hyssopum ... vocari arundinem» (dois acusativos: o hissopo é chamado caniço): li «o caniço se chama hissopo»; alternativa em G: «o hissopo se chama caniço»; «consimiles» → «muito semelhantes»."
+  },
+  {
+   "bloco": "secao 9 trecho 6",
+   "latim": "Hic quaeri potest quomodo hic dicitur: Cum accepisset acetum, cum alius Evangelista dicat (Matth. 27): «Noluit bibere.»",
+   "traducao": "Aqui pode-se perguntar como aqui se diz: Tendo recebido o vinagre, quando outro evangelista diz (Mt 27): “Não quis beber.”",
+   "nota": "«cum» concessivo-temporal → «quando»; «Matth. 27» → «Mt 27»; parênteses e aspas espelham o latim."
+  },
+  {
+   "bloco": "secao 9 trecho 8",
+   "latim": "Spiritus autem hic pro anima ponitur: si enim aliud spiritum quam animam Evangelista diceret, exeunte spiritu anima remansisset.",
+   "traducao": "O espírito, porém, aqui se põe pela alma: se, com efeito, o evangelista dissesse uma coisa o espírito e outra a alma, saindo o espírito a alma teria permanecido.",
+   "nota": "Indicação «11 Moral. (cap. 3)» → «11 dos Morais (cap. 3)» (precedente em portugues/); «aliud spiritum quam animam» → «uma coisa o espírito e outra a alma»."
+  },
+  {
+   "bloco": "secao 10 trecho 3",
+   "latim": "Non crura tollerentur, sed hi quibus ideo frangebantur ut morerentur, ex ligno, ne pendentes in crucibus magnum diem festum sui diurni cruciatus horrore foedarent.",
+   "traducao": "Não as pernas seriam retiradas, mas aqueles a quem eram quebradas, por isso, para que morressem, do madeiro, para que, pendentes nas cruzes, não manchassem o grande dia de festa com o horror do seu suplício diurno.",
+   "nota": "Frase elíptica (sem verbo depois de «sed hi»): o verbo «tollerentur» se subentende; traduzi sem completar e perguntei em G; «ex ligno» → «do madeiro»; «sui» (dos pendentes) → «do seu»."
+  },
+  {
+   "bloco": "secao 10 trecho 4",
+   "latim": "Sic enim jubebatur in lege, non occidere solem in hominis supplicio: vel quia noluerunt in die festo tortores aut homicidae censeri.",
+   "traducao": "Assim, com efeito, ordenava-se na lei que o sol não se pusesse sobre o suplício de um homem: ou porque não quiseram ser tidos por algozes ou homicidas em dia de festa.",
+   "nota": "«occidere solem» (infinitiva, «occidere» = pôr-se) → «que o sol não se pusesse»; «vel quia» → «ou porque»."
+  },
+  {
+   "bloco": "secao 10 trecho 5",
+   "latim": "unus sed militum lancea latus ejus aperuit.",
+   "traducao": "mas um dos soldados, com a lança, lhe abriu o lado.",
+   "nota": "O latim traz «unus sed militum lancea», com «lancea» que o Evangelho não traz: mantive «com a lança»; perguntado em G."
+  },
+  {
+   "bloco": "secao 10 trecho 6",
+   "latim": "Ut Judaeis complaceant, lanceant Christum, circa corpus exanime contumelias inferentes; sed contumelia in signum prodiit",
+   "traducao": "Para agradarem aos judeus, lanceiam Cristo, infligindo ultrajes ao corpo exânime; mas o ultraje redundou em sinal",
+   "nota": "«lanceant» → «lanceiam» (verbo sem precedente em portugues/); «in signum prodiit» → «redundou em sinal»."
+  },
+  {
+   "bloco": "secao 10 trecho 7",
+   "latim": "O mors, unde mortui reviviscunt!. Quid isto sanguine mundius, quid Isto vulnere salubrius?",
+   "traducao": "Ó morte, de onde os mortos revivem! Que mais puro que este sangue, que mais salutar que esta ferida?",
+   "nota": "O latim traz «!.» (ponto depois do ponto de exclamação) e «Isto» com maiúscula: tirei o ponto e pus minúscula; perguntado em G."
+  },
+  {
+   "bloco": "secao 10 trecho 9",
+   "latim": "Erubescant igitur qui vinum in sacris non limphant mysteriis: videntur enim non credere quod aqua de latere fluxerit.",
+   "traducao": "Envergonhem-se, pois, os que nos sagrados mistérios não misturam água ao vinho: parecem, com efeito, não crer que a água fluiu do lado.",
+   "nota": "«limphant» (por «lymphant») → «misturam água ao»; perguntado em G; «mysteriis» → «mistérios»."
+  },
+  {
+   "bloco": "secao 10 trecho 10",
+   "latim": "quod convenienter subjungit, convicium Christi enarrans, non magnum aliquod et admirabile signum, ut sic suspectus sermo redderetur",
+   "traducao": "o que convenientemente acrescenta, narrando o ultraje de Cristo, e não algum sinal grande e admirável, para que assim o discurso não se tornasse suspeito",
+   "nota": "«convicium» → «ultraje»; «non magnum aliquod ... signum» → «e não algum sinal grande»; «sermo» → «discurso» (fora do Evangelho)."
+  },
+  {
+   "bloco": "secao 10 trecho 10",
+   "latim": "et futura personans mysteria, et eum qui latebat in eis Inspiciens thesaurum.",
+   "traducao": "e fazendo ressoar os mistérios futuros, e olhando para aquele tesouro que neles se ocultava.",
+   "nota": "«Inspiciens» (maiúscula no meio da frase) e «eum ... thesaurum» (dois acusativos): li «olhando para aquele tesouro que neles se ocultava»; perguntado em G."
+  },
+  {
+   "bloco": "secao 10 trecho 11",
+   "latim": "quod praeceptum est eis qui celebrare pascha jussi sunt ovis immolatione in veteri lege, quae dominicae passionis umbra praecesserant.",
+   "traducao": "o que foi ordenado aos que foram mandados celebrar a Páscoa pela imolação da ovelha na lei antiga, que haviam precedido como sombra da paixão do Senhor.",
+   "nota": "«pascha» → «Páscoa»; «ovis» (genitivo) → «da ovelha»; «quae ... praecesserant» (neutro plural, antecedente incerto) → «que haviam precedido»; perguntado em G."
+  },
+  {
+   "bloco": "secao 10 trecho 11",
+   "latim": "ubi promissus est Christus in ea qua crucifixus est carne futurus.",
+   "traducao": "onde foi prometido Cristo, que haveria de estar na carne em que foi crucificado.",
+   "nota": "«futurus» (particípio futuro) → «que haveria de estar»; «in ea qua ... carne» → «na carne em que»."
+  },
+  {
+   "bloco": "secao 11 trecho 1",
+   "latim": "Aestimans Joseph extinctum esse Judaeorum furorem Christo crucifixo, cum fiducia accessit, ut deponendum funus procuraret",
+   "traducao": "Julgando José estar extinto o furor dos judeus, depois de crucificado Cristo, aproximou-se com confiança, para providenciar que o cadáver fosse descido",
+   "nota": "«Aestimans ... extinctum esse» → «Julgando ... estar extinto»; «deponendum funus» (gerundivo) → «que o cadáver fosse descido»; indicação «(hom. 82)»: número que destoa (perguntado em G)."
+  },
+  {
+   "bloco": "secao 11 trecho 3",
+   "latim": "Et sepelit de reliquo, non ut condemnatum, sed ut magnum quemdam et mirabilem",
+   "traducao": "E sepulta, daí em diante, não como condenado, mas como alguém grande e admirável",
+   "nota": "«de reliquo» → «daí em diante»; «sepelit» (presente) mantido."
+  },
+  {
+   "bloco": "secao 11 trecho 4",
+   "latim": "In extremo enim illo officio funeri exhibendo, minus curavit de Judaeis, quamvis soleret in Domino audiendo eorum inimicitias devitare.",
+   "traducao": "Naquele último ofício, com efeito, a prestar-se ao funeral, preocupou-se menos com os judeus, embora costumasse, ao ouvir o Senhor, evitar as inimizades deles.",
+   "nota": "Indicação «de cons. Evang.» (sem parênteses no latim) → «Harmonia dos evangelistas»; «funeri exhibendo» (gerundivo) → «a prestar-se ao funeral»; «in Domino audiendo» → «ao ouvir o Senhor»."
+  },
+  {
+   "bloco": "secao 11 trecho 6",
+   "latim": "Ferunt autem pigmenta, quae maxime corpus apta sunt quamplurimum conservare, et non permittere cito subjici corruptioni: adhuc enim ut de nudo homine disponebant, sed tamen multam dilectionem demonstrabant.",
+   "traducao": "Trazem, porém, aromas, que são aptos para conservar o corpo o mais possível, e não permitir que logo se submeta à corrupção: ainda, com efeito, dispunham como a respeito de um homem nu, mas contudo demonstravam muita dileção.",
+   "nota": "«pigmenta» → «aromas»; «de nudo homine» → «a respeito de um homem nu» (precedente de «nudum hominem»); «apta sunt ... conservare» → «são aptos para conservar»."
+  },
+  {
+   "bloco": "secao 11 trecho 9",
+   "latim": "Neque autem hic Joannes aliis repugnat",
+   "traducao": "João, porém, aqui não contradiz os outros",
+   "nota": "Indicação «lib. 3, cap. 25» → «liv. 3, cap. 23» (D5, l463:661:2984; Vivès «xxiii»); «repugnat» → «contradiz»."
+  },
+  {
+   "bloco": "secao 11 trecho 9",
+   "latim": "ut verum narret Joannes, quod non uno linteo, sed linteis involutus sit",
+   "traducao": "de modo que João narre a verdade, que foi envolvido não num só pano, mas em panos de linho",
+   "nota": "«ut ... narret» → «de modo que ... narre»; «uno linteo» → «num só pano»; «sudarium» → «sudário»; «sindon» → «lençol» (precedente); «institas» → «faixas»."
+  },
+  {
+   "bloco": "secao 11 trecho 11",
+   "latim": "Quia vero brevitate temporis urgebantur: nona enim hora mortuo Christo, deinde accedentibus ad Pilatum et deponentibus Christi corpus, vespera imminebat",
+   "traducao": "Como, porém, eram urgidos pela brevidade do tempo: tendo morrido Cristo, com efeito, à hora nona, e depois, quando se aproximavam de Pilatos e baixavam o corpo de Cristo, a tarde se aproximava",
+   "nota": "Frase com «Quia vero» sem oração principal imediata (o principal é «ideo ponunt»); traduzi à letra; indicação «(hom. 84)»: o número destoa de «hom. 82» e «hom. 44» (G)."
+  },
+  {
+   "bloco": "secao 11 trecho 13",
+   "latim": "Per hoc etiam quod novum fuit sepulcrum, mystice datur intelligi quod per Christi sepulturam omnes innovamur, morte et corruptione destructa.",
+   "traducao": "Por isso também, porque o sepulcro foi novo, dá-se a entender misticamente que pela sepultura de Cristo todos somos renovados, destruídas a morte e a corrupção.",
+   "nota": "«Per hoc ... quod» → «Por isso ... porque»; «datur intelligi» → «dá-se a entender»; ablativo absoluto → «destruídas a morte e a corrupção»."
+  },
+  {
+   "bloco": "secao 11 trecho 14",
+   "latim": "quam coenam puram Judaei latine usitatius apud nos vocant",
+   "traducao": "que os judeus em latim, mais usualmente entre nós, chamam ceia pura",
+   "nota": "«Judaei» como sujeito de «vocant» é estranho (o sentido pede «Latini»); traduzi à letra e perguntei em G; indicação «(ut supra)» → «como acima»."
+  },
+  {
+   "bloco": "secao 11 trecho 15",
+   "latim": "et ut falsus ostenderetur is qui de furto sermo.",
+   "traducao": "e para que se mostrasse falso aquele discurso sobre o furto.",
+   "nota": "«is qui de furto sermo» sem verbo e com «is qui» inesperado: traduzi «aquele discurso sobre o furto»; perguntado em G; indicação «(hom. 44)» → «hom. 44»; «sermo» → «discurso»."
+  },
+  {
+   "bloco": "secao 11 trecho 16",
+   "latim": "Mystice autem Joseph interpretatur aptus pro acceptione boni operis ad quod monemur",
+   "traducao": "Misticamente, porém, José se interpreta apto, pela aceitação da boa obra à qual somos exortados",
+   "nota": "«interpretatur aptus» sem aspas: traduzi «apto» sem aspas; «pro acceptione» obscuro: perguntado em G."
+  },
+  {
+   "bloco": "secao 11 trecho 17",
+   "latim": "considerando vocem illam Matth. 25: «Ite maledicti in ignem aeternum,» qua nihil amarius aestimo.",
+   "traducao": "considerando aquela voz de Mt 25: “Ide, malditos, ao fogo eterno,” que nada julgo mais amargo.",
+   "nota": "«Matth. 25» → «Mt 25»; «Ite» → «Ide»; «qua nihil amarius aestimo» → «que nada julgo mais amargo»; a voz do Teofilato está na primeira pessoa."
+  },
+  {
+   "bloco": "secao 11 trecho 17",
+   "latim": "Esto ergo Joseph, et tege Christi nuditatem non semel, sed jugiter in tuo tumulo spirituali considerando reconde, cooperi, et misce myrrham et aloem amaricantia",
+   "traducao": "Sê, pois, José, e cobre a nudez de Cristo, não uma vez, mas continuamente: no teu túmulo espiritual, considerando, esconde-o, cobre-o, e mistura mirra e aloés amargos",
+   "nota": "Apóstrofe a um só ouvinte: «Esto» → «Sê», «tege» → «cobre»; a pontuação do latim não separa «jugiter» de «in tuo tumulo»: li «reconde» com «in tuo tumulo»; perguntado em G; «amaricantia» → «amargos»."
   }
  ],
  "erros_de_parma": [
@@ -514,6 +694,14 @@
    "le": "alias",
    "traducao": "umas estavam de longe",
    "nota": "«alia» → «alias»."
+  },
+  {
+   "chave": "l463:661:2984",
+   "bloco": "secao 11 trecho 17",
+   "parma": "25",
+   "le": "23",
+   "traducao": "João, porém, aqui não contradiz os outros",
+   "nota": "indicação «lib. 3, cap. 25» → «cap. 23»."
   }
  ],
  "exames": {
