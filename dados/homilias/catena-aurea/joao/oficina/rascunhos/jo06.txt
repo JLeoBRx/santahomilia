@@ -3,7 +3,7 @@
 @original latim/jo06.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 6, 2026-12-31); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo06.json
-@parcial secoes 1-6
+@parcial secoes 1-10
 
 @secao 1 | Vulgata Jo 6,1-14 | atual Jo 6,1-14 | Parma p. 326 (Evangelho), p. 327–330 (comentário)
 
@@ -433,3 +433,143 @@ Eis, pois, como o Pai atrai ensinando sobre a verdade, não impondo necessidade:
 
 @trecho Crisóstomo | hom. 45
 Todos, na verdade, somos de Deus. Aquilo, porém, que é principal e próprio do Filho, aqui não o pôs, por causa da fraqueza dos ouvintes.
+
+@secao 7 | Vulgata Jo 6,47-52 | atual Jo 6,47-51 | Parma p. 326 (Evangelho), p. 336–337 (comentário)
+
+@evangelho
+Em verdade, em verdade vos digo: quem crê em mim tem a vida eterna. Eu sou o pão da vida. Vossos pais comeram o maná no deserto, e morreram. Este é o pão que desce do céu, para que, se alguém dele comer, não morra. Eu sou o pão vivo, que desci do céu. Se alguém comer deste pão, viverá para sempre.
+
+@trecho Agostinho | tratado 26
+O Senhor quis revelar o que era: por isso diz: Em verdade, em verdade vos digo: quem crê em mim tem a vida eterna; como se dissesse: Quem crê em mim, tem-me. Que é, porém, ter-me? Ter a vida eterna: a vida eterna, com efeito, é o Verbo, que no princípio estava junto de Deus, e a vida era a luz dos homens. A vida assumiu a morte, para que a vida matasse a morte.
+
+@trecho Crisóstomo | hom. 45
+Como, porém, as multidões insistiam, pedindo alimento corporal, e lembrando-se daquele alimento que fora dado aos seus pais: para mostrar que todas aquelas coisas eram figura desta verdade presente, faz menção do alimento espiritual, dizendo: Eu sou o pão da vida. Chama a si mesmo, na verdade, pão da vida, porque contém a nossa vida, tanto esta como a futura.
+
+@trecho Agostinho | tratado 26
+Mas porque eles se ensoberbeciam do maná, acrescenta: Vossos pais comeram o maná no deserto e morreram. Por isso, vossos pais, porque sois semelhantes a eles: murmuradores, pais de filhos murmuradores: pois por nenhuma coisa mais se diz que aquele povo ofendeu a Deus do que murmurando contra Deus. Por isso, porém, morreram, porque o que viam criam; o que não viam não criam, nem entendiam.
+
+@trecho Crisóstomo | hom. 45
+Não é sem causa, porém, que acrescenta, No deserto; mas insinuando ocultamente que não foi longo o tempo em que, a saber, o maná foi dado; nem veio com eles à terra da promissão. Mas porque viam que o pão dado por Cristo era algo menor do que aquele que fora dado aos pais, por aquele descer do alto, ao passo que o milagre dos pães se realizava embaixo: por isso se acrescenta: Este é o pão que desce do céu.
+
+@trecho Agostinho | tratado 26
+Este pão significou o maná; este pão significava o altar de Deus. Estes são mistérios, e aqueles foram: nos sinais são diversos; na realidade que é significada, são iguais. Ouve o Apóstolo, 1Cor 10: “Todos comeram o mesmo alimento espiritual.”
+
+@trecho Crisóstomo | hom. 45
+Depois mostra o que podia persuadi-los ao máximo, que eles mesmos se tornaram muito mais dignos do que os seus pais, os quais, comendo o maná, morreram; e por isso acrescenta: Para que, se alguém dele comer, não morra. Pelo fim de ambos os alimentos mostra a diferença. Chama, porém, aqui pão as doutrinas salutares, e a fé que há nele, ou o seu corpo: estas coisas, com efeito, conservam a alma.
+
+@trecho Agostinho | tratado 26
+Mas acaso nós não morremos, nós que comemos o pão que desce do céu? Aqueles morreram assim como nós também havemos de morrer, quanto à morte visível e carnal deste corpo: quanto, porém, à morte espiritual, pela qual morreram os pais deles, Moisés comeu o maná e muitos que agradaram ao Senhor, e não morreram: porque entenderam espiritualmente o alimento visível, saborearam-no espiritualmente, para serem espiritualmente saciados. Pois também nós hoje recebemos um alimento visível; mas uma coisa é o mistério, outra a virtude do mistério: porque muitos recebem do altar, e, recebendo, morrem: por isso o Apóstolo, 1Cor 11: “Come e bebe para si o juízo.” Comer espiritualmente o pão celeste é, pois, levar ao altar a inocência; os pecados, ainda que sejam cotidianos, não sejam mortíferos: antes que vos aproximeis do altar, atendei ao que dizeis: “Perdoa-nos as nossas dívidas, como também nós perdoamos aos nossos devedores:” Mt 6. Se perdoas, ser-te-á perdoado: aproxima-te seguro; é pão, não veneno. Se alguém, pois, comer deste pão, não morrerá; mas pelo que pertence à virtude do mistério, não pelo que pertence ao mistério visível; quem come, a saber, por dentro, não por fora.
+
+@trecho Alcuíno
+Por isso, digo, não morre quem come este pão: porque eu sou o pão vivo, que desci do céu.
+
+@trecho Teofilato
+Por isso, a saber, que se encarnou. Não foi, portanto, primeiro só homem, e depois assumiu a divindade, como fabula Nestório.
+
+@trecho Agostinho | tratado 26
+Também o maná desceu do céu; mas o maná era sombra, este é a verdade.
+
+@trecho Alcuíno
+Deve, porém, ser vivificado pela minha vida: por isso se segue: Se alguém comer deste pão, viverá, não só no presente pela fé e pela justiça, mas para” sempre.
+
+@secao 8 | Vulgata Jo 6,52-52 | atual Jo 6,51-51 | Parma p. 326 (Evangelho), p. 337 (comentário)
+
+@evangelho
+E o pão que eu darei é a minha carne, pela vida do mundo.
+
+@trecho Agostinho
+O Senhor determina em seguida de que modo se diz pão, não só segundo a divindade, pela qual alimenta todas as coisas, mas também segundo a natureza humana, que foi assumida pelo Verbo de Deus, quando acrescenta: E o pão que eu darei é a minha carne, pela vida do mundo.
+
+@trecho Beda
+Este pão o Senhor deu então, quando entregou aos discípulos o mistério do seu corpo e sangue, e quando se ofereceu a si mesmo a Deus Pai no altar da cruz. O que, porém, diz, Pela vida do mundo, não devemos entendê-lo pelos elementos, mas pelos homens, que são designados pelo nome de mundo.
+
+@trecho Teofilato
+Naquilo que diz, O que eu darei, demonstra o seu poder, porque não foi crucificado como servo menor que o Pai, mas voluntariamente: pois, embora se diga ser dado pelo Pai, contudo ele mesmo se entregou. Atende, porém, a que o pão que é por nós assumido nos mistérios não só traz a figura da carne de Cristo, mas é a própria verdadeira carne de Cristo: não disse, com efeito: O pão que eu darei traz a figura da minha carne, mas é a minha carne. Este pão é transmutado, por inenarráveis palavras, mediante a bênção mística e a habitação do Espírito Santo, na carne de Cristo. Mas por que não vemos a carne? Porque, se a carne fosse vista, o horror nos invadiria ao assumi-la: por isso, para que se condescenda com a nossa fraqueza, o alimento místico nos parece tal como convinha ao nosso costume. Pela vida do mundo, porém, entregou a sua carne, porque, morrendo, dissolveu a morte. Eu também entendo, pela vida do mundo, a ressurreição: pois a morte do Senhor ministrou a ressurreição universal a todo o gênero humano. Talvez, porém, também tenha chamado de vida do mundo a vida que consiste na santificação e na beatificação, e no espírito: pois, embora nem todos tenham recebido a vida que está na santificação e no espírito; contudo o Senhor entregou-se a si mesmo pelo mundo; e, quanto está nele, todo o mundo é santificado.
+
+@trecho Agostinho | tratado 26
+Quando, porém, a carne poderia compreender que ele disse que o pão é carne? Conhecem, porém, os fiéis o corpo de Cristo, se não negligenciam ser corpo de Cristo: tornem-se corpo de Cristo, se querem viver do espírito de Cristo: do espírito de Cristo, com efeito, não vive senão o corpo de Cristo. Acaso, com efeito, o meu corpo vive do teu espírito? Este pão expõe o Apóstolo, dizendo, 1Cor 11: “Somos muitos um só corpo.” Ó mistério de piedade, ó sinal de unidade, ó vínculo de caridade! Quem quer viver, aproxime-se, creia, incorpore-se para ser vivificado.
+
+@secao 9 | Vulgata Jo 6,53-55 | atual Jo 6,52-54 | Parma p. 326–327 (Evangelho), p. 337–338 (comentário)
+
+@evangelho
+Contendiam, pois, os judeus entre si, dizendo: Como pode este dar-nos a sua carne a comer? Disse-lhes, pois, Jesus: Em verdade, em verdade vos digo: se não comerdes a carne do Filho do homem, e não beberdes o seu sangue, não tereis a vida em vós. Quem come a minha carne e bebe o meu sangue, tem a vida eterna; e eu o ressuscitarei no último dia.
+
+@trecho Agostinho | tratado 26
+Porque os judeus não entendiam o pão da concórdia, contendiam entre si: por isso se diz: Contendiam, pois, os judeus entre si, dizendo: Como pode este dar-nos a sua carne a comer? Os que, porém, comem tal pão, não contendem uns com os outros, porque por este pão Deus faz habitar unânimes na casa.
+
+@trecho Beda
+Pensavam, pois, os judeus que o Senhor dividiria a sua carne em partículas e a daria a eles para comer: e por isso contendiam, porque não entendiam.
+
+@trecho Crisóstomo | hom. 46
+Porque, pois, diziam que isto era impossível, a saber, que desse a sua carne a comer; mostra que não só não é impossível, mas é muito necessário: por isso se segue: Diz-lhes, pois, Jesus: Em verdade, em verdade vos digo: se não comerdes a carne do Filho do homem e não beberdes o seu sangue, não tereis a vida em vós.
+
+@trecho Agostinho | tratado 26
+Como se dissesse: De que modo, na verdade, se come, e qual seja o modo de comer aquele pão, ignorais; contudo, se não comerdes a carne do Filho do homem e não beberdes o seu sangue, não tereis a vida em vós.
+
+@trecho Beda
+E para que não se cresse que dissera isto só a eles, logo proferiu uma sentença geral, dizendo: Quem come a minha carne e bebe o meu sangue.
+
+@trecho Agostinho | tratado 26
+E para que, entendendo esta vida, não contendessem sobre isso, acrescentou em seguida: Tem a vida eterna. Esta, pois, não a tem quem não come esta carne nem bebe este sangue. Pois a vida temporal podem os homens tê-la sem ele; a eterna, porém, de modo algum podem. Não é assim este alimento, que tomamos para sustentar esta vida temporal: pois quem não o tomar, não viverá; e contudo quem o tomar, não viverá. Pode, com efeito, acontecer que, por doença, ou velhice, ou algum acaso, muitíssimos que o tomaram morram. Neste alimento e bebida, porém, isto é, do corpo e do sangue do Senhor, não é assim; pois quem não o toma, não tem a vida; e quem o toma, tem a vida, e esta, sem dúvida, eterna.
+
+@trecho Teofilato
+Não é, com efeito, carne de homem puro, mas de Deus, e capaz de fazer o homem divino, como que embriagando de divindade.
+
+@trecho Agostinho
+22 A Cidade de Deus (cap. 19). Há, porém, alguns que prometem aos homens a libertação do suplício eterno, aos lavados pelo batismo de Cristo que são partícipes do seu corpo, como quer que tenham vivido, por causa do que aqui se diz. (No mesmo livro, cap. 28). Mas contradiz-lhes o Apóstolo, dizendo, Gl 5: “São manifestas as obras da carne, que são fornicação, imundície, impudicícia, luxúria, culto de ídolos, feitiçarias, inimizades, contendas, emulações, iras, rixas, dissensões, seitas, invejas, homicídios, embriaguezes, glutonarias, e coisas semelhantes: das quais vos previno, como já previni, que os que tais coisas praticam não possuirão o reino de Deus.” Por isso, pergunta-se com razão como se deve entender o que aqui se diz. Quem, com efeito, está na unidade do corpo dele, isto é, na união dos membros dos cristãos, cujo mistério do corpo os fiéis comungando costumam tomar do altar, esse deve dizer-se verdadeiramente comer o corpo e beber o sangue de Cristo; e por isso os hereges e cismáticos, separados da unidade do corpo, podem receber o mesmo mistério, mas não útil para si, antes até nocivo, pelo qual sejam julgados mais gravemente do que, ao menos, libertados mais tarde. Nem devem estar seguros nos costumes perdidos e condenáveis aqueles que, pela iniquidade da vida, abandonam a própria justiça da vida, que é Cristo, ou fornicando, ou fazendo algo semelhante: estes, com efeito, não devem ser ditos comer o corpo de Cristo, porque nem entre os membros de Cristo se devem contar. Pois, para calar outras coisas, não podem ser ao mesmo tempo membros de Cristo e membros de meretriz.
+
+@trecho Agostinho | sobre João (cap. 20)
+Este alimento e bebida, pois, quer ele que se entenda como a sociedade do corpo e dos seus membros, que é a Igreja, nos santos predestinados e chamados e justificados e glorificados, e nos seus fiéis. O mistério desta realidade, isto é, a unidade do corpo e do sangue de Cristo, em alguns lugares prepara-se cada dia, em outros em certos intervalos de dias, na mesa do Senhor, e da mesa do Senhor se toma: para alguns para a vida, para alguns para a perdição. A realidade mesma, porém, de que é mistério, é para a vida para todo homem, para a perdição para nenhum, qualquer que seja dela partícipe. Para que, porém, não pensassem que neste alimento e bebida se promete a vida eterna de modo que os que os tomassem já nem no corpo morressem; saindo ao encontro desse pensamento, acrescenta, dizendo: E eu o ressuscitarei no último dia: para que, a saber, tenham entretanto a vida eterna segundo o espírito, no repouso que acolhe o espírito dos santos; quanto ao corpo, porém, nem o corpo seja privado da vida eterna, mas na ressurreição dos mortos no último dia a tenha.
+
+@secao 10 | Vulgata Jo 6,56-60 | atual Jo 6,55-59 | Parma p. 327 (Evangelho), p. 338–339 (comentário)
+
+@evangelho
+Pois a minha carne é verdadeiramente alimento, e o meu sangue é verdadeiramente bebida. Quem come a minha carne e bebe o meu sangue, permanece em mim, e eu nele. Como me enviou o Pai vivo, e eu vivo pelo Pai; e quem me come, também ele viverá por mim. Este é o pão que desceu do céu. Não como comeram vossos pais o maná, e morreram. Quem come este pão, viverá para sempre. Estas coisas disse na sinagoga, ensinando em Cafarnaum.
+
+@trecho Beda
+Dissera acima: Quem come a minha carne e bebe o meu sangue, tem a vida eterna: e para mostrar quão grande é a distância entre o alimento e a bebida corporais, e o mistério espiritual do seu corpo e sangue, acrescentou: Pois a minha carne é verdadeiramente alimento, e o meu sangue é verdadeiramente bebida.
+
+@trecho Crisóstomo | hom. 46
+Diz isto, porém, ou para que creiam no que foi dito, para que não julguem que é enigma e parábola, mas saibam que absolutamente convém comer o corpo de Cristo; ou quer dizer que o alimento verdadeiro é este que salva a alma.
+
+@trecho Agostinho | tratado 26
+Ou de outro modo. Como os homens apetecem isto com o alimento e a bebida: para não terem fome nem sede; isto não o proporciona verdadeiramente senão este alimento e esta bebida, que torna imortais e incorruptíveis aqueles por quem é tomado; isto é, a própria sociedade dos santos, onde haverá paz, e unidade plena e perfeita. Por isso o Senhor nosso recomendou o seu corpo e sangue naquelas coisas que de muitas se reduzem a uma só: com efeito, uma, a saber o pão, de muitos grãos se faz um; outra, a saber o vinho, de muitos bagos confluí. Depois já expõe o que é comer o seu corpo e beber o sangue, dizendo: Quem come a minha carne e bebe o meu sangue, permanece em mim, e eu nele. Isto é, pois, comer aquele alimento e beber aquela bebida: permanecer em Cristo, e ter Cristo em si. E por isso quem não permanece em Cristo, e naquele em quem não permanece Cristo, sem dúvida nem come a sua carne, nem bebe o seu sangue; mas antes, o mistério de tão grande coisa come e bebe para o seu juízo.
+
+@trecho Crisóstomo | hom. 46
+Ou de outro modo se liga. Porque prometera vida eterna aos que comem; para confirmá-lo, introduziu: Quem come a minha carne e bebe o meu sangue, permanece em mim e eu nele.
+
+@trecho Agostinho | Sobre as palavras do Senhor (serm. 11)
+Muitos, na verdade, que ou com coração fingido comem aquela carne e bebem o sangue, ou, depois de comer, tornam-se apóstatas, acaso permanecem em Cristo e Cristo neles? Mas há certamente um modo de comer aquela carne e de beber aquele sangue, modo pelo qual quem comer e beber permanece em Cristo, e Cristo nele.
+
+@trecho Agostinho | 21 A Cidade de Deus (cap. 27)
+Isto é, aqueles que não só até o mistério, mas na realidade comem o corpo de Cristo e bebem o sangue.
+
+@trecho Crisóstomo | hom. 46
+E porque eu vivo, é manifesto que ele viverá; e para mostrá-lo acrescenta: Como me enviou o Pai vivo, e eu vivo pelo Pai; e quem me come, também ele viverá por mim; como se dissesse: Vivo eu como o Pai; e para que não o julgues ingênito, acrescentou, pelo Pai, insinuando ocultamente que o Pai é para ele princípio. Quanto ao que diz, Quem come, e viverá por mim, não o diz da vida simplesmente, mas da aprovada: pois também os infiéis vivem, sem comer daquela carne. Mas nem o diz da ressurreição comum (pois todos serão ressuscitados), mas da gloriosa, e que tem recompensa.
+
+@trecho Agostinho | tratado 26
+Não diz, porém: Como eu como o Pai, e eu vivo pelo Pai, e quem me come, também ele viverá por mim: o Filho, com efeito, não se torna melhor pela participação do Pai, como nós nos tornamos melhores pela participação do Filho, mediante a unidade do seu corpo e sangue, o que aquele comer e beber significa. Se, pois, foi dito assim, Vivo pelo Pai, porque ele é dele, foi dito sem detrimento da igualdade. Contudo, não significou a mesma igualdade nossa e dele, mas mostra a graça do mediador. Se, porém, entendemos Vivo pelo Pai segundo aquilo que diz em outro lugar, abaixo em 14: O Pai é maior do que eu; disse estas palavras assim, Como me enviou o Pai, como se dissesse: Para que eu viva pelo Pai, isto é, refira a minha vida a ele como a um maior, fez a minha exinanição, na qual me enviou; para que, porém, cada um viva por mim, faz a participação pela qual me come.
+
+@trecho Hilário
+8 da Trindade (depois do início). Sobre a verdade, pois, da carne e do sangue de Cristo não se deixou lugar para duvidar; agora, com efeito, pela profissão do próprio Senhor, e pela nossa fé, é verdadeiramente carne e verdadeiramente sangue. Isto é, pois, a causa da nossa vida, que temos Cristo, pela carne, permanecendo em nós carnais, havendo nós de viver por ele na condição em que ele vive pelo Pai. Se, pois, nós vivemos por ele naturalmente segundo a carne, isto é, tendo adquirido a natureza da sua carne; como não terá naturalmente segundo o espírito o Pai em si, vivendo ele mesmo pelo Pai? Pelo Pai, porém, vive, enquanto o nascimento não lhe introduziu natureza alheia e diversa.
+
+@trecho Agostinho | tratado 26
+Para que vivamos comendo aquele pão, nós, que não podemos ter de nós a vida eterna, ele desceu do céu: por isso se segue: Este é o pão que desceu do céu.
+
+@trecho Hilário | 10 da Trindade (depois do início)
+Diz aqui que é pão; ele mesmo, com efeito, é a origem do seu corpo. E para que a virtude e a natureza do Verbo não fossem julgadas desfalecidas de si na carne, disse que a sua carne é pão; para que, por isso, por ser pão que desce dos céus, não se julgasse que a origem do seu corpo era da concepção humana, mostrando-se que o corpo é celeste. Mas, quando é pão, é a profissão de um corpo assumido pelo Verbo.
+
+@trecho Teofilato
+Não comemos, com efeito, Deus puro, pois é impalpável e incorpóreo; nem comemos a carne de homem puro, que em nada poderia (?) aproveitar. Mas porque Deus uniu a carne a si, a sua carne é vivificante; não porque tenha passado à natureza de Deus; mas segundo certo costume do ferro incandescente, que tanto permanece ferro como mostra a ação do fogo; assim também a carne do Senhor é vivificante como carne do Verbo de Deus.
+
+@trecho Beda
+E para mostrar a distância entre a sombra e a luz, e entre o tipo e a verdade, acrescentou: Não como comeram vossos pais o maná, e morreram. Quem come este pão, viverá para sempre.
+
+@trecho Agostinho | tratado 26
+O fato, porém, de que aqueles morreram, quer que se entenda de modo que não vivam para sempre. Pois temporalmente também estes morrerão, sem dúvida, os que comem Cristo; mas vivem para sempre, porque Cristo é a vida eterna.
+
+@trecho Crisóstomo | hom. 46
+Se, com efeito, foi possível, sem messe e trigo e outras coisas semelhantes, conservar por quarenta anos a vida deles; muito mais agora poderá fazê-lo com o alimento espiritual, de que aquelas eram figuras. Com frequência, porém, repromete a vida, porque nada é tão deleitável aos homens: por isso também no Antigo Testamento se prometia a longura da vida; aqui, porém, a vida que não tem fim. Ao mesmo tempo, também, por isso quer mostrar que dissolve agora a sentença que entrega à morte pelo pecado, prometendo, ao contrário, a vida eterna. Segue-se: Estas coisas disse na sinagoga, ensinando em Cafarnaum: onde, a saber, foram feitas as suas primeiras obras de poder. Ensinava, porém, na sinagoga e no templo, querendo atrair a multidão, e mostrando que não é contrário ao Pai.
+
+@trecho Beda
+Misticamente, porém, Cafarnaum, que se interpreta vila belíssima, significa o mundo; a sinagoga, porém, o povo judeu. Por isso se mostra que o Senhor, aparecendo ao mundo pelo mistério da Encarnação, ensinou ao povo judeu muitas coisas, que ele mesmo entendeu.
