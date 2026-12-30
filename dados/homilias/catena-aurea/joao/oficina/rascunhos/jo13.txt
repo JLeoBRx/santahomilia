@@ -1,0 +1,139 @@
+@capitulo 13 | Parma p. 394–404
+@lingua pt-BR
+@original latim/jo13.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 5, 2026-12-30); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo13.json
+@parcial secoes 1-2
+
+@secao 1 | Vulgata Jo 13,1-5 | atual Jo 13,1-5 | Parma p. 394 (Evangelho), p. 394–396 (comentário)
+
+@evangelho
+Antes da festa da Páscoa, sabendo Jesus que chegara a sua hora de passar deste mundo ao Pai, tendo amado os seus que estavam no mundo, amou-os até o fim. E, feita a ceia, tendo já o diabo posto no coração que o entregasse Judas, de Simão Iscariotes; sabendo que o Pai tudo lhe deu nas mãos, e que saiu de Deus e vai para Deus, levanta-se da ceia, e depõe as suas vestes; e, tendo tomado uma toalha, cingiu-se. Depois pôs água numa bacia, e começou a lavar os pés dos discípulos, e a enxugá-los com a toalha com que estava cingido.
+
+@trecho Teofilato
+Porque o Senhor havia de passar do século presente, explica que amizade tinha para com os seus: por isso se diz; Antes da festa da Páscoa, sabendo Jesus que chegara a sua hora de passar deste mundo ao Pai, tendo amado os seus que estavam no mundo, amou-os até o fim.
+
+@trecho Beda
+Muitíssimas festividades, com efeito, tinham os judeus; mas entre eles era mais insigne e mais celebrada a festividade da Páscoa: por isso diz expressamente Antes da festa da Páscoa.
+
+@trecho Agostinho | tratado 55
+A Páscoa, não como alguns julgam, é nome grego, mas hebraico; muito oportunamente, porém, ocorre neste nome certa congruência de uma e outra língua: porque, com efeito, padecer em grego se diz paschin, por isso se julgou que pascha era paixão, de modo que este nome fosse denominado a partir da paixão: na sua língua, porém, isto é, na hebraica, pascha se diz passagem, porque então pela primeira vez celebrou a Páscoa o povo de Deus, quando, fugindo do Egito, atravessaram o mar Vermelho. Agora, pois, aquela figura profética foi cumprida na verdade, quando como ovelha é conduzido Cristo à imolação, e, untados com o seu sangue os nossos umbrais, isto é, assinaladas com o sinal da sua cruz as nossas frontes, somos libertados da perdição deste século, como do cativeiro egípcio, e fazemos salutaríssima passagem, quando do diabo passamos a Cristo, e deste século instável ao seu reino firmíssimo. Este nome, pois, isto é, pascha, como que interpretando-nos, o evangelista diz: Sabendo que chegara a sua hora de passar deste mundo ao Pai. Eis a Páscoa, eis a passagem.
+
+@trecho Crisóstomo | hom. 69
+Não só então sabendo, mas desde antigamente. A passagem dele chama a morte. Estando para deixar os discípulos, mostrou-lhes maior amor, e isto é o que diz: Tendo amado os seus que estavam no mundo, amou-os até o fim; isto é, nada deixou por fazer do que convém fazer a quem ama muito. Não fez isto, porém, desde o princípio, mas acrescentou depois coisas maiores, para aumentar a familiaridade deles, e preparar-lhes grande consolação para o que havia de sobrevir; chama-os seus, porém, segundo a razão da familiaridade, porque também a outros diz seus segundo a razão da condição, como quando se diz acima em 1: Os seus não o receberam. Acrescenta, porém, Que estavam no” mundo: porque eram seus também os defuntos, como Abraão, Isaac e Jacó; mas não estavam no mundo. A estes, pois, seus, que estavam no mundo, permaneceu amando continuamente, e por fim mostrou-lhes amizade perfeita; e isto é Amou-os até o fim.
+
+@trecho Agostinho | tratado 55
+Ou de outro modo. Amou-os até o fim, para que também eles, por amor, passassem deste mundo à sua cabeça. Que é, com efeito, Até o fim, senão para Cristo? “O fim, com efeito, da lei é Cristo, para a justiça de todo o que crê:” Rm 10: fim que aperfeiçoa, não que mata. Vejo, porém, que estas palavras podem também ser tomadas, de certo modo humano, como se Cristo tivesse amado os seus até a morte. Mas longe esteja que tenha terminado pela morte o amor aquele que não foi terminado pela morte: a não ser que talvez se deva entender assim: Amou-os até a morte, isto é, até a morte o conduziu o próprio amor. Segue-se, E feita a ceia, isto é, já concluída, e levada à mesa e ao uso dos que comem juntos. Não devemos entender a ceia feita, com efeito, como já consumida e acabada: ainda se ceava, com efeito, quando se levantou e lavou os pés dos discípulos: pois depois reclinou-se, e deu o bocado ao traidor. Quanto ao que diz, Tendo já o diabo posto no coração que o entregasse Judas, de Simão Iscariotes, este lançar é uma sugestão espiritual, e não se faz pelo ouvido, mas pelo pensamento: as sugestões diabólicas, com efeito, são lançadas, e misturam-se aos pensamentos humanos. Já tinha sido feito, pois, no coração de Judas, por insinuação diabólica, que o discípulo entregasse o mestre.
+
+@trecho Crisóstomo | hom. 69
+O evangelista intercalou isto como que estupefato, porque o Senhor lavou aquele que já decidira traí-lo: mostra também a muita maldade do traidor, porque nem tal comunhão o deteve, o que costuma sobretudo deter a maldade.
+
+@trecho Agostinho | mesmo tratado
+O evangelista, estando para falar de tão grande humildade do Senhor, quis primeiro recomendar a sua elevação: a isto pertence o que diz: Sabendo que o Pai tudo lhe deu nas mãos: logo, também o próprio traidor.
+
+@trecho Gregório | 3 dos Morais (cap. 12)
+Sabia, com efeito, que tinha recebido na sua mão até os próprios perseguidores, para que ele mesmo revertesse em si, para uso da piedade, tudo aquilo com que a malícia deles, permitida, se enfurecesse contra ele.
+
+@trecho Orígenes | tomo 32 sobre João
+Tudo, com efeito, entregou-lhe o Pai nas mãos, isto é, na obra e no poder dele. Meu Pai, com efeito, até agora, diz acima em 5, opera, e eu opero. Ou então, tudo entregou-lhe o Pai nas mãos que tudo abarcam, para que todas as coisas o sirvam.
+
+@trecho Crisóstomo | hom. 69
+Chama aqui, com efeito, de entrega a salvação dos fiéis. Quando, porém, ouvires entrega, não suspeites nada de humano: mostra, com efeito, aquele que está junto ao Pai, a honra e a concórdia. Assim como, com efeito, o Pai entregou a ele, assim ele ao Pai: por isso Paulo, 1Cor 15: Quando tiver entregado,” diz, “o reino a Deus e ao Pai.”.
+
+@trecho Agostinho | mesmo tratado
+Sabendo também que saiu de Deus, e vai para Deus, sem abandonar a Deus quando dali saía, nem a nós quando voltava.
+
+@trecho Teofilato
+Porque, pois, o Pai lhe confiou tudo nas mãos; isto é, confiou-lhe a salvação dos fiéis; reputava conveniente mostrar-lhes tudo o que diz respeito à salvação. Sabendo também que saiu de Deus e vai para Deus, de modo algum a sua glória podia diminuir enquanto lavava os pés dos discípulos: pois não usurpou a glória: os que usurpam a dignidade, com efeito, de modo algum condescendem, para não dissiparem o que inconvenientemente arrebataram para si.
+
+@trecho Agostinho | como acima
+Tendo, pois, o Pai dado a ele tudo nas mãos, ele lavou dos discípulos não as mãos, mas os pés; e, sabendo que saíra de Deus e ia para Deus, cumpriu o ofício não do Deus Senhor, mas do homem servo.
+
+@trecho Crisóstomo | hom. 69
+Isto, porém, era digno, por ter saído de Deus e ir para Deus, para calcar aos pés todo o orgulho: por isso se segue: Levanta-se da ceia, e depõe as suas vestes, e, tendo tomado uma toalha, cingiu-se. Depois pôs água numa bacia, e começou a lavar os pés dos discípulos, e a enxugá-los com a toalha com que estava cingido. Vê como mostrou a humildade não só ao lavar os pés, mas também de outro modo. Não antes de se reclinarem, com efeito, mas depois que todos se assentaram, então se levantou; depois não só lavou, mas depôs as vestes; cingiu a toalha, e encheu a bacia, e não mandou que outro a enchesse; mas tudo opera, mostrando que com todo o zelo convém fazer tais coisas.
+
+@trecho Orígenes | tomo 32
+Misticamente, porém, reconhece-se que o almoço é o primeiro alimento; e antes do termo do dia espiritual, que se considera na vida presente, é conveniente também aos que são introduzidos: a ceia, porém, é final; e é servida aos que já avançaram mais. De outro modo também poderá alguém afirmar que o almoço será a inteligência das Escrituras antigas, e a ceia os mistérios recônditos no novo testamento. Penso, porém, que os que ceiam juntamente com Jesus, e no dia final da vida presente com ele banqueteiam, precisam de certo lavacro, não, em verdade, em relação ao que é dos primeiros, por assim dizer, do corpo e da alma, mas quanto às últimas e derradeiras coisas, que necessariamente aderem à terra. Diz, porém, que começou a lavar os pés: pois depois lavou, e terminou a lavagem: porque os pés dos apóstolos tinham sido contaminados, conforme aquilo de Mt 26: “Todos vós vos escandalizareis em mim nesta noite.” Depois, porém, acabou de lavá-los, purificando-os, para que não se manchem mais.
+
+@trecho Agostinho | tratado 55
+Depôs, porém, as suas vestes aquele que, sendo em forma de Deus, se aniquilou a si mesmo; cingiu-se com a toalha aquele que tomou a forma de servo; pôs água na bacia, para lavar os pés dos discípulos, aquele que derramou o sangue na terra, com o qual lavasse a imundície dos pecados; com a toalha, porém, com que estava cingido, enxugou os pés que lavara, aquele que com a carne de que estava revestido. Confortou os vestígios dos evangelistas; e, na verdade, para se cingir com a toalha, depôs as vestes que tinha; mas para tomar a forma de servo, quando se aniquilou a si mesmo, não depôs o que tinha, mas tomou o que não tinha: ao ser crucificado, sem dúvida, foi despojado das suas vestes, e, morto, foi envolvido em panos de linho, e toda a sua paixão é a nossa purificação.
+
+@secao 2 | Vulgata Jo 13,6-11 | atual Jo 13,6-11 | Parma p. 394 (Evangelho), p. 396–397 (comentário)
+
+@evangelho
+Veio, pois, a Simão Pedro: e Pedro lhe diz: Senhor, tu me lavas os pés? Respondeu Jesus, e disse-lhe: O que eu faço, tu agora não sabes, mas saberás depois. Diz-lhe Pedro: Não me lavarás os pés para sempre. Respondeu-lhe Jesus: Se eu não te lavar, não terás parte comigo. Diz-lhe Simão Pedro: Senhor, não só os pés, mas também as mãos e a cabeça. Diz-lhe Jesus: Quem está lavado não precisa senão lavar os pés, mas está todo limpo. E vós estais limpos, mas não todos. Sabia, com efeito, quem seria o que o entregaria: por isso disse: Não estais limpos todos.
+
+@trecho Orígenes | tomo 32
+Como o médico, atento ao cuidado de muitos enfermos, começa o seu cuidado pelos que mais precisam; assim também Cristo, que lava os pés sujos dos discípulos, começa pelos que estavam mais sujos; e assim vem por último a Pedro, como quem menos que os outros precisava da lavagem dos pés: por isso se diz: Veio, pois, a Simão Pedro; a quem, de certo modo, para resistir, persuadia a consciência quase limpa dos pés: por isso se segue: E Pedro lhe disse; Senhor, tu me lavas os pés?
+
+@trecho Agostinho | tratado 56
+Que é tu, que é me? Devem ser pensadas antes que ditas; para que talvez o que a alma concebeu dignamente, de algum modo, a partir destas palavras, a língua não o explique.
+
+@trecho Crisóstomo | hom. 69
+Ou então, Pedro era o primeiro, mas é crível que o traidor, sendo insensato, se tenha reclinado antes dele; o que o evangelista significou quando disse, Começou a lavar; depois, Veio a Pedro.
+
+@trecho Teofilato
+Disto fica claro que não lavou primeiro a Pedro; dos demais discípulos, porém, nenhum teria tentado ser lavado antes de Pedro.
+
+@trecho Crisóstomo | hom. 69
+Alguém perguntaria, porém, certamente, por que nenhum dos outros o impediu, mas só Pedro; o que era de não pequeno amor e respeito. Por isso me parece que lavou antes só o traidor; depois veio a Pedro, e os outros discípulos foram, por ele, repreendidos quanto ao resto. Se, com efeito, tivesse começado a lavar algum dos demais, teria impedido o Senhor, e teria dito o que Pedro disse.
+
+@trecho Orígenes | tomo 32
+Ou de outro modo. Todos estendiam os pés, julgando que alguém tão grande não sem razão lhes lavava os pés: só Pedro, porém, sem trazer nenhuma outra consideração, como quem reverenciava Jesus, não oferecia os pés para serem lavados: a Escritura, com efeito, designou muitas vezes Pedro como fervoroso para insinuar o que lhe pareceu mais útil e melhor.
+
+@trecho Agostinho | tratado 56
+Ou de outro modo. Não devemos pensar que Pedro, entre os outros, temeu e recusou isto, tendo também outros, antes dele, permitido de bom grado ou com ânimo sereno que se fizesse; não se deve entender, com efeito, como se já tivesse lavado a alguns, e depois deles viesse ao primeiro: quem não sabe, com efeito, que o primeiro dos apóstolos é o beatíssimo Pedro? mas porque começou por ele. Quando, pois, começou a lavar os pés dos discípulos, veio àquele por quem começou, isto é, a Pedro: e então Pedro se espantou; coisa de que também qualquer deles se espantaria.
+
+@ligacao
+Segue-se: Respondeu Jesus, e disse-lhe: O que eu faço, tu agora não sabes, mas saberás depois.
+
+@trecho Crisóstomo | hom. 69
+Isto é, a humildade desta doutrina, e como a humildade basta para conduzir a Deus.
+
+@trecho Orígenes | como acima
+Ou então, o Senhor insinua que isto era um mistério. Lavando, com efeito, e enxugando os pés deles, fazia-os decorosos, devendo evangelizar as coisas honestas, para que possam mostrar o caminho santo, e caminhar por aquele que disse, abaixo em 14: Eu sou o caminho. Convinha, porém, que os pés dos discípulos fossem lavados por Jesus, depondo as vestes, para tornar mais limpos os pés limpos, ou para receber em seu próprio corpo, por meio da toalha, a imundície dos pés dos discípulos, só com a qual ficava cingido: ele mesmo, com efeito, carregou as nossas enfermidades. Atende também que, devendo lavar os pés dos discípulos, não escolheu outro tempo senão quando o diabo já entrara no coração de Judas para entregá-lo, e a dispensação futura pelos homens era iminente: pois antes disto não era oportuno que os pés dos discípulos fossem lavados por Jesus. Quem, com efeito, teria lavado a sujeira dos pés deles do tempo intermédio até a paixão? mas nem no tempo da paixão; outro Jesus, com efeito, não estava presente, que lhes lavasse os pés; mas nem depois da dispensação; naquele tempo, com efeito, vindo o Espírito Santo, foram lavados os pés deles. Deste mistério, pois, diz o Senhor a Pedro, tu não és capaz; mas depois disto saberás, quando o tiveres percebido, iluminado.
+
+@trecho Agostinho | mesmo tratado
+E, no entanto, aquele, aterrado pela altura do feito do Senhor, não permite que se faça o que ignorava por que se fazia; mas não pode suportar ver Cristo humilde até os seus pés: Diz-lhe Pedro: Não me lavarás os pés para sempre; isto é, nunca sofrerei isto. Pois não se faz para sempre o que nunca se faz.
+
+@trecho Orígenes | tomo 32
+Disto, porém, recebemos o exemplo de que é possível que alguém, segundo um propósito puro, diga, por ignorância, o que não lhe aproveita. Pedro, com efeito, ignorando que isto era conveniente, primeiro, na verdade, como quem duvida, disse suavemente: Senhor, tu me lavas os pés? segundo: Não me lavarás os pés para sempre: o que era proibitivo da obra que o conduzia a ter parte com Jesus: nisto não só censurou Jesus por lavar inconvenientemente os pés dos discípulos, mas também os condiscípulos por estenderem indecorosamente os seus pés. Como, pois, a resposta própria não convinha a Pedro, o Senhor não permitiu que ela se verificasse: pois se acrescenta: Respondeu-lhe Jesus: Se eu não te lavar, não terás parte comigo.
+
+@trecho Agostinho | como acima
+Assim foi dito; Se eu não te lavar, tratando-se só dos pés, como se costuma dizer: Pisas-me, quando só a planta é pisada.
+
+@trecho Orígenes | tomo 32 sobre João
+Os que, porém, recusam interpretar tropologicamente estas coisas e semelhantes, digam como é provável que aquele que, por reverência a Jesus, disse: Não me lavarás os pés para sempre, não haja de ter parte com o Filho de Deus, por não serem lavados os pés por ele, como por um crime atroz: e por isso devem ser oferecidos os pés, isto é, os afetos da mente, para serem lavados por Jesus, para que os nossos pés sejam decorosos, e sobretudo quando, emulando os dons melhores, queremos ser contados entre os que evangelizam os bens.
+
+@trecho Crisóstomo | mesma hom.
+Por isso, porém, não disse por causa de quê fazia isto, mas impôs ameaças, porque aquele de modo algum teria sido persuadido: ouvindo, com efeito, Saberás depois, não disse: Ensina-me, pois, para que eu permita: mas quando ameaçou com aquilo que mais temia, a saber, ser separado dele, então permitiu.
+
+@trecho Orígenes | no lugar citado
+Usaremos esta palavra contra os que, sem discernimento, resolveram fazer o que não lhes aproveita: pois, mostrando-lhes que não terão parte com Jesus enquanto observam um decreto presunçoso, adverti-los-emos de que não se demorem em decretos mal tomados, ainda que o tenham confirmado com juramento por grande ímpeto.
+
+@trecho Agostinho | mesmo tratado
+Mas aquele, perturbado pelo amor e pelo temor, espantou-se mais de que Cristo lhe fosse negado do que de ser humilhado até os seus pés: por isso se segue: Diz-lhe? Simão Pedro: Senhor, não só os pés, mas também as mãos e a cabeça.
+
+@trecho Orígenes | tomo 32, no mesmo lugar
+Jesus, porém, não queria lavar as mãos, desprezando o que se dizia em Mt 15, “porque os teus discípulos não lavam as mãos, quando comem pão,” e não queria que se mergulhasse a cabeça, na qual existira a imagem e a glória do Pai: basta-lhe, porém, que oferecesse os pés para serem lavados: por isso se segue: Diz-lhe Jesus: Quem está lavado não precisa senão lavar os pés, mas está todo limpo.
+
+@trecho Agostinho | mesmo tratado
+Todo, certamente, exceto os pés, ou a não ser os pés, que tem necessidade de lavar: o homem, com efeito, no batismo é todo lavado, não exceto os pés, mas inteiramente todo; contudo, quando depois se vive nas coisas humanas, sem dúvida a terra é pisada. [Os próprios afetos humanos, pois, sem os quais não se vive nesta mortalidade, são como pés, onde somos afetados pelas coisas humanas, como se dissermos, “porque não temos pecado, enganemo-nos a nós mesmos:” 1Jo 1. Se, porém, confessamos os nossos pecados, aquele que lavou os pés dos discípulos perdoa-nos os pecados até os pés, com os quais convivemos na terra.
+
+@trecho Orígenes | no lugar citado
+Penso ser impossível, porém, que as extremidades da alma e as suas partes ínfimas não se contaminem, ainda que, quanto aos homens, alguém seja tido por perfeito: muitíssimos, porém, mesmo depois do batismo, enchem-se do pó dos crimes até o cimo da cabeça; os que, porém, são legitimamente discípulos de Cristo, só quanto aos pés precisam de lavagem.
+
+@trecho Agostinho | a Seleuciano (carta 108)
+Disto, porém, que aqui se diz, entende-se que Pedro já fora batizado: entendemos, com efeito, que os discípulos dele, por meio dos quais batizava, já tinham sido batizados, ou com o batismo de João, como alguns julgam, ou, o que é mais crível, com o batismo de Cristo. Não recusou, com efeito, o ministério de batizar, para ter servos batizados por meio dos quais batizasse os outros, aquele que não faltou ao ministério da humildade, quando lhes lavou os pés: por isso se segue. E vós estais limpos, mas não todos.
+
+@trecho Agostinho | tratado 58
+O que isto seja não o perguntemos: o próprio evangelista o revelou, acrescentando: Sabia, com efeito, quem seria o que o entregaria: por isso disse: Não estais limpos todos.
+
+@trecho Orígenes | como acima
+O que, pois, diz: Vós estais limpos, refere-se aos onze; o que, porém, se acrescenta: Mas não todos, diz-se por causa de Judas, que era imundo: primeiro, na verdade, porque os pobres não lhe importavam, mas era ladrão: por fim, tendo entrado o diabo no coração dele, para entregar Cristo. Lava, porém, os pés depois que estavam limpos: porque a graça transcende a necessidade; e como diz João, Ap 22: “o limpo seja ainda purificado.”
+
+@trecho Agostinho | tratado 58
+Ou então, porque os próprios discípulos, estando lavados, não tinham necessidade senão de lavar os pés: porque, enquanto o homem vive neste século, pisando a terra com os afetos humanos como com pés, contrai.
+
+@trecho Crisóstomo | hom. 69
+Ou de outro modo. Não os chama limpos para que os julgues livres dos pecados, não tendo sido ainda oferecida a vítima; mas fala da limpeza que é do conhecimento: pois já tinham sido arrancados do erro judaico.
