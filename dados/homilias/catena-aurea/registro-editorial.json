@@ -507,7 +507,7 @@
      {
       "id": "2-03",
       "titulo": "Ciclos de tradução (jo01 completo a jo21), com revisão e correções aplicadas pelo revisor",
-      "estado": "em andamento: ciclos 1 a 4 concluídos e aprovados; ciclo 5 autorizado",
+      "estado": "em andamento: ciclos 1 a 4 concluídos e aprovados; ciclo 5 revisto e fechado pelo revisor, aguarda a aprovação do responsável; ciclo 6 aguarda a autorização do responsável",
       "plano": "joao/oficina/revisao.md, «Plano dos lotes», na ordem do calendário: ciclo 1, jo01 (seções 5 a 27, calibragem); ciclo 2, jo03, jo02 e jo09; ciclo 3, jo04 e jo05; ciclo 4, jo07 e jo12; ciclo 5, jo08, jo11, jo13 e jo18; ciclo 6, jo19, jo20, jo21 e jo06; ciclo 7, jo10, jo14, jo15, jo16 e jo17. Cada lote depende da autorização do responsável. Os ciclos 5 a 7 foram refeitos na revisão do ciclo 4 (29/12/2026), a pedido do responsável («Vmaos fazer rodadas com quantidade maiores para evitar eu ter que repassar muitas etapas»): os cinco ciclos do plano original (5 a 9) passaram a três, com cerca de 32.000 a 37.000 palavras latinas cada um; o plano original fica em «plano_original» e no caderno do revisor.",
       "ciclos": [
        {
@@ -612,8 +612,40 @@
        {
         "ciclo": 5,
         "capitulos": "jo08, jo11, jo13 e jo18",
-        "estado": "autorizado; aguarda a entrega do tradutor",
-        "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 30/12/2026 (UTC), à pergunta «Aprova o ciclo 4 (jo07, jo12) e autoriza o ciclo 5 (jo08, jo11, jo13, jo18)?»"
+        "estado": "revisto e fechado pelo revisor em 30/12/2026: jo08, jo11, jo13 e jo18 entregues, revistos e fechados; os quatro capítulos estão em joao/portugues/; aguarda a aprovação do responsável",
+        "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 30/12/2026 (UTC), à pergunta «Aprova o ciclo 4 (jo07, jo12) e autoriza o ciclo 5 (jo08, jo11, jo13, jo18)?»",
+        "entregas": [
+         {
+          "capitulo": "jo08",
+          "entregue": "2026-12-30, pelo tradutor da oficina (commits 3c22a90, 00fbdd9, 5d04d37, 4846f38, ce73625 e 44ea4e9, parciais, e 99e97df, do capítulo; entrega do lote em 65ba0ff: rascunho, especificação e diário de trabalho em joao/oficina/)",
+          "revisao": "2026-12-30, pelo revisor: APROVADO PARA FECHAMENTO com 94 correções (R-jo08-01 a R-jo08-95, sem a R-jo08-74) aplicadas pelo revisor com «aplicar-revisao»; perguntas jo08-G-01 a jo08-G-95 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org), ampliada, e falhas do latim corrigidas pela regra D6 (joao/oficina/revisao.md, revisão do ciclo 5)",
+          "fechamento": "2026-12-30: joao/portugues/jo08.txt; conferência em joao/revisao-traducao/jo08.json (243 blocos, 0 erros, 8 avisos examinados; 94 mudanças, 151 dúvidas, 32 erros de Parma); entrada no diário oficial (joao/DIARIO-DA-TRADUCAO.md)"
+         },
+         {
+          "capitulo": "jo11",
+          "entregue": "2026-12-30, pelo tradutor da oficina (commits 8e4491f, adae177, a19a937 e d6c50dd, parciais, e 76df132, do capítulo; entrega do lote em 65ba0ff: rascunho, especificação e diário de trabalho em joao/oficina/)",
+          "revisao": "2026-12-30, pelo revisor: APROVADO PARA FECHAMENTO com 54 correções (R-jo11-01 a R-jo11-54) aplicadas pelo revisor com «aplicar-revisao»; perguntas jo11-G-01 a jo11-G-51 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org), ampliada, e falhas do latim corrigidas pela regra D6 (joao/oficina/revisao.md, revisão do ciclo 5)",
+          "fechamento": "2026-12-30: joao/portugues/jo11.txt; conferência em joao/revisao-traducao/jo11.json (170 blocos, 0 erros, 3 avisos examinados; 54 mudanças, 145 dúvidas, 14 erros de Parma); entrada no diário oficial (joao/DIARIO-DA-TRADUCAO.md)"
+         },
+         {
+          "capitulo": "jo13",
+          "entregue": "2026-12-30, pelo tradutor da oficina (commits 30ee745, 1a78446, 785be71 e 2da166b, parciais, e a029ac0, do capítulo; entrega do lote em 65ba0ff: rascunho, especificação e diário de trabalho em joao/oficina/)",
+          "revisao": "2026-12-30, pelo revisor: APROVADO PARA FECHAMENTO com 58 correções (R-jo13-01 a R-jo13-59, sem a R-jo13-23) aplicadas pelo revisor com «aplicar-revisao»; perguntas jo13-G-01 a jo13-G-52 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org), ampliada, e falhas do latim corrigidas pela regra D6 (joao/oficina/revisao.md, revisão do ciclo 5)",
+          "fechamento": "2026-12-30: joao/portugues/jo13.txt; conferência em joao/revisao-traducao/jo13.json (139 blocos, 0 erros, 2 avisos examinados; 58 mudanças, 132 dúvidas, 16 erros de Parma); entrada no diário oficial (joao/DIARIO-DA-TRADUCAO.md)"
+         },
+         {
+          "capitulo": "jo18",
+          "entregue": "2026-12-30, pelo tradutor da oficina (commits d4b9071 e 35ebbae, parciais, e 2c8a44c, do capítulo; entrega do lote em 65ba0ff: rascunho, especificação e diário de trabalho em joao/oficina/)",
+          "revisao": "2026-12-30, pelo revisor: APROVADO PARA FECHAMENTO com 49 correções (R-jo18-01 a R-jo18-50, sem a R-jo18-19) aplicadas pelo revisor com «aplicar-revisao»; perguntas jo18-G-01 a jo18-G-39 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org), ampliada, e falhas do latim corrigidas pela regra D6 (joao/oficina/revisao.md, revisão do ciclo 5)",
+          "fechamento": "2026-12-30: joao/portugues/jo18.txt; conferência em joao/revisao-traducao/jo18.json (142 blocos, 0 erros, 5 avisos examinados; 49 mudanças, 76 dúvidas, 10 erros de Parma); entrada no diário oficial (joao/DIARIO-DA-TRADUCAO.md)"
+         }
+        ],
+        "correcoes_do_latim": "Regra D6, na revisão do ciclo 5 (30/12/2026), cada caso visto na imagem de Parma ampliada: 65 decisões de leitura em joao/revisao/decisoes.tsv (26 em jo08, 14 em jo11, 16 em jo13, 9 em jo18): leituras do OCR («Donune», «hespondit», «cadi», «/Estimo» por «Æstimo», «perfeete», «ZiZania»), palavras que a colação perdeu («hinc recedit», «de quo»), sinais que Parma não imprime («Nisi?», «Si? filii?», «ubi?», «est!», «gloria?», «peccato?.», «Veni?»), sinais que o texto votado perdeu, aspas de abertura que o OCR perdeu e aspas que não estão na imagem, chamadas de nota tiradas do texto e um autor lido errado («Alcuinus» por «AUGUSTINUS»). Três dessas chaves já tinham decisão de leitura, e a nota antiga ficou na nova. Dezoito erros de impressão novos de Parma (D5) entraram em joao/revisao/erros-de-parma.tsv (245 linhas): doze números (Sl 144, 26 e 39, Dt 10, Jr 33 e Is 43; hom. 43, 4, 54 e 22; tract. 53 e 42), «perhibet» (perhibes), «indigus» (dignus), «Ecclesiae» (Ecclesia), «intermediti» (intermedii), «indutus.» (sem ponto) e «cod.» (eod.); três deles foram achados na conferência com o Corpus Thomisticum, só para conferir (D8). Nove dessas chaves já tinham decisão de leitura, e a nota da tabela entrou antes da antiga. A divisão S56 (joao/revisao/segmentacao.json) separa, em jo18, seção 2, o trecho de Agostinho (tract. 112) que estava dentro do de Crisóstomo (p. 437). O latim foi gerado de novo (colacao_joao.py gerar: 10.841 decisões, 0 dúvidas pendentes). Relatadas em joao/oficina/revisao.md, revisão do ciclo 5, e no diário oficial, com a página.",
+        "criterio_novo": "Erro de impressão só de pontuação (ponto antes de minúscula, aspa trocada, sinal que falta) não entra na tabela D5: fica no latim como Parma o imprime, a tradução o resolve e o veredito da pergunta G o diz; entra na tabela quando o sinal muda a construção («indutus.»). Uma aspa trocada de jo13 («iniquitatem; « sed», jo13-G-19) foi posta na tabela durante a revisão e tirada antes de fechar por este critério; a tradução segue as aspas de Parma uma a uma.",
+        "tabelas": "Formas de indicação do ciclo («tom. eod.», «in homil. (N in Evang.)», «in hom. (ut supra)», «in sermone de Petro et Elia», «Thren. N») e nomes fixados (Josefo, Balaão, pretório; a torrente Cedron, com «torrente» feminino) postos nas tabelas de joao/TRADUCAO.md.",
+        "correcoes_que_cairam": "Antes de aplicar ou de fechar, quatro correções anotadas caíram: R-jo08-74 (passava «Palavras de Deus» a minúscula, contra as maiúsculas de Parma que os critérios de João mandam seguir; jo08-G-71), R-jo13-23 (tirava a aspa que Parma imprime em «iniquitatem; « sed»; jo13-G-19), R-jo18-19 (a divisão do bloco, feita à mão com a S56) e, em jo11, a correção que tirava a aspa antes de «Gentes», que Parma imprime (jo11-G-40; anotada antes da imagem, não chegou a ser numerada).",
+        "limitacoes": "jo08, seção 3, trecho 8: «(supra 5)» acompanha uma frase de Jo 12,47; o número não é erro claro de impressão e fica como a edição o dá (jo08-G-17). jo08, seção 11, trecho 8: «Psal. 71» para um texto do Sl 72,2 fica como a edição o dá, pela regra das referências (jo08-G-65).",
+        "para_o_fecho_da_etapa_2": "Três pontos tocam capítulos já aprovados e ficam para o fecho: jo01 traduz «Quia» que abre fala por «Que» (R-jo01-52, 53, 56 e 58), e o glossário manda não traduzir, como o «Quoniam» de jo03; o sepulcro de Lázaro é «monumento» em jo11 e jo12, e jo05 traz «sepulcros» para o mesmo latim; jo03 (latim, linha 306) traz «Estimo», que em jo08 Parma imprime «Æstimo»: a ver na imagem no fecho."
        }
       ],
       "plano_original": "joao/oficina/revisao.md, «Plano dos lotes», na ordem do calendário: ciclo 1, jo01 (seções 5 a 27, calibragem); ciclo 2, jo03, jo02 e jo09; ciclo 3, jo04 e jo05; ciclo 4, jo07 e jo12; ciclo 5, jo08 e jo11; ciclo 6, jo13, jo18 e jo19; ciclo 7, jo20, jo21 e jo06; ciclo 8, jo10, jo14 e jo15; ciclo 9, jo16 e jo17. Cada lote depende da autorização do responsável. (plano da tarefa 2-02, de 27/12/2026; os ciclos 5 a 9 foram refeitos na revisão do ciclo 4: ver «plano»)"

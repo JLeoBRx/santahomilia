@@ -201,6 +201,10 @@ ponto final, salvo o de abreviatura; nada se omite e nada se acrescenta). João 
 | tract. ut supra | tratado, como acima (jo12-G-34) |
 | tract. cit. | tratado citado, como «hom. cit.» → «hom. citada» (jo12-G-34) |
 | in Prologo Genes. | no Prólogo do Gênesis (jo07-G-33) |
+| tom. eod. | mesmo tomo, como «tract. eod.» → «mesmo tratado» (jo08-G-56) |
+| in homil. (N in Evang.); in hom. (ut supra) | hom. N sobre os Evangelhos, a forma de «homil. N in Evang.»; hom., como acima (jo08-G-72) |
+| in sermone de Petro et Elia | no sermão sobre Pedro e Elias (jo18-G-17) |
+| Thren. N | Lm N (jo18-G-22) |
 
 Uma forma de João que não esteja aqui nem em Marcos: o tradutor a fixa no primeiro lugar
 em que aparece, pelas regras acima, e a registra no diário; o revisor a confirma e a põe
@@ -273,6 +277,8 @@ O glossário de Marcos vale. Termos de João fixados no piloto e confirmados pel
 | semen David | descendência: «ex semine David» → «da descendência de Davi» (R-jo07-29 a 32); onde o comentário joga com a semente e o filho (Orígenes sobre Jo 8,37-39: «semen Abrahae», «seminalibus rationibus», «filius»), a escolha se pergunta em G |
 | dominicus, dominica (coena), dominicum | do Senhor, senhorial; não «dominical», que em português de hoje é do domingo (R-jo12-09 e 14) |
 | unicus (oposto a adoptatus) | único; «Unigênito» é só para «unigenitus» (R-jo12-25) |
+| Josephus, Balaam, praetorium | Josefo, Balaão, pretório (jo11-G-45) |
+| Cedron (torrens) | a torrente Cedron: «torrente» é feminino (R-jo18-01 a 05; jo18-G-04) |
 
 Termos próprios de João que o piloto ainda não encontrou (por exemplo Paraclitus,
 clarificare e claritas, manere e mansio): o tradutor os fixa no primeiro capítulo em que

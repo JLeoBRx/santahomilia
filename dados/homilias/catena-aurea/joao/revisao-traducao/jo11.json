@@ -1,0 +1,3550 @@
+{
+ "_leia": "Conferência da tradução portuguesa de um capítulo de João da Catena Aurea (Etapa 2): a segunda leitura com o latim, bloco a bloco, as dúvidas de tradução, os erros de impressão de Parma (D5) lidos pela tabela joao/revisao/erros-de-parma.tsv e o exame de cada aviso da verificação automática (ferramentas/homilias/catena/traducao.py). Os sha256 prendem a conferência aos dois textos: se um deles mudar, a conferência tem de ser refeita.",
+ "capitulo": "jo11",
+ "tarefa": "2-03",
+ "data": "2026-12-30",
+ "original": "latim/jo11.txt",
+ "traducao": "portugues/jo11.txt",
+ "sha256_original": "c74deb4ed1caeb776e9266d167259aa0f2fdb7faaa574deb8734a8457205d109",
+ "sha256_traducao": "a94585ab15e7b9390beaa33ff2f80bf989f2c32bfb161c91d88083dcf1b164ae",
+ "blocos_conferidos": [
+  "secao 1 evangelho",
+  "secao 1 trecho 1",
+  "secao 1 trecho 2",
+  "secao 1 trecho 3",
+  "secao 1 trecho 4",
+  "secao 1 trecho 5",
+  "secao 1 trecho 6",
+  "secao 1 trecho 7",
+  "secao 1 trecho 8",
+  "secao 1 trecho 9",
+  "secao 1 trecho 10",
+  "secao 1 ligacao 1",
+  "secao 1 trecho 11",
+  "secao 1 trecho 12",
+  "secao 2 evangelho",
+  "secao 2 trecho 1",
+  "secao 2 trecho 2",
+  "secao 2 ligacao 1",
+  "secao 2 trecho 3",
+  "secao 2 trecho 4",
+  "secao 2 trecho 5",
+  "secao 2 trecho 6",
+  "secao 2 trecho 7",
+  "secao 3 evangelho",
+  "secao 3 trecho 1",
+  "secao 3 trecho 2",
+  "secao 3 trecho 3",
+  "secao 3 trecho 4",
+  "secao 3 trecho 5",
+  "secao 3 trecho 6",
+  "secao 3 trecho 7",
+  "secao 3 ligacao 1",
+  "secao 3 trecho 8",
+  "secao 3 trecho 9",
+  "secao 3 trecho 10",
+  "secao 3 trecho 11",
+  "secao 4 evangelho",
+  "secao 4 trecho 1",
+  "secao 4 trecho 2",
+  "secao 4 trecho 3",
+  "secao 4 trecho 4",
+  "secao 4 ligacao 1",
+  "secao 4 trecho 5",
+  "secao 4 trecho 6",
+  "secao 4 trecho 7",
+  "secao 4 trecho 8",
+  "secao 4 ligacao 2",
+  "secao 4 trecho 9",
+  "secao 4 trecho 10",
+  "secao 4 trecho 11",
+  "secao 4 trecho 12",
+  "secao 4 trecho 13",
+  "secao 4 trecho 14",
+  "secao 4 trecho 15",
+  "secao 4 trecho 16",
+  "secao 4 trecho 17",
+  "secao 4 trecho 18",
+  "secao 4 ligacao 3",
+  "secao 4 trecho 19",
+  "secao 4 trecho 20",
+  "secao 4 trecho 21",
+  "secao 5 evangelho",
+  "secao 5 trecho 1",
+  "secao 5 trecho 2",
+  "secao 5 trecho 3",
+  "secao 5 trecho 4",
+  "secao 5 trecho 5",
+  "secao 5 trecho 6",
+  "secao 5 trecho 7",
+  "secao 5 ligacao 1",
+  "secao 5 trecho 8",
+  "secao 5 trecho 9",
+  "secao 5 ligacao 2",
+  "secao 5 trecho 10",
+  "secao 5 trecho 11",
+  "secao 5 trecho 12",
+  "secao 5 trecho 13",
+  "secao 5 trecho 14",
+  "secao 6 evangelho",
+  "secao 6 trecho 1",
+  "secao 6 trecho 2",
+  "secao 6 trecho 3",
+  "secao 6 ligacao 1",
+  "secao 6 trecho 4",
+  "secao 6 trecho 5",
+  "secao 6 trecho 6",
+  "secao 6 ligacao 2",
+  "secao 6 trecho 7",
+  "secao 6 trecho 8",
+  "secao 6 ligacao 3",
+  "secao 6 trecho 9",
+  "secao 6 trecho 10",
+  "secao 6 trecho 11",
+  "secao 6 trecho 12",
+  "secao 6 trecho 13",
+  "secao 6 trecho 14",
+  "secao 6 trecho 15",
+  "secao 6 ligacao 4",
+  "secao 6 trecho 16",
+  "secao 6 trecho 17",
+  "secao 6 trecho 18",
+  "secao 6 trecho 19",
+  "secao 6 trecho 20",
+  "secao 6 trecho 21",
+  "secao 6 trecho 22",
+  "secao 6 trecho 23",
+  "secao 6 trecho 24",
+  "secao 6 trecho 25",
+  "secao 6 ligacao 5",
+  "secao 6 trecho 26",
+  "secao 7 evangelho",
+  "secao 7 trecho 1",
+  "secao 7 trecho 2",
+  "secao 7 trecho 3",
+  "secao 7 trecho 4",
+  "secao 7 trecho 5",
+  "secao 7 trecho 6",
+  "secao 7 trecho 7",
+  "secao 7 trecho 8",
+  "secao 7 trecho 9",
+  "secao 7 trecho 10",
+  "secao 7 trecho 11",
+  "secao 7 trecho 12",
+  "secao 7 trecho 13",
+  "secao 7 trecho 14",
+  "secao 7 trecho 15",
+  "secao 7 trecho 16",
+  "secao 7 trecho 17",
+  "secao 7 trecho 18",
+  "secao 7 trecho 19",
+  "secao 7 trecho 20",
+  "secao 7 trecho 21",
+  "secao 7 trecho 22",
+  "secao 7 trecho 23",
+  "secao 7 trecho 24",
+  "secao 7 trecho 25",
+  "secao 8 evangelho",
+  "secao 8 trecho 1",
+  "secao 8 trecho 2",
+  "secao 8 trecho 3",
+  "secao 8 trecho 4",
+  "secao 8 trecho 5",
+  "secao 8 trecho 6",
+  "secao 8 trecho 7",
+  "secao 8 trecho 8",
+  "secao 8 trecho 9",
+  "secao 8 trecho 10",
+  "secao 8 trecho 11",
+  "secao 8 trecho 12",
+  "secao 8 trecho 13",
+  "secao 8 trecho 14",
+  "secao 8 trecho 15",
+  "secao 8 trecho 16",
+  "secao 8 trecho 17",
+  "secao 8 trecho 18",
+  "secao 8 trecho 19",
+  "secao 9 evangelho",
+  "secao 9 trecho 1",
+  "secao 9 trecho 2",
+  "secao 9 trecho 3",
+  "secao 9 trecho 4",
+  "secao 9 trecho 5",
+  "secao 9 trecho 6",
+  "secao 9 trecho 7",
+  "secao 9 trecho 8",
+  "secao 9 trecho 9",
+  "secao 9 trecho 10",
+  "secao 9 trecho 11",
+  "secao 9 trecho 12",
+  "secao 9 trecho 13"
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "secao 1 trecho 8",
+   "antes": "como o centurião e o régulo",
+   "depois": "como o centurião e o oficial régio",
+   "motivo": "R-jo11-01 (revisor): G-05: precedente de jo04, «oficial régio» para «regulus»"
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "antes": "feito o qual, os homens cressem em Cristo, e evitassem a verdadeira morte",
+   "depois": "para que, feito ele, os homens cressem em Cristo, e evitassem a verdadeira morte",
+   "motivo": "R-jo11-02 (revisor): o «ut» final"
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "antes": "A glória, pois, de qual Deus?",
+   "depois": "Pela glória, pois, de qual Deus?",
+   "motivo": "R-jo11-03 (revisor): «Pro gloria»"
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "antes": "mas de evento",
+   "depois": "mas de resultado",
+   "motivo": "R-jo11-04 (revisor): precedente de jo12: «o ut não é causal, mas de resultado»"
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "antes": "Senhor, se dorme, será salvo",
+   "depois": "Senhor, se dorme, ficará são",
+   "motivo": "R-jo11-05 (revisor): «salvus erit»: o sono como sinal de saúde (trecho 3)"
+  },
+  {
+   "bloco": "secao 3 trecho 3",
+   "antes": "Senhor, se dorme, será salvo",
+   "depois": "Senhor, se dorme, ficará são",
+   "motivo": "R-jo11-06 (revisor): como no evangelho"
+  },
+  {
+   "bloco": "secao 3 trecho 2",
+   "antes": "@trecho Agostinho | tratado... 49",
+   "depois": "@trecho Agostinho | tratado 49",
+   "motivo": "R-jo11-07 (revisor): D6: Parma imprime «(tract. 49)»"
+  },
+  {
+   "bloco": "secao 3 trecho 2",
+   "antes": "Mas como importa naqueles que todos os dias dormem e se levantam, o que cada um vê em sonhos;",
+   "depois": "Mas, assim como faz diferença, naqueles que todos os dias dormem e se levantam, o que cada um vê em sonhos;",
+   "motivo": "R-jo11-08 (revisor): «sicut interest»"
+  },
+  {
+   "bloco": "secao 3 trecho 8",
+   "antes": "que ainda a fé era edificada pelos milagres dos próprios discípulos",
+   "depois": "que ainda a fé dos próprios discípulos era edificada pelos milagres",
+   "motivo": "R-jo11-09 (revisor): ordem: «ipsorum discipulorum» vai com «fides»"
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "antes": "entenderam isto assim. Alegro-me",
+   "depois": "entenderam isto assim: Alegro-me",
+   "motivo": "R-jo11-10 (revisor): o sinal antes da citação"
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "antes": "por isso se segue: Disse, pois, Tomé",
+   "depois": "por isso se segue: Diz, pois, Tomé",
+   "motivo": "R-jo11-11 (revisor): o lema traz «Dicit»"
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "antes": "e agitava-se no meio dos povos",
+   "depois": "e andava no meio dos povos",
+   "motivo": "R-jo11-12 (revisor): «volvebatur»"
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "antes": "e achou-o já havendo quatro dias no monumento",
+   "depois": "e achou-o já com quatro dias no monumento",
+   "motivo": "R-jo11-13 (revisor): construção portuguesa; «monumento», como em jo12"
+  },
+  {
+   "bloco": "secao 4 trecho 1",
+   "antes": "e achou-o já havendo quatro dias no monumento",
+   "depois": "e achou-o já com quatro dias no monumento",
+   "motivo": "R-jo11-14 (revisor): como no evangelho"
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "antes": "Sim, Senhor, eu creio que tu és",
+   "depois": "Sim, Senhor, eu cri que tu és",
+   "motivo": "R-jo11-15 (revisor): «credidi»: Agostinho (trecho 21) se apoia no perfeito"
+  },
+  {
+   "bloco": "secao 4 trecho 19",
+   "antes": "Sim, Senhor, eu creio que tu és",
+   "depois": "Sim, Senhor, eu cri que tu és",
+   "motivo": "R-jo11-16 (revisor): como no evangelho"
+  },
+  {
+   "bloco": "secao 4 trecho 7",
+   "antes": "quando, porém, a conduziu a boa esperança",
+   "depois": "quando, porém, ele a conduziu a boa esperança",
+   "motivo": "R-jo11-17 (revisor): o sujeito é Cristo"
+  },
+  {
+   "bloco": "secao 4 trecho 11",
+   "antes": "Deus te dará",
+   "depois": "Deus to dará",
+   "motivo": "R-jo11-18 (revisor): como no evangelho"
+  },
+  {
+   "bloco": "secao 4 ligacao 3",
+   "antes": "Segue-se;",
+   "depois": "Segue-se:",
+   "motivo": "R-jo11-19 (revisor): D6: Parma imprime «Sequitur:»; o sinal antes do lema é dois-pontos"
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "antes": "seguiram-na, dizendo, que vai ao monumento",
+   "depois": "seguiram-na, dizendo que vai ao monumento",
+   "motivo": "R-jo11-20 (revisor): G-16"
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "antes": "seguiram-na, dizendo, que vai ao monumento",
+   "depois": "seguiram-na, dizendo que vai ao monumento",
+   "motivo": "R-jo11-21 (revisor): G-16"
+  },
+  {
+   "bloco": "secao 5 trecho 2",
+   "antes": "@trecho Agostinho | tratado... 49",
+   "depois": "@trecho Agostinho | tratado 49",
+   "motivo": "R-jo11-22 (revisor): D6: Parma imprime «(tract. 49)»"
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "antes": "Veio, porém, não só, mas arrastando",
+   "depois": "Veio, porém, não sozinha, mas arrastando",
+   "motivo": "R-jo11-23 (revisor): «non sola»"
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "antes": "que estavam, em casa com ela",
+   "depois": "que estavam em casa com ela",
+   "motivo": "R-jo11-24 (revisor): G-19; D6: Parma não imprime vírgula depois de «in»"
+  },
+  {
+   "bloco": "secao 5 trecho 10",
+   "antes": "e dava-se só àquele que era para honra do mestre",
+   "depois": "e dava-se só à honra devida ao mestre",
+   "motivo": "R-jo11-25 (revisor): G-18"
+  },
+  {
+   "bloco": "secao 5 trecho 11",
+   "antes": "Embora também parecesse ter-se de modo diminuído, dizendo",
+   "depois": "Embora também parecesse ficar aquém, dizendo",
+   "motivo": "R-jo11-26 (revisor): G-20"
+  },
+  {
+   "bloco": "secao 5 trecho 13",
+   "antes": "que sofrerá o inimigo.?",
+   "depois": "que sofrerá o inimigo?",
+   "motivo": "R-jo11-27 (revisor): Parma imprime «patietur.?»; a tradução fica com «?» (erro só de pontuação, não D5)"
+  },
+  {
+   "bloco": "secao 6 evangelho",
+   "antes": "Havia, porém, uma caverna, e uma pedra estava posta sobre ela",
+   "depois": "Era, porém, uma caverna, e uma pedra estava posta sobre ela",
+   "motivo": "R-jo11-28 (revisor): «Erat autem spelunca»"
+  },
+  {
+   "bloco": "secao 6 trecho 14",
+   "antes": "Havia, porém, uma caverna, e uma pedra estava posta sobre ela",
+   "depois": "Era, porém, uma caverna, e uma pedra estava posta sobre ela",
+   "motivo": "R-jo11-29 (revisor): como no evangelho"
+  },
+  {
+   "bloco": "secao 6 trecho 2",
+   "antes": "ser afetado assim ou assado, ou não ser afetado",
+   "depois": "ser afetado de um modo ou de outro, ou não ser afetado",
+   "motivo": "R-jo11-30 (revisor): registro"
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "antes": "Vem? e vê.",
+   "depois": "Vem e vê.",
+   "motivo": "R-jo11-31 (revisor): G-24; D6: Parma não imprime «?» depois de «Veni»"
+  },
+  {
+   "bloco": "secao 6 trecho 15",
+   "antes": "chama os mortos (!) à memória",
+   "depois": "chama os mortos à memória",
+   "motivo": "R-jo11-32 (revisor): G-22; D6: o «(!)» era a chamada «(1)» da nota de Parma"
+  },
+  {
+   "bloco": "secao 6 ligacao 4",
+   "antes": "Disse Jesus, Tirai a pedra",
+   "depois": "Disse Jesus: Tirai a pedra",
+   "motivo": "R-jo11-33 (revisor): o sinal antes da fala"
+  },
+  {
+   "bloco": "secao 6 trecho 26",
+   "antes": "Disse Jesus, Tirai a pedra",
+   "depois": "Disse Jesus: Tirai a pedra",
+   "motivo": "R-jo11-34 (revisor): o sinal antes da fala"
+  },
+  {
+   "bloco": "secao 6 trecho 18",
+   "antes": "queriam impor o peso da circuncisão",
+   "depois": "queriam impor a obra da circuncisão",
+   "motivo": "R-jo11-35 (revisor): «opus»"
+  },
+  {
+   "bloco": "secao 6 trecho 19",
+   "antes": "não criam de modo algum que podia ressuscitar",
+   "depois": "não criam de modo algum que pudesse ressuscitar",
+   "motivo": "R-jo11-36 (revisor): modo"
+  },
+  {
+   "bloco": "secao 6 trecho 24",
+   "antes": "disse, na verdade: Para que o Filho de Deus seja glorificado por ela",
+   "depois": "disse, na verdade: Para que o Filho de Deus seja glorificado nela",
+   "motivo": "R-jo11-37 (revisor): «in ea»"
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "antes": "segundo o exemplar da oração: de Cristo",
+   "depois": "segundo o exemplar da oração de Cristo",
+   "motivo": "R-jo11-38 (revisor): G-26, a alternativa; D6: Parma não imprime dois-pontos depois de «orationis»"
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "antes": "Ainda falando ele, direi: Eis-me aqui:",
+   "depois": "Ainda falando, direi: Eis-me aqui:",
+   "motivo": "R-jo11-39 (revisor): o latim não traz sujeito"
+  },
+  {
+   "bloco": "secao 7 trecho 5",
+   "antes": "para que não o julguem contrário a Deus",
+   "depois": "para que não me julguem contrário a Deus",
+   "motivo": "R-jo11-40 (revisor): fala de Cristo, como «para que eu mostre»"
+  },
+  {
+   "bloco": "secao 7 trecho 8",
+   "antes": "Já se entrega ao efeito",
+   "depois": "Já se leva a efeito",
+   "motivo": "R-jo11-41 (revisor): construção portuguesa"
+  },
+  {
+   "bloco": "secao 7 trecho 14",
+   "antes": "A menina, com efeito, em casa, o adolescente fora da porta, e Lázaro, porém, no sepulcro, ressuscita.",
+   "depois": "Ressuscita, com efeito, a menina em casa, o adolescente fora da porta, e Lázaro no sepulcro.",
+   "motivo": "R-jo11-42 (revisor): construção portuguesa"
+  },
+  {
+   "bloco": "secao 8 trecho 4",
+   "antes": "por isso se segue Se o deixamos",
+   "depois": "por isso se segue: Se o deixamos",
+   "motivo": "R-jo11-43 (revisor): G-38; o sinal antes do lema"
+  },
+  {
+   "bloco": "secao 8 trecho 5",
+   "antes": "que, com efeito, demonstrava de tal?",
+   "depois": "que demonstrava ele, com efeito, de semelhante?",
+   "motivo": "R-jo11-44 (revisor): construção portuguesa"
+  },
+  {
+   "bloco": "secao 8 trecho 5",
+   "antes": "dizem isto por causa da sua paixão",
+   "depois": "dizem isto por paixão própria",
+   "motivo": "R-jo11-45 (revisor): «sua» confundia com a paixão de Cristo"
+  },
+  {
+   "bloco": "secao 8 trecho 13",
+   "antes": "conceder-se-lhe-ia que pela graça de Deus prova a morte por todos",
+   "depois": "conceder-se-lhe-ia que ele, pela graça de Deus, prova a morte por todos",
+   "motivo": "R-jo11-46 (revisor): o sujeito"
+  },
+  {
+   "bloco": "secao 8 trecho 15",
+   "antes": "embora existindo indigno",
+   "depois": "embora sendo indigno",
+   "motivo": "R-jo11-47 (revisor): «existens»"
+  },
+  {
+   "bloco": "secao 8 trecho 16",
+   "antes": "profetizou só da nação dos judeus",
+   "depois": "profetizou só acerca da nação dos judeus",
+   "motivo": "R-jo11-48 (revisor): regência"
+  },
+  {
+   "bloco": "secao 8 trecho 18",
+   "antes": "a profecia veraz proferida pelo Salvador",
+   "depois": "a profecia veraz proferida a respeito do Salvador",
+   "motivo": "R-jo11-49 (revisor): «pro Salvatore»"
+  },
+  {
+   "bloco": "secao 8 trecho 3",
+   "antes": "@trecho Crisóstomo | hom. 6\n",
+   "depois": "@trecho Crisóstomo | hom. 64\n",
+   "motivo": "R-jo11-50 (revisor): G-36; D6: Parma imprime «hom. 64»; o OCR perdera o «4»"
+  },
+  {
+   "bloco": "secao 9 trecho 1",
+   "antes": "a outra cidade devastada",
+   "depois": "a outra cidade povoada",
+   "motivo": "R-jo11-51 (revisor): G-47, a alternativa: o contraste é com «remotam»"
+  },
+  {
+   "bloco": "secao 9 trecho 5",
+   "antes": "se diz em Is 54 “Muitos são os filhos da desolada mais do que da casada” A aldeia",
+   "depois": "se diz em Is 54: “Muitos são os filhos da desolada mais do que da casada.” A aldeia",
+   "motivo": "R-jo11-52 (revisor): os sinais da citação"
+  },
+  {
+   "bloco": "secao 9 trecho 10",
+   "antes": "procuravam Jesus não bem",
+   "depois": "procuravam Jesus não retamente",
+   "motivo": "R-jo11-53 (revisor): «non bene»: o sentido moral"
+  },
+  {
+   "bloco": "secao 9 trecho 8",
+   "antes": "@trecho Crisóstomo | hom. 54",
+   "depois": "@trecho Crisóstomo | hom. 64",
+   "motivo": "R-jo11-54 (revisor): D5: Parma imprime «homil. 54»; a leitura é «64», a das indicações vizinhas"
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "secao 1 evangelho",
+   "latim": "Miserunt ergo sorores ejus ad eum, dicentes: Domine, ecce quem amas infirmatur.",
+   "traducao": "Enviaram, pois, suas irmãs a ele, dizendo: Senhor, eis que aquele a quem amas está enfermo.",
+   "nota": "«Donune» (impressão) lido «Domine» → «Senhor»; «quem amas» → «aquele a quem amas»; perguntado em G. Revisor (ciclo 5): «Donune,» → «Domine,», visto na imagem de Parma ampliada pelo revisor (ciclo 5); o latim foi corrigido (D6)."
+  },
+  {
+   "bloco": "secao 1 trecho 4",
+   "latim": "Igitur primum quidem illud necessarium discere, quoniam haec non fuit illa meretrix quae in Luca legitur",
+   "traducao": "Primeiro, pois, é necessário aprender isto, que esta não foi aquela meretriz que se lê em Lucas",
+   "nota": "Frase sem verbo («necessarium discere»): acrescentei «é»; «illud ... quoniam» → «isto, que»; «in Luca» → «em Lucas»."
+  },
+  {
+   "bloco": "secao 1 trecho 4",
+   "latim": "haec enim honesta fuit, et studiosa circa Christi susceptionem",
+   "traducao": "esta, com efeito, foi honesta, e solícita em acolher Cristo",
+   "nota": "«studiosa circa susceptionem» → «solícita em acolher»."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "latim": "qui hoc in domo pharisaei cujusdam Simonis factum esse narravit jam itaque hoc Maria fecerat.",
+   "traducao": "que narrou que isto foi feito na casa de um certo fariseu, Simão; já, portanto, Maria tinha feito isto.",
+   "nota": "Faltam sinais entre «narravit» e «jam»: pus ponto e vírgula; perguntado em G; «pharisaei» → «fariseu» (minúscula)."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "Invaserat igitur Lazarum pernicies inimica languoris; miserandi hominis corpus quotidie edax febris incendium consumebat.",
+   "traducao": "A ruína inimiga do langor tinha, pois, invadido Lázaro; o incêndio voraz da febre consumia cada dia o corpo do miserável homem.",
+   "nota": "«pernicies inimica languoris» → «a ruína inimiga do langor»; «edax febris incendium» → «o incêndio voraz da febre»; «miserandi» → «miserável»."
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "latim": "Per hoc enim ad miserendum volunt attrahere Christum; adhuc enim ei quasi homini intendebant.",
+   "traducao": "Por isso, com efeito, querem atrair Cristo à misericórdia; ainda, com efeito, voltavam-se para ele como para um homem.",
+   "nota": "«intendebant» → «voltavam-se para»; «quasi homini» → «como para um homem»."
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "latim": "Multam autem devotionem et fidei magnitudinem exprimunt, dicentes Ecce quam amas infirmatur",
+   "traducao": "Exprimem, porém, muita devoção e grandeza de fé, dizendo: Eis que aquele a quem amas está enfermo",
+   "nota": "«quam» → «quem» (D5)."
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "latim": "Ubi ex obliquo Dominus Deum se dixit, contra haereticos qui dicunt, quod Filius Dei non sit Deus.",
+   "traducao": "Onde o Senhor, obliquamente, disse-se Deus, contra os hereges que dizem que o Filho de Deus não é Deus.",
+   "nota": "«Deum se dixit» → «disse-se Deus»; «ex obliquo» → «obliquamente»."
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "latim": "Hoc autem ut non est causale, sed eventus",
+   "traducao": "Este ut, porém, não é causal, mas de resultado",
+   "nota": "«ut» citado como palavra, sem aspas no latim; deixei «ut» em latim (como «o ut» em jo12); perguntado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "latim": "nam evenit quidem aliunde infirmitas, usus est autem ea in gloria",
+   "traducao": "a enfermidade, com efeito, ocorreu por outra causa, mas ele se serviu dela para a glória",
+   "nota": "«aliunde» → «por outra causa» (de outra origem)."
+  },
+  {
+   "bloco": "secao 1 trecho 12",
+   "latim": "Per hoc etiam erudit nos Evangelista non tristari, si qua infirmitas facta fuerit circa bonos viros et Dei amicos.",
+   "traducao": "Por isso também o evangelista nos ensina a não nos entristecermos, se alguma enfermidade ocorrer a homens bons e amigos de Deus.",
+   "nota": "«circa bonos viros» → «a homens bons» («vir» no plural genérico: «homens»; alternativa: «varões»)."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "Ut enim diem se ostenderet, duodecim discipulos elegit.",
+   "traducao": "Para mostrar-se como dia, com efeito, escolheu doze discípulos.",
+   "nota": "«diem se ostenderet» → «mostrar-se como dia» (predicativo)."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "Me ergo sequimini, si non vultis offendere: unde subdit: Si quis ambulaverit in die",
+   "traducao": "Segui-me, pois, se não quereis tropeçar: por isso acrescenta: Se alguém andar de dia",
+   "nota": "«Sj» (impressão) lido «Si»: traduzi «Se»; «sequimini» (imperativo do verbo «seguir») → «Segui-me»; «unde subdit:» → «por isso acrescenta:»; perguntado em G. Revisor (ciclo 5): «Sj» → «Si», visto na imagem de Parma ampliada pelo revisor (ciclo 5); o latim foi corrigido (D6)."
+  },
+  {
+   "bloco": "secao 2 trecho 6",
+   "latim": "Quasi dicat. Qui sibi nihil conscius est nequitiae, nihil patietur versutiae; qui vero mala agit, patietur.",
+   "traducao": "Como se dissesse: Quem de nenhuma maldade tem consciência, nada sofrerá de astúcia; quem, porém, faz o mal, sofrerá.",
+   "nota": "«Quasi dicat.» (ponto) → «Como se dissesse:» (lição: ponto antes de fala → dois-pontos); perguntado em G; «nihil conscius nequitiae» → «de nenhuma maldade tem consciência»."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "latim": "cum autem nox venerit, passionem propriam dico, ex tunc noctem possidebitis angustiarum.",
+   "traducao": "quando, porém, vier a noite, digo a própria paixão, desde então possuireis a noite das angústias.",
+   "nota": "«passionem propriam dico» → «digo a própria paixão»."
+  },
+  {
+   "bloco": "secao 3 trecho 2",
+   "latim": "Sed quomodo interest in ipsis qui quotidie dormiunt et exurgunt, quid quisque videat in somnis",
+   "traducao": "Mas, assim como faz diferença, naqueles que todos os dias dormem e se levantam, o que cada um vê em sonhos;",
+   "nota": "Construção obscura («Sed quomodo interest»): traduzi à letra («como importa»); perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "latim": "stultum enim erat eum ire per tot stadia ut Lazarum a somno excitaret",
+   "traducao": "Seria, com efeito, tolice ele ir por tantos estádios para despertar Lázaro do sono",
+   "nota": "«stultum erat» (irreal implícito) → «seria tolice»; «stadia» → «estádios»."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "latim": "istud dicemus, quoniam aestimabant hoc aenigma esse, qualia multa loquebatur.",
+   "traducao": "diremos isto, que julgavam que isto era um enigma, como muitos que ele falava.",
+   "nota": "«quoniam aestimabant» → «que julgavam»; «qualia multa loquebatur» → «como muitos que ele falava» (enigmas)."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "latim": "unde sequitur: Tunc ergo dixit cis Jesus manifeste: Lazarus mortuus est.",
+   "traducao": "por isso se segue: Então, pois, Jesus lhes disse claramente: Lázaro morreu.",
+   "nota": "«cis» → «eis» (tabela D5, l392:648:2394): «lhes»; «unde sequitur:» → «por isso se segue:»."
+  },
+  {
+   "bloco": "secao 3 trecho 8",
+   "latim": "Aeger enim, non mortuus fuerat nuntiatus: sed quomodo lateret eum qui creaverat, ad cujus manus anima morientis exierat?",
+   "traducao": "Tinha sido anunciado, com efeito, enfermo, não morto: mas como lhe ficaria oculto, a ele que criara, para cujas mãos saíra a alma do que morria?",
+   "nota": "«quomodo lateret» (subjuntivo deliberativo) → «como lhe ficaria oculto»; «ad cujus manus» → «para cujas mãos»."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "latim": "confert ad majoritatem fidei vestrae",
+   "traducao": "contribui para a maior grandeza da vossa fé",
+   "nota": "«majoritatem» (hapax) → «maior grandeza»; o Vivès traz «ad majoritatem»; perguntado em G. Antes dela: «nam cum illic non extiterim. confert»: ponto antes de minúscula → vírgula? Traduzi com ponto e vírgula."
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "latim": "igitur omnes discipuli quidem timebant Judaeos, super alios vero Thomas",
+   "traducao": "Todos os discípulos, pois, temiam os judeus, mas Tomé acima dos outros",
+   "nota": "O latim começa o bloco com «igitur» em minúscula (o Tesseract traz o mesmo); traduzi «pois»; perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "latim": "qui solus orbem terrarum percurrit, et in mediis plebibus volvebatur volentibus eum interficere",
+   "traducao": "ele que sozinho percorreu o orbe da terra, e andava no meio dos povos que queriam matá-lo",
+   "nota": "«solus» → «sozinho»; «volvebatur» → «agitava-se»; «plebibus volentibus» → «povos que queriam»."
+  },
+  {
+   "bloco": "secao 4 trecho 1",
+   "latim": "Dominus ad hoc venire distulerat ut quatriduum impleretur, ut Lazarus gloriosius resuscitaretur",
+   "traducao": "O Senhor tinha adiado vir até que se completassem quatro dias, para que Lázaro fosse ressuscitado mais gloriosamente",
+   "nota": "«ut ... impleretur, ut ... resuscitaretur» → «até que ... para que»; «quatriduum» → «quatro dias»."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "latim": "Manserat enim Dominus duobus diebus, et ante duos dies venerat nuntius, in qua die Lazarus est defunctus",
+   "traducao": "O Senhor, com efeito, tinha ficado dois dias, e dois dias antes viera o mensageiro, no dia em que Lázaro morreu",
+   "nota": "«in qua die» → «no dia em que»; mais-que-perfeitos «manserat ... venerat»."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "latim": "Est enim unus dies mortis quem homo trahit de mortis propagine.",
+   "traducao": "Há, com efeito, um dia da morte, que o homem arrasta da propagação da morte.",
+   "nota": "«propagine» → «propagação» (da culpa original)."
+  },
+  {
+   "bloco": "secao 4 trecho 5",
+   "latim": "Quod erat milliaria duo. Hoc autem inducitur ad ostendendum quod congruum fuit multos Judaeorum a Hierosolymis adesse",
+   "traducao": "O que eram duas milhas. Isto, porém, é introduzido para mostrar que foi conveniente muitos dos judeus estarem presentes vindos de Jerusalém",
+   "nota": "«milliaria duo» → «duas milhas»; «a Hierosolymis adesse» → «estarem presentes vindos de Jerusalém»."
+  },
+  {
+   "bloco": "secao 4 trecho 5",
+   "latim": "Sed propter calamitatis necessitatem, aut quasi nobiles has mulieres reverentes, eas consolabantur",
+   "traducao": "Mas por necessidade da calamidade, ou reverenciando estas mulheres como nobres, as consolavam",
+   "nota": "«quasi nobiles» → «como nobres»; «reverentes» → «reverenciando»."
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "latim": "quibus notum fore adventum Jesus Martha nolebat.",
+   "traducao": "aos quais Marta não queria que fosse conhecida a vinda de Jesus.",
+   "nota": "«Jesus» → «Jesu» (tabela D5, l392:1750:3535): «a vinda de Jesus»; «notum fore» → «fosse conhecida»."
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "latim": "quoniam si percepisset Maria Christum accedere, obviam iret, et comitarentur eam praesentes Judaei",
+   "traducao": "porque, se Maria tivesse percebido que Cristo vinha, iria ao encontro, e os judeus presentes a acompanhariam",
+   "nota": "Irreal do passado em período misto: «percepisset ... iret ... comitarentur» → «tivesse percebido ... iria ... acompanhariam»."
+  },
+  {
+   "bloco": "secao 4 trecho 10",
+   "latim": "Quasi diffidens quoniam etiam absens, si vellet, posset prohibere mortem fratris sui.",
+   "traducao": "Como que desconfiando de que mesmo ausente, se quisesse, pudesse impedir a morte do seu irmão.",
+   "nota": "«diffidens» → «desconfiando»; «quoniam» depois de «diffidens» → «de que»."
+  },
+  {
+   "bloco": "secao 4 trecho 16",
+   "latim": "Ideo ego sum resurrectio, quia vita: per quem tunc cum aliis resurget, per eumdem potest et modo resurgere.",
+   "traducao": "Por isso sou a ressurreição, porque sou a vida: aquele por quem então ressurgirá com os outros, por ele mesmo pode também agora ressurgir.",
+   "nota": "«modo» → «agora»."
+  },
+  {
+   "bloco": "secao 4 trecho 18",
+   "latim": "Dicit ergo: Qui credit in me, etiam si mortuus fuerit, in carne, vivet in anima, donec resurget caro, nunquam postea moritura",
+   "traducao": "Diz, pois: Quem crê em mim, ainda que tenha morrido, na carne, viverá na alma, até que ressurja a carne, para nunca mais depois morrer",
+   "nota": "«nunquam postea moritura» → «para nunca mais depois morrer»."
+  },
+  {
+   "bloco": "secao 4 ligacao 3",
+   "latim": "Sequitur: Et omnis qui vivit in carne, et credit in me",
+   "traducao": "Segue-se: E todo aquele que vive na carne, e crê em mim",
+   "nota": "«Sequitur;» (ponto e vírgula, não dois-pontos) → «Segue-se;»; mantido; perguntado em G. Revisor (ciclo 5): «Sequitur;» → «Sequitur:», visto na imagem de Parma ampliada pelo revisor (ciclo 5); o latim foi corrigido (D6)."
+  },
+  {
+   "bloco": "secao 4 trecho 20",
+   "latim": "Videtur mihi non intellexisse mulier quod dictum est; sed quoniam magnum quid erat intellexit, non tamen cognovit quid est",
+   "traducao": "Parece-me que a mulher não entendeu o que foi dito; mas entendeu que era algo grande, não conheceu, porém, o que é",
+   "nota": "«magnum quid» → «algo grande»; a negação alcança «intellexisse»."
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "latim": "cum vidissent Mariam quia cito surrexit et exiit, seculi sunt eam, dicentes, quia vadit ad monumentum ut ploret ibi.",
+   "traducao": "tendo visto que Maria se levantou depressa e saiu, seguiram-na, dizendo que vai ao monumento para ali chorar.",
+   "nota": "«seculi» (impressão) lido «secuti» → «seguiram»; a vírgula antes de «quia» (fala) fica e «quia» → «que»; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 1",
+   "latim": "ea enim quae ad magistrum erat devotio non permittebat eam sentire praesentia, quae luctum inducere poterant",
+   "traducao": "a devoção, com efeito, que tinha ao mestre não lhe permitia sentir as coisas presentes que podiam induzir luto",
+   "nota": "«ad magistrum erat devotio» → «a devoção que tinha ao mestre»."
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "latim": "si enim scivissent Judaei Christum advenire, recessissent, et non fuissent testes miraculi.",
+   "traducao": "pois, se os judeus soubessem que Cristo chegava, teriam partido, e não teriam sido testemunhas do milagre.",
+   "nota": "Período misto: «scivissent ... recessissent ... fuissent» → «soubessem ... teriam partido ... teriam sido»."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "Omnibus autem assidentibus, illa lugens et plangens non expectavit ad se venire magistrum",
+   "traducao": "Estando todos sentados à volta, porém, ela, lamentando e chorando, não esperou que o mestre viesse a ela",
+   "nota": "«Omnibus assidentibus» (ablativo absoluto) → «Estando todos sentados à volta»; «lugens et plangens» → «lamentando e chorando»."
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "latim": "Vacantius enim ibat, ut non videatur injicere seipsum miraculo, sed rogari ab aliis.",
+   "traducao": "Ia, com efeito, mais devagar, para não parecer lançar-se ao milagre, mas ser rogado pelos outros.",
+   "nota": "«Vacantius» → «mais devagar»; Vivès e Tesseract trazem «Vacantius»."
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "latim": "Hoc igitur vult occulte Evangelista insinuare: aut quia cito currebat, ut anticiparet eum venientem.",
+   "traducao": "Isto, pois, quer o evangelista insinuar ocultamente: ou porque corria depressa, para antecipar-se a ele que vinha.",
+   "nota": "O latim traz «aut» sem correlativo; traduzi à letra; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "latim": "Judaei igitur qui erant in domo cum ea, et consolabantur eam",
+   "traducao": "Os judeus, pois, que estavam em casa com ela, e a consolavam",
+   "nota": "A vírgula depois de «in» (preposição) é de Parma; mantida; perguntado em G. Revisor (ciclo 5): «in,» → «in», visto na imagem de Parma ampliada pelo revisor (ciclo 5); o latim foi corrigido (D6)."
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "latim": "seculi sunt eam, dicentes, quia vadit ad monumentum ut ploret ibi.",
+   "traducao": "seguiram-na, dizendo que vai ao monumento para ali chorar.",
+   "nota": "«seculi» → «secuti» (tabela D5, l393:1629:1902; Jo 11,31): «seguiram»."
+  },
+  {
+   "bloco": "secao 5 trecho 9",
+   "latim": "Hoc pertinuit ad Evangelistam narrare, ut videamus quae occasio fuerit quod plures ibi essent quando Lazarus resuscitatus est",
+   "traducao": "Isto interessou ao evangelista narrar, para que vejamos qual foi a ocasião de haver ali muitos quando Lázaro foi ressuscitado",
+   "nota": "«pertinuit ad ... narrare» → «interessou ... narrar»; «quae occasio fuerit quod» → «qual foi a ocasião de»."
+  },
+  {
+   "bloco": "secao 5 trecho 9",
+   "latim": "ut tam grande miraculum quatriduani mortui resurgentis testes plures inveniret.",
+   "traducao": "para que tão grande milagre de um morto de quatro dias ressurgindo encontrasse mais testemunhas.",
+   "nota": "«quatriduani mortui resurgentis» → «de um morto de quatro dias ressurgindo»."
+  },
+  {
+   "bloco": "secao 5 trecho 10",
+   "latim": "et soli se dabat ei qui ad magistrum honori.",
+   "traducao": "e dava-se só à honra devida ao mestre.",
+   "nota": "Frase sem verbo («qui ad magistrum honori»): acrescentei «era para honra»; o latim parece truncado; nenhuma testemunha foi achada; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 11",
+   "latim": "Quamvis etiam se diminute videbatur habere, dicens",
+   "traducao": "Embora também parecesse ficar aquém, dizendo",
+   "nota": "«se diminute videbatur habere» → «parecesse ter-se de modo diminuído»; construção obscura; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 12",
+   "latim": "Dum nobiscum praesens fuisti, non morbus, non infirmitas aliqua apparere ausa est apud quas vita noverat habitare sive hospitari.",
+   "traducao": "Enquanto estiveste presente conosco, nem doença, nem enfermidade alguma ousou aparecer junto àquelas em cuja casa a vida soubera habitar ou hospedar-se.",
+   "nota": "«apud quas» (feminino plural: as irmãs) → «junto àquelas»; acrescentei «em cuja casa» para ligar «habitare»; alternativa: «junto àquelas com quem a vida soubera habitar»."
+  },
+  {
+   "bloco": "secao 5 trecho 13",
+   "latim": "O infidelis conventio! Te adhuc posito in saeculo Lazarus amicus moritur.",
+   "traducao": "Ó convenção infiel! Estando tu ainda posto no século, morre Lázaro, o amigo.",
+   "nota": "«conventio» → «convenção»; a nota de Parma traz a variante «O infidelis, convenio te adhuc positum in saeculo» (perguntado em G); «Te adhuc posito» → «Estando tu ainda posto»."
+  },
+  {
+   "bloco": "secao 5 trecho 13",
+   "latim": "Si amicus moritur, inimicus quid patietur.? Parum est si non tibi soli superi serviunt; ecce tuum dilectum inferi rapuerunt.",
+   "traducao": "Se o amigo morre, que sofrerá o inimigo? Pouco é se os de cima não servem só a ti; eis que os ínferos arrebataram o teu amado.",
+   "nota": "O latim traz «.?» depois de «patietur»; mantido; Tesseract traz «patietur.?», Vivès «patietur?»; «superi ... inferi» → «os de cima ... os ínferos»."
+  },
+  {
+   "bloco": "secao 6 trecho 1",
+   "latim": "et Judaeos qui venerat cum ea plorantes, infremuit spiritu, et turbavit semetipsum.",
+   "traducao": "e os judeus que tinham vindo com ela chorando, fremiu em espírito, e perturbou-se a si mesmo.",
+   "nota": "«venerat» → «venerant» (tabela D5, l394:826:252): «tinham vindo»."
+  },
+  {
+   "bloco": "secao 6 trecho 2",
+   "latim": "in illius potestate erat sic vel sic affici vel non affici.",
+   "traducao": "estava em seu poder ser afetado de um modo ou de outro, ou não ser afetado.",
+   "nota": "«sic vel sic» → «assim ou assado» (de um modo ou de outro)."
+  },
+  {
+   "bloco": "secao 6 trecho 2",
+   "latim": "totius hominis sibi coaptans in porsonae unitate naturam",
+   "traducao": "ajustando a si a natureza de todo o homem na unidade da pessoa",
+   "nota": "«porsonae» → «personae» (tabela D5, l394:1127:596): «pessoa»."
+  },
+  {
+   "bloco": "secao 6 trecho 3",
+   "latim": "Ad approbandam enim conditionem humanam jubet ei quod suum est prosequi, nec non injungit ei virtute Spiritus sancti, illamque compescit.",
+   "traducao": "Para comprovar, com efeito, a condição humana, manda-lhe prosseguir o que lhe é próprio, e também lhe impõe, pela virtude do Espírito Santo, e a reprime.",
+   "nota": "Frase obscura: «ei» e «illam» têm como antecedente a natureza (humana); «injungit» fica sem objeto expresso; traduzi à letra, sem acrescentar objeto; perguntado em G."
+  },
+  {
+   "bloco": "secao 6 trecho 3",
+   "latim": "Nam ex toto nec compati nec moerere ferinum, ac horum exuberantia muliebre.",
+   "traducao": "Pois não se compadecer nem entristecer-se de todo é próprio de fera, e a exuberância destas coisas é própria de mulheres.",
+   "nota": "«ferinum» → «próprio de fera»; «muliebre» → «próprio de mulheres»; «jucunditati» → «alegria»."
+  },
+  {
+   "bloco": "secao 6 trecho 6",
+   "latim": "Quod et interrogat, vocationem nostram, quae fit in occulto, arbitror significare.",
+   "traducao": "O fato de também interrogar, penso que significa a nossa vocação, que se faz em oculto.",
+   "nota": "«Quod ... interrogat» → «O fato de interrogar»; «arbitror» → «penso»."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "latim": "Nondum enim aliquod signum resurrectionis monstraverat: unde ita videbatur iturus ut lacrymaturus, non ut resuscitaturus: propter hoc ei dicunt: Veni et vide.",
+   "traducao": "Ainda não tinha mostrado, com efeito, sinal algum de ressurreição: por isso parecia que iria para chorar, não para ressuscitar: por isso lhe dizem: Vem e vê.",
+   "nota": "O latim traz «Veni?» com interrogação solta antes de «et vide»; mantive «Vem?»; perguntado em G; «iturus ut lacrymaturus» → «iria para chorar». Revisor (ciclo 5): «Veni?» → «Veni», visto na imagem de Parma ampliada pelo revisor (ciclo 5); o latim foi corrigido (D6)."
+  },
+  {
+   "bloco": "secao 6 trecho 9",
+   "latim": "Quia fons pietatis erat, flebat pro parte humanitatis quem resuscitare poterat per potentiam divinitatis.",
+   "traducao": "Porque era fonte de piedade, chorava, por parte da humanidade, aquele a quem podia ressuscitar pelo poder da divindade.",
+   "nota": "«pro parte humanitatis» → «por parte da humanidade»; «quem» → «aquele a quem»."
+  },
+  {
+   "bloco": "secao 6 trecho 12",
+   "latim": "Plus est quod facturus est, ut mortuus suscitetur.",
+   "traducao": "É mais o que está para fazer, que o morto seja ressuscitado.",
+   "nota": "«facturus est» → «está para fazer»; «ut ... suscitetur» → «que o morto seja ressuscitado» (completivo)."
+  },
+  {
+   "bloco": "secao 6 trecho 13",
+   "latim": "praeassumunt accusationes, non expectantes rei finem.",
+   "traducao": "antecipam as acusações, sem esperar o fim do caso.",
+   "nota": "«non expectantes» → «sem esperar»; «rei» → «do caso»."
+  },
+  {
+   "bloco": "secao 6 trecho 13",
+   "latim": "Quia enim hic magis aliis Evangelistis magna de eo loquitur, etiam in rebus corporalibus humiliora dicit.",
+   "traducao": "Porque, com efeito, este, mais que os outros evangelistas, fala dele coisas grandes, diz também, em coisas corporais, as mais humildes.",
+   "nota": "«hic» → «este» (João); «aliis Evangelistis» (dativo de comparação) → «que os outros evangelistas»."
+  },
+  {
+   "bloco": "secao 6 trecho 14",
+   "latim": "Fremas autem et in te, si disponis reviviscere: omni homini dicitur qui premitur pessima consuetudine.",
+   "traducao": "Freme também tu em ti, se te dispões a reviver: diz-se a todo homem que é oprimido por péssimo costume.",
+   "nota": "Subjuntivo exortativo «Fremas» (apóstrofe a um só ouvinte) → «Freme também tu»; «premitur» → «é oprimido»."
+  },
+  {
+   "bloco": "secao 6 trecho 15",
+   "latim": "Est autem spelunca super cavata.",
+   "traducao": "É, porém, a caverna uma rocha escavada.",
+   "nota": "«super» → «rupes» (tabela D5, l394:2617:816): «rocha»; o Tesseract traz «spelunca. super cavata»."
+  },
+  {
+   "bloco": "secao 6 trecho 15",
+   "latim": "Porro monumentum dicitur eo quod mentem moneat; hoc est, mortuos ad memoriam revocat.",
+   "traducao": "Além disso, o monumento se diz assim porque adverte a mente; isto é, chama os mortos à memória.",
+   "nota": "«eo quod moneat» → «porque adverte»; «(!)» mantido; «mortuos (!)» também no Tesseract; perguntado em G. Revisor (ciclo 5): «(!)» → «∅», visto na imagem de Parma ampliada pelo revisor (ciclo 5); o latim foi corrigido (D6)."
+  },
+  {
+   "bloco": "secao 6 trecho 16",
+   "latim": "Sed quare non lapide jacente fecit resuscitari? Nonne poterat qui corpus movit mortuum voce, etiam multo magis lapidem movere?",
+   "traducao": "Mas por que não o fez ressuscitar estando a pedra no lugar? Não podia quem moveu com a voz o corpo morto, muito mais mover a pedra?",
+   "nota": "Ablativo absoluto «lapide jacente» → «estando a pedra no lugar»; «Nonne» → «Não ... ?»."
+  },
+  {
+   "bloco": "secao 6 trecho 16",
+   "latim": "ut non dicant quod in caeco dixerant. Non est hic.",
+   "traducao": "para que não dissessem o que disseram a respeito do cego: Não é este.",
+   "nota": "«ut non dicant» → «para que não dissessem»; «Non est hic.» (palavras dos judeus de Jo 9,9, sem aspas) → «Não é este.»"
+  },
+  {
+   "bloco": "secao 6 trecho 18",
+   "latim": "opus circumcisionis imponere volebant",
+   "traducao": "queriam impor a obra da circuncisão",
+   "nota": "«opus» → «onus» (tabela D5, l394:2648:1666): «o peso da circuncisão»."
+  },
+  {
+   "bloco": "secao 6 trecho 18",
+   "latim": "vel eos qui in Ecclesia corrupte vivunt, et offensioni sunt credere volentibus.",
+   "traducao": "ou aqueles que na Igreja vivem de modo corrompido, e são tropeço para os que querem crer.",
+   "nota": "«corruptae» (Parma) lido «corrupte» (o Vivès traz «corrupte»): «de modo corrompido»; «offensioni sunt» → «são tropeço»; perguntado em G. Revisor (ciclo 5): «corruptae» → «corrupte», visto na imagem de Parma ampliada pelo revisor (ciclo 5); o latim foi corrigido (D6)."
+  },
+  {
+   "bloco": "secao 6 trecho 20",
+   "latim": "Hoc autem Martha tamquam diffidens dicit, veluti impossibile credens posse fratrem suscitari, ob dierum diuturnitatem.",
+   "traducao": "Isto, porém, Marta diz como quem desconfia, como crendo impossível poder o irmão ser ressuscitado, por causa da longa duração dos dias.",
+   "nota": "«diuturnitatem» → «longa duração»."
+  },
+  {
+   "bloco": "secao 6 trecho 22",
+   "latim": "valet ad obstruendum indevotos",
+   "traducao": "serve para calar os indevotos",
+   "nota": "«obstruendum» (gerúndio) → «para calar»; «indevotos» → «indevotos» (sem precedente em portugues/)."
+  },
+  {
+   "bloco": "secao 6 trecho 22",
+   "latim": "ut et miraculum testentur manus tollentes lapidem, et auditus vocem audiens Christi, et visus videntium Lazarum exire, et odoratus foetorem recipiens.",
+   "traducao": "para que testemunhem o milagre as mãos que tiram a pedra, o ouvido que ouve a voz de Cristo, a vista dos que veem Lázaro sair, e o olfato que recebe o fedor.",
+   "nota": "O sujeito de «testentur» são as quatro faculdades («manus, auditus, visus, odoratus»); particípios ligados a cada uma."
+  },
+  {
+   "bloco": "secao 6 trecho 23",
+   "latim": "Christus autem rememorat mulieri ea de quibus secum contulerat, et pene ut obliviscenti loquitur",
+   "traducao": "Cristo, porém, lembra à mulher aquilo de que tinha conversado com ela, e fala-lhe quase como a quem esquece",
+   "nota": "«rememorat» → «lembra»; «obliviscenti» (dativo) → «a quem esquece»."
+  },
+  {
+   "bloco": "secao 6 trecho 24",
+   "latim": "Et discipulis quidem dixit: Ut glorificetur Filius Dei in ea: hic autem gloriam Dei de Patre dicit.",
+   "traducao": "E aos discípulos disse, na verdade: Para que o Filho de Deus seja glorificado nela: aqui, porém, fala da glória de Deus quanto ao Pai.",
+   "nota": "«glorificetur» → «seja glorificado»; «de Patre» → «quanto ao Pai»."
+  },
+  {
+   "bloco": "secao 6 trecho 26",
+   "latim": "Mora tollendi lapidem adjacentem ex sorore defuncti causata est",
+   "traducao": "A demora em tirar a pedra que estava junto foi causada pela irmã do defunto",
+   "nota": "«adjacentem» → «que estava junto»."
+  },
+  {
+   "bloco": "secao 7 trecho 1",
+   "latim": "Quia Christus secundum hominem minor erat Patre, ab illo petit suscitationem Lazari; atque ideo se exauditum esse dicitur",
+   "traducao": "Porque Cristo, segundo o homem, era menor que o Pai, dele pede a ressuscitação de Lázaro; e por isso se diz que foi ouvido",
+   "nota": "«suscitationem» → «ressuscitação»; «se exauditum esse dicitur» → «se diz que foi ouvido» (impessoal)."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "Sed et necesse est volentem ad exemplar orationis Christi orare, elevare oculos cordis sursum",
+   "traducao": "Mas também é necessário que quem quer orar segundo o exemplar da oração de Cristo, eleve para o alto os olhos do coração",
+   "nota": "O latim traz dois-pontos depois de «orationis», antes de «Christi»; mantive; «volentem ... elevare» → «que quem quer ... eleve»; perguntado em G. Revisor (ciclo 5): «orationis:» → «orationis», visto na imagem de Parma ampliada pelo revisor (ciclo 5); o latim foi corrigido (D6)."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "Si autem digne orantibus hujusmodi quaedam exprimitur a Deo de propria oratione promissio, Isa. 58: «Adhuc loquente dicam, Ecce ad sum:» quid expedit arbitrari de Domino et Salvatore?",
+   "traducao": "Se, porém, aos que oram dignamente se exprime por Deus uma certa promessa deste gênero a respeito da própria oração, Is 58: “Ainda falando, direi: Eis-me aqui:” que convém pensar do Senhor e Salvador?",
+   "nota": "«Isa. 58» → «Is 58»; «Ecce ad sum» (separado no latim, por «adsum») → «Eis-me aqui»; aspas «» → “”; «Adhuc loquente» (ablativo absoluto) → «Ainda falando ele»; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "Sed praeveniens illius orationem qui solus bonus Pater est, exaudivit dicenda.",
+   "traducao": "Mas aquele que é o único Pai bom, antecipando-se à oração dele, ouviu o que havia de ser dito.",
+   "nota": "Construção ambígua: «qui solus bonus Pater est» pode ser o sujeito (o Pai) ou ligar-se a «illius»; li como sujeito; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "latim": "Hoc est, nihil est contrarium mei ad te.",
+   "traducao": "Isto é, nada há de contrário de mim para contigo.",
+   "nota": "«Hoc est» → «Isto é» (como «idest»); «contrarium mei ad te» → «contrário de mim para contigo»; construção dura; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "latim": "Non autem ostendit quod ipse non potuit, vel quod minor sit Patre; quia hoc et amicis dicitur, et honore aequalibus.",
+   "traducao": "Não mostra, porém, que ele mesmo não pôde, ou que é menor que o Pai; porque isto se diz também aos amigos e aos iguais em honra.",
+   "nota": "«vel» no meio da frase → «ou»; «et amicis ... et honore aequalibus» → «também aos amigos e aos iguais em honra»."
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "latim": "quasi dicat: Ad hoc quod fiat voluntas mea, non indigeo oratione ut tibi suadeam una enim est nostra voluntas.",
+   "traducao": "como se dissesse: Para que se faça a minha vontade, não preciso de oração para persuadir-te; uma só é, com efeito, a nossa vontade.",
+   "nota": "«quasi dicat» → «como se dissesse»; faltam sinais depois de «suadeam»: pus ponto e vírgula; a nota de Parma traz variantes («ut ad hoc tibi suadeam»); perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "latim": "Deus enim non ita dignitatem suam respicit, ut ad salutem nostram: propterea excelsa quidem et magna, pauca, et ipsa occultata, humilia vero multa circumfluunt ejus sermonibus.",
+   "traducao": "Deus, com efeito, não olha tanto para a sua dignidade como para a nossa salvação: por isso as coisas excelsas e grandes, poucas, e ainda assim ocultadas, e as humildes, porém, muitas, rodeiam os seus discursos.",
+   "nota": "«sermonibus» → «discursos» (lição); «circumfluunt» → «rodeiam»; «ipsa occultata» → «ainda assim ocultadas»."
+  },
+  {
+   "bloco": "secao 7 trecho 5",
+   "latim": "Non dixit, Misisti me imbecillem. servitutem recognoscentem, a meipso nihil facientem",
+   "traducao": "Não disse: Enviaste-me fraco, reconhecendo a servidão, nada fazendo por mim mesmo",
+   "nota": "«imbecillem.» → «imbecillem,» (tabela D5, l395:607:2765): o ponto vira vírgula; «servitutem recognoscentem» → «reconhecendo a servidão»."
+  },
+  {
+   "bloco": "secao 7 trecho 5",
+   "latim": "ut non Deo contrarium aestiment, nec dicant, Non est ex Deo: et ut ostendam, secundum tuam voluntatem opus hoc fieri.",
+   "traducao": "para que não me julguem contrário a Deus, nem digam: Não é de Deus: e para que eu mostre que, segundo a tua vontade, se faz esta obra.",
+   "nota": "«Deo contrarium» → «contrário a Deus»; «ut ostendam ... fieri» → «para que eu mostre que ... se faz»."
+  },
+  {
+   "bloco": "secao 7 trecho 7",
+   "latim": "per res auctoritatem ostendit: quoniam et hoc sapientiae suae est, per verba quidem condescensionem, per res vero ostendere potestatem.",
+   "traducao": "mostrou pelas obras a autoridade: porque também isto é próprio da sua sabedoria: mostrar por palavras a condescendência, e pelas obras o poder.",
+   "nota": "«per res» → «pelas obras»; «sapientiae suae est» → «é próprio da sua sabedoria»."
+  },
+  {
+   "bloco": "secao 7 trecho 8",
+   "latim": "Alta vero Salvatoris vox, quod Lazarum suscitavit, indicium est tubae magnae sonaturae in communi resurrectione.",
+   "traducao": "A alta voz do Salvador, ao ressuscitar Lázaro, é indício da grande trombeta que há de soar na ressurreição comum.",
+   "nota": "«quod Lazarum suscitavit» → «ao ressuscitar Lázaro»; «sonaturae» → «que há de soar»."
+  },
+  {
+   "bloco": "secao 7 trecho 9",
+   "latim": "Nam vox elata et clamor non inconvenienter dicitur excitasse illum",
+   "traducao": "Pois não sem razão se diz que a voz elevada e o clamor o despertaram",
+   "nota": "«non inconvenienter dicitur excitasse» → «não sem razão se diz que ... despertaram»."
+  },
+  {
+   "bloco": "secao 7 trecho 10",
+   "latim": "Sed et hoc quod exibat ligatus, non minus videbatur esse quam resuscitare.",
+   "traducao": "Mas também o fato de sair atado não parecia ser menos do que ressuscitar.",
+   "nota": "«non minus ... quam» → «não ... menos do que»."
+  },
+  {
+   "bloco": "secao 7 trecho 10",
+   "latim": "non enim ducit eum, neque jubet secum ambulare ad sui demonstrationem.",
+   "traducao": "não o leva, com efeito, nem manda que ande com ele para demonstração de si.",
+   "nota": "«ad sui demonstrationem» → «para demonstração de si»."
+  },
+  {
+   "bloco": "secao 7 trecho 11",
+   "latim": "nullo autem eorum credente hoc dixisset, velut aliquis hominum inscius futurorum",
+   "traducao": "não crendo nenhum deles, teria dito isto como algum dos homens ignorante das coisas futuras",
+   "nota": "Ablativo absoluto «nullo credente» → «não crendo nenhum deles»; «dixisset» (mais-que-perfeito do subjuntivo) → «teria dito»; o sujeito é o Senhor; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 11",
+   "latim": "proponentes conciliare Christo hostiliter se habentes ad eum: vel alii a credentibus, irritare volentes invidum Pharisaeorum zelum in ipsum.",
+   "traducao": "propondo-se conciliar com Cristo os que se comportavam hostilmente para com ele; ou outros, distintos dos que creram, querendo irritar contra ele o zelo invejoso dos fariseus.",
+   "nota": "«vel» no meio da frase → «ou»; «hostiliter se habentes ad eum» → «os que se comportavam hostilmente para com ele»; «alii a credentibus» → «outros, distintos dos que creram»."
+  },
+  {
+   "bloco": "secao 7 trecho 11",
+   "latim": "Et videtur mihi hoc magis Evangelistam exprimere velle: multos enim dixit qui per hoc quod viderunt crediderunt, veluti paucis existentibus aliis",
+   "traducao": "E parece-me que o evangelista quer antes exprimir isto: disse, com efeito, muitos os que creram pelo que viram, como se fossem poucos os outros",
+   "nota": "«hoc magis ... velle» → «quer antes exprimir isto»; «paucis existentibus aliis» → «como se fossem poucos os outros»."
+  },
+  {
+   "bloco": "secao 7 trecho 12",
+   "latim": "neque cum res factae allegorizantur, gestae rei fidem amittunt.",
+   "traducao": "nem, quando as coisas feitas se interpretam alegoricamente, perdem o crédito do fato ocorrido.",
+   "nota": "«fidem» → «crédito» (alternativa: «fé»); «allegorizantur» → «se interpretam alegoricamente»; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 14",
+   "latim": "jam quasi extra portam ducitur cujus iniquitas usque ad inverecundiam publicae perpetrationis operatur.",
+   "traducao": "já é levado como que para fora da porta aquele cuja iniquidade se exerce até a impudência da perpetração pública.",
+   "nota": "«operatur» → «se exerce»; «inverecundiam» → «impudência»; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 15",
+   "latim": "Si avtem ipsum malum fecisti, quasi mortuum extra portam extulisti.",
+   "traducao": "Se, porém, fizeste o próprio mal, levaste como que um morto para fora da porta.",
+   "nota": "«avtem» (v por u) lido «autem»; a busca curta não achou a frase nas testemunhas; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 16",
+   "latim": "Sepulturae vero aggere premitur qui in perpetratione nequitiae etiam usu consuetudinis pressus gravatur",
+   "traducao": "Pelo montão da sepultura, porém, é oprimido aquele que, na perpetração da maldade, também pelo uso do costume é agravado, oprimido",
+   "nota": "«aggere» → «montão»; «pressus gravatur» → «é agravado, oprimido»."
+  },
+  {
+   "bloco": "secao 7 trecho 18",
+   "latim": "Bene autem de illo qui peccare consueverat, dicitur, Foetet: incipit enim habere pessimam famam tamquam odorem teterrimum.",
+   "traducao": "Bem se diz, porém, daquele que costumava pecar: Fede: começa, com efeito, a ter péssima fama como um odor horrível.",
+   "nota": "«teterrimum» → «horrível»."
+  },
+  {
+   "bloco": "secao 7 trecho 19",
+   "latim": "Recte etiam dicit, Quatriduanus est: ultimum enim elementorum terra est: significat enim puteum terrenorum peccatorum, idest cupiditatum carnalium.",
+   "traducao": "Retamente diz também: Está de quatro dias: a terra é, com efeito, o último dos elementos: significa, com efeito, o poço dos pecados terrenos, isto é, das cobiças carnais.",
+   "nota": "«idest» → «isto é»; «puteum» → «poço»; «cupiditatum» → «cobiças»."
+  },
+  {
+   "bloco": "secao 7 trecho 20",
+   "latim": "Quando dicis: illud feci et pepercit mihi Deus: Evangelium audivi et contempsi: quid facio? jam fremit Christus",
+   "traducao": "Quando dizes: fiz aquilo e Deus me poupou: ouvi o Evangelho e o desprezei: que faço? já Cristo freme",
+   "nota": "Os dois-pontos e as minúsculas são do latim; mantidos; perguntado em G."
+  },
+  {
+   "bloco": "secao 7 trecho 21",
+   "latim": "Dicitur autem Lazaro, Veni foras, ut ab excusatione et occultatione peccati ad accusationem suam ore proprio exire provocetur",
+   "traducao": "A Lázaro, porém, se diz: Vem para fora, para que seja provocado a sair da escusa e do ocultamento do pecado para a acusação de si pela própria boca",
+   "nota": "«provocetur» → «seja provocado»; «ore proprio» → «pela própria boca»."
+  },
+  {
+   "bloco": "secao 8 trecho 1",
+   "latim": "Decebat admirari ac extollere cum qui talia peragebat miracula",
+   "traducao": "Convinha admirar e exaltar aquele que realizava tais milagres",
+   "nota": "«cum» → «eum» (tabela D5, l396:265:3832): «aquele que realizava»."
+  },
+  {
+   "bloco": "secao 8 trecho 2",
+   "latim": "plus enim perditi homines cogitabant quomodo nocerent et perderent, quam quomodo sibi consulerent ne perirent; et quasi consulebant",
+   "traducao": "homens perdidos, com efeito, pensavam mais em como prejudicar e arruinar do que em como cuidar de si para não perecerem; e como que deliberavam",
+   "nota": "«perditi» → «perdidos»; «sibi consulerent» → «cuidar de si»; «consulebant» → «deliberavam»."
+  },
+  {
+   "bloco": "secao 8 trecho 3",
+   "latim": "Hominem eum adhuc vocant qui tantam susceperunt ejus deitatis demonstrationem.",
+   "traducao": "Ainda o chamam homem, eles que receberam tão grande demonstração da divindade dele.",
+   "nota": "A indicação traz «(hom. 6).» (o latim); as outras desta seção trazem 64 ou 65; perguntado em G."
+  },
+  {
+   "bloco": "secao 8 trecho 4",
+   "latim": "Est autem per ea quae dicuntur ab ipsis, considerare eorum insipientiam et caecitatem",
+   "traducao": "Pelo que dizem, porém, pode-se considerar a insensatez e a cegueira deles",
+   "nota": "«Est ... considerare» → «pode-se considerar»."
+  },
+  {
+   "bloco": "secao 8 trecho 4",
+   "latim": "tamen aestimabant se posse adversus cum aemulari",
+   "traducao": "julgavam poder rivalizar contra ele",
+   "nota": "«cum» → «eum» (tabela D5, l396:2426:933): «contra ele»; «aemulari» → «rivalizar»."
+  },
+  {
+   "bloco": "secao 8 trecho 4",
+   "latim": "velut non posset pro se adversus eorum aemulationes.",
+   "traducao": "como se ele não pudesse, por si, contra as rivalidades deles.",
+   "nota": "Elipse (falta o infinitivo); traduzi à letra, sem acrescentar verbo; perguntado em G."
+  },
+  {
+   "bloco": "secao 8 trecho 4",
+   "latim": "nisi forte crederent quod signa fecit, et putabant ea non fieri divina virtute.",
+   "traducao": "a não ser que talvez cressem que fez sinais, e pensavam que estes não se faziam por virtude divina.",
+   "nota": "«forte» → «talvez» com subjuntivo («cressem»); depois de «crederent», «putabant» está no indicativo: o latim muda de modo; mantive; perguntado em G."
+  },
+  {
+   "bloco": "secao 8 trecho 4",
+   "latim": "opinantes se per hoc esse impedimento volentibus credere in eum, et Romanis, ne eis auferrent terram et gentem",
+   "traducao": "julgando que por isso eram impedimento aos que queriam crer nele, e aos romanos, para que não lhes tirassem a terra e a nação",
+   "nota": "«impedimento» (dativo de finalidade) → «impedimento»; ligação «et Romanis, ne auferrent» → «aos romanos, para que não lhes tirassem»; perguntado em G."
+  },
+  {
+   "bloco": "secao 8 trecho 5",
+   "latim": "populum volunt concutere, ut periclitandum ex suspicione tyrannidis; quasi dicant:",
+   "traducao": "querem abalar o povo, como quem está para ser posto em perigo por suspeita de tirania; como se dissessem:",
+   "nota": "«ut periclitandum» (gerundivo) obscuro: li «como quem está para ser posto em perigo»; «quasi dicant» → «como se dissessem»; perguntado em G."
+  },
+  {
+   "bloco": "secao 8 trecho 5",
+   "latim": "Armigeros circumferebat, et equitaturas trahebat?",
+   "traducao": "Trazia consigo escudeiros, e arrastava cavalarias?",
+   "nota": "«Armigeros» → «escudeiros»; «equitaturas» → «cavalarias»."
+  },
+  {
+   "bloco": "secao 8 trecho 5",
+   "latim": "Sed ut non putentur ob passionem suam hoc dicere; totam civitatem periclitari dicunt.",
+   "traducao": "Mas, para não se pensar que dizem isto por paixão própria, dizem que a cidade inteira corre perigo.",
+   "nota": "«ob passionem suam» → «por causa da sua paixão» (afeto)."
+  },
+  {
+   "bloco": "secao 8 trecho 7",
+   "latim": "Sed et secundum anagogem, locum eorum qui ex circumcisione sunt «Gentes occupaverunt",
+   "traducao": "Mas também segundo a anagoge, o lugar dos que são da circuncisão “os gentios ocuparam",
+   "nota": "Aspas só de abertura no latim; mantida só a de abertura (“); «anagogem» → «anagoge» (precedente: «anagogia»); perguntado em G."
+  },
+  {
+   "bloco": "secao 8 trecho 7",
+   "latim": "locum eorum qui ex circumcisione sunt «Gentes occupaverunt",
+   "traducao": "o lugar dos que são da circuncisão “os gentios ocuparam",
+   "nota": "Aspas de abertura sem fecho no latim: mantida só a abertura; o fecho não existe no latim."
+  },
+  {
+   "bloco": "secao 8 trecho 7",
+   "latim": "loco enim Gentium Romani ponuntur, ex regnantibus qui regno suberant nuncupati.",
+   "traducao": "no lugar, com efeito, dos gentios põem-se os romanos, dentre os que reinavam e estavam sujeitos ao reino, designados.",
+   "nota": "Frase obscura («ex regnantibus qui regno suberant nuncupati»): traduzi à letra; perguntado em G."
+  },
+  {
+   "bloco": "secao 8 trecho 8",
+   "latim": "Cum autem illi haesitabant, et in ordine consilii proponebant, dicentes, Quid facimus? unus inverecunde et cum crudelitate clamavit",
+   "traducao": "Enquanto, porém, eles hesitavam, e propunham na ordem do conselho, dizendo: Que fazemos? um clamou sem pudor e com crueldade",
+   "nota": "«cum haesitabant» (indicativo) → «Enquanto ... hesitavam»; a minúscula depois de «?» («unus») é do latim."
+  },
+  {
+   "bloco": "secao 8 trecho 9",
+   "latim": "Movere potest quomodo dicitur pontifex anni illius, cum Dominus constituerit unum summum sacerdotem cui mortuo unus succederet.",
+   "traducao": "Pode causar espanto como se diz pontífice daquele ano, quando o Senhor constituiu um só sumo sacerdote, a quem, morto, um só sucedesse.",
+   "nota": "«Movere potest» → «Pode causar espanto»; «cui mortuo unus succederet» → «a quem, morto, um só sucedesse»."
+  },
+  {
+   "bloco": "secao 8 trecho 9",
+   "latim": "per ambitiones et contentiones inter Judaeos postea constitutum esse plures fore pontifices, qui per annos singulos vicibus ministrarent",
+   "traducao": "por ambições e contendas entre os judeus, foi depois estabelecido que haveria vários pontífices, que ministrassem por turnos, a cada ano",
+   "nota": "«constitutum esse plures fore» → «foi estabelecido que haveria vários» (redundância do latim); «vicibus» → «por turnos»."
+  },
+  {
+   "bloco": "secao 8 trecho 9",
+   "latim": "et forte etiam in unum annum plures administrabant, quibus alio anno alii succedebant.",
+   "traducao": "e talvez até num só ano vários administrassem, aos quais em outro ano outros sucediam.",
+   "nota": "«forte» → «talvez» com subjuntivo (lição), embora o latim traga o imperfeito do indicativo; alternativa: «administravam»; perguntado em G."
+  },
+  {
+   "bloco": "secao 8 trecho 11",
+   "latim": "quasi dicat: Vos sedetis, et adhuc segnius rem attenditis; sed attendatis, unius hominis salutem pro communi republica oportere contemnere.",
+   "traducao": "como se dissesse: Vós estais sentados, e ainda com mais desleixo atendeis à coisa; mas atentai em que convém desprezar a salvação de um só homem pela coisa pública comum.",
+   "nota": "«quasi dicat» → «como se dissesse»; «attendatis» (subjuntivo exortativo) → «atentai»; «communi republica» → «coisa pública comum»; «oportere» → «convém»; perguntado em G."
+  },
+  {
+   "bloco": "secao 8 trecho 12",
+   "latim": "tamen Spiritus sancti gratia ore ejus usa est ad futuri praesagium. unde subditur: Hoc autem a semetipso non dixit",
+   "traducao": "no entanto a graça do Espírito Santo serviu-se da boca dele para presságio do futuro, por isso se acrescenta: Isto, porém, não o disse por si mesmo",
+   "nota": "Ponto antes de minúscula («praesagium. unde») → vírgula (lição); «unde subditur:» → «por isso se acrescenta:»; perguntado em G."
+  },
+  {
+   "bloco": "secao 8 trecho 13",
+   "latim": "juxta illud quod dicitur Luc. 4; «Novimus te quod sis Sanctus Dei:». nam ejus intentionis est",
+   "traducao": "conforme o que se diz em Lc 4; “Sabemos que és o Santo de Deus:”, pois é próprio da intenção dele",
+   "nota": "«Luc. 4;» (ponto e vírgula antes da citação) mantido; o ponto antes de «nam» minúsculo → vírgula; aspas «» → “”; perguntado em G."
+  },
+  {
+   "bloco": "secao 8 trecho 13",
+   "latim": "quia etiam spiritus maligni est attestari Jesu et prophetare pro eo",
+   "traducao": "porque também é próprio do espírito maligno dar testemunho de Jesus e profetizar por ele",
+   "nota": "«est attestari» → «é próprio ... dar testemunho»; «Jesu» (dativo) → «de Jesus»."
+  },
+  {
+   "bloco": "secao 8 trecho 13",
+   "latim": "sed incitare in praetorio considerantes adversus Jesum, ut eum perimerent.",
+   "traducao": "mas incitar os que, no pretório, deliberavam contra Jesus, para que o matassem.",
+   "nota": "«praetorio» → «pretório» (sem precedente em portugues/); «considerantes» → «os que deliberavam»."
+  },
+  {
+   "bloco": "secao 8 trecho 13",
+   "latim": "concederetur illi quod gratia Dei pro omnibus gustet mortem, et quod est salvator omnium hominum, maxime fidelium.",
+   "traducao": "conceder-se-lhe-ia que ele, pela graça de Deus, prova a morte por todos, e que é salvador de todos os homens, sobretudo dos fiéis.",
+   "nota": "Alusão a Hb 2,9 e 1Tm 4,10; «gustet» → «prova»."
+  },
+  {
+   "bloco": "secao 8 trecho 13",
+   "latim": "velut potens totius orbis culpam, in seipsum retorquens, dissipare ac delere.",
+   "traducao": "como quem é capaz de dissipar e destruir, voltando para si, a culpa de todo o mundo.",
+   "nota": "«potens ... dissipare» → «capaz de dissipar»; «in seipsum retorquens» → «voltando para si»."
+  },
+  {
+   "bloco": "secao 8 trecho 13",
+   "latim": "docemur quod aliqua nos homines per nos dicimus, nulla inducente virtute ad proferendum; quaedam vero suadente nobis quadam virtute",
+   "traducao": "somos ensinados de que algumas coisas nós, homens, dizemos por nós mesmos, sem virtude alguma que induza a proferi-las; outras, porém, persuadindo-nos alguma virtude",
+   "nota": "Ablativos absolutos «nulla inducente virtute», «suadente ... virtute» → «sem virtude alguma que induza», «persuadindo-nos alguma virtude»."
+  },
+  {
+   "bloco": "secao 8 trecho 13",
+   "latim": "Sed etiam apud Paulum quidam legisperiti sunt non intelligentes nec ea quae proferunt.",
+   "traducao": "Mas também em Paulo há alguns peritos na lei que não entendem nem o que proferem.",
+   "nota": "«legisperiti» → «peritos na lei» (1Tm 1,7); «apud Paulum» → «em Paulo»."
+  },
+  {
+   "bloco": "secao 8 trecho 15",
+   "latim": "a mente enim mala valuit verba proferre prophetiae.",
+   "traducao": "de uma mente má, com efeito, pôde proferir palavras de profecia.",
+   "nota": "Sujeito implícito: o Espírito Santo («virtus»)."
+  },
+  {
+   "bloco": "secao 8 trecho 18",
+   "latim": "Concitati autem ad iram ex verbis Caiphae, taxaverunt ut occiderent Dominum",
+   "traducao": "Excitados, porém, à ira pelas palavras de Caifás, resolveram matar o Senhor",
+   "nota": "«taxaverunt ut» → «resolveram» (Vivès traz a mesma forma)."
+  },
+  {
+   "bloco": "secao 8 trecho 18",
+   "latim": "sacrarum intentionem Scripturarum ad utilitatem prolatam aliqui prave suscipiunt ad constituendam enormem disciplinam",
+   "traducao": "a intenção das sagradas Escrituras, proferida para utilidade, para constituir uma disciplina desmedida",
+   "nota": "«enormem» → «desmedida»; «Scripturarum» → «Escrituras» (maiúscula)."
+  },
+  {
+   "bloco": "secao 9 evangelho",
+   "latim": "Dederant autem pontifices et Pharisaei mandatum. ut si quis cognoverit ubi sit, indicet, ut apprehendant eum.",
+   "traducao": "Os pontífices e os fariseus tinham dado ordem, para que, se alguém soubesse onde estava, o indicasse, para o prenderem.",
+   "nota": "Ponto antes de minúscula («mandatum. ut») → vírgula (lição); «cognoverit» → «soubesse»; perguntado em G."
+  },
+  {
+   "bloco": "secao 9 trecho 1",
+   "latim": "Cum concilium congregaverunt pontifices et Pharisaei, ut occiderent Jesum; et ipse cautius se observans non ultra cum fiducia conversabatur cum Judaeis",
+   "traducao": "Quando os pontífices e os fariseus reuniram um conselho, para matar Jesus, também ele, guardando-se com mais cautela, já não conversava com confiança com os judeus",
+   "nota": "«Cum ... congregaverunt» → «Quando ... reuniram»; vírgula no lugar do ponto e vírgula do latim para ligar com «et ipse»? mantive a vírgula; «non ultra» → «já não»."
+  },
+  {
+   "bloco": "secao 9 trecho 1",
+   "latim": "sed neque ad aliam civitatem abiit populatam, sed ad quamdam remotam",
+   "traducao": "mas nem foi a outra cidade povoada, mas a uma remota",
+   "nota": "«populatam» (Vivès e Tesseract trazem a mesma forma) → «devastada»; o contraste com «remotam» sugere «populosam» (populosa); perguntado em G."
+  },
+  {
+   "bloco": "secao 9 trecho 2",
+   "latim": "sed exemplum discipulis demonstravit, quo appareret non esse peccatum, si fideles ejus oculis persequentium se subtraherent",
+   "traducao": "mas mostrou um exemplo aos discípulos, pelo qual aparecesse que não é pecado se os seus fiéis se subtraíssem aos olhos dos perseguidores",
+   "nota": "«quo appareret» → «pelo qual aparecesse»."
+  },
+  {
+   "bloco": "secao 9 trecho 2",
+   "latim": "et furorem sceleratorum latendo potius evitarent, quam se ostendendo magis accenderent.",
+   "traducao": "e evitassem antes escondendo-se o furor dos celerados, do que mais o inflamassem mostrando-se.",
+   "nota": "Gerúndios «latendo ... ostendendo» → «escondendo-se ... mostrando-se»; «sceleratorum» → «celerados»."
+  },
+  {
+   "bloco": "secao 9 trecho 3",
+   "latim": "Honestum namque est imminente agone confitenti Jesum non evitare confessionem, nec recusare subire mortem gratia veritatis",
+   "traducao": "É honesto, com efeito, para quem confessa Jesus, estando iminente o combate, não evitar a confissão, nem recusar sofrer a morte por causa da verdade",
+   "nota": "«confitenti» (dativo) → «para quem confessa»; «imminente agone» → «estando iminente o combate»."
+  },
+  {
+   "bloco": "secao 9 trecho 3",
+   "latim": "nam si quis factus erga quemquam materia criminis luet poenas, quo modo persecutorem non declinans, non etiam et persequentis delicto dabit responsum?",
+   "traducao": "pois, se alguém, tornado matéria de crime em relação a outro, pagará as penas, como, não evitando o perseguidor, não dará também resposta pelo delito do que persegue?",
+   "nota": "«luet poenas» → «pagará as penas»; «dabit responsum» → «dará resposta»; construção difícil; perguntado em G."
+  },
+  {
+   "bloco": "secao 9 trecho 4",
+   "latim": "Qualiter putas turbatos discipulos humane videntes eum salvatum?",
+   "traducao": "Como pensas que os discípulos ficaram perturbados, vendo-o humanamente salvo?",
+   "nota": "Apóstrofe a um só ouvinte: «putas» → «pensas»; frase difícil («humane videntes eum salvatum»); o Vivès traz a mesma forma; perguntado em G."
+  },
+  {
+   "bloco": "secao 9 trecho 5",
+   "latim": "Accessit autem ad villam quae est prope desertum de qua dicitur Isai. 54 «Multi filii desertae magis quam conjugatae»",
+   "traducao": "Aproximou-se, porém, da aldeia que está perto do deserto, da qual se diz em Is 54: “Muitos são os filhos da desolada mais do que da casada.” A aldeia",
+   "nota": "«villam» → «aldeia» (alternativa: «povoado»); «Isai. 54» → «Is 54»; sem sinal antes da citação e sem ponto no fim, como no latim; «desertae» → «desolada»."
+  },
+  {
+   "bloco": "secao 9 trecho 5",
+   "latim": "Fuit autem Ephraim frater Manasse senioris populi oblivioni traditi",
+   "traducao": "Efraim foi, porém, irmão de Manassés, do povo mais velho entregue ao esquecimento",
+   "nota": "«Ephraim» → «Efraim»; «Manasse» → «Manassés»; construção obscura; perguntado em G."
+  },
+  {
+   "bloco": "secao 9 trecho 5",
+   "latim": "venit in terram totius orbis prope desertam Ecclesiam, quae dicitur civitas fecunda",
+   "traducao": "veio à terra de todo o orbe, próxima do deserto, a Igreja, que se chama cidade fecunda",
+   "nota": "«in terram ... Ecclesiam» (aposição) → «à terra ..., a Igreja»; «prope desertam» → «próxima do deserto»."
+  },
+  {
+   "bloco": "secao 9 trecho 6",
+   "latim": "sanguine occisi pecoris Judaeorum postes signati sunt; sanguine Christi frontes nostrae signantur.",
+   "traducao": "com o sangue do animal imolado dos judeus foram assinalados os umbrais; com o sangue de Cristo são assinaladas as nossas frontes.",
+   "nota": "«pecoris» → «do animal»; «postes» → «umbrais»."
+  },
+  {
+   "bloco": "secao 9 trecho 7",
+   "latim": "ut moris erat, balneationibus et jejuniis, ac rasura, quin etiam quasdam deputatas oblationes offerendo.",
+   "traducao": "como era costume, por banhos e jejuns, e pela raspagem, e até oferecendo certas oblações designadas.",
+   "nota": "«rasura» → «raspagem»; «quin etiam» → «e até»."
+  },
+  {
+   "bloco": "secao 9 trecho 12",
+   "latim": "Disces etiam quoniam insidiantes Jesu ignorabant ubi sit: propter quod dederunt alia quam divina mandata, docente disciplinas et mandata hominum.",
+   "traducao": "Aprenderás também que os que armavam ciladas a Jesus ignoravam onde estava: por isso deram outros mandamentos que não os divinos, ensinando disciplinas e mandamentos de homens.",
+   "nota": "«Disces» → «Aprenderás» (apóstrofe); «docente» (ablativo/dativo singular) não concorda com o sujeito plural; traduzi «ensinando»; perguntado em G."
+  },
+  {
+   "bloco": "secao 9 trecho 13",
+   "latim": "Nos autem indicemus modo Judaeis ubi sit: Utinam velint audire et apprehendere.",
+   "traducao": "Nós, porém, indiquemos agora aos judeus onde ele está: Oxalá queiram ouvi-lo e prendê-lo.",
+   "nota": "«modo» → «agora»; «apprehendere» → «prendê-lo» (como no Evangelho)."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l391:1024:3263",
+   "bloco": "secao 1 trecho 9",
+   "parma": "quam",
+   "le": "quem",
+   "traducao": "aquele a quem amas está enfermo: acreditavam",
+   "nota": "«quam» → «quem»."
+  },
+  {
+   "chave": "l392:847:968",
+   "bloco": "secao 3 trecho 2",
+   "parma": "5",
+   "le": "1",
+   "traducao": "1Ts 5",
+   "nota": "«5» → «1»."
+  },
+  {
+   "chave": "l392:648:2394",
+   "bloco": "secao 3 trecho 6",
+   "parma": "cis",
+   "le": "eis",
+   "traducao": "Então, pois, Jesus lhes disse claramente: Lázaro morreu.",
+   "nota": "«cis» → «eis»."
+  },
+  {
+   "chave": "l392:1750:3535",
+   "bloco": "secao 4 trecho 8",
+   "parma": "Jesus",
+   "le": "Jesu",
+   "traducao": "a vinda de Jesus",
+   "nota": "«Jesus» → «Jesu»."
+  },
+  {
+   "chave": "l393:1890:1176",
+   "bloco": "secao 5 trecho 6",
+   "parma": "eam.",
+   "le": "eum",
+   "traducao": "foi a ele.",
+   "nota": "«eam.» → «eum»."
+  },
+  {
+   "chave": "l393:1629:1902",
+   "bloco": "secao 5 evangelho",
+   "parma": "seculi",
+   "le": "secuti",
+   "traducao": "seguiram-na, dizendo que vai ao monumento",
+   "nota": "«seculi» → «secuti»."
+  },
+  {
+   "chave": "l394:826:252",
+   "bloco": "secao 6 trecho 1",
+   "parma": "venerat",
+   "le": "venerant",
+   "traducao": "tinham vindo com ela chorando, fremiu",
+   "nota": "«venerat» → «venerant»."
+  },
+  {
+   "chave": "l394:1127:596",
+   "bloco": "secao 6 trecho 2",
+   "parma": "porsonae",
+   "le": "personae",
+   "traducao": "na unidade da pessoa",
+   "nota": "«porsonae» → «personae»."
+  },
+  {
+   "chave": "l394:2617:816",
+   "bloco": "secao 6 trecho 15",
+   "parma": "super",
+   "le": "rupes",
+   "traducao": "É, porém, a caverna uma rocha escavada.",
+   "nota": "«super» → «rupes»."
+  },
+  {
+   "chave": "l394:2648:1666",
+   "bloco": "secao 6 trecho 18",
+   "parma": "opus",
+   "le": "onus",
+   "traducao": "queriam impor a obra da circuncisão",
+   "nota": "«opus» → «onus»."
+  },
+  {
+   "chave": "l395:607:2765",
+   "bloco": "secao 7 trecho 5",
+   "parma": "imbecillem.",
+   "le": "imbecillem,",
+   "traducao": "Enviaste-me fraco, reconhecendo a servidão",
+   "nota": "«imbecillem.» → «imbecillem,»."
+  },
+  {
+   "chave": "l396:265:3832",
+   "bloco": "secao 8 trecho 1",
+   "parma": "cum",
+   "le": "eum",
+   "traducao": "aquele que realizava tais milagres",
+   "nota": "«cum» → «eum»."
+  },
+  {
+   "chave": "l396:2426:933",
+   "bloco": "secao 8 trecho 4",
+   "parma": "cum",
+   "le": "eum",
+   "traducao": "julgavam poder rivalizar contra ele",
+   "nota": "«cum» → «eum»."
+  },
+  {
+   "chave": "l398:2630:985",
+   "bloco": "secao 9 trecho 8",
+   "parma": "54).",
+   "le": "64",
+   "traducao": "Crisóstomo | hom. 64",
+   "nota": "«54» → «64» (tabela D5, acrescentada pelo revisor no ciclo 5, vista na imagem de Parma ampliada): a homilia das indicações vizinhas."
+  }
+ ],
+ "avisos_examinados": {
+  "secao 1 trecho 10: latim": {
+   "aviso": "palavras latinas na tradução: ut",
+   "exame": "«ut» é palavra latina citada como palavra («Hoc autem ut non est causale»), sem aspas no latim; deixada em latim, como «o ut» em jo12; perguntado em G."
+  },
+  "secao 3 trecho 2: algarismos": {
+   "aviso": "algarismos ['5', '5'] no latim, ['1', '5'] na tradução",
+   "exame": "«5 Thess. 5» → «1Ts 5»: o «5» inicial é erro de impressão por «1» (tabela D5, l392:847:968; assim Vivès); o segundo 5 está no latim."
+  },
+  "secao 7 trecho 16: razao": {
+   "aviso": "palavras 22 no latim, 38 na tradução (razão 1.73)",
+   "exame": "A tradução é mais longa (38 palavras para 22 do latim) porque «aggere premitur», «pressus gravatur» e «respectus sui lumine» pedem preposições e artigos em português; nada foi acrescentado."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "secao 1 evangelho",
+   "palavras": [
+    74,
+    93
+   ],
+   "razao": 1.26,
+   "frases": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "secao 1 trecho 1",
+   "palavras": [
+    58,
+    81
+   ],
+   "razao": 1.4,
+   "frases": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "secao 1 trecho 2",
+   "palavras": [
+    54,
+    74
+   ],
+   "razao": 1.37,
+   "frases": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "secao 1 trecho 3",
+   "palavras": [
+    34,
+    47
+   ],
+   "razao": 1.38,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 1 trecho 4",
+   "palavras": [
+    25,
+    27
+   ],
+   "razao": 1.08,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "palavras": [
+    41,
+    52
+   ],
+   "razao": 1.27,
+   "frases": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "palavras": [
+    44,
+    66
+   ],
+   "razao": 1.5,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "palavras": [
+    20,
+    24
+   ],
+   "razao": 1.2,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "palavras": [
+    43,
+    55
+   ],
+   "razao": 1.28,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "palavras": [
+    112,
+    144
+   ],
+   "razao": 1.29,
+   "frases": [
+    6,
+    6
+   ]
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "palavras": [
+    19,
+    25
+   ],
+   "razao": 1.32,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 1 ligacao 1",
+   "palavras": [
+    11,
+    12
+   ],
+   "razao": 1.09,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 1 trecho 11",
+   "palavras": [
+    19,
+    24
+   ],
+   "razao": 1.26,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 1 trecho 12",
+   "palavras": [
+    19,
+    22
+   ],
+   "razao": 1.16,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "palavras": [
+    67,
+    74
+   ],
+   "razao": 1.1,
+   "frases": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "secao 2 trecho 1",
+   "palavras": [
+    27,
+    36
+   ],
+   "razao": 1.33,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 2 trecho 2",
+   "palavras": [
+    24,
+    29
+   ],
+   "razao": 1.21,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 2 ligacao 1",
+   "palavras": [
+    11,
+    12
+   ],
+   "razao": 1.09,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "palavras": [
+    23,
+    33
+   ],
+   "razao": 1.43,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "palavras": [
+    50,
+    62
+   ],
+   "razao": 1.24,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "palavras": [
+    94,
+    110
+   ],
+   "razao": 1.17,
+   "frases": [
+    6,
+    6
+   ]
+  },
+  {
+   "bloco": "secao 2 trecho 6",
+   "palavras": [
+    45,
+    54
+   ],
+   "razao": 1.2,
+   "frases": [
+    5,
+    4
+   ]
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "palavras": [
+    43,
+    59
+   ],
+   "razao": 1.37,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "palavras": [
+    79,
+    82
+   ],
+   "razao": 1.04,
+   "frases": [
+    6,
+    6
+   ]
+  },
+  {
+   "bloco": "secao 3 trecho 1",
+   "palavras": [
+    61,
+    71
+   ],
+   "razao": 1.16,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 3 trecho 2",
+   "palavras": [
+    84,
+    111
+   ],
+   "razao": 1.32,
+   "frases": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "secao 3 trecho 3",
+   "palavras": [
+    40,
+    48
+   ],
+   "razao": 1.2,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "palavras": [
+    22,
+    27
+   ],
+   "razao": 1.23,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "palavras": [
+    41,
+    46
+   ],
+   "razao": 1.12,
+   "frases": [
+    1,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "palavras": [
+    19,
+    21
+   ],
+   "razao": 1.11,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 3 trecho 7",
+   "palavras": [
+    30,
+    33
+   ],
+   "razao": 1.1,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 3 ligacao 1",
+   "palavras": [
+    11,
+    13
+   ],
+   "razao": 1.18,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 3 trecho 8",
+   "palavras": [
+    74,
+    100
+   ],
+   "razao": 1.35,
+   "frases": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "palavras": [
+    51,
+    66
+   ],
+   "razao": 1.29,
+   "frases": [
+    3,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "palavras": [
+    53,
+    69
+   ],
+   "razao": 1.3,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 3 trecho 11",
+   "palavras": [
+    45,
+    56
+   ],
+   "razao": 1.24,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "palavras": [
+    139,
+    149
+   ],
+   "razao": 1.07,
+   "frases": [
+    12,
+    12
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 1",
+   "palavras": [
+    26,
+    33
+   ],
+   "razao": 1.27,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "palavras": [
+    22,
+    27
+   ],
+   "razao": 1.23,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "palavras": [
+    68,
+    98
+   ],
+   "razao": 1.44,
+   "frases": [
+    7,
+    7
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 4",
+   "palavras": [
+    13,
+    23
+   ],
+   "razao": 1.77,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 4 ligacao 1",
+   "palavras": [
+    9,
+    10
+   ],
+   "razao": 1.11,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 5",
+   "palavras": [
+    88,
+    104
+   ],
+   "razao": 1.18,
+   "frases": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "palavras": [
+    27,
+    41
+   ],
+   "razao": 1.52,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 7",
+   "palavras": [
+    30,
+    37
+   ],
+   "razao": 1.23,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "palavras": [
+    29,
+    42
+   ],
+   "razao": 1.45,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 4 ligacao 2",
+   "palavras": [
+    15,
+    16
+   ],
+   "razao": 1.07,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "palavras": [
+    25,
+    30
+   ],
+   "razao": 1.2,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 10",
+   "palavras": [
+    12,
+    16
+   ],
+   "razao": 1.33,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 11",
+   "palavras": [
+    33,
+    40
+   ],
+   "razao": 1.21,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 12",
+   "palavras": [
+    36,
+    41
+   ],
+   "razao": 1.14,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 13",
+   "palavras": [
+    41,
+    50
+   ],
+   "razao": 1.22,
+   "frases": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 14",
+   "palavras": [
+    33,
+    34
+   ],
+   "razao": 1.03,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 15",
+   "palavras": [
+    52,
+    69
+   ],
+   "razao": 1.33,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 16",
+   "palavras": [
+    18,
+    24
+   ],
+   "razao": 1.33,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 17",
+   "palavras": [
+    54,
+    68
+   ],
+   "razao": 1.26,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 18",
+   "palavras": [
+    26,
+    33
+   ],
+   "razao": 1.27,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 4 ligacao 3",
+   "palavras": [
+    23,
+    28
+   ],
+   "razao": 1.22,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 19",
+   "palavras": [
+    41,
+    56
+   ],
+   "razao": 1.37,
+   "frases": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 20",
+   "palavras": [
+    24,
+    30
+   ],
+   "razao": 1.25,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 4 trecho 21",
+   "palavras": [
+    24,
+    29
+   ],
+   "razao": 1.21,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "palavras": [
+    96,
+    102
+   ],
+   "razao": 1.06,
+   "frases": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "secao 5 trecho 1",
+   "palavras": [
+    39,
+    49
+   ],
+   "razao": 1.26,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 5 trecho 2",
+   "palavras": [
+    17,
+    22
+   ],
+   "razao": 1.29,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "palavras": [
+    17,
+    24
+   ],
+   "razao": 1.41,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 5 trecho 4",
+   "palavras": [
+    24,
+    32
+   ],
+   "razao": 1.33,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 5 trecho 5",
+   "palavras": [
+    19,
+    25
+   ],
+   "razao": 1.32,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "palavras": [
+    36,
+    46
+   ],
+   "razao": 1.28,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "palavras": [
+    14,
+    18
+   ],
+   "razao": 1.29,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 5 ligacao 1",
+   "palavras": [
+    17,
+    20
+   ],
+   "razao": 1.18,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "palavras": [
+    67,
+    76
+   ],
+   "razao": 1.13,
+   "frases": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "secao 5 trecho 9",
+   "palavras": [
+    28,
+    35
+   ],
+   "razao": 1.25,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 5 ligacao 2",
+   "palavras": [
+    14,
+    13
+   ],
+   "razao": 0.93,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 5 trecho 10",
+   "palavras": [
+    37,
+    50
+   ],
+   "razao": 1.35,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 5 trecho 11",
+   "palavras": [
+    16,
+    16
+   ],
+   "razao": 1.0,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 5 trecho 12",
+   "palavras": [
+    21,
+    25
+   ],
+   "razao": 1.19,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 5 trecho 13",
+   "palavras": [
+    30,
+    40
+   ],
+   "razao": 1.33,
+   "frases": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "secao 5 trecho 14",
+   "palavras": [
+    23,
+    30
+   ],
+   "razao": 1.3,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 evangelho",
+   "palavras": [
+    108,
+    123
+   ],
+   "razao": 1.14,
+   "frases": [
+    11,
+    11
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 1",
+   "palavras": [
+    67,
+    89
+   ],
+   "razao": 1.33,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 2",
+   "palavras": [
+    52,
+    70
+   ],
+   "razao": 1.35,
+   "frases": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 3",
+   "palavras": [
+    58,
+    77
+   ],
+   "razao": 1.33,
+   "frases": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "secao 6 ligacao 1",
+   "palavras": [
+    6,
+    6
+   ],
+   "razao": 1.0,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 4",
+   "palavras": [
+    11,
+    17
+   ],
+   "razao": 1.55,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 5",
+   "palavras": [
+    20,
+    22
+   ],
+   "razao": 1.1,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 6",
+   "palavras": [
+    52,
+    72
+   ],
+   "razao": 1.38,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 6 ligacao 2",
+   "palavras": [
+    7,
+    6
+   ],
+   "razao": 0.86,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "palavras": [
+    22,
+    27
+   ],
+   "razao": 1.23,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 8",
+   "palavras": [
+    21,
+    27
+   ],
+   "razao": 1.29,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 ligacao 3",
+   "palavras": [
+    5,
+    4
+   ],
+   "razao": 0.8,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 9",
+   "palavras": [
+    14,
+    19
+   ],
+   "razao": 1.36,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 10",
+   "palavras": [
+    9,
+    12
+   ],
+   "razao": 1.33,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 11",
+   "palavras": [
+    24,
+    32
+   ],
+   "razao": 1.33,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 12",
+   "palavras": [
+    39,
+    46
+   ],
+   "razao": 1.18,
+   "frases": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 13",
+   "palavras": [
+    91,
+    112
+   ],
+   "razao": 1.23,
+   "frases": [
+    6,
+    6
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 14",
+   "palavras": [
+    51,
+    71
+   ],
+   "razao": 1.39,
+   "frases": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 15",
+   "palavras": [
+    18,
+    25
+   ],
+   "razao": 1.39,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 6 ligacao 4",
+   "palavras": [
+    5,
+    6
+   ],
+   "razao": 1.2,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 16",
+   "palavras": [
+    48,
+    63
+   ],
+   "razao": 1.31,
+   "frases": [
+    5,
+    4
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 17",
+   "palavras": [
+    10,
+    14
+   ],
+   "razao": 1.4,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 18",
+   "palavras": [
+    27,
+    38
+   ],
+   "razao": 1.41,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 19",
+   "palavras": [
+    36,
+    44
+   ],
+   "razao": 1.22,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 20",
+   "palavras": [
+    15,
+    22
+   ],
+   "razao": 1.47,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 21",
+   "palavras": [
+    9,
+    12
+   ],
+   "razao": 1.33,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 22",
+   "palavras": [
+    30,
+    43
+   ],
+   "razao": 1.43,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 23",
+   "palavras": [
+    28,
+    36
+   ],
+   "razao": 1.29,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 24",
+   "palavras": [
+    58,
+    80
+   ],
+   "razao": 1.38,
+   "frases": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 25",
+   "palavras": [
+    12,
+    17
+   ],
+   "razao": 1.42,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 ligacao 5",
+   "palavras": [
+    4,
+    5
+   ],
+   "razao": 1.25,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 6 trecho 26",
+   "palavras": [
+    43,
+    61
+   ],
+   "razao": 1.42,
+   "frases": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "secao 7 evangelho",
+   "palavras": [
+    97,
+    111
+   ],
+   "razao": 1.14,
+   "frases": [
+    7,
+    7
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 1",
+   "palavras": [
+    31,
+    39
+   ],
+   "razao": 1.26,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "palavras": [
+    99,
+    133
+   ],
+   "razao": 1.34,
+   "frases": [
+    6,
+    6
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 3",
+   "palavras": [
+    95,
+    125
+   ],
+   "razao": 1.32,
+   "frases": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 4",
+   "palavras": [
+    46,
+    67
+   ],
+   "razao": 1.46,
+   "frases": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 5",
+   "palavras": [
+    53,
+    62
+   ],
+   "razao": 1.17,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 6",
+   "palavras": [
+    42,
+    60
+   ],
+   "razao": 1.43,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 7",
+   "palavras": [
+    56,
+    71
+   ],
+   "razao": 1.27,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 8",
+   "palavras": [
+    88,
+    129
+   ],
+   "razao": 1.47,
+   "frases": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 9",
+   "palavras": [
+    54,
+    75
+   ],
+   "razao": 1.39,
+   "frases": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 10",
+   "palavras": [
+    56,
+    66
+   ],
+   "razao": 1.18,
+   "frases": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 11",
+   "palavras": [
+    134,
+    161
+   ],
+   "razao": 1.2,
+   "frases": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 12",
+   "palavras": [
+    26,
+    37
+   ],
+   "razao": 1.42,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 13",
+   "palavras": [
+    28,
+    38
+   ],
+   "razao": 1.36,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 14",
+   "palavras": [
+    35,
+    47
+   ],
+   "razao": 1.34,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 15",
+   "palavras": [
+    21,
+    30
+   ],
+   "razao": 1.43,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 16",
+   "palavras": [
+    22,
+    38
+   ],
+   "razao": 1.73,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 17",
+   "palavras": [
+    9,
+    13
+   ],
+   "razao": 1.44,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 18",
+   "palavras": [
+    33,
+    40
+   ],
+   "razao": 1.21,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 19",
+   "palavras": [
+    18,
+    29
+   ],
+   "razao": 1.61,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 20",
+   "palavras": [
+    74,
+    106
+   ],
+   "razao": 1.43,
+   "frases": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 21",
+   "palavras": [
+    33,
+    50
+   ],
+   "razao": 1.52,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 22",
+   "palavras": [
+    80,
+    102
+   ],
+   "razao": 1.27,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 23",
+   "palavras": [
+    66,
+    85
+   ],
+   "razao": 1.29,
+   "frases": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 24",
+   "palavras": [
+    16,
+    21
+   ],
+   "razao": 1.31,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 7 trecho 25",
+   "palavras": [
+    19,
+    24
+   ],
+   "razao": 1.26,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 8 evangelho",
+   "palavras": [
+    107,
+    115
+   ],
+   "razao": 1.07,
+   "frases": [
+    6,
+    6
+   ]
+  },
+  {
+   "bloco": "secao 8 trecho 1",
+   "palavras": [
+    29,
+    33
+   ],
+   "razao": 1.14,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 8 trecho 2",
+   "palavras": [
+    32,
+    42
+   ],
+   "razao": 1.31,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 8 trecho 3",
+   "palavras": [
+    10,
+    13
+   ],
+   "razao": 1.3,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 8 trecho 4",
+   "palavras": [
+    112,
+    133
+   ],
+   "razao": 1.19,
+   "frases": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "secao 8 trecho 5",
+   "palavras": [
+    58,
+    82
+   ],
+   "razao": 1.41,
+   "frases": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "secao 8 trecho 6",
+   "palavras": [
+    56,
+    74
+   ],
+   "razao": 1.32,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 8 trecho 7",
+   "palavras": [
+    45,
+    60
+   ],
+   "razao": 1.33,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 8 trecho 8",
+   "palavras": [
+    31,
+    34
+   ],
+   "razao": 1.1,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 8 trecho 9",
+   "palavras": [
+    51,
+    63
+   ],
+   "razao": 1.24,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 8 trecho 10",
+   "palavras": [
+    13,
+    16
+   ],
+   "razao": 1.23,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 8 trecho 11",
+   "palavras": [
+    65,
+    84
+   ],
+   "razao": 1.29,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 8 trecho 12",
+   "palavras": [
+    39,
+    50
+   ],
+   "razao": 1.28,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 8 trecho 13",
+   "palavras": [
+    310,
+    390
+   ],
+   "razao": 1.26,
+   "frases": [
+    11,
+    11
+   ]
+  },
+  {
+   "bloco": "secao 8 trecho 14",
+   "palavras": [
+    21,
+    32
+   ],
+   "razao": 1.52,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 8 trecho 15",
+   "palavras": [
+    44,
+    60
+   ],
+   "razao": 1.36,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 8 trecho 16",
+   "palavras": [
+    76,
+    89
+   ],
+   "razao": 1.17,
+   "frases": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "secao 8 trecho 17",
+   "palavras": [
+    40,
+    49
+   ],
+   "razao": 1.23,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 8 trecho 18",
+   "palavras": [
+    82,
+    97
+   ],
+   "razao": 1.18,
+   "frases": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "secao 8 trecho 19",
+   "palavras": [
+    10,
+    11
+   ],
+   "razao": 1.1,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 9 evangelho",
+   "palavras": [
+    77,
+    91
+   ],
+   "razao": 1.18,
+   "frases": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "secao 9 trecho 1",
+   "palavras": [
+    54,
+    65
+   ],
+   "razao": 1.2,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 9 trecho 2",
+   "palavras": [
+    44,
+    56
+   ],
+   "razao": 1.27,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 9 trecho 3",
+   "palavras": [
+    90,
+    123
+   ],
+   "razao": 1.37,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 9 trecho 4",
+   "palavras": [
+    39,
+    46
+   ],
+   "razao": 1.18,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 9 trecho 5",
+   "palavras": [
+    100,
+    133
+   ],
+   "razao": 1.33,
+   "frases": [
+    4,
+    5
+   ]
+  },
+  {
+   "bloco": "secao 9 trecho 6",
+   "palavras": [
+    97,
+    146
+   ],
+   "razao": 1.51,
+   "frases": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "secao 9 trecho 7",
+   "palavras": [
+    58,
+    78
+   ],
+   "razao": 1.34,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 9 trecho 8",
+   "palavras": [
+    8,
+    12
+   ],
+   "razao": 1.5,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 9 trecho 9",
+   "palavras": [
+    15,
+    17
+   ],
+   "razao": 1.13,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 9 trecho 10",
+   "palavras": [
+    30,
+    32
+   ],
+   "razao": 1.07,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 9 trecho 11",
+   "palavras": [
+    36,
+    49
+   ],
+   "razao": 1.36,
+   "frases": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "secao 9 trecho 12",
+   "palavras": [
+    31,
+    40
+   ],
+   "razao": 1.29,
+   "frases": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "secao 9 trecho 13",
+   "palavras": [
+    12,
+    14
+   ],
+   "razao": 1.17,
+   "frases": [
+    1,
+    1
+   ]
+  }
+ ]
+}

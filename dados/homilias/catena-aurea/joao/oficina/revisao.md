@@ -145,17 +145,30 @@ Da revisão de jo07 e jo12 (29/12/2026; revisão completa abaixo):
 - «supra N» e «infra N» são «acima em N» e «abaixo em N», a forma dos capítulos fechados, nunca «acima, N» nem «adiante, N» (sete correções neste ciclo).
 - Os sinais estranhos foram bem perguntados: das 24 leituras do latim corrigidas pela imagem neste ciclo, 22 estavam nas perguntas G (faltaram «revelavit sequitur» e «ausus, est»). Continue assim, com a chave quando a souber.
 
+## Lições do ciclo 5 de João (valem desde o ciclo 6)
+
+Da revisão de jo08, jo11, jo13 e jo18 (30/12/2026; revisão completa abaixo):
+
+- O sinal que Parma põe antes de um lema ou de uma citação («Sequitur,», «dicitur;», «sequitur.», «Ait Jesus, Tollite») passa a dois-pontos na tradução: «Segue-se: E feita a ceia», «Disse Jesus: Tirai a pedra» (estende a lição 7 do ciclo 2). O ponto antes de minúscula continua a passar a vírgula.
+- Primeiro o glossário de `TRADUCAO.md`, depois as lições antigas: o glossário já manda não traduzir «quia» que abre fala (R-jo08-69, R-jo18-10 e 34), e a palavra citada leva o artigo (`TRADUCAO.md`; R-jo08-18, 24, 35, 84 e 89).
+- Os precedentes se buscam também pelo latim, não só pelo português: «regulus» é «oficial régio» desde jo04 (R-jo11-01), «nudum hominem» é «homem nu» desde jo01 (R-jo08-11).
+- Ortografia de hoje: sem trema («redarguir», «frequentemente»); «torrente» é feminino («a torrente Cedron», cinco correções em jo18).
+- Um erro de impressão que é só de pontuação (um ponto antes de minúscula, uma aspa trocada, um sinal que falta) não entra na tabela D5: a tradução o resolve e a pergunta G o diz. Entra na tabela só quando o sinal muda a construção («indutus.», que separa o sujeito do verbo).
+- As aspas e o grego da tradução espelham Parma: em cada bloco, tantas aspas “ ” quantas « » no latim, e o grego igual. Quando o latim tem uma aspa solta, pergunta-se em G; o revisor a vê na imagem e a tira do latim (D6) ou a mantém, e a tradução a segue.
+- Um nome de autor em versalete pode estar no meio de um bloco («AUGUSTINUS (tract. 112).» dentro do trecho de Crisóstomo, jo18): é outro trecho. Pergunta-se em G; o revisor divide o bloco (S56), e a tradução se divide no mesmo lugar.
+- Os números das indicações foram bem perguntados neste ciclo: dos doze números errados de Parma (salmos, Deuteronômio, Jeremias, Isaías, homilias e tratados), nove estavam nas perguntas G; faltaram «homil. 54» (jo11), «tract. 42» (jo13) e «Psalm. 39» (jo18). Continue a conferir cada número com o texto citado e com as indicações vizinhas.
+
 ## Próxima tarefa
 
-**Ciclo 5 (jo08, jo11, jo13, jo18): autorizado pelo responsável em 30/12/2026.**
-O ciclo 4 (jo07, jo12) foi entregue em 29/12/2026, revisto e fechado pelo
-revisor no mesmo dia (revisão abaixo) e aprovado pelo responsável em
-30/12/2026: os dois capítulos estão em `portugues/`. O plano foi refeito em
-ciclos maiores (acima). O tradutor:
+**Ciclo 6 (jo19, jo20, jo21, jo06): aguarda a autorização do responsável.**
+O ciclo 5 (jo08, jo11, jo13, jo18) foi entregue em 30/12/2026 e revisto e
+fechado pelo revisor no mesmo dia (revisão abaixo): os quatro capítulos estão em
+`portugues/`. Quando o responsável aprovar o ciclo 5 e autorizar o ciclo 6, o
+tradutor:
 
-1. lê as lições acima, as de Marcos, as do piloto e as dos ciclos 1 a 4, e a
-   revisão do ciclo 4 (abaixo), com as respostas às suas perguntas;
-2. traduz os capítulos na ordem do plano, jo08, jo11, jo13 e jo18, um por vez e
+1. lê as lições acima, as de Marcos, as do piloto e as dos ciclos 1 a 5, e a
+   revisão do ciclo 5 (abaixo), com as respostas às suas perguntas;
+2. traduz os capítulos na ordem do plano, jo19, jo20, jo21 e jo06, um por vez e
    completo, cada um do zero: rascunho em `oficina/rascunhos/joNN.txt`,
    especificação em `oficina/especificacoes/joNN.json` e seção `## joNN` no
    diário de trabalho, com as partes A a H (`INSTRUCOES-TRADUTOR.md`, seções
@@ -164,7 +177,7 @@ ciclos maiores (acima). O tradutor:
    de cada capítulo, o commit do capítulo;
 4. entrega o lote com `medir-rascunho`, `verificar-espec` e `verificar-diario`
    em 0 e os testes em `fail 0`, com o commit «Catena João 2-03 (oficina):
-   lote jo08, jo11, jo13 e jo18 entregue para revisão (ciclo 5)», e para.
+   lote jo19, jo20, jo21 e jo06 entregue para revisão (ciclo 6)», e para.
 
 ## Revisões
 
@@ -587,3 +600,263 @@ ciclos maiores (acima). O tradutor:
 - jo12-G-46: aceita: Parma imprime «nomine Lucem», sem sinal (vista na imagem).
 - jo12-G-47: aceita: Parma imprime «Filius. quia» (vista na imagem); a vírgula do português fica.
 - jo12-G-48: corrigida no latim: Parma imprime «datum. quia», sem «?» (vista na imagem; D6) (R-jo12-37).
+
+### Revisão do ciclo 5, jo08, jo11, jo13 e jo18 — 2026-12-30
+
+**Entrega.** O tradutor entregou o lote em 30/12/2026, com dezoito commits parciais (jo08: 3c22a90, 00fbdd9, 5d04d37, 4846f38, ce73625, 44ea4e9; jo11: 8e4491f, adae177, a19a937, d6c50dd; jo13: 30ee745, 1a78446, 785be71, 2da166b; jo18: d4b9071, 35ebbae), um commit por capítulo (99e97df, 76df132, a029ac0, 2c8a44c) e o commit de entrega (65ba0ff), e parou como mandam as instruções. Só arquivos da oficina mudaram (os quatro rascunhos, as quatro especificações e o diário de trabalho).
+
+**Verificações.** Na entrega: `medir-rascunho` com 243, 170, 139 e 141 blocos e 0 erros, com os avisos examinados na especificação; `verificar-espec` e `verificar-diario` em 0; testes: 925 aprovados, 0 reprovados. As especificações trazem 151, 145, 132 e 76 dúvidas e 22, 13, 12 e 7 erros de Parma; as perguntas G são 95, 51, 52 e 39.
+
+**Leitura.** Os quatro capítulos lidos ao lado do latim, bloco a bloco, e as leituras duvidosas conferidas na imagem de Parma (archive.org, p. 350 a 365, 378 a 386, 394 a 404 e 436 a 443), ampliada. A tradução é completa e fiel na maior parte; as correções são sobretudo de construção (o termo ligado ao verbo errado, o tempo do latim), de sinais antes do lema e da fala, de palavras citadas sem artigo e de precedentes não buscados pelo latim. Três erros de impressão (jo08 «indigus» e «Ecclesiae», jo13 «intermediti») foram achados na conferência com o Corpus Thomisticum, que só serve para conferir (D8; nada dele foi copiado); a forma de Parma fica no latim, e a tabela D5 dá a leitura.
+
+**Veredito: APROVADO PARA FECHAMENTO**, com 255 correções aplicadas pelo revisor (`aplicar-revisao`: `R-jo08-01` a `R-jo08-95`, sem a 74; `R-jo11-01` a `R-jo11-54`; `R-jo13-01` a `R-jo13-59`, sem a 23; `R-jo18-01` a `R-jo18-50`, sem a 19) e as notas das dúvidas que citavam o latim antigo completadas na especificação. Três correções anotadas caíram antes de aplicar: R-jo08-74 (passava «Palavras de Deus» a minúscula, contra as maiúsculas de Parma, jo08-G-71), R-jo13-23 (tirava a aspa de «iniquitatem; « sed», que Parma imprime, jo13-G-19) e R-jo18-19 (a divisão do bloco, feita à mão com a S56). Em jo11, a correção que tirava a aspa antes de «Gentes» também caiu, porque Parma a imprime (jo11-G-40). Os quatro capítulos fechados pelo revisor: `portugues/jo08.txt`, `portugues/jo11.txt`, `portugues/jo13.txt` e `portugues/jo18.txt`, com a conferência em `revisao-traducao/` e as entradas no diário oficial.
+
+**Correções do latim de trabalho (regra D6) e erros de Parma novos (D5).** 65 decisões de leitura em `revisao/decisoes.tsv`, cada uma vista na imagem ampliada e listada no diário oficial com a página: palavras que o OCR leu mal («Donune», «hespondit», «cadi», «/Estimo» por «Æstimo»), palavras que a colação perdeu («hinc recedit», «de quo»), sinais que Parma não imprime («Nisi?», «Si? filii?», «ubi?», «est!», «gloria?», «peccato?.»), sinais que o texto votado perdeu (dois-pontos, ponto e vírgula, ponto), aspas de abertura que o OCR perdeu («« Studete», «« Ego sum», «« Cum tradiderit», «« Retribuebant») e aspas que não estão na imagem, chamadas de nota tiradas do texto e um autor lido errado («Alcuinus» por «AUGUSTINUS»). Três dessas chaves já tinham decisão de leitura (l366:315:2064, l396:1962:581 e l449:2467:1624), e a nota antiga ficou na nova. Dezoito erros de impressão novos entraram na tabela D5 (`revisao/erros-de-parma.tsv`, 245 linhas): números de salmos, de livros e de indicações (Sl 144, 26 e 39, Dt 10, Jr 33 e Is 43; hom. 43, 4, 54 e 22; tract. 53 e 42), «perhibet» por «perhibes», «indigus» por «dignus», «Ecclesiae» por «Ecclesia», «intermediti» por «intermedii», «indutus.» com ponto e «cod.» por «eod.»; nove dessas chaves já tinham decisão de leitura, e a nota da tabela entrou antes da antiga. A divisão S56 (`revisao/segmentacao.json`) separa, em jo18, seção 2, o trecho de Agostinho («tract. 112») que estava dentro do de Crisóstomo (p. 437). O latim foi gerado de novo (`colacao_joao.py gerar`: 10.841 decisões, 0 dúvidas pendentes).
+
+**Critério novo deste ciclo: erro só de pontuação não é D5.** Um sinal errado de Parma que não muda a construção (o ponto antes de minúscula, uma aspa trocada, um sinal que falta) não entra na tabela: fica no latim como Parma o imprime, a tradução o resolve e o veredito da pergunta G o diz. Assim ficaram «patietur.?», «mandatum.», «ipsis Ut», «regnaturus Quid», «praetorium Erat», «enim. Levabit», «impleo » Sed», «satanas» sem ponto e, em jo13, «iniquitatem; « sed», com a aspa de abertura no lugar da de fecho (jo13-G-19): aqui a tradução segue as aspas de Parma uma a uma. Entra na tabela quando o sinal muda a construção: «indutus.», que separa o sujeito do verbo.
+
+**O que se conferiu e fica.** Os sinais e formas de Parma que a tradução segue sem mudar o latim estão listados no diário oficial, em cada capítulo, sob «O que fica como Parma imprime». Uma limitação: em jo08, seção 3, trecho 8, «(supra 5)» acompanha uma frase de Jo 12,47; o número não é erro claro de impressão e fica como a edição o dá (jo08-G-17).
+
+**Para o fecho da Etapa 2.** Três pontos tocam capítulos já aprovados e ficam para o fecho: jo01 traduz «Quia» que abre fala por «Que» (R-jo01-52, 53, 56 e 58), e o glossário manda não traduzir, como o «Quoniam» de jo03; o sepulcro de Lázaro é «monumento» em jo11 e jo12, e jo05 traz «sepulcros» para o mesmo latim; jo03 (latim, linha 306) traz «Estimo», que em jo08 Parma imprime «Æstimo» (o OCR leu «/Estimo»): a ver na imagem no fecho.
+
+**Tabelas de João.** As formas de indicação deste ciclo foram postas na tabela de `TRADUCAO.md` («tom. eod.», «in homil. (N in Evang.)», «in sermone de Petro et Elia», «Thren. N»), e os nomes, no glossário (Josefo, Balaão, pretório, Cedron).
+
+**Perguntas do tradutor (G).**
+
+- jo08-G-01: aceita.
+- jo08-G-02: aceita.
+- jo08-G-03: erro de impressão (D5), vista na imagem: Parma imprime «Psal. 144»; a leitura é «44» (Sl 44,5) (R-jo08-07).
+- jo08-G-04: corrigida no latim: Parma imprime «( tract. 33 )», com um só ponto (vista na imagem; D6); a tradução já lia «tratado 33».
+- jo08-G-05: erro de impressão (D5), vista na imagem: Parma imprime «Psal. 26»; a leitura é «24» (Sl 24,8) (R-jo08-08).
+- jo08-G-06: aceita.
+- jo08-G-07: aceita.
+- jo08-G-08: aceita.
+- jo08-G-09: aceita.
+- jo08-G-10: corrigida no latim: Parma imprime «facta sunt: supra 1:», sem «!» (vista na imagem; D6) (R-jo08-10).
+- jo08-G-11: aceita.
+- jo08-G-12: aceita.
+- jo08-G-13: aceita.
+- jo08-G-14: aceita.
+- jo08-G-15: erro de impressão (D5), vista na imagem: Parma imprime «perhibet» no Evangelho da seção; a leitura é «perhibes», como cita Crisóstomo no comentário; a tradução já seguia a segunda pessoa.
+- jo08-G-16: corrigida no latim: Parma imprime «( hom. ead. )» (vista na imagem; D6; o OCR leu «cadi»); a tradução «mesma hom.» fica.
+- jo08-G-17: fica: Parma imprime «(supra 5)» (vista na imagem); a frase citada é de Jo 12,47, mas o número não é erro claro de impressão; fica como a edição o dá, e a tradução «acima em 5» fica.
+- jo08-G-18: erro de impressão (D5), vista na imagem: Parma imprime «Deut. 10»; a leitura é «19» (Dt 19,15) (R-jo08-15). Os dois-pontos de «verbum: » fieri», que o texto votado perdera, foram repostos (D6).
+- jo08-G-19: corrigida: precedente de jo01, «homem nu» para «nudum hominem» (R-jo08-11).
+- jo08-G-20: aceita.
+- jo08-G-21: corrigida: a palavra citada leva o artigo (regra de TRADUCAO.md); «quod» relativo (R-jo08-18).
+- jo08-G-22: corrigida: a alternativa: «ex similitudine talem dedisti responsionem» (R-jo08-17).
+- jo08-G-23: aceita.
+- jo08-G-24: corrigida no latim: Parma imprime a aspa de abertura («in Psalmo 45: « Studete», vista na imagem; D6), e a tradução a abre (R-jo08-21).
+- jo08-G-25: corrigida no latim: Parma imprime «qui adhaeret Domino», sem ponto (vista na imagem; D6); a tradução já não o passava.
+- jo08-G-26: aceita: Parma imprime «Post hoc est quidem» (vista na imagem); a leitura «Depois disto é possível, com efeito» fica.
+- jo08-G-27: aceita.
+- jo08-G-28: aceita.
+- jo08-G-29: corrigida (R-jo08-22).
+- jo08-G-30: corrigida: as palavras citadas levam o artigo (R-jo08-24).
+- jo08-G-31: aceita: Parma imprime «aut ex apocryphis» (vista na imagem), sem segundo membro; a tradução fica. «Estimo», no mesmo trecho, é «Æstimo» em Parma (D6).
+- jo08-G-32: corrigida: «corpos do céu» se leria «astros» (R-jo08-28).
+- jo08-G-33: corrigida: «não ter pecado» se leria «estar sem pecado»; os infinitivos substantivados levam o artigo (R-jo08-29).
+- jo08-G-34: corrigida no latim: Parma imprime «peccata habens, hinc recedit.» (vista na imagem; D6): o OCR juntara as palavras e a colação perdera o verbo (R-jo08-30).
+- jo08-G-35: corrigida no latim: Parma imprime «Nisi credideritis», sem «?» (vista na imagem; D6) (R-jo08-31).
+- jo08-G-36: aceita.
+- jo08-G-37: aceita.
+- jo08-G-38: aceita.
+- jo08-G-39: corrigida no latim: como G-35 (vista na imagem; D6) (R-jo08-38).
+- jo08-G-40: corrigida no latim: Parma imprime «si quia legatur (2):», com a chamada da nota 2 e sem ponto (vista na imagem; D6); a palavra citada leva o artigo (R-jo08-35).
+- jo08-G-41: aceita.
+- jo08-G-42: corrigida no latim: Parma imprime «quia quae placita sunt», sem ponto (vista na imagem; D6); a tradução já não o passava.
+- jo08-G-43: corrigida no latim: Parma imprime «Verax est qui misit me», sem aspa (o OCR leu «Vera»»), e «Exod. 3: « Ego sum qui sum; »», com a aspa de abertura (vista na imagem; D6) (R-jo08-39 e R-jo08-45).
+- jo08-G-44: erro de impressão (D5), vista na imagem: Parma imprime «Hier. 33»; a leitura é «23» (Jr 23,24). Depois de «impleo » Parma não imprime ponto; a tradução o põe (R-jo08-44).
+- jo08-G-45: corrigida (R-jo08-42).
+- jo08-G-46: corrigida no latim: Parma imprime «AUGUSTINUS de Verb. Dom. ( serm. 48 )», como no trecho 5 (vista na imagem; D6; o texto votado lia «Alcuinus») (R-jo08-47).
+- jo08-G-47: erro de impressão (D5), vista na imagem: «hom. 43»; a leitura é «53», a das indicações vizinhas (R-jo08-50).
+- jo08-G-48: aceita.
+- jo08-G-49: aceita.
+- jo08-G-50: aceita.
+- jo08-G-51: corrigida: a alternativa: «capere» no sentido de apanhar, como o peixe (R-jo08-51).
+- jo08-G-52: aceita.
+- jo08-G-53: corrigida no latim: Parma imprime «Si filii Abrahae», sem sinais (vista na imagem; D6) (R-jo08-60).
+- jo08-G-54: aceita.
+- jo08-G-55: aceita.
+- jo08-G-56: aceita: «tom. eod.» → «mesmo tomo», como «tract. eod.»; entra na tabela.
+- jo08-G-57: corrigida: «vidente» se lê profeta (R-jo08-53 e R-jo08-54).
+- jo08-G-58: aceita.
+- jo08-G-59: aceita.
+- jo08-G-60: aceita.
+- jo08-G-61: aceita.
+- jo08-G-62: aceita: «ego» por «ergo» já está na tabela D5 (l372:2060:1498), e a tradução lê «ergo».
+- jo08-G-63: aceita.
+- jo08-G-64: aceita.
+- jo08-G-65: aceita.
+- jo08-G-66: aceita.
+- jo08-G-67: corrigida: «quia» que abre a fala não se traduz (glossário) (R-jo08-69).
+- jo08-G-68: corrigida (R-jo08-71).
+- jo08-G-69: aceita.
+- jo08-G-70: corrigida no latim: Parma imprime «de peccato ?», sem ponto (vista na imagem; D6) (R-jo08-72).
+- jo08-G-71: aceita: Parma imprime «Verba Dei» com maiúscula, e a tradução segue as maiúsculas de Parma (critérios de João); «Palavras» fica. Uma correção para minúscula anotada na revisão (R-jo08-74) caiu antes de fechar, por isso.
+- jo08-G-72: aceita: «in homil. (18 in Evang.)» → «hom. 18 sobre os Evangelhos», a forma da tabela; «in hom. (ut supra)» → «hom., como acima»; entra na tabela.
+- jo08-G-73: aceita: o ponto depois de «Dei» fica no latim; a tradução fica.
+- jo08-G-74: aceita: as duas formas ficam como a edição as dá (regra das referências); a tradução fica.
+- jo08-G-75: corrigida (R-jo08-75).
+- jo08-G-76: erro de impressão (D5), vista na imagem: «hom. 4»; a leitura é «54», a das indicações vizinhas (R-jo08-80).
+- jo08-G-77: aceita.
+- jo08-G-78: aceita.
+- jo08-G-79: aceita.
+- jo08-G-80: aceita.
+- jo08-G-81: aceita.
+- jo08-G-82: aceita.
+- jo08-G-83: corrigida no latim: entre «alicujus» e «minimi» a imagem mostra só uma mancha, não uma aspa (D6); a aspa sai da tradução (R-jo08-85).
+- jo08-G-84: corrigida (R-jo08-83).
+- jo08-G-85: corrigida: as palavras citadas se traduzem e levam o artigo (R-jo08-84).
+- jo08-G-86: aceita.
+- jo08-G-87: aceita.
+- jo08-G-88: aceita.
+- jo08-G-89: corrigida no latim: Parma imprime «emptitiis possessionibus cedebant» (vista na imagem; D6); a tradução já seguia «cedebant».
+- jo08-G-90: aceita.
+- jo08-G-91: corrigida: D6: Parma imprime «ego sum.» (R-jo08-86).
+- jo08-G-92: erro de impressão (D5), vista na imagem: «tract. 53»; a leitura é «43», a das indicações vizinhas (R-jo08-91).
+- jo08-G-93: corrigida: Parma imprime «?.» com a chamada da nota no meio; a tradução fica com «?» (R-jo08-90).
+- jo08-G-94: aceita.
+- jo08-G-95: corrigida: as palavras citadas levam o artigo (R-jo08-89).
+- jo11-G-01: aceita.
+- jo11-G-02: aceita.
+- jo11-G-03: aceita.
+- jo11-G-04: aceita.
+- jo11-G-05: corrigida: precedente de jo04, «oficial régio» para «regulus» (R-jo11-01).
+- jo11-G-06: aceita.
+- jo11-G-07: aceita.
+- jo11-G-08: aceita.
+- jo11-G-09: aceita.
+- jo11-G-10: aceita.
+- jo11-G-11: aceita.
+- jo11-G-12: aceita.
+- jo11-G-13: aceita.
+- jo11-G-14: aceita.
+- jo11-G-15: aceita.
+- jo11-G-16: corrigida (R-jo11-20 e R-jo11-21).
+- jo11-G-17: aceita.
+- jo11-G-18: corrigida (R-jo11-25).
+- jo11-G-19: corrigida: D6: Parma não imprime vírgula depois de «in» (R-jo11-24).
+- jo11-G-20: corrigida (R-jo11-26).
+- jo11-G-21: aceita.
+- jo11-G-22: corrigida: D6: o «(!)» era a chamada «(1)» da nota de Parma (R-jo11-32).
+- jo11-G-23: aceita.
+- jo11-G-24: corrigida: D6: Parma não imprime «?» depois de «Veni» (R-jo11-31).
+- jo11-G-25: aceita: «fremiu» e «indevotos» são portugueses e fiéis ao latim; a vírgula antes da fala («Ait Jesus, Tollite») passa a dois-pontos (R-jo11-33 e R-jo11-34).
+- jo11-G-26: corrigida: a alternativa; D6: Parma não imprime dois-pontos depois de «orationis» (R-jo11-38).
+- jo11-G-27: aceita.
+- jo11-G-28: aceita.
+- jo11-G-29: aceita.
+- jo11-G-30: aceita.
+- jo11-G-31: aceita.
+- jo11-G-32: aceita.
+- jo11-G-33: aceita.
+- jo11-G-34: aceita.
+- jo11-G-35: aceita.
+- jo11-G-36: corrigida: D6: Parma imprime «hom. 64»; o OCR perdera o «4» (R-jo11-50).
+- jo11-G-37: aceita.
+- jo11-G-38: corrigida: o sinal antes do lema (R-jo11-43).
+- jo11-G-39: aceita.
+- jo11-G-40: aceita: Parma imprime a aspa de abertura antes de «Gentes» e não a fecha (vista na imagem); a tradução a mantém (precedente jo01-G-110). A correção que a tirava, anotada antes da imagem, caiu.
+- jo11-G-41: aceita.
+- jo11-G-42: aceita.
+- jo11-G-43: aceita.
+- jo11-G-44: aceita.
+- jo11-G-45: aceita: Josefo, Balaão e pretório; entram no glossário.
+- jo11-G-46: aceita.
+- jo11-G-47: corrigida: a alternativa: o contraste é com «remotam» (R-jo11-51).
+- jo11-G-48: aceita.
+- jo11-G-49: aceita.
+- jo11-G-50: aceita.
+- jo11-G-51: aceita.
+- jo13-G-01: aceita.
+- jo13-G-02: corrigida: D6: a aspa depois de «in» não está na imagem (R-jo13-05).
+- jo13-G-03: corrigida: a palavra citada fica em latim, como no resto do trecho (R-jo13-03).
+- jo13-G-04: corrigida: a alternativa (R-jo13-02).
+- jo13-G-05: aceita.
+- jo13-G-06: corrigida: a alternativa (R-jo13-06).
+- jo13-G-07: aceita.
+- jo13-G-08: corrigida: D5: Parma imprime «indutus.»; o ponto quebra a frase; a leitura é sem ponto (R-jo13-08).
+- jo13-G-09: aceita.
+- jo13-G-10: aceita.
+- jo13-G-11: aceita.
+- jo13-G-12: corrigida: D6: Parma não imprime «?» depois de «ei» (R-jo13-16).
+- jo13-G-13: corrigida: o sentido é consecutivo (R-jo13-14).
+- jo13-G-14: corrigida: o sinal antes do lema (R-jo13-11).
+- jo13-G-15: corrigida (R-jo13-15).
+- jo13-G-16: corrigida no latim: Parma imprime «Vos voca–tis me Magister», com uma mancha no espaço de duas letras, e «dixit eis» (vista na imagem; D6; a leitura «vocatis» é a do Evangelho, Jo 13,13); a tradução já lia «chamais».
+- jo13-G-17: corrigida: a alternativa: Parma imprime «Quid vel interrogative» (vista na imagem), e a tradução fica com a alternativa do tradutor.
+- jo13-G-18: aceita: o ponto de «Prov 27.» fica como Parma imprime; para a aspa de fecho sem abertura vale a regra de jo01-G-110 (a tradução fica só com o fecho).
+- jo13-G-19: aceita: Parma imprime «iniquitatem; « sed Apostoli», com a aspa de abertura no lugar da de fecho (vista ampliada); é erro só de pontuação, sem registro D5 (critério deste ciclo), e a tradução segue as aspas de Parma uma a uma.
+- jo13-G-20: aceita.
+- jo13-G-21: aceita: «enquanto Mestre» (na qualidade de), pela oposição com «Senhor».
+- jo13-G-22: corrigida no latim: Parma imprime «ad aliquid est electus», sem «!» (vista na imagem; D6); a tradução já não o passava.
+- jo13-G-23: aceita: «tract. 32» fica como a edição o dá (regra das referências); a tradução «tratado 32» fica.
+- jo13-G-24: aceita: Parma imprime «enim. Levabit» (vista na imagem); é erro só de pontuação, sem registro D5; a tradução não passa o ponto.
+- jo13-G-25: aceita: «cuidado».
+- jo13-G-26: aceita: traduz-se o texto de Parma; a nota de Nicolai não entra.
+- jo13-G-27: corrigida no latim: Parma imprime «Quis est de quo dicit?» (Jo 13,24; vista na imagem; D6): a colação perdera «de»; a tradução já lia «de quem».
+- jo13-G-28: corrigida: a alternativa (R-jo13-27).
+- jo13-G-29: aceita.
+- jo13-G-30: corrigida (R-jo13-34).
+- jo13-G-31: aceita.
+- jo13-G-32: aceita.
+- jo13-G-33: corrigida (R-jo13-35).
+- jo13-G-34: aceita.
+- jo13-G-35: aceita.
+- jo13-G-36: corrigida: «esum» é particípio (R-jo13-40).
+- jo13-G-37: aceita.
+- jo13-G-38: aceita.
+- jo13-G-39: aceita.
+- jo13-G-40: aceita.
+- jo13-G-41: aceita.
+- jo13-G-42: aceita.
+- jo13-G-43: corrigida no latim: entre «gloria» e «Dei» a imagem mostra só uma mancha no alto da linha, não uma interrogação (D6); a tradução já não a passava.
+- jo13-G-44: aceita.
+- jo13-G-45: aceita.
+- jo13-G-46: corrigida (R-jo13-54).
+- jo13-G-47: aceita.
+- jo13-G-48: aceita.
+- jo13-G-49: corrigida: D6: Parma imprime só «?» (R-jo13-59).
+- jo13-G-50: erro de impressão (D5), vista na imagem: «tract. cod.»; a leitura é «eod.»; a tradução «mesmo tratado» fica.
+- jo13-G-51: aceita.
+- jo13-G-52: aceita.
+- jo18-G-01: corrigida no latim: Parma imprime «Cedron, ubi erat hortus», sem sinal (vista na imagem; D6) (R-jo18-02).
+- jo18-G-02: aceita: «cap. 23» fica como a edição o dá. A aspa antes de «cap. 14» é a aspa de continuação do começo da linha (vista na imagem; D6), e sai do latim; a de fecho depois de «Oliveti.» fica, e a tradução fica só com o fecho.
+- jo18-G-03: aceita: a vírgula vem da tabela D5 (l448:1846:2870).
+- jo18-G-04: aceita: «por alto desígnio do pai de família»; «Cedron» fica, e entra no glossário.
+- jo18-G-05: corrigida: o «quia» que abre a fala não se traduz (glossário) (R-jo18-10).
+- jo18-G-06: aceita.
+- jo18-G-07: corrigida: D6: Parma imprime «( tract. 112 )», sem vírgula (R-jo18-16).
+- jo18-G-08: corrigida no latim: Parma imprime «Si me quaeritis, nihil vobis», com vírgula (vista na imagem; D6). O cabeçalho «AUGUSTINUS (tract. 112).» dentro do bloco de Crisóstomo é um trecho novo: o revisor dividiu o bloco (S56, p. 437), e a tradução foi dividida no mesmo lugar.
+- jo18-G-09: aceita.
+- jo18-G-10: corrigida: D6: Parma imprime «litterae:» (R-jo18-24).
+- jo18-G-11: corrigida: a alternativa (R-jo18-23).
+- jo18-G-12: aceita.
+- jo18-G-13: aceita.
+- jo18-G-14: aceita.
+- jo18-G-15: aceita.
+- jo18-G-16: corrigida: D5: Parma imprime «homil. 22»; a leitura é «82», a das indicações vizinhas (R-jo18-27).
+- jo18-G-17: aceita: «no sermão sobre Pedro e Elias»; entra na tabela.
+- jo18-G-18: aceita.
+- jo18-G-19: aceita.
+- jo18-G-20: corrigida: D5: Parma imprime «Isai. 43»; a leitura é «45» (Is 45,19) (R-jo18-31).
+- jo18-G-21: aceita.
+- jo18-G-22: aceita: «Lm 3» e «face»; entra na tabela.
+- jo18-G-23: aceita: «cum» é «quando»; a frase foi refeita na construção portuguesa (R-jo18-33).
+- jo18-G-24: aceita: traduz-se o texto de Parma; a nota de Nicolai não entra.
+- jo18-G-25: aceita.
+- jo18-G-26: corrigida: o «quia» que abre a fala não se traduz (glossário) (R-jo18-34).
+- jo18-G-27: aceita.
+- jo18-G-28: aceita.
+- jo18-G-29: aceita.
+- jo18-G-30: aceita.
+- jo18-G-31: corrigida: D5: Parma imprime «Psalm. 39»; a leitura é «34» (Sl 34,12); D6: Parma imprime a aspa de abertura (R-jo18-40).
+- jo18-G-32: aceita.
+- jo18-G-33: corrigida: D6: Parma imprime só o ponto (R-jo18-47).
+- jo18-G-34: aceita.
+- jo18-G-35: aceita.
+- jo18-G-36: aceita.
+- jo18-G-37: aceita.
+- jo18-G-38: aceita.
+- jo18-G-39: corrigida: a alternativa: liga com «absolvi jubeo» (R-jo18-49).

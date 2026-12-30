@@ -5,10 +5,10 @@
 Haec cum dixisset Jesus, egressus est cum discipulis suis trans torrentem Cedron, ubi erat hortus, in quem introivit ipse et discipuli ejus. Sciebat autem et Judas, qui tradebat eum, locum: quia frequenter Jesus convenerat illuc cum discipulis suis.
 
 @trecho Augustinus | (tr. 112).
-Terminato sermone quem post coenam Dominus ad discipulos habuit, adjuncta oratione quam dixerat ad Patrem, ejus passionem Joannes Evangelista sic exorsus est: Haec cum dixisset Jesus, egressus est cum discipulis suis trans torrentem Cedron, ubi? erat hortus, in quem introivit ipse, et discipuli ejus. Non autem continuo hoc factum est cum ejus illa finita esset oratio; sed alia quaedam sunt interposita, quae ab isto praetermissa, apud alios Evangelistas leguntur.
+Terminato sermone quem post coenam Dominus ad discipulos habuit, adjuncta oratione quam dixerat ad Patrem, ejus passionem Joannes Evangelista sic exorsus est: Haec cum dixisset Jesus, egressus est cum discipulis suis trans torrentem Cedron, ubi erat hortus, in quem introivit ipse, et discipuli ejus. Non autem continuo hoc factum est cum ejus illa finita esset oratio; sed alia quaedam sunt interposita, quae ab isto praetermissa, apud alios Evangelistas leguntur.
 
 @trecho Augustinus | de concor. Evang. (lib. 3, cap. 5).
-Facta est enim contentio inter eos, quis eorum videretur esse major, sicut Lucas commemorat, cap. 23. Dixit etiam ipse Petro, sicut ipse Lucas subjungit ibid.: «Ecce satanas expetivit vos, ut cribraret sicut triticum,» et cetera quae ibi sequuntur. Et hymno dicto (sicut Matthaeus cap. 26 et Marcus «cap. 14 commemorant) exierunt in montem Oliveti.» Contexit ergo narrationem Matthaeus, et dixit: «Tunc venit Jesus cum illis in villam quae dicitur Gethsemani.» Iste locus est quem commemorat hic Joannes: ubi erat hortus, in quem introivit ipse, et discipuli ejus.
+Facta est enim contentio inter eos, quis eorum videretur esse major, sicut Lucas commemorat, cap. 23. Dixit etiam ipse Petro, sicut ipse Lucas subjungit ibid.: «Ecce satanas expetivit vos, ut cribraret sicut triticum,» et cetera quae ibi sequuntur. Et hymno dicto (sicut Matthaeus cap. 26 et Marcus cap. 14 commemorant) exierunt in montem Oliveti.» Contexit ergo narrationem Matthaeus, et dixit: «Tunc venit Jesus cum illis in villam quae dicitur Gethsemani.» Iste locus est quem commemorat hic Joannes: ubi erat hortus, in quem introivit ipse, et discipuli ejus.
 
 @trecho Augustinus | super Joannem (tract. 112).
 Ad hoc ergo valet quod dictum est, Haec cum dixisset, ut non eum ante opinemur ingressum quam illa verba finiret.
@@ -65,17 +65,20 @@ Quid autem hoc est quod electi in faciem, et reprobi retrorsum cadunt, nisi quod
 @trecho Chrysostomus | (homil. 83).
 Demum ne quis dicat quoniam ipse Judaeos ad hoc induxit ut eum occiderent, seipsum in manibus eorum tradens; manifeste ostendit eis omnia quae sufficiebant eos revocare. Sed quia permanebant in malitia et nullam habebant excusationem, tunc seipsum in manibus eorum tradidit: unde sequitur: Iterum ergo interrogavit eos, Quem quaeritis? Illi ergo dixerunt, Jesum Nazarenum. Respondit Jesus: Dixi vobis quia ego sum.
 
-@trecho Augustinus | (, tract. 112).
+@trecho Augustinus | (tract. 112).
 Audierant primo, Ego sum; sed non comprehenderant: quia hoc noluit qui potuit quidquid voluit. Verum si nunquam se ab eis permitteret apprehendi; non quidem illi facerent propter quod venerant, sed nec ipse faceret propter quod venerat: proinde quia tenere volentibus et non valentibus ostendit potestatem suam, jam tenebunt eum, ut faciat de nescientibus voluntatem suam: unde subditur: Si ergo me quaeritis, sinite hos abire.
 
 @trecho Chrysostomus | (hom. cit.)
-Quasi dicat: Si me quaeritis. nihil vobis ad hos commune est: ecce meipsum trado: usque ad ultimam horam ad suos dilectionis conservantiam demonstrans.
+Quasi dicat: Si me quaeritis, nihil vobis ad hos commune est: ecce meipsum trado: usque ad ultimam horam ad suos dilectionis conservantiam demonstrans.
 
 @trecho Augustinus | (ut supra).
 Inimicos jubet, et hoc faciunt quod jubet: sinunt scilicet nunc eos abire quos non vult perire.
 
 @trecho Chrysostomus | (hom. ead.).
-Unde Evangelista ostendens quod hoc non fuit eorum propositi, sed virtus ejus qui comprehensus fuerat, subjungit: Ut impleretur sermo quem dixit: Quia quos dedisti mihi, non perdidi ex eis quemquam. Perditionem autem non hanc dixerat quae est mortis, sed illam aeternam; Evangelista vero et de praesenti morte id accepit AUGUSTINUS (tract. 112). Numquid autem non erant postea morituri? Cur ergo si tunc morerentur, perderet eos, nisi quia nondum in eum sic credebant quomodo credunt quicumque non pereunt?
+Unde Evangelista ostendens quod hoc non fuit eorum propositi, sed virtus ejus qui comprehensus fuerat, subjungit: Ut impleretur sermo quem dixit: Quia quos dedisti mihi, non perdidi ex eis quemquam. Perditionem autem non hanc dixerat quae est mortis, sed illam aeternam; Evangelista vero et de praesenti morte id accepit
+
+@trecho Augustinus | (tract. 112).
+Numquid autem non erant postea morituri? Cur ergo si tunc morerentur, perderet eos, nisi quia nondum in eum sic credebant quomodo credunt quicumque non pereunt?
 
 @secao 3 | Vulgata Jo 18,10-11 | atual Jo 18,10-11 | Parma p. 436 (Evangelho), p. 437–438 (comentário)
 @evangelho
@@ -97,7 +100,7 @@ Solus autem hic Evangelista etiam nomen servi hujus expressit, cum dixit: Erat a
 Tunc enim miraculum fecit, et erudiens nos, quoniam eis qui male faciunt benefacere oportet, et virtutem revelans suam. Nomen autem propterea posuit Evangelista, ut his qui tunc legerent, liceret quaerere si vere factum sit. Servum autem eum summi pontificis dicit: quia magnum est quod factum est, non solum quia curavit, sed quia curavit eum qui super eum venerat, et paulo post alapam daturus erat.
 
 @trecho Augustinus | (tract. eodem).
-Malchus autem interpretatur regnaturus Quid ergo auris pro Domino amputata et a Domino sanata significat, nisi auditum amputata vetustate renovatum, ut sit in novitate spiritus, et non in vetustate litterae quod cui praestitum fuerit a Christo, quis dubitet regnaturum esse cum Christo? Quod autem servus inventus est, et hoc ad illam pertinet vetustatem, quae in servitutem generat; sed cum accessit sanitas, figurata est et libertas.
+Malchus autem interpretatur regnaturus Quid ergo auris pro Domino amputata et a Domino sanata significat, nisi auditum amputata vetustate renovatum, ut sit in novitate spiritus, et non in vetustate litterae: quod cui praestitum fuerit a Christo, quis dubitet regnaturum esse cum Christo? Quod autem servus inventus est, et hoc ad illam pertinet vetustatem, quae in servitutem generat; sed cum accessit sanitas, figurata est et libertas.
 
 @trecho Theophylactus
 Vel caesio auris dexterae servi principis sacerdotum signum erat surditatis eorum, quae praecipue in principibus sacerdotum inoleverat; quod autem denuo restituta sit auris, significat ultimam reparationem intellectus in Israeliticis veniente Elia.
@@ -306,7 +309,7 @@ Haec autem erat consuetudo Judaeorum, ut quem mortis reum judicarent, vinctum pr
 Sed videns eum ligatum et a tot ductum, non aestimavit hoc argumentum esse inalterabile accusationis, sed interrogat: unde sequitur: Et dixit eis: Quam accusationem affertis adversus hominem hunc? inconveniens enim dicit esse, judicium eos rapuisse, supplicium autem illi concedere Sed illi renuentes ex directo accusationem, conjecturis quibusdam utuntur: unde sequitur: Responderunt, et dixerunt: Si non esset hic malefactor, non tibi tradidissemus eum.
 
 @trecho Augustinus | (ut supra).
-Interrogentur atque respondeant ab immundis spiritibus liberati, caeci videntes, mortui resurgentes, et, quod omnia superat, stulti sapientes, utrum sit malefactor Jesus. Sed ista dicebant, de quibus per Prophetam jam ipse praedixerat Psalm. 39 Retribuebant mihi mala pro bonis.»
+Interrogentur atque respondeant ab immundis spiritibus liberati, caeci videntes, mortui resurgentes, et, quod omnia superat, stulti sapientes, utrum sit malefactor Jesus. Sed ista dicebant, de quibus per Prophetam jam ipse praedixerat Psalm. 39 «Retribuebant mihi mala pro bonis.»
 
 @trecho Augustinus | de cons. Evang. (lib. 3, cap. 8).
 Sed videndum est ne contra sit quod Lucas dicit, certa in eum dicta esse crimina: «Coeperunt autem illum (inquit cap. 22) accusare, dicentes: Hunc invenimus subvertentem gentem nostram, et prohibentem tributa dari Caesari, et dicentem se Christum regem esse.» Sed secundum Joannem videntur Judaei noluisse dicere crimina, ut eorum auctoritatem secutus Pilatus, quid ei objicerent desineret quaerere; sed ob hoc tantum nocentem crederet, quod sibi ab eis tradi meruisset. Ergo intelligere debemus et hoc dictum esse, et illud quod Lucas commemoravit: multa enim dicta et multa responsa sunt. Unde in narratione sua quisque posuit quod satis esse judicavit: nam et ipse Joannes dicit quaedam quae objecta sunt, quae suis locis videbimus. Itaque sequitur: Dicit ergo eis Pilatus: Accipite eum vos, et secundum legem vestram judicate eum.
@@ -364,19 +367,19 @@ Abstulit a se suspicionem qua posset putari a semetipso dixisse, id se a Judaeis
 Reducit autem Pilatum non valde malum existentem, et vult ostendere quod non est homo nudus, sed Deus et Dei Filius: et quod formidaverat Pilatus, dissolvit tyrannidis suspicionem: unde sequitur: Respondit Jesus: Regnum meum non est de hoc mundo.
 
 @trecho Augustinus | (tract. 115).
-Hoc est quod bonus magister scire nos voluit. Sed prius nobis demonstranda fuerat vana hominum de regno ejus opinio, sive Gentium, sive Judaeorum, a quibus id Pilatus audierat; quasi propterea fuisset morte plectendus, quod illicitum affectaverit regnum: vel quoniam solent regnaturi invidere regnanti: et videlicet cavendum erat ne hujus regnum sive Romanis sive Judaeis esset adversum. Quod si interrogante Pilato continue respondisset, non etiam Judaeis, sed solis Gentibus hoc de se opinantibus respondisse videretur. Sed post responsionem Pilati, jam Judaeis et Gentibus opportunius aptiusque respondit; quasi dicat: Audite Judaei et Gentes, non impedio dominationem vestram in hoc mundo. Quid vultis amplius? Venite credendo ad regnum quod non est de hoc mundo. Quid est enim ejus regnum, nisi credentes in eum? quibus dicit: De hoc mundo non est; quamvis eos esse vellet in mundo. Unde et hic non ait: Regnum meum non est in hoc mundo: sed non est de hoc mundo. De mundo enim est quidquid hominum a Deo quidem creatum, sed ex Adam vitiata stirpe generatum est factum est autem regnum non jam de mundo quidquid inde in Christo regeneratum est. Sic enim nos Deus eruit de potestate tenebrarum, et transtulit in regnum Filii caritatis suae.
+Hoc est quod bonus magister scire nos voluit. Sed prius nobis demonstranda fuerat vana hominum de regno ejus opinio, sive Gentium, sive Judaeorum, a quibus id Pilatus audierat; quasi propterea fuisset morte plectendus, quod illicitum affectaverit regnum: vel quoniam solent regnaturi invidere regnanti: et videlicet cavendum erat ne hujus regnum sive Romanis sive Judaeis esset adversum. Quod si interrogante Pilato continue respondisset, non etiam Judaeis, sed solis Gentibus hoc de se opinantibus respondisse videretur. Sed post responsionem Pilati, jam Judaeis et Gentibus opportunius aptiusque respondit; quasi dicat: Audite Judaei et Gentes, non impedio dominationem vestram in hoc mundo. Quid vultis amplius? Venite credendo ad regnum quod non est de hoc mundo. Quid est enim ejus regnum, nisi credentes in eum? quibus dicit: De hoc mundo non est; quamvis eos esse vellet in mundo. Unde et hic non ait: Regnum meum non est in hoc mundo: sed non est de hoc mundo. De mundo enim est quidquid hominum a Deo quidem creatum, sed ex Adam vitiata stirpe generatum est; factum est autem regnum non jam de mundo quidquid inde in Christo regeneratum est. Sic enim nos Deus eruit de potestate tenebrarum, et transtulit in regnum Filii caritatis suae.
 
 @trecho Chrysostomus | (hom. 82).
 Vel hoc dicit, quoniam non tenet regnum ut hic reges tenent; sed quoniam desuper habet principatum, qui non est humanus, sed multo major et clarior: unde subdit: Si ex hoc mundo esset regnum meum, ministri mei utique decertarent ut non traderer Judaeis. Ostendit hic regni ejus quod apud nos est imbecillitatem, quoniam a ministris habet fortitudinem; superius vero regnum sufficiens est sibi ipsi, nullo indigens. Si igitur majus est illud regnum, volens captus est, seipsum tradens.
 
 @trecho Augustinus | (tract. 115).
-Cum autem probasset regnum suum non esse de hoc mundo; subdit: Nunc autem regnum meum non est hinc. Non dixit, Non est hic: hic enim est regnum ejus usque ad finem saeculi, habens intra se commixta ZiZania usque ad messem; sed tamen non est hinc, quia peregrinatur in mundo.
+Cum autem probasset regnum suum non esse de hoc mundo; subdit: Nunc autem regnum meum non est hinc. Non dixit, Non est hic: hic enim est regnum ejus usque ad finem saeculi, habens intra se commixta zizania usque ad messem; sed tamen non est hinc, quia peregrinatur in mundo.
 
 @trecho Theophylactus
 Vel ideo non dicit, Non est hic, sed non est hinc: nam regnat in mundo, et utitur ejus provisione, et juxta votum cunctis disponit; non est autem ab infimis constitutum regnum ejus, sed caelitus et ante saecula.
 
 @trecho Chrysostomus | (hom. cit.).
-Hinc autem haeretici accipientes occasionem, alienum eum esse a mundi conditione dicunt. Sed cum dicit, Regnum meum non est hinc, non privat mundum a sua providentia et praelatione; sed ostendit regnum suum non esse humanum neque corruptibile.:
+Hinc autem haeretici accipientes occasionem, alienum eum esse a mundi conditione dicunt. Sed cum dicit, Regnum meum non est hinc, non privat mundum a sua providentia et praelatione; sed ostendit regnum suum non esse humanum neque corruptibile.
 
 @ligacao
 Sequitur: Dicit itaque ei Pilatus: Ergo rex es tu? Respondit Jesus: Tu dicis, quia rex sum ego.

@@ -442,6 +442,14 @@
    "antes": "@trecho Alcuinus\n\n\n@trecho Didymus\ngraece latine",
    "depois": "@trecho Alcuinus\nDidymus graece latine",
    "evidencia": "Parma p. 457, imagem 469: «ALCUINUS. Didymus graece latine geminus vel dubius (1)», o nome de Alcuíno em versalete e «Didymus» em redondo, como palavra do texto (o sobrenome de Tomé que Alcuíno explica). A ferramenta tomou «Didymus» por rubrica de autor e deixou vazio o trecho de Alcuíno. Achado na tarefa 1-04, na varredura dos trechos que começam por minúscula."
+  },
+  {
+   "id": "S56",
+   "capitulo": 18,
+   "tipo": "dividir",
+   "antes": "id accepit AUGUSTINUS (tract. 112). Numquid",
+   "depois": "id accepit\n\n@trecho Augustinus | (tract. 112).\nNumquid",
+   "evidencia": "Trecho de Agostinho colado ao de Crisóstomo: Parma imprime «Evangelista vero et de praesenti morte id accepit» no fim da linha e «AUGUSTINUS ( tract. 112 ). Numquid autem non erant postea morituri?» na seguinte, o nome em versalete (p. 437, imagem 449). A ferramenta não abriu o trecho; achado na revisão do ciclo 5 de João (tarefa 2-03)."
   }
  ]
 }
