@@ -1,0 +1,197 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 trecho 5",
+   "latim": "Sessio humilitatem incarnationis insinuat.",
+   "traducao": "A posição sentada insinua a humildade da encarnação.",
+   "nota": "«Sessio» → «posição sentada» (à letra: «assentamento»; alternativa: «o assento»)."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "In lege autem Moyses mandovit nobis hujusmodi lapidare.",
+   "traducao": "Na lei, porém, Moisés mandou-nos apedrejar as de tal espécie.",
+   "nota": "«mandovit» → «mandavit» (tabela D5, l363:591:2467): «mandou»."
+  },
+  {
+   "bloco": "secao 1 trecho 15",
+   "latim": "Qui forte magis rei erant, vel magis culpas suas cognoscebant.",
+   "traducao": "Os que talvez fossem mais réus, ou conheciam mais as suas culpas.",
+   "nota": "«forte» em afirmativa → «talvez» + subjuntivo («fossem»); o trecho não tem verbo principal (fragmento de Glosa); mantido."
+  },
+  {
+   "bloco": "secao 1 trecho 16",
+   "latim": "a quo te forte condemnari timuisti",
+   "traducao": "por quem talvez temeste ser condenada",
+   "nota": "«forte» em afirmativa → «talvez» (sem subjuntivo: o verbo é «timuisti», indicativo, e a oração é relativa); alternativa: «por quem, acaso, temeste»."
+  },
+  {
+   "bloco": "secao 1 trecho 16",
+   "latim": "etenim «dulcis et rectus Dominus:» Psal. 26.",
+   "traducao": "pois “o Senhor é doce e reto:” Sl 26.",
+   "nota": "As aspas «» → “ ”; os dois-pontos dentro da citação e a indicação depois: como o latim; perguntado em G (Sl 24,8 da Vulgata)."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "Uteris autem adversus Nestorium hoc praesenti sermone",
+   "traducao": "Usas, porém, contra Nestório deste presente discurso",
+   "nota": "«Uteris» → «Usas» (2ª pessoa; poderia ser futuro: «Usarás»); «sermone» → «discurso»; perguntado em G."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "non, sicut negabatur Nestorius, in simplici homine Dei Filius habitabat",
+   "traducao": "não, como Nestório desatinava, o Filho de Deus habitava num homem simples",
+   "nota": "«negabatur» → «nugabatur» (tabela D5, l364:841:1888): «desatinava»; Vivès também imprime «negabatur»."
+  },
+  {
+   "bloco": "secao 2 trecho 6",
+   "latim": "si non ab illo facies casum, nunquam a te ille faciet occasum",
+   "traducao": "se não fizeres queda longe dele, nunca ele fará ocaso longe de ti",
+   "nota": "«ab illo facies casum» → «fizeres queda longe dele» (à letra); jogo «casum/occasum»; alternativa: «se não te afastares dele caindo»; perguntado em G."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "latim": "Hinc et Nicodemum laudat et ministros; et ipsos occulte insinuat dolos complicantes, qui in tenebris et errore sunt, sed lucem non superabunt.",
+   "traducao": "Daí louva também Nicodemos e os ministros; e insinua os próprios que ocultamente enredam dolos, que estão nas trevas e no erro, mas não superarão a luz.",
+   "nota": "«ministros» → «ministros» (fixado no jo07); «ipsos ... complicantes» → «os próprios que enredam» (objeto de «insinuat»); «non superabunt» → «não superarão» (Jo 1,5); alternativa: «prevalecerão sobre»."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "latim": "Tu de teipso testimonium perhibet: testimonium tuum non est verum.",
+   "traducao": "Tu dás testemunho de ti mesmo: o teu testemunho não é verdadeiro.",
+   "nota": "Parma traz «perhibet» (3ª pessoa) com «Tu»; o trecho seguinte (Crisóstomo) traz «perhibes»; li «perhibes» e traduzi «dás»; perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 8",
+   "latim": "sicut dicit alio loco (supra 5). Ego non veni ut judicem mundum, sed ut salvum faciam mundum",
+   "traducao": "como diz em outro lugar (acima em 5): Eu não vim para julgar o mundo, mas para fazer salvo o mundo",
+   "nota": "«supra 5» → «acima em 5»; o texto citado é Jo 12,47 (adiante); perguntado em G; «salvum faciam» → «fazer salvo»."
+  },
+  {
+   "bloco": "secao 3 trecho 12",
+   "latim": "Magnam autem habet quaestionem, et valde videtur in mysterio res esse constituta, ubi Deus dixit, Deut. 10: «In ore duorum vel trium testium stat omne verbum» fieri enim potest ut duo mentiantur.",
+   "traducao": "Tem, porém, uma grande questão, e parece que a coisa foi estabelecida com muito mistério, onde Deus disse, Dt 10: “Pela boca de duas ou três testemunhas se firma toda palavra” pois pode acontecer que dois mintam.",
+   "nota": "Falta o ponto depois das aspas: «verbum» fieri enim»; mantido; «Deut. 10» → «Dt 10» (a frase é de Dt 19,15; o número do latim fica); perguntado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 14",
+   "latim": "Considera etiam potestatem nihil habentem diminutum a Patre",
+   "traducao": "Considera também o poder que nada tem diminuído em relação ao Pai",
+   "nota": "«potestatem nihil habentem diminutum» → «o poder que nada tem diminuído»."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "latim": "Quia vero secundum quod videtis, aliud sum, et aliud secundum quod non videtis; Patrem autem meum loquor occultus occultum: prius est ut me noveritis",
+   "traducao": "Porque, porém, sou uma coisa segundo o que vedes, e outra segundo o que não vedes; e falo do meu Pai, eu oculto, do oculto: é preciso primeiro que me conheçais",
+   "nota": "Anacoluto: «Quia ... sum» fica solto e a frase termina em «prius est ut»; «occultus occultum» → «eu oculto, do oculto»; «Patrem loquor» → «falo do meu Pai»."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "latim": "Quando vides aliquem alicui similem, quotidiana locutio est. Si hunc vidisti, illum vidisti. Propter similitudinem tale dedisti responsum.",
+   "traducao": "Quando vês alguém semelhante a outro, é locução cotidiana: Se viste este, viste aquele. Pela semelhança deste modo deste a resposta.",
+   "nota": "«quotidiana locutio est» → «é locução cotidiana» (a vírgula é de Parma); «dedisti» (2ª pessoa) → «deste»; o ponto antes de «Si» passou a dois-pontos na tradução; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "latim": "Hoc autem verbum forsitan interpretative dicitur, quod videtur esse verbum dubitationis",
+   "traducao": "Esta palavra, porém, talvez, é dita de modo interpretativo, e parece ser palavra de dúvida",
+   "nota": "Li «forsitan» como a palavra mencionada (a frase seguinte explica a palavra de dúvida); sem aspas, como palavra nomeada (lição do piloto); alternativa: «Talvez esta palavra seja dita de modo interpretativo»; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "Si enim aliquis vellet inducere ea quae de Deo sunt, a parentibus eruditus, non autem bene vivat; hunc dicimus de Deo notitiam non habere",
+   "traducao": "Se, com efeito, alguém quisesse apresentar as coisas que são de Deus, instruído pelos pais, mas não viva bem; dizemos que este não tem conhecimento de Deus",
+   "nota": "Os modos misturados («vellet ... vivat») ficam como no latim; «inducere» → «apresentar»; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "Est autem et aliud significatum cognoscendi Deum, altero existente cognoscere Dominum quam simpliciter credere.",
+   "traducao": "Há também outro significado de conhecer a Deus, sendo outra coisa conhecer o Senhor do que simplesmente crer.",
+   "nota": "«altero existente» (ablativo absoluto, «sendo outra coisa») → «sendo outra coisa conhecer ... do que crer»."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "Dicitur enim in Psalmo 45: Studete et videte, quoniam ego sum Deus.» Quis non confitetur",
+   "traducao": "Diz-se, com efeito, no Salmo 45: Estudai e vede que eu sou Deus.” Quem não confessa",
+   "nota": "O latim traz só a aspa de fecho «»» sem a de abertura (o Vivès traz a de abertura); a tradução traz só a de fecho; perguntado em G; «quoniam» depois de «videte» → «que»."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "Si ergo qui adhaeret mulieri, mulierem cognoscit; et qui adhaeret. Domino, unus spiritus est et Deum cognoscit.",
+   "traducao": "Se, pois, quem adere à mulher conhece a mulher; também quem adere ao Senhor é um só espírito e conhece a Deus.",
+   "nota": "O ponto depois de «adhaeret» é de Parma (o Tesseract traz o mesmo): pus a tradução sem o ponto; «et qui» → «também quem»; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "Post hoc est quidem aliquem cognoscere Deum, non autem cognoscere Patrem.",
+   "traducao": "Depois disto é possível, com efeito, que alguém conheça a Deus e não conheça o Pai.",
+   "nota": "«Post hoc est quidem» → «Depois disto é possível, com efeito»; o Arquivo e o Vivès trazem a mesma forma; perguntado em G."
+  },
+  {
+   "bloco": "secao 4 ligacao 1",
+   "latim": "Haec verba locutus est Jesus in gazophylacio, docens in templum.",
+   "traducao": "Estas palavras falou Jesus no gazofilácio, ensinando no templo.",
+   "nota": "«templum» → «in templo» (tabela D5, l366:790:3435): «no templo» (Jo 8,20)."
+  },
+  {
+   "bloco": "secao 4 trecho 10",
+   "latim": "Gaza persica lingua divitiae, philatin (φυλάτειν) servare.",
+   "traducao": "Gaza, na língua persa, quer dizer riquezas; philatin (φυλάτειν), guardar.",
+   "nota": "«φυλάτειν» (tabela D5, l366:869:3489: a leitura é «φυλάττειν»); o grego fica como Parma o imprime."
+  },
+  {
+   "bloco": "secao 4 trecho 14",
+   "latim": "tunc autem quasi gazophylacium aperiri coepit, quando suis caelestia reseravit: unde etiam gazohylacium templo inhaerebat",
+   "traducao": "começou então a abrir-se como um gazofilácio, quando revelou aos seus as coisas celestes: por isso também o gazofilácio estava ligado ao templo",
+   "nota": "«gazohylacium» → «gazophylacium» (tabela D5, l366:2325:2227); «unde etiam» → «por isso também»."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l363:591:2467",
+   "bloco": "secao 1 trecho 6",
+   "parma": "mandovit",
+   "le": "mandavit",
+   "traducao": "Moisés mandou-nos apedrejar as de tal espécie.",
+   "nota": "«mandovit» → «mandavit»."
+  },
+  {
+   "chave": "l364:841:1888",
+   "bloco": "secao 2 trecho 5",
+   "parma": "negabatur",
+   "le": "nugabatur",
+   "traducao": "como Nestório desatinava",
+   "nota": "«negabatur» → «nugabatur»."
+  },
+  {
+   "chave": "l366:790:3435",
+   "bloco": "secao 4 ligacao 1",
+   "parma": "templum.",
+   "le": "in templo",
+   "traducao": "Estas palavras falou Jesus no gazofilácio, ensinando no templo.",
+   "nota": "«templum» → «in templo»."
+  },
+  {
+   "chave": "l366:869:3489",
+   "bloco": "secao 4 trecho 10",
+   "parma": "(φυλάτειν)",
+   "le": "φυλάττειν",
+   "traducao": "philatin (φυλάτειν), guardar",
+   "nota": "«φυλάτειν» (Parma) → leitura «φυλάττειν»."
+  },
+  {
+   "chave": "l366:2325:2227",
+   "bloco": "secao 4 trecho 14",
+   "parma": "gazohylacium",
+   "le": "gazophylacium",
+   "traducao": "por isso também o gazofilácio estava ligado ao templo",
+   "nota": "«gazohylacium» → «gazophylacium»."
+  }
+ ],
+ "exames": {
+  "secao 2 evangelho: fórmula": "«Sequitur» é o verbo «seguir» («Qui sequitur me» → «Quem me segue»), não a fórmula de ligação «Sequitur:» → «Segue-se:».",
+  "secao 2 trecho 6: fórmula": "As duas ocorrências são o verbo «seguir» («Qui sequitur me», «Qui sequitur, inquit»): «Quem me segue», «Quem segue»; não é a fórmula de ligação.",
+  "secao 2 trecho 4: algarismos": "O latim traz «supra i» (o algarismo romano «i» de Parma, Jo 1,3); traduzi «acima em 1».",
+  "secao 3 trecho 1: fórmula": "«Qui sequitur me» é o verbo «seguir» («Quem me segue», citação de Jo 8,12), não a fórmula de ligação «Sequitur:»."
+ }
+}

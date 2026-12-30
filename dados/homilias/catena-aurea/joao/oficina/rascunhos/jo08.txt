@@ -1,0 +1,188 @@
+@capitulo 8 | Parma p. 350–365
+@lingua pt-BR
+@original latim/jo08.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 4, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo08.json
+@parcial secoes 1-4
+
+@secao 1 | Vulgata Jo 8,1-11 | atual Jo 8,1-11 | Parma p. 350 (Evangelho), p. 350–351 (comentário)
+
+@evangelho
+Jesus, porém, foi ao monte das Oliveiras, e de madrugada veio de novo ao templo; e todo o povo veio a ele e, sentado, ensinava-os. Trazem, porém, os escribas e os fariseus uma mulher apanhada em adultério; e puseram-na no meio, e disseram-lhe: Mestre, esta mulher foi apanhada agora em adultério. Na lei, porém, Moisés mandou-nos apedrejar as de tal espécie. Tu, pois, que dizes? Diziam, porém, isto tentando-o, para poderem acusá-lo. Jesus, porém, inclinando-se para baixo, escrevia com o dedo na terra. Como, pois, perseveravam em interrogá-lo, ergueu-se e disse-lhes: Quem de vós está sem pecado, lance primeiro a pedra contra ela. E, inclinando-se de novo, escrevia na terra. Eles, porém, ouvindo isto, saíam um após outro, começando pelos mais velhos; e ficou só Jesus, e a mulher no meio, de pé. Jesus, erguendo-se, disse-lhe: Mulher, onde estão os que te acusavam? Ninguém te condenou? Ela disse: Ninguém, Senhor. Disse-lhe Jesus: Nem eu te condenarei. Vai, e já não queiras pecar mais.
+
+@trecho Alcuíno
+O Senhor, sobretudo perto da sua paixão, tinha-se feito este costume: pregar de dia, no templo, que estava em Jerusalém, a palavra de Deus e mostrar sinais e milagres; à tarde, porém, voltava a Betânia, onde se hospedava em casa das irmãs de Lázaro; e de manhã voltava de novo a obra semelhante. Segundo este costume, portanto, como no último dia da escenopégia tivesse pregado todo o dia no templo, ao entardecer foi ao monte das Oliveiras; e é isto o que se diz: Jesus, porém, foi ao monte das Oliveiras.
+
+@trecho Agostinho | tratado 33
+Onde, com efeito, convinha que Cristo ensinasse, senão no monte das Oliveiras, no monte do unguento, no monte do crisma? O nome de Cristo, com efeito, foi dito a partir do crisma. Crisma, porém, em grego, em latim se chama unção. Ungiu-nos, portanto, porque fez de nós lutadores contra o diabo.
+
+@trecho Alcuíno
+A unção do óleo, com efeito, costuma trazer alívio aos membros cansados e doloridos. O monte das Oliveiras também designa a sublimidade da piedade do Senhor: porque oleos, em grego, em latim é misericórdia. A natureza do óleo também convém muito bem ao mistério: sobrenada, com efeito, a todos os líquidos; e, como diz o Salmista, Sl 144: “As suas misericórdias estão sobre todas as suas obras.” Segue-se: E de madrugada veio de novo ao templo, para significar, a saber, que a misericórdia haveria de ser mostrada e oferecida aos fiéis, com a luz do novo testamento que começava, no seu templo, evidentemente. Que, com efeito, voltasse de madrugada, designa o nascer da nova graça.
+
+@trecho Beda
+Significa-se, porém, que, depois de começar pela graça a habitar no seu templo, isto é, na Igreja, creram nele de todas as nações: por isso se segue: E todo o povo vinha a ele, e, sentado, ensinava-os.
+
+@trecho Alcuíno
+A posição sentada insinua a humildade da encarnação. Estando, pois, o Senhor sentado, o povo veio a ele: porque, depois que apareceu visível pela humanidade assumida, muitos começaram a ouvi-lo e a crer nele, a quem, pela humanidade, se lembravam de ter perto de si. Admirando, porém, os mansos e simples o discurso do Senhor, os escribas e os fariseus interrogam, não para aprender, mas para armar laços à verdade: por isso se segue: Trazem, porém, os escribas e os fariseus uma mulher apanhada em adultério; e puseram-na no meio, e disseram-lhe: Mestre, esta mulher foi apanhada agora em adultério.
+
+@trecho Agostinho | tratado 33
+Tinham notado, com efeito, que ele era brando demais: dele, de fato, fora predito antes, Sl 144: “Avança e reina, por causa da verdade, da mansidão e da justiça.” Portanto, trouxe a verdade como doutor, a mansidão como libertador, a justiça como juiz. Quando falava, a verdade era reconhecida; quando não se movia contra os inimigos, a mansidão era louvada: no terceiro ponto, pois, a saber, a justiça, puseram o escândalo: disseram, com efeito, entre si: Se julgar que ela deva ser deixada ir, não manterá a justiça: pois a lei não podia ordenar o que era injusto: e por isso apresentam a lei, dizendo: Na lei, porém, Moisés mandou-nos apedrejar as de tal espécie. Para que, porém, não perca a mansidão, na qual já se tornou amável aos povos, vai dizer que ela deve ser deixada ir. Por isso lhe pedem a sentença, dizendo: Tu, pois, que dizes? Daqui acharemos ocasião para acusar, e o faremos réu como transgressor da lei: por isso o evangelista acrescenta: Diziam, porém, isto tentando-o, para poderem acusar. Mas o Senhor, ao responder, há de guardar a justiça e não se afastar da mansidão: segue-se, com efeito: Jesus, porém, inclinando-se para baixo, escrevia com o dedo na terra.
+
+@trecho Agostinho | Harmonia dos evangelistas (liv. 4, cap. 10)
+Como se significasse que tais homens haviam de ser escritos na terra, não no céu, onde advertiu aos discípulos que se alegrassem de estarem escritos; ou que, humilhando-se, o que mostrava pela inclinação da cabeça, fazia sinais na terra; ou que já era tempo de que a sua lei fosse escrita na terra que haveria de dar fruto, não na pedra estéril, como antes.
+
+@trecho Alcuíno
+Pela terra, com efeito, se mostra o coração humano, que costuma dar frutos das ações boas ou más; pelo dedo, porém, que é flexível pela composição das articulações, se exprime a sublimidade do discernimento. Instrui-nos, portanto, a que, quando vemos quaisquer males dos próximos, não os condenemos logo temerariamente; mas, voltando antes humildemente à consciência do coração, os examinemos com cuidado com o dedo do discernimento.
+
+@trecho Beda
+Quanto também pertence à história, por ter escrito com o dedo na terra, mostrou que era aquele que outrora escreveu a lei na pedra.
+
+@ligacao
+Segue-se: Como, porém, perseveravam em interrogá-lo, ergueu-se.
+
+@trecho Agostinho | tratado 33
+Não disse: Não seja apedrejada, para não parecer que falava contra a lei. Longe, porém, de dizer: Seja apedrejada: veio, com efeito, não para perder o que encontrara, mas para buscar o que se perdera. Que respondeu, então? Quem de vós está sem pecado, lance primeiro a pedra contra ela. Esta é a voz da justiça. Seja punida a pecadora, mas não pelos pecadores; cumpra-se a lei, mas não pelos transgressores da lei.
+
+@trecho Gregório | 14 dos Morais (cap. 15, nos exemplares novos 13)
+Quem, com efeito, primeiro não julga a si mesmo, ignora o que é reto julgar no outro. E, ainda que o conheça também por ouvir dizer, não pode julgar retamente os méritos alheios aquele a quem a consciência da própria inocência não oferece nenhuma regra de juízo.
+
+@trecho Agostinho | tratado 33
+Tendo-os, pois, ferido com o dardo da justiça, nem se dignou olhar para os que caíam; mas desviou deles o olhar: por isso se segue: E, inclinando-se de novo, escrevia na terra.
+
+@trecho Alcuíno
+Pode também entender-se que o Senhor fez isto segundo o costume, para que, como quem faz outra coisa, com o rosto voltado para outra parte, lhes desse livre faculdade de sair. Nisto também admoesta figuradamente que, tanto antes de repreendermos o irmão que peca como depois de aplicada a correção, ponderemos diligentemente se nós mesmos não estamos sujeitos aos mesmos pecados pelos quais castigamos a outro, ou a outros.
+
+@trecho Agostinho | tratado 33
+Assim, pois, feridos aqueles pela voz da justiça como por um dardo, examinando-se a si mesmos e achando-se réus, um após outro todos se retiraram; e é isto o que se acrescenta: Eles, porém, ouvindo isto, saíam um após outro, começando pelos mais velhos.
+
+@trecho Glosa
+Os que talvez fossem mais réus, ou conheciam mais as suas culpas.
+
+@trecho Agostinho | como acima
+Ficaram, porém, dois: a miséria e a misericórdia: pois se segue: E ficou só Jesus, e a mulher no meio, de pé. Creio que aquela mulher, aterrada, esperava ser punida por aquele em quem não se podia achar pecado. Ele, porém, que repelira os adversários dela com a língua da justiça, erguendo para ela os olhos da mansidão, interrogou-a: por isso se segue: Jesus, erguendo-se, disse-lhe: Mulher, onde estão os que te acusavam? Ninguém te condenou? Ela disse: Ninguém, Senhor. Ouvimos acima a voz da justiça: ouçamos agora a da mansidão: pois se segue: Disse-lhe Jesus: Nem eu te condeno, por quem talvez temeste ser condenada, porque em mim não achaste pecado. Que é isto, Senhor? Favoreces, então, os pecados? De modo nenhum: atende ao que se segue: Vai, e não queiras pecar mais. Portanto, o Senhor também condenou, mas o pecado, não o homem: pois, se fosse autor dos pecados, diria: Vai, e vive como queres; sê segura quanto à minha libertação: eu, por mais que tenhas pecado, também da geena e dos algozes do inferno te livrarei. Isto ele não disse. Atendam, pois, os que amam no Senhor a mansidão, e temam a verdade: pois “o Senhor é doce e reto:” Sl 26.
+
+@secao 2 | Vulgata Jo 8,12-12 | atual Jo 8,12-12 | Parma p. 350 (Evangelho), p. 351–352 (comentário)
+
+@evangelho
+Falou, pois, de novo a eles Jesus, dizendo: Eu sou a luz do mundo. Quem me segue não anda nas trevas, mas terá a luz da vida.
+
+@trecho Alcuíno
+Porque absolveu a mulher do crime, para que alguns não duvidassem se aquele que viam, verdadeiro homem, podia perdoar os pecados, digna-se ele mesmo mostrar mais abertamente o poder da sua divindade: por isso se diz: Falou, pois, de novo a eles, dizendo: Eu sou a luz do mundo.
+
+@trecho Beda
+Onde se deve advertir que não diz: Eu sou a luz: dos anjos ou do céu, mas a luz do mundo, isto é, dos homens que moram nas trevas: segundo aquilo de Lc 1: “Iluminar os que estão sentados nas trevas e na sombra da morte.”
+
+@trecho Crisóstomo | hom. 51
+Ou de outro modo. Porque acima lhe objetavam a Galileia e, como a respeito de um dos profetas, duvidavam dele, quis mostrar que não é um dos profetas, mas o dominador do orbe da terra: por isso se diz: Falou de novo a eles Jesus, dizendo: Eu sou a luz do mundo, não da Galileia nem da Palestina nem da Judeia.
+
+@trecho Agostinho | tratado 34
+Os maniqueus pensaram que este sol, visível aos olhos da carne, era Cristo Senhor; mas a Igreja católica reprova tal invenção: o Senhor Cristo, com efeito, não foi feito sol, mas é aquele por quem o sol foi feito: tudo, com efeito, foi feito por ele!: acima em 1: e por causa de nós foi feita sob o sol a luz que fez o sol: cobre-se com a nuvem da carne, não para ser obscurecida, mas para ser temperada. Falando, pois, pela nuvem da carne, a luz indefectível, a luz da sabedoria, disse aos homens: Eu sou a luz do mundo.
+
+@trecho Teofilato
+Usas, porém, contra Nestório deste presente discurso: não diz, com efeito, que em mim está a luz do mundo, mas eu sou a luz do mundo: aquele mesmo, com efeito, que parecia homem, era também o Filho de Deus e a luz do mundo; não, como Nestório desatinava, o Filho de Deus habitava num homem simples.
+
+@trecho Agostinho | tratado 34
+Tirou-te, porém, dos olhos da carne e chamou-te de volta aos olhos do coração, no que acrescenta: Quem me segue não anda nas trevas, mas terá a luz da vida. Não basta, com efeito, dizer: Terá a luz, mas acrescentou: Da vida. Estas palavras do Senhor concordam com as palavras do Salmo 35: “Na tua luz veremos a luz, porque junto de ti está a fonte da vida.” Nestes usos corporais uma coisa é a luz, outra a fonte: a garganta procura a fonte, os olhos a luz. Junto de Deus, o que é luz isto é fonte. Quem te ilumina para que vejas, ele mesmo corre para ti para que bebas. O que prometeu, pôs com verbo de tempo futuro; no que devemos fazer, pôs o tempo presente. Quem segue, diz, terá agora pela fé, depois terá pela visão. Segue esse sol visível, se tu mesmo te diriges ao ocidente, para onde ele também se dirige; e, se quiseres abandoná-lo, ele te abandonará no ocaso. O teu Deus está por toda parte inteiro: se não fizeres queda longe dele, nunca ele fará ocaso longe de ti. As trevas dos costumes são muito de temer, não as dos olhos; e, se as dos olhos, não as exteriores, mas as interiores, pelas quais se distingue não o branco e o negro, mas o justo e o injusto.
+
+@trecho Crisóstomo | mesma hom.
+Disse, com efeito, intelectualmente: Não anda nas trevas; isto é, não permanece no erro. Daí louva também Nicodemos e os ministros; e insinua os próprios que ocultamente enredam dolos, que estão nas trevas e no erro, mas não superarão a luz.
+
+@secao 3 | Vulgata Jo 8,13-18 | atual Jo 8,13-18 | Parma p. 350 (Evangelho), p. 352–353 (comentário)
+
+@evangelho
+Disseram-lhe, pois, os fariseus: Tu dás testemunho de ti mesmo: o teu testemunho não é verdadeiro. Respondeu Jesus, e disse-lhes: Ainda que eu dê testemunho de mim mesmo, o meu testemunho é verdadeiro: porque sei donde vim e para onde vou. Vós, porém, não sabeis donde venho nem para onde vou. Vós julgais segundo a carne; eu não julgo ninguém. E, se eu julgo, o meu juízo é verdadeiro: porque não sou só; mas eu, e o Pai que me enviou. E na vossa lei está escrito que o testemunho de dois homens é verdadeiro. Eu sou o que dou testemunho de mim mesmo, e dá testemunho de mim o Pai que me enviou.
+
+@trecho Crisóstomo | hom. 51
+Porque o Senhor tinha dito: Eu sou a luz do mundo, e: Quem me segue não anda nas trevas, os judeus quiseram subverter isto: por isso se diz: Disseram-lhe, pois, os fariseus: Tu dás testemunho de ti mesmo, e o teu testemunho não é verdadeiro.
+
+@trecho Alcuíno
+Responderam assim como se o próprio Senhor desse sozinho testemunho de si, ainda que conste que, antes de aparecer na carne, enviou adiante muitas testemunhas, que predisseram os seus mistérios.
+
+@trecho Crisóstomo | mesma hom.
+O Senhor, porém, subverteu o que tinham dito; por isso se segue: Respondeu Jesus, e disse-lhes: Ainda que eu dê testemunho de mim mesmo, o meu testemunho é verdadeiro. Isto falou segundo a suspeita deles, que o julgavam homem simples; e acrescenta a causa: Porque sei donde venho e para onde vou; isto é, sou de Deus, e Deus, e Filho de Deus. Não o diz, porém, abertamente, porque sempre mistura o humilde ao alto. Deus, porém, é ele mesmo testemunha digna de fé para si.
+
+@trecho Agostinho | tratado 35
+Verdadeiro é, com efeito, o testemunho da luz, quer mostre a si mesma, quer outras coisas. O profeta disse a verdade: mas donde a teria, se não a tirasse da fonte da verdade? Portanto, Jesus é idôneo para dar testemunho de si. Dizendo, porém: Porque sei donde venho e para onde vou, queria que se entendesse o Pai: ao Pai, com efeito, o Filho dava glória, por quem foi enviado. Quanto, pois, deve o homem glorificar aquele por quem foi criado? Não se afastou de lá ao vir, nem nos deixou ao voltar. Isto não pode acontecer com este sol, que, quando vai para o ocidente, abandona o oriente. Assim como este sol ilumina o rosto de quem vê e o do cego; mas aquele vê, este não vê: assim também a Sabedoria de Deus, o Verbo de Deus, está presente em toda parte, mesmo para os infiéis; mas não têm os olhos do coração com que a vejam. Para que, pois, o Senhor distinguisse, como entre trevas e luz, entre os seus fiéis e os seus inimigos, os judeus, acrescenta: Vós, porém, não sabeis donde venho nem para onde vou. Estes judeus, portanto, viam o homem, e não criam em Deus; e por isso o Senhor acrescenta: Vós julgais segundo a carne, enquanto dizeis, a saber: Tu dás testemunho de ti mesmo, e o teu testemunho não é verdadeiro.
+
+@trecho Teofilato
+Como se dissesse: Vós, porque estou na carne, julgando que eu só sou carne, e não Deus, julgais segundo a carne, falivelmente.
+
+@trecho Agostinho | tratado 36 sobre João
+Porque, com efeito, não entendeis a Deus, e vedes o homem, por isso pareço arrogante a vós, porque eu dou testemunho de mim. Todo homem, com efeito, quando quer dar de si um testemunho louvável, parece soberbo e arrogante: somos, com efeito, homens fracos, podemos dizer a verdade e mentir; a luz não pode mentir.
+
+@trecho Crisóstomo | mesma hom.
+Ou de outro modo. Assim como viver segundo a carne é viver mal, assim também julgar segundo a carne é injusto. E porque poderiam dizer: Se julgamos injustamente, por que não nos convences, por que não nos condenas? acrescenta: Eu não julgo ninguém.
+
+@trecho Agostinho | tratado 36
+O que pode entender-se de dois modos: ou entendemos isto: Não julgo ninguém, isto é, agora, como diz em outro lugar (acima em 5): Eu não vim para julgar o mundo, mas para fazer salvo o mundo, não negando o seu juízo, mas adiando-o: ou certamente, porque tinha dito: Vós julgais segundo a carne, juntou assim: Eu não julgo ninguém, para que subentendas que, segundo a carne, Cristo não julga, como foi julgado pelos homens: pois, para que reconheças já Cristo como juiz, acrescenta-se: E, se eu julgo, o meu juízo é verdadeiro.
+
+@trecho Crisóstomo | mesma hom.
+Como se dissesse: Por isso disse: Não julgo, como quem não presume julgar: porque, se eu julgasse com justiça, vos condenaria: mas agora não é o tempo do juízo; mas insinua o juízo futuro, ao acrescentar: Porque não sou só, mas eu, e o Pai que me enviou: mostrando que não só ele os condenará, mas também o Pai. Isto, porém, diz segundo a suspeita deles: não julgavam, com efeito, que o Filho era digno de fé, se não tomasse o testemunho do Pai.
+
+@trecho Agostinho | mesmo tratado
+Se, porém, o Pai está contigo, como te enviou? Portanto, Senhor, a tua missão é a tua encarnação. Cristo estava aqui, pois, segundo a carne, e não se afastara do Pai: porque o Pai e o Filho estavam em toda parte. Envergonha-te, Sabeliano: não disse, com efeito: Eu sou o Pai, e eu mesmo sou o Filho; mas: Não sou só, diz, porque o Pai está comigo. Distingue, pois, as pessoas, distingue o entendimento; reconhece que o Pai é Pai, e o Filho é Filho; mas não queiras dizer: O Pai é maior, o Filho menor. Uma só substância, uma só coeternidade, perfeita igualdade. Portanto, é verdadeiro, diz, o meu juízo, porque sou Filho de Deus. Para que, porém, entendas que o Pai está comigo, não sou Filho de tal modo que o tenha abandonado: tomei a forma de servo; mas não perdi a forma de Deus. Falara do juízo; quer falar do testemunho: pois se segue: E na vossa lei está escrito que o testemunho de dois homens é verdadeiro.
+
+@trecho Agostinho | Contra Fausto (liv. 16, cap. 13)
+Acaso os maniqueus caluniam, porque não disse: Na lei de Deus, mas: Na vossa lei está escrito? Quem não reconheceria aqui o modo de falar habitual das Escrituras? Disse, com efeito, vossa lei por ter sido dada a vós, como o Apóstolo chama seu o Evangelho, que contudo declara ter recebido não de homem, mas por revelação de Jesus Cristo.
+
+@trecho Agostinho | sobre João (tratado 36)
+Tem, porém, uma grande questão, e parece que a coisa foi estabelecida com muito mistério, onde Deus disse, Dt 10: “Pela boca de duas ou três testemunhas se firma toda palavra” pois pode acontecer que dois mintam. A casta Susana era pressionada por duas falsas testemunhas; todo o povo mentiu contra Cristo: como, pois, se há de entender: “pela boca de duas ou três testemunhas se firmará toda palavra”, senão porque desse modo, por mistério, foi recomendada a Trindade, na qual está a perpétua estabilidade da verdade? Aceitai, pois, o nosso testemunho, para não sentirdes o juízo; adio o juízo: não adio o testemunho: por isso se segue: Eu sou o que dou testemunho de mim mesmo, e dá testemunho de mim o Pai que me enviou.
+
+@trecho Beda
+Em muitos lugares, com efeito, o Pai dá testemunho ao seu Filho, como é aquilo de Sl 2: “Eu hoje te gerei:” e também Mt 3: “Este é o meu Filho.”
+
+@trecho Crisóstomo | hom. 51
+Ou de outro modo. Se o que foi dito for entendido de modo simples, tem uma questão; pois nos homens foi determinado, com efeito, que pela boca de duas ou três testemunhas se firma toda palavra, porque um só não é digno de fé; em Deus, porém, de que modo isto terá razão? Mas o que foi dito subsistiria também de outro modo; pois nos homens, quando dois testemunham sobre coisa alheia, então o testemunho é verdadeiro; isto, com efeito, é testemunhar dois: se, porém, um deles testemunha para si mesmo, já não são duas testemunhas. A nada mais, pois, disse isto senão a mostrar que nada tem de menos que o Pai: de outro modo não teria dito: Eu, e o Pai que me enviou. Considera também o poder que nada tem diminuído em relação ao Pai: o homem, com efeito, quando for digno de fé por si mesmo, não precisa de testemunho; mas isto em coisa alheia: em coisa própria, porém, como precisa de testemunho alheio, ainda não é digno de fé. Aqui, porém, tudo ao contrário: com efeito, testemunhando em coisa própria, e tendo testemunho de outro, disse que é digno de fé.
+
+@trecho Alcuíno
+Ou então, pode entender-se assim o que se diz, como se dissesse: Se a vossa lei aprova o testemunho de dois homens que poderiam enganar-se e testemunhar muitas coisas; por que razão não dizeis que é verdadeiro o meu testemunho e o do meu Pai, que é firme com a suma estabilidade?
+
+@secao 4 | Vulgata Jo 8,19-20 | atual Jo 8,19-20 | Parma p. 350 (Evangelho), p. 353–354 (comentário)
+
+@evangelho
+Diziam-lhe, pois: Onde está teu pai? Respondeu Jesus: Nem a mim conheceis nem ao meu Pai. Se me conhecêsseis, talvez conhecêsseis também o meu Pai. Estas palavras falou Jesus no gazofilácio, ensinando no templo: e ninguém o prendeu, porque ainda não tinha vindo a sua hora.
+
+@trecho Agostinho | tratado 37
+Aqueles que tinham ouvido do Senhor: Vós julgais segundo a carne, manifestaram o que ouviram: tomaram, com efeito, o pai de Cristo carnalmente: por isso se diz: Diziam-lhe, pois: Onde está teu pai? como se dissessem: Ouvimos-te dizer: Não sou só; mas eu, e o Pai que me enviou: nós vemos só a ti: mostra-nos, pois, que o teu Pai está contigo.
+
+@trecho Teofilato
+Alguns, porém, notam que isto foi proferido pelos judeus como que para injúria e desprezo. Censuravam-no, com efeito, como nascido de fornicação e ignorante do seu próprio genitor, ou como sendo vil aquele que se julgava seu pai, a saber, José; como se dissessem: Desconhecido e ignóbil é o teu pai: por que nos apresentas tantas vezes o pai? Como, pois, perguntavam não como quem quer saber, mas como quem tenta, não responde à questão proposta: por isso se segue: Respondeu Jesus: Nem a mim conheceis, nem ao meu Pai.
+
+@trecho Agostinho | tratado 37
+Como se dissesse: Perguntais: Onde está teu pai? como se me conhecêsseis já, como se fosse tudo isto o que vistes: portanto, porque não me conheceis, por isso não vos mostro o meu Pai. A mim, com efeito, julgais homem; por isso buscais um pai meu que seja homem. Porque, porém, sou uma coisa segundo o que vedes, e outra segundo o que não vedes; e falo do meu Pai, eu oculto, do oculto: é preciso primeiro que me conheçais, e então conhecereis o Pai; e é isto o que acrescenta: Se me conhecêsseis, talvez conhecêsseis também o meu Pai.
+
+@trecho Crisóstomo | hom. 51
+Diz isto, porém, para mostrar que de nada lhes serve dizer que conhecem o Pai, ignorando o Filho.
+
+@trecho Orígenes | tomo 18 sobre João
+Parece, porém, que se contradizem entre si o que aqui se diz: Nem a mim conheceis nem ao meu Pai, e o que foi dito acima: Também me conheceis, e sabeis donde sou. Mas, contudo, o que se diz: Também me conheceis, diz-se a alguns dos jerosolimitanos que diziam: Acaso entenderam de verdade os príncipes que este é o Cristo? o que diz, porém: Nem a mim conheceis, diz-se aos fariseus. Aos jerosolimitanos, contudo, diz nas passagens anteriores: É verdadeiro aquele que me enviou, a quem vós não conheceis. Perguntará, pois, alguém: Como é verdade o que se diz: Se me conhecêsseis, conheceríeis também o meu Pai: se os jerosolimitanos, a quem se diz: Também me conheceis, não conheceram o Pai? Deve-se responder a isto que o Salvador ora fala de si mesmo como de homem, ora segundo a natureza divina: o que diz, pois: Também me conheceis, diz do próprio homem; o que diz, porém: Nem a mim conheceis, da divindade.
+
+@trecho Agostinho | tratado 37
+Que é, com efeito: Se me conhecêsseis, conheceríeis também o meu Pai, senão: Eu e o Pai somos um? abaixo em 10. Quando vês alguém semelhante a outro, é locução cotidiana: Se viste este, viste aquele. Pela semelhança deste modo deste a resposta. Daí também o Senhor: Se me conhecêsseis, diz, conheceríeis também o meu Pai: não porque o Pai é o Filho, mas porque o Filho é semelhante ao Pai.
+
+@trecho Teofilato
+Envergonhe-se o ariano: pois, se segundo ele o Filho é criatura, como quem conhece a criatura conhece também a Deus? Pois quem conhece a substância do anjo não conhece também a divina. Como, pois, quem conhece o Filho conhece também o Pai, o Filho é, portanto, consubstancial ao Pai.
+
+@trecho Agostinho | tratado 37
+Esta palavra, porém, talvez, é dita de modo interpretativo, e parece ser palavra de dúvida: os homens, com efeito, a respeito de coisas que têm por certas, às vezes empregam palavra de dúvida; como se te indignas com o teu servo, e dizes: Desprezas-me? Considera, talvez eu seja o teu senhor: assim também o Senhor, duvidando, repreende os infiéis, quando diz: E talvez conhecêsseis também o meu Pai.
+
+@trecho Orígenes | tomo 18 sobre João
+Convém, porém, ver que os de outra seita julgam que disto se prova manifestamente que o Deus a quem os judeus honravam não é o Pai de Cristo. Se, com efeito, dizem, o Salvador dizia isto aos fariseus, que honravam o Deus provedor do mundo, é manifesto que os fariseus de modo nenhum conheceram o Pai de Jesus, que é outro, diverso do criador do mundo. Isto, porém, dizem sem observar o costume de falar nas Escrituras. Se, com efeito, alguém quisesse apresentar as coisas que são de Deus, instruído pelos pais, mas não viva bem; dizemos que este não tem conhecimento de Deus: por isso também os filhos de Heli se diz que ignoraram a Deus por causa da sua malícia. Assim, pois, também os fariseus ignoraram o Pai: não viviam, com efeito, segundo o edito do criador. Há também outro significado de conhecer a Deus, sendo outra coisa conhecer o Senhor do que simplesmente crer. Diz-se, com efeito, no Salmo 45: Estudai e vede que eu sou Deus.” Quem não confessa que isto está escrito ao povo que crê no criador? Muito, com efeito, difere conhecer crendo e crer somente. Mas aos fariseus, a quem diz: Nem a mim conheceis, nem ao meu Pai, razoavelmente diria: Nem credes no meu Pai: quem, com efeito, nega o Filho, de modo nenhum tem o Pai, a saber, nem segundo a fé nem segundo o conhecimento. Mas a Escritura diz também de outro modo que os que estão unidos a alguém o conhecem. Então, com efeito, Adão conheceu a sua mulher quando se uniu a ela. Se, pois, quem adere à mulher conhece a mulher; também quem adere ao Senhor é um só espírito e conhece a Deus. Se, porém, é assim, os fariseus não conheceram nem o Pai nem o Filho. Depois disto é possível, com efeito, que alguém conheça a Deus e não conheça o Pai. Em infinitas orações proferidas na lei, não achamos ninguém que, orando, dissesse Deus Pai: contudo oravam-no como Deus e Senhor: para não anteciparem a graça derramada por Jesus sobre todo o mundo, que chama todos à filiação, segundo aquilo do Sl 21: “Anunciarei o teu nome aos meus irmãos.”
+
+@ligacao
+Segue-se: Estas palavras falou Jesus no gazofilácio, ensinando no templo.
+
+@trecho Alcuíno
+Gaza, na língua persa, quer dizer riquezas; philatin (φυλάτειν), guardar. Era, porém, um lugar no templo onde se guardavam as riquezas.
+
+@trecho Crisóstomo
+Falava no templo à maneira de mestre; e aqui falava sobre as coisas pelas quais o mordiam e acusavam, porque se faz igual ao Pai.
+
+@trecho Agostinho | mesmo tratado
+Grande, pois, a confiança, sem temor: não sofreria, com efeito, o que não quisesse: por isso se segue: E ninguém o prendeu, porque ainda não tinha vindo a sua hora. Alguns, quando ouvem isto, creem que Cristo esteve sob o fado; mas, se o fado, como alguns entenderam, foi dito de fando, isto é, de falar; como o Verbo de Deus tem fado? Onde estão os fados? No céu, dizes, na ordem e nas revoluções dos astros. Como, pois, tem fado aquele por quem foram feitos o céu e os astros; se a tua vontade, se bem pensas, transcende até os astros? Acaso porque sabes que a carne de Cristo esteve sob o céu, pensas por isso que também o poder de Cristo está sujeito ao céu? Portanto, ainda não viera a sua hora, não aquela em que seria obrigado a morrer, mas aquela em que se dignaria ser morto.
+
+@trecho Orígenes | tomo 18 sobre João
+Em toda parte, porém, se acrescenta: Estas palavras falou Jesus em tal lugar; se atenderes bem, acharás a oportunidade do acréscimo. O gazofilácio é o lugar das moedas oferecidas em honra de Deus e para a dispensação dos pobres. As moedas, porém, são as palavras divinas, que têm impressa a imagem do grande rei. Cada um contribua para a edificação da Igreja, levando ao gazofilácio intelectual o que puder para a honra de Deus e a utilidade comum. Oferecendo todos no gazofilácio do templo, convinha mais que Jesus levasse os dons, que eram as palavras da vida eterna. Falando, pois, Jesus no gazofilácio, por ninguém foi detido: porque os seus discursos eram mais fortes que os dos que queriam prendê-lo, como não haja fraqueza naqueles em quem o Verbo de Deus fala.
+
+@trecho Beda
+Ou de outro modo. Cristo fala no gazofilácio porque proferia aos judeus os seus discursos em parábolas; começou então a abrir-se como um gazofilácio, quando revelou aos seus as coisas celestes: por isso também o gazofilácio estava ligado ao templo: porque o que a lei e os profetas haviam predito figuradamente pertencia ao Senhor.
