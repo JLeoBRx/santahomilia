@@ -1,8 +1,40 @@
 {
  "mudancas": [],
- "duvidas": [],
- "erros_de_parma": [],
+ "duvidas": [
+  {
+   "bloco": "secao 2 trecho 4",
+   "latim": "de quibus dictum es. «Tim 2: «Novit Dominus qui sunt ejus:»",
+   "traducao": "de quem se disse, “2Tm 2: “O Senhor conhece os que são seus:”",
+   "nota": "«es.» → «est,» (D5, l384:2668:307): a leitura é «dictum est, 2 Tim. 2:», de modo que «de quibus dictum est» → «de quem se disse», e a indicação é «2Tm 2»; o latim traz ainda uma aspa de abertura solta antes de «Tim 2:» (duas « e um »), e a tradução a espelha (duas “ e uma ”); ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "latim": "dicit enim Apostolus, 1 Corinth. 14: «Si tradidero corpus meum ita ut ardeam, caritatem autem non habeam, nihil mihi prodest.»",
+   "traducao": "diz, com efeito, o Apóstolo, 1Cor 13: “Se eu entregar o meu corpo de modo que arda, mas não tiver caridade, de nada me aproveita.”",
+   "nota": "«14» → «13» (D5, l385:1068:3147): a citação «Si tradidero corpus meum» é de 1Cor 13,3; «Apostolus» → «o Apóstolo» (Paulo, maiúscula); «Si tradidero corpus meum ita ut ardeam» → «Se eu entregar o meu corpo de modo que arda» (futuro anterior → futuro do subjuntivo); as aspas “ ” espelham as « » do latim."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l384:2668:307",
+   "bloco": "secao 2 trecho 4",
+   "parma": "es.",
+   "le": "dictum est, 2 Tim. 2:",
+   "traducao": "de quem se disse, “2Tm 2: “O Senhor conhece os que são seus:”",
+   "nota": "«es.» → «est,»; «« Tim 2:» → «2 Tim. 2:»."
+  },
+  {
+   "chave": "l385:1068:3147",
+   "bloco": "secao 3 trecho 4",
+   "parma": "14:",
+   "le": "13",
+   "traducao": "diz, com efeito, o Apóstolo, 1Cor 13:",
+   "nota": "«14:» → «13» (1Cor 13,3)."
+  }
+ ],
  "exames": {
-  "secao 1 trecho 17: frases": "O trecho 17 (Agostinho) tem 17 frases no latim, contadas pelos pontos, e 15 na tradução: o latim separa «Sed dicet aliquis.» de «Quando non audiebant» por um ponto e a tradução une as duas com dois-pontos, como manda a lição do ciclo 5 para o ponto antes da fala; e o latim separa ««Qui perseveraverit … erit:».» de «Matth. 10.» por um ponto, enquanto a tradução traz «Mt 10.» na mesma frase que a citação. Nada foi omitido nem acrescentado."
+  "secao 1 trecho 17: frases": "O trecho 17 (Agostinho) tem 17 frases no latim, contadas pelos pontos, e 15 na tradução: o latim separa «Sed dicet aliquis.» de «Quando non audiebant» por um ponto e a tradução une as duas com dois-pontos, como manda a lição do ciclo 5 para o ponto antes da fala; e o latim separa ««Qui perseveraverit … erit:».» de «Matth. 10.» por um ponto, enquanto a tradução traz «Mt 10.» na mesma frase que a citação. Nada foi omitido nem acrescentado.",
+  "secao 2 trecho 4: algarismos": "O latim traz «1» (em «supra 1») e «2» (em «Tim 2:»; a indicação «2 Tim.» vem de «Tim» sem o algarismo, por erro de impressão, D5 l384:2668:307); a tradução traz «1», e «2Tm 2» com o algarismo do livro (2Tm) e o do capítulo (2): o segundo «2» é o da leitura da tabela D5, «dictum est, 2 Tim. 2:». Nada foi acrescentado além da leitura da tabela.",
+  "secao 3 trecho 4: algarismos": "O latim traz «1» e «14» (em «1 Corinth. 14»), e a tradução traz «1» e «13» (em «1Cor 13»): o «14» é erro de impressão de Parma, lido «13» pela tabela D5 (l385:1068:3147), porque a citação «Si tradidero corpus meum» é de 1Cor 13,3. Nada mais foi alterado."
  }
 }

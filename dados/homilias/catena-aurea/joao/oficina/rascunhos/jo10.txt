@@ -3,7 +3,7 @@
 @original latim/jo10.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 6, 2026-12-31); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo10.json
-@parcial secoes 1-1
+@parcial secoes 1-3
 
 @secao 1 | Vulgata Jo 10,1-6 | atual Jo 10,1-6 | Parma p. 370 (Evangelho), p. 371–372 (comentário)
 
@@ -14,7 +14,7 @@ Em verdade, em verdade vos digo: quem não entra pela porta no redil das ovelhas
 Como o Senhor tinha discorrido sobre a cegueira dos judeus, para que não digam: Não é por nossa cegueira que não nos aproximamos de ti, mas nos afastamos de ti, como quem foge de um errante; quer mostrar que não é errante, mas pastor, pondo os sinais do ladrão e do pastor. E primeiro mostra quem é o errante e ladrão, dizendo: Em verdade, em verdade vos digo: quem não entra pela porta no redil das ovelhas, mas sobe por outra parte, esse é ladrão e salteador. Aqui, porém, insinua ocultamente tanto os que foram antes dele, como os que depois dele hão de vir, o Anticristo e os pseudocristos. Chamou, porém, porta as Escrituras: estas, com efeito, abrem o conhecimento de Deus, estas guardam as ovelhas, e não deixam que os lobos sobrevenham, fechando aos hereges a entrada. Quem, pois, não usa das Escrituras, mas sobe por outra parte, isto é, faz para si outro caminho, e não legítimo, este é ladrão. Diz, porém, Sobe, e não Entra, à semelhança do ladrão que quer transpor o muro, e tudo faz com perigo. Dizendo, porém, Por outra parte, insinuou ocultamente também os escribas, que ensinavam mandamentos e doutrinas de homens, e prevaricavam contra a lei. Se, porém, abaixo, diz que ele mesmo é a porta, não convém perturbar-se: pois proclama de modo diferente que ele é pastor e ovelha: porque nos conduz ao Pai, diz-se porta; porque, porém, cuida de nós, pastor.
 
 @trecho Agostinho | tratado 45
-Ou de outro modo. Muitos são os que, segundo certo costume desta vida, se dizem homens bons, que observam, por assim dizer, as coisas mandadas na lei, e não são cristãos, e quase sempre se jactam como os fariseus: Acaso também nós somos cegos? Como, porém, tudo isso que fazem, e não sabem a que fim referir, fazem-no em vão, o Senhor propôs uma semelhança do seu rebanho e da porta pela qual se entra no redil, dizendo: Em verdade, em verdade vos digo: quem não entra pela porta no redil das ovelhas, mas sobe por outra parte, esse é ladrão e salteador. Digam, pois, os pagãos, ou os judeus, ou os hereges: Vivemos bem: se não entram pela porta, que lhes aproveita? Para isto, com efeito, deve aproveitar a cada um o viver bem: para que lhe seja dado viver sempre: porque não se devem dizer que vivem bem os que ignoram, por cegueira, o fim do bem viver, ou o desprezam, por orgulho. Não há, porém, para ninguém verdadeira esperança de viver sempre, se não conhecer a vida, que é Cristo, e por esta porta entrar no redil. Quem, pois, quer entrar no redil, entre pela porta: não só pregue Cristo, mas busque a glória de Cristo, não a sua. Humilde, porém, é a porta, Cristo: quem entra por esta porta, convém que seja humilde, para poder entrar de cabeça sã. Quem, porém, não se humilha, mas se exalta, quer subir pelo muro; por isso é exaltado para cair. Procuram, pois, quase sempre tais homens persuadir até os homens a viver bem e a não ser cristãos: querem subir por outra parte, e roubar e matar. Tais, pois, são ladrões, porque o que é alheio dizem seu; salteadores, porque o que furtam matam.
+Ou de outro modo. Muitos são os que, segundo certo costume desta vida, se dizem homens bons, que observam, por assim dizer, as coisas mandadas na lei, e não são cristãos, e quase sempre se jactam como os fariseus: Acaso também nós somos cegos? Como, porém, tudo isso que fazem, e não sabem a que fim referir, fazem-no em vão, o Senhor propôs uma semelhança do seu rebanho e da porta pela qual se entra no redil, dizendo: Em verdade, em verdade vos digo: quem não entra pela porta no redil das ovelhas, mas sobe por outra parte, esse é ladrão e salteador. Digam, pois, os pagãos, ou os judeus, ou os hereges: Vivemos bem: se não entram pela porta, que lhes aproveita? Para isto, com efeito, deve aproveitar a cada um o viver bem: para que lhe seja dado viver sempre: porque não se devem dizer que vivem bem os que ignoram, por cegueira, o fim do bem viver, ou o desprezam, por orgulho. Não há, porém, para ninguém verdadeira esperança de viver sempre, se não conhecer a vida, que é Cristo, e por esta porta entrar no redil. Quem, pois, quer entrar no redil, entre pela porta: não só anuncie Cristo, mas busque a glória de Cristo, não a sua. Humilde, porém, é a porta, Cristo: quem entra por esta porta, convém que seja humilde, para poder entrar de cabeça sã. Quem, porém, não se humilha, mas se exalta, quer subir pelo muro; por isso é exaltado para cair. Procuram, pois, quase sempre tais homens persuadir até os homens a viver bem e a não ser cristãos: querem subir por outra parte, e roubar e matar. Tais, pois, são ladrões, porque o que é alheio dizem seu; salteadores, porque o que furtam matam.
 
 @trecho Crisóstomo | hom. 58
 Viste como descreveu o ladrão: considera também a definição do pastor: segue-se, com efeito: Quem, porém, entra pela porta, é pastor das ovelhas.
@@ -72,3 +72,112 @@ Significa também o Anticristo, que, enganando por pouco tempo, não terá segui
 
 @trecho Agostinho | tratado 45
 Mas como se resolverá esta questão? Ouvem a voz de Cristo, às vezes, os que não são ovelhas; Judas, com efeito, ouviu, mas era lobo; e não ouvem as ovelhas: alguns, com efeito, dos que crucificaram Cristo, não ouviram, mas eram ovelhas. Mas dirá alguém: Quando não ouviam, não eram ovelhas: a voz ouvida mudou-os, e de lobos fez ovelhas. A mim, porém, ainda me move que por meio de Ezequiel o Senhor repreende os pastores, e diz entre outras coisas das ovelhas, cap. 34: “Não fizestes voltar a errante:” e diz errante, e chama-a ovelha. Não erraria, se ouvisse a voz do pastor; mas errou porque ouviu a voz de um estranho. Digo, pois: “O Senhor conhece os que são seus;” 2Tm 2: conhece os previstos, conhece os predestinados. Estes são as ovelhas, algumas vezes eles mesmos não o sabem; mas o pastor as conhece: muitas ovelhas, com efeito, estão fora, e muitos lobos dentro. Fala, pois, dos predestinados. Há, porém, alguma voz do pastor em que as ovelhas não ouvem os estranhos, em que as não ovelhas não ouvem Cristo. Qual é esta voz? “Quem perseverar até o fim, esse será salvo:” Mt 10. Esta voz não a negligencia o que é próprio, não a ouve o estranho. Segue-se: Este provérbio lhes disse Jesus; eles, porém, não entenderam o que lhes dizia. O Senhor, com efeito, apascenta com as coisas manifestas, exercita com as obscuras. Quando, porém, dois ouvem as palavras do Evangelho, um ímpio, outro piedoso, e talvez sejam tais que ambos não entendam: um diz: É verdade o que disse, e é bom o que disse; mas nós não entendemos: este, porque crê, já bate; é digno de que se lhe abra, se persistir em bater: outro diz: Nada disse; o qual ainda ouvirá, Is 7: “Se não crerdes, não entendereis.”
+
+@secao 2 | Vulgata Jo 10,7-10 | atual Jo 10,7-10 | Parma p. 370 (Evangelho), p. 372–373 (comentário)
+
+@evangelho
+Disse-lhes, pois, de novo Jesus: Em verdade, em verdade vos digo que eu sou a porta das ovelhas. Todos, porém, quantos vieram, são ladrões e salteadores; mas as ovelhas não os ouviram. Eu sou a porta. Por mim, se alguém entrar, será salvo, e entrará e sairá e achará pastagens. O ladrão não vem senão para furtar, e matar, e perder. Eu vim para que tenham vida e a tenham em maior abundância.
+
+@trecho Crisóstomo | hom. 58
+O Senhor, querendo tornar os judeus mais atentos, manifesta o que acima tinha dito: por isso se diz: Diz-lhes, pois, de novo Jesus: Em verdade, em verdade vos digo: Eu sou a porta das ovelhas.
+
+@trecho Agostinho | tratado 45
+Eis que abriu o que tinha posto fechado: ele mesmo é a porta: entremos, e alegremo-nos de ter entrado.
+
+@ligacao
+Segue-se: Todos quantos vieram, são ladrões e salteadores.
+
+@trecho Crisóstomo | como acima
+Não diz isto dos profetas, como dizem os hereges, mas dos sediciosos; por isso, louvando as ovelhas, acrescenta: Mas as ovelhas não os ouviram. Em nenhum lugar, porém, parece louvar os que não obedeceram aos profetas; antes, detrai deles com veemência.
+
+@trecho Agostinho | tratado 45
+Entende, pois: Todos quantos vieram, fora de mim: não vieram, porém, os profetas fora dele, porque com ele vieram os que vieram com a palavra de Deus, os que foram veraces: porque ele mesmo, Verbo e Verdade, havendo de vir, enviava arautos; mas possuía os corações daqueles que tinha enviado: pois ele mesmo recebeu a carne no tempo, ele que é sempre: No princípio, com efeito, era o Verbo: acima em 1. Antes, porém, da sua vinda, pela qual humilde veio na carne, precederam os justos, crendo assim que ele havia de vir, como nós cremos naquele que veio: os tempos variaram, não a fé; a mesma fé, com efeito, une uns e outros; tanto os que creram que havia de vir, como os que creram que veio. Todos quantos, pois, vieram fora dele, foram ladrões e salteadores; isto é, vieram para furtar e matar. Mas as ovelhas não os ouviram; aqueles, a saber, de quem se disse, “2Tm 2: “O Senhor conhece os que são seus:”. Não os ouviram, pois, aqueles em quem não havia a voz de Cristo, errantes, tingindo em vão, seduzindo os míseros. Por que, porém, se disse porta, abre-o acrescentando: Eu sou a porta: por mim, se alguém entrar, será salvo.
+
+@trecho Alcuíno
+Como se dissesse: A esses as ovelhas não ouvem, mas a mim ouvem: porque eu sou a porta: e quem por mim, não fingido, mas verdadeiro, entrar, perseverando será salvo.
+
+@trecho Teofilato
+O Senhor, porém, conduz as ovelhas para fora, às pastagens, pela porta: por isso se segue: E entrará e sairá e achará pastagens. Quais são, porém, estas pastagens senão o deleite futuro, e o repouso para o qual o Senhor nos introduz?
+
+@trecho Agostinho | tratado 45
+Mas que é isto que diz, Entrará e sairá? Entrar na Igreja pela porta, Cristo, é, com efeito, muito bom; sair, porém, da Igreja não é bom. Pode-se, pois, dizer que entramos quando interiormente pensamos algo; e que saímos quando exteriormente fazemos algo, segundo aquilo do Sl 103: “O homem sairá para a sua obra.”
+
+@trecho Teofilato
+Ou então, diz-se que entra aquele que cuida do homem interior, e que sai o que mortifica em Cristo o homem exterior, isto é, os membros que estão sobre a terra: este, com efeito, encontrará pastagens no século futuro.
+
+@trecho Crisóstomo | hom. 58
+Ou então, isto se diz por causa dos apóstolos, que com audácia entraram e saíram, como tornados senhores de todo o orbe terrestre, e ninguém pôde expulsá-los: e tiveram alimento.
+
+@trecho Agostinho | como acima
+Mas deleita-me mais o que ele mesmo de certo modo nos advertiu, quando, prosseguindo, acrescenta: O ladrão não vem senão para furtar.
+
+@trecho Alcuíno
+Como se dissesse: Com razão as ovelhas não ouvem a voz do ladrão, porque o ladrão não vem senão para furtar, usurpando para si a coisa alheia, não instruindo os seus seguidores com os preceitos de Cristo, mas persuadindo-os a viver pelos seus exemplos: por isso se acrescenta: E mate, retirando da fé pela má doutrina, e perca, na condenação eterna. Eles, pois, furtam e matam.
+
+@ligacao
+Eu vim para que tenham vida, e a tenham em maior abundância.
+
+@trecho Agostinho | tratado 45
+Parece-me que disse, Para que tenham vida os que entram, isto é, pela fé que opera pela caridade, fé pela qual entram no redil para viverem, porque “o justo vive da fé;” Rm 1. E para que a tenham em maior abundância, a saber, os que saem, a saber, quando os verdadeiros fiéis morrem, e têm a vida em maior abundância, onde nunca mais morrem. Embora, pois, também aqui, no próprio redil, não faltem pastagens, acharão contudo pastagens onde se saciem, quais achou aquele a quem foi dito, Lc 23: “Hoje estarás comigo no paraíso.”
+
+@trecho Gregório | sobre Ezequiel, hom. 13
+Entrará, pois, para a fé, sairá para a visão; achará, porém, pastagens na saciedade eterna.
+
+@trecho Crisóstomo | hom. 58
+O que diz, porém, O ladrão não vem senão para furtar, e matar, e perder, diz-o dos sediciosos: o que aconteceu à letra, sendo mortos e perdidos todos os que os seguiam; e assim os privaram também da vida presente. Eu, porém, vim para a salvação das ovelhas, para que tenham vida, e a tenham em maior abundância no reino dos céus: e esta é a terceira diferença, pela qual se distingue dos pseudoprofetas.
+
+@trecho Teofilato
+Misticamente, porém, o ladrão é o diabo, que vem tentando, para furtar por pensamentos ilícitos, e matar pelo consentimento, e depois destruir pelas obras.
+
+@secao 3 | Vulgata Jo 10,11-13 | atual Jo 10,11-13 | Parma p. 370 (Evangelho), p. 373–374 (comentário)
+
+@evangelho
+Eu sou o bom pastor. O bom pastor dá a sua vida pelas suas ovelhas. O mercenário, porém, e aquele que não é pastor, de quem as ovelhas não são próprias, vê o lobo que vem, e abandona as ovelhas e foge: e o lobo arrebata e dispersa as ovelhas. O mercenário, porém, foge porque é mercenário e não lhe importam as ovelhas.
+
+@trecho Agostinho | tratado 46
+O Senhor abriu duas coisas que de certo modo tinha proposto fechadas. Primeiro, na verdade, sabemos que ele mesmo é a porta; agora, porém, mostra que é pastor, dizendo: Eu sou o bom pastor. (Tratado 47). Acima, porém, tinha dito que o pastor entra pela porta. Se, pois, ele mesmo é a porta, como entra por si mesmo? Assim como, pois, ele mesmo por si mesmo conhece o Pai, e nós por ele; assim entra no redil por si mesmo, e nós por ele: nós, porque anunciamos Cristo, entramos pela porta; Cristo, porém, anuncia-se a si mesmo: a luz, com efeito, mostra tanto as outras coisas como a si mesma. (Tratado 46). Se, porém, os prepostos da Igreja, que são filhos, são pastores; como é um só o pastor, senão porque todos eles são membros de um só pastor? (Tratado 47). E, na verdade, o fato de ser pastor ele o deu também aos seus membros: pois também Pedro é pastor, e os demais apóstolos pastores, e todos os bons bispos: porta, porém, nenhum de nós se diz: isto reteve-o ele para si como próprio. Não acrescentaria, porém, Bom, se não houvesse também pastores maus: estes são ladrões e salteadores, ou ao menos, quando muito, mercenários.
+
+@trecho Gregório | hom. 14 sobre os Evangelhos
+E acrescenta, dizendo, o modelo da sua bondade, que nós imitemos: O bom pastor põe a sua vida pelas suas ovelhas. Fez o que advertiu, mostrou o que mandou: pôs a sua vida pelas suas ovelhas, para, no nosso mistério, converter o seu corpo e o seu sangue, e saciar com o alimento da sua carne as ovelhas que tinha remido. Foi-nos mostrado, quanto ao desprezo da morte, o caminho que sigamos, posto o modelo ao qual sejamos conformados. O primeiro, para nós, é dispensar misericordiosamente às suas ovelhas os nossos bens exteriores; o último, porém, se for necessário, é entregar até a morte a nossa vida pelas mesmas ovelhas. Quem, porém, não dá pelas ovelhas a sua substância, quando dará por elas a sua vida?
+
+@trecho Agostinho | tratado 47
+Não foi, porém, só Cristo quem fez isto; e contudo, se aqueles que o fizeram são membros dele, o mesmo, ele só, o fez: ele, com efeito, podia fazê-lo sem eles, eles sem ele não podiam.
+
+@trecho Agostinho | Sobre as palavras do Senhor, sermão 50
+Todos, porém, foram bons pastores, não só porque derramaram o sangue, mas porque o derramaram pelas ovelhas: não o derramaram, com efeito, por soberba, mas por caridade. Pois também entre os hereges, os que por causa das suas iniquidades e erros sofreram algumas moléstias, jactam-se com o nome de martírio, para, branqueados com este manto, furtarem mais facilmente, porque são lobos. Não se deve, porém, julgar que todos os que entregam os seus corpos na paixão até aos fogos tenham derramado o sangue pelas ovelhas, mas antes contra as ovelhas: diz, com efeito, o Apóstolo, 1Cor 13: “Se eu entregar o meu corpo de modo que arda, mas não tiver caridade, de nada me aproveita.” Como, porém, tem ao menos pouca caridade quem, mesmo convencido, não ama a unidade? A qual o Senhor, recomendando-a, não quis chamar muitos pastores, mas um só pastor, dizendo: Eu sou o bom pastor.
+
+@trecho Crisóstomo | hom. 50
+Assim, pois, quanto ao mais, o Senhor discorria sobre a sua paixão, mostrando que ela se fazia pela salvação do mundo, e que não veio a ela contra a vontade. Depois mostra de novo os sinais do pastor e do mercenário, quando diz: O mercenário, porém, e aquele que não é pastor, de quem as ovelhas não são próprias, vê o lobo que vem, e abandona as ovelhas e foge.
+
+@trecho Gregório | como acima
+Há, com efeito, alguns que, por amarem mais a substância terrena do que as ovelhas, perdem com razão o nome de pastor: não se chama, com efeito, pastor, mas mercenário, aquele que apascenta as ovelhas do Senhor não por amor íntimo, mas por ganhos temporais. Mercenário, de fato, é aquele que ocupa o lugar do pastor, mas não busca o lucro das almas, cobiça as comodidades terrenas, alegra-se com a honra da prelazia.
+
+@trecho Agostinho | Sobre as palavras do Senhor (sermão 49)
+Busca, pois, outra coisa na Igreja, não busca a Deus: se buscasse a Deus, seria casto, porque a alma tem a Deus por legítimo marido: quem busca de Deus algo fora de Deus, não busca a Deus castamente.
+
+@trecho Gregório | hom., como acima
+Se é, porém, pastor ou mercenário, não se pode conhecer com verdade, se falta a ocasião da necessidade: pois em tempo de tranquilidade muitas vezes permanece na guarda do rebanho, como o verdadeiro pastor, assim também o mercenário; mas o lobo, ao vir, indica com que ânimo cada um permanecia na guarda do rebanho.
+
+@trecho Agostinho | Sobre as palavras do Senhor (sermão 69)
+Lobo, porém, é o diabo, e os que o seguem; pois foi dito, Mt 7, que alguns, vestidos de peles de ovelhas, por dentro são lobos rapaces.
+
+@trecho Agostinho | sobre João (tratado 46)
+Eis que o lobo apanha a garganta da ovelha, o diabo persuadiu ao fiel o adultério, deve ser excomungado; mas, excomungado, será inimigo, armará ciladas, fará mal quando puder: por isso calas, não repreendes: viste o lobo que vinha, e fugiste: com o corpo permaneceste, com o ânimo fugiste: as nossas afeições, com efeito, são movimentos dos ânimos: a alegria é difusão do ânimo, a tristeza, contração, o desejo, progressão do ânimo, o temor é fuga do ânimo.
+
+@trecho Gregório | hom. 14 sobre os Evangelhos
+O lobo vem também sobre as ovelhas quando um injusto qualquer e ladrão oprime a todos os fiéis e humildes. Mas aquele que parecia ser pastor e não era, abandonou as ovelhas e fugiu: porque, enquanto teme dele o perigo para si, não ousa resistir à sua injustiça. Foge, porém, não mudando de lugar, mas retirando o amparo. Mas, contra isto, o mercenário não se inflama de nenhum zelo: porque, enquanto busca só as comodidades exteriores, suporta com negligência os danos interiores do rebanho: por isso se acrescenta: O mercenário, porém, foge porque é mercenário, e não lhe importam as ovelhas. A única causa, pois, de que o mercenário fuja é esta: é mercenário; como se dissesse: Não pode permanecer no perigo das ovelhas aquele que, no fato de presidir às ovelhas, não ama as ovelhas, mas busca o lucro terreno; e por isso treme de se opor ao perigo, para não perder o que ama.
+
+@trecho Agostinho | tratado 46
+Se, porém, os apóstolos foram pastores, não mercenários, por que fugiam quando sofriam perseguição? E isto dizendo o Senhor, Mt 10: “Se vos perseguirem, fugi.” Batamos, estará presente quem abrirá.
+
+@trecho Agostinho | a Honorato (carta 180)
+Fujam, pois, de todo, de cidade em cidade os servos de Cristo, ministros da sua palavra e do seu mistério, quando algum deles é procurado especialmente pelos perseguidores, para que, pelos outros, que não são procurados assim, a Igreja não seja abandonada. Quando, porém, o perigo é comum a todos, isto é, a bispos, clérigos e leigos, os que necessitam de outros não sejam abandonados por aqueles de quem necessitam. Ou, pois, passem todos a lugares fortificados; ou aqueles que têm a necessidade de permanecer não sejam deixados por aqueles por meio dos quais deve ser suprida a necessidade eclesiástica deles. Então, pois, dos lugares em que estamos, premendo a perseguição, devem fugir os ministros de Cristo, quando ali ou não houver povo de Cristo a quem se ministre, ou o ministério necessário puder ser cumprido por outros, para os quais não é a mesma a causa de fugir. Quando, porém, o povo permanece e os ministros fogem, e o ministério é subtraído, que será senão aquela fuga condenável dos mercenários, aos quais não importam as ovelhas?
+
+@trecho Agostinho | sobre João (tratado 46)
+Nos bons, pois, são nomeados a porta, o porteiro, o pastor e as ovelhas; nos maus, os ladrões e salteadores, os mercenários, o lobo.
+
+@trecho Agostinho | Sobre as palavras do Senhor (sermão 49)
+Deve-se amar o pastor, acautelar-se do salteador, tolerar o mercenário. Pois o mercenário é útil enquanto não vê o lobo, o ladrão ou o salteador; quando, porém, tiver visto, foge.
+
+@trecho Agostinho | sobre João (tratado 46)
+Nem, com efeito, se diria mercenário, se não recebesse do que o contrata uma paga. Os filhos esperam com paciência a herança eterna do pai, o mercenário deseja ansiosamente a paga temporal do que o contrata; e contudo pelas línguas de uns e de outros a divina glória de Cristo é divulgada. Daí, pois, fere ele por onde faz o mal, não por onde diz o bem: colhe o cacho, guarda-te do espinho: porque o cacho, às vezes nascido da raiz da videira, pende entre espinhos: muitos, com efeito, na Igreja, buscando as comodidades terrenas, anunciam Cristo, e por meio deles a voz de Cristo é ouvida; e as ovelhas seguem, não o mercenário, mas a voz do pastor por meio do mercenário.
