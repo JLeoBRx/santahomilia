@@ -3,7 +3,7 @@
 @original latim/jo08.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 4, 2026-12-29); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo08.json
-@parcial secoes 1-7
+@parcial secoes 1-9
 
 @secao 1 | Vulgata Jo 8,1-11 | atual Jo 8,1-11 | Parma p. 350 (Evangelho), p. 350–351 (comentário)
 
@@ -312,3 +312,145 @@ E, ainda que ambos estejam juntos, um contudo foi enviado, o outro enviou: porqu
 
 @trecho Crisóstomo | mesma hom.
 Ou de outro modo. Porque logo diziam que não é de Deus e que não guarda o sábado; contrário a isto é o que diz: Porque faço sempre o que lhe agrada: mostrando que também violar o sábado lhe é agradável. De muitos modos, com efeito, se esforça por mostrar que nada faz de contrário ao Pai. E porque falou isto de modo mais humano, acrescenta-se: Falando ele estas coisas, muitos creram nele: como se dissesse o evangelista: Não te perturbes se ouviste de Cristo algo humilde: os que, com efeito, depois de tamanha doutrina ainda não estavam persuadidos, ouvem coisas mais humildes e são persuadidos. Creram, pois, mas não como convinha; mas simplesmente, como que se alegrando e repousando na humildade das palavras: e isto mostra o evangelista nos discursos seguintes, nos quais se narra que de novo o injuriavam.
+
+@secao 8 | Vulgata Jo 8,31-36 | atual Jo 8,31-36 | Parma p. 350 (Evangelho), p. 357–358 (comentário)
+
+@evangelho
+Dizia, pois, Jesus aos judeus que tinham crido nele: Se vós permanecerdes no meu discurso, sereis verdadeiramente meus discípulos, e conhecereis a verdade, e a verdade vos libertará. Responderam-lhe os judeus: Somos descendência de Abraão, e nunca servimos a ninguém. Como dizes tu: Sereis livres? Respondeu-lhes Jesus: Em verdade, em verdade vos digo que todo aquele que comete pecado é servo do pecado. O servo, porém, não permanece na casa para sempre, o Filho, porém, permanece para sempre. Se, pois, o Filho vos libertar, sereis verdadeiramente livres.
+
+@trecho Agostinho | mesmo tratado
+Quis o Senhor fundar profundamente a fé dos que tinham crido, para que não cressem apenas na superfície; e por isso se diz: Dizia, pois, Jesus aos judeus que tinham crido nele: Se vós permanecerdes no meu discurso, sereis verdadeiramente meus discípulos. Ao dizer Se permanecerdes, mostra o que havia no coração deles: sabia, com efeito, que alguns tinham crido, mas não permaneceram: e promete-lhes algo grande, a saber, que se tornem verdadeiramente discípulos seus: no que toca ocultamente alguns que antes se afastaram dele e, tendo-o ouvido e crido, se afastaram, porque não perseveraram.
+
+@trecho Alcuíno | Sobre as palavras do Senhor (sermão 48)
+Todos nós, porém, temos um só mestre, e sob ele somos condiscípulos. Nem por isso somos mestres, porque se fala de lugar superior: mas é mestre de todos aquele que habita em todos nós. Ao discípulo, porém, é pouco aproximar-se; é preciso permanecermos nele; e, se nele não permanecermos, cairemos. Breve é a obra, breve na palavra, grande na obra, se permanecerdes. Que é, com efeito, permanecer nas palavras de Deus, senão não ceder a nenhuma tentação? Se não há trabalho, recebes de graça o prêmio; se há trabalho, atende ao grande prêmio.
+
+@ligacao
+E conhecereis a verdade.
+
+@trecho Agostinho | tratado 40
+Como se dissesse: Porque agora sois crentes; permanecendo, sereis videntes. Não creram, com efeito, porque conheceram; mas creram para conhecer. Que é, com efeito, a fé, senão crer o que não vês; e a verdade, ver o que creste? Se, pois, se permanece no que se crê, chega-se ao que se vê, para que, a saber, contemplemos a própria verdade como é, não por palavras que soam, mas por luz que resplandece. A verdade é incomutável, é pão da mente; restaura, e não falta; muda quem dela se alimenta, ela mesma não se muda no que se alimenta. A própria verdade, porém, é o Verbo de Deus: esta verdade revestiu-se de carne por causa de nós: ocultava-se na carne, não para ser negada, mas para ser adiada; para que na carne padecesse, para que a carne do pecado fosse redimida.
+
+@trecho Crisóstomo | hom. 53
+Ou então, conhecereis a verdade, isto é, a mim: eu, com efeito, sou a verdade. As coisas judaicas eram todas figura, mas a verdade conhecereis de mim.
+
+@trecho Agostinho | Sobre as palavras do Senhor (sermão 48)
+Talvez alguém diga: E de que me serve conhecer a verdade? E por isso acrescenta: E a verdade vos libertará; como se dissesse: Se a verdade não agrada, agrade a liberdade. Ser libertado, com efeito, diz-se propriamente tornar-se livre, como ser sarado é tornar-se são. Isto na palavra grega é mais claro: pois, no costume latino, sobretudo costumamos ouvir esta palavra de modo que quem é libertado se entenda que escapa de perigos, que carece de moléstias.
+
+@trecho Teofilato
+Assim como, porém, acima diz aos infiéis: Morrereis nos vossos pecados; assim aos que permanecem na fé anuncia a absolvição dos pecados.
+
+@trecho Agostinho | 4 da Trindade (cap. 18)
+Donde também a verdade libertará, senão da morte, da corrupção, da mutabilidade? A verdade, com efeito, permanece imortal, incorrupta, incomutável. A verdadeira incomutabilidade, porém, é a própria eternidade.
+
+@trecho Crisóstomo | mesma hom.
+Cabia aos que tinham crido suportar também as repreensões; mas estes logo se enfurecem. Se, porém, convinha que se perturbassem na primeira palavra, mais convenientemente deviam perturbar-se nesta, a saber, que disse: Conhecereis a verdade, para que dissessem: Agora, pois, não conhecemos a verdade: a lei, portanto, é mentira, e o nosso conhecimento? Mas de nenhuma destas coisas tinham cuidado; mas se doem das coisas mundanas: não conheciam, com efeito, outra servidão senão a mundana: por isso se segue: Responderam-lhe os judeus: Somos descendência de Abraão, e nunca servimos a ninguém: como dizes tu: Sereis livres? como se dissessem: Os que são da raça de Abraão, que são livres de nascimento, não convinha chamá-los servos; nunca, com efeito, servimos.
+
+@trecho Agostinho | tratado 41
+Ou então, isto responderam, não os que já tinham crido, mas os que estavam na multidão ainda sem crer. Mas este próprio dito: Nunca servimos a ninguém, segundo a liberdade deste tempo, como dissestes que é verdadeiro? José não foi vendido? Os santos profetas não foram levados ao cativeiro? Ó ingratos, que é isto que Deus continuamente vos lança em rosto, que vos libertou da casa da servidão, se a ninguém servistes? Vós, porém, que falais, como pagáveis tributos aos romanos, se nunca servistes a ninguém?
+
+@trecho Crisóstomo | mesma hom.
+Porque, na verdade, as coisas que eram ditas por Cristo não eram para a vanglória, mas para a salvação: não quis mostrar que eles eram servos de homens, mas do pecado: servidão dificílima, da qual só Deus pode libertar; por isso se segue: Respondeu-lhes Jesus: Em verdade, em verdade vos digo que todo aquele que comete pecado é servo do pecado.
+
+@trecho Agostinho | mesmo tratado
+Muito recomenda o que assim pronuncia: de certo modo, se é lícito dizê-lo, é um juramento seu: Amém, com efeito, interpreta-se verdadeiro, e contudo não foi interpretado, nem o intérprete grego ousou fazê-lo, nem o latino. Pois esta palavra amém é hebraica: não foi, porém, interpretada, para que tivesse a honra do véu do segredo; não para ficar atada, mas para não se aviltar descoberta. Quanto isto está recomendado, conhecei pela própria duplicação. Digo-vos a verdade, a Verdade o diz; que, ainda que não dissesse: Digo a verdade, não poderia de modo nenhum mentir; contudo insiste, de certo modo desperta os que dormem: não quer que seja desprezado o que diz. Todo, diz, judeu, grego, rico, pobre, imperador e mendigo, se comete pecado, é servo do pecado.
+
+@trecho Gregório | 4 dos Morais (cap. 42 ou nos exemplares novos 21)
+Porque quem quer que se sujeita a um desejo perverso, põe há muito sob o senhor da iniquidade o livre colo da mente. Mas contradizemos este senhor quando resistimos à iniquidade que nos tinha apanhado; quando resistimos violentamente ao costume; quando, fazendo penitência, golpeamos a culpa e lavamos com lágrimas as manchas das imundícies.
+
+@trecho Gregório | 25 dos Morais (cap. 20 ou nos exemplares novos 14)
+Quanto mais livremente, porém, alguns praticam as perversidades que querem, tanto mais se obrigam, sujeitos, ao serviço dele.
+
+@trecho Agostinho | mesmo tratado
+Ó miserável servidão! O servo de um homem, às vezes fatigado pelas duras ordens do seu senhor, repousa fugindo: o servo do pecado, para onde foge? Arrasta-o consigo para onde quer que fuja: o pecado, com efeito, que comete está dentro: o prazer passa, o pecado não passa: passou o que deleitava, ficou o que fere. Só pode libertar do pecado aquele que veio sem pecado, e se fez sacrifício pelo pecado: pois se segue: O servo, porém, não permanece na casa para sempre. A casa é da Igreja, o servo é o pecador: muitos pecadores entram na Igreja. Não disse, pois: O servo não está na casa, mas não permanece na casa para sempre. Se, pois, ninguém ali será servo, quem ali estará? Quem se gloriará de estar limpo do pecado? Muito nos aterrou; mas acrescenta: O Filho, porém, permanece para sempre. Portanto, só Cristo estará na sua casa. Acaso, no que diz Filho, é cabeça e corpo? Não foi, com efeito, sem causa que aterrou e deu esperança, aterrou, para não amarmos o pecado, deu esperança, para não desconfiarmos da absolvição do pecado. Esta é, pois, a nossa esperança: que sejamos libertados por um livre: ele mesmo, com efeito, deu o preço, não prata, mas o seu sangue; e por isso se acrescenta: Se, pois, o Filho vos libertou, sereis verdadeiramente livres.
+
+@trecho Agostinho | Sobre as palavras do Senhor (sermão 47)
+Não dos bárbaros, mas do diabo; não do cativeiro do corpo, mas da iniquidade da alma.
+
+@trecho Agostinho | sobre João (tratado 41)
+A primeira liberdade é carecer de crimes; mas esta é liberdade começada, não perfeita: porque a carne deseja contra o espírito, para que não façais as coisas que quereis. A liberdade plena e perfeita, porém, é quando não houver inimizades, quando a última inimiga, a morte, for destruída.
+
+@trecho Crisóstomo | hom. 43
+Ou de outro modo. Porque dissera: Quem comete pecado é servo do pecado: para que não se antecipem e digam: Temos imolações, elas nos podem libertar: por isso introduziu: O servo não permanece na casa para sempre. O Filho permanece para sempre. Faz menção da casa, chamando casa ao principado do Pai, mostrando por transposição das coisas humanas que, assim como o senhor na casa, assim ele tem poder sobre todas as coisas: isto, com efeito, que diz Não permanece, significa: não tem poder de dar; mas o Filho, que é senhor da casa, tem. E por isso os sacerdotes da antiga lei não tinham poder de perdoar pecados por mistérios legais: todos, com efeito, pecaram, também os sacerdotes, que, como diz o Apóstolo, tinham necessidade de oferecer sacrifícios por si mesmos; mas o Filho tem este poder: por isso conclui: Se, pois, o Filho vos libertar, sereis verdadeiramente livres: mostrando que a liberdade mundana, de que se gloriavam, não é verdadeira liberdade.
+
+@trecho Agostinho | tratado 41
+Não queiras, pois, abusar da liberdade para pecar livremente; mas usa-a para não pecar: será, com efeito, livre a tua vontade, se for piedosa; serás livre, se fores servo da justiça.
+
+@secao 9 | Vulgata Jo 8,37-41 | atual Jo 8,37-41 | Parma p. 350 (Evangelho), p. 358–360 (comentário)
+
+@evangelho
+Sei que sois filhos de Abraão; mas procurais matar-me, porque o meu discurso não cabe em vós. Eu falo o que vi junto de meu Pai; e vós fazeis o que vistes junto de vosso pai. Responderam, e disseram-lhe: Nosso pai é Abraão. Disse-lhes Jesus: Se sois filhos de Abraão, fazei as obras de Abraão. Mas agora procurais matar-me, a mim, homem, que vos falei a verdade, que ouvi de Deus. Isto Abraão não fez. Vós fazeis as obras de vosso pai.
+
+@trecho Agostinho | tratado 42
+Os judeus tinham dito que eram livres porque eram descendência de Abraão. Acrescenta-se, pois, o que o Senhor respondeu a isto: Sei que sois filhos de Abraão; como se dissesse: Reconheço que sois filhos de Abraão pela origem da carne, não pela fé do coração: e por isso acrescenta: Mas procurais matar-me.
+
+@trecho Crisóstomo | hom. 53
+Isto, com efeito, acrescentou para que digam: Não temos pecado. Deixando, com efeito, de redargüir toda a vida deles, leva ao meio isto que estava à mão, que ainda queriam fazer. Pouco a pouco, com efeito, afastou-os daquele parentesco, ensinando-os, nisto, a não terem altos pensamentos. Assim como, com efeito, a liberdade e a servidão são pelas obras, assim também o parentesco. Mas para que não dissessem: Isto fazemos com justiça, acrescenta a causa, dizendo: Porque o meu discurso não cabe em vós.
+
+@trecho Agostinho | tratado 42
+Isto é, não cabe no vosso coração, porque não é recebido pelo vosso coração. O discurso de Deus é, com efeito, para os fiéis como o anzol para o peixe: então prende quando é preso; e não se faz injúria aos que são presos: para a salvação, com efeito, e não para a perdição são presos.
+
+@trecho Crisóstomo | mesma hom.
+E não disse: Não acolheis o meu discurso, mas: o meu discurso não cabe em vós, mostrando a altura dos seus dogmas. Mas poderiam dizer: E se falas de ti mesmo? Por isso introduz acrescentando: Eu falo o que vi junto de meu Pai: não tenho, com efeito, só a mesma substância, mas a mesma verdade do Pai.
+
+@trecho Agostinho | tratado 42
+O Senhor, porém, quer que o seu Pai seja entendido como Deus; como se dissesse: Vi a verdade, falo a verdade, porque sou a verdade. Se, pois, o Senhor fala a verdade que viu junto do Pai, viu a si mesmo, fala de si mesmo, porque ele mesmo é a verdade do Pai.
+
+@trecho Orígenes | tomo 20 sobre João
+Esta autoridade manifesta, porém, que o Salvador foi vidente das coisas que estão junto do Pai; enquanto os homens, a quem se faz a revelação, não são videntes.
+
+@trecho Teofilato
+Quando, porém, ouves: O que vi, falo, de modo nenhum entendas visão corporal, mas notícia natural verdadeira e comprovada. Assim como, com efeito, os olhos que veem divisam algo inteiramente e com verdade, e não se enganam; assim eu falo com veracidade as coisas que conheci de meu Pai.
+
+@ligacao
+Segue-se: E vós, o que vistes junto de vosso pai, fazeis.
+
+@trecho Orígenes | tomo 20
+Ainda não nomeia o pai deles. Pouco antes recordou Abraão; mas vai dizer que o outro pai deles é, a saber, o diabo, de quem eram filhos, enquanto eram maus, não enquanto eram homens. O mal, pois, que fazem, o Senhor lho censura e corrige.
+
+@trecho Crisóstomo | mesma hom.
+Outra leitura tem: E vós, o que vistes junto de vosso pai, fazei; como se dissesse: Assim como eu mostro o Pai pelas palavras e pela verdade, assim também vós mostrai Abraão pelas obras.
+
+@trecho Orígenes | como acima
+Também outra leitura tem: E vós, o que ouvistes do Pai, fazei. Tinham ouvido, com efeito, do Pai as coisas que estão escritas na lei e nos profetas. Quem, porém, usar esta palavra contra os que são de outra opinião, mostra que não é outro o Deus que deu a lei e os profetas e o Pai de Cristo. Perguntemos também aos que introduzem duas naturezas, dizendo: É inconveniente que estranhos tenham ouvido do Pai. Se, porém, eram próprios do Salvador e de natureza bem-aventurada, como buscavam matá-lo e não captavam o discurso do Salvador? Eles, porém, receberam com muito mais molestia aquilo que o Senhor proferiu sobre quem era o pai deles: pois confessam que aquele que é pai de muitas nações é o seu pai: por isso se segue: Responderam e disseram: Nosso pai é Abraão.
+
+@trecho Agostinho | tratado 42
+Como se dissessem: Que dirás tu contra Abraão? Pareciam, com efeito, provocá-lo para que dissesse algo mau de Abraão, e lhes fosse ocasião de fazer o que pensavam.
+
+@trecho Orígenes | tomo 20
+Mas o Salvador elimina também isto mesmo como dito falsamente: por isso acrescenta: Disse-lhes Jesus: Se sois filhos de Abraão, fazei as obras de Abraão.
+
+@trecho Agostinho | tratado 42
+E contudo disse acima: Sei que sois filhos de Abraão: por isso não negou a origem deles, mas condena as obras. A carne deles era dele, mas a vida não era.
+
+@trecho Orígenes | no lugar citado
+Ou então, deve-se dizer que acima no grego se tem: Sei que sois semente de Abraão. Para que, pois, isto fique claro, vejamos primeiro a diferença entre semente corporal e filho. É manifesto, com efeito, que a semente tem em si as razões daquele de quem é semente, ainda permanecendo e repousando; o filho, porém, transmutada a semente, e agindo sobre a matéria posta a ele pela mulher, mediante alimentos acrescentados recebe a semelhança do que gera: e, quanto às coisas corporais, se alguém é filho de alguém, subsiste da semente; se, porém, algo é semente, não se faz de todo filho. Como, porém, se julga pelas obras que alguns são semente de Abraão, deve-se ver se talvez não seja por algumas razões seminais, infundidas em certas almas, que convenha imaginar os que são semente de Abraão. Nem todos os homens, pois, são semente de Abraão: nem todos, com efeito, têm tais razões semeadas nas suas almas. Convém, pois, que quem é semente de Abraão se faça dele, por semelhança, também filho. É possível, porém, por negligência e ócio destruir isto que é a sua semente. Os que, porém, eram destinatários do discurso, ainda estavam em esperança: por isso Jesus sabia que ainda eram semente de Abraão, e ainda não tinham destruído a possibilidade de se tornarem filhos de Abraão: por isso lhes diz: Se? sois filhos? de Abraão, fazei as obras de Abraão. Se, porém, além de serem semente de Abraão, tivessem crescido até o aumento da grandeza, captariam a palavra de Jesus. Mas porque não se tinham aproximado de serem filhos, não captam a palavra, mas querem matar a palavra, e como que quebrá-la, não captando a sua grandeza. Se, pois, algum de vós é semente de Abraão, e ainda não capta a palavra de Deus, não procure matar a palavra; mas transmude-se a ser filho de Abraão, e então poderá captar o Filho de Deus. Alguns, porém, escolhem uma das obras de Abraão, aquela, a saber, de Gn 15: “Abraão creu em Deus, e isso lhe foi imputado como justiça.” Mas, concedido-lhes que a fé seja obra, por que não se disse no singular: Fazei a obra de Abraão, mas no plural? Julgo, com efeito, que isto que foi dito equivale a: Fazei todas as obras de Abraão; para que contudo, a partir da história de Abraão tomada alegoricamente, sigamos espiritualmente as suas obras. Nem convém, com efeito, que quem quer ser filho de Abraão vá às uniões com as servas, nem, depois da morte da esposa, na velhice, tome outra esposa.
+
+@ligacao
+Segue-se: Mas agora procurais matar-me, a mim, homem, que vos falei a verdade.
+
+@trecho Crisóstomo | mesma hom.
+A saber, esta verdade: que é igual ao Pai: por isso, com efeito, os judeus procuravam matá-lo. E para mostrar que isto não é contrário ao Pai, acrescenta: Que ouvi de Deus.
+
+@trecho Alcuíno
+Porque ele mesmo, que é a verdade, era gerado por Deus Pai: ouvir, com efeito, nada mais é que ser do Pai.
+
+@trecho Orígenes | como acima
+Matar-me, diz, a mim, homem. Por ora não digo o Filho de Deus: não digo o Verbo, porque o Verbo não morre: digo isto que vedes: porque o que vedes podeis matar, e aquele que não vedes, ofender.
+
+@ligacao
+Segue-se: Isto Abraão não fez.
+
+@trecho Alcuíno
+Como se dissesse: Nisto provais que não sois filhos de Abraão, porque fazeis obras contrárias às obras de Abraão.
+
+@trecho Orígenes | mesmo tomo
+Mas alguém diria a isto que foi dito supérfluo que Abraão não fez o que nos seus tempos não acontecia fazer-se: não tinha nascido, com efeito, nos seus dias Cristo. Mas deve-se dizer: que nos tempos de Abraão nasceu um homem que dizia a verdade que ouvira do Senhor; contudo não foi procurado por Abraão para que o matasse. E sabe que a vinda espiritual de Jesus em nenhum tempo faltou aos santos. A partir disto, pois, compreendo que todo homem que, depois da regeneração e das outras graças feitas divinamente a seu respeito, peca, crucifica de novo o Filho de Deus pelas suas próprias culpas, nas quais voltou; mas isto Abraão não fez.
+
+@ligacao
+Segue-se: Vós fazeis as obras de vosso pai.
+
+@trecho Agostinho | como acima
+Ainda não diz quem é este pai deles.
+
+@trecho Crisóstomo | mesma hom.
+Isto, porém, diz o Senhor querendo tirar-lhes a glória supérflua do parentesco, e persuadi-los a não terem mais esperança de salvação no parentesco natural, mas naquele que é segundo a adoção: isto, com efeito, os impedia de ir a Cristo, porque julgavam que o parentesco de Abraão bastava para a salvação.

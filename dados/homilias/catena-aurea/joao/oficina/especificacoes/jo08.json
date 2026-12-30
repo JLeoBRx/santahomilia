@@ -252,6 +252,108 @@
    "latim": "non enim quo misit Filium, non ibi erat Pater, qui dixit Hier. 33: «Caelum et terram ego impleo»",
    "traducao": "pois não é que onde enviou o Filho, ali não estivesse o Pai, que disse em Jr 33: “Eu encho o céu e a terra”",
    "nota": "Jr 33 (a frase é de Jr 23,24); o número do latim fica; falta o ponto final depois do fecho das aspas; perguntado em G."
+  },
+  {
+   "bloco": "secao 8 trecho 2",
+   "latim": "Nec ideo magistri sumus, quia de loco superiore loquitur",
+   "traducao": "Nem por isso somos mestres, porque se fala de lugar superior",
+   "nota": "Sujeito indeterminado de «loquitur» → «se fala» (alternativa: «alguém fala»)."
+  },
+  {
+   "bloco": "secao 8 trecho 2",
+   "latim": "Breve opus, breve verbo, magnum opere, si manseritis.",
+   "traducao": "Breve é a obra, breve na palavra, grande na obra, se permanecerdes.",
+   "nota": "Sem verbo no latim; acrescentei «é» só na primeira oração; «verbo» (ablativo) → «na palavra»."
+  },
+  {
+   "bloco": "secao 8 trecho 5",
+   "latim": "nam in consuetudine latina maxime in eo censuevimus audire hoc verbum",
+   "traducao": "pois, no costume latino, sobretudo costumamos ouvir esta palavra",
+   "nota": "«censuevimus» → «consuevimus» (tabela D5, l370:395:536): «costumamos»; Vivès também imprime «censuevimus»."
+  },
+  {
+   "bloco": "secao 8 trecho 11",
+   "latim": "ut honorem haberet velamento secreti; non ut esset ligatum, sed ne vilesceret nudatum",
+   "traducao": "para que tivesse a honra do véu do segredo; não para ficar atada, mas para não se aviltar descoberta",
+   "nota": "«ligatum ... nudatum» concordam com «verbum»: «atada ... descoberta» (a palavra «amém», feminino em português: «palavra»)."
+  },
+  {
+   "bloco": "secao 8 trecho 13",
+   "latim": "Quanto autem aliqui liberius peragunt perversa quae volunt, tanto ejus servitio obnoxius obligantur.",
+   "traducao": "Quanto mais livremente, porém, alguns praticam as perversidades que querem, tanto mais se obrigam, sujeitos, ao serviço dele.",
+   "nota": "«obnoxius» concorda com o sujeito de «obligantur» (plural na tradução: «sujeitos»)."
+  },
+  {
+   "bloco": "secao 8 trecho 14",
+   "latim": "An forte in hoc quod dicit Filius, caput et corpus est?",
+   "traducao": "Acaso, no que diz Filho, é cabeça e corpo?",
+   "nota": "«An forte» em pergunta → «Acaso»; sujeito «Filius» como palavra citada; sem negação."
+  },
+  {
+   "bloco": "secao 8 trecho 14",
+   "latim": "Si ergo Filius vos liberavit; vere liberi eritis.",
+   "traducao": "Se, pois, o Filho vos libertou, sereis verdadeiramente livres.",
+   "nota": "O trecho traz «liberavit» (perfeito) e a ordem «Filius vos»; o Evangelho, «vos Filius liberaverit»; traduzi o trecho como está; perguntado em G."
+  },
+  {
+   "bloco": "secao 8 trecho 17",
+   "latim": "Et ideo sacerdotes veteris legis non habebant potestatem per sacramenta legalia peccata dimittere",
+   "traducao": "E por isso os sacerdotes da antiga lei não tinham poder de perdoar pecados por mistérios legais",
+   "nota": "«sacramenta legalia» → «mistérios legais» (critério de Marcos para «sacramentum»); alternativa: «sacramentos legais»; «sacerdotes» → «sacerdotes» (minúscula)."
+  },
+  {
+   "bloco": "secao 9 trecho 3",
+   "latim": "Sic est enim sermo Dei fidelibus tamquam pisci hamus: tunc capit quando capitur",
+   "traducao": "O discurso de Deus é, com efeito, para os fiéis como o anzol para o peixe: então prende quando é preso",
+   "nota": "«capit ... capitur» (jogo de palavras) → «prende ... preso»; no Evangelho «non capit» → «não cabe»; alternativa: «apanha ... apanhado»; perguntado em G."
+  },
+  {
+   "bloco": "secao 9 trecho 4",
+   "latim": "Et non dixit, Non capitis meum sermonem, sed non capit meus sermo in vobis, altitudinem suorum dogmatum ostendens.",
+   "traducao": "E não disse: Não acolheis o meu discurso, mas: o meu discurso não cabe em vós, mostrando a altura dos seus dogmas.",
+   "nota": "«Non capitis» → «Não acolheis» (capere como receber)."
+  },
+  {
+   "bloco": "secao 9 trecho 6",
+   "latim": "Manifestat autem haec auctoritas Salvatorem fuisse visorem eorum quae sunt apud Patrem",
+   "traducao": "Esta autoridade manifesta, porém, que o Salvador foi vidente das coisas que estão junto do Pai",
+   "nota": "«visorem» → «vidente» (aquele que vê); alternativa: «espectador»."
+  },
+  {
+   "bloco": "secao 9 trecho 10",
+   "latim": "Quaeramus etiam ab inferentibus duas naturas, dicentes: A Patre quidem audivisse alienos, inconveniens est.",
+   "traducao": "Perguntemos também aos que introduzem duas naturezas, dizendo: É inconveniente que estranhos tenham ouvido do Pai.",
+   "nota": "«inferentibus» → «que introduzem»; «audivisse alienos» (infinitivo sujeito) → «que estranhos tenham ouvido»; perguntado em G."
+  },
+  {
+   "bloco": "secao 9 trecho 10",
+   "latim": "Illi autem longe molestius acceperunt quam protulerit Dominus, quis eorum esset pater",
+   "traducao": "Eles, porém, receberam com muito mais molestia aquilo que o Senhor proferiu sobre quem era o pai deles",
+   "nota": "Construção obscura: «quam protulerit Dominus, quis eorum esset pater»; li «quam» como comparativo e «quis ... esset pater» como o que o Senhor proferiu; perguntado em G."
+  },
+  {
+   "bloco": "secao 9 trecho 10",
+   "latim": "nam eum qui multarum gentium pater eo, fatentur sui fore patrem",
+   "traducao": "pois confessam que aquele que é pai de muitas nações é o seu pai",
+   "nota": "«eo» → «est» (tabela D5, l371:153:3552): «é pai de muitas nações»; «sui fore patrem» → «é o seu pai»."
+  },
+  {
+   "bloco": "secao 9 trecho 14",
+   "latim": "Vel dicendum, quod supra in graeco habetur: Scio quod semen Abrahae estis.",
+   "traducao": "Ou então, deve-se dizer que acima no grego se tem: Sei que sois semente de Abraão.",
+   "nota": "«Vel» no começo do bloco → «Ou então,»; «dicendum» → «deve-se dizer»; «semen» → «semente» (o comentário distingue semente e filho); perguntado em G."
+  },
+  {
+   "bloco": "secao 9 trecho 14",
+   "latim": "propter quod eis dicit: Si? filii? Abrahae estis, opera Abrahae facite.",
+   "traducao": "por isso lhes diz: Se? sois filhos? de Abraão, fazei as obras de Abraão.",
+   "nota": "Os dois «?» (depois de «Si» e de «filii») são de Parma; nenhuma testemunha foi achada; mantidos nos mesmos lugares; perguntado em G."
+  },
+  {
+   "bloco": "secao 9 trecho 14",
+   "latim": "illud scilicet Gen. 15: «Credidit Abraham Deo, et reputatum eis illi ad justitiam.»",
+   "traducao": "aquela, a saber, de Gn 15: “Abraão creu em Deus, e isso lhe foi imputado como justiça.”",
+   "nota": "«eis» → «est» (tabela D5, l371:1771:2636): «reputatum est illi ad justitiam» → «isso lhe foi imputado como justiça»; Gn 15 (15,6)."
   }
  ],
  "erros_de_parma": [
@@ -310,6 +412,30 @@
    "le": "contrarius",
    "traducao": "fosse contrário a Deus",
    "nota": "«oontrarius» → «contrarius»."
+  },
+  {
+   "chave": "l370:395:536",
+   "bloco": "secao 8 trecho 5",
+   "parma": "censuevimus",
+   "le": "consuevimus",
+   "traducao": "sobretudo costumamos ouvir esta palavra",
+   "nota": "«censuevimus» → «consuevimus»."
+  },
+  {
+   "chave": "l371:153:3552",
+   "bloco": "secao 9 trecho 10",
+   "parma": "eo,",
+   "le": "est",
+   "traducao": "é o seu pai",
+   "nota": "«eo» → «est»."
+  },
+  {
+   "chave": "l371:1771:2636",
+   "bloco": "secao 9 trecho 14",
+   "parma": "eis",
+   "le": "est",
+   "traducao": "isso lhe foi imputado como justiça",
+   "nota": "«eis» → «est»."
   }
  ],
  "exames": {
