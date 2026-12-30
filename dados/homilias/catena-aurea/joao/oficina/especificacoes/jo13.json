@@ -534,6 +534,132 @@
    "latim": "dum non rediturus ad veniam, ad traditionis perfidiam nocte Judas exisse perhibetur.",
    "traducao": "dado que Judas, que não voltaria para o perdão, é referido como tendo saído de noite para a perfídia da traição.",
    "nota": "«2 Moral. (cap. 2)» → «2 dos Morais (cap. 2)» (tabela); «dum non rediturus» → «dado que ... não voltaria»; «perhibetur» → «é referido»."
+  },
+  {
+   "bloco": "secao 5 trecho 1",
+   "latim": "Post evenientia ex prodigiis, nec non ex transfiguratione praeconia",
+   "traducao": "Depois dos acontecimentos pelos prodígios, e também dos louvores pela transfiguração",
+   "nota": "Indicação «(tomo 52)» → «tomo 32» (tabela D5, l413:743:1173); só o número muda; a indicação aparece duas vezes (também no último trecho, l413:1660:3552)."
+  },
+  {
+   "bloco": "secao 5 trecho 1",
+   "latim": "Post evenientia ex prodigiis, nec non ex transfiguratione praeconia, initium glorificandi Filii hominis fuit exitus Judae a loco ubi morabatur Jesus, cum satana, qui eum ingressus est",
+   "traducao": "Depois dos acontecimentos pelos prodígios, e também dos louvores pela transfiguração, o começo da glorificação do Filho do homem foi a saída de Judas do lugar onde morava Jesus, com satanás, que entrou nele",
+   "nota": "«praeconia» → «louvores»; «Post evenientia ... praeconia» (elíptico): traduzi à letra; «satana» → «satanás» (minúscula); perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 1",
+   "latim": "«Exuens principatus et potestates, traduxit confidenter triumphans in ligno» et illud ibid. 1: «Concilians per sanguinem crucis suae sive quae in terris sive quae in caelis sunt:»",
+   "traducao": "“Despojando os principados e potestades, levou-os confiadamente em triunfo no lenho” e aquilo, ibid. 1: “Reconciliando pelo sangue da sua cruz, quer as que estão na terra quer as que estão nos céus:”",
+   "nota": "«ad Coloss. 2» → «Cl 2»; «ibid.» mantido como «ibid.» (precedente de portugues/ para a abreviatura); «in ligno» → «no lenho»; a nota 2 de Parma (p. 401) traz «in ligno crucis suae» (Nicolai); perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 1",
+   "latim": "quia non est Christum glorificari, nisi cum eo quoque glorificetur et Pater.",
+   "traducao": "porque não há glorificar-se Cristo sem que com ele também se glorifique o Pai.",
+   "nota": "«non est ... nisi» → «não há ... sem que»; «glorificetur» → «se glorifique»."
+  },
+  {
+   "bloco": "secao 5 trecho 2",
+   "latim": "Haec autem via eas quae ceciderant, cogitationes discipulorum restituit",
+   "traducao": "Este caminho, porém, restituiu os pensamentos dos discípulos que tinham caído",
+   "nota": "«via» (modo) → «caminho»; «eas quae ceciderant» liga-se a «cogitationes»."
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "latim": "«justi fulgebunt sicut sol in regno Patris sui:». Matth. 13.",
+   "traducao": "“os justos resplandecerão como o sol no reino de seu Pai:”. Mt 13.",
+   "nota": "O latim traz «:» antes do fecho e ponto depois; mantive; «Matth.» → «Mt»."
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "latim": "sicut non est dictum 1 Corinth. 10. Petra significabat Christum; sed «petra erat Christus.»",
+   "traducao": "como não foi dito, em 1Cor 10, A pedra significava Cristo; mas “a pedra era Cristo.”",
+   "nota": "«1 Corinth. 10.» com ponto, mantido; «Petra» no início da citação sem aspas, como no latim."
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "latim": "Solet enim loqui Scriptura, res significantes, tamquam illa quae significantur appellans.",
+   "traducao": "A Escritura costuma, com efeito, falar das coisas que significam chamando-as como as que são significadas.",
+   "nota": "«res significantes» → «das coisas que significam» (as coisas significantes)."
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "latim": "Si Filius clarificatus est in eo, quia non venit facere voluntatem suam, sed voluntatem ejus qui eum misit; et Deus clarificabit eum in semetipso",
+   "traducao": "Se o Filho foi clarificado nele, porque não veio fazer a sua vontade, mas a vontade daquele que o enviou; também Deus o clarificará em si mesmo",
+   "nota": "O Evangelho diz «Si Deus»; o comentário traz «Si Filius»; traduzi o latim e perguntei em G."
+  },
+  {
+   "bloco": "secao 5 trecho 4",
+   "latim": "Nec sane de tempore tacuit, dicens: Et continuo clarificabit eum ut quia prodeunte ad proditionem Juda, gloriam quae sibi post passionem, consecuta resurrectione, futura esset, significasset in praesens, eam qua in se Deus eum clarificaturus esset, in posterum reservaret",
+   "traducao": "Nem silenciou, com efeito, sobre o tempo, dizendo: E logo o clarificará, de modo que, tendo significado, partindo Judas para a traição, para o presente a glória que lhe viria depois da paixão, seguida a ressurreição, reservaria para o futuro aquela com que Deus o havia de clarificar em si",
+   "nota": "«ut quia» → «de modo que»; «sane» → «com efeito»; construção difícil; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 5",
+   "latim": "Hoc vero quod sequitur, Et Deus clarificatus est in eo, quid significet interrogo; et cum non alius sit Filius hominis neque alius Filius Dei: Verbum enim caro factum est, supra 1; requiro quis in hoc Filio hominis, qui et Filius Dei est, glorificatus sit Deus.",
+   "traducao": "O que se segue, porém, E Deus foi clarificado nele, pergunto o que significa; e, como não é um o Filho do homem e outro o Filho de Deus: o Verbo, com efeito, se fez carne, acima em 1; pergunto quem, neste Filho do homem, que é também Filho de Deus, foi glorificado como Deus.",
+   "nota": "«supra 1» → «acima em 1»; «Verbum» → «Verbo»; «requiro quis ... glorificatus sit Deus» → «pergunto quem ... foi glorificado como Deus»."
+  },
+  {
+   "bloco": "secao 5 trecho 5",
+   "latim": "De eo vero quod glorificatum in Filio hominis Deum Deus glorificat in seipso; in quo relicta facultas exerendae impietatis existimatur, ne secundum naturae veritatem verus Deus Christus sit? numquid enim extra se est quod glorificat in seipso?",
+   "traducao": "Daquilo, porém, que Deus glorifica em si mesmo o Deus glorificado no Filho do homem; no que se julga deixada a faculdade de exercer a impiedade, para que, segundo a verdade da natureza, Cristo não seja verdadeiro Deus? acaso, com efeito, está fora de si o que glorifica em si mesmo?",
+   "nota": "«exerendae» → «de exercer»; a nota 9 (p. 401) traz «Al. execrandae»; «numquid» → «acaso»; a oração com «?» e minúscula depois de «?» fica como no latim; construção difícil; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "quantum enim ad corporalia divinior quaedam apparitio contigit in tabernaculo, necnon in facie Moysi cum Deo locuti quantum ad anagogiam vero gloria? Dei dicitur esse quae apparuit",
+   "traducao": "quanto às coisas corporais, com efeito, sucedeu no tabernáculo uma aparição mais divina, e também na face de Moisés, que falara com Deus; quanto à anagogia, porém, diz-se que é de Deus a glória que apareceu",
+   "nota": "«gloria?» com «?» solto, traduzido sem o sinal (perguntado em G); «anagogiam» → «anagogia» (sem precedente em portugues/); «necnon» → «e também»."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "quoniam deificatus ac transcendens cuncta materialia intellectus, ut scrutetur divinam visionem in his quae cernit, deificatur: ut hoc sit tropice quod glorificata est facies Moysi, eo facto divino secundum intellectum.",
+   "traducao": "porque o intelecto deificado e transcendendo todas as coisas materiais, para escrutar a visão divina nas coisas que vê, é deificado: de modo que seja isto, tropicamente, o ter sido glorificada a face de Moisés, feito isso divino segundo o intelecto.",
+   "nota": "«deificatus ... deificatur» → «deificado ... é deificado»; «tropice» → «tropicamente»; «eo facto» → «feito isso»."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "Nulla autem comparatio fuit excellentiae Christi ad cognitionem Moysi glorificantem faciem animae ejus",
+   "traducao": "Nenhuma comparação houve, porém, da excelência de Cristo com o conhecimento de Moisés, que glorifica a face da sua alma",
+   "nota": "«glorificantem» concorda com «cognitionem» (conhecimento que glorifica)."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "Qui cum sit splendor gloriae et figura substantiae ejus:» quinimmo proveniunt ab hac totius gloriae luce singulares splendores ad totam rationalem creaturam",
+   "traducao": "Que, sendo esplendor da glória e figura da sua substância:” antes, procedem desta luz de toda a glória esplendores singulares para toda a criatura racional",
+   "nota": "«Hebr. 1» → «Hb 1»; fecho de aspas sem abertura no meio do texto («splendor»: o latim abre « antes de «Qui»); aspas pareadas conferidas no medir."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "nam qui libera facie divinam gloriam intuentur, secundum eamdem transfigurantur imaginem a gloria glorificati in glorificantium gloriam.",
+   "traducao": "pois os que, de face livre, contemplam a glória divina, são transfigurados segundo a mesma imagem, da glória dos glorificados na glória dos que glorificam.",
+   "nota": "«a gloria glorificati in glorificantium gloriam» → «da glória dos glorificados na glória dos que glorificam» (2Cor 3,18 adaptado)."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "Et quia «nullus novit Patrem nisi Filius, et cui revelavit Filius:» Matth. 11, debebat autem ex dispensatione depromere Patrem Filius; ob hoc etiam Deus glorificatus in illo dignoscitur.",
+   "traducao": "E porque “ninguém conhece o Pai senão o Filho, e aquele a quem o Filho o revelou:” Mt 11, devia, porém, o Filho, pela dispensação, fazer sair do segredo o Pai; por isso também Deus é reconhecido como glorificado nele.",
+   "nota": "«depromere» → «fazer sair do segredo»; «dignoscitur» → «é reconhecido»."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "Vel hoc quod est, Et Deus clarificatus est in eo, cum illo perscrutaberis infra 14: Qui me videt, et Patrem meum videt",
+   "traducao": "Ou, o que é, E Deus foi clarificado nele, perscrutá-lo-ás com aquilo, abaixo em 14: Quem me vê, vê também o meu Pai",
+   "nota": "«Vel» no meio do bloco → «Ou»; «infra 14» → «abaixo em 14»; futuro «perscrutaberis» → «perscrutá-lo-ás» (a leitura é a de que se examine); perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "et decebat praeponentem majorem rependere gloriam.",
+   "traducao": "e convinha que o muito poderoso retribuísse maior glória.",
+   "nota": "«praeponentem» → «praepotentem» (tabela D5, l414:639:3214): «o muito poderoso»; «decebat» → «convinha»."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "Deinceps quoniam statim haec erant futura (dico autem Filium hominis in Deo glorificari), ob hoc subjecit: Et continuo glorificabit eum.",
+   "traducao": "Em seguida, como logo estas coisas haviam de ser (digo, o ser o Filho do homem glorificado em Deus), por isso acrescentou: E logo o glorificará.",
+   "nota": "«quoniam» causal inicial → «como»; parênteses mantidos (contagem igual)."
   }
  ],
  "erros_de_parma": [
@@ -584,6 +710,30 @@
    "le": "veritati",
    "traducao": "para a verdade",
    "nota": "«veritatis» → «veritati»."
+  },
+  {
+   "chave": "l413:743:1173",
+   "bloco": null,
+   "parma": "52).",
+   "le": "32",
+   "traducao": "tomo 32",
+   "nota": "«tomo 52» → «tomo 32» (indicação)."
+  },
+  {
+   "chave": "l413:1660:3552",
+   "bloco": null,
+   "parma": "52",
+   "le": "32",
+   "traducao": "tomo 32",
+   "nota": "«tomo 52» → «tomo 32» (indicação)."
+  },
+  {
+   "chave": "l414:639:3214",
+   "bloco": "secao 5 trecho 6",
+   "parma": "praeponentem",
+   "le": "praepotentem",
+   "traducao": "o muito poderoso",
+   "nota": "«praeponentem» → «praepotentem»."
   }
  ],
  "exames": {}
