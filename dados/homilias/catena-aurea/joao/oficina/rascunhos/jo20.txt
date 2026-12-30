@@ -3,7 +3,6 @@
 @original latim/jo20.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 6, 2026-12-31); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo20.json
-@parcial secoes 1-2
 
 @secao 1 | Vulgata Jo 20,1-9 | atual Jo 20,1-9 | Parma p. 452 (Evangelho), p. 452–453 (comentário)
 
@@ -200,3 +199,136 @@ Enquanto, porém, vinha com as outras, então, segundo Mateus, Jesus lhes saiu a
 
 @trecho Beda
 Misticamente, porém, Maria, que se interpreta senhora iluminada iluminadora, ou estrela do mar, significa a Igreja, que se diz Madalena, isto é, da torre: pois Magdalon em grego se diz, em latim, torre, por aquilo que se diz no Sl 60: “Tornou-se para mim torre de fortaleza.” Naquilo, porém, que esta mulher anunciou aos discípulos que Cristo ressuscitara, todos são advertidos, sobretudo aqueles a quem foi confiado o ofício de pregar, de que, se algo lhe foi revelado do céu, o ofereçam solicitamente aos próximos.
+
+@secao 3 | Vulgata Jo 20,19-25 | atual Jo 20,19-25 | Parma p. 452 (Evangelho), p. 456–457 (comentário)
+
+@evangelho
+Como, pois, já era tarde naquele dia, o primeiro dia da semana, e as portas estavam fechadas onde estavam os discípulos reunidos por medo dos judeus, veio Jesus, e ficou em pé no meio, e lhes disse: Paz a vós; e, tendo dito isto, mostrou-lhes as mãos e o lado. Alegraram-se, pois, os discípulos, vendo o Senhor. Disse-lhes, pois, outra vez: Paz a vós: Assim como o Pai me enviou, também eu vos envio. Tendo dito isto, soprou, e disse-lhes: Recebei o Espírito Santo. Aqueles a quem perdoardes os pecados, são-lhes perdoados; e aqueles a quem retiverdes, retidos estão. Tomé, porém, um dos doze, que se chama Dídimo, não estava com eles quando veio Jesus. Disseram-lhe, pois, os outros discípulos: Vimos o Senhor. Mas ele lhes disse: Se eu não vir nas suas mãos a marca dos cravos, e não puser o meu dedo no lugar dos cravos, e não puser a minha mão no seu lado, não crerei.
+
+@trecho Crisóstomo | hom. 85
+Ouvindo os discípulos o que Maria anunciou, era consequente que ou descressem ou, crendo, se doessem, porque não os julgara dignos da sua visão. Estes pensamentos, pois, considerando, não deixou passar nem um só dia; mas, pelo fato de que sabiam que já ressuscitara, estando eles sedentos de ver e temerosos, apresentou-se a eles quando se fez tarde: por isso se segue: Como, pois, já era tarde naquele dia, o primeiro dia da semana, e as portas estavam fechadas onde estavam os discípulos reunidos por medo dos judeus.
+
+@trecho Beda
+Nisto se mostra a fraqueza dos apóstolos, que, de portas fechadas, permanecem reunidos dentro por temor dos judeus, por cujo medo antes se tinham dispersado: Veio Jesus, e ficou em pé no meio. Por isso, porém, apareceu tarde, porque era consequente que então estivessem sobretudo temerosos.
+
+@trecho Teofilato
+Ou então, porque esperava que todos se reunissem. De portas fechadas, porém, para mostrar que ressuscitou do mesmo modo, estando a pedra posta sobre o monumento.
+
+@trecho Agostinho | no sermão da Páscoa
+Alguns, porém, se perturbam tanto com este assunto, que quase correm perigo, apresentando contra os milagres divinos os preconceitos dos seus raciocínios: assim, com efeito, disputam: Se era corpo, se ressuscitou do sepulcro o que pendeu no madeiro, como pôde entrar por portas fechadas? Se compreendes o modo, não é milagre: onde falha a razão, ali está a edificação da fé.
+
+@trecho Agostinho | sobre João (tratado 121)
+Não obstaram as portas fechadas à mole do corpo, em que havia divindade: aquele, com efeito, pôde entrar sem que elas se abrissem, em cujo nascimento a virgindade da mãe permaneceu inviolada.
+
+@trecho Crisóstomo | como acima
+Mas é admirável como não o julgaram um fantasma. Mas isso foi porque a mulher, que os precedera, operou neles muita fé. Mas também ele mesmo, pela visão, se mostrou manifesto a eles, e pela voz firmou a mente flutuante deles: por isso se segue: E disse-lhes: Paz a vós; isto é, não vos alvoroceis: no que também menciona a palavra que dissera antes da cruz, acima em 14: Dou-vos a minha paz; e de novo: Em mim tereis paz.
+
+@trecho Gregório
+E porque a fé dos que olhavam duvidava quanto àquele corpo, que podia ser visto, mostrou-lhes logo as mãos e o lado: por isso se segue: E, tendo dito isto, mostrou-lhes as mãos e o lado. Os cravos, com efeito, tinham fixado as mãos, a lança abrira o lado: ali, para sarar os corações dos que duvidavam, foram conservados os vestígios das feridas.
+
+@trecho Crisóstomo | hom. 85
+E porque antes da cruz lhes dissera, acima em 16: De novo vos verei, e o vosso coração se alegrará: isto se cumpre pelo fato: por isso se segue: Alegraram-se os discípulos, vendo o Senhor.
+
+@trecho Agostinho | 22 da Cidade de Deus (cap. 19)
+A claridade, com que os justos resplandecerão como o sol no reino de seu Pai, deve-se crer que no corpo de Cristo, quando ressuscitou, foi antes escondida aos olhos dos discípulos do que faltou (pois não a suportaria o olhar humano e fraco), quando ele devia ser observado pelos seus de modo que pudesse ser reconhecido.
+
+@trecho Crisóstomo | mesma hom.
+Todas estas coisas, porém, os induziam à fé certíssima. Como, porém, tinham um combate inexpugnável contra os judeus, de novo lhes anuncia a paz: por isso se segue: Disse-lhes, pois, outra vez: Paz a vós.
+
+@trecho Beda
+A repetição é confirmação; ou repete por isso, porque é gêmea a virtude da caridade; ou porque é ele quem fez de ambos um.
+
+@trecho Crisóstomo | como acima
+Ao mesmo tempo também demonstra a eficácia da cruz, pela qual dissolveu todas as tristezas, e conferiu todos os bens; e isto é a paz. Às mulheres, porém, foi anunciada acima a alegria, porque naquele gênero estava na tristeza, e recebeu esta maldição, dizendo o Senhor, Gn: “Em dor parirás.” Como, pois, todos os impedimentos foram destruídos, e tudo foi endireitado; quanto ao resto acrescenta: Assim como o Pai me enviou, também eu vos envio.
+
+@trecho Gregório
+O Pai, com efeito, enviou o Filho, ele que o constituiu para a redenção do gênero humano. Assim, pois, se diz: Assim como o Pai me enviou, também eu vos envio; isto é, com aquela caridade vos amo, quando vos envio entre o escândalo dos perseguidores, com que o Pai me ama, a quem fez vir para tolerar as paixões.
+
+@trecho Agostinho | tratado 121
+Sabemos, porém, que o Filho é igual ao Pai; mas aqui reconhecemos palavras de mediador. Mostra-se, com efeito, intermediário ao dizer: Ele a mim e eu a vós.
+
+@trecho Crisóstomo | hom. citada
+Assim, pois, elevou o ânimo deles, tanto pelo que fora feito como pela dignidade de quem envia; e não se faz ainda súplica ao Pai, mas com a sua autoridade lhes dá poder: por isso se segue: Tendo dito isto, soprou, e disse-lhes: Recebei o Espírito Santo.
+
+@trecho Agostinho
+4 da Trindade (cap. 20). Aquele sopro corpóreo, pois, não foi a substância do Espírito Santo, mas demonstração, por significação conveniente, de que o Espírito Santo procede não só do Pai, mas também do Filho. Quem, com efeito, tão demente diria que foi um outro o Espírito que soprando deu, e outro o que depois da sua ascensão enviou?
+
+@trecho Gregório | hom. 26 sobre os Evangelhos
+Por que, pois, é dado primeiro na terra aos discípulos, e depois enviado do céu? Senão porque são dois os preceitos da caridade, a saber, o amor de Deus e o amor do próximo. Na terra é dado o Espírito, para que se ame o próximo; do céu é dado o Espírito, para que se ame a Deus. Assim como, pois, a caridade é uma e os preceitos dois; assim o Espírito é um e dois os dados, dados primeiro pelo Senhor estando na terra, depois é dado do céu, porque pelo amor do próximo se aprende de que modo se deve chegar ao amor de Deus.
+
+@trecho Crisóstomo | no lugar citado
+Alguns, porém, dizem que não deu o Espírito, mas os dispôs aptos, pelo sopro, à recepção do Espírito. Se, com efeito, Daniel, vendo um anjo, sofreu êxtase da mente, que não teriam sofrido eles, recebendo aquela graça inefável, se não tivesse instruído antes os seus discípulos? Ninguém, porém, pecará, dizendo que então receberam certo poder da graça espiritual, não para que ressuscitem mortos e façam milagres, mas para que perdoem os pecados: por isso se segue: Aqueles a quem perdoardes os pecados, são-lhes perdoados; e aqueles a quem retiverdes, retidos lhes estão.
+
+@trecho Agostinho | tratado 121
+A caridade da Igreja, que se difunde pelo Espírito Santo em nossos corações, perdoa os pecados dos que participam dela; mas dos que não participam dela, retém: por isso, depois que disse: Recebei o Espírito Santo, acrescentou logo a respeito da remissão e da retenção dos pecados.
+
+@trecho Gregório | hom. 26, como acima
+Deve-se saber, porém, que os que antes tiveram o Espírito Santo, para que também eles vivessem inocentemente e na pregação fossem úteis a alguns, por isso o receberam abertamente depois da ressurreição do Senhor, para que pudessem ser úteis não a poucos, mas a muitos. Apraz, pois, considerar a que cume de glória foram levados aqueles discípulos chamados a tão grandes encargos de humildade. Eis que não só ficam seguros de si mesmos, mas também recebem o principado do juízo supremo, para que em lugar de Deus retenham os pecados de uns, e perdoem os de outros. Os bispos fazem agora na Igreja as vezes deles, e recebem a autoridade de desligar e ligar os que recebem o grau de governo. Grande honra, mas grave é o peso desta honra. Duro, com efeito, é que quem não sabe manter o governo da sua própria vida, se faça juiz da vida alheia.
+
+@trecho Crisóstomo | hom. 85
+O sacerdote, com efeito, ainda que tenha dispensado bem a própria vida, se não tiver tido com diligência o cuidado da dos outros, vai com os perniciosos à geena. Sabendo, pois, a magnitude do perigo, tributai-lhes muita devoção, ainda que não sejam muito nobres. Não é justo, porém, ser julgado por aqueles que estão sujeitos ao principado. E se a vida deles for muito censurável, em nada serás lesado nas coisas que lhes foram confiadas por Deus: pois nem o sacerdote, nem mesmo um anjo ou um arcanjo, pode operar algo nas coisas que foram dadas por Deus: mas o Pai e o Filho e o Espírito Santo dispensam tudo; o sacerdote, porém, empresta a sua língua e a sua mão: pois não seria justo que, pela malícia de outro, fossem lesados, quanto aos símbolos da nossa salvação, os que vêm à fé. Estando, porém, reunidos todos os discípulos, só Tomé faltava, por causa da dispersão que já se fizera: por isso se diz: Tomé, porém, um dos doze, que se chama Dídimo, não estava com eles, quando veio Jesus.
+
+@trecho Alcuíno
+Dídimo, em grego, em latim gêmeo ou duvidoso, pela dúvida do coração em crer: Tomé, abismo, porque penetrou com fé certa a profundidade da divindade.
+
+@trecho Gregório | como acima
+Não foi por acaso, porém, que aquele discípulo escolhido faltou então: a clemência superna agiu, com efeito, de modo admirável, para que o discípulo duvidoso, enquanto palpava no seu mestre as feridas da carne, em nós sarasse as feridas da infidelidade. Mais, com efeito, nos aproveitou à fé a infidelidade de Tomé do que a fé dos discípulos que criam: porque, enquanto ele é reconduzido à fé palpando, a nossa mente, posta de lado toda dúvida, se solidifica na fé.
+
+@trecho Beda
+Pode-se, porém, perguntar por que aqui o evangelista diz que Tomé faltou então, quando Lucas escreve que os dois discípulos que iam a Emaús, tendo voltado a Jerusalém, encontraram os onze reunidos. Mas dá-se a entender que houve algum intervalo, em que Tomé saíra por uma hora, e Jesus, vindo, ficou em pé no meio deles.
+
+@trecho Crisóstomo | hom. 86
+Assim como crer simplesmente e de qualquer modo é de facilidade; assim investigar muito é de mente grossíssima: e por isso Tomé é acusado: pois, dizendo os apóstolos: Vimos o Senhor, não creu, não tanto descrendo deles, quanto julgando impossível a coisa: por isso se segue: Disseram-lhe, pois, os outros discípulos: Vimos o Senhor. Mas ele lhes disse: Se eu não vir nas suas mãos a marca dos cravos, e não puser o meu dedo no lugar dos cravos, e não puser a minha mão no seu lado, não crerei. Sendo, com efeito, mais grosseiro que os outros, buscava a fé que é pelo sentido mais grosseiro, a saber, o tato, e nem aos olhos cria: por isso não lhe bastou dizer: Se eu não vir, mas acrescentou: E puser o meu dedo no lugar dos cravos, e puser a minha mão no seu lado, não crerei.
+
+@secao 4 | Vulgata Jo 20,26-31 | atual Jo 20,26-31 | Parma p. 452 (Evangelho), p. 457–458 (comentário)
+
+@evangelho
+E depois de oito dias estavam de novo os seus discípulos dentro, e Tomé com eles. Veio Jesus, estando as portas fechadas, e ficou em pé no meio, e lhes disse: Paz a vós. Depois diz a Tomé: Põe aqui o teu dedo, e vê as minhas mãos; e traze a tua mão, e mete-a no meu lado: e não sejas incrédulo, mas fiel. Respondeu Tomé, e disse-lhe: Meu Senhor, e meu Deus. Diz-lhe Jesus: Porque me viste, Tomé, creste: bem-aventurados os que não viram e creram. Muitos outros sinais, na verdade, fez também Jesus na presença dos seus discípulos, que não estão escritos neste livro. Estes, porém, foram escritos para que creiais que Jesus é o Cristo, Filho de Deus, e para que, crendo, tenhais vida em seu nome.
+
+@trecho Crisóstomo | hom. 86
+Considera a clemência do Dominador: como também por uma só alma mostrou a si mesmo com as feridas, e vem para salvar um. E sem dúvida os discípulos que anunciavam eram dignos de fé, e também ele que prometia; mas contudo, porque só Tomé o pediu, nem a isto Cristo o privou. Não lhe aparece, porém, logo, mas depois de oito dias, para que, admoestado pelos discípulos no meio deles, se acendesse em maior desejo, e se tornasse mais fiel no futuro: por isso se diz: E depois de oito dias estavam de novo os seus discípulos dentro, e Tomé com eles. Veio Jesus, estando as portas fechadas, e ficou em pé no meio, e disse: Paz a vós.
+
+@trecho Agostinho | no sermão da Paixão
+Perguntas-me, e dizes: Se entrou por portas fechadas, onde está o modo do corpo? E eu respondo: Se andou sobre o mar, onde está o peso do corpo? Mas o Senhor fez isto como Senhor: acaso, portanto, porque ressuscitou, deixou de ser Senhor?
+
+@trecho Crisóstomo | hom. 86
+Está, pois, Jesus em pé e não espera ser interrogado por Tomé; mas, para mostrar que, quando falava aos condiscípulos, estava presente, usou das mesmas palavras. E primeiro, na verdade, repreende, ou censura; por isso se segue: Depois diz a Tomé: Põe aqui o teu dedo, e vê as minhas mãos, e traze a tua mão, e mete-a no meu lado. Em segundo lugar, porém, instrui, dizendo: E não sejas incrédulo, mas fiel. Vê que a ambiguidade da infidelidade era antes de receberem o Espírito Santo; depois, porém, não, mas estavam firmes daí em diante. É digno, porém, perguntar como o corpo incorruptível tinha as marcas dos cravos. Mas não te alvoroces: era, com efeito, por condescendência, para que aprendessem que ele mesmo era o que fora crucificado.
+
+@trecho Agostinho | O Símbolo
+Poderia, porém, se quisesse, do corpo ressuscitado e clarificado tirar toda a mancha de qualquer cicatriz; mas sabia por que conservava as cicatrizes no seu corpo. Assim como, com efeito, mostrou a Tomé, que não cria a menos que tocasse e visse; assim também mostrará aos seus inimigos as suas feridas: não que lhes diga, como a Tomé: Porque viste, creste; mas para que, convencendo-os, a verdade diga: Eis o homem que crucificastes; vedes as feridas que infligistes, reconheceis o lado que traspassastes, porque por vós e por causa de vós foi aberto, e contudo não quisestes entrar.
+
+@trecho Agostinho | 22 da Cidade de Deus (cap. 20)
+Não sei, porém, de que modo também somos afetados assim pelo amor dos mártires bem-aventurados, que queremos ver naquele reino, nos corpos deles, as cicatrizes das feridas que suportaram pelo nome de Cristo; e talvez as vejamos: pois não haverá neles deformidade, mas dignidade; e certa beleza, embora no corpo, não do corpo, mas da virtude, resplandecerá. Nem por isso, porém, se alguns membros foram amputados e tirados aos mártires, estarão eles sem os próprios membros na ressurreição dos mortos, aos quais foi dito, Lc 21: Um cabelo da vossa cabeça não perecerá.” Mas se isto convier naquele novo século, que os sinais das gloriosas feridas se vejam naquela carne imortal; onde os membros, para que fossem decepados, foram golpeados ou cortados, ali aparecerão as cicatrizes, mas contudo, restituídos e não perdidos os mesmos membros. Embora, pois, todos os defeitos que tinham acontecido ao corpo então não existirão, não devem contudo ser chamados defeitos, mas sinais de virtude.
+
+@trecho Gregório | hom. 26, como acima
+O Senhor, porém, ofereceu a carne para ser palpada, ele que a introduziu de portas fechadas: nesta coisa mostrou duas maravilhas, e muito contrárias entre si segundo a razão humana, ao demonstrar depois da ressurreição o seu corpo incorruptível, e contudo palpável. Pois é necessário que se corrompa o que é palpado; e não pode ser palpado o que não se corrompe. Demonstrou-se, portanto, incorruptível e palpável, para que fosse mostrado que depois da ressurreição o seu corpo era sem dúvida da mesma natureza e de outra glória.
+
+@trecho Gregório | 14 dos Morais (cap. 31, ou nos códices novos, 39)
+O nosso corpo também naquela glória da ressurreição será, na verdade, sutil pelo efeito do poder espiritual, mas palpável pela verdade da natureza: não, porém, como escreveu Eutíquio, impalpável, e mais sutil que os ventos e o ar.
+
+@trecho Agostinho | tratado 121
+Tomé, porém, via e tocava o homem, e confessava Deus, a quem não via nem tocava; mas por aquilo que via e tocava, aquilo já, removida a dúvida, cria: por isso se segue: Respondeu Tomé, e disse-lhe: Meu Senhor e meu Deus.
+
+@trecho Teofilato
+Aquele que antes fora infiel, depois de tocar o lado, mostra-se ótimo teólogo: pois expôs a dupla natureza e a única hipóstase de Cristo: ao dizer, com efeito, Meu Senhor, confessou a natureza humana; ao dizer, porém, Meu Deus, a divina, e um e o mesmo Deus e Senhor.
+
+@ligacao
+Segue-se: Diz-lhe Jesus: Porque me viste, creste.
+
+@trecho Agostinho | mesmo tratado
+Não disse: Tocaste-me, mas viste-me: porque a vista é de certo modo um sentido geral: pois também pelos outros quatro sentidos costuma-se nomear, como quando dizemos: Ouve, e vê quão bem soa; cheira, e vê quão bem cheira; prova e vê quão bem sabe; toca, e vê quão bem aquece. Por isso também aqui o Senhor diz: Põe aqui o teu dedo, e vê as minhas mãos. Que outra coisa diz senão: toca e vê? Nem ele, contudo, tinha olhos no dedo. Portanto, ou olhando, ou também tocando, isto diz: Porque me viste, creste. Embora se possa dizer que o discípulo não ousou tocar, quando ele se oferecia para ser tocado.
+
+@trecho Gregório | hom. 26 sobre os Evangelhos
+Mas como o Apóstolo diz, Hb 11: “A fé é a substância das coisas que se esperam, a prova das que não aparecem;” é evidente que as coisas que aparecem já não têm fé, mas conhecimento. Quando, pois, Tomé viu, quando palpou, por que lhe é dito: Porque me viste, creste? Mas uma coisa viu, outra creu: viu o homem, e confessou Deus. Alegra muito, porém, o que se segue: Bem-aventurados os que não viram e creram; nesta sentença fomos especialmente significados nós, que retemos com a mente aquele que não vimos com a carne; se, contudo, seguirmos a nossa fé com as obras: com efeito, só crê verdadeiramente aquele que exerce, operando, o que crê.
+
+@trecho Agostinho | tratado 121
+Usou, porém, de palavras de tempo passado, como aquele que sabia já feito, na sua predestinação, aquilo que haveria de ser.
+
+@trecho Crisóstomo | hom. 86
+Quando, pois, alguém disser agora: Oxalá eu tivesse estado naqueles tempos, e tivesse visto Cristo fazendo milagres; considere: Bem-aventurados os que não viram e creram.
+
+@trecho Teofilato
+Exprime, porém, também aqui os discípulos que creram sem palpar nem as chagas dos cravos nem o lado.
+
+@trecho Crisóstomo | hom. citada
+Como, porém, João dissera menos coisas que os outros evangelistas, acrescenta: Muitos outros sinais, na verdade, fez também Jesus na presença dos seus discípulos, que não estão escritos neste livro. Mas nem os outros disseram tudo, mas o que era suficiente para atrair à fé os que ouviam. Parece-me, porém, que ele diz aqui os sinais que são depois da ressurreição; e por isso diz: Na presença dos seus discípulos, com os quais só conviveu depois da ressurreição. Depois, para que aprendas que os sinais não se faziam só por causa dos discípulos, introduziu: Estes, porém, foram escritos para que creiais que Jesus é o Cristo, Filho de Deus: falando de modo comum à natureza humana. E para mostrar que crer é útil não àquele em quem se crê, mas a nós mesmos, acrescenta: E para que, crendo, tenhais vida em seu nome, isto é, por Jesus; ele mesmo, porém, é a vida.
