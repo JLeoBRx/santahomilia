@@ -3,7 +3,7 @@
 @original latim/jo11.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 5, 2026-12-30); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo11.json
-@parcial secoes 1-5
+@parcial secoes 1-6
 
 @secao 1 | Vulgata Jo 11,1-5 | atual Jo 11,1-5 | Parma p. 378 (Evangelho), p. 379 (comentário)
 
@@ -248,3 +248,101 @@ Como se dissesse: Enquanto estiveste presente conosco, nem doença, nem enfermid
 
 @trecho Beda
 Maria, porém, não disse tudo o que Marta tinha dito: porque, pelo costume habitual dos homens, não pôde, com as lágrimas, proferir tudo o que quis e teve no ânimo.
+
+@secao 6 | Vulgata Jo 11,33-41 | atual Jo 11,33-41 | Parma p. 378 (Evangelho), p. 381–383 (comentário)
+
+@evangelho
+Jesus, pois, quando a viu chorando, e os judeus que tinham vindo com ela chorando, fremiu em espírito, e perturbou-se a si mesmo, e disse: Onde o pusestes? Dizem-lhe: Senhor, vem, e vê. E Jesus chorou. Disseram, pois, os judeus: Eis como o amava. Alguns deles, porém, disseram: Não podia este, que abriu os olhos ao cego de nascença, fazer que este não morresse? Jesus, pois, de novo fremindo em si mesmo, veio ao monumento. Havia, porém, uma caverna, e uma pedra estava posta sobre ela. Disse Jesus: Tirai a pedra. Diz-lhe Marta, irmã daquele que tinha morrido: Senhor, já fede, pois está de quatro dias. Diz-lhe Jesus: Não te disse que, se creres, verás a glória de Deus? Tiraram, pois, a pedra.
+
+@trecho Crisóstomo | hom. 62
+A Maria que fala, Cristo nada fala: nem lhe diz o que dissera à irmã: havia, com efeito, uma multidão grande, e não era tempo daquelas palavras. Mas condescende, e humilha-se, desnudando a natureza humana: porque, com efeito, havia de ser grande o milagre, e por ele havia de ganhar muitos, atrai testemunhas com a sua condescendência, e mostra a natureza humana; por isso se diz: Jesus, pois, quando a viu chorando, e os judeus que tinham vindo com ela chorando, fremiu em espírito, e perturbou-se a si mesmo.
+
+@trecho Agostinho | tratado 49
+Quem, com efeito, poderia perturbá-lo senão ele mesmo? Cristo perturbou-se, porque quis; teve fome, porque quis: estava em seu poder ser afetado assim ou assado, ou não ser afetado. O Verbo, com efeito, assumiu alma e carne, ajustando a si a natureza de todo o homem na unidade da pessoa; e por isso, onde há o sumo poder, a fraqueza se perturba segundo o aceno da vontade.
+
+@trecho Teofilato
+Para comprovar, com efeito, a condição humana, manda-lhe prosseguir o que lhe é próprio, e também lhe impõe, pela virtude do Espírito Santo, e a reprime. Tudo isto, porém, o Senhor consente que a natureza sofra, tanto comprovando que fora homem verdadeiro e não aparente, como também advertindo-nos e impondo medida à tristeza e à alegria. Pois não se compadecer nem entristecer-se de todo é próprio de fera, e a exuberância destas coisas é própria de mulheres.
+
+@ligacao
+Segue-se: E disse: Onde o pusestes?
+
+@trecho Agostinho | Sobre as palavras do Senhor (sermão 52)
+Não se devia crer que ignorasse o lugar do sepultado; mas queria comprovar a fé do povo.
+
+@trecho Crisóstomo | hom. 62
+Não quer, com efeito, lançar-se ele mesmo, mas aprender tudo dos outros, e, rogado, fazer, para livrar de toda suspeita o sinal.
+
+@trecho Agostinho | Oitenta e três questões (questão 65)
+O fato de também interrogar, penso que significa a nossa vocação, que se faz em oculto. A predestinação, com efeito, da nossa vocação é oculta, e sinal desse segredo é a interrogação do Senhor, como de quem não sabe, quando nós mesmos não sabemos: ou porque o Senhor mostra, em outro lugar, que ignora os pecadores, dizendo, Mt 7: “Não vos conheço:” porque na disciplina e nos preceitos dele não há pecados.
+
+@ligacao
+Segue-se: Dizem-lhe: Senhor, vem e vê.
+
+@trecho Crisóstomo | hom. 62
+Ainda não tinha mostrado, com efeito, sinal algum de ressurreição: por isso parecia que iria para chorar, não para ressuscitar: por isso lhe dizem: Vem? e vê.
+
+@trecho Agostinho | tratado 49
+O Senhor vê, porém, quando tem misericórdia: por isso lhe diz, Sl 24: “Vê a minha humildade e o meu trabalho, e perdoa todos os meus pecados.”
+
+@ligacao
+Segue-se: E Jesus chorou.
+
+@trecho Alcuíno
+Porque era fonte de piedade, chorava, por parte da humanidade, aquele a quem podia ressuscitar pelo poder da divindade.
+
+@trecho Agostinho | no lugar citado
+Por que, porém, chorou Cristo, senão porque ensinou os homens a chorar?
+
+@trecho Beda
+É costume dos homens, porém, lamentar os seus queridos mortos: segundo este costume, os judeus pensavam que o Senhor chorava: por isso se acrescenta: Disseram, pois, os judeus: Eis como o amava.
+
+@trecho Agostinho | mesmo tratado
+Que é Amava-o? “Não vim chamar os justos, mas os pecadores à penitência.” Segue-se: Alguns deles, porém, disseram: Não podia este, que abriu os olhos ao cego de nascença, fazer que este não morresse? É mais o que está para fazer, que o morto seja ressuscitado.
+
+@trecho Crisóstomo | hom. 62
+Eram, porém, dos seus inimigos os que disseram isto. Daquilo, pois, por que convinha admirar a sua virtude, dali o difamam, a saber, da iluminação do cego de nascença, como se nem aquele milagre tivesse sido feito. Nisto também mostram estar corrompidos, porque, não tendo ainda Cristo chegado ao monumento, antecipam as acusações, sem esperar o fim do caso. Segue-se: Jesus, pois, de novo fremindo em si mesmo veio ao monumento. Diligentemente o evangelista diz com frequência que chorou, e que fremiu, para que aprendas que verdadeiramente assumiu a nossa natureza. Porque, com efeito, este, mais que os outros evangelistas, fala dele coisas grandes, diz também, em coisas corporais, as mais humildes.
+
+@trecho Agostinho | tratado 49
+Freme também tu em ti, se te dispões a reviver: diz-se a todo homem que é oprimido por péssimo costume. Segue-se: Havia, porém, uma caverna, e uma pedra estava posta sobre ela. O morto sob a pedra, o réu sob a lei: a lei, com efeito, que foi dada aos judeus, foi escrita em pedra. Todos, porém, são réus sob a lei, para o justo, porém, não está posta a lei.
+
+@trecho Beda
+É, porém, a caverna uma rocha escavada. Além disso, o monumento se diz assim porque adverte a mente; isto é, chama os mortos (!) à memória.
+
+@ligacao
+Segue-se: Disse Jesus, Tirai a pedra.
+
+@trecho Crisóstomo | mesma hom.
+Mas por que não o fez ressuscitar estando a pedra no lugar? Não podia quem moveu com a voz o corpo morto, muito mais mover a pedra? Não fez isto, porém, para fazê-los testemunhas do milagre, para que não dissessem o que disseram a respeito do cego: Não é este. As mãos, com efeito, e a aproximação do monumento testemunhavam que é ele.
+
+@trecho Agostinho | tratado 49
+Misticamente, porém, diz: Removei a pedra, removei o peso da lei, pregai a graça.
+
+@trecho Agostinho | Oitenta e três questões (questão 61)
+Nisto penso que se significam aqueles que, aos que vinham à Igreja vindos das nações, queriam impor o peso da circuncisão; ou aqueles que na Igreja vivem de modo corrompido, e são tropeço para os que querem crer.
+
+@trecho Agostinho | Sobre as palavras do Senhor (sermão 52)
+Já, porém, Maria e Marta, irmãs de Lázaro, que tinham visto Cristo ressuscitar frequentemente mortos, não criam de modo algum que podia ressuscitar o seu irmão: pois se segue: Diz-lhe Marta, irmã daquele que tinha morrido: Senhor, já fede, pois está de quatro dias.
+
+@trecho Teofilato
+Isto, porém, Marta diz como quem desconfia, como crendo impossível poder o irmão ser ressuscitado, por causa da longa duração dos dias.
+
+@trecho Beda
+Ou então, estas palavras não são de desespero, mas antes de admiração.
+
+@trecho Crisóstomo | hom. 62
+Mas também isto que diz serve para calar os indevotos, para que testemunhem o milagre as mãos que tiram a pedra, o ouvido que ouve a voz de Cristo, a vista dos que veem Lázaro sair, e o olfato que recebe o fedor.
+
+@trecho Teofilato
+Cristo, porém, lembra à mulher aquilo de que tinha conversado com ela, e fala-lhe quase como a quem esquece: por isso se segue: Diz-lhe Jesus: Não te disse que, se creres, verás a glória de Deus?
+
+@trecho Crisóstomo | hom. 62
+A mulher, com efeito, não se lembrava do que Cristo dissera acima: Quem crê em mim, ainda que tenha morrido, viverá. E aos discípulos disse, na verdade: Para que o Filho de Deus seja glorificado por ela: aqui, porém, fala da glória de Deus quanto ao Pai. As fraquezas, com efeito, dos que ouviam eram causa da diferença das coisas que se diziam. O Senhor não queria perturbar, por ora, os presentes; e por isso diz: Verás a glória de Deus.
+
+@trecho Agostinho | tratado 49
+Nisto, porém, está a glória de Deus, porque ressuscita tanto o fedorento como o de quatro dias.
+
+@ligacao
+Segue-se: Tiraram, pois, a pedra.
+
+@trecho Orígenes | tomo 29 sobre João
+A demora em tirar a pedra que estava junto foi causada pela irmã do defunto: se não tivesse dito, com efeito, Já fede, pois está de quatro dias, não se diria: Disse Jesus, Tirai a pedra. Tiraram, pois, a pedra: agora, pois, foi tirada muito mais tarde. É conveniente, portanto, nada interpor entre as ordens de Jesus e a execução delas.

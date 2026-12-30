@@ -300,6 +300,150 @@
    "latim": "Si amicus moritur, inimicus quid patietur.? Parum est si non tibi soli superi serviunt; ecce tuum dilectum inferi rapuerunt.",
    "traducao": "Se o amigo morre, que sofrerá o inimigo.? Pouco é se os de cima não servem só a ti; eis que os ínferos arrebataram o teu amado.",
    "nota": "O latim traz «.?» depois de «patietur»; mantido; Tesseract traz «patietur.?», Vivès «patietur?»; «superi ... inferi» → «os de cima ... os ínferos»."
+  },
+  {
+   "bloco": "secao 6 trecho 1",
+   "latim": "et Judaeos qui venerat cum ea plorantes, infremuit spiritu, et turbavit semetipsum.",
+   "traducao": "e os judeus que tinham vindo com ela chorando, fremiu em espírito, e perturbou-se a si mesmo.",
+   "nota": "«venerat» → «venerant» (tabela D5, l394:826:252): «tinham vindo»."
+  },
+  {
+   "bloco": "secao 6 trecho 2",
+   "latim": "in illius potestate erat sic vel sic affici vel non affici.",
+   "traducao": "estava em seu poder ser afetado assim ou assado, ou não ser afetado.",
+   "nota": "«sic vel sic» → «assim ou assado» (de um modo ou de outro)."
+  },
+  {
+   "bloco": "secao 6 trecho 2",
+   "latim": "totius hominis sibi coaptans in porsonae unitate naturam",
+   "traducao": "ajustando a si a natureza de todo o homem na unidade da pessoa",
+   "nota": "«porsonae» → «personae» (tabela D5, l394:1127:596): «pessoa»."
+  },
+  {
+   "bloco": "secao 6 trecho 3",
+   "latim": "Ad approbandam enim conditionem humanam jubet ei quod suum est prosequi, nec non injungit ei virtute Spiritus sancti, illamque compescit.",
+   "traducao": "Para comprovar, com efeito, a condição humana, manda-lhe prosseguir o que lhe é próprio, e também lhe impõe, pela virtude do Espírito Santo, e a reprime.",
+   "nota": "Frase obscura: «ei» e «illam» têm como antecedente a natureza (humana); «injungit» fica sem objeto expresso; traduzi à letra, sem acrescentar objeto; perguntado em G."
+  },
+  {
+   "bloco": "secao 6 trecho 3",
+   "latim": "Nam ex toto nec compati nec moerere ferinum, ac horum exuberantia muliebre.",
+   "traducao": "Pois não se compadecer nem entristecer-se de todo é próprio de fera, e a exuberância destas coisas é própria de mulheres.",
+   "nota": "«ferinum» → «próprio de fera»; «muliebre» → «próprio de mulheres»; «jucunditati» → «alegria»."
+  },
+  {
+   "bloco": "secao 6 trecho 6",
+   "latim": "Quod et interrogat, vocationem nostram, quae fit in occulto, arbitror significare.",
+   "traducao": "O fato de também interrogar, penso que significa a nossa vocação, que se faz em oculto.",
+   "nota": "«Quod ... interrogat» → «O fato de interrogar»; «arbitror» → «penso»."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "latim": "Nondum enim aliquod signum resurrectionis monstraverat: unde ita videbatur iturus ut lacrymaturus, non ut resuscitaturus: propter hoc ei dicunt: Veni? et vide.",
+   "traducao": "Ainda não tinha mostrado, com efeito, sinal algum de ressurreição: por isso parecia que iria para chorar, não para ressuscitar: por isso lhe dizem: Vem? e vê.",
+   "nota": "O latim traz «Veni?» com interrogação solta antes de «et vide»; mantive «Vem?»; perguntado em G; «iturus ut lacrymaturus» → «iria para chorar»."
+  },
+  {
+   "bloco": "secao 6 trecho 9",
+   "latim": "Quia fons pietatis erat, flebat pro parte humanitatis quem resuscitare poterat per potentiam divinitatis.",
+   "traducao": "Porque era fonte de piedade, chorava, por parte da humanidade, aquele a quem podia ressuscitar pelo poder da divindade.",
+   "nota": "«pro parte humanitatis» → «por parte da humanidade»; «quem» → «aquele a quem»."
+  },
+  {
+   "bloco": "secao 6 trecho 12",
+   "latim": "Plus est quod facturus est, ut mortuus suscitetur.",
+   "traducao": "É mais o que está para fazer, que o morto seja ressuscitado.",
+   "nota": "«facturus est» → «está para fazer»; «ut ... suscitetur» → «que o morto seja ressuscitado» (completivo)."
+  },
+  {
+   "bloco": "secao 6 trecho 13",
+   "latim": "praeassumunt accusationes, non expectantes rei finem.",
+   "traducao": "antecipam as acusações, sem esperar o fim do caso.",
+   "nota": "«non expectantes» → «sem esperar»; «rei» → «do caso»."
+  },
+  {
+   "bloco": "secao 6 trecho 13",
+   "latim": "Quia enim hic magis aliis Evangelistis magna de eo loquitur, etiam in rebus corporalibus humiliora dicit.",
+   "traducao": "Porque, com efeito, este, mais que os outros evangelistas, fala dele coisas grandes, diz também, em coisas corporais, as mais humildes.",
+   "nota": "«hic» → «este» (João); «aliis Evangelistis» (dativo de comparação) → «que os outros evangelistas»."
+  },
+  {
+   "bloco": "secao 6 trecho 14",
+   "latim": "Fremas autem et in te, si disponis reviviscere: omni homini dicitur qui premitur pessima consuetudine.",
+   "traducao": "Freme também tu em ti, se te dispões a reviver: diz-se a todo homem que é oprimido por péssimo costume.",
+   "nota": "Subjuntivo exortativo «Fremas» (apóstrofe a um só ouvinte) → «Freme também tu»; «premitur» → «é oprimido»."
+  },
+  {
+   "bloco": "secao 6 trecho 15",
+   "latim": "Est autem spelunca super cavata.",
+   "traducao": "É, porém, a caverna uma rocha escavada.",
+   "nota": "«super» → «rupes» (tabela D5, l394:2617:816): «rocha»; o Tesseract traz «spelunca. super cavata»."
+  },
+  {
+   "bloco": "secao 6 trecho 15",
+   "latim": "Porro monumentum dicitur eo quod mentem moneat; hoc est, mortuos (!) ad memoriam revocat.",
+   "traducao": "Além disso, o monumento se diz assim porque adverte a mente; isto é, chama os mortos (!) à memória.",
+   "nota": "«eo quod moneat» → «porque adverte»; «(!)» mantido; «mortuos (!)» também no Tesseract; perguntado em G."
+  },
+  {
+   "bloco": "secao 6 trecho 16",
+   "latim": "Sed quare non lapide jacente fecit resuscitari? Nonne poterat qui corpus movit mortuum voce, etiam multo magis lapidem movere?",
+   "traducao": "Mas por que não o fez ressuscitar estando a pedra no lugar? Não podia quem moveu com a voz o corpo morto, muito mais mover a pedra?",
+   "nota": "Ablativo absoluto «lapide jacente» → «estando a pedra no lugar»; «Nonne» → «Não ... ?»."
+  },
+  {
+   "bloco": "secao 6 trecho 16",
+   "latim": "ut non dicant quod in caeco dixerant. Non est hic.",
+   "traducao": "para que não dissessem o que disseram a respeito do cego: Não é este.",
+   "nota": "«ut non dicant» → «para que não dissessem»; «Non est hic.» (palavras dos judeus de Jo 9,9, sem aspas) → «Não é este.»"
+  },
+  {
+   "bloco": "secao 6 trecho 18",
+   "latim": "opus circumcisionis imponere volebant",
+   "traducao": "o peso da circuncisão",
+   "nota": "«opus» → «onus» (tabela D5, l394:2648:1666): «o peso da circuncisão»."
+  },
+  {
+   "bloco": "secao 6 trecho 18",
+   "latim": "vel eos qui in Ecclesia corruptae vivunt, et offensioni sunt credere volentibus.",
+   "traducao": "ou aqueles que na Igreja vivem de modo corrompido, e são tropeço para os que querem crer.",
+   "nota": "«corruptae» (Parma) lido «corrupte» (o Vivès traz «corrupte»): «de modo corrompido»; «offensioni sunt» → «são tropeço»; perguntado em G."
+  },
+  {
+   "bloco": "secao 6 trecho 20",
+   "latim": "Hoc autem Martha tamquam diffidens dicit, veluti impossibile credens posse fratrem suscitari, ob dierum diuturnitatem.",
+   "traducao": "Isto, porém, Marta diz como quem desconfia, como crendo impossível poder o irmão ser ressuscitado, por causa da longa duração dos dias.",
+   "nota": "«diuturnitatem» → «longa duração»."
+  },
+  {
+   "bloco": "secao 6 trecho 22",
+   "latim": "valet ad obstruendum indevotos",
+   "traducao": "serve para calar os indevotos",
+   "nota": "«obstruendum» (gerúndio) → «para calar»; «indevotos» → «indevotos» (sem precedente em portugues/)."
+  },
+  {
+   "bloco": "secao 6 trecho 22",
+   "latim": "ut et miraculum testentur manus tollentes lapidem, et auditus vocem audiens Christi, et visus videntium Lazarum exire, et odoratus foetorem recipiens.",
+   "traducao": "para que testemunhem o milagre as mãos que tiram a pedra, o ouvido que ouve a voz de Cristo, a vista dos que veem Lázaro sair, e o olfato que recebe o fedor.",
+   "nota": "O sujeito de «testentur» são as quatro faculdades («manus, auditus, visus, odoratus»); particípios ligados a cada uma."
+  },
+  {
+   "bloco": "secao 6 trecho 23",
+   "latim": "Christus autem rememorat mulieri ea de quibus secum contulerat, et pene ut obliviscenti loquitur",
+   "traducao": "Cristo, porém, lembra à mulher aquilo de que tinha conversado com ela, e fala-lhe quase como a quem esquece",
+   "nota": "«rememorat» → «lembra»; «obliviscenti» (dativo) → «a quem esquece»."
+  },
+  {
+   "bloco": "secao 6 trecho 24",
+   "latim": "Et discipulis quidem dixit: Ut glorificetur Filius Dei in ea: hic autem gloriam Dei de Patre dicit.",
+   "traducao": "E aos discípulos disse, na verdade: Para que o Filho de Deus seja glorificado por ela: aqui, porém, fala da glória de Deus quanto ao Pai.",
+   "nota": "«glorificetur» → «seja glorificado»; «de Patre» → «quanto ao Pai»."
+  },
+  {
+   "bloco": "secao 6 trecho 26",
+   "latim": "Mora tollendi lapidem adjacentem ex sorore defuncti causata est",
+   "traducao": "A demora em tirar a pedra que estava junto foi causada pela irmã do defunto",
+   "nota": "«adjacentem» → «que estava junto»."
   }
  ],
  "erros_de_parma": [
@@ -350,6 +494,38 @@
    "le": "secuti",
    "traducao": "seguiram-na, dizendo, que vai",
    "nota": "«seculi» → «secuti»."
+  },
+  {
+   "chave": "l394:826:252",
+   "bloco": "secao 6 trecho 1",
+   "parma": "venerat",
+   "le": "venerant",
+   "traducao": "tinham vindo com ela chorando, fremiu",
+   "nota": "«venerat» → «venerant»."
+  },
+  {
+   "chave": "l394:1127:596",
+   "bloco": "secao 6 trecho 2",
+   "parma": "porsonae",
+   "le": "personae",
+   "traducao": "na unidade da pessoa",
+   "nota": "«porsonae» → «personae»."
+  },
+  {
+   "chave": "l394:2617:816",
+   "bloco": "secao 6 trecho 15",
+   "parma": "super",
+   "le": "rupes",
+   "traducao": "É, porém, a caverna uma rocha escavada.",
+   "nota": "«super» → «rupes»."
+  },
+  {
+   "chave": "l394:2648:1666",
+   "bloco": "secao 6 trecho 18",
+   "parma": "opus",
+   "le": "onus",
+   "traducao": "o peso da circuncisão",
+   "nota": "«opus» → «onus»."
   }
  ],
  "exames": {
