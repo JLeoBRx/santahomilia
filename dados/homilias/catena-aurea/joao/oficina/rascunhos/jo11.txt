@@ -3,7 +3,6 @@
 @original latim/jo11.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 5, 2026-12-30); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo11.json
-@parcial secoes 1-7
 
 @secao 1 | Vulgata Jo 11,1-5 | atual Jo 11,1-5 | Parma p. 378 (Evangelho), p. 379 (comentário)
 
@@ -426,3 +425,109 @@ Cristo, pois, ressuscita, porque interiormente vivifica por si mesmo: os discíp
 
 @trecho Beda
 Por aqueles, porém, que anunciaram aos fariseus, significam-se alguns que, vendo as boas obras dos servos de Deus, perseguem com ódios e procuram difamar.
+
+@secao 8 | Vulgata Jo 11,47-53 | atual Jo 11,47-53 | Parma p. 378 (Evangelho), p. 384–385 (comentário)
+
+@evangelho
+Os pontífices e os fariseus, pois, reuniram um conselho, e diziam: Que fazemos, porque este homem faz muitos sinais? Se o deixamos assim, todos crerão nele. E virão os romanos, e tomarão o nosso lugar e a nação. Um deles, porém, de nome Caifás, sendo pontífice daquele ano, disse-lhes: Vós nada sabeis, nem pensais que vos convém que um só homem morra pelo povo, e não pereça toda a nação. Isto, porém, não o disse por si mesmo; mas, sendo pontífice daquele ano, profetizou que Jesus havia de morrer pela nação, e não só pela nação, mas para que reunisse em um os filhos de Deus que estavam dispersos. Daquele dia, pois, pensaram em matá-lo.
+
+@trecho Teofilato
+Convinha admirar e exaltar aquele que realizava tais milagres: eles, porém, antes deliberam matá-lo: por isso se diz: Os pontífices e os fariseus, pois, reuniram um conselho contra Jesus, e diziam: Que fazemos?
+
+@trecho Agostinho | tratado 49
+E, no entanto, não diziam: Creremos: homens perdidos, com efeito, pensavam mais em como prejudicar e arruinar do que em como cuidar de si para não perecerem; e como que deliberavam: diziam, com efeito: Que fazemos, porque este homem faz muitos sinais?
+
+@trecho Crisóstomo | hom. 6
+Ainda o chamam homem, eles que receberam tão grande demonstração da divindade dele.
+
+@trecho Orígenes | tomo 28
+Pelo que dizem, porém, pode-se considerar a insensatez e a cegueira deles: a insensatez, na verdade, porque testemunhavam que ele realizara também muitos milagres, e no entanto julgavam poder rivalizar contra ele, como se ele não pudesse, por si, contra as rivalidades deles. Isto mesmo, porém, era próprio da cegueira: pois competia a quem fazia tantos milagres livrar-se das ciladas deles: a não ser que talvez cressem que fez sinais, e pensavam que estes não se faziam por virtude divina. Estes, pois, deliberavam não o deixar, julgando que por isso eram impedimento aos que queriam crer nele, e aos romanos, para que não lhes tirassem a terra e a nação: por isso se segue Se o deixamos assim, todos crerão nele, e virão os romanos e tomarão o nosso lugar e a nação.
+
+@trecho Crisóstomo | hom. 64
+Dizendo isto, querem abalar o povo, como quem está para ser posto em perigo por suspeita de tirania; como se dissessem: Se os romanos virem que ele conduz multidões, suspeitarão que queremos levantar-nos em tirania, e destruirão a nossa cidade. Mas era ficção o que se dizia: que, com efeito, demonstrava de tal? Trazia consigo escudeiros, e arrastava cavalarias? Não buscava lugares desertos? Mas, para não se pensar que dizem isto por causa da sua paixão, dizem que a cidade inteira corre perigo.
+
+@trecho Agostinho | tratado 49
+Ou então, temeram que, se todos cressem em Cristo, ninguém ficasse para defender contra os romanos a cidade de Deus e o templo: porque sentiam que a doutrina de Cristo era contra o próprio templo e contra as suas leis paternas. Temeram, pois, perder as coisas temporais, e não pensaram na vida eterna: pois também os romanos, depois da paixão e glorificação do Senhor, tiraram-lhes tanto o lugar como a nação, expugnando e transferindo.
+
+@trecho Orígenes | tomo 28
+Mas também segundo a anagoge, o lugar dos que são da circuncisão “os gentios ocuparam, porque por causa da queda deles veio a salvação aos gentios: no lugar, com efeito, dos gentios põem-se os romanos, dentre os que reinavam e estavam sujeitos ao reino, designados. Também a nação foi tirada deles: porque quem foi povo de Deus, tornou-se não povo.
+
+@trecho Crisóstomo | hom. 65
+Enquanto, porém, eles hesitavam, e propunham na ordem do conselho, dizendo: Que fazemos? um clamou sem pudor e com crueldade: por isso se segue: Um deles, porém, de nome Caifás, sendo pontífice daquele ano.
+
+@trecho Agostinho | tratado 49
+Pode causar espanto como se diz pontífice daquele ano, quando o Senhor constituiu um só sumo sacerdote, a quem, morto, um só sucedesse. Mas deve-se entender que, por ambições e contendas entre os judeus, foi depois estabelecido que haveria vários pontífices, que ministrassem por turnos, a cada ano: e talvez até num só ano vários administrassem, aos quais em outro ano outros sucediam.
+
+@trecho Alcuíno
+Pois deste Caifás refere Josefo que comprou para si, por preço, o sacerdócio de um ano.
+
+@trecho Orígenes | tomo 30
+A perversidade de Caifás é censurada nisto que se diz, Pontífice daquele ano, em que, a saber, o nosso Salvador exerceu o ministério da paixão; e no entanto, sendo pontífice daquele ano, disse-lhes: Vós nada sabeis, nem pensais que vos convém que um só homem morra pelo povo, e não pereça toda a nação; como se dissesse: Vós estais sentados, e ainda com mais desleixo atendeis à coisa; mas atentai em que convém desprezar a salvação de um só homem pela coisa pública comum.
+
+@trecho Teofilato
+Isto, porém, ele mesmo na verdade disse com intenção perversa: no entanto a graça do Espírito Santo serviu-se da boca dele para presságio do futuro, por isso se acrescenta: Isto, porém, não o disse por si mesmo; mas, sendo pontífice daquele ano, profetizou que Jesus havia de morrer pela nação.
+
+@trecho Orígenes | no lugar citado
+Nem todo o que profetiza é profeta; assim como nem todo o que prossegue o direito é justo, como quem faz alguma obra por glória humana. Caifás, pois, profetizou na verdade, e no entanto não era profeta, como também Balaão. Alguém ousará dizer, porém, que Caifás não profetizou pelo Espírito Santo, porque também é próprio do espírito maligno dar testemunho de Jesus e profetizar por ele, conforme o que se diz em Lc 4; “Sabemos que és o Santo de Deus:”, pois é próprio da intenção dele não tornar fiéis os ouvintes, mas incitar os que, no pretório, deliberavam contra Jesus, para que o matassem. Depois, isto que diz: Convém-vos, que foi parte da profecia dele, diz a verdade, ou mente? Pois, se diz a verdade, salvam-se os que no pretório se esforçam contra Jesus, morto Jesus pelo povo, e alcançam aquilo que convém. Se, porém, isto é inconveniente, é manifesto que não foi o Espírito Santo quem deu que isto fosse proferido, porque o Espírito Santo não mente. Se, porém, alguém quiser que também nisto Caifás seja veraz, conceder-se-lhe-ia que pela graça de Deus prova a morte por todos, e que é salvador de todos os homens, sobretudo dos fiéis. Confessará também que tudo o que está neste lugar é profecia veraz, começando por aquilo: Vós nada sabeis: nada sabiam, com efeito, os que ignoravam que Jesus é a verdade, a sabedoria, a justiça e a paz, e que também para eles era conveniente que este um só, na medida em que é homem, morra pelo povo: pois não é, na medida em que é imagem do Deus invisível, suscetível de morte. Pelo povo, porém, morreu, como quem é capaz de dissipar e destruir, voltando para si, a culpa de todo o mundo. Disto, porém, que se diz, Isto, porém, não o disse por si mesmo, somos ensinados de que algumas coisas nós, homens, dizemos por nós mesmos, sem virtude alguma que induza a proferi-las; outras, porém, persuadindo-nos alguma virtude; ainda que não as exprimamos integralmente, e assim nos disponhamos inconsequentemente a elas, seguindo o que dizemos, mas não a intenção das coisas ditas; como Caifás nada proferiu de si, nem disse a intenção, porque não recebia a profecia do que dizia. Mas também em Paulo há alguns peritos na lei que não entendem nem o que proferem.
+
+@trecho Agostinho | tratado 49
+Aqui somos ensinados de que também os homens maus predizem o futuro pelo espírito de profecia; o que, porém, o evangelista atribui ao divino mistério, porque foi pontífice, isto é, sumo sacerdote.
+
+@trecho Crisóstomo | hom. 64
+Vê, porém, quão grande é a virtude do Espírito Santo: de uma mente má, com efeito, pôde proferir palavras de profecia. Vê também quão grande é a virtude do poder pontifical: feito, com efeito, pontífice, embora existindo indigno, profetizou, no entanto, sem saber o que dizia: a graça, com efeito, serviu-se só da boca, e não tocou o coração contaminado.
+
+@trecho Agostinho | mesmo tratado
+Caifás, pois, profetizou só da nação dos judeus, na qual estavam as ovelhas, das quais diz o próprio Senhor, Mt 15: “Não fui enviado senão às ovelhas que pereceram da casa de Israel.” Mas sabia o evangelista que havia outras ovelhas, que não eram deste redil, que convinha trazer; e por isso acrescenta: E não só pela nação, mas para que reunisse em um os filhos de Deus, que estavam dispersos. Isto, porém, foi dito segundo a predestinação: pois nem eram ainda ovelhas dele nem filhos de Deus.
+
+@trecho Gregório | 6 dos Morais (cap. 13)
+Os perseguidores, pois, executaram o que perniciosamente maquinaram; infligiram a morte, para dele separar a devoção dos fiéis; mas a fé cresceu dali donde a crueldade dos infiéis julgou que a extinguiria. Ele, com efeito, reduziu ao serviço da sua piedade o que a crueldade humana arrancou contra ele.
+
+@trecho Orígenes
+Excitados, porém, à ira pelas palavras de Caifás, resolveram matar o Senhor: por isso se segue: Daquele dia, pois, pensaram em matá-lo. E na verdade, se Caifás não profetizara pelo Espírito Santo, foi outro espírito que pôde também falar por um ímpio, e incitar contra Cristo os semelhantes a si. Quem, porém, quer responder em favor do Espírito Santo, dirá que, assim como alguns recebem perversamente a intenção das sagradas Escrituras, proferida para utilidade, para constituir uma disciplina desmedida; assim, não percebendo do modo devido a profecia veraz proferida pelo Salvador, deliberaram matar a Cristo.
+
+@trecho Crisóstomo | hom. 64
+Procuravam, na verdade, matá-lo também antes, agora até firmaram a sentença.
+
+@secao 9 | Vulgata Jo 11,54-56 | atual Jo 11,54-57 | Parma p. 378 (Evangelho), p. 385–386 (comentário)
+
+@evangelho
+Jesus, pois, já não andava abertamente entre os judeus; mas foi para uma região junto ao deserto, para uma cidade que se chama Efrem, e ali ficava com os seus discípulos. Estava próxima, porém, a Páscoa dos judeus; e subiram muitos a Jerusalém, da região, antes da Páscoa, para se santificarem. Procuravam, pois, Jesus, e conversavam entre si, estando no templo: Que pensais, que não veio a este dia de festa? Os pontífices e os fariseus tinham dado ordem, para que, se alguém soubesse onde estava, o indicasse, para o prenderem.
+
+@trecho Orígenes | tomo 28
+Quando os pontífices e os fariseus reuniram um conselho, para matar Jesus, também ele, guardando-se com mais cautela, já não conversava com confiança com os judeus; mas nem foi a outra cidade devastada, mas a uma remota: por isso se diz: Jesus, pois, já não andava abertamente entre os judeus; mas foi para uma região junto ao deserto, para uma cidade que se chama Efrem.
+
+@trecho Agostinho | tratado 49
+Não porque lhe faltasse o poder, no qual, se quisesse, conversaria abertamente com os judeus, e nada lhe fariam; mas mostrou um exemplo aos discípulos, pelo qual aparecesse que não é pecado se os seus fiéis se subtraíssem aos olhos dos perseguidores, e evitassem antes escondendo-se o furor dos celerados, do que mais o inflamassem mostrando-se.
+
+@trecho Orígenes | tomo 28
+É honesto, com efeito, para quem confessa Jesus, estando iminente o combate, não evitar a confissão, nem recusar sofrer a morte por causa da verdade; e não é menos honesto não dar ocasião a tamanha tentação, não só por causa da incerteza do seu próprio êxito, mas para que não demos ocasião a que outros se tornem mais ímpios e nocivos: pois, se alguém, tornado matéria de crime em relação a outro, pagará as penas, como, não evitando o perseguidor, não dará também resposta pelo delito do que persegue? O Senhor, porém, não foi sozinho para lá, antes, para não dar nenhuma causa aos que o procuravam, levou também consigo os discípulos: por isso se segue: E ali ficava com os seus discípulos.
+
+@trecho Crisóstomo | hom. 64
+Como pensas que os discípulos ficaram perturbados, vendo-o humanamente salvo? Eles, porém, quando todos se alegravam e celebravam festas, então se escondem, e estão em perigos; mas, no entanto, permaneciam com ele, conforme aquilo de Lc 22: “Vós sois os que permanecestes comigo nas minhas tentações.”
+
+@trecho Orígenes | tomo 28
+Quanto à anagogia, porém, diga-se que Jesus outrora andava com confiança entre os judeus, quando a palavra divina conversava neles por meio dos profetas; mas foi-se dali, e a palavra de Deus já não está entre os judeus. Aproximou-se, porém, da aldeia que está perto do deserto, da qual se diz em Is 54 “Muitos são os filhos da desolada mais do que da casada” A aldeia, porém, chama-se Efrem, que se interpreta fertilidade. Efraim foi, porém, irmão de Manassés, do povo mais velho entregue ao esquecimento: depois, com efeito, do povo dado ao esquecimento e preterido, saiu dos gentios a abundância. Afastando-se, pois, dos judeus, o Senhor veio à terra de todo o orbe, próxima do deserto, a Igreja, que se chama cidade fecunda; e ali permanece com os discípulos até agora.
+
+@trecho Agostinho | tratado 50
+Aquele, porém, que viera do céu para padecer, quis aproximar-se do lugar da paixão, porque a hora da paixão se aproximava: por isso se segue: Estava próxima, porém, a Páscoa dos judeus. Os judeus tinham a Páscoa na sombra, nós na luz: com o sangue do animal imolado dos judeus foram assinalados os umbrais; com o sangue de Cristo são assinaladas as nossas frontes. Os judeus quiseram ter aquele dia de festa ensanguentado com o sangue do Senhor; naquele dia de festa foi imolado o cordeiro, que consagrou com o seu sangue o mesmo dia de festa. Havia, porém, mandamento na lei para os judeus de que no dia de festa, em que era a Páscoa, todos se reunissem de toda parte, e fossem santificados pela celebração daquele dia: por isso se segue: E subiram muitos a Jerusalém, da região, antes da Páscoa, para se santificarem.
+
+@trecho Teofilato
+Subiram, porém, antes da Páscoa para se purificarem: porque todos os que tinham pecado, contra a vontade ou espontaneamente, não celebravam a Páscoa, a não ser que antes fossem expiados, como era costume, por banhos e jejuns, e pela raspagem, e até oferecendo certas oblações designadas. Estes, pois, celebrando a expiação, armam ciladas ao Senhor: por isso se segue: Procuravam, pois, Jesus, e conversavam entre si, estando no templo: Que pensais que não veio ao dia de festa?
+
+@trecho Crisóstomo | hom. 54
+Armavam-lhe ciladas, e faziam do tempo da festa o tempo da matança.
+
+@trecho Orígenes | no lugar citado
+E por isso não disse: Páscoa do Senhor, mas dos judeus: pois o Salvador sofria naquela ciladas.
+
+@trecho Alcuíno
+Aqueles, pois, procuravam Jesus não bem; nós, porém, procuramo-lo estando no templo de Deus, consolando-nos mutuamente e rogando que venha ao nosso dia de festa, e com a sua presença nos santifique.
+
+@trecho Teofilato
+Mas, se só o vulgo fizesse tais coisas, pareceria certamente que a paixão procedia de imperícia; mas também os fariseus mandam que seja preso: por isso se segue: Os pontífices e os fariseus, porém, tinham dado ordem, para que, se alguém soubesse onde estava, o indicasse, para o prenderem.
+
+@trecho Orígenes | no lugar citado
+E atende que ignoravam onde está: foi mostrado, com efeito, que se afastou. Aprenderás também que os que armavam ciladas a Jesus ignoravam onde estava: por isso deram outros mandamentos que não os divinos, ensinando disciplinas e mandamentos de homens.
+
+@trecho Agostinho | mesmo tratado
+Nós, porém, indiquemos agora aos judeus onde ele está: Oxalá queiram ouvi-lo e prendê-lo.
