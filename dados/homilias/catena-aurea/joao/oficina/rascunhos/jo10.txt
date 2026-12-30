@@ -3,7 +3,6 @@
 @original latim/jo10.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 6, 2026-12-31); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo10.json
-@parcial secoes 1-5
 
 @secao 1 | Vulgata Jo 10,1-6 | atual Jo 10,1-6 | Parma p. 370 (Evangelho), p. 371–372 (comentário)
 
@@ -356,3 +355,79 @@ Ouve ambos, tanto o um como o somos; e serás livrado tanto de Caríbdis como de
 
 @trecho Hilário | 8 da Trindade
 Como, pois, os hereges não podem negar estas coisas, corrompem-nas, negando-as, com a mentira da sua impiedade: tentam, com efeito, referi-lo ao consenso da unanimidade, para que neles haja unidade de vontade, não de natureza; isto é, para que sejam um não por aquilo que são o mesmo, mas por aquilo que querem o mesmo. Mas por meio da natividade da natureza, enquanto Deus, gerando-o de si, nada degenera nele, são um. E enquanto não são arrebatados da mão dele, não são arrebatados da mão do Pai: enquanto, naquele que opera, o Pai opera, enquanto ele está no Pai, e o Pai nele. Isto não o dá a criatura, mas a natividade; não o efetua a vontade, mas o poder; não o diz a unanimidade, mas a natureza. Não negamos, pois, a unanimidade entre o Pai e o Filho: pois isto costumam mentir os hereges, para que, quando não recebemos só a concórdia para a unidade, digam que por nós são afirmados discordes. Mas ouçam como a unanimidade não é negada por nós. São um o Pai e o Filho em natureza, honra e virtude; nem a mesma natureza pode querer coisas diversas.
+
+@secao 6 | Vulgata Jo 10,31-38 | atual Jo 10,31-38 | Parma p. 370 (Evangelho), p. 376–377 (comentário)
+
+@evangelho
+Os judeus, pois, pegaram pedras para o apedrejar. Respondeu-lhes Jesus: Muitas obras boas vos mostrei da parte de meu Pai. Por qual dessas obras me apedrejais? Responderam-lhe, pois, os judeus: Não te apedrejamos por obra boa, mas por blasfêmia, e porque, sendo tu homem, te fazes a ti mesmo Deus. Respondeu-lhes Jesus: Não está escrito na vossa lei: Eu disse: Sois deuses? Se ele chamou deuses àqueles a quem foi dirigida a palavra de Deus, e a Escritura não pode ser anulada; àquele a quem o Pai santificou e enviou ao mundo, vós dizeis: Blasfemas, porque eu disse: Sou Filho de Deus? Se não faço as obras de meu Pai, não creiais em mim: se, porém, as faço, e se não quereis crer em mim, crede nas obras; para que conheçais e creiais que o Pai está em mim, e eu no Pai.
+
+@trecho Agostinho | tratado 48
+Ouviram os judeus: Eu e o Pai somos um, e não o suportaram, e, duros, a seu modo, correram às pedras: por isso se diz: Os judeus pegaram pedras para o apedrejar.
+
+@trecho Hilário | 7 da Trindade (no lugar citado)
+O furor dos hereges, agora que o Senhor já está sentado nos céus, não obedecendo ao que foi dito, com igual infidelidade, exerce o ódio da impiedade, lança pedras de palavras e, se pudessem, o arrastariam de volta do seu trono para a cruz.
+
+@trecho Teofilato
+O Senhor, porém, mostrando que não tinham nenhum motivo justo para se enfurecerem contra ele, lembra os sinais que tinha feito: pois se segue: Respondeu-lhes Jesus: Muitas obras boas vos mostrei da parte de meu Pai.
+
+@trecho Alcuíno
+A saber, nas curas dos enfermos, na exibição da doutrina e dos milagres: que mostrei da parte do Pai, porque busquei a glória dele em tudo. Por qual dessas obras me apedrejais? Embora contra a vontade, confessam que muitos benefícios lhes foram concedidos por Cristo; mas o que tinha dito sobre a igualdade sua e a do Pai, reputavam blasfêmia: por isso se segue: Responderam-lhe os judeus: Não te apedrejamos por obra boa, mas por blasfêmia, e porque, sendo tu homem, te fazes a ti mesmo Deus.
+
+@trecho Agostinho | como acima
+A isto responderam o que tinha dito: Eu e o Pai somos um. Eis que os judeus entenderam o que os arianos não entendem; irritaram-se, com efeito, porque perceberam que não se poderia dizer: Eu e o Pai somos um, senão onde há igualdade do Pai e do Filho.
+
+@trecho Hilário | 7 da Trindade (no lugar citado)
+O judeu diz: Sendo tu homem; o ariano: Sendo tu criatura: mas ambos dizem: Fazes-te Deus. O ariano, com efeito, sujeita Deus a uma substância nova e alheia, para que ou seja Deus de outro gênero, ou de todo nem Deus: diz, com efeito: Não é Filho por natividade, não é Deus por verdade; é uma criatura mais excelente que todas.
+
+@trecho Crisóstomo | hom. 60
+O Senhor, porém, não destruiu a opinião dos judeus, que julgavam que ele se dizia igual a Deus: mas antes faz o contrário: pois se segue: Respondeu-lhes Jesus: Não está escrito na vossa lei?
+
+@trecho Agostinho | tratado 48
+Isto é, dada a vós: Eu disse: Sois deuses. Deus diz isto pelo profeta no Salmo, aos homens. E o Senhor chamou lei, de modo geral, a todas aquelas Escrituras, embora em algum lugar diga especialmente lei, distinguindo-a dos profetas, como está em Mt 22: “Destes dois mandamentos depende toda a lei e os profetas.” Às vezes, porém, distribuiu as mesmas Escrituras em três, onde diz em Lc 24: “Convinha que se cumprisse tudo o que está escrito na lei, nos profetas e nos salmos a meu respeito.” Aqui, porém, chamou também os salmos pelo nome de lei: e a partir deles argumenta assim: Se ele chamou deuses àqueles a quem foi dirigida a palavra de Deus, e a Escritura não pode ser anulada, àquele a quem o Pai santificou e enviou ao mundo, vós dizeis: Blasfemas, porque eu disse: Sou Filho de Deus?
+
+@trecho Hilário | 7 da Trindade (no lugar citado)
+Estando para demonstrar que ele mesmo e o Pai são um, refuta-se primeiro neste ponto a inépcia do ridículo opróbrio: por que era chamado à culpa o fato de se fazer Deus, sendo homem. Como, com efeito, a lei atribuía a santos homens o título deste nome, e a palavra de Deus, indissolúvel, confirmava esta profissão do nome partilhado, já não é, portanto, crime que se faça Deus, sendo homem, uma vez que a lei chamou deuses aos que são homens. E se da parte dos demais homens o uso deste nome não é irreligioso, da parte daquele homem a quem o Pai santificou não parece ser usado sem pudor, porque se disse Filho de Deus, ele que excede os demais por aquilo em que foi santificado como Filho, dizendo o bem-aventurado Paulo, Rm 1, que foi predestinado Filho de Deus em poder segundo o espírito de santificação:” pois toda esta resposta é a respeito do homem, a saber, que o Filho de Deus é também Filho do homem.
+
+@trecho Agostinho | no lugar citado
+Ou de outro modo: Santificou; isto é, deu-lhe, gerando-o, que fosse santo, porque o gerou santo. Se, porém, a palavra de Deus foi dirigida aos homens para que fossem chamados deuses, o próprio Verbo de Deus como não é Deus? Se pela palavra de Deus os homens, participando, se tornam deuses, o Verbo, do qual se participa, não é Deus?
+
+@trecho Teofilato
+Ou então, santificou-o, isto é, determinou que fosse sacrificado pelo mundo. Nisto mostra que não é Deus como os demais: pois salvar o mundo é obra divina, e não de um homem divinizado pela graça.
+
+@trecho Crisóstomo | hom. 60
+Ou então, por ora, para que o discurso fosse acolhido, falou de modo mais humilde; depois, porém, reconduziu-os a algo maior, dizendo: Se não faço as obras de meu Pai, não creiais em mim: mostrando com isto que em nada é menor que o Pai: porque, com efeito, era impossível que eles vissem a substância dele, dá, a partir da paridade e identidade das obras, a demonstração dela, que é segundo a virtude da indissemelhança.
+
+@trecho Hilário | 7 da Trindade (no lugar citado)
+Que lugar encontram aqui a adoção, a indulgência do nome, para que não seja Filho de Deus por natureza, quando o Filho de Deus há de ser crido pelas obras da natureza paterna? Não se iguala nem é semelhante a Deus a criatura, nem o poder de uma natureza alheia se compara àquela natureza. Atesta, porém, que ele leva a efeito, não as suas obras, mas as que são do Pai, para que, pela magnificência dos feitos, não se tire a natividade da natureza. E porque, sob o mistério do corpo assumido do homem nascido de Maria, o Filho de Deus não era entendido, a fé nos é intimada pelos feitos, quando diz: Se, porém, as faço, e se não quereis crer em mim, crede nas obras. Por que, com efeito, haveria o mistério do homem nascido de impedir o entendimento da natividade divina, quando a natividade divina executa toda a sua obra sob o mistério do homem assumido? Fazendo, pois, as obras do Pai, devia demonstrar o que se devia crer, dando fé às obras; pois se segue: Para que conheçais e creiais que o Pai está em mim, e eu no Pai. Isto é aquilo: Sou Filho de Deus; isto é aquilo: Eu e o Pai somos um.
+
+@trecho Agostinho | tratado 48
+Com efeito, o Filho não diz assim: Em mim está o Pai, e eu nele, como podem dizer os homens. Se, com efeito, pensarmos bem e vivermos bem, estamos em Deus, e Deus está em nós, como participantes da graça dele e iluminados por ele: o Filho unigênito de Deus, porém, está no Pai e o Pai nele, como igual.
+
+@secao 7 | Vulgata Jo 10,39-42 | atual Jo 10,39-42 | Parma p. 370 (Evangelho), p. 377–378 (comentário)
+
+@evangelho
+Procuravam, pois, prendê-lo, e saiu das mãos deles. E foi de novo para além do Jordão, ao lugar onde João batizava primeiro, e ficou ali. E muitos vieram a ele, e diziam: João, na verdade, não fez nenhum sinal. Mas tudo quanto João disse deste era verdade; e muitos creram nele.
+
+@trecho Beda
+O evangelista mostra que os judeus perseveravam ainda na demência começada, dizendo: Procuravam, pois, prendê-lo.
+
+@trecho Agostinho | tratado 48
+Não crendo e entendendo, mas enfurecendo-se e matando. Tu, prende para teres; eles queriam prender para não terem: por isso se segue: E saiu das mãos deles. Não o prenderam, porque não tiveram as mãos da fé. Mas não era grande coisa para o Verbo retirar a sua carne das mãos da carne.
+
+@trecho Crisóstomo | hom. 60
+Sempre que Cristo diz algo grande, retira-se depressa, para que o furor deles se aplaque com a ausência dele; o que também agora fez: por isso se segue: E foi de novo para além do Jordão, ao lugar onde João batizava primeiro, e ficou ali. Por isso o evangelista menciona este lugar, para que aprendas que partiu de propósito, para que ali se recordasse o que foi feito e dito por João, e o testemunho dele.
+
+@trecho Beda
+Diz, porém: Onde estava primeiro, isto é, desde a primeira idade. Demorando-se ele ali, narra que muitos vieram a ele: por isso se segue: E muitos vieram a ele, e diziam: João, na verdade, não fez nenhum sinal.
+
+@trecho Agostinho | tratado 48
+Isto é, não mostrou nenhum milagre: não pôs demônios em fuga, não iluminou cegos, não ressuscitou mortos.
+
+@trecho Crisóstomo | hom. 60
+Vê, porém, de que modo compõem silogismos indubitáveis. João, dizem, não fez nenhum sinal; este, porém, faz: logo, a preeminência deste se mostra. Depois, para que João não seja considerado indigno de testemunho por não ter feito nenhum sinal, acrescentam: Mas tudo quanto João disse deste era verdade; como se dissessem: Ainda que não tenha feito nenhum sinal, contudo disse com verdade tudo a respeito deste. Logo, dizem, se convinha crer em João, muito mais neste, que, além do testemunho daquele, tem também a demonstração dos sinais: por isso se segue: E muitos creram nele.
+
+@trecho Agostinho | como acima
+Eis os que apreenderam o que permanece, não do modo como os judeus queriam prender o que se retirava. E nós, pois, por meio da lâmpada cheguemos ao dia, porque João era a lâmpada, e dava testemunho do dia.
+
+@trecho Teofilato
+Deve-se notar, porém, que o Senhor frequentemente leva os povos a lugares solitários, arrancando-os da companhia dos pérfidos, para que frutifiquem mais; assim como, estando para dar a lei antiga, levou o povo ao deserto. Misticamente, porém, o Senhor, afastando-se de Jerusalém, isto é, da plebe judaica, transfere-se para lugares que têm fontes, isto é, para a Igreja vinda dos gentios, que tem a fonte do batismo, pela qual muitos se aproximam de Cristo, como que atravessando o Jordão.
