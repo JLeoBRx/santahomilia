@@ -3,7 +3,6 @@
 @original latim/jo21.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 6, 2026-12-31); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
 @conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/jo21.json
-@parcial secoes 1-4
 
 @secao 1 | Vulgata Jo 21,1-11 | atual Jo 21,1-11 | Parma p. 458 (Evangelho), p. 459–461 (comentário)
 
@@ -204,3 +203,64 @@ Diz, pois: Aonde não queres, por causa da natural compaixão da alma, que é se
 
 @trecho Agostinho | tratado 123
 Este fim achou aquele negador e amador, a saber, morrer, com perfeita dileção, pelo nome daquele com quem, com perversa pressa, prometera que haveria de morrer. Isto, com efeito, convinha: que primeiro Cristo morresse pela salvação de Pedro, depois Pedro pela pregação de Cristo.
+
+@secao 5 | Vulgata Jo 21,19-23 | atual Jo 21,19-23 | Parma p. 459 (Evangelho), p. 463–464 (comentário)
+
+@evangelho
+E, tendo dito isto, diz-lhe: Segue-me. Pedro, voltando-se, viu aquele discípulo a quem Jesus amava, que seguia, o qual também se recostou na ceia sobre o peito dele, e disse: Senhor, quem é que te há de trair? Vendo-o, pois, Pedro, disse a Jesus: Senhor, e este? Diz-lhe Jesus: Assim quero que ele permaneça até que eu venha: que te importa? Tu, segue-me. Espalhou-se, pois, esta palavra entre os irmãos, de que aquele discípulo não morre. E Jesus não lhe disse: Não morre; mas: Assim quero que ele permaneça até que eu venha: que te importa?
+
+@trecho Agostinho | tratado 124
+Tendo o Senhor predito a Pedro com que morte havia de glorificar a Deus, convida-o a segui-lo: por isso se diz: E, tendo dito isto, diz-lhe: Segue-me. Por que se diz a Pedro: Segue-me, e não se diz aos outros que estavam presentes, os quais, como discípulos, o seguiam como mestre? Mas, se se deve entender da paixão, acaso só Pedro padeceu pela verdade cristã? Não estava ali Tiago, que se manifesta morto por Herodes? Mas alguém dirá que, como Tiago não foi crucificado, com razão foi dito a Pedro: Segue-me, a ele que experimentou não só a morte, mas também a morte de cruz, como Cristo.
+
+@trecho Teofilato
+Ouvindo, porém, Pedro que haveria de padecer a morte por Cristo, pergunta a respeito de João se morrerá: por isso se segue: Pedro, voltando-se, viu aquele discípulo a quem Jesus amava, que seguia, o qual também se recostou na ceia sobre o peito dele, e disse: Senhor, quem é que te há de trair?
+
+@trecho Agostinho | no lugar citado
+Chama a si mesmo o discípulo a quem Jesus amava, porque o amava mais do que aos outros e mais familiarmente, a ponto de fazê-lo recostar-se no convívio sobre o seu peito. Creio que, desse modo, recomendaria mais altamente a divina excelência deste Evangelho, que havia de ser pregado por ele. Há os que sentiram, e não são desprezíveis tratadores da sagrada palavra, que João foi mais amado por Cristo por isso, porque desde o início da meninice viveu castíssimo.
+
+@ligacao
+Segue-se: Vendo-o, pois, Pedro, disse a Jesus: Senhor, e este?
+
+@trecho Teofilato
+Isto é: acaso não morrerá também ele? como alguns expõem.
+
+@ligacao
+Segue-se: Diz-lhe Jesus: Assim quero que ele permaneça até que eu venha: que te importa?
+
+@trecho Agostinho | mesmo tratado
+E foi repetido: Tu, segue-me, como se aquele, por isso, não seguisse, porque quis que permanecesse até que venha. Quem facilmente creria ser outra coisa que o que creram os irmãos que então havia? Segue-se, com efeito: Espalhou-se, pois, esta palavra entre os irmãos, de que aquele discípulo não morre. Mas esta opinião o próprio João a tirou, acrescentando: E Jesus não lhe disse: Não morre; mas: Assim quero que ele permaneça até que eu venha: que te importa? Mas aquele a quem apraz ainda resista e diga que é verdade o que diz João, que o Senhor não disse que aquele discípulo não morre; mas que, contudo, isso foi significado por tais palavras, quais narrou que ele disse.
+
+@trecho Teofilato
+Ou então, diga-se: Cristo não negou que João havia de morrer, pois tudo o que nasce morre; mas disse: Quero que ele permaneça, isto é, viva até o fim do mundo, e então padecerá por mim o martírio: e por isso afirmam que ele ainda vive, mas que deve ser morto pelo Anticristo, e que, junto com Elias, pregará o nome de Cristo. Mas também, se se aponta o seu sepulcro, entrou nele vivo, depois partiu.
+
+@trecho Agostinho | tratado 124
+Ou então, talvez alguém sustente que no sepulcro dele, que está em Éfeso, ele antes dorme do que jaz morto: tomando como argumento que ali a terra, diz-se, brota pouco a pouco e como que ferve; e afirmando obstinadamente que isto se faz pelo alento dele. Mas por que ao seu discípulo, a quem amava mais do que aos outros, como grande dom concedeu longo sono no corpo, ao passo que livrou o bem-aventurado Pedro do peso do corpo pela imensa glória do martírio, e lhe concedeu o que Paulo disse desejar, Fl 1: “Desejo ser desligado, e estar com Cristo? Se, porém, ali de fato se faz o que a fama sempre espalhou, ou se faz para que assim se recomende a sua morte preciosa, porque o martírio não a recomenda, ou por alguma outra coisa que nos escapa. Permanece, contudo, a questão de por que o Senhor disse a respeito de um homem que havia de morrer: Assim quero que ele permaneça até que eu venha. Também isto move a perguntar por que o Senhor amou mais a João, sendo que Pedro amou mais ao próprio Senhor. Quanto eu entendo, responderia facilmente que é melhor quem ama mais a Cristo, mais feliz, porém, aquele a quem Cristo ama mais, se previsse como defenderia a justiça do nosso libertador. Abordarei, portanto, a solução de questão tão grande. A Igreja conhece duas vidas a ela divinamente predicadas, das quais uma é na fé, a outra na visão. Esta foi significada pelo apóstolo Pedro por causa do primado do seu apostolado, aquela por João; por isso a este se diz: Segue-me, a saber, pela imitação de suportar os males temporais; daquele, porém, se diz: Assim quero que ele permaneça até que eu venha: como se dissesse: Tu, segue-me pela imitação de suportar os males temporais; ele permaneça até que eu venho, devendo retribuir os bens sempiternos: o que se pode dizer mais claramente: A ação perfeita me siga, informada pelo exemplo da minha paixão; a contemplação iniciada, porém, permaneça até que eu venho, para ser aperfeiçoada quando eu tiver vindo: o que não se deve entender como se tivesse dito ficar ou permanecer, mas esperar: porque o que é significado por ele se cumprirá quando vier Cristo. Nesta vida ativa, porém, quanto mais amamos a Cristo, tanto mais facilmente somos libertados do mal; mas ele nos ama menos tais como somos, e por isso nos liberta daqui, para que não sejamos sempre tais; ali, porém, nos ama mais, porque não teremos o que lhe desagrade e o que ele tenha de tirar de nós. Ame-o, pois, Pedro, para que sejamos libertados desta mortalidade; seja João amado por ele, para que naquela imortalidade sejamos conservados. Por que, pois, João o amava menos do que Pedro, se significava aquela vida em que deve ser muito mais amado, senão porque por isso foi dito: Quero que ele permaneça, isto é, espere, até que eu venha; pois o próprio amor, que então será muito maior, ainda não o temos, mas esperamos que seja futuro, para que, quando ele vier, o tenhamos. Isto, portanto, foi significado por Pedro, o que ama mais, mas é menos amado, porque Cristo nos ama menos miseráveis do que bem-aventurados; a contemplação da verdade, porém, qual será então, amamos menos, porque agora ainda não a conhecemos nem a temos. Ninguém, contudo, separe estes insignes apóstolos: e naquilo (()) que Pedro significava ambos estavam, e naquilo que João significava ambos haviam de estar.
+
+@trecho Glosa
+Ou de outro modo: Assim quero que ele permaneça; isto é, não quero que consume pelo martírio, mas que espere em plácida libertação da sua carne, quando eu, vindo, o receba na bem-aventurança eterna.
+
+@trecho Teofilato
+Ou de outro modo, tudo isto. Quando o Senhor diz a Pedro: Segue-me, institui-lhe a prelatura de todos os fiéis. Ao mesmo tempo, porém, entenderás aqui seguir como imitação em todas as palavras e obras. Mostra também a afeição por ele: porque aos que nos são mais estreitos, a esses queremos seguir.
+
+@trecho Crisóstomo | hom. 87
+Se alguém disser: Como, pois, Tiago assumiu o trono de Jerusalém? responderei isto: que Pedro entronizou o mestre do orbe terrestre. Segue-se: Pedro, voltando-se, viu aquele discípulo a quem Jesus amava, que seguia, o qual também se recostou na ceia sobre o peito dele. Não é sem causa que recorda aquele recostar-se, mas para mostrar quanta confiança Pedro tinha depois da negação. Aquele, com efeito, que na ceia não ousava interrogar, mas confiou a interrogação a João, daí lhe foi confiada também a presidência dos irmãos, e não só não confia a outro interrogar o que lhe diz respeito, mas daí em diante ele mesmo interroga o mestre pelos outros. Porque, portanto, o Senhor lhe predissera grandes coisas, e lhe confiara o orbe da terra, e lhe anunciara o martírio, e ele professou um amor maior; querendo também receber João como companheiro, disse: E este? como se dissesse: Não virá também conosco pelo mesmo caminho? Pedro amava muito, com efeito, a João; e pelo Evangelho se mostra a ligação deles, e nos Atos dos Apóstolos. Assim, pois, agora Pedro retribui a vez a João. Julgando, porém, que ele queria interrogar a respeito de si mesmo, e não ousava, ele mesmo assume por ele a interrogação. Como, porém, deviam receber o cuidado do orbe da terra, e não convinha que daí em diante estivessem unidos um ao outro, o que seria dano para o orbe da terra, por isso o Senhor diz, segundo a letra grega: Se quero que ele permaneça até que eu venha, que te importa? Tu, segue-me; como se dissesse: Atende à obra que te foi confiada e perfaze-a, e quanto a este, se eu quiser que permaneça aqui, que te importa?
+
+@trecho Teofilato
+O que, porém, se diz: Até que eu venha, alguns entenderam assim, como se dissesse: Até que eu venha contra os judeus, que me crucificaram, ferindo-os com o bastão dos romanos. Dizem, com efeito, que este apóstolo permaneceu naqueles lugares até o tempo de Vespasiano, quando Jerusalém ia ser tomada. Ou diz: Até que eu venha; isto é, até que, querendo, eu o dirija a pregar; a ti, pois, dirijo agora ao pontificado do orbe: e nisto segue-me; ele, porém, permaneça aqui até que eu o conduza também como a ti.
+
+@trecho Crisóstomo | hom. citada
+Em seguida o evangelista expõe e corrige a opinião dos discípulos, como foi dito acima.
+
+@secao 6 | Vulgata Jo 21,24-25 | atual Jo 21,24-25 | Parma p. 459 (Evangelho), p. 464 (comentário)
+
+@evangelho
+Este é aquele discípulo que dá testemunho destas coisas, e escreveu estas coisas. E sabemos que o seu testemunho é verdadeiro. Há, porém, também muitas outras coisas que Jesus fez, as quais, se fossem escritas uma por uma, nem o próprio mundo, penso, poderia conter os livros que se haviam de escrever.
+
+@trecho Crisóstomo | hom. 87
+Porque João escreveu com muita certeza, não recusa trazer a público o seu próprio testemunho: por isso diz: Este é aquele discípulo que dá testemunho destas coisas. É costume, com efeito, quando dizemos coisas muito verdadeiras, não negar o nosso testemunho, e muito mais aquele que escrevia pelo Espírito Santo: por isso também os outros apóstolos diziam, At 2: “Nós somos testemunhas destas coisas.” Segue-se, E escreveu estas coisas; o que só ele diz, porque veio mais tarde a escrever, por admoestação de Cristo: por isso também mostra frequentemente o amor de Cristo por ele, insinuando ocultamente a causa de que partiu para escrever, e tornando digno de fé este discurso pela sua dignidade. Segue-se: E sabemos que o seu testemunho é verdadeiro. Estava presente, com efeito, a tudo, e nem quando era crucificado faltou, e a mãe lhe foi confiada; coisas que são sinais de amor, e de que sabe tudo com certeza. E, se alguns não creem, sejam induzidos a crer pelo que se acrescenta: Há, porém, também muitas outras coisas que Jesus fez. Daí é manifesto que de modo nenhum escrevi para prestar favor a Cristo, pois, havendo tantos, não escrevi tantas coisas quantas os demais; mas deixei muitas delas, propondo a público as injúrias e os ultrajes. Convém, porém, a quem escreve para a glória de outro, ao contrário, calar as coisas mais censuráveis: propusesse, porém, as que são claras.
+
+@trecho Agostinho | tratado 124
+O que, porém, acrescenta: As quais, se fossem escritas uma por uma, nem o próprio mundo, penso, poderia conter os livros que se haviam de escrever: não se deve crer que o mundo não possa contê-los pelo espaço dos lugares, mas que não possa ser compreendido pela capacidade dos leitores; embora, salva a fé das coisas, as palavras pareçam muitas vezes exceder a fé: o que não se faz quando algo que era obscuro ou duvidoso se expõe, mas quando o que é claro ou se aumenta ou se diminui; e contudo não se erra o caminho de significar a verdade: porque as palavras excedem de tal modo a coisa que se indica, que a vontade de quem fala aparece como a de quem nem engana. Este modo de falar chamam-no, com nome grego, hipérbole, modo que se encontra, como neste lugar, assim em não poucos outros lugares das divinas letras.
+
+@trecho Crisóstomo | mesma hom.
+Ou então, isto se deve referir ao poder daquele que fazia a virtude: assim como, com efeito, nos é fácil falar, assim também para ele, e muito mais facilmente, fazer o que queria: porque ele mesmo é Deus acima de todas as coisas, bendito pelos séculos dos séculos. Amém.

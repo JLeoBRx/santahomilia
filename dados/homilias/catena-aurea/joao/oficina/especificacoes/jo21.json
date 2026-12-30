@@ -168,6 +168,72 @@
    "latim": "Hoc est, crucifigeris. Ad hoc autem ut venias, alius te cinget, et ducet quo non vis.",
    "traducao": "Isto é, serás crucificado. Para isto, porém, que venhas, outro te cingirá, e te conduzirá aonde não queres.",
    "nota": "«Hoc est» → «Isto é»; «Ad hoc autem ut venias» é sintaxe dura (elíptica), traduzida à letra: «Para isto, porém, que venhas»; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "latim": "Credo ut istius Evangelii quod per eum fuerat praedicaturus, divinam excellentiam hoc modo altius commendaret.",
+   "traducao": "Creio que, desse modo, recomendaria mais altamente a divina excelência deste Evangelho, que havia de ser pregado por ele.",
+   "nota": "«Credo ut ... commendaret» → «Creio que ... recomendaria» («ut» com subjuntivo depois de «credo» → oração completiva); «istius Evangelii quod per eum fuerat praedicaturus» → «deste Evangelho, que havia de ser pregado por ele»; o antecedente de «quod» é «Evangelii»; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "latim": "Sed cur ejus discipulo quem prae ceteris diligebat, pro magno munere longum in corpore donaverit somnum, cum beatum Petrum per ingentem martyrii gloriam ab onere corporis absolverit, eique concesserit quod Paulus se concupiscere dixit Philip. 1: «Cupio dissolvi, et esse cum Christo? Si autem vere ibi fit quod semper sparsit fama, aut ideo fit ut eo modo commendetur pretiosa ejus mors, quoniam non eam commendat martyrium, aut propter aliquid aliud quod nos latet.",
+   "traducao": "Mas por que ao seu discípulo, a quem amava mais do que aos outros, como grande dom concedeu longo sono no corpo, ao passo que livrou o bem-aventurado Pedro do peso do corpo pela imensa glória do martírio, e lhe concedeu o que Paulo disse desejar, Fl 1: “Desejo ser desligado, e estar com Cristo? Se, porém, ali de fato se faz o que a fama sempre espalhou, ou se faz para que assim se recomende a sua morte preciosa, porque o martírio não a recomenda, ou por alguma outra coisa que nos escapa.",
+   "nota": "«Sed cur ... donaverit somnum, cum ... absolverit, eique concesserit» é uma pergunta indireta sem verbo principal; traduzi à letra, sem completar; a citação de Fl 1 abre («) e não fecha no latim: mantive o “ aberto e o «?» solto dentro dela; «Philip. 1» → «Fl 1»; perguntado em G; «Cupio dissolvi» → «Desejo ser desligado»."
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "latim": "Quantum ipse sapio, meliorem qui plus diligit Christum, feliciorem vero quem plus diligit Christus, facile responderem, si justitiam liberatoris nostri, quemadmodum defenderem providerem.",
+   "traducao": "Quanto eu entendo, responderia facilmente que é melhor quem ama mais a Cristo, mais feliz, porém, aquele a quem Cristo ama mais, se previsse como defenderia a justiça do nosso libertador.",
+   "nota": "«Quantum ipse sapio, meliorem qui plus diligit Christum, feliciorem vero quem plus diligit Christus, facile responderem, si justitiam liberatoris nostri, quemadmodum defenderem providerem» → «Quanto eu entendo, responderia facilmente que é melhor quem ama mais a Cristo, mais feliz, porém, aquele a quem Cristo ama mais, se previsse como defenderia a justiça do nosso libertador»: «meliorem», «feliciorem» são acusativos de um infinitivo implícito («esse»); traduzi como oração completiva; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "latim": "Duas vitas sibi divinitus praedicatas novit Ecclesia; quarum una est in fide, altera in specie. Ista significata est per Apostolum Petrum propter Apostolatus sui primatum, illa per Joannem; ideo huic dicitur, Sequere me, per imitationem scilicet perferendi temporalia mala; de illo vero dicitur: Sic eum volo manere donec veniam: quasi dicat: Tu me sequere per imitationem perferendi temporalia mala; ille maneat donec sempiterna venio redditurus bona",
+   "traducao": "A Igreja conhece duas vidas a ela divinamente predicadas, das quais uma é na fé, a outra na visão. Esta foi significada pelo apóstolo Pedro por causa do primado do seu apostolado, aquela por João; por isso a este se diz: Segue-me, a saber, pela imitação de suportar os males temporais; daquele, porém, se diz: Assim quero que ele permaneça até que eu venha: como se dissesse: Tu, segue-me pela imitação de suportar os males temporais; ele permaneça até que eu venho, devendo retribuir os bens sempiternos",
+   "nota": "«in fide, altera in specie» → «na fé, a outra na visão»; «Ista ... illa» → «Esta ... aquela»; «ideo huic dicitur, Sequere me» → «por isso a este se diz: Segue-me» («huic» sem antecedente claro; por sentido é Pedro; perguntado em G); «per imitationem scilicet perferendi temporalia mala» → «a saber, pela imitação de suportar os males temporais» («scilicet» → «a saber»); «ille maneat donec sempiterna venio redditurus bona» → «ele permaneça até que eu venho, devendo retribuir os bens sempiternos» (o latim traz «venio», presente)."
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "latim": "Amet ergo cum Petrus",
+   "traducao": "Ame-o, pois, Pedro",
+   "nota": "«cum Petrus» → «eum Petrus» (D5, l475:2338:2770): «cum» preposição não tem o que reger («Amet ergo cum Petrus, ut ...»); lido «eum», objeto de «Amet»: «Ame-o, pois, Pedro»; o parênteses vazio «(())» mais adiante é do latim e fica; perguntado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "latim": "Nemo tamen istos insignes Apostolos separet: et in eo (()) quod significabat Petrus ambo erant, et in eo quod significabat Joannes ambo futuri erant.",
+   "traducao": "Ninguém, contudo, separe estes insignes apóstolos: e naquilo (()) que Pedro significava ambos estavam, e naquilo que João significava ambos haviam de estar.",
+   "nota": "«et in eo (()) quod significabat Petrus ambo erant» → «e naquilo (()) que Pedro significava ambos estavam»: o par de parênteses vazios «(())» é do latim e foi mantido para casar a contagem; perguntado em G; «Apostolos» → «apóstolos» (minúscula)."
+  },
+  {
+   "bloco": "secao 5 trecho 10",
+   "latim": "Quia igitur magna ei praedixerat Dominus, et orbem terrarum commiserat, et martyrium praenuntiaverat, et amorem protestatus est ampliorem; volens et Joannem communicatorem accipere, dixit: Hic autem quid? quasi diceret: Nonne eadem nobiscum veniet via?",
+   "traducao": "Porque, portanto, o Senhor lhe predissera grandes coisas, e lhe confiara o orbe da terra, e lhe anunciara o martírio, e ele professou um amor maior; querendo também receber João como companheiro, disse: E este? como se dissesse: Não virá também conosco pelo mesmo caminho?",
+   "nota": "O sujeito muda no meio do período: «praedixerat Dominus ... et amorem protestatus est ampliorem; volens et Joannem communicatorem accipere, dixit» (o sujeito de «protestatus est» e de «dixit» é Pedro); traduzi «e ele professou um amor maior; querendo também receber João como companheiro, disse»; perguntado em G; «quasi diceret» → «como se dissesse» (fórmula fixa)."
+  },
+  {
+   "bloco": "secao 5 trecho 11",
+   "latim": "Quod vero dicitur: Dum venero quidam sic intellexerunt ac si diceret: Quousque contra Judaeos, qui me crucifixerunt, veniam, percutiens illos baculo Romanorum. Ajunt enim, hunc Apostolum usque ad Vespasiani tempus, cum Hierusalem capienda erat, in locis illis conversatum. Vel dicit, Dum venero; idest, dum hunc volens dirigam ad praedicandum te namque nunc dirigo ad orbis pontificatum: et in hoc sequere me; ipse vero maneat hic donec et eum educam sicut te.",
+   "traducao": "O que, porém, se diz: Até que eu venha, alguns entenderam assim, como se dissesse: Até que eu venha contra os judeus, que me crucificaram, ferindo-os com o bastão dos romanos. Dizem, com efeito, que este apóstolo permaneceu naqueles lugares até o tempo de Vespasiano, quando Jerusalém ia ser tomada. Ou diz: Até que eu venha; isto é, até que, querendo, eu o dirija a pregar; a ti, pois, dirijo agora ao pontificado do orbe: e nisto segue-me; ele, porém, permaneça aqui até que eu o conduza também como a ti.",
+   "nota": "«Dum venero quidam sic intellexerunt» não tem pontuação depois da citação no latim; pus dois-pontos antes e vírgula depois; «percutiens illos baculo Romanorum» → «ferindo-os com o bastão dos romanos»; «Vespasiani» → «Vespasiano» (sem precedente em portugues/); «te namque nunc dirigo ad orbis pontificatum» sem pontuação antes: pus ponto e vírgula; «Vel dicit» no meio do bloco → «Ou diz»; perguntado em G."
+  },
+  {
+   "bloco": "secao 6 trecho 1",
+   "latim": "unde et alii Apostoli dicebant, Act. 2: «Nos sumus testes horum.»",
+   "traducao": "por isso também os outros apóstolos diziam, At 2: “Nós somos testemunhas destas coisas.”",
+   "nota": "A citação «Nos sumus testes horum.» abre e fecha no latim: mantive o par “ ”; «Act. 2» → «At 2»; «Apostoli» → «apóstolos» (minúscula)."
+  },
+  {
+   "bloco": "secao 6 trecho 1",
+   "latim": "Unde manifestum est quod nequaquam scripsi ut Christo gratiam praestarem, cum tot existentibus non tot scripserim quot ceteri; sed horum plura reliqui, contumelias et convicia in medium proponens. Eum autem qui ad gloriam alterius scribit oportet e contrario, ea quae sunt exprobrabiliora tacere: quae vero sunt clara, proponeret.",
+   "traducao": "Daí é manifesto que de modo nenhum escrevi para prestar favor a Cristo, pois, havendo tantos, não escrevi tantas coisas quantas os demais; mas deixei muitas delas, propondo a público as injúrias e os ultrajes. Convém, porém, a quem escreve para a glória de outro, ao contrário, calar as coisas mais censuráveis: propusesse, porém, as que são claras.",
+   "nota": "A passagem passa à primeira pessoa («nequaquam scripsi ut Christo gratiam praestarem») dentro do discurso de Crisóstomo; traduzi «escrevi» e «não escrevi tantas coisas quantas os demais»; «contumelias et convicia in medium proponens» → «propondo a público as injúrias e os ultrajes»; «oportet e contrario» → «Convém ... ao contrário»; «proponeret» (imperfeito do subjuntivo, sem conjunção) → «propusesse»; perguntado em G."
+  },
+  {
+   "bloco": "secao 6 trecho 2",
+   "latim": "quoniam sic verba rem quae indicatur excedunt, ut voluntas loquentis nec fallentis appareat. Hunc loquendi modum graeco nomine hyperbolem vocant",
+   "traducao": "porque as palavras excedem de tal modo a coisa que se indica, que a vontade de quem fala aparece como a de quem nem engana. Este modo de falar chamam-no, com nome grego, hipérbole",
+   "nota": "«ut voluntas loquentis nec fallentis appareat» → «que a vontade de quem fala aparece como a de quem nem engana»; «graeco nomine hyperbolem vocant» → «chamam-no, com nome grego, hipérbole» (a palavra grega aparece em letras latinas, sem grego no bloco); o bloco termina sem ponto no latim («invenitur»): pus ponto; perguntado em G."
   }
  ],
  "erros_de_parma": [
@@ -210,6 +276,14 @@
    "le": "87",
    "traducao": "hom. 87",
    "nota": "«37» → «87» na indicação."
+  },
+  {
+   "chave": "l475:2338:2770",
+   "bloco": "secao 5 trecho 7",
+   "parma": "cum",
+   "le": "eum",
+   "traducao": "Ame-o, pois, Pedro",
+   "nota": "«cum» → «eum»."
   }
  ],
  "exames": {
