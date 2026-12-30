@@ -8550,3 +8550,16 @@ Leituras pelo sentido: ver a parte G.
 - Só escrevi em `oficina/` (rascunhos/jo06.txt, especificacoes/jo06.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
 - Commits parciais enviados antes da entrega: 5e89239 (seções 1-3), 6642ecb (seções 1-5), f1e1f4f (seções 1-6) e 8c2aa0a (seções 1-10).
 Entregue para revisão.
+
+## Fecho do lote jo19, jo20, jo21 e jo06 (tarefa 2-03, ciclo 6)
+
+| Capítulo | Commit de entrega | Parciais | Blocos | Dúvidas | Erros de Parma |
+|---|---|---|---|---|---|
+| jo19 | `e3c083c` | `f741541` (seções 1-3), `afd290d` (seções 1-5), `f8940ac` (seções 1-8) | 133 | 106 | 8 |
+| jo20 | `0804395` | `005c503` (seções 1-2) | 107 | 63 | 3 |
+| jo21 | `025287a` | `249ab3b` (seções 1-2), `79ab1a7` (seções 1-4) | 83 | 39 | 6 |
+| jo06 | `8cabd5f` | `5e89239` (seções 1-3), `6642ecb` (seções 1-5), `f1e1f4f` (seções 1-6), `8c2aa0a` (seções 1-10) | 220 | 89 | 22 |
+
+Verificação final nos quatro capítulos: `medir-rascunho` com 0 erros (jo19 com 1 aviso de «frases», seção 4 trecho 8; jo20 sem avisos; jo21 com 2 avisos, seção 1 trecho 26 de «algarismos» e seção 3 ligação 1 de «razão»; jo06 com 2 avisos de «razão», seção 4 trecho 3 e seção 11 trecho 28; todos com exame na especificação); `verificar-espec` e `verificar-diario` em 0; testes com 929 aprovados e 0 falhas.
+
+Limitações do lote: as referências bíblicas não foram conferidas contra um texto bíblico (por exemplo, «1 Corinth. 11» na seção 8 do jo06 para a citação de 1Cor 10,17, e o número do latim foi mantido); as testemunhas de `fontes/` (Arquivo, Vivès e Tesseract) foram comparadas só por texto, sem as imagens, e cada pergunta de G diz «não conferi na imagem»; o Oxford, as traduções modernas e o Corpus Thomisticum não foram consultados. Muitas linhas do log não têm busca própria nas testemunhas: só as frases suspeitas foram pesquisadas, e o que cada busca achou está nas perguntas G e na parte E de cada capítulo. Os termos sem precedente em `portugues/` (por exemplo «docibiles» → «ensináveis», «exinanição», «fabular», «A Cidade de Deus», «A predestinação dos santos», «A correção e a graça») estão marcados na parte E ou em G de cada capítulo.
